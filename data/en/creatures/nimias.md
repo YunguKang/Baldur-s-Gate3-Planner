@@ -38,21 +38,21 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -106,13 +106,13 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -158,13 +158,13 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -210,13 +210,13 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -236,7 +236,7 @@ Male
 
 `SCL_Corpse`
 
-**Nimias**, named in-game as **Corpse**, is a body which can be found in the [Mind Flayer Colony morgue](https://bg3.wiki/wiki/Mind_Flayer_Colony#Morgue) during [Act Two](https://bg3.wiki/wiki/Act_Two).[1]
+**Nimias**, named in-game as **Corpse**, is a body which can be found in the [Mind Flayer Colony morgue](../locations/mind-flayer-colony.md) during [Act Two](../quests/acts/act-two.md).[1]
 
 ## Involvemernt
 
@@ -246,7 +246,7 @@ The mechanical device at the back of the morgue controls the pipe that transport
 
 ## Speak with Dead
 
-Nimias' corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Nimias' corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [2]
 
@@ -254,7 +254,7 @@ Nimias' corpse can be communed with using [Speak with Dead](https://bg3.wiki/wik
   -
     - **Corpse**: Nimias... *True Soul*...
 
-- Before the [Absolute](https://bg3.wiki/wiki/Absolute) - who were you?
+- Before the [Absolute](../unsorted/absolute.md) - who were you?
   -
     - **Corpse**: Nimias... *schoolteacher*...
 

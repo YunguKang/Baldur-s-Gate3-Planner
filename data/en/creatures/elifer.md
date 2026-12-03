@@ -36,29 +36,29 @@ Female
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
-[Wood elf](https://bg3.wiki/wiki/Wood_elf)
+[Wood elf](../races/elf.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -116,10 +116,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -173,10 +173,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -230,10 +230,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -257,7 +257,7 @@ Female
 
 `HAV_Survivor`
 
-**Harper Elifer** is a [wood elf](https://bg3.wiki/wiki/Wood_elf) [ranger](https://bg3.wiki/wiki/Ranger) who is part of the [Harpers](https://bg3.wiki/wiki/Harpers) in [Act Two](https://bg3.wiki/wiki/Act_Two). She guards the entrance to the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), stopping and questioning any newcomers that happen to arrive in front of the sanctuary.
+**Harper Elifer** is a [wood elf](../races/elf.md) [ranger](../classes/ranger.md) who is part of the [Harpers](../lore/harpers.md) in [Act Two](../quests/acts/act-two.md). She guards the entrance to the [Last Light Inn](../locations/last-light-inn.md), stopping and questioning any newcomers that happen to arrive in front of the sanctuary.
 
 > “ You there! Step forward and keep your hands off your weapons! „
 
@@ -269,49 +269,49 @@ Female
 
 #### Last Light Inn
 
-Elifer is at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), where she guards the entrance to the sanctuary and main plaza from behind the main barricade, below [Terradissia](https://bg3.wiki/wiki/Terradissia) and a few steps away from [Darragh](https://bg3.wiki/wiki/Darragh). She is typically the first Harper within the inn proper to interact with the party.
+Elifer is at the [Last Light Inn](../locations/last-light-inn.md), where she guards the entrance to the sanctuary and main plaza from behind the main barricade, below [Terradissia](terradissia.md) and a few steps away from [Darragh](darragh.md). She is typically the first Harper within the inn proper to interact with the party.
 
-If the party saved [Lassandra](https://bg3.wiki/wiki/Lassandra), [Karrow](https://bg3.wiki/wiki/Karrow), or [Meygan](https://bg3.wiki/wiki/Meygan) from a Shadow ambush by going into the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) through the [Grymforge](https://bg3.wiki/wiki/Grymforge) lift, following them to Last Light Inn has the party's arrival be met with distrust from Elifer; the surviving Harpers attempt to vouch for the party, though it has little effect on the following conversation afterward as Elifer calls on [Jaheira](https://bg3.wiki/wiki/Jaheira) to interrogate the new arrivals. The same series of events happen even if the party comes to Last Light Inn through the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass), with Elifer stopping the party and calling on Jaheira for further interrogation.
+If the party saved [Lassandra](lassandra.md), [Karrow](karrow.md), or [Meygan](meygan.md) from a Shadow ambush by going into the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) through the [Grymforge](../locations/grymforge.md) lift, following them to Last Light Inn has the party's arrival be met with distrust from Elifer; the surviving Harpers attempt to vouch for the party, though it has little effect on the following conversation afterward as Elifer calls on [Jaheira](jaheira.md) to interrogate the new arrivals. The same series of events happen even if the party comes to Last Light Inn through the [Mountain Pass](../locations/mountain-pass.md), with Elifer stopping the party and calling on Jaheira for further interrogation.
 
-When Jaheira sizes up the party, Elifer attempts to interfere, but is immediately silenced when the High Harper looks her way. Elifer does not react in the party's defence when Jaheira [entangles](https://bg3.wiki/wiki/Entangle) the party, instead pulling her crossbow out at the ready.
+When Jaheira sizes up the party, Elifer attempts to interfere, but is immediately silenced when the High Harper looks her way. Elifer does not react in the party's defence when Jaheira [entangles](../spells/level-1/entangle.md) the party, instead pulling her crossbow out at the ready.
 
-If the [Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees) did not make it to Last Light, [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) can instead vouch for the party. If the party then expose Marcus as a [True Soul](https://bg3.wiki/wiki/True_Soul), Elifer is [Stunned](https://bg3.wiki/wiki/Stunned) and joins the fight against his summoned [Crawling Claws](https://bg3.wiki/wiki/Crawling_Claw).
+If the [Tiefling refugees](../lore/tiefling-refugees.md) did not make it to Last Light, [Marcus](marcus-falgor.md) can instead vouch for the party. If the party then expose Marcus as a [True Soul](../unsorted/absolute.md), Elifer is [Stunned](../conditions/stunned.md) and joins the fight against his summoned [Crawling Claws](https://bg3.wiki/wiki/Crawling_Claw).
 
 #### Resolve the Abduction
 
-When Marcus attacks the inn and attempts to kidnap [Isobel](https://bg3.wiki/wiki/Isobel) during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), Elifer often fails the save and is [Impaled](https://bg3.wiki/wiki/Impaled) for the remainder of the battle. If the party fail to protect Isobel, she and everyone in the Last Light Inn turn into a [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)), save for Jaheira.
+When Marcus attacks the inn and attempts to kidnap [Isobel](isobel.md) during [Resolve the Abduction](../quests/resolve-the-abduction.md), Elifer often fails the save and is [Impaled](../conditions/impaled.md) for the remainder of the battle. If the party fail to protect Isobel, she and everyone in the Last Light Inn turn into a [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md), save for Jaheira.
 
 #### Assault Moonrise Towers
 
-> Main article: [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
+> Main article: [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
 
-If the party prevent Marcus from capturing Isobel at the Last Light Inn and the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for Moonrise, Elifer follows Jaheira to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). However, Elifer is killed during the fight against [Absolute](https://bg3.wiki/wiki/Absolute) forces before the party members arrive, and her corpse is few steps past the Moonrise Towers main entrance, before the steps leading down to the main battle.
+If the party prevent Marcus from capturing Isobel at the Last Light Inn and the [Nightsong](aylin.md) is freed from her cage and heads for Moonrise, Elifer follows Jaheira to [Moonrise Towers](../locations/moonrise-towers.md). However, Elifer is killed during the fight against [Absolute](../unsorted/absolute.md) forces before the party members arrive, and her corpse is few steps past the Moonrise Towers main entrance, before the steps leading down to the main battle.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) (Action + Level 1 Spell Slot)
+[Cure Wounds](../spells/level-1/cure-wounds.md) (Action + Level 1 Spell Slot)
 
 Heal a creature you can touch.
 
 - Melee: 1.5 m (5 ft)
 
-[Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike) (Action + Bonus Action + Level 1 Spell Slot)
+[Ensnaring Strike](../spells/level-1/ensnaring-strike.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-Ensnared creatures cannot move and take 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage at the start of each turn. An ally can use their [Help](https://bg3.wiki/wiki/Help) action to try and tear away the vines.
+Ensnared creatures cannot move and take 1d6 [Piercing](../core-rules/damage-types/piercing.md) damage at the start of each turn. An ally can use their [Help](../features/actions/help.md) action to try and tear away the vines.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -321,16 +321,16 @@ Make a ranged attack with your equipped weapon.
 
 ## Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)[2]
+- [Dagger](../equipment/weapons/dagger.md)
+- [Light Crossbow](../equipment/weapons/light-crossbow.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)[2]
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
 
 ## Notes and references
 
-1. ↑ As of [Patch 6](https://bg3.wiki/wiki/Patch_Notes) and after, despite having [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), Elifer is not able to attack twice during her turns.
-2. ↑ Elifer wears a set of armor identical to the [Scale Mail](https://bg3.wiki/wiki/Scale_Mail), but with less saturated Harper colours.
+1. ↑ As of [Patch 6](../meta/patch-notes.md) and after, despite having [Extra Attack](../features/passive/extra-attack.md), Elifer is not able to attack twice during her turns.
+2. ↑ Elifer wears a set of armor identical to the [Scale Mail](../equipment/armour/scale-mail.md), but with less saturated Harper colours.

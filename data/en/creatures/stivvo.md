@@ -34,11 +34,11 @@ Female
 
 ### Faction
 
-[The Counting House](https://bg3.wiki/wiki/The_Counting_House)
+[The Counting House](../locations/the-counting-house.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -48,15 +48,15 @@ Cashier
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -106,9 +106,9 @@ Cashier
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -150,9 +150,9 @@ Cashier
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -194,9 +194,9 @@ Cashier
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -220,7 +220,7 @@ Cashier
 
 `LOW_CountingHouse_Clerk`
 
-**Cashier Stivvo** is one of the cashiers handling customers at the [Counting House](https://bg3.wiki/wiki/Counting_House) in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Cashier Stivvo** is one of the cashiers handling customers at the [Counting House](../locations/the-counting-house.md) in the [Lower City](../locations/lower-city.md).
 
 > “ I saw nothing! Hells, I'd rob this place too! „
 
@@ -230,13 +230,13 @@ Cashier
 
 ### Act Three
 
-Stivvo tells the party to go see [Head Clerk Meadhoney](https://bg3.wiki/wiki/Bloris_Meadhoney) about a vault pass. Before her [Brid Hunley](https://bg3.wiki/wiki/Brid_Hunley) and [Skonal Dehann](https://bg3.wiki/wiki/Skonal_Dehann) are waiting in line to be serviced.
+Stivvo tells the party to go see [Head Clerk Meadhoney](bloris-meadhoney.md) about a vault pass. Before her [Brid Hunley](brid-hunley.md) and [Skonal Dehann](skonal-dehann.md) are waiting in line to be serviced.
 
 ## Loot
 
-- [A PARDON](https://bg3.wiki/wiki/A_PARDON)
+- [A PARDON](../items/books/a-pardon.md)
 
 ## Related literature
 
-- [Accounting Book - I](https://bg3.wiki/wiki/Accounting_Book_-_I)
-- [Clerk's Letter](https://bg3.wiki/wiki/Clerk%27s_Letter)
+- [Accounting Book - I](../items/books/accounting-book-i.md)
+- [Clerk's Letter](../items/books/clerks-letter.md)

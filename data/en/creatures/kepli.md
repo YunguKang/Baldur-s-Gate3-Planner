@@ -35,21 +35,21 @@ Female
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -107,10 +107,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -160,10 +160,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -213,10 +213,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -240,7 +240,7 @@ Female
 
 `BG_Commoner`
 
-**Kepli** is a gnome in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Kepli** is a gnome in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Sorry, would you mind leaving me be? These books won't discuss themselves. „
 
@@ -250,7 +250,7 @@ Female
 
 ### Act Three
 
-Kepli can be encountered in [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) in the [Lower City](https://bg3.wiki/wiki/Lower_City) discussing books with [Caerdwyn](https://bg3.wiki/wiki/Caerdwyn) and [Morgan](https://bg3.wiki/wiki/Morgan) during their book club.
+Kepli can be encountered in [Bloomridge Park](../locations/bloomridge-park.md) in the [Lower City](../locations/lower-city.md) discussing books with [Caerdwyn](caerdwyn.md) and [Morgan](morgan.md) during their book club.
 
 ## Idle banter
 
@@ -299,11 +299,11 @@ Kepli, Caerdwyn, and Morgan discuss *Dusk's Dark Desires* at book club:
 
 ## Notable loot
 
-- [To Baldur's Gate Book Club, with apologies](https://bg3.wiki/wiki/To_Baldur%27s_Gate_Book_Club,_with_apologies)
+- [To Baldur's Gate Book Club, with apologies](../items/books/to-baldurs-gate-book-club-with-apologies.md)
 
 ## Related literature
 
-- [Letter from Morgan](https://bg3.wiki/wiki/Letter_from_Morgan)
+- [Letter from Morgan](../items/books/letter-from-morgan.md)
 
 ## Notes and references
 

@@ -102,14 +102,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
-- [**Sanctuary**](https://bg3.wiki/wiki/Sanctuary_(condition))Can't be targeted by attacks or spells, ends when attacking another creature.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Sanctuary**](../conditions/sanctuary-condition.md)Can't be targeted by attacks or spells, ends when attacking another creature.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
-- [**Murder Hungry**](https://bg3.wiki/wiki/Murder_Hungry)Each time you kill a creature, gain 1 charge of Unstoppable.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Murder Hungry**](../features/passive/murder-hungry.md)Each time you kill a creature, gain 1 charge of Unstoppable.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
 
@@ -165,14 +165,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
-- [**Sanctuary**](https://bg3.wiki/wiki/Sanctuary_(condition))Can't be targeted by attacks or spells, ends when attacking another creature.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Sanctuary**](../conditions/sanctuary-condition.md)Can't be targeted by attacks or spells, ends when attacking another creature.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
-- [**Murder Hungry**](https://bg3.wiki/wiki/Murder_Hungry)Each time you kill a creature, gain 1 charge of Unstoppable.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Murder Hungry**](../features/passive/murder-hungry.md)Each time you kill a creature, gain 1 charge of Unstoppable.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
 
@@ -228,15 +228,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
-- [**Unstoppable**](https://bg3.wiki/wiki/Unstoppable)Reduces damage of the next instance to 1 and consumes one charge of Unstoppable. Cannot be moved by external forces.
-- [**Sanctuary**](https://bg3.wiki/wiki/Sanctuary_(condition))Can't be targeted by attacks or spells, ends when attacking another creature.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Unstoppable**](../conditions/unstoppable.md)Reduces damage of the next instance to 1 and consumes one charge of Unstoppable. Cannot be moved by external forces.
+- [**Sanctuary**](../conditions/sanctuary-condition.md)Can't be targeted by attacks or spells, ends when attacking another creature.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
-- [**Murder Hungry**](https://bg3.wiki/wiki/Murder_Hungry)Each time you kill a creature, gain 1 charge of Unstoppable.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Murder Hungry**](../features/passive/murder-hungry.md)Each time you kill a creature, gain 1 charge of Unstoppable.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Sentinel: Opportunity Advantage**](../features/passive/sentinel-opportunity-advantage.md)You have [Advantage](../core-rules/advantage.md) on [Opportunity Attacks](../features/passive/opportunity-attack.md).
 - [**Sentinel: Snare**](../features/passive/sentinel-snare.md)When you hit a creature with an [Opportunity Attack](../features/passive/opportunity-attack.md), it can no longer move for the rest of its turn.
@@ -257,7 +257,7 @@ wiki_categories:
 
 `LOW_UnholyAssassin`
 
-**Unholy Assassin Mitchia** is a member of the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal). She is found in the [Temple of Bhaal](../locations/bhaal-temple.md), in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers), during [Act Three](../quests/acts/act-three.md).
+**Unholy Assassin Mitchia** is a member of the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal). She is found in the [Temple of Bhaal](../locations/bhaal-temple.md), in the [Lower City Sewers](../locations/lower-city-sewers.md), during [Act Three](../quests/acts/act-three.md).
 
 > “ So, you too passed Sarevok's tribunal. Make sure your standards do not slip - we have a reputation to maintain. „
 
@@ -267,21 +267,21 @@ wiki_categories:
 
 ### Act Three
 
-Mitchia is in the [Bhaal Temple](../locations/bhaal-temple.md) in the [Undercity](https://bg3.wiki/wiki/Undercity) of [Baldur's Gate](../locations/baldurs-gate.md). She stands on the upper balcony of the temple and never descends to the central altar ground. Mitchia discusses with [Eni](https://bg3.wiki/wiki/Eni) Orin's victim displayed in a side alcove – one of those whom Orin impersonated to speak to the party in [Rivington](../locations/rivington.md).
+Mitchia is in the [Bhaal Temple](../locations/bhaal-temple.md) in the [Undercity](../locations/undercity.md) of [Baldur's Gate](../locations/baldurs-gate.md). She stands on the upper balcony of the temple and never descends to the central altar ground. Mitchia discusses with [Eni](eni.md) Orin's victim displayed in a side alcove – one of those whom Orin impersonated to speak to the party in [Rivington](../locations/rivington.md).
 
-If the party speak with Mitchia, her comments depend in part on whether they took part in the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal). If the [Dark Urge](the-dark-urge-origin.md) is present, she may state that she looks forward to watching the duel between them and [Orin](orin.md), believing it will be instructive for her. Regardless of the outcome, Mitchia remains neutral to the party.
+If the party speak with Mitchia, her comments depend in part on whether they took part in the [Murder Tribunal](../locations/murder-tribunal.md). If the [Dark Urge](the-dark-urge-origin.md) is present, she may state that she looks forward to watching the duel between them and [Orin](orin.md), believing it will be instructive for her. Regardless of the outcome, Mitchia remains neutral to the party.
 
 Later in the [Act Three](../quests/acts/act-three.md), if the Dark Urge accepts their fate as Bhaal's chosen, she, along with [Rycke](rycke.md) and [Sarevok Anchev](sarevok-anchev.md) move to the [High Hall](../locations/high-hall.md).
 
 ## Combat
 
-Mitchia has a uniquely deadly combination of abilities. Her [Dread Embrace](https://bg3.wiki/wiki/Dread_Embrace) bonus action can paralyse a target which then guarantees a critical hit from her level 11 sneak attack. This combination deals 2d4 + 12d6 + 6 [Piercing](../core-rules/damage-types/piercing.md) damage and is then doubled again due [vulnerability](../core-rules/resistances.md) from her [Aura of Murder](../features/passive/aura-of-murder-passive-feature.md) resulting in a total of 40~172 damage; an average of 106 [Piercing](../core-rules/damage-types/piercing.md) damage.
+Mitchia has a uniquely deadly combination of abilities. Her [Dread Embrace](../features/actions/dread-embrace.md) bonus action can paralyse a target which then guarantees a critical hit from her level 11 sneak attack. This combination deals 2d4 + 12d6 + 6 [Piercing](../core-rules/damage-types/piercing.md) damage and is then doubled again due [vulnerability](../core-rules/resistances.md) from her [Aura of Murder](../features/passive/aura-of-murder-passive-feature.md) resulting in a total of 40~172 damage; an average of 106 [Piercing](../core-rules/damage-types/piercing.md) damage.
 
-Furthermore, she is protected by [Sanctuary](https://bg3.wiki/wiki/Sanctuary_(condition)) and [Unstoppable](https://bg3.wiki/wiki/Unstoppable) so it can be difficult to kill her before she has a chance to unleash this combo.
+Furthermore, she is protected by [Sanctuary](../conditions/sanctuary-condition.md) and [Unstoppable](../conditions/unstoppable.md) so it can be difficult to kill her before she has a chance to unleash this combo.
 
 ### Attacks and actions
 
-[Dread Embrace](https://bg3.wiki/wiki/Dread_Embrace) (Bonus Action)
+[Dread Embrace](../features/actions/dread-embrace.md) (Bonus Action)
 
 Hold a humanoid enemy still. They can't move, act, or react. Attacks from within 3 m (10 ft) are always [Critical Hits](../core-rules/critical-hit.md).
 

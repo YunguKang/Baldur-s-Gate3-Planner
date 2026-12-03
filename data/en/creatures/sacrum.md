@@ -34,21 +34,21 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Zombie](https://bg3.wiki/wiki/Zombie)
+[Zombie](../races/zombie.md)
 
 - Balanced
 - Explorer
@@ -98,13 +98,13 @@ Male
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
-- [**Stench of Death**](https://bg3.wiki/wiki/Stench_of_Death)• Affected entity reeks of decaying matter, a sour greenish smell like a waft of unkept tombs.
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Stench of Death**](../conditions/stench-of-death.md)• Affected entity reeks of decaying matter, a sour greenish smell like a waft of unkept tombs.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Undead Fortitude**](../features/passive/undead-fortitude.md)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Explorer Difficulty Stats
 
@@ -150,13 +150,13 @@ Male
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
-- [**Stench of Death**](https://bg3.wiki/wiki/Stench_of_Death)• Affected entity reeks of decaying matter, a sour greenish smell like a waft of unkept tombs.
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Stench of Death**](../conditions/stench-of-death.md)• Affected entity reeks of decaying matter, a sour greenish smell like a waft of unkept tombs.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Undead Fortitude**](../features/passive/undead-fortitude.md)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Tactician Difficulty Stats
 
@@ -202,13 +202,13 @@ Male
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
-- [**Stench of Death**](https://bg3.wiki/wiki/Stench_of_Death)• Affected entity reeks of decaying matter, a sour greenish smell like a waft of unkept tombs.
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Stench of Death**](../conditions/stench-of-death.md)• Affected entity reeks of decaying matter, a sour greenish smell like a waft of unkept tombs.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Undead Fortitude**](../features/passive/undead-fortitude.md)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Technical
 
@@ -232,7 +232,7 @@ Male
 
 `Gold_Meager`
 
-**Strange Beggar Sacrum** wanders the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) in [Act Three](https://bg3.wiki/wiki/Act_Three).[1]
+**Strange Beggar Sacrum** wanders the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) in [Act Three](../quests/acts/act-three.md).[1]
 
 > “ Spare a coin for a lost soul? „
 
@@ -242,7 +242,7 @@ Male
 
 ### Act Three
 
-Sacrum begs for gold just north of [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods). He can also be spoken with regarding the quest [Find Mystic Carrion's Servant](https://bg3.wiki/wiki/Find_Mystic_Carrion%27s_Servant).
+Sacrum begs for gold just north of [Beehive General Goods](../locations/beehive-general-goods.md). He can also be spoken with regarding the quest [Find Mystic Carrion's Servant](../quests/find-mystic-carrions-servant.md).
 
 ## Idle banter
 
@@ -259,7 +259,7 @@ Sacrum begs for gold just north of [Beehive General Goods](https://bg3.wiki/wiki
 
 ## Related quests
 
-- [Find Mystic Carrion's Servant](https://bg3.wiki/wiki/Find_Mystic_Carrion%27s_Servant)
+- [Find Mystic Carrion's Servant](../quests/find-mystic-carrions-servant.md)
 
 ## Notes and references
 
@@ -268,5 +268,5 @@ Sacrum begs for gold just north of [Beehive General Goods](https://bg3.wiki/wiki
 
 ## See also
 
-- [Strange Beggar Lumbar](https://bg3.wiki/wiki/Lumbar)
-- [Strange Beggar Morbus](https://bg3.wiki/wiki/Morbus)
+- [Strange Beggar Lumbar](lumbar.md)
+- [Strange Beggar Morbus](morbus.md)

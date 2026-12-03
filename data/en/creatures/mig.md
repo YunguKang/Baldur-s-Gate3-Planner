@@ -36,7 +36,7 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
@@ -46,11 +46,11 @@ Female
 
 ### Type
 
-[Giant](https://bg3.wiki/wiki/Giant)
+[Giant](../races/giant.md)
 
 ### Race
 
-[Ogre](https://bg3.wiki/wiki/Ogre)
+[Ogre](../races/ogre.md)
 
 - Balanced
 - Explorer
@@ -112,10 +112,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -173,10 +173,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -234,10 +234,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -257,7 +257,7 @@ Female
 
 `MOO_WallTentacleOgress_Trade`
 
-**Mig** is an [ogre](https://bg3.wiki/wiki/Ogre) working for the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). She loves meat and claims to hear "meat-things" moving in the walls.
+**Mig** is an [ogre](../races/ogre.md) working for the [Cult of the Absolute](../unsorted/absolute.md) in [Moonrise Towers](../locations/moonrise-towers.md). She loves meat and claims to hear "meat-things" moving in the walls.
 
 > “ Hush. Meat sounds above. Hear? „
 
@@ -265,9 +265,9 @@ Female
 
 ## Involvement
 
-In [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), Mig can be observed listening to the ceiling. If the party speak with her she explains that she hears "meat-sounds" moving inside the walls. She heard the noises most clearly above the kitchen, but is not allowed back in there because she tried to pet the gnolls.
+In [Moonrise Towers](../locations/moonrise-towers.md), Mig can be observed listening to the ceiling. If the party speak with her she explains that she hears "meat-sounds" moving inside the walls. She heard the noises most clearly above the kitchen, but is not allowed back in there because she tried to pet the gnolls.
 
-If the party follow her tip to explore the kitchen, they can discover 'Mucus' dripping down from the rafters above. Climbing a nearby ladder reveals the source of this mucus as the [Cracked wall](https://bg3.wiki/wiki/Cracked_wall), which an interacting party member can make an Arcana check against and reach inside to figure out more about what is going on. Failing an ability check against the wall results in the interacting party member getting a [Dislocated Shoulder](https://bg3.wiki/wiki/Dislocated_Shoulder) until long rest, although doing so also provides a unique cut-scene which gives the party crucial giveaways about the true nature of the [Absolute](https://bg3.wiki/wiki/Absolute). Passing the check can result in [witty comments](https://bg3.wiki/wiki/Shadowheart#cite_note-3) from [companions](https://bg3.wiki/wiki/Companion).
+If the party follow her tip to explore the kitchen, they can discover 'Mucus' dripping down from the rafters above. Climbing a nearby ladder reveals the source of this mucus as the [Cracked wall](../meta/cracked-wall.md), which an interacting party member can make an Arcana check against and reach inside to figure out more about what is going on. Failing an ability check against the wall results in the interacting party member getting a [Dislocated Shoulder](../conditions/dislocated-shoulder.md) until long rest, although doing so also provides a unique cut-scene which gives the party crucial giveaways about the true nature of the [Absolute](../unsorted/absolute.md). Passing the check can result in [witty comments](shadowheart.md) from [companions](../characters/companions.md).
 
 After investigating the wall, the party can return and inform Mig her suspicions were correct.
 
@@ -275,21 +275,21 @@ After investigating the wall, the party can return and inform Mig her suspicions
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Heavy Spiked Club](https://bg3.wiki/wiki/Heavy_Spiked_Club)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Heavy Spiked Club](../equipment/weapons/heavy-spiked-club.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Slam](https://bg3.wiki/wiki/Slam_(Ogre)) (Action)
+[Slam](../features/actions/slam-ogre.md) (Action)
 
-Hit a target and possibly knock it [Prone](https://bg3.wiki/wiki/Prone).
+Hit a target and possibly knock it [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 - Pushes: 2 m (7 ft)
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone_(Ogre)) (Action)
+[Throw Stone](../features/actions/throw-stone-ogre.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -298,11 +298,11 @@ Throws a sharp stone at a foe.
 
 ### Loot
 
-- [Argument Solver](https://bg3.wiki/wiki/Argument_Solver)
+- [Argument Solver](../equipment/weapons/argument-solver.md)
 
 ## Idle banter
 
-Mig occasionally talks to [Kimmeral](https://bg3.wiki/wiki/Kimmeral) and [Iogar](https://bg3.wiki/wiki/Iogar) about the noises she hears:
+Mig occasionally talks to [Kimmeral](kimmeral.md) and [Iogar](iogar.md) about the noises she hears:
 
 [1]
 

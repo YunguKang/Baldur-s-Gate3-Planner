@@ -40,15 +40,15 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -56,7 +56,7 @@ Male
 
 ### Class
 
-[Rogue](https://bg3.wiki/wiki/Rogue)
+[Rogue](../classes/rogue.md)
 
 - Balanced
 - Explorer
@@ -114,14 +114,14 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Fast Hands**](https://bg3.wiki/wiki/Fast_Hands)Gain an extra [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Reliable Talent**](https://bg3.wiki/wiki/Reliable_Talent)When you make an [Ability Check](https://bg3.wiki/wiki/Ability_Check) with a [Skill](https://bg3.wiki/wiki/Skill) you are [Proficient](https://bg3.wiki/wiki/Proficient) with, the lowest result you can roll on the die is 10.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Reliable Talent**](../features/passive/reliable-talent.md)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](../core-rules/abilities.md) you are [Proficient](../core-rules/proficiency.md) with, the lowest result you can roll on the die is 10.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Explorer Difficulty Stats
 
@@ -175,14 +175,14 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Fast Hands**](https://bg3.wiki/wiki/Fast_Hands)Gain an extra [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Reliable Talent**](https://bg3.wiki/wiki/Reliable_Talent)When you make an [Ability Check](https://bg3.wiki/wiki/Ability_Check) with a [Skill](https://bg3.wiki/wiki/Skill) you are [Proficient](https://bg3.wiki/wiki/Proficient) with, the lowest result you can roll on the die is 10.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Reliable Talent**](../features/passive/reliable-talent.md)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](../core-rules/abilities.md) you are [Proficient](../core-rules/proficiency.md) with, the lowest result you can roll on the die is 10.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Tactician Difficulty Stats
 
@@ -236,14 +236,14 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Fast Hands**](https://bg3.wiki/wiki/Fast_Hands)Gain an extra [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Reliable Talent**](https://bg3.wiki/wiki/Reliable_Talent)When you make an [Ability Check](https://bg3.wiki/wiki/Ability_Check) with a [Skill](https://bg3.wiki/wiki/Skill) you are [Proficient](https://bg3.wiki/wiki/Proficient) with, the lowest result you can roll on the die is 10.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Reliable Talent**](../features/passive/reliable-talent.md)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](../core-rules/abilities.md) you are [Proficient](../core-rules/proficiency.md) with, the lowest result you can roll on the die is 10.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Technical
 
@@ -267,7 +267,7 @@ Male
 
 `None`
 
-**Fishbait Arno** is a [gnome](https://bg3.wiki/wiki/Gnome) member of the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) that can be found in the [Guildhall](https://bg3.wiki/wiki/Guildhall), during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fishbait Arno** is a [gnome](../races/gnome.md) member of the [Zhentarim](../lore/zhentarim.md) that can be found in the [Guildhall](../locations/guildhall.md), during [Act Three](../quests/acts/act-three.md).
 
 > “ No more Nine-Fingers? Huh. „
 
@@ -275,41 +275,41 @@ Male
 
 ## Involvement
 
-Arno can be found in the [Guildhall](https://bg3.wiki/wiki/Guildhall). When [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow), [Boss Friol](https://bg3.wiki/wiki/Friol), or [Trinoda](https://bg3.wiki/wiki/Trinoda) attempts to take over the Guildhall, Arno joins the fight alongside his Zhentarim allies against the Guild. Siding against the Zhentarim ends in Arno's demise, or in his disappearance if he is knocked out.
+Arno can be found in the [Guildhall](../locations/guildhall.md). When [Roah Moonglow](roah-moonglow.md), [Boss Friol](friol.md), or [Trinoda](trinoda.md) attempts to take over the Guildhall, Arno joins the fight alongside his Zhentarim allies against the Guild. Siding against the Zhentarim ends in Arno's demise, or in his disappearance if he is knocked out.
 
-Arno can be summoned with [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) variant [Black Fist Enforcers](https://bg3.wiki/wiki/Black_Fist_Enforcers), if the party completed [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke) and sided with the [Zhentarim](https://bg3.wiki/wiki/Zhentarim).
+Arno can be summoned with [Gather Your Allies](../features/actions/gather-your-allies-class-action.md) variant [Black Fist Enforcers](../features/actions/black-fist-enforcers.md), if the party completed [Aid the Underduke](../quests/aid-the-underduke.md) and sided with the [Zhentarim](../lore/zhentarim.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Cunning Action: Dash](https://bg3.wiki/wiki/Cunning_Action:_Dash) (Bonus Action)
+[Cunning Action: Dash](../features/actions/cunning-action-dash.md) (Bonus Action)
 
-Cover more distance this turn: double your [movement speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [movement speed](../core-rules/resources.md).
 
 - Range: Self
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Rapier +1](https://bg3.wiki/wiki/Rapier_%2B1)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Rapier +1](../equipment/weapons/rapier-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee)) (Action) – [Rapier +1](https://bg3.wiki/wiki/Rapier_%2B1)
+[Sneak Attack (Melee)](../features/actions/sneak-attack-melee.md) (Action) – [Rapier +1](../equipment/weapons/rapier-plus-1.md)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
 ## Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Malice](https://bg3.wiki/wiki/Malice)
-- [Rapier +1](https://bg3.wiki/wiki/Rapier_%2B1)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Malice](../items/consumables/malice.md)
+- [Rapier +1](../equipment/weapons/rapier-plus-1.md)
 
 ## Related quests
 
-- [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke)
+- [Aid the Underduke](../quests/aid-the-underduke.md)

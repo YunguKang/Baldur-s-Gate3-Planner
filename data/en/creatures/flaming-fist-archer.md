@@ -30,29 +30,29 @@ wiki_categories:
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human) or [Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Human](../races/human.md) or [Dwarf](../races/dwarf.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 ### Subclass
 
-[Hunter](https://bg3.wiki/wiki/Hunter)
+[Hunter](../classes/subclasses/hunter.md)
 
 - Balanced
 - Explorer
@@ -102,10 +102,10 @@ wiki_categories:
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -151,10 +151,10 @@ wiki_categories:
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -200,10 +200,10 @@ wiki_categories:
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -217,38 +217,38 @@ wiki_categories:
 
 `FlamingFist_Dwarf_Ranger`
 
-**Flaming Fist Archers** are [Hunter](https://bg3.wiki/wiki/Hunter) [rangers](https://bg3.wiki/wiki/Ranger) of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) found guarding and patrolling the streets of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Flaming Fist Archers** are [Hunter](../classes/subclasses/hunter.md) [rangers](../classes/ranger.md) of the [Flaming Fist](../lore/flaming-fist.md) found guarding and patrolling the streets of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ I've got my eye on you. And them over there, too. I don't miss a thing. „
 
-— [Flaming Fist Wearne](https://bg3.wiki/wiki/Wearne)
+— [Flaming Fist Wearne](wearne.md)
 
 ## Involvement
 
 ### Act Three
 
-Flaming Archers can be found throughout the entire city of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), guarding strategic locations such as [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing), [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks), and [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park). They can assist the party during certain public encounters, or fight against them should they be on the wrong side of the law.
+Flaming Archers can be found throughout the entire city of [Baldur's Gate](../locations/baldurs-gate.md), guarding strategic locations such as [Wyrm's Crossing](../locations/wyrms-crossing.md), [Basilisk Gate Barracks](../locations/basilisk-gate-barracks.md), and [Bloomridge Park](../locations/bloomridge-park.md). They can assist the party during certain public encounters, or fight against them should they be on the wrong side of the law.
 
 ## Combat
 
-Flaming Fist Archers are powerful [ranger](https://bg3.wiki/wiki/Ranger) guards of the Flaming Fist capable of dealing large amount of AoE damage thanks to their high [Dexterity](https://bg3.wiki/wiki/Dexterity) and [Volley](https://bg3.wiki/wiki/Volley) action.
+Flaming Fist Archers are powerful [ranger](../classes/ranger.md) guards of the Flaming Fist capable of dealing large amount of AoE damage thanks to their high [Dexterity](../core-rules/abilities/dexterity.md) and [Volley](../features/actions/volley.md) action.
 
 ### Attacks and actions
 
-[Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) (Action + Bonus Action + Level 1 Spell Slot)
+[Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Volley](https://bg3.wiki/wiki/Volley) (Action)
+[Volley](../features/actions/volley.md) (Action)
 
 Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
@@ -257,48 +257,48 @@ Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
 ### Loot
 
-- [Arrow of Humanoid Slaying](https://bg3.wiki/wiki/Arrow_of_Humanoid_Slaying) - 2x
-- [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Arrow of Humanoid Slaying](../items/consumables/arrow-of-humanoid-slaying.md) - 2x
+- [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Known Flaming Fist archers
 
 ### Dwarf
 
-- [Fist Aggralix](https://bg3.wiki/wiki/Aggralix)
-- [Fist Debin](https://bg3.wiki/wiki/Debin)
-- [Fist Gneiss](https://bg3.wiki/wiki/Gneiss)
-- [Fist Gonfalon](https://bg3.wiki/wiki/Gonfalon)
-- [Fist Larche](https://bg3.wiki/wiki/Larche)
-- [Fist Loudstone](https://bg3.wiki/wiki/Loudstone)
-- [Fist Magnolia](https://bg3.wiki/wiki/Magnolia)
-- [Fist Rockbothem](https://bg3.wiki/wiki/Rockbothem)
+- [Fist Aggralix](aggralix.md)
+- [Fist Debin](debin.md)
+- [Fist Gneiss](gneiss.md)
+- [Fist Gonfalon](gonfalon.md)
+- [Fist Larche](larche.md)
+- [Fist Loudstone](loudstone.md)
+- [Fist Magnolia](magnolia.md)
+- [Fist Rockbothem](rockbothem.md)
 
 ### Human
 
-- [Fist Arrinye](https://bg3.wiki/wiki/Arrinye)
-- [Fist Clover](https://bg3.wiki/wiki/Clover)
-- [Fist 'Deadeye' Mibbs](https://bg3.wiki/wiki/Mibbs)
-- [Fist Equidna](https://bg3.wiki/wiki/Equidna)
-- [Fist Gai](https://bg3.wiki/wiki/Gai)
-- [Fist Glenvora](https://bg3.wiki/wiki/Glenvora)
-- [Fist Griff](https://bg3.wiki/wiki/Griff)
-- [Fist Gummidge](https://bg3.wiki/wiki/Gummidge)
-- [Fist Hagedorrn](https://bg3.wiki/wiki/Hagedorrn)
-- [Fist Havard](https://bg3.wiki/wiki/Havard)
-- [Fist Kyberos](https://bg3.wiki/wiki/Kyberos)
-- [Fist Lionel](https://bg3.wiki/wiki/Lionel_(Rivington))
-- [Fist Madigan](https://bg3.wiki/wiki/Madigan)
-- [Fist Mîran](https://bg3.wiki/wiki/M%C3%AEran)
-- [Fist Olloa](https://bg3.wiki/wiki/Olloa)
-- [Fist Pard](https://bg3.wiki/wiki/Pard)
-- [Fist Recruit Ito](https://bg3.wiki/wiki/Ito)
-- [Fist Recruit Pavel](https://bg3.wiki/wiki/Pavel)
-- [Fist Recruit Tristan](https://bg3.wiki/wiki/Tristan)
-- [Fist Wearne](https://bg3.wiki/wiki/Wearne)
+- [Fist Arrinye](arrinye.md)
+- [Fist Clover](clover.md)
+- [Fist 'Deadeye' Mibbs](mibbs.md)
+- [Fist Equidna](equidna.md)
+- [Fist Gai](gai.md)
+- [Fist Glenvora](glenvora.md)
+- [Fist Griff](griff.md)
+- [Fist Gummidge](gummidge.md)
+- [Fist Hagedorrn](hagedorrn.md)
+- [Fist Havard](havard.md)
+- [Fist Kyberos](kyberos.md)
+- [Fist Lionel](lionel-rivington.md)
+- [Fist Madigan](madigan.md)
+- [Fist Mîran](miran.md)
+- [Fist Olloa](olloa.md)
+- [Fist Pard](pard.md)
+- [Fist Recruit Ito](ito.md)
+- [Fist Recruit Pavel](pavel.md)
+- [Fist Recruit Tristan](tristan.md)
+- [Fist Wearne](wearne.md)
 
 ## Notes
 
 - The Flaming Fist employ many different races. The stats in this article reflect Humans only.
-- There is a generic female Gold Dwarf simply named "Fist" that is also a Flaming Fist Archer despite the different name. She only appears when the party is caught committing crimes away from any existing Fists in the [Lower City](https://bg3.wiki/wiki/Lower_City).
-- It is possible to acquire the Flaming Fist Archer's unique [Leather Armour](https://bg3.wiki/wiki/Leather_Armour) in [Naoise Nallinto's](https://bg3.wiki/wiki/Naoise_Nallinto) room in [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress). The Fist Archer armour's icon is identical to the default leather armour, leading to potential confusion.
+- There is a generic female Gold Dwarf simply named "Fist" that is also a Flaming Fist Archer despite the different name. She only appears when the party is caught committing crimes away from any existing Fists in the [Lower City](../locations/lower-city.md).
+- It is possible to acquire the Flaming Fist Archer's unique [Leather Armour](../equipment/armour/leather-armour.md) in [Naoise Nallinto's](naoise-nallinto.md) room in [Sharess' Caress](../locations/sharess-caress.md). The Fist Archer armour's icon is identical to the default leather armour, leading to potential confusion.

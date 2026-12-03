@@ -45,29 +45,29 @@ Male
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Family
 
-[Silfy](https://bg3.wiki/wiki/Silfy) (sister)
+[Silfy](silfy.md) (sister)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -121,8 +121,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Explorer Difficulty Stats
 
@@ -172,8 +172,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Tactician Difficulty Stats
 
@@ -223,8 +223,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Technical
 
@@ -260,7 +260,7 @@ Male
 
 `WYR_Thiefling_Trade`
 
-**Mattis** is one of the tiefling refugees seeking shelter at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Mattis** is one of the tiefling refugees seeking shelter at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Look, I swear to you. These rings are the real deal. I promise I'm not running a scam. „
 
@@ -268,13 +268,13 @@ Male
 
 ## Overview
 
-Mischievous but good-natured, Mattis works as a scam artist for [Mol's](https://bg3.wiki/wiki/Mol) child-gang. His younger sister is [Silfy](https://bg3.wiki/wiki/Silfy).
+Mischievous but good-natured, Mattis works as a scam artist for [Mol's](mol.md) child-gang. His younger sister is [Silfy](silfy.md).
 
 ## Involvement
 
 ### Act One
 
-Mattis and Silfy have a storefront in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) near X: 245 Y: 550. When a party member first interacts with Mattis, he offers to sell them a ['Magic' Ring](https://bg3.wiki/wiki/%27Magic%27_Ring). The interacting party character can counter with their own magic trick by passing a check:
+Mattis and Silfy have a storefront in the [Emerald Grove](../locations/emerald-grove.md) near X: 245 Y: 550. When a party member first interacts with Mattis, he offers to sell them a ['Magic' Ring](../equipment/rings/magic-ring.md). The interacting party character can counter with their own magic trick by passing a check:
 
 [1]
 
@@ -284,30 +284,30 @@ Mattis and Silfy have a storefront in the [Emerald Grove](https://bg3.wiki/wiki/
 
 Succeeding any of these checks, but then returning the ring to Mattis may grant one or both of the following inspirations:
 
-- [Artful Dodger](https://bg3.wiki/wiki/Urchin#Artful_Dodger) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
-- [Made You Look](https://bg3.wiki/wiki/Entertainer#Made_You_Look) ([Entertainer](https://bg3.wiki/wiki/Entertainer) background)[2]
+- [Artful Dodger](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background)
+- [Made You Look](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background)[2]
 
-Otherwise, Mattis attempts to demonstrate a magic trick with the ring but no matter what he successfully call heads or tails. Astute player characters who are [rogues](https://bg3.wiki/wiki/Rogue), [sorcerers](https://bg3.wiki/wiki/Sorcerer), [wizards](https://bg3.wiki/wiki/Wizard), or [warlocks](https://bg3.wiki/wiki/Warlock) can identify the magic ring as a fake, to which Mattis says he is just trying to make a buck, and offers to sell them his wares.
+Otherwise, Mattis attempts to demonstrate a magic trick with the ring but no matter what he successfully call heads or tails. Astute player characters who are [rogues](../classes/rogue.md), [sorcerers](../classes/sorcerer.md), [wizards](../classes/wizard.md), or [warlocks](../classes/warlock.md) can identify the magic ring as a fake, to which Mattis says he is just trying to make a buck, and offers to sell them his wares.
 
-If the interacting party member decides to peruse Mattis' wares, Silfy tries to rob them. On a successful [Perception](https://bg3.wiki/wiki/Perception) check, they catch Silfy in the act and retrieve the stolen goods. On failure, [Find Your Belongings](https://bg3.wiki/wiki/Find_Your_Belongings) is initiated.
+If the interacting party member decides to peruse Mattis' wares, Silfy tries to rob them. On a successful [Perception](../core-rules/skills/perception.md) check, they catch Silfy in the act and retrieve the stolen goods. On failure, [Find Your Belongings](../quests/find-your-belongings.md) is initiated.
 
-If [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees) is completed, as the tieflings are preparing to leave the Grove, Mattis and Mol argue about the items he wants to bring. At this point he can no longer be traded with until Act Two.
+If [Save the Refugees](../quests/save-the-refugees.md) is completed, as the tieflings are preparing to leave the Grove, Mattis and Mol argue about the items he wants to bring. At this point he can no longer be traded with until Act Two.
 
 ### Act Two
 
-> Main article: [Investigate the Selûnite Resistance](https://bg3.wiki/wiki/Investigate_the_Sel%C3%BBnite_Resistance)
+> Main article: [Investigate the Selûnite Resistance](../quests/investigate-the-selunite-resistance.md)
 
-If Mattis survives through Act One and [Cal](https://bg3.wiki/wiki/Cal), [Lia](https://bg3.wiki/wiki/Lia), and [Rolan](https://bg3.wiki/wiki/Rolan) were convinced to stay in the Grove, Mattis travels to the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) and is inside with another storefront.
+If Mattis survives through Act One and [Cal](cal.md), [Lia](lia.md), and [Rolan](rolan.md) were convinced to stay in the Grove, Mattis travels to the [Last Light Inn](../locations/last-light-inn.md) and is inside with another storefront.
 
-Although most of his goods are arguably cheeky and worthless junk with occasional items of note, Mattis can be persuaded to offer or sell a [Tower-Shaped Key](https://bg3.wiki/wiki/Tower-Shaped_Key), which can be used to unlock a location during [Investigate the Selûnite Resistance](https://bg3.wiki/wiki/Investigate_the_Sel%C3%BBnite_Resistance).
+Although most of his goods are arguably cheeky and worthless junk with occasional items of note, Mattis can be persuaded to offer or sell a [Tower-Shaped Key](../items/other/tower-shaped-key.md), which can be used to unlock a location during [Investigate the Selûnite Resistance](../quests/investigate-the-selunite-resistance.md).
 
-If the party successfully defends [Isobel](https://bg3.wiki/wiki/Isobel) from being kidnapped by [absolutists](https://bg3.wiki/wiki/Marcus_Falgor), Mattis leaves his makeshift stall in Last Light Inn and moves to his friends near the bar counter. They actively discuss venturing into the Shadow-Cursed Lands in order to save Mol. At this moment, anything he was trying to sell (except the key) can be freely taken from his stall.
+If the party successfully defends [Isobel](isobel.md) from being kidnapped by [absolutists](marcus-falgor.md), Mattis leaves his makeshift stall in Last Light Inn and moves to his friends near the bar counter. They actively discuss venturing into the Shadow-Cursed Lands in order to save Mol. At this moment, anything he was trying to sell (except the key) can be freely taken from his stall.
 
-After the party completes the assault on [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), and if the Last Light Inn was not destroyed, Mattis can be found on the Main floor of the fortress, in the library corner behind Ketheric's throne. Alfira tries to cheer him and other kids up. If the party has found Mol's eyepatch in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony), Mattis recognizes it, but tries to put a good face.
+After the party completes the assault on [Moonrise Towers](../locations/moonrise-towers.md), and if the Last Light Inn was not destroyed, Mattis can be found on the Main floor of the fortress, in the library corner behind Ketheric's throne. Alfira tries to cheer him and other kids up. If the party has found Mol's eyepatch in the [Mind Flayer Colony](../locations/mind-flayer-colony.md), Mattis recognizes it, but tries to put a good face.
 
 ### Act Three
 
-If the tiefling children are saved by Rolan in Act Two, Mattis moves his shop to the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn) in [Rivington](https://bg3.wiki/wiki/Rivington). He states that he looted [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) after the party's fight with [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm).
+If the tiefling children are saved by Rolan in Act Two, Mattis moves his shop to the [Requisitioned Barn](../locations/requisitioned-barn.md) in [Rivington](../locations/rivington.md). He states that he looted [Moonrise Towers](../locations/moonrise-towers.md) after the party's fight with [Ketheric Thorm](ketheric-thorm.md).
 
 ## Store
 
@@ -315,56 +315,56 @@ If the tiefling children are saved by Rolan in Act Two, Mattis moves his shop to
 
 In Act One, Mattis' shop is in the Emerald Grove near X: 245 Y: 550. *Corresponds to `Den_Thieflings_Pickpocket_Trade`*
 
-- [Bucket](https://bg3.wiki/wiki/Bucket)
-- [Clamshell](https://bg3.wiki/wiki/Clamshell)
-- [Dye Remover](https://bg3.wiki/wiki/Dye_Remover)
-- [Dye Subtable](https://bg3.wiki/wiki/Dye_Subtable) Drops 2 - 6 of each kind rolled
-- [Fork](https://bg3.wiki/wiki/Fork_(item))
-- [Ink Pot](https://bg3.wiki/wiki/Ink_Pot)
-- [Plate](https://bg3.wiki/wiki/Plate_(Valuable))
-- [Potato](https://bg3.wiki/wiki/Potato)
-- [Ring of Being Really Invisible](https://bg3.wiki/wiki/Ring_of_Being_Really_Invisible)
-- [Ring of Infinite Wishes](https://bg3.wiki/wiki/Ring_of_Infinite_Wishes)
-- [Ring of Resistance to Ants](https://bg3.wiki/wiki/Ring_of_Resistance_to_Ants)
-- [Ring of the Lekinesus](https://bg3.wiki/wiki/Ring_of_the_Lekinesus)
-- [Shovel](https://bg3.wiki/wiki/Shovel_(item))
-- [Starfish](https://bg3.wiki/wiki/Starfish)
-- [Thieves' Tools](https://bg3.wiki/wiki/Thieves%27_Tools)
+- [Bucket](../items/other/bucket.md)
+- [Clamshell](../items/other/clamshell.md)
+- [Dye Remover](../items/other/dye-remover.md)
+- [Dye Subtable](../items/dyes/dye-subtable.md) Drops 2 - 6 of each kind rolled
+- [Fork](../items/other/fork-item.md)
+- [Ink Pot](../items/other/ink-pot.md)
+- [Plate](../items/other/plate.md)
+- [Potato](../items/consumables/potato.md)
+- [Ring of Being Really Invisible](../equipment/rings/ring-of-being-really-invisible.md)
+- [Ring of Infinite Wishes](../equipment/rings/ring-of-infinite-wishes.md)
+- [Ring of Resistance to Ants](../equipment/rings/ring-of-resistance-to-ants.md)
+- [Ring of the Lekinesus](../equipment/rings/ring-of-the-lekinesus.md)
+- [Shovel](../items/other/shovel-item.md)
+- [Starfish](../items/other/starfish.md)
+- [Thieves' Tools](../items/consumables/thieves-tools.md)
 
-If a party member confronts Mattis about [Silfy](https://bg3.wiki/wiki/Silfy) being a thief, the party cannot trade with Mattis through dialogue anymore. In this case only two dialogue options remain (Confront and Leave), though it is still possible to trade with Mattis through using the trade button in the lower left of the screen.
+If a party member confronts Mattis about [Silfy](silfy.md) being a thief, the party cannot trade with Mattis through dialogue anymore. In this case only two dialogue options remain (Confront and Leave), though it is still possible to trade with Mattis through using the trade button in the lower left of the screen.
 
 ### Act Two
 
 In Act Two, Mattis' shop is near the entrance to the Last Light Inn. *Corresponds to `HAV_Thiefling_Trade`*
 
-- [Arrow of Sparrow Slaying](https://bg3.wiki/wiki/Arrow_of_Sparrow_Slaying)
-- [Cloak of Cunning Brume](https://bg3.wiki/wiki/Cloak_of_Cunning_Brume)
-- [Decanter of Nearly Endless Water](https://bg3.wiki/wiki/Decanter_of_Nearly_Endless_Water)
-- [Evasive Shoes](https://bg3.wiki/wiki/Evasive_Shoes)
-- [Fishing Rod of Alertness](https://bg3.wiki/wiki/Fishing_Rod_of_Alertness)
-- [Sending Shell](https://bg3.wiki/wiki/Sending_Shell)
-- [Spoon of Saltiness](https://bg3.wiki/wiki/Spoon_of_Saltiness)
+- [Arrow of Sparrow Slaying](../items/other/arrow-of-sparrow-slaying.md)
+- [Cloak of Cunning Brume](../equipment/cloaks/cloak-of-cunning-brume.md)
+- [Decanter of Nearly Endless Water](../items/other/decanter-of-nearly-endless-water.md)
+- [Evasive Shoes](../equipment/footwear/evasive-shoes.md)
+- [Fishing Rod of Alertness](../items/other/fishing-rod-of-alertness.md)
+- [Sending Shell](../items/other/sending-shell.md)
+- [Spoon of Saltiness](../items/other/spoon-of-saltiness.md)
 
 ### Act Three
 
 In Act Three, Mattis' shop is outside the Requisitioned Barn in Rivington. *Corresponds to `WYR_Thiefling_Trade`*
 
-- [Corvid Token](https://bg3.wiki/wiki/Corvid_Token)
-- [Elixir of Battlemage's Power](https://bg3.wiki/wiki/Elixir_of_Battlemage%27s_Power)
-- [Elixir of See Invisibility](https://bg3.wiki/wiki/Elixir_of_See_Invisibility)
-- [Potion of Invisibility](https://bg3.wiki/wiki/Potion_of_Invisibility)
-- [Scabby Pugilist Circlet](https://bg3.wiki/wiki/Scabby_Pugilist_Circlet)
-- [Smokepowder Arrow](https://bg3.wiki/wiki/Smokepowder_Arrow)
-- [Supreme Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Supreme_Elixir_of_Arcane_Cultivation)
+- [Corvid Token](../equipment/amulets/corvid-token.md)
+- [Elixir of Battlemage's Power](../items/consumables/elixir-of-battlemages-power.md)
+- [Elixir of See Invisibility](../items/consumables/elixir-of-see-invisibility.md)
+- [Potion of Invisibility](../items/consumables/potion-of-invisibility.md)
+- [Scabby Pugilist Circlet](../equipment/headwear/scabby-pugilist-circlet.md)
+- [Smokepowder Arrow](../items/consumables/smokepowder-arrow.md)
+- [Supreme Elixir of Arcane Cultivation](../items/consumables/supreme-elixir-of-arcane-cultivation.md)
 
 In addition to his old "Magical" items, he now also stocks:
 
-- [Baldur's Gate Stone](https://bg3.wiki/wiki/Baldur%27s_Gate_Stone)
-- [Holy Hand Soap](https://bg3.wiki/wiki/Holy_Hand_Soap)
+- [Baldur's Gate Stone](../items/other/baldurs-gate-stone.md)
+- [Holy Hand Soap](../items/other/holy-hand-soap.md)
 
 ### Supplies
 
-*The [Poor Trader Table](https://bg3.wiki/wiki/Poor_Trader_Table) consists of 4-6 rolls on the following table. Including the [Supply Pack](https://bg3.wiki/wiki/Supply_Pack), worth 61.4 [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) on average.*
+*The [Poor Trader Table](../items/tables/poor-trader-table.md) consists of 4-6 rolls on the following table. Including the [Supply Pack](../items/consumables/supply-pack.md), worth 61.4 [Camp Supplies](../items/consumables/camp-supplies.md) on average.*
 
 | Quantity | 4 | 5 | 6 |
 |---|---|---|---|
@@ -372,23 +372,23 @@ In addition to his old "Magical" items, he now also stocks:
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Drink Supply Table](https://bg3.wiki/wiki/Drink_Supply_Table) | [Drink Supply Table](https://bg3.wiki/wiki/Drink_Supply_Table) | 1 | 1/11 |
-| [Food Supply Table 2](https://bg3.wiki/wiki/Food_Supply_Table_2) | [Food Supply Table 2](https://bg3.wiki/wiki/Food_Supply_Table_2) | 1 | 1/11 |
-| [Food Supply Table 3](https://bg3.wiki/wiki/Food_Supply_Table_3) | [Food Supply Table 3](https://bg3.wiki/wiki/Food_Supply_Table_3) | 1 | 3/11 |
-| [Food Supply Table 4](https://bg3.wiki/wiki/Food_Supply_Table_4) | [Food Supply Table 4](https://bg3.wiki/wiki/Food_Supply_Table_4) | 1 | 2/11 |
-| [Food Supply Table 5](https://bg3.wiki/wiki/Food_Supply_Table_5) | [Food Supply Table 5](https://bg3.wiki/wiki/Food_Supply_Table_5) | 1 | 2/11 |
-| [Food Supply Table 6](https://bg3.wiki/wiki/Food_Supply_Table_6) | [Food Supply Table 6](https://bg3.wiki/wiki/Food_Supply_Table_6) | 1 | 1/11 |
-| [Food Supply Table 7](https://bg3.wiki/wiki/Food_Supply_Table_7) | [Food Supply Table 7](https://bg3.wiki/wiki/Food_Supply_Table_7) | 1 | 1/11 |
+| [Drink Supply Table](../items/tables/drink-supply-table.md) | [Drink Supply Table](../items/tables/drink-supply-table.md) | 1 | 1/11 |
+| [Food Supply Table 2](../items/tables/food-supply-table-2.md) | [Food Supply Table 2](../items/tables/food-supply-table-2.md) | 1 | 1/11 |
+| [Food Supply Table 3](../items/tables/food-supply-table-3.md) | [Food Supply Table 3](../items/tables/food-supply-table-3.md) | 1 | 3/11 |
+| [Food Supply Table 4](../items/tables/food-supply-table-4.md) | [Food Supply Table 4](../items/tables/food-supply-table-4.md) | 1 | 2/11 |
+| [Food Supply Table 5](../items/tables/food-supply-table-5.md) | [Food Supply Table 5](../items/tables/food-supply-table-5.md) | 1 | 2/11 |
+| [Food Supply Table 6](../items/tables/food-supply-table-6.md) | [Food Supply Table 6](../items/tables/food-supply-table-6.md) | 1 | 1/11 |
+| [Food Supply Table 7](../items/tables/food-supply-table-7.md) | [Food Supply Table 7](../items/tables/food-supply-table-7.md) | 1 | 1/11 |
 
 *In addition, always drops the following.*
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Supply Pack](https://bg3.wiki/wiki/Supply_Pack) | [Supply Pack](https://bg3.wiki/wiki/Supply_Pack) | 1 | Always |
+| [Supply Pack](../items/consumables/supply-pack.md) | [Supply Pack](../items/consumables/supply-pack.md) | 1 | Always |
 
 ## Idle banter
 
-[Meli](https://bg3.wiki/wiki/Meli) complains to Mattis as they are packing for Baldur's Gate:
+[Meli](meli.md) complains to Mattis as they are packing for Baldur's Gate:
 
 [3]
 
@@ -401,7 +401,7 @@ In addition to his old "Magical" items, he now also stocks:
 -
   - **Mattis**: Fine by me. I bet there's plenty of adults with loose pockets there.
 
-[Silfy](https://bg3.wiki/wiki/Silfy) asks Mattis to show and teach her a magic trick, to which Mattis obliges:
+[Silfy](silfy.md) asks Mattis to show and teach her a magic trick, to which Mattis obliges:
 
 [4]
 
@@ -436,9 +436,9 @@ In addition to his old "Magical" items, he now also stocks:
 
 ## Related quests
 
-- [Find Your Belongings](https://bg3.wiki/wiki/Find_Your_Belongings)
-- [Investigate the Selûnite Resistance](https://bg3.wiki/wiki/Investigate_the_Sel%C3%BBnite_Resistance)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Find Your Belongings](../quests/find-your-belongings.md)
+- [Investigate the Selûnite Resistance](../quests/investigate-the-selunite-resistance.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Notes and references
 

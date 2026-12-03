@@ -42,19 +42,19 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Reaper of Bhaal](https://bg3.wiki/wiki/Reaper_of_Bhaal)
+[Reaper of Bhaal](reaper-of-bhaal.md)
 
 - Balanced
 - Explorer
@@ -108,15 +108,15 @@ Female
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Sanctuary**](https://bg3.wiki/wiki/Sanctuary_(condition))Can't be targeted by attacks or spells, ends when attacking another creature.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Sanctuary**](../conditions/sanctuary-condition.md)Can't be targeted by attacks or spells, ends when attacking another creature.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Prey Upon the Weak**](https://bg3.wiki/wiki/Prey_Upon_the_Weak)Targets at or below half their HP receive +1d4 piercing damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
 
 ## Explorer Difficulty Stats
 
@@ -166,15 +166,15 @@ Female
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Sanctuary**](https://bg3.wiki/wiki/Sanctuary_(condition))Can't be targeted by attacks or spells, ends when attacking another creature.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Sanctuary**](../conditions/sanctuary-condition.md)Can't be targeted by attacks or spells, ends when attacking another creature.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Prey Upon the Weak**](https://bg3.wiki/wiki/Prey_Upon_the_Weak)Targets at or below half their HP receive +1d4 piercing damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
 
 ## Tactician Difficulty Stats
 
@@ -224,16 +224,16 @@ Female
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Sanctuary**](https://bg3.wiki/wiki/Sanctuary_(condition))Can't be targeted by attacks or spells, ends when attacking another creature.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Sanctuary**](../conditions/sanctuary-condition.md)Can't be targeted by attacks or spells, ends when attacking another creature.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Prey Upon the Weak**](https://bg3.wiki/wiki/Prey_Upon_the_Weak)Targets at or below half their HP receive +1d4 piercing damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
 
 ## Technical
 
@@ -249,39 +249,39 @@ Female
 
 `Human_Cultist_Bhaal_Reaper`
 
-**Reaper of Bhaal Velki** is a human [Reaper of Bhaal](https://bg3.wiki/wiki/Reaper_of_Bhaal).
+**Reaper of Bhaal Velki** is a human [Reaper of Bhaal](reaper-of-bhaal.md).
 
 > “ A few hours on the rack and your hide should stretch to an acceptable proportion. A lampshade's worth at least. „
 
-— Velki, to a [Gnome](https://bg3.wiki/wiki/Gnome) non-Dark Urge character
+— Velki, to a [Gnome](../races/gnome.md) non-Dark Urge character
 
 ## Involvement
 
 ### Act Three
 
-Velki is in the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) in the [Undercity](https://bg3.wiki/wiki/Undercity) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). She patrols the upper balcony of the temple and never descends to the central altar ground.
+Velki is in the [Bhaal Temple](../locations/bhaal-temple.md) in the [Undercity](../locations/undercity.md) of [Baldur's Gate](../locations/baldurs-gate.md). She patrols the upper balcony of the temple and never descends to the central altar ground.
 
-Velki remains neutral to the party unless attacked, regardless of whether or not the player character is the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) or Orin is killed.
+Velki remains neutral to the party unless attacked, regardless of whether or not the player character is the [Dark Urge](the-dark-urge-origin.md) or Orin is killed.
 
 Velki is particularly interested in flaying her victims and tanning their skin afterwards. Unlike other Bhaalists, Velki cares only for her trophies. If the player character is not the Dark Urge, her one-liners before fighting Orin differ depending on their race.[1]
 
-If the player character is the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge), she asks they let her have Orin's carcass after the duel, and states she already asked Orin for the same favor in case the Dark Urge fails. After the fight, she is indifferent to whether the Dark Urge embraces or rejects their Bhaalspawn legacy.
+If the player character is the [Dark Urge](the-dark-urge-origin.md), she asks they let her have Orin's carcass after the duel, and states she already asked Orin for the same favor in case the Dark Urge fails. After the fight, she is indifferent to whether the Dark Urge embraces or rejects their Bhaalspawn legacy.
 
 ## Combat
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Murderous Cut](https://bg3.wiki/wiki/Murderous_Cut)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Murderous Cut](../equipment/weapons/murderous-cut.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Shroud Self](https://bg3.wiki/wiki/Shroud_Self) (Bonus Action)
+[Shroud Self](../features/actions/shroud-self.md) (Bonus Action)
 
-Wrap yourself in shadows to become [Invisible](https://bg3.wiki/wiki/Invisible)
+Wrap yourself in shadows to become [Invisible](../conditions/invisible.md)
 
 - Range: Self
 
 ### Notable loot
 
-- [Murderous Cut](https://bg3.wiki/wiki/Murderous_Cut)
-- [Dagger](https://bg3.wiki/wiki/Dagger) - 3x
+- [Murderous Cut](../equipment/weapons/murderous-cut.md)
+- [Dagger](../equipment/weapons/dagger.md) - 3x

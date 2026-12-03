@@ -28,21 +28,21 @@ Countermeasure: Fighter
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 - Balanced
 - Tactician
@@ -91,13 +91,13 @@ Countermeasure: Fighter
 
 ## Conditions
 
-- [**Armour of Agathys**](https://bg3.wiki/wiki/Armour_of_Agathys_(condition))• Gained 5 × spell level [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points). If hit with a melee attack, the attacker takes 5 × spell level [Cold](https://bg3.wiki/wiki/Cold) damage. This effect ends when the temporary hit points are lost.
+- [**Armour of Agathys**](../conditions/armour-of-agathys-condition.md)• Gained 5 × spell level [temporary hit points](../core-rules/hit-points.md). If hit with a melee attack, the attacker takes 5 × spell level [Cold](../core-rules/damage-types/cold.md) damage. This effect ends when the temporary hit points are lost.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -143,13 +143,13 @@ Countermeasure: Fighter
 
 ## Conditions
 
-- [**Armour of Agathys**](https://bg3.wiki/wiki/Armour_of_Agathys_(condition))• Gained 5 × spell level [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points). If hit with a melee attack, the attacker takes 5 × spell level [Cold](https://bg3.wiki/wiki/Cold) damage. This effect ends when the temporary hit points are lost.
+- [**Armour of Agathys**](../conditions/armour-of-agathys-condition.md)• Gained 5 × spell level [temporary hit points](../core-rules/hit-points.md). If hit with a melee attack, the attacker takes 5 × spell level [Cold](../core-rules/damage-types/cold.md) damage. This effect ends when the temporary hit points are lost.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -165,39 +165,39 @@ Countermeasure: Fighter
 
 `KillerReplica_Fighter`
 
-**Breaker of War** is a hostile [Countermeasure](https://bg3.wiki/wiki/Countermeasure) Aberration in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Breaker of War** is a hostile [Countermeasure](countermeasure.md) Aberration in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Involvement
 
-The Breaker of War may appear during the final battle [Atop the Netherbrain](https://bg3.wiki/wiki/Confront_the_Elder_Brain#Atop_the_Netherbrain) if the party side with [the Emperor](https://bg3.wiki/wiki/The_Emperor) and a [Fighter](https://bg3.wiki/wiki/Fighter) is present.
+The Breaker of War may appear during the final battle [Atop the Netherbrain](../quests/confront-the-elder-brain.md) if the party side with [the Emperor](the-emperor.md) and a [Fighter](../classes/fighter.md) is present.
 
 ## Combat
 
 ### Attacks and actions
 
-[Action Surge](https://bg3.wiki/wiki/Action_Surge)
+[Action Surge](../features/actions/action-surge.md)
 
-Immediately gain an extra [Action](https://bg3.wiki/wiki/Resources#Action) to use this turn.
+Immediately gain an extra [Action](../core-rules/resources.md) to use this turn.
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Goading Attack (Melee)](https://bg3.wiki/wiki/Goading_Attack_(Melee)) (Action + Superiority Die)
+[Goading Attack (Melee)](../features/actions/goading-attack-melee.md) (Action + Superiority Die)
 
-Goad an enemy into attacking only you. It gains [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on attack rolls against anyone but you.*[[See: Bugs](https://bg3.wiki/wiki/Goading_Attack_(Melee)#Bugs)]*
+Goad an enemy into attacking only you. It gains [Disadvantage](../core-rules/advantage.md) on attack rolls against anyone but you.*[[See: Bugs](../features/actions/goading-attack-melee.md)]*
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Force Tunnel](https://bg3.wiki/wiki/Force_Tunnel) (Action)
+[Force Tunnel](../features/illithid-powers/force-tunnel.md) (Action)
 
 Charge forward, pushing all objects and creatures in your path 4 m (13 ft) away from you.
 
 - AoE: 9 m (30 ft) Line
 - Pushes: 4 m (13 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Spear +2](https://bg3.wiki/wiki/Spear_%2B2)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Spear +2](../equipment/weapons/spear-plus-2.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -205,9 +205,9 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Shield +1](https://bg3.wiki/wiki/Shield_%2B1)
-- [Spear +2](https://bg3.wiki/wiki/Spear_%2B2)
+- [Shield +1](../equipment/shields/shield-plus-1.md)
+- [Spear +2](../equipment/weapons/spear-plus-2.md)
 
 ## Notes
 
-- [Goading Attack](https://bg3.wiki/wiki/Goading_Attack_(Melee)) will cause the player to lose control of any character that is successfully [goaded](https://bg3.wiki/wiki/Goaded_(Goading_Attack)). They will be taken over by the AI and forced to attack the **Breaker of War**.
+- [Goading Attack](../features/actions/goading-attack-melee.md) will cause the player to lose control of any character that is successfully [goaded](../conditions/goaded-goading-attack.md). They will be taken over by the AI and forced to attack the **Breaker of War**.

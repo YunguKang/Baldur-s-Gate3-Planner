@@ -30,25 +30,25 @@ wiki_categories:
 
 ### Faction
 
-[Anti-Hag Support Group](https://bg3.wiki/wiki/Anti-Hag_Support_Group)
+[Anti-Hag Support Group](../lore/anti-hag-support-group.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Hobgoblin](https://bg3.wiki/wiki/Hobgoblin)
+[Hobgoblin](../races/hobgoblin.md)
 
 ### Class
 
-[Barbarian](https://bg3.wiki/wiki/Barbarian)
+[Barbarian](../classes/barbarian.md)
 
 - Balanced
 - Explorer
@@ -110,10 +110,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](https://bg3.wiki/wiki/Physical) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Martial Advantage**](../features/passive/martial-advantage.md)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Explorer Difficulty Stats
 
@@ -171,10 +171,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](https://bg3.wiki/wiki/Physical) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Martial Advantage**](../features/passive/martial-advantage.md)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Tactician Difficulty Stats
 
@@ -232,10 +232,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](https://bg3.wiki/wiki/Physical) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Martial Advantage**](../features/passive/martial-advantage.md)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Technical
 
@@ -259,7 +259,7 @@ wiki_categories:
 
 `None`
 
-**Kled** is a [hobgoblin](https://bg3.wiki/wiki/Hobgoblin) who lives in [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Kled** is a [hobgoblin](../races/hobgoblin.md) who lives in [Old Garlow's Place](../locations/old-garlows-place.md) in the [Lower City](../locations/lower-city.md).
 
 > “ Is Lady Mayrina all right? Can Kled help? Kled wants Lady Mayrina to be all better. „
 
@@ -269,15 +269,15 @@ wiki_categories:
 
 ### Act Three
 
-**Kled** and the other members of the [Anti-Hag Support Group](https://bg3.wiki/wiki/Anti-Hag_Support_Group) can be encountered in [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place). They are being stalked by a [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) and are initially suspicious of the party. They attack unless pacified by a successful dialogue check. If [Mayrina](https://bg3.wiki/wiki/Mayrina) survived [Act One](https://bg3.wiki/wiki/Act_One), then Kled talks about how much he admires her.
+**Kled** and the other members of the [Anti-Hag Support Group](../lore/anti-hag-support-group.md) can be encountered in [Old Garlow's Place](../locations/old-garlows-place.md). They are being stalked by a [Auntie Ethel](auntie-ethel.md) and are initially suspicious of the party. They attack unless pacified by a successful dialogue check. If [Mayrina](mayrina.md) survived [Act One](../quests/acts/act-one.md), then Kled talks about how much he admires her.
 
 ## Combat
 
-Kled has three [Rage](https://bg3.wiki/wiki/Rage) charges but does not actually have the Rage action.[1]
+Kled has three [Rage](../features/actions/rage.md) charges but does not actually have the Rage action.[1]
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greatsword](https://bg3.wiki/wiki/Greatsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatsword](../equipment/weapons/greatsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -285,18 +285,18 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Greatsword](https://bg3.wiki/wiki/Greatsword)
+- [Greatsword](../equipment/weapons/greatsword.md)
 
 ## Related literature
 
-- [Barely-Legible Letter](https://bg3.wiki/wiki/Barely-Legible_Letter)
-- [Ink-Spattered Journal](https://bg3.wiki/wiki/Ink-Spattered_Journal)
+- [Barely-Legible Letter](../items/books/barely-legible-letter.md)
+- [Ink-Spattered Journal](../items/books/ink-spattered-journal.md)
 
 ## Related quests
 
-- [Avenge the Hag Survivors](https://bg3.wiki/wiki/Avenge_the_Hag_Survivors)
-- [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors)
+- [Avenge the Hag Survivors](../quests/avenge-the-hag-survivors.md)
+- [Help the Hag Survivors](../quests/help-the-hag-survivors.md)
 
 ## Notes and references
 
-1. ↑ Until to Patch 7, in Honour mode, Kled had [Dror Ragzlin's](https://bg3.wiki/wiki/Dror_Ragzlin) [Legendary Action: Devoted Galvanism](https://bg3.wiki/wiki/Legendary_Action:_Devoted_Galvanism).
+1. ↑ Until to Patch 7, in Honour mode, Kled had [Dror Ragzlin's](dror-ragzlin.md) [Legendary Action: Devoted Galvanism](../features/passive/legendary-action-devoted-galvanism.md).

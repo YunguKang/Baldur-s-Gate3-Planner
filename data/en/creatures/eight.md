@@ -35,25 +35,25 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ### Hometown
 
-[Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp)
+[Goblin Camp](../locations/goblin-camp.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 - Balanced
 - Explorer
@@ -107,8 +107,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -158,8 +158,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -209,9 +209,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -235,7 +235,7 @@ Male
 
 `GOB_Goblin_Kid_Looter`
 
-**Eight** is a goblin child in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp).
+**Eight** is a goblin child in the [Goblin Camp](../locations/goblin-camp.md).
 
 > “ Stupid, dead bastard. Give him a good kicin' - he deserves it! „
 
@@ -245,7 +245,7 @@ Male
 
 ### Act One
 
-Eight is on the eastern most side of the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) along the cliff where [Brawler Rancer](https://bg3.wiki/wiki/Rancer) is stationed. Eight wears a [Leather helmet](https://bg3.wiki/wiki/Leather_Helmet) and stands over the corpse of a dead adventurer, along with two other goblin children, [Four](https://bg3.wiki/wiki/Four) and [Five](https://bg3.wiki/wiki/Five).[1][2]
+Eight is on the eastern most side of the [Goblin Camp](../locations/goblin-camp.md) along the cliff where [Brawler Rancer](rancer.md) is stationed. Eight wears a [Leather helmet](../equipment/headwear/leather-helmet.md) and stands over the corpse of a dead adventurer, along with two other goblin children, [Four](four.md) and [Five](five.md).[1][2]
 
 Eight vents his anger on the dead adventurer for killing his parents. He invites Four and Five to join in kicking the body. Despite complaining about being an orphan, Eight has little care for his dead parents, who he views as weak for dying and even wants to kill them himself one day.
 
@@ -264,6 +264,6 @@ If the party tries to loot the body, Eight confronts the party, claiming the cor
 
 ## Notes and references
 
-1. ↑ Eight, Four, and Five immediately escape without joining the fight when attacked, though they can still be killed during their escape. This is a rare exception to the game's standard treatment of minor NPCs; human and tiefling children can only be [Knocked Out](https://bg3.wiki/wiki/Knocked_Out), and any narrative deaths they suffer (such as during the [Raid on the Emerald Grove](https://bg3.wiki/wiki/Raid_the_Emerald_Grove)) occur strictly off-screen.
-2. ↑ As a Small Humanoid of 10 kg, Eight's corpse is one of the lightest that can be used for both [Fungal Infestation](https://bg3.wiki/wiki/Fungal_Infestation) and [Animate Dead](https://bg3.wiki/wiki/Animate_Dead).
+1. ↑ Eight, Four, and Five immediately escape without joining the fight when attacked, though they can still be killed during their escape. This is a rare exception to the game's standard treatment of minor NPCs; human and tiefling children can only be [Knocked Out](../conditions/knocked-out.md), and any narrative deaths they suffer (such as during the [Raid on the Emerald Grove](../quests/raid-the-emerald-grove.md)) occur strictly off-screen.
+2. ↑ As a Small Humanoid of 10 kg, Eight's corpse is one of the lightest that can be used for both [Fungal Infestation](../features/actions/fungal-infestation.md) and [Animate Dead](../spells/level-3/animate-dead.md).
 3. ↑ Dialogue file: [Act1/Goblin/GOB_Festivities_GoblinKid002_LootingCrime](https://dialog.moxifer.com/dialog/Act1/Goblin/GOB_Festivities_GoblinKid002_LootingCrime.html)

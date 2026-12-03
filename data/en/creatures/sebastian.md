@@ -45,11 +45,11 @@ Baldur's Gate
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
@@ -103,9 +103,9 @@ Baldur's Gate
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Explorer Difficulty Stats
 
@@ -151,9 +151,9 @@ Baldur's Gate
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Tactician Difficulty Stats
 
@@ -199,9 +199,9 @@ Baldur's Gate
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Technical
 
@@ -225,17 +225,17 @@ Baldur's Gate
 
 `None`
 
-Sebastian is an Undead Vampire Spawn who is imprisoned in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon).
+Sebastian is an Undead Vampire Spawn who is imprisoned in [Cazador's Dungeon](../locations/cazadors-dungeon.md).
 
 > “ You're the one from the tavern. You smiled and joked and got me drunk. You called me so many sweet things. My name sounded like a lyric on your tongue. „
 
-— Sebastian, recognizing [Astarion](https://bg3.wiki/wiki/Astarion)[1]
+— Sebastian, recognizing [Astarion](astarion.md)[1]
 
 ## Involvement
 
 ### Act Three
 
-As the party progress through [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon), they can find a prison containing Sebastian. If [Astarion](https://bg3.wiki/wiki/Astarion) is in the party, he starts to comment on the prisoners. Sebastian recognizes his voice, the one which lured him into [Cazador's](https://bg3.wiki/wiki/Cazador_Szarr) clutches. He recounts how they met in a tavern, got drunk, and romanced each other, before lunging at the bars in a desperate attempt to take his anger out on Astarion.
+As the party progress through [Cazador's Dungeon](../locations/cazadors-dungeon.md), they can find a prison containing Sebastian. If [Astarion](astarion.md) is in the party, he starts to comment on the prisoners. Sebastian recognizes his voice, the one which lured him into [Cazador's](cazador-szarr.md) clutches. He recounts how they met in a tavern, got drunk, and romanced each other, before lunging at the bars in a desperate attempt to take his anger out on Astarion.
 
 As Astarion and the party try to reckon with this information, Sebastian asks how long he has been imprisoned. Astarion informs him that it has been 170 years and he sobs as he comes to realize all his family and friends are long dead.
 
@@ -248,11 +248,11 @@ The player character can then promise to free him, tell him to stop whining, or 
 - [PERSUASION] Cazador plans to use you in his ritual - that's why he scarred you. Let us help. (DC 15)
 - We need to go. Now.
 
-Failing any of these ability checks, or picking the last option, or not freeing him despite promising to, results in him cursing Astarion to the hells. Astarion then gains the [Curse of the Sired](https://bg3.wiki/wiki/Curse_of_the_Sired) condition, which can be removed using [Remove Curse](https://bg3.wiki/wiki/Remove_Curse).
+Failing any of these ability checks, or picking the last option, or not freeing him despite promising to, results in him cursing Astarion to the hells. Astarion then gains the [Curse of the Sired](../conditions/curse-of-the-sired.md) condition, which can be removed using [Remove Curse](../spells/level-3/remove-curse.md).
 
-If the party ask Sebastian how to free the prisoners, he informs them that Cazador's staff [Woe](https://bg3.wiki/wiki/Woe) is the key.
+If the party ask Sebastian how to free the prisoners, he informs them that Cazador's staff [Woe](../equipment/weapons/woe.md) is the key.
 
-If choosing to free the imprisoned vampire spawn after killing Cazador, Sebastian escapes and sends a letter to the [Epilogue](https://bg3.wiki/wiki/Epilogue) celebration.
+If choosing to free the imprisoned vampire spawn after killing Cazador, Sebastian escapes and sends a letter to the [Epilogue](../quests/acts/epilogue.md) celebration.
 
 ## Companion approval
 
@@ -261,12 +261,12 @@ If choosing to free the imprisoned vampire spawn after killing Cazador, Sebastia
 
 ## Related quests
 
-- [Call of the Blood](https://bg3.wiki/wiki/Call_of_the_Blood)
-- [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+- [Call of the Blood](../quests/call-of-the-blood.md)
+- [The Pale Elf](../quests/the-pale-elf.md)
 
 ## Related literature
 
-- [Letter from Sebastian](https://bg3.wiki/wiki/Letter_from_Sebastian)
+- [Letter from Sebastian](../items/books/letter-from-sebastian.md)
 
 ## Notes and references
 

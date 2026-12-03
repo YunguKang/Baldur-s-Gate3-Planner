@@ -37,21 +37,21 @@ Male
 
 ### Faction
 
-[Zhentarim](https://bg3.wiki/wiki/Zhentarim)
+[Zhentarim](../lore/zhentarim.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -113,9 +113,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -169,9 +169,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -225,9 +225,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -243,7 +243,7 @@ Male
 
 `LOW_Guildhall_Swarm_Melee_Halfling`
 
-**Lugarrio** is a [lightfoot halfling](https://bg3.wiki/wiki/Lightfoot_halfling) member of the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) who can be found in the [Guildhall](https://bg3.wiki/wiki/Guildhall), during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Lugarrio** is a [lightfoot halfling](https://bg3.wiki/wiki/Lightfoot_halfling) member of the [Zhentarim](../lore/zhentarim.md) who can be found in the [Guildhall](../locations/guildhall.md), during [Act Three](../quests/acts/act-three.md).
 
 > “ Used to come down here a lot when I was a Fist. For, eh, inspections, like. „
 
@@ -251,13 +251,13 @@ Male
 
 ## Involvement
 
-Lugarrio can be found in the [Guildhall](https://bg3.wiki/wiki/Guildhall). When [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow), [Friol](https://bg3.wiki/wiki/Friol), or [Trinoda](https://bg3.wiki/wiki/Trinoda) attempts to take over the Guildhall, Lugarrio joins the fight alongside his Zhentarim allies against the Guild. Siding against the Zhentarim ends in Lugarrio's demise, or his disappearance if he is knocked out.
+Lugarrio can be found in the [Guildhall](../locations/guildhall.md). When [Roah Moonglow](roah-moonglow.md), [Friol](friol.md), or [Trinoda](trinoda.md) attempts to take over the Guildhall, Lugarrio joins the fight alongside his Zhentarim allies against the Guild. Siding against the Zhentarim ends in Lugarrio's demise, or his disappearance if he is knocked out.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Shortsword](https://bg3.wiki/wiki/Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Shortsword](../equipment/weapons/shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -265,10 +265,10 @@ Make a melee attack with your equipped weapon.
 
 ## Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Malice](https://bg3.wiki/wiki/Malice)
-- [Shortsword](https://bg3.wiki/wiki/Shortsword)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Malice](../items/consumables/malice.md)
+- [Shortsword](../equipment/weapons/shortsword.md)
 
 ## Related quests
 
-- [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke)
+- [Aid the Underduke](../quests/aid-the-underduke.md)

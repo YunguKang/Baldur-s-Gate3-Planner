@@ -91,7 +91,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Hellish Sphere**](https://bg3.wiki/wiki/Hellish_Sphere_(aura))• Enemies and objects within 3 m (10 ft) of the sphere at the end of their turn take 6d6 [Fire](../core-rules/damage-types/fire.md). On a successful save, they still take half damage.
+- [**Hellish Sphere**](../conditions/hellish-sphere-aura.md)• Enemies and objects within 3 m (10 ft) of the sphere at the end of their turn take 6d6 [Fire](../core-rules/damage-types/fire.md). On a successful save, they still take half damage.
 
 ## Explorer Difficulty Stats
 
@@ -137,7 +137,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Hellish Sphere**](https://bg3.wiki/wiki/Hellish_Sphere_(aura))• Enemies and objects within 3 m (10 ft) of the sphere at the end of their turn take 6d6 [Fire](../core-rules/damage-types/fire.md). On a successful save, they still take half damage.
+- [**Hellish Sphere**](../conditions/hellish-sphere-aura.md)• Enemies and objects within 3 m (10 ft) of the sphere at the end of their turn take 6d6 [Fire](../core-rules/damage-types/fire.md). On a successful save, they still take half damage.
 
 ## Tactician Difficulty Stats
 
@@ -183,7 +183,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Hellish Sphere**](https://bg3.wiki/wiki/Hellish_Sphere_(aura))• Enemies and objects within 3 m (10 ft) of the sphere at the end of their turn take 6d6 [Fire](../core-rules/damage-types/fire.md). On a successful save, they still take half damage.
+- [**Hellish Sphere**](../conditions/hellish-sphere-aura.md)• Enemies and objects within 3 m (10 ft) of the sphere at the end of their turn take 6d6 [Fire](../core-rules/damage-types/fire.md). On a successful save, they still take half damage.
 
 ## Technical
 
@@ -217,7 +217,7 @@ Two Hell Spheres are summoned when the party trigger the alarm within the [House
 
 ### Attacks and actions
 
-[Ram](https://bg3.wiki/wiki/Ram_(Hell_Sphere)) (Bonus Action)
+[Ram](../features/actions/ram-hell-sphere.md) (Bonus Action)
 
 Slam into an enemy creature or object. On a successful save, the target still takes half damage.
 
@@ -226,19 +226,19 @@ Slam into an enemy creature or object. On a successful save, the target still ta
 
 ### Immunities
 
-Hell Spheres are immune to all conditions in the status group [SG_Condition](https://bg3.wiki/wiki/SG_Condition), which includes a large number of common conditions, including most debilitating spell effects. They also have explicit immunity to a few other conditions:
+Hell Spheres are immune to all conditions in the status group [SG_Condition](../conditions/technical/sg-condition.md), which includes a large number of common conditions, including most debilitating spell effects. They also have explicit immunity to a few other conditions:
 
 - [Burning](../conditions/burning.md)
 - [Dazed](../conditions/dazed.md)
 - [Off Balance](../conditions/off-balance.md)
 - [Shocked](../conditions/shocked.md)
-- [Wild Magic: Burning](https://bg3.wiki/wiki/Wild_Magic:_Burning_(condition))
+- [Wild Magic: Burning](../conditions/wild-magic-burning-condition.md)
 
 ### Tactics
 
 - [Force](../core-rules/damage-types/force.md), [Thunder](../core-rules/damage-types/thunder.md), and [Cold](../core-rules/damage-types/cold.md) attacks are particularly useful against the Hell Spheres, being the only three categories of damage they do not have any resistance to.
-- Since Hell Spheres do not make Opportunity Attacks, party members and allies can freely back away after making melee attacks, in order to avoid the effects of the [Hellish Sphere](https://bg3.wiki/wiki/Hellish_Sphere_(condition)) condition.
-- Hell Spheres are immune to certain conditions and spells including [Frightened](../conditions/frightened.md), [Prone](../conditions/prone.md), [Stunned](../conditions/stunned.md), [Command](../spells/level-1/command.md), [Hold Monster](https://bg3.wiki/wiki/Hold_Monster_(condition)), [Banishment](../spells/level-4/banishment.md), [Evard's Black Tentacles](../spells/level-4/evards-black-tentacles.md), [Hideous Laughter](../conditions/hideous-laughter.md), [Cursed: Dread](https://bg3.wiki/wiki/Cursed:_Dread), [Phantasmal Killer](https://bg3.wiki/wiki/Phantasmal_Killer_(condition)).
+- Since Hell Spheres do not make Opportunity Attacks, party members and allies can freely back away after making melee attacks, in order to avoid the effects of the [Hellish Sphere](../conditions/hellish-sphere-condition.md) condition.
+- Hell Spheres are immune to certain conditions and spells including [Frightened](../conditions/frightened.md), [Prone](../conditions/prone.md), [Stunned](../conditions/stunned.md), [Command](../spells/level-1/command.md), [Hold Monster](../conditions/hold-monster-condition.md), [Banishment](../spells/level-4/banishment.md), [Evard's Black Tentacles](../spells/level-4/evards-black-tentacles.md), [Hideous Laughter](../conditions/hideous-laughter.md), [Cursed: Dread](../conditions/cursed-dread.md), [Phantasmal Killer](../conditions/phantasmal-killer-condition.md).
 - [Otto's Irresistible Dance](../spells/level-6/ottos-irresistible-dance.md) and [Planar Binding](../spells/level-5/planar-binding.md) do work against Hell Spheres.
 - [Telekinesis](../spells/level-5/telekinesis.md) is effective.
 - Immune to Petrification but [Flesh to Stone](../spells/level-6/flesh-to-stone.md) restrains them for 3 turns.

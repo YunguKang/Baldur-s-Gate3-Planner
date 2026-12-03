@@ -34,15 +34,15 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 - Balanced
 - Explorer
@@ -93,8 +93,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
 ## Tactician Difficulty Stats
 
@@ -186,9 +186,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -234,9 +234,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -252,25 +252,25 @@ Male
 
 `Goblin_Melee`
 
-**Ripper**, named **Goblin Brawler** in-game, is a [goblin](https://bg3.wiki/wiki/Goblin) who only can be encountered during the goblin [camp celebration](https://bg3.wiki/wiki/Goblin_Celebration) if the party betrayed the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Ripper**, named **Goblin Brawler** in-game, is a [goblin](../races/goblin.md) who only can be encountered during the goblin [camp celebration](../locations/goblin-celebration.md) if the party betrayed the [Emerald Grove](../locations/emerald-grove.md) during [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
-Ripper can be found sitting on a log at the camp at night along with other goblins who are celebrating and drinking. When approached, he immediately offers the party a "gift from the battlefield". If the party had met [Alfira](https://bg3.wiki/wiki/Alfira) before, the talking party member realizes that the gift is a lute belonging to Alfira, and can either tell him to keep it or accept the gift. If the gift is accepted, Ripper hands over [Alfira's Lute](https://bg3.wiki/wiki/Alfira%27s_Lute).
+Ripper can be found sitting on a log at the camp at night along with other goblins who are celebrating and drinking. When approached, he immediately offers the party a "gift from the battlefield". If the party had met [Alfira](alfira.md) before, the talking party member realizes that the gift is a lute belonging to Alfira, and can either tell him to keep it or accept the gift. If the gift is accepted, Ripper hands over [Alfira's Lute](../items/other/alfiras-lute.md).
 
-The party member can optionally use their tadpole to command Ripper to hand over the lute and anything else he is holding. Passing the role grants the lute and an extra [Longsword](https://bg3.wiki/wiki/Longsword), whereas failing the roll grants the lute and a [Heart](https://bg3.wiki/wiki/Heart).
+The party member can optionally use their tadpole to command Ripper to hand over the lute and anything else he is holding. Passing the role grants the lute and an extra [Longsword](../equipment/weapons/longsword.md), whereas failing the roll grants the lute and a [Heart](../items/other/heart.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -278,4 +278,4 @@ Throws a sharp stone at a foe.
 
 ### Loot
 
-- [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+- [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)

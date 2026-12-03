@@ -90,8 +90,8 @@ wiki_categories:
 
 ## Features
 
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
@@ -135,8 +135,8 @@ wiki_categories:
 
 ## Features
 
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
@@ -162,20 +162,20 @@ Clout a foe with your lightning-suffused flail and [Stun](../conditions/stunned.
 
 - Melee: 1.5 m (5 ft)
 
-[Raging Vortex](https://bg3.wiki/wiki/Raging_Vortex) (Action)
+[Raging Vortex](../features/actions/raging-vortex.md) (Action)
 
 Spiral the wind into a choking maelstrom that inflicts 2d8 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage per turn and [Silences](../conditions/silenced.md) creatures.
 
 - Range: 18 m (60 ft)
 
-[Invisibility](https://bg3.wiki/wiki/Invisibility_(Air_Myrmidon)) (Action)
+[Invisibility](../features/actions/invisibility-air-myrmidon.md) (Action)
 
 Manipulate the currents of the air to make yourself undetectable.
 
 - Range: Self
 - Recharge: [Short rest](../core-rules/resting.md)
 
-[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)
+[Elemental Warp](../features/actions/elemental-warp.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 

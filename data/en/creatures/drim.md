@@ -35,15 +35,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -101,9 +101,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Stealthy**](https://bg3.wiki/wiki/Stealthy)+1 to [Stealth](https://bg3.wiki/wiki/Stealth).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Stealthy**](../features/passive/stealthy.md)+1 to [Stealth](../core-rules/skills/stealth.md).
 
 ## Explorer Difficulty Stats
 
@@ -157,9 +157,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Stealthy**](https://bg3.wiki/wiki/Stealthy)+1 to [Stealth](https://bg3.wiki/wiki/Stealth).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Stealthy**](../features/passive/stealthy.md)+1 to [Stealth](../core-rules/skills/stealth.md).
 
 ## Tactician Difficulty Stats
 
@@ -213,9 +213,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Stealthy**](https://bg3.wiki/wiki/Stealthy)+1 to [Stealth](https://bg3.wiki/wiki/Stealth).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Stealthy**](../features/passive/stealthy.md)+1 to [Stealth](../core-rules/skills/stealth.md).
 
 ## Technical
 
@@ -239,7 +239,7 @@ Male
 
 `WYR_Flophouse_Adventurer`
 
-**Adventurer Drim** is a guest of [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Adventurer Drim** is a guest of [Fraygo's Flophouse](../locations/fraygos-flophouse.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ First it's the coronation, now we've not filed the right entry papers... This place was meant to be a city of heroes, not pissing *paperwork*. „
 
@@ -249,13 +249,13 @@ Male
 
 ### Act Three
 
-Drim and [Rosanna](https://bg3.wiki/wiki/Rosanna) set out for [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) together, but quickly realised that the city isn't the adventurer's haven they expected. They are both staying in Fraygo's Flophouse as they await entry into the city.
+Drim and [Rosanna](rosanna.md) set out for [Baldur's Gate](../locations/baldurs-gate.md) together, but quickly realised that the city isn't the adventurer's haven they expected. They are both staying in Fraygo's Flophouse as they await entry into the city.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow +1](../equipment/weapons/longbow-plus-1.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -263,11 +263,11 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Arrow of Darkness](https://bg3.wiki/wiki/Arrow_of_Darkness) 2x
-- [Drim's Key](https://bg3.wiki/wiki/Drim%27s_Key)
-- [Leather Armour +1](https://bg3.wiki/wiki/Leather_Armour_%2B1)
-- [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
+- [Arrow of Darkness](../items/consumables/arrow-of-darkness.md) 2x
+- [Drim's Key](../items/other/drims-key.md)
+- [Leather Armour +1](../equipment/armour/leather-armour-plus-1.md)
+- [Longbow +1](../equipment/weapons/longbow-plus-1.md)
 
 ## Related literature
 
-- [Dear Sis...](https://bg3.wiki/wiki/Dear_Sis...)
+- [Dear Sis...](../items/books/dear-sis.md)

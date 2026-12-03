@@ -27,21 +27,21 @@ wiki_categories:
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 - Balanced
 - Explorer
@@ -91,7 +91,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -137,7 +137,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -183,7 +183,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -209,77 +209,77 @@ wiki_categories:
 
 `MOO_AcolyteOfTheAbsolute_Duergar`
 
-**Acolytes of the Absolute** are basic [clerics](https://bg3.wiki/wiki/Cleric) that specialize in healing and supporting their fellow [Absolutists](https://bg3.wiki/wiki/Absolute).
+**Acolytes of the Absolute** are basic [clerics](../classes/cleric.md) that specialize in healing and supporting their fellow [Absolutists](../unsorted/absolute.md).
 
 ## Overview
 
-Acolytes are devoted clerics of the Absolute, mainly specialized in healing and blessing their deadlier and more powerful allies. Like the [zealots](https://bg3.wiki/wiki/Zealot_of_the_Absolute) and [adepts](https://bg3.wiki/wiki/Adept), and most other members of the broader [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute), acolytes are oblivious to the reality of the tadpoles and deceptive nature of the pretend-god, believing or being manipulated into believing that the Absolute is a new goddess.
+Acolytes are devoted clerics of the Absolute, mainly specialized in healing and blessing their deadlier and more powerful allies. Like the [zealots](zealot-of-the-absolute.md) and [adepts](https://bg3.wiki/wiki/Adept), and most other members of the broader [Cult of the Absolute](../unsorted/absolute.md), acolytes are oblivious to the reality of the tadpoles and deceptive nature of the pretend-god, believing or being manipulated into believing that the Absolute is a new goddess.
 
 ## Involvement
 
 ### Act Two
 
-Acolytes are primarily encountered within the halls of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and in low numbers, serving as guards, and occasional handlers for new pilgrims. Each of the acolytes can be fought during the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers) if they were not killed before.
+Acolytes are primarily encountered within the halls of [Moonrise Towers](../locations/moonrise-towers.md) and in low numbers, serving as guards, and occasional handlers for new pilgrims. Each of the acolytes can be fought during the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md) if they were not killed before.
 
 ### Act Three
 
-A number of acolytes were initially present during the battle for [High Hall](https://bg3.wiki/wiki/High_Hall), with all of them perishing during the [City Watch's](https://bg3.wiki/wiki/City_Watch) rout from High Hall. No living acolytes remain when the party arrives, with most being killed or incinerated by the Watch.
+A number of acolytes were initially present during the battle for [High Hall](../locations/high-hall.md), with all of them perishing during the [City Watch's](https://bg3.wiki/wiki/City_Watch) rout from High Hall. No living acolytes remain when the party arrives, with most being killed or incinerated by the Watch.
 
 ## Combat
 
-Acolytes are low-level [clerics](https://bg3.wiki/wiki/Cleric) who focus on healing and blessing their fellow cultists during combat, only occasionally shooting their crossbows to harass their enemies when it is convenient to do so or when there are no allies to support.
+Acolytes are low-level [clerics](../classes/cleric.md) who focus on healing and blessing their fellow cultists during combat, only occasionally shooting their crossbows to harass their enemies when it is convenient to do so or when there are no allies to support.
 
 ### Attacks and actions
 
-[Bless](https://bg3.wiki/wiki/Bless) (Action + Level 1 Spell Slot)
+[Bless](../spells/level-1/bless.md) (Action + Level 1 Spell Slot)
 
-Bless up to 3 creatures. They gain a **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Bless up to 3 creatures. They gain a **+1d4** bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 - Range: 9 m (30 ft)
 
-[Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) (Action + Level 1 Spell Slot)
+[Cure Wounds](../spells/level-1/cure-wounds.md) (Action + Level 1 Spell Slot)
 
 Heal a creature you can touch.
 
 - Melee: 1.5 m (5 ft)
 
-[Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) (Action) – [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+[Piercing Shot](../features/actions/piercing-shot.md) (Action) – [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
-Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds) which cause extra damage on attacks.
+Deal regular damage and possibly inflict [Gaping Wounds](../conditions/gaping-wounds.md) which cause extra damage on attacks.
 
-[Undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs) can't receive Gaping Wounds.
+[Undead](../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs) can't receive Gaping Wounds.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) (Action)
+[Sacred Flame](../spells/level-0/sacred-flame.md) (Action)
 
 Engulf a target in a flame-like radiance.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Arrow of Ice](https://bg3.wiki/wiki/Arrow_of_Ice)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+- [Arrow of Ice](../items/consumables/arrow-of-ice.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
 ## Known acolytes of the Absolute
 
-- [Belub](https://bg3.wiki/wiki/Belub)
-- [Daine](https://bg3.wiki/wiki/Daine)
-- [Kimmeral](https://bg3.wiki/wiki/Kimmeral)
-- [Marls](https://bg3.wiki/wiki/Marls)
+- [Belub](belub.md)
+- [Daine](daine.md)
+- [Kimmeral](kimmeral.md)
+- [Marls](marls.md)
 
 ## Notes
 
 - Some members of this archetype may have slightly different passives, movement speed, weight, and size due to being members of different races.
-- It is not clear who acolytes get their clerical spells from, as the [Absolute](https://bg3.wiki/wiki/Absolute) is not a true god, and thus should not be able to grant its followers access to divine spells.
+- It is not clear who acolytes get their clerical spells from, as the [Absolute](../unsorted/absolute.md) is not a true god, and thus should not be able to grant its followers access to divine spells.

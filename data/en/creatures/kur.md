@@ -38,29 +38,29 @@ Female
 
 ### Faction
 
-[Clan Flameshade](https://bg3.wiki/wiki/Clan_Flameshade)
+[Clan Flameshade](../lore/clan-flameshade.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Duergar](https://bg3.wiki/wiki/Duergar)
+[Duergar](../races/dwarf.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Tactician
@@ -117,13 +117,13 @@ Female
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -177,13 +177,13 @@ Female
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -207,7 +207,7 @@ Female
 
 `UND_Duergar_Generic`
 
-**Stone Guard Kur** is a duergar ranger who can be found in [Grymforge](https://bg3.wiki/wiki/Grymforge) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Stone Guard Kur** is a duergar ranger who can be found in [Grymforge](../locations/grymforge.md) during [Act One](../quests/acts/act-one.md).
 
 > “ *Drugnin'* outsiders. You've got no business here. „
 
@@ -217,40 +217,40 @@ Female
 
 ### Act One
 
-Kur is speaking with [Brithvar](https://bg3.wiki/wiki/Brithvar) in Grymforge. She seems to be his lieutenant.
+Kur is speaking with [Brithvar](brithvar.md) in Grymforge. She seems to be his lieutenant.
 
-Stone Guard Kur is a loyal member of the Clan Flameshade. Should the party conspire with Brithvar against [Nere](https://bg3.wiki/wiki/Nere), she joins them against the drow and duergar cultists.
+Stone Guard Kur is a loyal member of the Clan Flameshade. Should the party conspire with Brithvar against [Nere](nere.md), she joins them against the drow and duergar cultists.
 
 ## Combat
 
-Kur is predetermined to end the first turn of battle by retreating to the edge of a nearby lava pool, upon which [Dalthar](https://bg3.wiki/wiki/Dalthar) prioritises dashing and shoving her in over all other actions.
+Kur is predetermined to end the first turn of battle by retreating to the edge of a nearby lava pool, upon which [Dalthar](dalthar.md) prioritises dashing and shoving her in over all other actions.
 
-If Dalthar is killed or blocked from pushing Kur into the lava, the remaining hostile cultists take that on as their main priority in a set order, starting with [Greymon](https://bg3.wiki/wiki/Greymon).
+If Dalthar is killed or blocked from pushing Kur into the lava, the remaining hostile cultists take that on as their main priority in a set order, starting with [Greymon](greymon.md).
 
 ### Attacks and actions
 
-[Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) (Action + Bonus Action + Level 1 Spell Slot) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md) (Action + Bonus Action + Level 1 Spell Slot) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark) (Bonus Action + Level 1 Spell Slot)
+[Hunter's Mark](../spells/level-1/hunters-mark.md) (Bonus Action + Level 1 Spell Slot)
 
-Mark a creature as your quarry to deal an additional 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) damage whenever you hit it with a weapon attack.
+Mark a creature as your quarry to deal an additional 1d6 [Weapon](../equipment/weapons/weapons.md) damage whenever you hit it with a weapon attack.
 
-If the target dies before the spell ends, you can use [Reapply Hunter's Mark](https://bg3.wiki/wiki/Reapply_Hunter%27s_Mark) to mark a new creature.
+If the target dies before the spell ends, you can use [Reapply Hunter's Mark](../spells/level-1/reapply-hunters-mark.md) to mark a new creature.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -258,21 +258,21 @@ Make a ranged attack with your equipped weapon.
 
 ### Tactician only
 
-[Shove](https://bg3.wiki/wiki/Shove) (Bonus Action)
+[Shove](../features/actions/shove.md) (Bonus Action)
 
-Try to push your target away. Your chances depend on your [Athletics](https://bg3.wiki/wiki/Athletics), and are higher if you're hidden or invisible.
+Try to push your target away. Your chances depend on your [Athletics](../core-rules/skills/athletics.md), and are higher if you're hidden or invisible.
 
-The shove distance depends on your [Strength](https://bg3.wiki/wiki/Strength) and the target's weight.
+The shove distance depends on your [Strength](../core-rules/abilities/strength.md) and the target's weight.
 
 - Range: 1.5 m (5 ft)
-- Pushes: [Shove distance](https://bg3.wiki/wiki/Shove#Distance)
+- Pushes: [Shove distance](../features/actions/shove.md)
 
 ### Loot
 
-- [Arrow of Roaring Thunder](https://bg3.wiki/wiki/Arrow_of_Roaring_Thunder) (if unused)
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
+- [Arrow of Roaring Thunder](../items/consumables/arrow-of-roaring-thunder.md) (if unused)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
 
 ## Idle banter
 
@@ -333,11 +333,11 @@ The shove distance depends on your [Strength](https://bg3.wiki/wiki/Strength) an
 
 ## Related quests
 
-- [Blind the Absolute](https://bg3.wiki/wiki/Blind_the_Absolute)
-- [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere%27s_Head)
-- [Free True Soul Nere](https://bg3.wiki/wiki/Free_True_Soul_Nere)
+- [Blind the Absolute](../quests/blind-the-absolute.md)
+- [Deliver Nere's Head](../quests/deliver-neres-head.md)
+- [Free True Soul Nere](../quests/free-true-soul-nere.md)
 - [Rescue the Gnomes in Moonrise Towers](https://bg3.wiki/wiki/Rescue_the_Gnomes_in_Moonrise_Towers)
-- [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes)
+- [Save the Grymforge Gnomes](../quests/save-the-grymforge-gnomes.md)
 
 ## Notes and references
 

@@ -30,7 +30,7 @@ wiki_categories:
 
 ### Hometown
 
-[Lower City](https://bg3.wiki/wiki/Lower_City), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Lower City](../locations/lower-city.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
@@ -40,11 +40,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Cat](https://bg3.wiki/wiki/Cat)
+[Cat](../races/cat.md)
 
 - Balanced
 - Explorer
@@ -102,9 +102,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -158,9 +158,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -214,9 +214,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -240,7 +240,7 @@ wiki_categories:
 
 `None`
 
-**Barsik**[1] is a medium haired black and white [Cat](https://bg3.wiki/wiki/Cat) with yellow eyes in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Barsik**[1] is a medium haired black and white [Cat](../races/cat.md) with yellow eyes in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ Hold, seeker! Have you come to swear yourself to Sharess by my paw? „
 
@@ -250,15 +250,15 @@ wiki_categories:
 
 ### Act Three
 
-Barsik is outside the western wall of [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) in the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: -24 Y: -83. Barsik worships [Sharess](https://forgottenrealms.fandom.com/wiki/Sharess), originally known as Bast, patroness of cats. Sharess was often depicted with the head of a cat.
+Barsik is outside the western wall of [Sorcerous Sundries](../locations/sorcerous-sundries.md) in the [Lower City](../locations/lower-city.md) at X: -24 Y: -83. Barsik worships [Sharess](https://forgottenrealms.fandom.com/wiki/Sharess), originally known as Bast, patroness of cats. Sharess was often depicted with the head of a cat.
 
-Along with [Myshka](https://bg3.wiki/wiki/Myshka) and [Malta](https://bg3.wiki/wiki/Malta), Barsik is one of three different cats located near [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) who can be asked to keep [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) company if [Baelen Bonecloak](https://bg3.wiki/wiki/Baelen_Bonecloak) died in [Act One](https://bg3.wiki/wiki/Act_One) and the party has spoken to Derryth about how she feels lonely without him.
+Along with [Myshka](myshka.md) and [Malta](malta.md), Barsik is one of three different cats located near [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md) who can be asked to keep [Derryth Bonecloak](derryth-bonecloak.md) company if [Baelen Bonecloak](baelen-bonecloak.md) died in [Act One](../quests/acts/act-one.md) and the party has spoken to Derryth about how she feels lonely without him.
 
 ### Dialogue
 
 The following conversation paths will send Barsik to Derryth, to comfort her as long as the player knows Derryth is lonely:
 
-Without [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals):
+Without [Speak with Animals](../spells/level-1/speak-with-animals.md):
 
 [2]
 
@@ -267,7 +267,7 @@ Without [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals):
   - [ANIMAL HANDLING] *Attempt to pet the cat.* (DC 15)
     - If you want more of that, you should befriend Derryth Bonecloak back there.
 
-With [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals):
+With [Speak with Animals](../spells/level-1/speak-with-animals.md):
 
 [2]
 

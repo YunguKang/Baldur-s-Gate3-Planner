@@ -36,21 +36,21 @@ Male
 
 ### Faction
 
-[Rivington Rats](https://bg3.wiki/wiki/Rivington_Rats), [The Guild](https://bg3.wiki/wiki/The_Guild)
+[Rivington Rats](../lore/rivington-rats.md), [The Guild](../lore/the-guild.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -58,7 +58,7 @@ Male
 
 ### Class
 
-[Rogue](https://bg3.wiki/wiki/Rogue)
+[Rogue](../classes/rogue.md)
 
 - Balanced
 - Explorer
@@ -112,11 +112,11 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -166,11 +166,11 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -220,11 +220,11 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -248,7 +248,7 @@ Male
 
 `BG_Bandit`
 
-**Scarpers** is a member of [Zenovia's](https://bg3.wiki/wiki/Zenovia_Dawg) gang and member of [The Guild](https://bg3.wiki/wiki/The_Guild). He is outside [Arfur Gregorio's](https://bg3.wiki/wiki/Arfur_Gregorio) mansion in [Rivington](https://bg3.wiki/wiki/Rivington).
+**Scarpers** is a member of [Zenovia's](zenovia-dawg.md) gang and member of [The Guild](../lore/the-guild.md). He is outside [Arfur Gregorio's](arfur-gregorio.md) mansion in [Rivington](../locations/rivington.md).
 
 > “ Clear off - there's nothin' in these caravans for you. „
 
@@ -256,49 +256,49 @@ Male
 
 ## Involvement
 
-Scarpers and the rest of [Zenovia's](https://bg3.wiki/wiki/Zenovia_Dawg) gang were paid by [Arfur Gregorio](https://bg3.wiki/wiki/Arfur_Gregorio) only to bring him safely home, but he now demands that they also evict the refugees who are currently squatting in his mansion. Zenovia reminds him that she and her group were only paid to act as caravan guards and anything more will cost extra. If Arfur is antagonized, or the intimidation of him fails, he calls on Zenovia to remove the refugees by force. If the party intervenes, a fight can break out and Scarpers then becomes hostile.
+Scarpers and the rest of [Zenovia's](zenovia-dawg.md) gang were paid by [Arfur Gregorio](arfur-gregorio.md) only to bring him safely home, but he now demands that they also evict the refugees who are currently squatting in his mansion. Zenovia reminds him that she and her group were only paid to act as caravan guards and anything more will cost extra. If Arfur is antagonized, or the intimidation of him fails, he calls on Zenovia to remove the refugees by force. If the party intervenes, a fight can break out and Scarpers then becomes hostile.
 
 ## Combat
 
 ### Attacks and actions
 
-[Cunning Action: Disengage](https://bg3.wiki/wiki/Cunning_Action:_Disengage) (Bonus Action)
+[Cunning Action: Disengage](../features/actions/cunning-action-disengage.md) (Bonus Action)
 
-Retreat safely. Moving won't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Attack_of_Opportunity).
+Retreat safely. Moving won't provoke [Opportunity Attacks](../features/passive/opportunity-attack.md).
 
 - Range: Self
 
-[Hail of Thorns](https://bg3.wiki/wiki/Hail_of_Thorns) (Action + Bonus Action + Level 1 Spell Slot)
+[Hail of Thorns](../spells/level-1/hail-of-thorns.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Shoot a volley of thorns. The thorns deal weapon damage to the target and then explode. The explosion deals an additional 1d10 [Piercing](https://bg3.wiki/wiki/Piercing) damage to the target and surrounding creatures. On miss, the thorns still explode. On save, targets still take half damage from the explosion.
+Shoot a volley of thorns. The thorns deal weapon damage to the target and then explode. The explosion deals an additional 1d10 [Piercing](../core-rules/damage-types/piercing.md) damage to the target and surrounding creatures. On miss, the thorns still explode. On save, targets still take half damage from the explosion.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Sneak Attack (Ranged)](https://bg3.wiki/wiki/Sneak_Attack_(Ranged)) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Sneak Attack (Ranged)](../features/actions/sneak-attack-ranged.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
 ### Allies
 
-- [Dimples Backster](https://bg3.wiki/wiki/Dimples_Backster)
-- [Gleeful Clong](https://bg3.wiki/wiki/Gleeful_Clong)
-- [Zenovia Dawg](https://bg3.wiki/wiki/Zenovia_Dawg)
+- [Dimples Backster](dimples-backster.md)
+- [Gleeful Clong](gleeful-clong.md)
+- [Zenovia Dawg](zenovia-dawg.md)
 
 ### Loot
 
-- [Basic Poison](https://bg3.wiki/wiki/Basic_Poison)
-- [Longbow](https://bg3.wiki/wiki/Longbow)
-- [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour)
+- [Basic Poison](../items/consumables/basic-poison.md)
+- [Longbow](../equipment/weapons/longbow.md)
+- [Studded Leather Armour](../equipment/armour/studded-leather-armour.md)

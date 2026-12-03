@@ -25,7 +25,7 @@ wiki_categories:
 
 # Korliss
 
-> Not to be confused with [Corliss Undertump](https://bg3.wiki/wiki/Corliss_Undertump)
+> Not to be confused with [Corliss Undertump](corliss-undertump.md)
 
 ## True Soul Korliss
 
@@ -43,21 +43,21 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -65,7 +65,7 @@ Female
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)[1]
+[Wizard](../classes/wizard.md)[1]
 
 - Balanced
 - Explorer
@@ -123,14 +123,14 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -184,14 +184,14 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -245,14 +245,14 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -276,25 +276,25 @@ Female
 
 `SCL_Corpse`
 
-**True Soul Korliss** is a deceased [True Soul](https://bg3.wiki/wiki/True_Soul) of the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute). Her body is on the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) surrounded by lit torches in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**True Soul Korliss** is a deceased [True Soul](../unsorted/absolute.md) of the [Cult of the Absolute](../unsorted/absolute.md). Her body is on the [Ruined Battlefield](../locations/ruined-battlefield.md) surrounded by lit torches in [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
 ### Act Two
 
-At some point before the party's arrival, Korliss was indoctrinated into the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute) and made a [True Soul](https://bg3.wiki/wiki/True_Soul). Charged by [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) with the mission to scout out and locate a nest of non-believers[2], she set out east from [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) to the ruins of the village by the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield), where she was stalked by the shadows and attempted to evade them, though she still ultimately perished later.
+At some point before the party's arrival, Korliss was indoctrinated into the [Cult of the Absolute](../unsorted/absolute.md) and made a [True Soul](../unsorted/absolute.md). Charged by [Ketheric Thorm](ketheric-thorm.md) with the mission to scout out and locate a nest of non-believers[2], she set out east from [Moonrise Towers](../locations/moonrise-towers.md) to the ruins of the village by the [Ruined Battlefield](../locations/ruined-battlefield.md), where she was stalked by the shadows and attempted to evade them, though she still ultimately perished later.
 
-Casting [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on her corpse reveals that she was attacked by Shadow Mastiffs but repelled them by [lighting torches](https://bg3.wiki/wiki/Standing_Torch) with the Continual Flame spell. Unfortunately, with her protected area surrounded by Shadow Mastiffs, she was unable to leave her safety cordon and soon died of hunger and thirst before accomplishing her mission.
+Casting [Speak with Dead](../spells/level-3/speak-with-dead.md) on her corpse reveals that she was attacked by Shadow Mastiffs but repelled them by [lighting torches](../world/standing-torch.md) with the Continual Flame spell. Unfortunately, with her protected area surrounded by Shadow Mastiffs, she was unable to leave her safety cordon and soon died of hunger and thirst before accomplishing her mission.
 
-The party can destroy the [torches](https://bg3.wiki/wiki/Standing_Torch) which triggers an attack by three [Shadow Mastiffs](https://bg3.wiki/wiki/Shadow_Mastiff_(creature)) led by a [Shadow Mastiff Alpha](https://bg3.wiki/wiki/Shadow_Mastiff_Alpha).
+The party can destroy the [torches](../world/standing-torch.md) which triggers an attack by three [Shadow Mastiffs](shadow-mastiff-creature.md) led by a [Shadow Mastiff Alpha](shadow-mastiff-alpha.md).
 
 ## Related literature
 
-- [Journal Log of True Soul Korliss](https://bg3.wiki/wiki/Journal_Log_of_True_Soul_Korliss)
+- [Journal Log of True Soul Korliss](../items/books/journal-log-of-true-soul-korliss.md)
 
 ## Speak with Dead
 
-Korliss' corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Korliss' corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [3]
 
@@ -329,6 +329,6 @@ Korliss' corpse can be communed with using [Speak with Dead](https://bg3.wiki/wi
 
 ## Notes and references
 
-1. ↑ Korliss' [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) dialogue has her say that she is a wizard, though her in-game stat block and passives are that of a generic [Fighter](https://bg3.wiki/wiki/Fighter).
-2. ↑ The Absolute non-believers that Korliss was charged to find are most likely the [Harpers](https://bg3.wiki/wiki/Harpers) of [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn).
+1. ↑ Korliss' [Speak with Dead](../spells/level-3/speak-with-dead.md) dialogue has her say that she is a wizard, though her in-game stat block and passives are that of a generic [Fighter](../classes/fighter.md).
+2. ↑ The Absolute non-believers that Korliss was charged to find are most likely the [Harpers](../lore/harpers.md) of [Last Light Inn](../locations/last-light-inn.md).
 3. ↑ Dialogue file: [Act2/Shadowland/SCL_MastiffPoachers_TrueSoul_Dead](https://dialog.moxifer.com/dialog/Act2/Shadowland/SCL_MastiffPoachers_TrueSoul_Dead.html)

@@ -32,15 +32,15 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -144,7 +144,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -194,7 +194,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -214,8 +214,8 @@ Male
 
 `BG_Child`
 
-**Sneezer Phibbs** is a [human](https://bg3.wiki/wiki/Human) child. He is at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Sneezer Phibbs** is a [human](../races/human.md) child. He is at the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
-Sneezer Phibbs is visiting the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington). He is a member of the audience near the stage where [Dribbles](https://bg3.wiki/wiki/Dribbles) is doing a comedy routine, and flees once combat starts.
+Sneezer Phibbs is visiting the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md). He is a member of the audience near the stage where [Dribbles](dribbles.md) is doing a comedy routine, and flees once combat starts.

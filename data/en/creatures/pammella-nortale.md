@@ -40,15 +40,15 @@ Female
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -104,9 +104,9 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -122,7 +122,7 @@ Female
 
 `Halfling_Commoner`
 
-**Pammella Nortale** is a [halfling](https://bg3.wiki/wiki/Halfling) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Pammella Nortale** is a [halfling](../races/halfling.md) in [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ Welcome. If you've need of a bunk or a bath, you'll find them upstairs. „
 
@@ -130,11 +130,11 @@ Female
 
 ## Involvement
 
-Pammella owns and manages [Nortale's Hostel](https://bg3.wiki/wiki/Nortale%27s_Hostel) in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+Pammella owns and manages [Nortale's Hostel](../locations/nortales-hostel.md) in the [Lower City](../locations/lower-city.md).
 
 ## Idle banter
 
-Pammella Nortale will occasionally chat with [Dholber Greene](https://bg3.wiki/wiki/Dholber_Greene):
+Pammella Nortale will occasionally chat with [Dholber Greene](dholber-greene.md):
 
 [1]
 
@@ -165,10 +165,10 @@ Pammella Nortale will occasionally chat with [Dholber Greene](https://bg3.wiki/w
 
 ## Related literature
 
-- [Draft Letter to Lord Whitburn](https://bg3.wiki/wiki/Draft_Letter_to_Lord_Whitburn)
-- [Nortale's Hostel - House Rules](https://bg3.wiki/wiki/Nortale%27s_Hostel_-_House_Rules)
-- [My Dear Madame Nortale](https://bg3.wiki/wiki/My_Dear_Madame_Nortale)
-- [Past Due Invoice](https://bg3.wiki/wiki/Past_Due_Invoice)
+- [Draft Letter to Lord Whitburn](../items/books/draft-letter-to-lord-whitburn.md)
+- [Nortale's Hostel - House Rules](../items/books/nortales-hostel-house-rules.md)
+- [My Dear Madame Nortale](../items/books/my-dear-madame-nortale.md)
+- [Past Due Invoice](../items/books/past-due-invoice.md)
 
 ## Notes and references
 

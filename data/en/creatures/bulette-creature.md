@@ -44,11 +44,11 @@ Predator of the Dark
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Bulette](https://bg3.wiki/wiki/Bulette)
+[Bulette](../races/bulette.md)
 
 - Balanced
 - Explorer
@@ -99,9 +99,9 @@ Predator of the Dark
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Territorial**](https://bg3.wiki/wiki/Territorial)The Bulette will attack other monstrosities before going after smaller prey.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Territorial**](../features/passive/territorial.md)The Bulette will attack other monstrosities before going after smaller prey.
 
 ## Explorer Difficulty Stats
 
@@ -147,9 +147,9 @@ Predator of the Dark
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Territorial**](https://bg3.wiki/wiki/Territorial)The Bulette will attack other monstrosities before going after smaller prey.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Territorial**](../features/passive/territorial.md)The Bulette will attack other monstrosities before going after smaller prey.
 
 ## Tactician Difficulty Stats
 
@@ -195,9 +195,9 @@ Predator of the Dark
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Territorial**](https://bg3.wiki/wiki/Territorial)The Bulette will attack other monstrosities before going after smaller prey.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Territorial**](../features/passive/territorial.md)The Bulette will attack other monstrosities before going after smaller prey.
 
 ## Honour Difficulty Stats
 
@@ -243,15 +243,15 @@ Predator of the Dark
 
 ## Conditions
 
-- [**Diamond Scales**](https://bg3.wiki/wiki/Diamond_Scales)• This creature has 100 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).<br>• While it has these temporary hit points:• It is grounded.<br>• Any damage lower than 15 will not affect it.<br>• It can use [Shredding Scales](https://bg3.wiki/wiki/Shredding_Scales) immediately after being hit for the first time in a round.
-- [**Legendary Action: Shredding Scales**](https://bg3.wiki/wiki/Legendary_Action:_Shredding_Scales_(condition))• While it has [Diamond Scales](https://bg3.wiki/wiki/Diamond_Scales), the Bulette can use [Shredding Scales](https://bg3.wiki/wiki/Shredding_Scales) immediately after being hit for the first time in a round.
+- [**Diamond Scales**](../conditions/diamond-scales.md)• This creature has 100 [temporary hit points](../core-rules/hit-points.md).<br>• While it has these temporary hit points:• It is grounded.<br>• Any damage lower than 15 will not affect it.<br>• It can use [Shredding Scales](../features/actions/shredding-scales.md) immediately after being hit for the first time in a round.
+- [**Legendary Action: Shredding Scales**](../conditions/legendary-action-shredding-scales-condition.md)• While it has [Diamond Scales](../conditions/diamond-scales.md), the Bulette can use [Shredding Scales](../features/actions/shredding-scales.md) immediately after being hit for the first time in a round.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Legendary Action: Shredding Scales**](https://bg3.wiki/wiki/Legendary_Action:_Shredding_Scales)Once per turn, the Bulette can spend a Legendary Action to use [Shredding Scales](https://bg3.wiki/wiki/Shredding_Scales) after being hit if its [Diamond Scales](https://bg3.wiki/wiki/Diamond_Scales_(condition)) are active.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Territorial**](https://bg3.wiki/wiki/Territorial)The Bulette will attack other monstrosities before going after smaller prey.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Legendary Action: Shredding Scales**](../features/passive/legendary-action-shredding-scales.md)Once per turn, the Bulette can spend a Legendary Action to use [Shredding Scales](../features/actions/shredding-scales.md) after being hit if its [Diamond Scales](https://bg3.wiki/wiki/Diamond_Scales_(condition)) are active.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Territorial**](../features/passive/territorial.md)The Bulette will attack other monstrosities before going after smaller prey.
 
 ## Technical
 
@@ -285,32 +285,32 @@ Predator of the Dark
 
 `UND_Bulette`
 
-**Bulettes** are a type of [monstrosity](https://bg3.wiki/wiki/Monstrosity) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. They are armoured monsters that burrow through underground tunnels and can suddenly erupt from the ground to strike. A single bulette burrows through the [Underdark](https://bg3.wiki/wiki/Underdark) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Bulettes** are a type of [monstrosity](monstrosity.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They are armoured monsters that burrow through underground tunnels and can suddenly erupt from the ground to strike. A single bulette burrows through the [Underdark](../locations/underdark.md) in [Act One](../quests/acts/act-one.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Bulette)) (Action)
+[Bite](../features/actions/bite-bulette.md) (Action)
 
 Bite a target and possibly push it back 1.5 m (5 ft).
 
 - Melee: 1.5 m (5 ft)
 - Pushes: 1.5 m (5 ft)
 
-[Corrosive Phlegm](https://bg3.wiki/wiki/Corrosive_Phlegm) (Action)
+[Corrosive Phlegm](../features/actions/corrosive-phlegm.md) (Action)
 
 Expectorate on a target.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 14 m (47 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Deadly Leap](https://bg3.wiki/wiki/Deadly_Leap) (Movement Speed)
+[Deadly Leap](../features/actions/deadly-leap.md) (Movement Speed)
 
-Leap to your targets, pushing them back 4 m (13 ft), and possibly making them fall [Prone](https://bg3.wiki/wiki/Prone)
+Leap to your targets, pushing them back 4 m (13 ft), and possibly making them fall [Prone](../conditions/prone.md)
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 4 m (13 ft) Radius
 - Pushes: 4 m (13 ft)
@@ -318,7 +318,7 @@ Leap to your targets, pushing them back 4 m (13 ft), and possibly making them fa
 
 ### AI only
 
-[Burrow](https://bg3.wiki/wiki/Burrow_(Bulette)) (Action)
+[Burrow](../features/actions/burrow-bulette.md) (Action)
 
 Burrow into the ground to escape combat and recover hit points.
 
@@ -326,37 +326,37 @@ Burrow into the ground to escape combat and recover hit points.
 
 ### Honour Mode
 
-[Legendary Action: Shredding Scales](https://bg3.wiki/wiki/Legendary_Action:_Shredding_Scales)
+[Legendary Action: Shredding Scales](../features/passive/legendary-action-shredding-scales.md)
 
-Once per turn, the Bulette can spend a Legendary Action to use [Shredding Scales](https://bg3.wiki/wiki/Shredding_Scales) after being hit if its [Diamond Scales](https://bg3.wiki/wiki/Diamond_Scales_(condition)) are active.
+Once per turn, the Bulette can spend a Legendary Action to use [Shredding Scales](../features/actions/shredding-scales.md) after being hit if its [Diamond Scales](https://bg3.wiki/wiki/Diamond_Scales_(condition)) are active.
 
-[Shredding Scales](https://bg3.wiki/wiki/Shredding_Scales)
+[Shredding Scales](../features/actions/shredding-scales.md)
 
-Expel crystalline scales outward, possibly causing targets to [Bleed](https://bg3.wiki/wiki/Bleeding).
+Expel crystalline scales outward, possibly causing targets to [Bleed](../conditions/bleeding.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 3 m (10 ft) Radius
 - Recharge: Per turn
 
 ### Loot
 
-- [Bloodguzzler Garb](https://bg3.wiki/wiki/Bloodguzzler_Garb)
+- [Bloodguzzler Garb](../equipment/armour/bloodguzzler-garb.md)
 
 ### Tactics
 
-The Bulette's [Territorial](https://bg3.wiki/wiki/Territorial) passive feature causes them to prioritize other [monstrosity](https://bg3.wiki/wiki/Monstrosity) creatures. This can be used to the party's advantage when luring the Bulette to fight other creatures, such as [Hook Horrors](https://bg3.wiki/wiki/Hook_Horror_(creature)).
+The Bulette's [Territorial](../features/passive/territorial.md) passive feature causes them to prioritize other [monstrosity](monstrosity.md) creatures. This can be used to the party's advantage when luring the Bulette to fight other creatures, such as [Hook Horrors](hook-horror-creature.md).
 
 ## Notes
 
 - The Bulette in the Underdark has scripted appearances at X: 120 Y: -175 and X: 160 Y: -150.
-- The Bulette grants 150 [XP](https://bg3.wiki/wiki/Experience) when killed.
-- [Glut](https://bg3.wiki/wiki/Glut) can reanimate the Bulette. It is one of the toughest and highest-damage creatures that Glut can control; however, due to its large size, it may struggle to navigate tight areas and cannot climb ladders or similar devices.
-- Applying [Bone Chilled](https://bg3.wiki/wiki/Bone_Chilled) or [Arrow of Ilmater](https://bg3.wiki/wiki/Arrow_of_Ilmater_(condition)) to the Bulette before it uses [Burrow](https://bg3.wiki/wiki/Burrow_(Bulette)) prevents it from healing as it exits combat.
+- The Bulette grants 150 [XP](../core-rules/experience.md) when killed.
+- [Glut](glut.md) can reanimate the Bulette. It is one of the toughest and highest-damage creatures that Glut can control; however, due to its large size, it may struggle to navigate tight areas and cannot climb ladders or similar devices.
+- Applying [Bone Chilled](../conditions/bone-chilled.md) or [Arrow of Ilmater](../conditions/arrow-of-ilmater-condition.md) to the Bulette before it uses [Burrow](../features/actions/burrow-bulette.md) prevents it from healing as it exits combat.
 - The healing only restores its real hit points, not the temporary ones it has in Honour Mode.
-- [Command](https://bg3.wiki/wiki/Command) does not stop it from burrowing, but the Command applies when it next appears.
-- The Bulette is suggested to be the entity which speaks with the party when [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) is used on the [deep hole](https://bg3.wiki/wiki/A_deep_hole) in the Underdark.
-- [Polymorphing](https://bg3.wiki/wiki/Polymorph) the Bulette in Honour Mode does not remove its temporary hit points or its legendary action gained from Diamond Scales, but it prevents the Bulette from fighting back, allowing for the removal of Diamond Scales while the Bulette is defenceless.
+- [Command](../spells/level-1/command.md) does not stop it from burrowing, but the Command applies when it next appears.
+- The Bulette is suggested to be the entity which speaks with the party when [Speak with Animals](../spells/level-1/speak-with-animals.md) is used on the [deep hole](https://bg3.wiki/wiki/A_deep_hole) in the Underdark.
+- [Polymorphing](../spells/level-4/polymorph.md) the Bulette in Honour Mode does not remove its temporary hit points or its legendary action gained from Diamond Scales, but it prevents the Bulette from fighting back, allowing for the removal of Diamond Scales while the Bulette is defenceless.
 
 ## Bugs
 
-- In Honour Mode, any effect applied to a reanimated Bulette that contains a `Passive` within its code (for example, [Enlarge](https://bg3.wiki/wiki/Enlarge) or [Elixir of the Colossus](https://bg3.wiki/wiki/Elixir_of_the_Colossus)), regains its [Diamond Scales](https://bg3.wiki/wiki/Diamond_Scales) and allows the use of its Legendary Action [Shredding Scales](https://bg3.wiki/wiki/Shredding_Scales). This is due to the application of `Passive`s triggering the `OnCreate` functor context found in `DefaultStatus_Bulette_DiamondScales`.
+- In Honour Mode, any effect applied to a reanimated Bulette that contains a `Passive` within its code (for example, [Enlarge](../spells/level-2/enlarge.md) or [Elixir of the Colossus](../items/consumables/elixir-of-the-colossus.md)), regains its [Diamond Scales](../conditions/diamond-scales.md) and allows the use of its Legendary Action [Shredding Scales](../features/actions/shredding-scales.md). This is due to the application of `Passive`s triggering the `OnCreate` functor context found in `DefaultStatus_Bulette_DiamondScales`.

@@ -37,15 +37,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -95,7 +95,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -141,7 +141,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -187,7 +187,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -203,7 +203,7 @@ Male
 
 `Human_Commoner`
 
-**Burzenberg** is a [human](https://bg3.wiki/wiki/Human) civilian being who can be found in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three). He is being detained and "evaluated" by a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher).
+**Burzenberg** is a [human](../races/human.md) civilian being who can be found in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md). He is being detained and "evaluated" by a [Steel Watcher](../races/steel-watcher.md).
 
 > “ That walking teapot will never walk again, or my name isn't Burzenberg. „
 
@@ -213,6 +213,6 @@ Male
 
 ### Act Three
 
-Burzenberg can be found lined up against the wall beside [Courier Hara](https://bg3.wiki/wiki/Hara) and [Moorino](https://bg3.wiki/wiki/Moorino), being scanned for threats by the nearby Steel Watcher and [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) soldiers [Fist Larche](https://bg3.wiki/wiki/Larche), [Fist Nephel](https://bg3.wiki/wiki/Nephel), and [Fist Shargil](https://bg3.wiki/wiki/Shargil). He tells the party that he once stole an apple as a kid but hopes the Steel Watcher cannot detect it.
+Burzenberg can be found lined up against the wall beside [Courier Hara](hara.md) and [Moorino](moorino.md), being scanned for threats by the nearby Steel Watcher and [Flaming Fist](../lore/flaming-fist.md) soldiers [Fist Larche](larche.md), [Fist Nephel](nephel.md), and [Fist Shargil](shargil.md). He tells the party that he once stole an apple as a kid but hopes the Steel Watcher cannot detect it.
 
-After the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) is destroyed, Burzenberg remains at the same location but wonders why they are still there standing as the Steel Watcher is clearly broken. After a long rest, he disappears from the game along with the other civilians and Flaming Fist soldiers.
+After the [Steel Watch Foundry](../locations/steel-watch-foundry.md) is destroyed, Burzenberg remains at the same location but wonders why they are still there standing as the Steel Watcher is clearly broken. After a long rest, he disappears from the game along with the other civilians and Flaming Fist soldiers.

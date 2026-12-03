@@ -30,15 +30,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Zombie](https://bg3.wiki/wiki/Zombie)
+[Zombie](../races/zombie.md)
 
 - Balanced
 - Explorer
@@ -92,12 +92,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Undead Fortitude**](../features/passive/undead-fortitude.md)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Explorer Difficulty Stats
 
@@ -147,12 +147,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Undead Fortitude**](../features/passive/undead-fortitude.md)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Tactician Difficulty Stats
 
@@ -202,12 +202,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Undead Fortitude**](../features/passive/undead-fortitude.md)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Technical
 
@@ -223,15 +223,15 @@ wiki_categories:
 
 `Zombie`
 
-**Reanimated Corpses** are zombie [dwarves](https://bg3.wiki/wiki/Dwarf), resurrected by [Gekh Coal](https://bg3.wiki/wiki/Gekh_Coal) in the [Underdark](https://bg3.wiki/wiki/Underdark) to attack the party.
+**Reanimated Corpses** are zombie [dwarves](../races/dwarf.md), resurrected by [Gekh Coal](gekh-coal.md) in the [Underdark](../locations/underdark.md) to attack the party.
 
 ## Combat
 
-Gekh Coal usually casts [Animate Dead](https://bg3.wiki/wiki/Animate_Dead_(Gekh_Coal)) immediately on nearby shattered duergar corpses, reviving them as a Reanimated Corpse.
+Gekh Coal usually casts [Animate Dead](../spells/level-4/animate-dead-gekh-coal.md) immediately on nearby shattered duergar corpses, reviving them as a Reanimated Corpse.
 
 ### Attacks and actions
 
-[Slam](https://bg3.wiki/wiki/Slam_(Zombie)) (Action)
+[Slam](../features/actions/slam-zombie.md) (Action)
 
 Hit a target with your bare fists.
 

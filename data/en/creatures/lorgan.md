@@ -37,7 +37,7 @@ Male
 
 ### Faction
 
-[Church of Ilmater](https://bg3.wiki/wiki/Ilmater)
+[Church of Ilmater](ilmater.md)
 
 ### Occupation
 
@@ -47,19 +47,19 @@ Priest
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 - Balanced
 - Explorer
@@ -117,11 +117,11 @@ Priest
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -175,11 +175,11 @@ Priest
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -233,11 +233,11 @@ Priest
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -261,7 +261,7 @@ Priest
 
 `WYR_OpenHand_Priest`
 
-**Father Lorgan** was a cleric of [Ilmater](https://bg3.wiki/wiki/Ilmater) and a priest of the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple). His corpse is in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Father Lorgan** was a cleric of [Ilmater](ilmater.md) and a priest of the [Open Hand Temple](../locations/open-hand-temple.md). His corpse is in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Must protect... innocents... Ilmater's will „
 
@@ -269,7 +269,7 @@ Priest
 
 ## Overview
 
-If one or more party members approach the Open Hand Temple, they learn that its priest was cruelly murdered. The temple's second-in-charge, [Sister Yannis](https://bg3.wiki/wiki/Yannis), is arguing with [Investigator Valeria](https://bg3.wiki/wiki/Valeria) about the murder suspect. Valeria is convinced that Lorgan was killed by the refugee [Brilgor](https://bg3.wiki/wiki/Brilgor), but Yannis disagrees.
+If one or more party members approach the Open Hand Temple, they learn that its priest was cruelly murdered. The temple's second-in-charge, [Sister Yannis](yannis.md), is arguing with [Investigator Valeria](valeria.md) about the murder suspect. Valeria is convinced that Lorgan was killed by the refugee [Brilgor](brilgor.md), but Yannis disagrees.
 
 After Valeria leaves, Yannis asks the party to conduct a more thorough investigation, and informs them that the accused Brilgor was found dead alongside Lorgan.
 
@@ -277,19 +277,19 @@ After Valeria leaves, Yannis asks the party to conduct a more thorough investiga
 
 ### Act Three
 
-Father Lorgan's corpse is in the temple's infirmary at X: -59 Y: -23. The only thing which can be looted from it is [Lorgan's Chest Key](https://bg3.wiki/wiki/Lorgan%27s_Chest_Key).
+Father Lorgan's corpse is in the temple's infirmary at X: -59 Y: -23. The only thing which can be looted from it is [Lorgan's Chest Key](../items/other/lorgans-chest-key.md).
 
-If communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead), Father Lorgan reveals that he attempted to help the refugees in accordance with Ilmater's teachings, but he hid many of his actions because he knew many others in the temple would disapprove (such as [Brother Bill](https://bg3.wiki/wiki/Bill)).
+If communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md), Father Lorgan reveals that he attempted to help the refugees in accordance with Ilmater's teachings, but he hid many of his actions because he knew many others in the temple would disapprove (such as [Brother Bill](bill.md)).
 
-Lorgan reveals that he was killed while hiding Brilgor from [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) guards in the caves beneath the temple. His murderer was a dwarf dressed in red, who used a paralytic poison on him. Brilgor's corpse can corroborate the murderer's physical description. If the party interrogates a dead [doppelganger](https://bg3.wiki/wiki/Doppelganger) in the caves, the corpse confirms this description and names the killer as [Dolor](https://bg3.wiki/wiki/Dolor).[1]
+Lorgan reveals that he was killed while hiding Brilgor from [Flaming Fist](../lore/flaming-fist.md) guards in the caves beneath the temple. His murderer was a dwarf dressed in red, who used a paralytic poison on him. Brilgor's corpse can corroborate the murderer's physical description. If the party interrogates a dead [doppelganger](../races/doppelganger.md) in the caves, the corpse confirms this description and names the killer as [Dolor](dolor.md).[1]
 
 ### Loot
 
-Lorgan's [chest key](https://bg3.wiki/wiki/Lorgan%27s_Chest_Key) is on his corpse, and unlocks one of the chests in the temple's dormitories at X: -91 Y: -1. Upon opening the chest and passing a DC 10 [Investigation](https://bg3.wiki/wiki/Investigation) [Check](https://bg3.wiki/wiki/Ability_check), a false bottom in the chest is revealed to contain Lorgan's personal diary, [Confessions, Vol. 1, Father Lorgan](https://bg3.wiki/wiki/Confessions,_Vol._1,_Father_Lorgan). Diary entries show that Lorgan's faith remained steadfast.
+Lorgan's [chest key](../items/other/lorgans-chest-key.md) is on his corpse, and unlocks one of the chests in the temple's dormitories at X: -91 Y: -1. Upon opening the chest and passing a DC 10 [Investigation](../core-rules/skills/investigation.md) [Check](../core-rules/abilities.md), a false bottom in the chest is revealed to contain Lorgan's personal diary, [Confessions, Vol. 1, Father Lorgan](../items/books/confessions-vol-1-father-lorgan.md). Diary entries show that Lorgan's faith remained steadfast.
 
 ## Speak with Dead
 
-Father Lorgan's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Father Lorgan's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [2]
 
@@ -324,16 +324,16 @@ Father Lorgan's corpse can be communed with using [Speak with Dead](https://bg3.
 
 ## Related literature
 
-- [Address Book](https://bg3.wiki/wiki/Address_Book)
-- [Confessions, Vol. 1, Father Lorgan](https://bg3.wiki/wiki/Confessions,_Vol._1,_Father_Lorgan)
-- [Meditations, Vol. 1, Father Lorgan](https://bg3.wiki/wiki/Meditations,_Vol._1,_Father_Lorgan)
-- [On the Weary, Vol. 1, Father Lorgan](https://bg3.wiki/wiki/On_the_Weary,_Vol._1,_Father_Lorgan)
+- [Address Book](../items/books/address-book.md)
+- [Confessions, Vol. 1, Father Lorgan](../items/books/confessions-vol-1-father-lorgan.md)
+- [Meditations, Vol. 1, Father Lorgan](../items/books/meditations-vol-1-father-lorgan.md)
+- [On the Weary, Vol. 1, Father Lorgan](../items/books/on-the-weary-vol-1-father-lorgan.md)
 
 ## Related quests
 
-- [Solve the Open Hand Temple Murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders)
+- [Solve the Open Hand Temple Murders](../quests/solve-the-open-hand-temple-murders.md)
 
 ## Notes and references
 
-1. ↑ Corpses of other refugees who probably received Father Lorgan's aid are deeper in the caves (above the cragged rock near ritual murder scene). They do not respond to [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+1. ↑ Corpses of other refugees who probably received Father Lorgan's aid are deeper in the caves (above the cragged rock near ritual murder scene). They do not respond to [Speak with Dead](../spells/level-3/speak-with-dead.md).
 2. ↑ Dialogue file: [Act3/Wyrm/WYR_OpenHand_FatherLorgan_Dead](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_OpenHand_FatherLorgan_Dead.html)

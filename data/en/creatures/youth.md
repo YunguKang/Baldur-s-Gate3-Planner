@@ -29,21 +29,21 @@ wiki_categories:
 
 ### Faction
 
-[Githyanki (faction)](https://bg3.wiki/wiki/Githyanki_(faction))
+[Githyanki (faction)](../lore/githyanki-faction.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 - Balanced
 - Explorer
@@ -85,7 +85,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -123,7 +123,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -161,22 +161,22 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Githyanki youth** are an archetype of [githyanki](https://bg3.wiki/wiki/Githyanki) [NPC](https://bg3.wiki/wiki/NPC) encountered throughout *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. They are all in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek).
+**Githyanki youth** are an archetype of [githyanki](../races/githyanki.md) [NPC](../core-rules/non-player-characters.md) encountered throughout *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They are all in [Crèche Y'llek](../locations/creche-yllek.md).
 
 ## Named githyanki youth
 
 ### Crèche Y'llek
 
-- [Youth Astyl](https://bg3.wiki/wiki/Astyl)
-- [Youth Ba'akreth](https://bg3.wiki/wiki/Ba%27akreth)
-- [Youth Dyrr'kas](https://bg3.wiki/wiki/Dyrr%27kas)
-- [Youth Mirya'al](https://bg3.wiki/wiki/Mirya%27al)
-- [Youth Pyrindath](https://bg3.wiki/wiki/Pyrindath)
-- [Youth Qun'irel](https://bg3.wiki/wiki/Qun%27irel)
-- [Youth Rheg'zel](https://bg3.wiki/wiki/Rheg%27zel)
-- [Youth Tra'an](https://bg3.wiki/wiki/Tra%27an)
-- [Youth Varrl](https://bg3.wiki/wiki/Varrl)
-- [Youth Vis'kiir](https://bg3.wiki/wiki/Vis%27kiir)
-- [Youth Zar'a'ath](https://bg3.wiki/wiki/Zar%27a%27ath)
+- [Youth Astyl](astyl.md)
+- [Youth Ba'akreth](baakreth.md)
+- [Youth Dyrr'kas](dyrrkas.md)
+- [Youth Mirya'al](miryaal.md)
+- [Youth Pyrindath](pyrindath.md)
+- [Youth Qun'irel](qunirel.md)
+- [Youth Rheg'zel](rhegzel.md)
+- [Youth Tra'an](traan.md)
+- [Youth Varrl](varrl.md)
+- [Youth Vis'kiir](viskiir.md)
+- [Youth Zar'a'ath](zaraath.md)

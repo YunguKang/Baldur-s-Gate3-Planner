@@ -32,11 +32,11 @@ wiki_categories:
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ### Hometown
 
-[Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+[Emerald Grove](../locations/emerald-grove.md)
 
 ## Stats
 
@@ -46,11 +46,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Squirrel](https://bg3.wiki/wiki/Squirrel)
+[Squirrel](squirrel.md)
 
 - Balanced
 - Explorer
@@ -184,7 +184,7 @@ wiki_categories:
 
 `Squirrel`
 
-**Timber** is a squirrel in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Timber** is a squirrel in the [Emerald Grove](../locations/emerald-grove.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Get out! „
 
@@ -194,7 +194,7 @@ wiki_categories:
 
 ### Act One
 
-Timber patrols the area of the Emerald Grove below [Nadira](https://bg3.wiki/wiki/Nadira), at the top of the elevator above the Sacred Pool. If a character without [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) active interacts with her, she immediately bites them (but inflicts no damage) for trespassing on her territory.
+Timber patrols the area of the Emerald Grove below [Nadira](nadira.md), at the top of the elevator above the Sacred Pool. If a character without [Speak with Animals](../spells/level-1/speak-with-animals.md) active interacts with her, she immediately bites them (but inflicts no damage) for trespassing on her territory.
 
 The party can choose to either kick the squirrel or study her behaviour.
 
@@ -228,13 +228,13 @@ If using Speak with Animals, she tells the party immediately that this is her te
 - [WIZARD] [WARLOCK] [SORCERER] [INTIMIDATION] One word and I can fry you to a crisp. (DC 5)
 - [BARD] [INTIMIDATION] Let me pass, or I'll spread word about this wonderful patch of land ripe for the taking. (DC 5)
 
-Successfully passing all ability checks grants a [Hyena Ear](https://bg3.wiki/wiki/Hyena_Ear) and results in a compromise between the party and Timber.
+Successfully passing all ability checks grants a [Hyena Ear](../items/other/hyena-ear.md) and results in a compromise between the party and Timber.
 
 ### Dark Urge
 
-If [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge) is chosen as [Origin](https://bg3.wiki/wiki/Origin), interacting with Timber without Speak with Animals will automatically result in her death. If Speak with Animals is active, choosing the dialogue option *Last words I won't remember* will kill the squirrel without a check.
+If [The Dark Urge](the-dark-urge-origin.md) is chosen as [Origin](../character-creation/origins.md), interacting with Timber without Speak with Animals will automatically result in her death. If Speak with Animals is active, choosing the dialogue option *Last words I won't remember* will kill the squirrel without a check.
 
-Regardless, killing Timber earns [Indulge Thine Appetites](https://bg3.wiki/wiki/Inspiration) for the [Haunted One](https://bg3.wiki/wiki/Haunted_One) background.
+Regardless, killing Timber earns [Indulge Thine Appetites](../core-rules/inspiration.md) for the [Haunted One](../backgrounds/haunted-one.md) background.
 
 ## Companion approval
 

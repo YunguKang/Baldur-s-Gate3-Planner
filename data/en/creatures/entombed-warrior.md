@@ -31,15 +31,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -89,7 +89,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -177,25 +177,25 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Entombed Warrior** is an [Undead](https://bg3.wiki/wiki/Undead) creature in Baldur's Gate 3.
+**Entombed Warrior** is an [Undead](../races/undead.md) creature in Baldur's Gate 3.
 
 ## Involvement
 
-An Entombed Warrior is in the [Dank Crypt](https://bg3.wiki/wiki/Dank_Crypt) in [Act One](https://bg3.wiki/wiki/Act_One). As a skeleton, it is [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage and [Immune](https://bg3.wiki/wiki/Immune) to [Poison](https://bg3.wiki/wiki/Poison).
+An Entombed Warrior is in the [Dank Crypt](../locations/overgrown-ruins.md) in [Act One](../quests/acts/act-one.md). As a skeleton, it is [Vulnerable](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage and [Immune](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Scimitar](https://bg3.wiki/wiki/Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Scimitar](../equipment/weapons/scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -203,4 +203,4 @@ Throws a sharp stone at a foe.
 
 ## Notes
 
-- Although not displayed in-game, this creature has [Darkvision](https://bg3.wiki/wiki/Darkvision).
+- Although not displayed in-game, this creature has [Darkvision](../features/passive/darkvision.md).

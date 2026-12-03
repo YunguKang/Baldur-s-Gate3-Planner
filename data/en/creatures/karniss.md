@@ -41,25 +41,25 @@ Male
 
 ### Role
 
-[Moonlantern](https://bg3.wiki/wiki/Moonlantern) bearer
+[Moonlantern](../equipment/weapons/moonlantern.md) bearer
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Drider](https://bg3.wiki/wiki/Drider)
+[Drider](../races/drider.md)
 
 - Balanced
 - Explorer
@@ -114,20 +114,20 @@ Male
 
 ## Conditions
 
-- [**Spindleweb Fanaticism**](https://bg3.wiki/wiki/Spindleweb_Fanaticism)• Affected entity and its allies deal an additional 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage, as long as it isn't [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).<br>• The entity's movement speed is also increased by 3 m (10 ft).
+- [**Spindleweb Fanaticism**](../conditions/spindleweb-fanaticism.md)• Affected entity and its allies deal an additional 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage, as long as it isn't [Incapacitated](../conditions/incapacitated-condition.md).<br>• The entity's movement speed is also increased by 3 m (10 ft).
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Dark Devotion**](https://bg3.wiki/wiki/Dark_Devotion)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dual Wielder**](https://bg3.wiki/wiki/Dual_Wielder)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](https://bg3.wiki/wiki/Two-Handed).
-- [**Improved Critical Hit**](https://bg3.wiki/wiki/Improved_Critical_Hit)The number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1. This effect can stack.
-- [**Multiattack: Wounded Target**](https://bg3.wiki/wiki/Multiattack:_Wounded_Target)The drider can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Drider)) if its target has fewer than all of its [hit points](https://bg3.wiki/wiki/Hit_Points).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sting The Helpless**](https://bg3.wiki/wiki/Sting_The_Helpless)A [Drow](https://bg3.wiki/wiki/Drow) wielding this weapon deals an additional 1d4 [Poison](https://bg3.wiki/wiki/Poison) against [Restrained](https://bg3.wiki/wiki/Restrained_(condition)) targets.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Dark Devotion**](../features/passive/dark-devotion.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dual Wielder**](../features/passive/dual-wielder.md)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](../equipment/weapon-properties/two-handed.md).
+- [**Improved Critical Hit**](../features/passive/improved-critical-hit.md)The number you need to roll a [Critical Hit](../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack.
+- [**Multiattack: Wounded Target**](../features/passive/multiattack-wounded-target.md)The drider can [Multiattack](../features/actions/multiattack-drider.md) if its target has fewer than all of its [hit points](../core-rules/hit-points.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sting The Helpless**](../features/passive/sting-the-helpless.md)A [Drow](../races/drow.md) wielding this weapon deals an additional 1d4 [Poison](../core-rules/damage-types/poison.md) against [Restrained](../conditions/restrained.md) targets.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Explorer Difficulty Stats
 
@@ -177,20 +177,20 @@ Male
 
 ## Conditions
 
-- [**Spindleweb Fanaticism**](https://bg3.wiki/wiki/Spindleweb_Fanaticism)• Affected entity and its allies deal an additional 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage, as long as it isn't [Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).<br>• The entity's movement speed is also increased by 3 m (10 ft).
+- [**Spindleweb Fanaticism**](../conditions/spindleweb-fanaticism.md)• Affected entity and its allies deal an additional 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage, as long as it isn't [Incapacitated](../conditions/incapacitated-condition.md).<br>• The entity's movement speed is also increased by 3 m (10 ft).
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Dark Devotion**](https://bg3.wiki/wiki/Dark_Devotion)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dual Wielder**](https://bg3.wiki/wiki/Dual_Wielder)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](https://bg3.wiki/wiki/Two-Handed).
-- [**Improved Critical Hit**](https://bg3.wiki/wiki/Improved_Critical_Hit)The number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1. This effect can stack.
-- [**Multiattack: Wounded Target**](https://bg3.wiki/wiki/Multiattack:_Wounded_Target)The drider can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Drider)) if its target has fewer than all of its [hit points](https://bg3.wiki/wiki/Hit_Points).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sting The Helpless**](https://bg3.wiki/wiki/Sting_The_Helpless)A [Drow](https://bg3.wiki/wiki/Drow) wielding this weapon deals an additional 1d4 [Poison](https://bg3.wiki/wiki/Poison) against [Restrained](https://bg3.wiki/wiki/Restrained_(condition)) targets.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Dark Devotion**](../features/passive/dark-devotion.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dual Wielder**](../features/passive/dual-wielder.md)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](../equipment/weapon-properties/two-handed.md).
+- [**Improved Critical Hit**](../features/passive/improved-critical-hit.md)The number you need to roll a [Critical Hit](../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack.
+- [**Multiattack: Wounded Target**](../features/passive/multiattack-wounded-target.md)The drider can [Multiattack](../features/actions/multiattack-drider.md) if its target has fewer than all of its [hit points](../core-rules/hit-points.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sting The Helpless**](../features/passive/sting-the-helpless.md)A [Drow](../races/drow.md) wielding this weapon deals an additional 1d4 [Poison](../core-rules/damage-types/poison.md) against [Restrained](../conditions/restrained.md) targets.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Tactician Difficulty Stats
 
@@ -240,21 +240,21 @@ Male
 
 ## Conditions
 
-- [**Spindleweb Fanaticism**](https://bg3.wiki/wiki/Spindleweb_Fanaticism_(Tactician))• Affected entity and its allies deal an additional 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage.<br>• Nearby enemies receive [Spindleweb Skepticism](https://bg3.wiki/wiki/Spindleweb_Skepticism).<br>• The entity's movement speed is also increased by 3 m (10 ft).
+- [**Spindleweb Fanaticism**](../conditions/spindleweb-fanaticism-tactician.md)• Affected entity and its allies deal an additional 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage.<br>• Nearby enemies receive [Spindleweb Skepticism](../conditions/spindleweb-skepticism.md).<br>• The entity's movement speed is also increased by 3 m (10 ft).
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Cull the Weak**](https://bg3.wiki/wiki/Cull_the_Weak_(Drider))+2d6 damage to targets below 50% HP.
-- [**Dark Devotion**](https://bg3.wiki/wiki/Dark_Devotion)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dual Wielder**](https://bg3.wiki/wiki/Dual_Wielder)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](https://bg3.wiki/wiki/Two-Handed).
-- [**Improved Critical Hit**](https://bg3.wiki/wiki/Improved_Critical_Hit)The number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1. This effect can stack.
-- [**Multiattack: Wounded Target**](https://bg3.wiki/wiki/Multiattack:_Wounded_Target)The drider can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Drider)) if its target has fewer than all of its [hit points](https://bg3.wiki/wiki/Hit_Points).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sting The Helpless**](https://bg3.wiki/wiki/Sting_The_Helpless)A [Drow](https://bg3.wiki/wiki/Drow) wielding this weapon deals an additional 1d4 [Poison](https://bg3.wiki/wiki/Poison) against [Restrained](https://bg3.wiki/wiki/Restrained_(condition)) targets.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Cull the Weak**](../features/passive/cull-the-weak-drider.md)+2d6 damage to targets below 50% HP.
+- [**Dark Devotion**](../features/passive/dark-devotion.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dual Wielder**](../features/passive/dual-wielder.md)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](../equipment/weapon-properties/two-handed.md).
+- [**Improved Critical Hit**](../features/passive/improved-critical-hit.md)The number you need to roll a [Critical Hit](../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack.
+- [**Multiattack: Wounded Target**](../features/passive/multiattack-wounded-target.md)The drider can [Multiattack](../features/actions/multiattack-drider.md) if its target has fewer than all of its [hit points](../core-rules/hit-points.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sting The Helpless**](../features/passive/sting-the-helpless.md)A [Drow](../races/drow.md) wielding this weapon deals an additional 1d4 [Poison](../core-rules/damage-types/poison.md) against [Restrained](../conditions/restrained.md) targets.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Honour Difficulty Stats
 
@@ -304,22 +304,22 @@ Male
 
 ## Conditions
 
-- [**Spindleweb Fanaticism**](https://bg3.wiki/wiki/Spindleweb_Fanaticism_(Tactician))• Affected entity and its allies deal an additional 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage.<br>• Nearby enemies receive [Spindleweb Skepticism](https://bg3.wiki/wiki/Spindleweb_Skepticism).<br>• The entity's movement speed is also increased by 3 m (10 ft).
+- [**Spindleweb Fanaticism**](../conditions/spindleweb-fanaticism-tactician.md)• Affected entity and its allies deal an additional 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage.<br>• Nearby enemies receive [Spindleweb Skepticism](../conditions/spindleweb-skepticism.md).<br>• The entity's movement speed is also increased by 3 m (10 ft).
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Cull the Weak**](https://bg3.wiki/wiki/Cull_the_Weak_(Drider))+2d6 damage to targets below 50% HP.
-- [**Dark Devotion**](https://bg3.wiki/wiki/Dark_Devotion)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dual Wielder**](https://bg3.wiki/wiki/Dual_Wielder)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](https://bg3.wiki/wiki/Two-Handed).
-- [**Improved Critical Hit**](https://bg3.wiki/wiki/Improved_Critical_Hit)The number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1. This effect can stack.
-- [**Legendary Action: Fanatic Retaliation**](https://bg3.wiki/wiki/Legendary_Action:_Fanatic_Retaliation)Once per round when a [Spindleweb Fanatic](https://bg3.wiki/wiki/Spindleweb_Fanatic_(condition)) is killed, Kar'niss can use a Legendary Action to possibly deal 6d10 [Psychic](https://bg3.wiki/wiki/Psychic) and [Silence](https://bg3.wiki/wiki/Silenced_(condition)) the attacker.
-- [**Multiattack: Wounded Target**](https://bg3.wiki/wiki/Multiattack:_Wounded_Target)The drider can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Drider)) if its target has fewer than all of its [hit points](https://bg3.wiki/wiki/Hit_Points).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sting The Helpless**](https://bg3.wiki/wiki/Sting_The_Helpless)A [Drow](https://bg3.wiki/wiki/Drow) wielding this weapon deals an additional 1d4 [Poison](https://bg3.wiki/wiki/Poison) against [Restrained](https://bg3.wiki/wiki/Restrained_(condition)) targets.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Cull the Weak**](../features/passive/cull-the-weak-drider.md)+2d6 damage to targets below 50% HP.
+- [**Dark Devotion**](../features/passive/dark-devotion.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dual Wielder**](../features/passive/dual-wielder.md)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](../equipment/weapon-properties/two-handed.md).
+- [**Improved Critical Hit**](../features/passive/improved-critical-hit.md)The number you need to roll a [Critical Hit](../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack.
+- [**Legendary Action: Fanatic Retaliation**](../features/passive/legendary-action-fanatic-retaliation.md)Once per round when a [Spindleweb Fanatic](https://bg3.wiki/wiki/Spindleweb_Fanatic_(condition)) is killed, Kar'niss can use a Legendary Action to possibly deal 6d10 [Psychic](../core-rules/damage-types/psychic.md) and [Silence](../conditions/silenced.md) the attacker.
+- [**Multiattack: Wounded Target**](../features/passive/multiattack-wounded-target.md)The drider can [Multiattack](../features/actions/multiattack-drider.md) if its target has fewer than all of its [hit points](../core-rules/hit-points.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sting The Helpless**](../features/passive/sting-the-helpless.md)A [Drow](../races/drow.md) wielding this weapon deals an additional 1d4 [Poison](../core-rules/damage-types/poison.md) against [Restrained](../conditions/restrained.md) targets.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Technical
 
@@ -339,7 +339,7 @@ Male
 
 `SCL_Drider`
 
-**Kar'niss** is a [drider](https://bg3.wiki/wiki/Drider) in service of the [Absolute](https://bg3.wiki/wiki/Absolute), whom he now serves after being cast out by [Lolth, the Queen of Spiders](https://bg3.wiki/wiki/Lolth).
+**Kar'niss** is a [drider](../races/drider.md) in service of the [Absolute](../unsorted/absolute.md), whom he now serves after being cast out by [Lolth, the Queen of Spiders](lolth.md).
 
 > “ They must keep up. The shadows are hungry. „
 
@@ -347,7 +347,7 @@ Male
 
 ## Overview
 
-Kar'niss is a key character involved in the questline [Seek Protection from the Shadow Curse](https://bg3.wiki/wiki/Seek_Protection_from_the_Shadow_Curse), since he carries a [Moonlantern](https://bg3.wiki/wiki/Moonlantern) that holds the trapped pixie [Dolly Dolly Dolly](https://bg3.wiki/wiki/Dolly_Dolly_Dolly). He believes anyone who perishes to the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) makes it stronger, and is starkly opposed to 'feeding' it.
+Kar'niss is a key character involved in the questline [Seek Protection from the Shadow Curse](../quests/seek-protection-from-the-shadow-curse.md), since he carries a [Moonlantern](../equipment/weapons/moonlantern.md) that holds the trapped pixie [Dolly Dolly Dolly](dolly-dolly-dolly.md). He believes anyone who perishes to the [Shadow Curse](../conditions/shadow-curse-condition.md) makes it stronger, and is starkly opposed to 'feeding' it.
 
 ## Involvement
 
@@ -355,49 +355,49 @@ Kar'niss is a key character involved in the questline [Seek Protection from the 
 
 #### Arriving from the Rosymorn Monastery Trail
 
-If the party enters the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) from the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail), a dialogue with a [Goblin Brawler](https://bg3.wiki/wiki/Rizzle) begins. She is patrolling the entrance and gives the party brief instructions on safety measures while within the curse. A [Torch](https://bg3.wiki/wiki/Torch) is automatically given to each party member, but not equipped.
+If the party enters the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) from the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md), a dialogue with a [Goblin Brawler](rizzle.md) begins. She is patrolling the entrance and gives the party brief instructions on safety measures while within the curse. A [Torch](../equipment/weapons/torch.md) is automatically given to each party member, but not equipped.
 
-She directs the party south to the Absolute followers' temporary camp, where [Kansif](https://bg3.wiki/wiki/Kansif) and others are waiting for [True Souls](https://bg3.wiki/wiki/True_Soul) to arrive and summon the guide. The party can use a [Spider's Lyre](https://bg3.wiki/wiki/Spider%27s_Lyre) to summon Kar'niss, then [follow the convoy](https://bg3.wiki/wiki/Follow_the_Convoy) to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). The convoy is then ambushed by the [Harpers](https://bg3.wiki/wiki/Harpers) midway, and the party has the choice to side with either the convoy or the Harpers. Either choice leads to a combat encounter with the other group. Regardless of which side the party picks, participating in the fight grants the [Centennial Rivalries](https://bg3.wiki/wiki/Soldier#Centennial_Rivalries) inspiration to characters with the [Soldier](https://bg3.wiki/wiki/Soldier) background.
+She directs the party south to the Absolute followers' temporary camp, where [Kansif](kansif.md) and others are waiting for [True Souls](../unsorted/absolute.md) to arrive and summon the guide. The party can use a [Spider's Lyre](../items/other/spiders-lyre.md) to summon Kar'niss, then [follow the convoy](../quests/follow-the-convoy.md) to [Moonrise Towers](../locations/moonrise-towers.md). The convoy is then ambushed by the [Harpers](../lore/harpers.md) midway, and the party has the choice to side with either the convoy or the Harpers. Either choice leads to a combat encounter with the other group. Regardless of which side the party picks, participating in the fight grants the [Centennial Rivalries](../backgrounds/soldier.md) inspiration to characters with the [Soldier](../backgrounds/soldier.md) background.
 
 If the party avoids the Absolute followers' temporary camp and instead proceeds directly west to the large ruined building where the ambush takes place, the convoy arrives in the same cutscene as when the party arrives from the Underdark, described below.
 
 #### Arriving from the Underdark
 
-If the party arrive from [Grymforge](https://bg3.wiki/wiki/Grymforge) and reach a large ruined building at X: 10 Y: -15, the convoy arrives in a cutscene, and the Harpers are absent; the party can then reveal themselves or hide. If they initially stay hidden, Kar'niss murders [Vez](https://bg3.wiki/wiki/Vez) in anger, as she is about to leave the light and feed the Shadow Curse further. If the party reveal themselves, they can follow the convoy to Moonrise Towers without issue, attack the convoy, or pass several ability checks using [Deception](https://bg3.wiki/wiki/Deception) or [Intimidation](https://bg3.wiki/wiki/Intimidation) to get the [Moonlantern](https://bg3.wiki/wiki/Moonlantern) for themselves.
+If the party arrive from [Grymforge](../locations/grymforge.md) and reach a large ruined building at X: 10 Y: -15, the convoy arrives in a cutscene, and the Harpers are absent; the party can then reveal themselves or hide. If they initially stay hidden, Kar'niss murders [Vez](vez.md) in anger, as she is about to leave the light and feed the Shadow Curse further. If the party reveal themselves, they can follow the convoy to Moonrise Towers without issue, attack the convoy, or pass several ability checks using [Deception](../core-rules/skills/deception.md) or [Intimidation](../core-rules/skills/intimidation.md) to get the [Moonlantern](../equipment/weapons/moonlantern.md) for themselves.
 
-It is possible to avoid this scene by jumping up to a smaller ruined building along the eastern side to reach Kansif, and then summon the convoy as if the party had arrived from the Rosymorn Monastery Trail. Once the party speak with [Gronag](https://bg3.wiki/wiki/Gronag), the mid-transit caravan cutscene no longer triggers without the Harpers.
+It is possible to avoid this scene by jumping up to a smaller ruined building along the eastern side to reach Kansif, and then summon the convoy as if the party had arrived from the Rosymorn Monastery Trail. Once the party speak with [Gronag](gronag.md), the mid-transit caravan cutscene no longer triggers without the Harpers.
 
 #### Harper ambush
 
-Finally the party may encounter Kar'niss' caravan mid-transit alongside the Harpers to ambush them and claim the lantern as part of a quest [Seek Protection from the Shadow Curse](https://bg3.wiki/wiki/Seek_Protection_from_the_Shadow_Curse) given by [Jaheira](https://bg3.wiki/wiki/Jaheira) at [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). The party can choose to follow the convoy to Moonrise, kill Kar'niss and his followers to take his lantern, or convince him through dialogue to relinquish it and walk away to their deaths. Disarming Kar'niss causes him to drop the Moonlantern. Picking it up afterwards grants the inspiration [Shiny Trinkets and Baubles](https://bg3.wiki/wiki/Criminal#Shiny_Trinkets_and_Baubles) ([Criminal](https://bg3.wiki/wiki/Criminal) background) and opens the possibility to interact with [Dolly Thrice](https://bg3.wiki/wiki/Dolly_Dolly_Dolly) trapped inside.
+Finally the party may encounter Kar'niss' caravan mid-transit alongside the Harpers to ambush them and claim the lantern as part of a quest [Seek Protection from the Shadow Curse](../quests/seek-protection-from-the-shadow-curse.md) given by [Jaheira](jaheira.md) at [Last Light Inn](../locations/last-light-inn.md). The party can choose to follow the convoy to Moonrise, kill Kar'niss and his followers to take his lantern, or convince him through dialogue to relinquish it and walk away to their deaths. Disarming Kar'niss causes him to drop the Moonlantern. Picking it up afterwards grants the inspiration [Shiny Trinkets and Baubles](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background) and opens the possibility to interact with [Dolly Thrice](dolly-dolly-dolly.md) trapped inside.
 
-If Kar'niss and his convoy are convinced to leave without the Moonlantern, they can later be encountered as [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)) in [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town), wandering between the statue of [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) in the central square and north end of the bridge to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). They are automatically hostile to the party in this form and can only be fought, although Kar'niss still appears as [Temporarily Hostile](https://bg3.wiki/wiki/Temporarily_Hostile) if attacked. If the party approaches them carelessly, several [Shadows](https://bg3.wiki/wiki/Shadow_(creature)) and undead [Harpers](https://bg3.wiki/wiki/Harpers) who are ambushing to the north of the said statue may also join the fight.
+If Kar'niss and his convoy are convinced to leave without the Moonlantern, they can later be encountered as [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md) in [Reithwin Town](../locations/reithwin-town.md), wandering between the statue of [Ketheric Thorm](ketheric-thorm.md) in the central square and north end of the bridge to [Moonrise Towers](../locations/moonrise-towers.md). They are automatically hostile to the party in this form and can only be fought, although Kar'niss still appears as [Temporarily Hostile](../conditions/temporarily-hostile.md) if attacked. If the party approaches them carelessly, several [Shadows](shadow-creature.md) and undead [Harpers](../lore/harpers.md) who are ambushing to the north of the said statue may also join the fight.
 
 If Kar'niss survives the journey to Moonrise Towers, he runs up the tower to seek the Absolute's blessing on the rooftop. The party members may also receive one or both of the following inspirations:
 
-- [Fly-Swatter](https://bg3.wiki/wiki/Haunted_One#Fly-Swatter) ([Haunted One](https://bg3.wiki/wiki/Haunted_One) background)
-- [Odd Entourage](https://bg3.wiki/wiki/Noble#Odd_Entourage) ([Noble](https://bg3.wiki/wiki/Noble) background)
+- [Fly-Swatter](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background)
+- [Odd Entourage](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background)
 
-If the convoy reached Moonrise Towers, Kar'niss can later be encountered one final time as he fights alongside Ketheric when the party storms the tower at the end of [Act Two](https://bg3.wiki/wiki/Act_Two).
+If the convoy reached Moonrise Towers, Kar'niss can later be encountered one final time as he fights alongside Ketheric when the party storms the tower at the end of [Act Two](../quests/acts/act-two.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Cruel Sting](https://bg3.wiki/wiki/Cruel_Sting)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Cruel Sting](../equipment/weapons/cruel-sting.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Drider)) (Action) – [Cruel Sting](https://bg3.wiki/wiki/Cruel_Sting)
+[Multiattack](../features/actions/multiattack-drider.md) (Action) – [Cruel Sting](../equipment/weapons/cruel-sting.md)
 
-Target must be below its maximum [hit points](https://bg3.wiki/wiki/Hit_Points).
+Target must be below its maximum [hit points](../core-rules/hit-points.md).
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Sanctuary](https://bg3.wiki/wiki/Sanctuary) (Bonus Action + Level 1 Spell Slot)
+[Sanctuary](../spells/level-1/sanctuary.md) (Bonus Action + Level 1 Spell Slot)
 
 You or an ally cannot be targeted until you attack or harm a creature. You can still take damage from area spells.
 
@@ -405,7 +405,7 @@ Until the affected entity attacks or harms another creature, it cannot be target
 
 - Range: 18 m (60 ft)
 
-[Venom Claws](https://bg3.wiki/wiki/Venom_Claws) (Action)
+[Venom Claws](../features/actions/venom-claws.md) (Action)
 
 Lash out with venomous claws.
 
@@ -413,48 +413,48 @@ Lash out with venomous claws.
 
 ### Tactician and Honour Mode
 
-[Spindleweb Sanctuary](https://bg3.wiki/wiki/Spindleweb_Sanctuary) (Bonus Action + Level 4 Spell Slot)
+[Spindleweb Sanctuary](../spells/level-5/spindleweb-sanctuary.md) (Bonus Action + Level 4 Spell Slot)
 
-Protect yourself from attackers in the Absolute's gaze. If you attack or harm another creature, the sanctuary shatters, dealing 3d8 [Psychic](https://bg3.wiki/wiki/Psychic) to nearby creatures.
+Protect yourself from attackers in the Absolute's gaze. If you attack or harm another creature, the sanctuary shatters, dealing 3d8 [Psychic](../core-rules/damage-types/psychic.md) to nearby creatures.
 
 Until the affected entity attacks or harms another creature, it cannot be targeted by enemy attacks. However, it can still take damage from spells that influence a larger area.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 3 m (10 ft) Radius
 - Pushes: 4 m (13 ft)
 
 ### Honour Mode
 
-[Fanatic Retaliation](https://bg3.wiki/wiki/Fanatic_Retaliation)
+[Fanatic Retaliation](../spells/level-3/fanatic-retaliation.md)
 
-Avenge a fallen [Spindleweb Fanatic](https://bg3.wiki/wiki/Spindleweb_Fanatic) with a psionic barrage that can [Silence](https://bg3.wiki/wiki/Silenced) its killer.
+Avenge a fallen [Spindleweb Fanatic](../conditions/spindleweb-fanatic.md) with a psionic barrage that can [Silence](../conditions/silenced.md) its killer.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Allies
 
-- [Bedi](https://bg3.wiki/wiki/Bedi)
-- [Brawler Vez](https://bg3.wiki/wiki/Vez)
-- [Kansif](https://bg3.wiki/wiki/Kansif)
-- [Sharp-Eye Lora](https://bg3.wiki/wiki/Lora_(goblin))
-- [Warrior Gronag](https://bg3.wiki/wiki/Gronag)
+- [Bedi](bedi.md)
+- [Brawler Vez](vez.md)
+- [Kansif](kansif.md)
+- [Sharp-Eye Lora](lora-goblin.md)
+- [Warrior Gronag](gronag.md)
 
 ### Loot
 
-- [Cruel Sting](https://bg3.wiki/wiki/Cruel_Sting)[1]
-- [Moonlantern](https://bg3.wiki/wiki/Moonlantern)
+- [Cruel Sting](../equipment/weapons/cruel-sting.md)[1]
+- [Moonlantern](../equipment/weapons/moonlantern.md)
 
 ## Related quests
 
-- [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy)
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Seek Protection from the Shadow Curse](https://bg3.wiki/wiki/Seek_Protection_from_the_Shadow_Curse)
+- [Follow the Convoy](../quests/follow-the-convoy.md)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Seek Protection from the Shadow Curse](../quests/seek-protection-from-the-shadow-curse.md)
 
 ## Speak with Dead
 
-Kar'niss' corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Kar'niss' corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [2]
 
@@ -496,5 +496,5 @@ Kar'niss' corpse can be communed with using [Speak with Dead](https://bg3.wiki/w
 
 ## Notes and references
 
-1. ↑ As a drider, Kar'niss is part drow – which means his weapon, [Cruel Sting](https://bg3.wiki/wiki/Cruel_Sting), deals extra Poison damage as it does when wielded by a drow.[*verify*]
+1. ↑ As a drider, Kar'niss is part drow – which means his weapon, [Cruel Sting](../equipment/weapons/cruel-sting.md), deals extra Poison damage as it does when wielded by a drow.[*verify*]
 2. ↑ Dialogue file: [Act2/Shadowland/SCL_Drider_Dead](https://dialog.moxifer.com/dialog/Act2/Shadowland/SCL_Drider_Dead.html)

@@ -37,15 +37,15 @@ Female
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -103,10 +103,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -156,10 +156,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -209,10 +209,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -236,7 +236,7 @@ Female
 
 `None`
 
-**Neno Quilltop** is shopping for supplies in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Neno Quilltop** is shopping for supplies in [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Ham, cheese, fruit, veg... I'm forgetting something. What am I forgetting?! „
 
@@ -246,7 +246,7 @@ Female
 
 ### Act Three
 
-Neno Quilltop and [Kali Hammerhand](https://bg3.wiki/wiki/Kali_Hammerhand) are shopping for supplies in Wyrm's Crossing after the [Absolute's](https://bg3.wiki/wiki/Absolute) failed assault on [Rivington](https://bg3.wiki/wiki/Rivington). Neno is panicking about the possible new attack and tries to fill her stock with every thing imaginable. Kali attempts to calm her down and persuades to purchase only necessities.
+Neno Quilltop and [Kali Hammerhand](kali-hammerhand.md) are shopping for supplies in Wyrm's Crossing after the [Absolute's](../unsorted/absolute.md) failed assault on [Rivington](../locations/rivington.md). Neno is panicking about the possible new attack and tries to fill her stock with every thing imaginable. Kali attempts to calm her down and persuades to purchase only necessities.
 
 ## Idle banter
 

@@ -30,11 +30,11 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Construct](https://bg3.wiki/wiki/Construct)
+[Construct](construct.md)
 
 ### Race
 
@@ -95,12 +95,12 @@ Construct
 
 ## Features
 
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
-- [**Knockdown Jaws**](https://bg3.wiki/wiki/Knockdown_Jaws)Bite attacks from this creature can possibly knock the target [Prone](https://bg3.wiki/wiki/Prone_(condition)).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Shadow Veil**](https://bg3.wiki/wiki/Shadow_Veil)While Lightly or Heavily Obscured, the shadow mastiff is [Resistant](https://bg3.wiki/wiki/Resistant) to non-magical [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](https://bg3.wiki/wiki/Obscurity), becomes [invisible](https://bg3.wiki/wiki/Invisible_(condition)).
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
+- [**Knockdown Jaws**](../features/passive/knockdown-jaws.md)Bite attacks from this creature can possibly knock the target [Prone](../conditions/prone.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Shadow Veil**](../features/passive/shadow-veil.md)While Lightly or Heavily Obscured, the shadow mastiff is [Resistant](../core-rules/resistances.md) to non-magical [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadowblend**](../features/passive/shadowblend.md)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
 
 ## Tactician Difficulty Stats
 
@@ -154,12 +154,12 @@ Construct
 
 ## Features
 
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
-- [**Knockdown Jaws**](https://bg3.wiki/wiki/Knockdown_Jaws)Bite attacks from this creature can possibly knock the target [Prone](https://bg3.wiki/wiki/Prone_(condition)).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Shadow Veil**](https://bg3.wiki/wiki/Shadow_Veil)While Lightly or Heavily Obscured, the shadow mastiff is [Resistant](https://bg3.wiki/wiki/Resistant) to non-magical [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](https://bg3.wiki/wiki/Obscurity), becomes [invisible](https://bg3.wiki/wiki/Invisible_(condition)).
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
+- [**Knockdown Jaws**](../features/passive/knockdown-jaws.md)Bite attacks from this creature can possibly knock the target [Prone](../conditions/prone.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Shadow Veil**](../features/passive/shadow-veil.md)While Lightly or Heavily Obscured, the shadow mastiff is [Resistant](../core-rules/resistances.md) to non-magical [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadowblend**](../features/passive/shadowblend.md)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
 
 ## Technical
 
@@ -183,23 +183,23 @@ Construct
 
 `None`
 
-**Doggy** is a unique [construct](https://bg3.wiki/wiki/Construct) in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) in the service of the curse-bound child [Oliver](https://bg3.wiki/wiki/Oliver). Despite appearing as a [shadow](https://bg3.wiki/wiki/Shadow) and having similar abilities to a [Shadow Mastiff](https://bg3.wiki/wiki/Shadow_Mastiff_(creature)), it is a construct, not an undead or a monstrosity.
+**Doggy** is a unique [construct](construct.md) in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) in the service of the curse-bound child [Oliver](oliver.md). Despite appearing as a [shadow](../races/shadow.md) and having similar abilities to a [Shadow Mastiff](shadow-mastiff-creature.md), it is a construct, not an undead or a monstrosity.
 
 ## Involvement
 
 ### Act Two
 
-'Doggy' appears together with ['Mummy'](https://bg3.wiki/wiki/Mummy_(wraith)) and ['Daddy'](https://bg3.wiki/wiki/Daddy) during the second game of hide-and-seek with [Oliver](https://bg3.wiki/wiki/Oliver), requiring the party members to [Hide](https://bg3.wiki/wiki/Hide) if they wish to avoid a fight. Also Turn-Based Mode is started when 'Daddy' and the rest of Oliver's shadow famnily appear. The party members must then either sneak their way into the ruined house where Oliver reappears in two turns or attempt to fight the shadows.
+'Doggy' appears together with ['Mummy'](mummy-wraith.md) and ['Daddy'](daddy.md) during the second game of hide-and-seek with [Oliver](oliver.md), requiring the party members to [Hide](../features/actions/hide.md) if they wish to avoid a fight. Also Turn-Based Mode is started when 'Daddy' and the rest of Oliver's shadow famnily appear. The party members must then either sneak their way into the ruined house where Oliver reappears in two turns or attempt to fight the shadows.
 
-The whole shadow family appears again during the final confrontation with Oliver at the heart of [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town), even if defeated earlier.
+The whole shadow family appears again during the final confrontation with Oliver at the heart of [Reithwin Town](../locations/reithwin-town.md), even if defeated earlier.
 
 ## Combat
 
 ### Attacks and actions
 
-[Shadowjaw Bite](https://bg3.wiki/wiki/Shadowjaw_Bite) (Action)
+[Shadowjaw Bite](../features/actions/shadowjaw-bite.md) (Action)
 
-Sink your teeth into a target and possibly knock it [Prone](https://bg3.wiki/wiki/Prone).
+Sink your teeth into a target and possibly knock it [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)

@@ -35,29 +35,29 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Warrior](https://bg3.wiki/wiki/Goblin_Warrior)
+[Goblin Warrior](goblin-warrior.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -116,8 +116,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -171,8 +171,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -226,9 +226,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -282,9 +282,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -308,7 +308,7 @@ Male
 
 `GOB_Goblin_Generic`
 
-**Warrior Gresh** is a [Goblin Warrior](https://bg3.wiki/wiki/Goblin_Warrior) in the [Underground Passage](https://bg3.wiki/wiki/Underground_Passage) in [Act One](https://bg3.wiki/wiki/Act_One). He leads a small group of scouts who are holding [Findal](https://bg3.wiki/wiki/Findal) hostage.
+**Warrior Gresh** is a [Goblin Warrior](goblin-warrior.md) in the [Underground Passage](../locations/underground-passage.md) in [Act One](../quests/acts/act-one.md). He leads a small group of scouts who are holding [Findal](findal.md) hostage.
 
 > “ Did some bleeding hearts show up to save the druid? I'll cut ya to pieces. „
 
@@ -318,28 +318,28 @@ Male
 
 ### Act One
 
-Upon entering the Underground Passage, Gresh, [Gurza](https://bg3.wiki/wiki/Gurza), [Torrack](https://bg3.wiki/wiki/Torrack), and [Worm](https://bg3.wiki/wiki/Worm) are discussing the fate of their fellow [goblins](https://bg3.wiki/wiki/Goblin). One of the [druids](https://bg3.wiki/wiki/Druid) of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove), [Findal](https://bg3.wiki/wiki/Findal), lies unconscious nearby. While the other goblins discuss new torture methods, Gresh asserts that they still need answers from their hostage. Presumably, Findal fell unconscious during an interrogation.
+Upon entering the Underground Passage, Gresh, [Gurza](gurza.md), [Torrack](torrack.md), and [Worm](worm.md) are discussing the fate of their fellow [goblins](../races/goblin.md). One of the [druids](../classes/druid.md) of the [Emerald Grove](../locations/emerald-grove.md), [Findal](findal.md), lies unconscious nearby. While the other goblins discuss new torture methods, Gresh asserts that they still need answers from their hostage. Presumably, Findal fell unconscious during an interrogation.
 
-Regardless of the party's interactions with Gresh, he is always hostile to the party and cannot be persuaded to release Findal or allow them safe passage. If [Sazza](https://bg3.wiki/wiki/Sazza) is with the party, he ridicules her as a failure.
+Regardless of the party's interactions with Gresh, he is always hostile to the party and cannot be persuaded to release Findal or allow them safe passage. If [Sazza](sazza.md) is with the party, he ridicules her as a failure.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greataxe](https://bg3.wiki/wiki/Greataxe)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greataxe](../equipment/weapons/greataxe.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (Action + Superiority Die) – [Greataxe](https://bg3.wiki/wiki/Greataxe)
+[Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md) (Action + Superiority Die) – [Greataxe](../equipment/weapons/greataxe.md)
 
-Possibly [Frighten](https://bg3.wiki/wiki/Frightened) your target. They'll have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and be unable to move.
+Possibly [Frighten](../conditions/frightened.md) your target. They'll have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md) and be unable to move.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -347,9 +347,9 @@ Throws a sharp stone at a foe.
 
 ### Loot
 
-- [Acid Vial](https://bg3.wiki/wiki/Acid_Vial) (if unused)
-- [Greataxe](https://bg3.wiki/wiki/Greataxe)
-- [One Foot, Two Feet, Well Met, We'll Meet](https://bg3.wiki/wiki/One_Foot,_Two_Feet,_Well_Met,_We%27ll_Meet)
+- [Acid Vial](../items/consumables/acid-vial.md) (if unused)
+- [Greataxe](../equipment/weapons/greataxe.md)
+- [One Foot, Two Feet, Well Met, We'll Meet](../items/books/one-foot-two-feet-well-met-well-meet.md)
 
 ## Idle banter
 

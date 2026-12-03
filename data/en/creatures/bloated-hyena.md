@@ -32,15 +32,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Hyena](https://bg3.wiki/wiki/Hyena)
+[Hyena](../races/hyena.md)
 
 - Balanced
 - Explorer
@@ -94,12 +94,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Bloated**](https://bg3.wiki/wiki/Bloated)Restrained due to sickness and bloat.
-- [**Yeenoghu's Hunger**](https://bg3.wiki/wiki/Yeenoghu%27s_Hunger_(condition))About to give birth to a [gnoll](https://bg3.wiki/wiki/Gnoll).
+- [**Bloated**](../conditions/bloated.md)Restrained due to sickness and bloat.
+- [**Yeenoghu's Hunger**](../conditions/yeenoghus-hunger-condition.md)About to give birth to a [gnoll](../races/gnoll.md).
 
 ## Features
 
-- [**Yeenoghu's Hunger**](https://bg3.wiki/wiki/Yeenoghu%27s_Hunger)About to give birth to a [gnoll](https://bg3.wiki/wiki/Gnoll).
+- [**Yeenoghu's Hunger**](../features/passive/yeenoghus-hunger.md)About to give birth to a [gnoll](../races/gnoll.md).
 
 ## Explorer Difficulty Stats
 
@@ -149,12 +149,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Bloated**](https://bg3.wiki/wiki/Bloated)Restrained due to sickness and bloat.
-- [**Yeenoghu's Hunger**](https://bg3.wiki/wiki/Yeenoghu%27s_Hunger_(condition))About to give birth to a [gnoll](https://bg3.wiki/wiki/Gnoll).
+- [**Bloated**](../conditions/bloated.md)Restrained due to sickness and bloat.
+- [**Yeenoghu's Hunger**](../conditions/yeenoghus-hunger-condition.md)About to give birth to a [gnoll](../races/gnoll.md).
 
 ## Features
 
-- [**Yeenoghu's Hunger**](https://bg3.wiki/wiki/Yeenoghu%27s_Hunger)About to give birth to a [gnoll](https://bg3.wiki/wiki/Gnoll).
+- [**Yeenoghu's Hunger**](../features/passive/yeenoghus-hunger.md)About to give birth to a [gnoll](../races/gnoll.md).
 
 ## Tactician Difficulty Stats
 
@@ -204,12 +204,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Bloated**](https://bg3.wiki/wiki/Bloated)Restrained due to sickness and bloat.
-- [**Yeenoghu's Hunger**](https://bg3.wiki/wiki/Yeenoghu%27s_Hunger_(condition))About to give birth to a [gnoll](https://bg3.wiki/wiki/Gnoll).
+- [**Bloated**](../conditions/bloated.md)Restrained due to sickness and bloat.
+- [**Yeenoghu's Hunger**](../conditions/yeenoghus-hunger-condition.md)About to give birth to a [gnoll](../races/gnoll.md).
 
 ## Features
 
-- [**Yeenoghu's Hunger**](https://bg3.wiki/wiki/Yeenoghu%27s_Hunger)About to give birth to a [gnoll](https://bg3.wiki/wiki/Gnoll).
+- [**Yeenoghu's Hunger**](../features/passive/yeenoghus-hunger.md)About to give birth to a [gnoll](../races/gnoll.md).
 
 ## Technical
 
@@ -229,24 +229,24 @@ wiki_categories:
 
 `Monster_Hyena`
 
-**Bloated Hyena** is a hyena variant located along the [Risen Road](https://bg3.wiki/wiki/Risen_Road) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Bloated Hyena** is a hyena variant located along the [Risen Road](../locations/the-risen-road.md) in [Act One](../quests/acts/act-one.md).
 
 ## Overview
 
-Bloated Hyenas serve as incubators to [newborn gnolls](https://bg3.wiki/wiki/Newborn_Gnoll) and 'give birth' in a grisly eruption if not dispatched quickly.
+Bloated Hyenas serve as incubators to [newborn gnolls](newborn-gnoll.md) and 'give birth' in a grisly eruption if not dispatched quickly.
 
 ## Involvement
 
 ### Act One
 
-One of the Bloated Hyenas can be spoken to by using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), allowing the party to eliminate it before it gives birth by passing a DC 12 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Check](https://bg3.wiki/wiki/Ability_check). Alternatively, a successful Arcana save allows a paladin to attempt a DC 10 [Charisma](https://bg3.wiki/wiki/Charisma) [Check](https://bg3.wiki/wiki/Ability_check), or a cleric to attempt a DC 10 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Check](https://bg3.wiki/wiki/Ability_check), to bless the hyena and prevent the gnoll birth.
+One of the Bloated Hyenas can be spoken to by using [Speak with Animals](../spells/level-1/speak-with-animals.md), allowing the party to eliminate it before it gives birth by passing a DC 12 [Dexterity](../core-rules/abilities/dexterity.md) [Check](../core-rules/abilities.md). Alternatively, a successful Arcana save allows a paladin to attempt a DC 10 [Charisma](../core-rules/abilities/charisma.md) [Check](../core-rules/abilities.md), or a cleric to attempt a DC 10 [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md), to bless the hyena and prevent the gnoll birth.
 
-Failing to stop the gnoll birth results in the party being [Surprised](https://bg3.wiki/wiki/Surprised) at the start of the subsequent combat, and a [gnoll](https://bg3.wiki/wiki/Gnoll) being added to the opponents.
+Failing to stop the gnoll birth results in the party being [Surprised](../conditions/surprised.md) at the start of the subsequent combat, and a [gnoll](../races/gnoll.md) being added to the opponents.
 
 ## Loot
 
-- [Hyena Ear](https://bg3.wiki/wiki/Hyena_Ear)
+- [Hyena Ear](../items/other/hyena-ear.md)
 
 ## Notes
 
-- If the hyena is under the effect of [Dominate Beast](https://bg3.wiki/wiki/Dominate_Beast), then [Yeenoghu's Hunger](https://bg3.wiki/wiki/Yeenoghu%27s_Hunger_(condition)) has no effect and no gnoll spawns.[*verify*]
+- If the hyena is under the effect of [Dominate Beast](../spells/level-4/dominate-beast.md), then [Yeenoghu's Hunger](../conditions/yeenoghus-hunger-condition.md) has no effect and no gnoll spawns.[*verify*]

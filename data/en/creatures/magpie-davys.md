@@ -37,11 +37,11 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ## Technical
 
@@ -57,7 +57,7 @@ Medium
 
 `Human_Commoner`
 
-**Magpie Davys** is a guest of [The Guild](https://bg3.wiki/wiki/The_Guild) who can be found near the bar in the [Guildhall](https://bg3.wiki/wiki/Guildhall) within the [Undercity](https://bg3.wiki/wiki/Undercity).
+**Magpie Davys** is a guest of [The Guild](../lore/the-guild.md) who can be found near the bar in the [Guildhall](../locations/guildhall.md) within the [Undercity](../locations/undercity.md).
 
 > “ What's the point in paying the Guild for protection when they've pulled back all their crews? There's a bloody *army* coming. „
 
@@ -69,4 +69,4 @@ She will comment on the events happening in the Guildhall but as a visitor, she 
 
 ## Related literature
 
-- [Upcoming Knife Fights](https://bg3.wiki/wiki/Upcoming_Knife_Fights)
+- [Upcoming Knife Fights](../items/books/upcoming-knife-fights.md)

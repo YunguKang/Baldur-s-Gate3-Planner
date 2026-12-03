@@ -55,7 +55,7 @@ Male
 
 ### Archetype
 
-[Goblin Warlock](https://bg3.wiki/wiki/Goblin_Warlock)
+[Goblin Warlock](goblin-warlock.md)
 
 ### Class
 
@@ -229,7 +229,7 @@ Male
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
@@ -285,7 +285,7 @@ Male
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -343,7 +343,7 @@ Conjure a beam of crackling energy. Deals 1d10 [Force](../core-rules/damage-type
 
 Make your attacks deal an additional 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) damage to the target and give it [Disadvantage](../core-rules/advantage.md) on an [Ability](../core-rules/abilities.md) of your choosing.
 
-If the target dies before the spell ends, you can [Reapply Hex](https://bg3.wiki/wiki/Reapply_Hex) to a new creature without expending a [Spell Slot](../spells/spells.md).
+If the target dies before the spell ends, you can [Reapply Hex](../features/actions/reapply-hex.md) to a new creature without expending a [Spell Slot](../spells/spells.md).
 
 - Range: 18 m (60 ft)
 
@@ -356,4 +356,4 @@ Make a melee attack with your equipped weapon.
 ### Loot
 
 - [Handaxe](../equipment/weapons/handaxe.md)
-- [Scroll of Hold Person](https://bg3.wiki/wiki/Scroll_of_Hold_Person) (if unused)
+- [Scroll of Hold Person](../items/consumables/scroll-of-hold-person.md) (if unused)

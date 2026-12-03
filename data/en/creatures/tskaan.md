@@ -115,7 +115,7 @@ Githyanki Inquisitor
 
 - [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
 - [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Psionic Ward**](../features/passive/psionic-ward-passive-feature.md)[Resistance](../core-rules/resistances.md) to [psychic](../core-rules/damage-types/psychic.md) damage. Regain 1d4 [hit points](../core-rules/hit-points.md) on a successful [saving throw](../core-rules/saving-throws.md) against a spell.
 - [**Repelling Blast**](../features/passive/repelling-blast.md)[Eldritch Blast](../spells/level-0/eldritch-blast.md) can push away a creature up to 4.5 m (15 ft).
@@ -166,7 +166,7 @@ Githyanki Inquisitor
 
 - [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
 - [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Psionic Ward**](../features/passive/psionic-ward-passive-feature.md)[Resistance](../core-rules/resistances.md) to [psychic](../core-rules/damage-types/psychic.md) damage. Regain 1d4 [hit points](../core-rules/hit-points.md) on a successful [saving throw](../core-rules/saving-throws.md) against a spell.
 - [**Repelling Blast**](../features/passive/repelling-blast.md)[Eldritch Blast](../spells/level-0/eldritch-blast.md) can push away a creature up to 4.5 m (15 ft).
@@ -221,10 +221,10 @@ Githyanki Inquisitor
 
 - [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
 - [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Psionic Ward**](../features/passive/psionic-ward-passive-feature.md)[Resistance](../core-rules/resistances.md) to [psychic](../core-rules/damage-types/psychic.md) damage. Regain 1d4 [hit points](../core-rules/hit-points.md) on a successful [saving throw](../core-rules/saving-throws.md) against a spell.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 - [**Repelling Blast**](../features/passive/repelling-blast.md)[Eldritch Blast](../spells/level-0/eldritch-blast.md) can push away a creature up to 4.5 m (15 ft).
 - [**War Caster: Concentration**](../features/passive/war-caster-concentration.md)You have [Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) to maintain [Concentration](../core-rules/concentration.md) on a spell.
 - [**War Caster: Opportunity Spell**](../features/passive/war-caster-opportunity-spell.md)You can also use a [reaction](../core-rules/resources.md) to cast [Shocking Grasp](../spells/level-0/shocking-grasp.md) at a target moving out of melee range.
@@ -273,18 +273,18 @@ Githyanki Inquisitor
 
 ## Conditions
 
-- [**Legendary Action: Soul Sacrifice**](https://bg3.wiki/wiki/Legendary_Action:_Soul_Sacrifice_(condition))Can sacrifice a soul to Vlaakith in return for great power.
+- [**Legendary Action: Soul Sacrifice**](../conditions/legendary-action-soul-sacrifice-condition.md)Can sacrifice a soul to Vlaakith in return for great power.
 - [**Legendary Resistance**](../conditions/legendary-resistance.md)+10 to next 3 [saving throws](../core-rules/saving-throws.md)
 
 ## Features
 
 - [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
 - [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
-- [**Legendary Action: Soul Sacrifice**](https://bg3.wiki/wiki/Legendary_Action:_Soul_Sacrifice)Once per round, sacrifice a soul to Vlaakith in return for power. After 3 souls, gain [Vlaakith's Undying Aspect](https://bg3.wiki/wiki/Vlaakith's_Undying_Aspect_(condition))
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Legendary Action: Soul Sacrifice**](../features/passive/legendary-action-soul-sacrifice.md)Once per round, sacrifice a soul to Vlaakith in return for power. After 3 souls, gain [Vlaakith's Undying Aspect](https://bg3.wiki/wiki/Vlaakith's_Undying_Aspect_(condition))
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Psionic Ward**](../features/passive/psionic-ward-passive-feature.md)[Resistance](../core-rules/resistances.md) to [psychic](../core-rules/damage-types/psychic.md) damage. Regain 1d4 [hit points](../core-rules/hit-points.md) on a successful [saving throw](../core-rules/saving-throws.md) against a spell.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 - [**Repelling Blast**](../features/passive/repelling-blast.md)[Eldritch Blast](../spells/level-0/eldritch-blast.md) can push away a creature up to 4.5 m (15 ft).
 - [**War Caster: Concentration**](../features/passive/war-caster-concentration.md)You have [Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) to maintain [Concentration](../core-rules/concentration.md) on a spell.
 - [**War Caster: Opportunity Spell**](../features/passive/war-caster-opportunity-spell.md)You can also use a [reaction](../core-rules/resources.md) to cast [Shocking Grasp](../spells/level-0/shocking-grasp.md) at a target moving out of melee range.
@@ -335,7 +335,7 @@ Githyanki Inquisitor
 
 **Ch'r'ai Tska'an** is a [githyanki](../races/githyanki.md) [warlock](../classes/warlock.md).[1] She is near the exit of [Act Two](../quests/acts/act-two.md), the Road to Baldur's Gate.
 
-> “ [W'wargaz](https://bg3.wiki/wiki/W'wargaz) failed to kill you. I won't make the same mistake! „
+> “ [W'wargaz](wwargaz.md) failed to kill you. I won't make the same mistake! „
 
 — Tska'an
 
@@ -343,19 +343,19 @@ Githyanki Inquisitor
 
 ### Act Two
 
-Ch'r'ai Tska'an and her group of [Githyanki](../races/githyanki.md) lie in wait to ambush the party when they approach the Road to Baldur's Gate [Waypoint](https://bg3.wiki/wiki/Waypoint) at X: -263 Y: -37. Carrying the [Qua'nith Psionic Detector](https://bg3.wiki/wiki/Qua'nith_Psionic_Detector), whether gifted by [Voss](voss.md) or looted off his corpse, allows the party to spot their ambush and possibly surprise the raiding party instead.
+Ch'r'ai Tska'an and her group of [Githyanki](../races/githyanki.md) lie in wait to ambush the party when they approach the Road to Baldur's Gate [Waypoint](https://bg3.wiki/wiki/Waypoint) at X: -263 Y: -37. Carrying the [Qua'nith Psionic Detector](../items/other/quanith-psionic-detector.md), whether gifted by [Voss](voss.md) or looted off his corpse, allows the party to spot their ambush and possibly surprise the raiding party instead.
 
 ### Act Three
 
-If the party are not marked for death by [Vlaakith](vlaakith.md), Tska’an and her entourage do not appear at the ambush spot. If this is the case, Tska'an moves to the [Knights of the Shield Hideout](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout) in [Act Three](../quests/acts/act-three.md) where she can be fought as part of the quest [Visit the Emperor's Old Hideout](https://bg3.wiki/wiki/Visit_the_Emperor's_Old_Hideout).
+If the party are not marked for death by [Vlaakith](vlaakith.md), Tska’an and her entourage do not appear at the ambush spot. If this is the case, Tska'an moves to the [Knights of the Shield Hideout](../locations/knights-of-the-shield-hideout.md) in [Act Three](../quests/acts/act-three.md) where she can be fought as part of the quest [Visit the Emperor's Old Hideout](../quests/visit-the-emperors-old-hideout.md).
 
 ## Combat
 
-In combat, Tska'an functions as a [gish](https://bg3.wiki/wiki/Gish) and an Undead Patron [warlock](../classes/warlock.md).
+In combat, Tska'an functions as a [gish](gish.md) and an Undead Patron [warlock](../classes/warlock.md).
 
 ### Attacks and actions
 
-[Astral Step](https://bg3.wiki/wiki/Astral_Step) (Bonus Action)
+[Astral Step](../features/actions/astral-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
@@ -368,7 +368,7 @@ Conjure a beam of crackling energy. Deals 1d10 [Force](../core-rules/damage-type
 - Range: 18 m (60 ft)
 - Pushes: 4.5 m (15 ft)
 
-[Form of Dread](https://bg3.wiki/wiki/Form_of_Dread) (Bonus Action)
+[Form of Dread](../features/actions/form-of-dread.md) (Bonus Action)
 
 Manifest some of Vlaakith's power and appearance.
 
@@ -406,33 +406,33 @@ For 10 turns, you can use **Vampiric Touch** again without expending an addition
 
 ### Honour Mode
 
-[Legendary Action: Soul Sacrifice](https://bg3.wiki/wiki/Legendary_Action:_Soul_Sacrifice)
+[Legendary Action: Soul Sacrifice](../features/passive/legendary-action-soul-sacrifice.md)
 
-Once per round when a humanoid dies, the Ch'r'ai can spend a legendary action to [Sacrifice](https://bg3.wiki/wiki/Sacrifice_Soul) its soul to [Vlaakith](vlaakith.md) in return for great power. Once 3 souls have been sacrificed, the Ch'r'ai takes on [Vlaakith's Undying Aspect](https://bg3.wiki/wiki/Vlaakith's_Undying_Aspect_(condition)).
+Once per round when a humanoid dies, the Ch'r'ai can spend a legendary action to [Sacrifice](../spells/level-5/sacrifice-soul.md) its soul to [Vlaakith](vlaakith.md) in return for great power. Once 3 souls have been sacrificed, the Ch'r'ai takes on [Vlaakith's Undying Aspect](https://bg3.wiki/wiki/Vlaakith's_Undying_Aspect_(condition)).
 
 ### Allies
 
-- [Veteran Raider Nimba'as](https://bg3.wiki/wiki/Nimba'as)
-- [Veteran Raider Zunii](https://bg3.wiki/wiki/Zunii)
-- [Veteran Warrior Bradi'ith](https://bg3.wiki/wiki/Bradi'ith)
-- [Veteran Warrior Ma'athal](https://bg3.wiki/wiki/Ma'athal)
+- [Veteran Raider Nimba'as](nimbaas.md)
+- [Veteran Raider Zunii](zunii.md)
+- [Veteran Warrior Bradi'ith](bradiith.md)
+- [Veteran Warrior Ma'athal](maathal.md)
 
 ### Loot
 
 - [Githyanki Longsword](../equipment/weapons/githyanki-longsword.md)
-- [Hr'a'cknir Bracers](https://bg3.wiki/wiki/Hr'a'cknir_Bracers)
+- [Hr'a'cknir Bracers](../equipment/handwear/hracknir-bracers.md)
 - [Psionic Ward Armour](../equipment/armour/psionic-ward-armour.md)
-- [Royal Orders](https://bg3.wiki/wiki/Royal_Orders)
+- [Royal Orders](../items/other/royal-orders.md)
 
 ### Encounter details
 
-- Tska'an and her squad block the party from proceeding to [Baldur's Gate](../locations/baldurs-gate.md) and Act Three. Tska'an begins the battle standing on an archway flanked by two [Veteran Githyanki Raiders](https://bg3.wiki/wiki/Veteran_Raider) who often use [Trip Attack](https://bg3.wiki/wiki/Trip_Attack_(Ranged)) and fire [Arrows of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets). Below her are two [Veteran Githyanki Warriors](https://bg3.wiki/wiki/Veteran_Warrior) armed with [Githyanki Parry](https://bg3.wiki/wiki/Githyanki_Parry).
+- Tska'an and her squad block the party from proceeding to [Baldur's Gate](../locations/baldurs-gate.md) and Act Three. Tska'an begins the battle standing on an archway flanked by two [Veteran Githyanki Raiders](veteran-raider.md) who often use [Trip Attack](../features/actions/trip-attack-ranged.md) and fire [Arrows of Many Targets](../items/consumables/arrow-of-many-targets.md). Below her are two [Veteran Githyanki Warriors](veteran-warrior.md) armed with [Githyanki Parry](../features/passive/githyanki-parry.md).
 - All members of the gith ambush carry weapons imbued with [Light](../conditions/light-condition.md), to protect them from the weaker areas of the Shadow Curse on the border of Reithwin.
 
 ### Tactics
 
 - An effective way to begin the fight is using spells like [Enhance Leap](../spells/level-1/enhance-leap.md), [Misty Step](../spells/level-2/misty-step.md), or [Dimension Door](../spells/level-4/dimension-door.md) to get the entire party onto the top of the archway and begin focusing attacks on the raiders. Alternatively, the party can sneak their way onto the archway via a path to the north before the githyanki appear and [surprise](../conditions/surprised.md) them. The warriors below are then forced to waste a turn or two taking the long way around or using Enhance Leap to follow with a jump.
-- Tska'an and her entourage can be affected by the [Shadow curse](../lore/shadow-curse.md). Retreating deeper into the town of Reithwin or trapping them in a source of darkness (e.g., from [Hunger of Hadar](../spells/level-3/hunger-of-hadar.md) or [Darkness](../spells/level-2/darkness.md)) suppresses the [Light](../spells/level-0/light.md) spell on their weapons, causing them to take damage from the curse every turn. However, if they die to the curse they are revived with half health as [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)), hostile to everyone – including the still-living githyanki.
+- Tska'an and her entourage can be affected by the [Shadow curse](../lore/shadow-curse.md). Retreating deeper into the town of Reithwin or trapping them in a source of darkness (e.g., from [Hunger of Hadar](../spells/level-3/hunger-of-hadar.md) or [Darkness](../spells/level-2/darkness.md)) suppresses the [Light](../spells/level-0/light.md) spell on their weapons, causing them to take damage from the curse every turn. However, if they die to the curse they are revived with half health as [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md), hostile to everyone – including the still-living githyanki.
 
 ## Notes and references
 

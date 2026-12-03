@@ -37,15 +37,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
@@ -103,9 +103,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -155,9 +155,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -207,9 +207,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -233,7 +233,7 @@ Female
 
 `None`
 
-**Safyre** is in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Safyre** is in [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ To think I used to like shopping before this. 'Never shop with your partner', my mother warned. Hate to admit it, but she was right. „
 
@@ -243,7 +243,7 @@ Female
 
 ### Act Three
 
-Safyre is outside [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe). She came to Wyrm's Crossing together with her boyfriend [Limmy](https://bg3.wiki/wiki/Limmy) to purchase him a decent outfit to introduce him to her family at a dinner in a few days. However, Limmy seems to feel himself an adventurer first and Safyre's beloved after, so he is keen on acquiring armour and potions instead of clothes.
+Safyre is outside [Danthelon's Dancing Axe](../locations/danthelons-dancing-axe.md). She came to Wyrm's Crossing together with her boyfriend [Limmy](limmy.md) to purchase him a decent outfit to introduce him to her family at a dinner in a few days. However, Limmy seems to feel himself an adventurer first and Safyre's beloved after, so he is keen on acquiring armour and potions instead of clothes.
 
 ## Idle banter
 
@@ -263,7 +263,7 @@ Safyre is outside [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_
 [1]
 
 -
-  - **Safyre**: Let's go to [Carm's Garms](https://bg3.wiki/wiki/Carm%27s_Garms)! She has the most fabulous cendal - it's *perfect* for a shirt.
+  - **Safyre**: Let's go to [Carm's Garms](../locations/carms-garms.md)! She has the most fabulous cendal - it's *perfect* for a shirt.
 -
   - **Limmy**: I would - but this armour was... pricey.
 -

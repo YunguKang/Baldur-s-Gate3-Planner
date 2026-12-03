@@ -33,15 +33,15 @@ wiki_categories:
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -95,9 +95,9 @@ wiki_categories:
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -143,9 +143,9 @@ wiki_categories:
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -191,9 +191,9 @@ wiki_categories:
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -217,7 +217,7 @@ wiki_categories:
 
 `BG_Commoner`
 
-**Lolo Fuzzletoes** is discussing the possibility of being in the [Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette) in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Lolo Fuzzletoes** is discussing the possibility of being in the [Baldur's Mouth Gazette](../items/other/baldurs-mouth-gazette.md) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Keep your eyes open! Let's see if we can spot an interviewing report. „
 
@@ -227,7 +227,7 @@ wiki_categories:
 
 ### Act Three
 
-Lolo and [Lockhorn](https://bg3.wiki/wiki/Lockhorn) are near the balcony of [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth) considering their prospects for being in the newspaper.
+Lolo and [Lockhorn](lockhorn.md) are near the balcony of [Baldur's Mouth](../locations/baldurs-mouth.md) considering their prospects for being in the newspaper.
 
 ## Idle banter
 
@@ -263,7 +263,7 @@ Lolo and [Lockhorn](https://bg3.wiki/wiki/Lockhorn) are near the balcony of [Bal
 [1]
 
 -
-  - **Sister Lockhorn**: That crier says Lord Gortash is dead! Should we get copies of the latest Mouth? You know, as souvenirs? *(If [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) is killed)*
+  - **Sister Lockhorn**: That crier says Lord Gortash is dead! Should we get copies of the latest Mouth? You know, as souvenirs? *(If [Enver Gortash](enver-gortash.md) is killed)*
 -
   - **Lolo Fuzzletoes**: Sod that, I've got a better idea - I bet they'll be doing citizen-on-the-street reaction interviews.
 -

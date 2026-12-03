@@ -35,11 +35,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Rat](https://bg3.wiki/wiki/Rat)
+[Rat](../races/rat.md)
 
 - Balanced
 - Tactician
@@ -88,7 +88,7 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
 ## Tactician Difficulty Stats
 
@@ -134,7 +134,7 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
 ## Technical
 
@@ -150,17 +150,17 @@ wiki_categories:
 
 `Rat_Wounding`
 
-**Necrotic Rats** are a type of beast which can be found in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Necrotic Rats** are a type of beast which can be found in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md) during [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
-Necrotic Rats spawn alongside [Soporific Rats](https://bg3.wiki/wiki/Soporific_Rat) while fighting the rat swarm in the Gauntlet of Shar, after killing a certain amount of rats. They spawn with increasing frequency as more rats are killed. They have a slightly higher Strength and Dexterity than regular rats, and their bite deals additional Necrotic damage.
+Necrotic Rats spawn alongside [Soporific Rats](soporific-rat.md) while fighting the rat swarm in the Gauntlet of Shar, after killing a certain amount of rats. They spawn with increasing frequency as more rats are killed. They have a slightly higher Strength and Dexterity than regular rats, and their bite deals additional Necrotic damage.
 
 ## Combat
 
 ### Attacks and actions
 
-[Necrotic Bite](https://bg3.wiki/wiki/Necrotic_Bite) (Action)
+[Necrotic Bite](../features/actions/necrotic-bite.md) (Action)
 
 Bite a target.
 

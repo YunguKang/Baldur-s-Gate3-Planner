@@ -45,15 +45,15 @@ Galan *(son)*<br>*Unnamed child*
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 - Balanced
 - Tactician
@@ -94,13 +94,13 @@ Galan *(son)*<br>*Unnamed child*
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -142,13 +142,13 @@ Galan *(son)*<br>*Unnamed child*
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -172,13 +172,13 @@ Galan *(son)*<br>*Unnamed child*
 
 `None`
 
-**Taeglyn**, named in-game as **Dead Elf**, whose corpse is in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) of the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Taeglyn**, named in-game as **Dead Elf**, whose corpse is in the [Shattered Sanctum](../locations/shattered-sanctum.md) of the [Goblin Camp](../locations/goblin-camp.md) in [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Taeglyn's corpse was crushed beneath rocks in the [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) at X: 416 Y: -46. Using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) reveals that he was attempting to escape the [goblin](https://bg3.wiki/wiki/Goblin) prison by digging a tunnel, but the tunnel collapsed and trapped him in rubble, eventually killing him.
+Taeglyn's corpse was crushed beneath rocks in the [Worg Pens](../locations/worg-pens.md) at X: 416 Y: -46. Using [Speak with Dead](../spells/level-3/speak-with-dead.md) reveals that he was attempting to escape the [goblin](../races/goblin.md) prison by digging a tunnel, but the tunnel collapsed and trapped him in rubble, eventually killing him.
 
 ## Speak with Dead
 
@@ -190,19 +190,19 @@ Taeglyn's corpse was crushed beneath rocks in the [Worg Pens](https://bg3.wiki/w
 
 - How did you end up here?
   -
-    - **Dead Elf**: Heading to... [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). Didn't hear... goblin patrol.
+    - **Dead Elf**: Heading to... [Baldur's Gate](../locations/baldurs-gate.md). Didn't hear... goblin patrol.
 
 - Why is there a heart on one of your shoes?
   -
     - **Dead Elf**: My son Galean... did it. If I ever missed him... could look down and... remember him.
 
-- There's [a bear](https://bg3.wiki/wiki/Halsin) in one of the other cells. Where did it come from?
+- There's [a bear](halsin.md) in one of the other cells. Where did it come from?
   -
     - **Dead Elf**: Not... bear.
 
 - Were you the only prisoner here?
   -
-    - **Dead Elf**: Goblins took... my friends. Cut them up... for the [worgs](https://bg3.wiki/wiki/Worg). For meat.
+    - **Dead Elf**: Goblins took... my friends. Cut them up... for the [worgs](worg.md). For meat.
 
 - How did you get trapped in the tunnel?
   -

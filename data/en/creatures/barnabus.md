@@ -103,13 +103,13 @@ Male
 
 ## Conditions
 
-- [**Dominated Will**](https://bg3.wiki/wiki/Dominated_Will)• The affected entity is under the control of a nearby True Soul.
+- [**Dominated Will**](../conditions/dominated-will.md)• The affected entity is under the control of a nearby True Soul.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
+- [**Rampage**](../features/passive/rampage.md)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](../features/actions/bite-gnoll.md).
 
 ## Explorer Difficulty Stats
 
@@ -163,13 +163,13 @@ Male
 
 ## Conditions
 
-- [**Dominated Will**](https://bg3.wiki/wiki/Dominated_Will)• The affected entity is under the control of a nearby True Soul.
+- [**Dominated Will**](../conditions/dominated-will.md)• The affected entity is under the control of a nearby True Soul.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
+- [**Rampage**](../features/passive/rampage.md)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](../features/actions/bite-gnoll.md).
 
 ## Tactician Difficulty Stats
 
@@ -223,13 +223,13 @@ Male
 
 ## Conditions
 
-- [**Dominated Will**](https://bg3.wiki/wiki/Dominated_Will)• The affected entity is under the control of a nearby True Soul.
+- [**Dominated Will**](../conditions/dominated-will.md)• The affected entity is under the control of a nearby True Soul.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
+- [**Rampage**](../features/passive/rampage.md)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](../features/actions/bite-gnoll.md).
 
 ## Technical
 
@@ -259,7 +259,7 @@ Male
 
 ### Act Two
 
-'Barnabus' and his fellow gnolls, ['Timothy'](https://bg3.wiki/wiki/'Timothy') and ['Tomelia'](https://bg3.wiki/wiki/'Tomelia'), work in Moonrise Towers' kitchens, being trained against their vicious nature by [Linsella](linsella.md) to speak and behave courteously.
+'Barnabus' and his fellow gnolls, ['Timothy'](timothy.md) and ['Tomelia'](tomelia.md), work in Moonrise Towers' kitchens, being trained against their vicious nature by [Linsella](linsella.md) to speak and behave courteously.
 
 After seeing a demonstration of Linsella's abilities, her controlling connection over 'Barnabus' can be broken by passing a DC 16 [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md). The gnolls attack and kill Linsella, then attack the party unless another skill check is passed:
 
@@ -291,7 +291,7 @@ The gnolls aid the party's assault on [Moonrise Towers](../locations/moonrise-to
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Gnoll)) (Action)
+[Bite](../features/actions/bite-gnoll.md) (Action)
 
 Bite a target.
 
@@ -303,7 +303,7 @@ Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Seething Fury](https://bg3.wiki/wiki/Seething_Fury) (Bonus Action)
+[Seething Fury](../features/actions/seething-fury.md) (Bonus Action)
 
 Let the rage build within you. Once it overflows, you'll be able to attack multiple times per turn.
 

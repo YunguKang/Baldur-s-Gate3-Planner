@@ -37,19 +37,19 @@ wiki_categories:
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -96,8 +96,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -139,8 +139,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -182,9 +182,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -226,9 +226,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -236,7 +236,7 @@ wiki_categories:
 
 `Goblin_Melee_Strong`
 
-**Goblin Warriors** are a generic goblin characters found throughout [Act One](https://bg3.wiki/wiki/Act_One).
+**Goblin Warriors** are a generic goblin characters found throughout [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
@@ -246,44 +246,44 @@ Frontline heavy hitters, they are usually armed with two-handed weapons and toug
 
 ### Attacks and actions
 
-[Cleave](https://bg3.wiki/wiki/Cleave) (Action) – [Greataxe](https://bg3.wiki/wiki/Greataxe)
+[Cleave](../features/actions/cleave.md) (Action) – [Greataxe](../equipment/weapons/greataxe.md)
 
 Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals.
 
 - AoE: 2 m (7 ft) Cone
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action) – [Greataxe](https://bg3.wiki/wiki/Greataxe)
+[Lacerate](../features/actions/lacerate.md) (Action) – [Greataxe](../equipment/weapons/greataxe.md)
 
-Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding).
+Slash at your target's vital points to make it [Bleed](../conditions/bleeding.md).
 
-[Undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs) can't bleed.
+[Undead](../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs) can't bleed.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greataxe](https://bg3.wiki/wiki/Greataxe)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greataxe](../equipment/weapons/greataxe.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (Action + Superiority Die) – [Greataxe](https://bg3.wiki/wiki/Greataxe)
+[Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md) (Action + Superiority Die) – [Greataxe](../equipment/weapons/greataxe.md)
 
-Possibly [Frighten](https://bg3.wiki/wiki/Frightened) your target. They'll have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and be unable to move.
+Possibly [Frighten](../conditions/frightened.md) your target. They'll have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md) and be unable to move.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Prepare](https://bg3.wiki/wiki/Prepare) (Movement Speed) – [Greataxe](https://bg3.wiki/wiki/Greataxe)
+[Prepare](../features/actions/prepare.md) (Movement Speed) – [Greataxe](../equipment/weapons/greataxe.md)
 
-Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed) to deal an additional Strength modifier [Physical](https://bg3.wiki/wiki/Physical)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage (minimum 1) on each successful melee weapon attack for the rest of the turn.
+Spend 6 m (20 ft) of your [movement](../core-rules/resources.md) to deal an additional Strength modifier [Physical](../core-rules/damage.md)[DRS](../core-rules/damage-mechanics.md) damage (minimum 1) on each successful melee weapon attack for the rest of the turn.
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -291,20 +291,20 @@ Throws a sharp stone at a foe.
 
 ## Named goblin warriors
 
-- [Bez](https://bg3.wiki/wiki/Bez)
-- [Clack](https://bg3.wiki/wiki/Clack)
-- [Druk](https://bg3.wiki/wiki/Druk)
-- [Gresh](https://bg3.wiki/wiki/Gresh)
-- [Grush](https://bg3.wiki/wiki/Grush)
-- [Jawn](https://bg3.wiki/wiki/Jawn)
-- [Kramp](https://bg3.wiki/wiki/Kramp)
-- [Nrog](https://bg3.wiki/wiki/Nrog)
-- [Olak](https://bg3.wiki/wiki/Olak)
-- [Plagg](https://bg3.wiki/wiki/Plagg)
-- [Plig](https://bg3.wiki/wiki/Plig)
-- [Puce](https://bg3.wiki/wiki/Puce)
-- [Rua](https://bg3.wiki/wiki/Rua)
-- [Spike](https://bg3.wiki/wiki/Spike)
-- [Sul](https://bg3.wiki/wiki/Sul_(goblin))
-- [Trinzas](https://bg3.wiki/wiki/Trinzas)
-- [Trunk](https://bg3.wiki/wiki/Trunk_(goblin))
+- [Bez](bez.md)
+- [Clack](clack.md)
+- [Druk](druk.md)
+- [Gresh](gresh.md)
+- [Grush](grush.md)
+- [Jawn](jawn.md)
+- [Kramp](kramp.md)
+- [Nrog](nrog.md)
+- [Olak](olak.md)
+- [Plagg](plagg.md)
+- [Plig](plig.md)
+- [Puce](puce.md)
+- [Rua](rua.md)
+- [Spike](spike.md)
+- [Sul](sul-goblin.md)
+- [Trinzas](trinzas.md)
+- [Trunk](trunk-goblin.md)

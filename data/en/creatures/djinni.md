@@ -97,7 +97,7 @@ wiki_categories:
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
 ## Explorer Difficulty Stats
 
@@ -148,7 +148,7 @@ wiki_categories:
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
 ## Technical
 
@@ -168,7 +168,7 @@ wiki_categories:
 
 ## About Djinn
 
-All Djinn have immunity to [Lightning](../core-rules/damage-types/lightning.md) and [Thunder](../core-rules/damage-types/thunder.md) damage, as well as the ability to use [Thunderwave](../spells/level-1/thunderwave.md) and [Shifting Winds](https://bg3.wiki/wiki/Shifting_Winds). They are also all immune to the [Prone](../conditions/prone.md) and [Hideous Laughter](../conditions/hideous-laughter.md) conditions.
+All Djinn have immunity to [Lightning](../core-rules/damage-types/lightning.md) and [Thunder](../core-rules/damage-types/thunder.md) damage, as well as the ability to use [Thunderwave](../spells/level-1/thunderwave.md) and [Shifting Winds](../features/actions/shifting-winds.md). They are also all immune to the [Prone](../conditions/prone.md) and [Hideous Laughter](../conditions/hideous-laughter.md) conditions.
 
 ## Combat
 
@@ -180,7 +180,7 @@ Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Drunken Inhale](https://bg3.wiki/wiki/Drunken_Inhale) (Action)
+[Drunken Inhale](../spells/level-1/drunken-inhale.md) (Action)
 
 Compel foes toward you with an intoxicating wind that makes them [Drunk](../conditions/drunk.md).
 
@@ -189,13 +189,13 @@ Compel foes toward you with an intoxicating wind that makes them [Drunk](../cond
 - AoE: 5 m (17 ft) Cone
 - Pulls: 8 m (27 ft)
 
-[Shifting Winds](https://bg3.wiki/wiki/Shifting_Winds) (Bonus Action)
+[Shifting Winds](../features/actions/shifting-winds.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Sweetplum Gales](https://bg3.wiki/wiki/Sweetplum_Gales) (Action)
+[Sweetplum Gales](../features/actions/sweetplum-gales.md) (Action)
 
 Coalesce the air in a fragrant but vicious whirlwind that [Restrains](../conditions/restrained.md) those within.
 
@@ -214,12 +214,12 @@ Release a wave of thunderous force that pushes away all creatures and objects in
 
 ## Djinni characters
 
-- [Akabi](https://bg3.wiki/wiki/Akabi)
-- [Yafeu](https://bg3.wiki/wiki/Yafeu)
+- [Akabi](akabi.md)
+- [Yafeu](yafeu.md)
 
 ## Summonable Djinni
 
-- [Planar Ally: Djinni](https://bg3.wiki/wiki/Planar_Ally:_Djinni)
+- [Planar Ally: Djinni](../spells/level-6/planar-ally-djinni.md)
 
 ## Notes
 

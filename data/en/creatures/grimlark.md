@@ -40,27 +40,27 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Invoker of Bhaal](https://bg3.wiki/wiki/Invoker_of_Bhaal)
+[Invoker of Bhaal](invoker-of-bhaal.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 ### Subclass
 
-[Conjuration School](https://bg3.wiki/wiki/Conjuration_School)
+[Conjuration School](../classes/subclasses/conjuration-school.md)
 
 - Balanced
 - Explorer
@@ -118,15 +118,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Focused Conjuration**](https://bg3.wiki/wiki/Focused_Conjuration)Damage taken while you are [Concentrating](https://bg3.wiki/wiki/Concentration) on a Conjuration spell will not break your [Concentration](https://bg3.wiki/wiki/Concentration).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Spell Sniper**](https://bg3.wiki/wiki/Spell_Sniper)The number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking with a [Spell](https://bg3.wiki/wiki/Spells) is reduced by 1. This effect can stack.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Focused Conjuration**](../features/passive/focused-conjuration.md)Damage taken while you are [Concentrating](../core-rules/concentration.md) on a Conjuration spell will not break your [Concentration](../core-rules/concentration.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Spell Sniper**](../features/passive/spell-sniper.md)The number you need to roll a [Critical Hit](../core-rules/critical-hit.md) while attacking with a [Spell](../spells/spells.md) is reduced by 1. This effect can stack.
 
 ## Explorer Difficulty Stats
 
@@ -180,15 +180,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Focused Conjuration**](https://bg3.wiki/wiki/Focused_Conjuration)Damage taken while you are [Concentrating](https://bg3.wiki/wiki/Concentration) on a Conjuration spell will not break your [Concentration](https://bg3.wiki/wiki/Concentration).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Spell Sniper**](https://bg3.wiki/wiki/Spell_Sniper)The number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking with a [Spell](https://bg3.wiki/wiki/Spells) is reduced by 1. This effect can stack.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Focused Conjuration**](../features/passive/focused-conjuration.md)Damage taken while you are [Concentrating](../core-rules/concentration.md) on a Conjuration spell will not break your [Concentration](../core-rules/concentration.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Spell Sniper**](../features/passive/spell-sniper.md)The number you need to roll a [Critical Hit](../core-rules/critical-hit.md) while attacking with a [Spell](../spells/spells.md) is reduced by 1. This effect can stack.
 
 ## Tactician Difficulty Stats
 
@@ -242,15 +242,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Focused Conjuration**](https://bg3.wiki/wiki/Focused_Conjuration)Damage taken while you are [Concentrating](https://bg3.wiki/wiki/Concentration) on a Conjuration spell will not break your [Concentration](https://bg3.wiki/wiki/Concentration).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Spell Sniper**](https://bg3.wiki/wiki/Spell_Sniper)The number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking with a [Spell](https://bg3.wiki/wiki/Spells) is reduced by 1. This effect can stack.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Focused Conjuration**](../features/passive/focused-conjuration.md)Damage taken while you are [Concentrating](../core-rules/concentration.md) on a Conjuration spell will not break your [Concentration](../core-rules/concentration.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Spell Sniper**](../features/passive/spell-sniper.md)The number you need to roll a [Critical Hit](../core-rules/critical-hit.md) while attacking with a [Spell](../spells/spells.md) is reduced by 1. This effect can stack.
 
 ## Technical
 
@@ -266,7 +266,7 @@ wiki_categories:
 
 `Human_Cultist_Bhaal_Invoker`
 
-**Invoker of Bhaal Grimlark** is a human follower of [Bhaal](https://bg3.wiki/wiki/Bhaal) found in the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) in the [Undercity](https://bg3.wiki/wiki/Undercity) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). He is the assumed author of *Murder, Be My Muse* and the *Grimlark Verses*.
+**Invoker of Bhaal Grimlark** is a human follower of [Bhaal](bhaal.md) found in the [Bhaal Temple](../locations/bhaal-temple.md) in the [Undercity](../locations/undercity.md) of [Baldur's Gate](../locations/baldurs-gate.md). He is the assumed author of *Murder, Be My Muse* and the *Grimlark Verses*.
 
 > “ Bhaal rejoices in your ascension, Chosen. As do I. „
 
@@ -276,64 +276,64 @@ wiki_categories:
 
 ### Act Three
 
-Grimlark is in the Chosen's Room within the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple). If the party enter the room before defeating [Orin](https://bg3.wiki/wiki/Orin), he tells them to quickly make their way to her.
+Grimlark is in the Chosen's Room within the [Bhaal Temple](../locations/bhaal-temple.md). If the party enter the room before defeating [Orin](orin.md), he tells them to quickly make their way to her.
 
-If the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) defeats Orin in combat, he congratulate them afterwards. If Orin is defeated by a non-Dark Urge character, he immediately dies.
+If the [Dark Urge](the-dark-urge-origin.md) defeats Orin in combat, he congratulate them afterwards. If Orin is defeated by a non-Dark Urge character, he immediately dies.
 
-If the Dark Urge embraces Bhaal, and [Jaheira](https://bg3.wiki/wiki/Jaheira) and [Minsc](https://bg3.wiki/wiki/Minsc) were recruited and did not leave the party up to this moment, they both confront the player character on their way back from the temple. In this case, Grimlark joins the fight as the party's ally.
+If the Dark Urge embraces Bhaal, and [Jaheira](jaheira.md) and [Minsc](minsc.md) were recruited and did not leave the party up to this moment, they both confront the player character on their way back from the temple. In this case, Grimlark joins the fight as the party's ally.
 
-Grimlark is the author of [Murder, Be My Muse](https://bg3.wiki/wiki/Murder,_Be_My_Muse), the [Grimlark Verses](https://bg3.wiki/wiki/Grimlark_Verses), and the stanza engraved on the skulls in the [basement of the Candulhallow's Tombstones](https://bg3.wiki/wiki/Candulhallow%27s_Tombstones#Candulhallow's_Basement) shop.
+Grimlark is the author of [Murder, Be My Muse](../items/books/murder-be-my-muse.md), the [Grimlark Verses](../unsorted/grimlark-verses.md), and the stanza engraved on the skulls in the [basement of the Candulhallow's Tombstones](../locations/candulhallows-tombstones.md) shop.
 
 ## Combat
 
 ### Attacks and actions
 
-[Benign Transposition: Teleport](https://bg3.wiki/wiki/Benign_Transposition:_Teleport) (Action)
+[Benign Transposition: Teleport](../features/actions/benign-transposition-teleport.md) (Action)
 
 Teleport to a nearby, unoccupied space, or swap places with an ally.
 
 - Range: 9 m (30 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Murderous Cloud of Daggers](https://bg3.wiki/wiki/Murderous_Cloud_of_Daggers) (Action + Level 2 Spell Slot)
+[Murderous Cloud of Daggers](../spells/level-2/murderous-cloud-of-daggers.md) (Action + Level 2 Spell Slot)
 
 Conjure a cloud of spinning daggers that attack anyone inside.
 
 - Range: 18 m (60 ft)
 
-[Ice Knife](https://bg3.wiki/wiki/Ice_Knife) (Action + Level 1 Spell Slot)
+[Ice Knife](../spells/level-1/ice-knife.md) (Action + Level 1 Spell Slot)
 
-Throw a shard of ice that deals 1d10 [Piercing](https://bg3.wiki/wiki/Piercing) damage. It explodes and deals 2d6 [Cold](https://bg3.wiki/wiki/Cold) damage to anyone nearby. It leaves an [Ice](https://bg3.wiki/wiki/Ice) surface. On miss, the shard of ice still explodes.
+Throw a shard of ice that deals 1d10 [Piercing](../core-rules/damage-types/piercing.md) damage. It explodes and deals 2d6 [Cold](../core-rules/damage-types/cold.md) damage to anyone nearby. It leaves an [Ice](../core-rules/surfaces/ice.md) surface. On miss, the shard of ice still explodes.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
-[Slow](https://bg3.wiki/wiki/Slow) (Action + Level 3 Spell Slot)
+[Slow](../spells/level-3/slow.md) (Action + Level 3 Spell Slot)
 
 Alter time around up to 6 enemies to Slow them. They won't get far, they can't do much, and they're easier to hit.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ## Related literature
 
-- [I Talk to the Bones](https://bg3.wiki/wiki/I_Talk_to_the_Bones) - can be looted off of Grimlark
-- [Murder, Be My Muse](https://bg3.wiki/wiki/Murder,_Be_My_Muse)
+- [I Talk to the Bones](../items/books/i-talk-to-the-bones.md) - can be looted off of Grimlark
+- [Murder, Be My Muse](../items/books/murder-be-my-muse.md)
 
-All the [Grimlark Verses](https://bg3.wiki/wiki/Grimlark_Verses) can be found in the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins):
+All the [Grimlark Verses](../unsorted/grimlark-verses.md) can be found in the [Undercity Ruins](../locations/undercity-ruins.md):
 
-- [Grimlark Verse 1](https://bg3.wiki/wiki/Grimlark_Verse_1) - can be found just before the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair) at X: -178 Y: 933
-- [Grimlark Verse 2](https://bg3.wiki/wiki/Grimlark_Verse_2) - can be found just before the [Farslayer Trial](https://bg3.wiki/wiki/Farslayer_of_Bhaal_Ghislev) in a Chest at X: -132 Y: 954 that can be reached by jumping up the cliff
-- [Grimlark Verse 3](https://bg3.wiki/wiki/Grimlark_Verse_3) - can be found just before the [Farslayer Trial](https://bg3.wiki/wiki/Farslayer_of_Bhaal_Ghislev) at X: -114 Y: 953
-- [Grimlark Verse 4](https://bg3.wiki/wiki/Grimlark_Verse_4) - can be found within the [Farslayer Trial](https://bg3.wiki/wiki/Farslayer_of_Bhaal_Ghislev) at X: -143 Y: 965
-- [Grimlark Verse 5](https://bg3.wiki/wiki/Grimlark_Verse_5) - can be found on a backtrack on the path towards the Morphic Pool Docks X: -87 Y: 1057
-- [Grimlark Verse 6](https://bg3.wiki/wiki/Grimlark_Verse_6) - can be found on a hanging skeleton at X: -43 Y: 1029
+- [Grimlark Verse 1](../items/books/grimlark-verse-1.md) - can be found just before the [Ancient Lair](../locations/ancient-lair.md) at X: -178 Y: 933
+- [Grimlark Verse 2](../items/books/grimlark-verse-2.md) - can be found just before the [Farslayer Trial](https://bg3.wiki/wiki/Farslayer_of_Bhaal_Ghislev) in a Chest at X: -132 Y: 954 that can be reached by jumping up the cliff
+- [Grimlark Verse 3](../items/books/grimlark-verse-3.md) - can be found just before the [Farslayer Trial](https://bg3.wiki/wiki/Farslayer_of_Bhaal_Ghislev) at X: -114 Y: 953
+- [Grimlark Verse 4](../items/books/grimlark-verse-4.md) - can be found within the [Farslayer Trial](https://bg3.wiki/wiki/Farslayer_of_Bhaal_Ghislev) at X: -143 Y: 965
+- [Grimlark Verse 5](../items/books/grimlark-verse-5.md) - can be found on a backtrack on the path towards the Morphic Pool Docks X: -87 Y: 1057
+- [Grimlark Verse 6](../items/books/grimlark-verse-6.md) - can be found on a hanging skeleton at X: -43 Y: 1029

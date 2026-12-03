@@ -43,15 +43,15 @@ Mummy, Doggy, Oliver
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Wraith](https://bg3.wiki/wiki/Wraith)
+[Wraith](../races/wraith.md)
 
 - Balanced
 - Explorer
@@ -109,11 +109,11 @@ Mummy, Doggy, Oliver
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Extinguishing Malice**](https://bg3.wiki/wiki/Extinguishing_Malice)Nearby lights are extinguished in the presence of this creature's roiling darkness.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Extinguishing Malice**](../features/passive/extinguishing-malice.md)Nearby lights are extinguished in the presence of this creature's roiling darkness.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -167,11 +167,11 @@ Mummy, Doggy, Oliver
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Extinguishing Malice**](https://bg3.wiki/wiki/Extinguishing_Malice)Nearby lights are extinguished in the presence of this creature's roiling darkness.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Extinguishing Malice**](../features/passive/extinguishing-malice.md)Nearby lights are extinguished in the presence of this creature's roiling darkness.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -225,11 +225,11 @@ Mummy, Doggy, Oliver
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Extinguishing Malice**](https://bg3.wiki/wiki/Extinguishing_Malice)Nearby lights are extinguished in the presence of this creature's roiling darkness.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Extinguishing Malice**](../features/passive/extinguishing-malice.md)Nearby lights are extinguished in the presence of this creature's roiling darkness.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -253,35 +253,35 @@ Mummy, Doggy, Oliver
 
 `None`
 
-**Daddy** is a unique [Wraith](https://bg3.wiki/wiki/Wraith) in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands). It is bound in service to the cursed child [Oliver](https://bg3.wiki/wiki/Oliver).
+**Daddy** is a unique [Wraith](../races/wraith.md) in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md). It is bound in service to the cursed child [Oliver](oliver.md).
 
 ## Involvement
 
 ### Act Two
 
-'Daddy' appears together with ['Mummy'](https://bg3.wiki/wiki/Mummy_(wraith)) and ['Doggy'](https://bg3.wiki/wiki/Doggy) during the second game of hide-and-seek with [Oliver](https://bg3.wiki/wiki/Oliver), requiring the party members to [Hide](https://bg3.wiki/wiki/Hide) if they wish to avoid a fight. Also Turn-Based Mode is started when 'Daddy' and the rest of Oliver's shadow family appear. The party members must then either sneak their way into the ruined house where Oliver reappears in two turns or attempt to fight the shadows.
+'Daddy' appears together with ['Mummy'](mummy-wraith.md) and ['Doggy'](doggy.md) during the second game of hide-and-seek with [Oliver](oliver.md), requiring the party members to [Hide](../features/actions/hide.md) if they wish to avoid a fight. Also Turn-Based Mode is started when 'Daddy' and the rest of Oliver's shadow family appear. The party members must then either sneak their way into the ruined house where Oliver reappears in two turns or attempt to fight the shadows.
 
-The whole shadow family appears again during the final confrontation with Oliver at the heart of [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town), even if defeated earlier.
+The whole shadow family appears again during the final confrontation with Oliver at the heart of [Reithwin Town](../locations/reithwin-town.md), even if defeated earlier.
 
 ## Combat
 
 ### Attacks and actions
 
-[Daddy's Lecture](https://bg3.wiki/wiki/Daddy%27s_Lecture) (Action)
+[Daddy's Lecture](../features/actions/daddys-lecture.md) (Action)
 
 Daddy infuses his hand with putrefying energy to discipline the naughty children.
 
 - Range: 12 m (40 ft)
 - AoE: 3 m (10 ft) Radius
 
-[Dark Currents](https://bg3.wiki/wiki/Dark_Currents) (Movement Speed)
+[Dark Currents](../features/actions/dark-currents.md) (Movement Speed)
 
 Dissolve into the ground and emerge from the shadows at a different location.
 
 - Range: 8 m (27 ft)
 - Recharge: Per turn
 
-[Life Drain](https://bg3.wiki/wiki/Life_Drain) (Action)
+[Life Drain](../features/actions/life-drain.md) (Action)
 
 Possibly drain a target's hit points by 2d8. The target dies if its hit points are reduced to 0.
 

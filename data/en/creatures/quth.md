@@ -29,25 +29,25 @@ wiki_categories:
 
 ### Faction
 
-[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+[Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Archetype
 
-[Ardent](https://bg3.wiki/wiki/Ardent)
+[Ardent](ardent.md)
 
 - Balanced
 - Explorer
@@ -101,8 +101,8 @@ wiki_categories:
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -152,8 +152,8 @@ wiki_categories:
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -203,10 +203,10 @@ wiki_categories:
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Potent Cantrip**](https://bg3.wiki/wiki/Potent_Cantrip)Enemies succeeding a [saving throw](https://bg3.wiki/wiki/Saving_throw) against a cantrip still take half the damage.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Potent Cantrip**](../features/passive/potent-cantrip.md)Enemies succeeding a [saving throw](../core-rules/saving-throws.md) against a cantrip still take half the damage.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 
 ## Technical
 
@@ -230,7 +230,7 @@ wiki_categories:
 
 `CRE_Supplies_Gith_NPC`
 
-**Ardent Qu'th** is a member of [Inquisitor W'wargaz's](https://bg3.wiki/wiki/W%27wargaz) retinue during [Act One](https://bg3.wiki/wiki/Act_One).
+**Ardent Qu'th** is a member of [Inquisitor W'wargaz's](wwargaz.md) retinue during [Act One](../quests/acts/act-one.md).
 
 > “ Our mission is urgent, and our time short. Do not waste it. „
 
@@ -240,36 +240,36 @@ wiki_categories:
 
 ### Act One
 
-Qu'th stands stoically alongside W'wargaz in the Inquisitor's Chamber of [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek). He is mildly impressed by the party's ability to earn an audience with the inquisitor.
+Qu'th stands stoically alongside W'wargaz in the Inquisitor's Chamber of [Crèche Y'llek](../locations/creche-yllek.md). He is mildly impressed by the party's ability to earn an audience with the inquisitor.
 
-He becomes hostile to the party if they refuse to hand over the [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact), or if they progress far enough in [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior).
+He becomes hostile to the party if they refuse to hand over the [Mysterious Artefact](../items/other/mysterious-artefact.md), or if they progress far enough in [The Githyanki Warrior](../quests/the-githyanki-warrior.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Githyanki Shortsword](https://bg3.wiki/wiki/Githyanki_Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Githyanki Shortsword](../equipment/weapons/githyanki-shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Psychic Rend](https://bg3.wiki/wiki/Psychic_Rend) (Action)
+[Psychic Rend](../spells/level-0/psychic-rend.md) (Action)
 
-Reach into an enemy's mind. Tear it to pieces and inflict [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Intelligence](https://bg3.wiki/wiki/Intelligence) and [Wisdom](https://bg3.wiki/wiki/Wisdom) [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Reach into an enemy's mind. Tear it to pieces and inflict [Disadvantage](../core-rules/advantage.md) on [Intelligence](../core-rules/abilities/intelligence.md) and [Wisdom](../core-rules/abilities/wisdom.md) [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
 ### Loot
 
-- [Githyanki Shortsword](https://bg3.wiki/wiki/Githyanki_Shortsword)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Githyanki Shortsword](../equipment/weapons/githyanki-shortsword.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)

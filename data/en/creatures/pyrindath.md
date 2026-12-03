@@ -33,25 +33,25 @@ Female
 
 ### Faction
 
-[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+[Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Archetype
 
-[Youth](https://bg3.wiki/wiki/Youth)
+[Youth](youth.md)
 
 - Balanced
 - Explorer
@@ -105,7 +105,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -155,7 +155,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -205,7 +205,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -229,7 +229,7 @@ Female
 
 `CRE_Gith_Generic`
 
-**Youth Pyrindath** is a member of a new githyanki generation hatched and raised in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Youth Pyrindath** is a member of a new githyanki generation hatched and raised in [Crèche Y'llek](../locations/creche-yllek.md) in [Act One](../quests/acts/act-one.md).
 
 > “ So far not one patrol has found the device. But so far not one patrol has had me in it. „
 
@@ -239,15 +239,15 @@ Female
 
 ### Act One
 
-Pyrindath is in the [Crèche Infirmary](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Infirmary_and_Dormitory), kneeling to the right from the entrance, watching two kids honing their [Mage Hand](https://bg3.wiki/wiki/Mage_Hand) skill.
+Pyrindath is in the [Crèche Infirmary](../locations/creche-yllek.md), kneeling to the right from the entrance, watching two kids honing their [Mage Hand](../spells/level-0/mage-hand.md) skill.
 
-If spoken to, she anxiously mentions that if she is seen talking to an *istik*, the [captain](https://bg3.wiki/wiki/Therezzyn) will not allow her to join the patrol. If the interacting party member is githyanki, Pyrindath bitterly comments that the mysterious weapon has not been found because she has not yet taken part in the search, and hopes the captain will send her next time.
+If spoken to, she anxiously mentions that if she is seen talking to an *istik*, the [captain](therezzyn.md) will not allow her to join the patrol. If the interacting party member is githyanki, Pyrindath bitterly comments that the mysterious weapon has not been found because she has not yet taken part in the search, and hopes the captain will send her next time.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Longsword](../equipment/weapons/longsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -255,5 +255,5 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Longsword](https://bg3.wiki/wiki/Longsword)
-- [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour)
+- [Longsword](../equipment/weapons/longsword.md)
+- [Studded Leather Armour](../equipment/armour/studded-leather-armour.md)

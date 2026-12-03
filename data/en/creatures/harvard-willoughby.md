@@ -19,7 +19,7 @@ wiki_categories:
 
 # Harvard Willoughby
 
-> Not to be confused with [Harvard Willoughby (Nature's Vengeance)](https://bg3.wiki/wiki/Harvard_Willoughby_(Nature%27s_Vengeance))
+> Not to be confused with [Harvard Willoughby (Nature's Vengeance)](harvard-willoughby-natures-vengeance.md)
 
 ## Harvard Willoughby
 
@@ -36,25 +36,25 @@ Male
 
 ### Family
 
-[Belford Willoughby](https://bg3.wiki/wiki/Belford_Willoughby) (son)
+[Belford Willoughby](belford-willoughby.md) (son)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 
@@ -106,7 +106,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -130,7 +130,7 @@ Male
 
 `BG_Commoner`
 
-**Harvard Willoughby** is a [human](https://bg3.wiki/wiki/Human) comedian at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern).
+**Harvard Willoughby** is a [human](../races/human.md) comedian at the [Elfsong Tavern](../locations/elfsong-tavern.md).
 
 > “ Hel-LO, Baldurians! You know, I wouldn't be here tonight, except my wife ran off with a cambion. That's right, I got fiend-zoned. „
 
@@ -140,15 +140,15 @@ Male
 
 ### Act Three
 
-Willoughby hosts the contest *Laff Riot* at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern), and is watched by his son [Belford Willoughby](https://bg3.wiki/wiki/Belford_Willoughby).
+Willoughby hosts the contest *Laff Riot* at the [Elfsong Tavern](../locations/elfsong-tavern.md), and is watched by his son [Belford Willoughby](belford-willoughby.md).
 
 #### Laff Riot
 
-The contest consists of three tours of jokes from the player character. Each tour has three jokes and an additional option to [intimidate](https://bg3.wiki/wiki/Intimidation) the public into receiving the party well.
+The contest consists of three tours of jokes from the player character. Each tour has three jokes and an additional option to [intimidate](../core-rules/skills/intimidation.md) the public into receiving the party well.
 
 The source file for the tournament[1] has tags `ComedyTournament_Approval` for the jokes worn well with the public, or `ComedyTournament_Disapproval` for the lame ones. Each tour has one good joke, one bad and one "neutral" (without a tag).
 
-Lines with the [Intimidation](https://bg3.wiki/wiki/Intimidation) options have approval tags on success and thus allow to continue the contest (if it is not the Tour 3), but *give an instant lose* on a failed/botched roll. Intimidation lines in Tours 2 and 3 have a high DC, but are available to all classes, unlike the Tour 1.
+Lines with the [Intimidation](../core-rules/skills/intimidation.md) options have approval tags on success and thus allow to continue the contest (if it is not the Tour 3), but *give an instant lose* on a failed/botched roll. Intimidation lines in Tours 2 and 3 have a high DC, but are available to all classes, unlike the Tour 1.
 
 **Tour 1:**
 
@@ -185,42 +185,42 @@ To win the contest, the player character must combine the jokes (or, should they
 - 1B-2B-3C/3D
 - 1B-2D-3C/3D
 
-Depending on the outcome, one of the two following, mutually exclusive, [inspirations](https://bg3.wiki/wiki/Inspiration) can be gained:
+Depending on the outcome, one of the two following, mutually exclusive, [inspirations](../core-rules/inspiration.md) can be gained:
 
-- [A Stand-Up Adventurer](https://bg3.wiki/wiki/Entertainer#A_Stand-Up_Adventurer) ([Entertainer](https://bg3.wiki/wiki/Entertainer) background) - for winning the contest
-- [At Least They Didn't Throw Overripe Bananas...](https://bg3.wiki/wiki/Entertainer#At_Least_They_Didn't_Throw_Overripe_Bananas...) ([Entertainer](https://bg3.wiki/wiki/Entertainer) background) - for losing the contest
+- [A Stand-Up Adventurer](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background) - for winning the contest
+- [At Least They Didn't Throw Overripe Bananas...](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background) - for losing the contest
 
 #### Death
 
-Harvard Willoughby's death is one of three conditions that must be met for the summoning of [Harvard Willoughby (Nature's Vengeance)](https://bg3.wiki/wiki/Harvard_Willoughby_(Nature%27s_Vengeance)).[3]
+Harvard Willoughby's death is one of three conditions that must be met for the summoning of [Harvard Willoughby (Nature's Vengeance)](harvard-willoughby-natures-vengeance.md).[3]
 
 ## Idle banter
 
 [4]
 
 -
-  - **Harvard Willoughby**: You know why they're called [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher), right? They're *watching* to see if you're *stealing*. Heh. Heh?
+  - **Harvard Willoughby**: You know why they're called [Steel Watchers](../races/steel-watcher.md), right? They're *watching* to see if you're *stealing*. Heh. Heh?
 
 [4]
 
 -
-  - **Harvard Willoughby**: What do you get if you cross an [owlbear](https://bg3.wiki/wiki/Owlbear) with a [bugbear](https://bg3.wiki/wiki/Bugbear)? An... owlbug! Geddit? Hey, would it kill you to laugh a little?
+  - **Harvard Willoughby**: What do you get if you cross an [owlbear](owlbear.md) with a [bugbear](../races/bugbear.md)? An... owlbug! Geddit? Hey, would it kill you to laugh a little?
 
 [4]
 
 -
-  - **Harvard Willoughby**: Hey, you know why it isn't wrong to fart in the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle)? It smells divine!
+  - **Harvard Willoughby**: Hey, you know why it isn't wrong to fart in the [Stormshore Tabernacle](../locations/stormshore-tabernacle.md)? It smells divine!
 -
   - **Harvard Willoughby**: Whoa-ah! Yeah, I got the kind of thing you like, if you like this kind of thing!
 
 [4]
 
 -
-  - **Harvard Willoughby**: Asked my wife why she was fooling around with a wizard. She said, '[Mage Hand](https://bg3.wiki/wiki/Mage_Hand) is a cantrip - he can keep casting it *all night long*.'
+  - **Harvard Willoughby**: Asked my wife why she was fooling around with a wizard. She said, '[Mage Hand](../spells/level-0/mage-hand.md) is a cantrip - he can keep casting it *all night long*.'
 
 ## Notes and references
 
 1. ↑ `LOW_Elfsong_HarvardWilloughby.html`
 2. ↑ 2.0 2.1 2.2 Dialogue file: [Act3/LowerCity/LOW_Elfsong_HarvardWilloughby](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_Elfsong_HarvardWilloughby.html)
-3. ↑ Harvard Willoughby has a DevNote in the internal files reading, *"This is a tribute to our favorite sheep".* This implies that [Harvard Willoughby (Nature's Vengeance)](https://bg3.wiki/wiki/Harvard_Willoughby_(Nature%27s_Vengeance)) came first.
+3. ↑ Harvard Willoughby has a DevNote in the internal files reading, *"This is a tribute to our favorite sheep".* This implies that [Harvard Willoughby (Nature's Vengeance)](harvard-willoughby-natures-vengeance.md) came first.
 4. ↑ 4.0 4.1 4.2 4.3 Dialogue file: [Act3/LowerCity/LOW_Elfsong_AD_HarvardWilloughby](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_Elfsong_AD_HarvardWilloughby.html)

@@ -39,15 +39,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -97,7 +97,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -143,7 +143,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -189,7 +189,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -213,9 +213,9 @@ Female
 
 `BGO_Supplies_Poor`
 
-**Sister Hegira** is a [Human](https://bg3.wiki/wiki/Human) [Cleric](https://bg3.wiki/wiki/Cleric) in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Sister Hegira** is a [Human](../races/human.md) [Cleric](../classes/cleric.md) in [Rivington](../locations/rivington.md) in [Act Three](../quests/acts/act-three.md).
 
-> “ If I hear speak of 'their city' and 'strays' *one* more time... I may need to ask [Ilmater's](https://bg3.wiki/wiki/Ilmater) forgiveness. „
+> “ If I hear speak of 'their city' and 'strays' *one* more time... I may need to ask [Ilmater's](ilmater.md) forgiveness. „
 
 — Hegira on [Saer Grotpoll's](https://bg3.wiki/wiki/Saer_Grotpoll) ranting about refugees
 
@@ -223,4 +223,4 @@ Female
 
 ### Act Three
 
-Sister Hegira is in a refugee camp in Rivington at X: 57 Y: -83. She is observing the scene created by [Saer Grotpoll](https://bg3.wiki/wiki/Grotpoll) together with [Thuldra Thuldrin](https://bg3.wiki/wiki/Thuldra_Thuldrin).
+Sister Hegira is in a refugee camp in Rivington at X: 57 Y: -83. She is observing the scene created by [Saer Grotpoll](grotpoll.md) together with [Thuldra Thuldrin](thuldra-thuldrin.md).

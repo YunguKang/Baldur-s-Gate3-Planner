@@ -34,21 +34,21 @@ Female
 
 ### Faction
 
-[Church of Gond](https://bg3.wiki/wiki/Church_of_Gond)
+[Church of Gond](gond.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -101,11 +101,11 @@ Female
 
 ## Conditions
 
-- [**Restrained**](https://bg3.wiki/wiki/Restrained_(chair))Can't move or take actions.
+- [**Restrained**](../conditions/restrained-chair.md)Can't move or take actions.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -155,12 +155,12 @@ Female
 
 ## Conditions
 
-- [**Difficulty: Explorer**](https://bg3.wiki/wiki/Difficulty:_Explorer_(allied_NPC))+50% hp, cannot be moved by any external force.
-- [**Restrained**](https://bg3.wiki/wiki/Restrained_(chair))Can't move or take actions.
+- [**Difficulty: Explorer**](../conditions/difficulty-explorer-allied-npc.md)+50% hp, cannot be moved by any external force.
+- [**Restrained**](../conditions/restrained-chair.md)Can't move or take actions.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -184,7 +184,7 @@ Female
 
 `None`
 
-**Santoria** is a [human](https://bg3.wiki/wiki/Human) member of the [Church of Gond](https://bg3.wiki/wiki/Gond), held hostage at the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) by [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash).
+**Santoria** is a [human](../races/human.md) member of the [Church of Gond](gond.md), held hostage at the [Iron Throne](../locations/iron-throne.md) by [Enver Gortash](enver-gortash.md).
 
 > “ I only hope I can make it out in time... My poor Skorv... „
 
@@ -194,24 +194,24 @@ Female
 
 ### Act Three
 
-If the party enters the Iron Throne, [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) remotely triggers explosions which soon collapse the building. Santoria is strapped to an operating table outside the southern-most cell. She can be freed using the [Help](https://bg3.wiki/wiki/Help) action, and will dash towards the [Submersible](https://bg3.wiki/wiki/Submersible) to escape.
+If the party enters the Iron Throne, [Enver Gortash](enver-gortash.md) remotely triggers explosions which soon collapse the building. Santoria is strapped to an operating table outside the southern-most cell. She can be freed using the [Help](../features/actions/help.md) action, and will dash towards the [Submersible](../locations/submersible.md) to escape.
 
 ## Combat
 
 ### Attacks and actions
 
-The only action Santoria uses on any turn is [Dash](https://bg3.wiki/wiki/Dash), with the help of the [Glimpse of Freedom](https://bg3.wiki/wiki/Glimpse_of_Freedom) condition which is applied when the cage is opened.
+The only action Santoria uses on any turn is [Dash](../features/actions/dash.md), with the help of the [Glimpse of Freedom](../conditions/glimpse-of-freedom.md) condition which is applied when the cage is opened.
 
-[Dash](https://bg3.wiki/wiki/Dash) (Action)
+[Dash](../features/actions/dash.md) (Action)
 
-Cover more distance this turn: double your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [Movement Speed](../core-rules/resources.md).
 
 - Range: Self
 
 ### Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Related quests
 
-- [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians)
+- [Save the Gondians](../quests/save-the-gondians.md)

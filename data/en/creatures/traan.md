@@ -33,25 +33,25 @@ Male
 
 ### Faction
 
-[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+[Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Archetype
 
-[Youth](https://bg3.wiki/wiki/Youth)
+[Youth](youth.md)
 
 - Balanced
 - Explorer
@@ -105,7 +105,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -155,7 +155,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -205,7 +205,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -229,7 +229,7 @@ Male
 
 `CRE_Gith_Generic`
 
-**Youth Tra'an** is a member of a new githyanki generation hatched and raised in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Youth Tra'an** is a member of a new githyanki generation hatched and raised in [Crèche Y'llek](../locations/creche-yllek.md) in [Act One](../quests/acts/act-one.md).
 
 > “ If you have news to discuss with the ch'r'ai, head down the corridor to the eastern wing. „
 
@@ -239,7 +239,7 @@ Male
 
 ### Act One
 
-Tra'an stands in the [corridor](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Main_Corridor) to the west from the entrance with [Qun'irel](https://bg3.wiki/wiki/Qun%27irel), warily discussing the arrival of the Inquisitor and uneasiness within the Crèche evoked by him coming.
+Tra'an stands in the [corridor](../locations/creche-yllek.md) to the west from the entrance with [Qun'irel](qunirel.md), warily discussing the arrival of the Inquisitor and uneasiness within the Crèche evoked by him coming.
 
 While speaking to Tra'an (the dialogue involves both him and Qun’irel), the player character might learn details about the current situation within the Crèche, and about the role of the Inquisition in the gith society. Throughout the dialogue Tra'an tries to prevent Qun'irel from revealing information to strangers (even if the interacting party member is also a githyanki).
 
@@ -247,7 +247,7 @@ While speaking to Tra'an (the dialogue involves both him and Qun’irel), the pl
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Longsword](../equipment/weapons/longsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -255,5 +255,5 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Longsword](https://bg3.wiki/wiki/Longsword)
-- [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour)
+- [Longsword](../equipment/weapons/longsword.md)
+- [Studded Leather Armour](../equipment/armour/studded-leather-armour.md)

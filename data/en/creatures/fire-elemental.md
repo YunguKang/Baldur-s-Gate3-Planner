@@ -90,7 +90,7 @@ wiki_categories:
 
 ## Features
 
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -141,7 +141,7 @@ wiki_categories:
 
 ## Features
 
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -164,14 +164,14 @@ wiki_categories:
 
 ### Attacks and actions
 
-[Smouldering Touch](https://bg3.wiki/wiki/Smouldering_Touch) (Action)
+[Smouldering Touch](../features/actions/smouldering-touch.md) (Action)
 
 Touch a foe with a heat like the bright core of a furnace, searing and [Burning](../conditions/burning.md) them.
 
 - Melee: 1.5 m (5 ft)
 - AoE: 1 m (3 ft) Radius
 
-[Erupting Cinder](https://bg3.wiki/wiki/Erupting_Cinder) (Action)
+[Erupting Cinder](../features/actions/erupting-cinder.md) (Action)
 
 Stoke a giant cinderball and lob it, bursting in wide explosion and creating a fiery surface.
 
@@ -179,7 +179,7 @@ Stoke a giant cinderball and lob it, bursting in wide explosion and creating a f
 - Range: 18 m (60 ft)
 - AoE: 3 m (10 ft) Radius
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Fire_Elemental)) (Action)
+[Multiattack](../features/actions/multiattack-fire-elemental.md) (Action)
 
 Descend on a creature to scorch it with a multitude of primordial flames.
 
@@ -188,7 +188,7 @@ Descend on a creature to scorch it with a multitude of primordial flames.
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)
+[Elemental Warp](../features/actions/elemental-warp.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 

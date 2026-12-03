@@ -57,19 +57,19 @@ Unnamed children
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold dwarf](https://bg3.wiki/wiki/Gold_dwarf)
+[Gold dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -127,9 +127,9 @@ Unnamed children
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -183,9 +183,9 @@ Unnamed children
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -239,9 +239,9 @@ Unnamed children
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -265,23 +265,23 @@ Unnamed children
 
 `HAG_HagVictim_Traveler`
 
-**Efrin** is one of [Auntie Ethel's](https://bg3.wiki/wiki/Auntie_Ethel) victims. He is in a [petrified](https://bg3.wiki/wiki/Petrified) state in the Entrance Gallery of the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel) near the [Blinded Elf](https://bg3.wiki/wiki/Blinded_Elf).
+**Efrin** is one of [Auntie Ethel's](auntie-ethel.md) victims. He is in a [petrified](../conditions/petrified.md) state in the Entrance Gallery of the [Overgrown Tunnel](../locations/overgrown-tunnel.md) near the [Blinded Elf](blinded-elf.md).
 
 > “ My dearest Efrin, he begged me to halt the deadly disease that ravaged him. „
 
-— [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) about Efrin's fate
+— [Auntie Ethel](auntie-ethel.md) about Efrin's fate
 
 ## Involvement
 
 ### Act One
 
-A party member can interact with Efrin when he is petrified, or after [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) is killed. However, defeating Ethel without killing her - such as accepting [Auntie Ethel's Hair](https://bg3.wiki/wiki/Auntie_Ethel%27s_Hair) in exchange for her freedom - does not lift the curse. Using a [Basilisk Oil](https://bg3.wiki/wiki/Basilisk_Oil) potion is needed to cure him of the status condition.
+A party member can interact with Efrin when he is petrified, or after [Auntie Ethel](auntie-ethel.md) is killed. However, defeating Ethel without killing her - such as accepting [Auntie Ethel's Hair](../items/consumables/auntie-ethels-hair.md) in exchange for her freedom - does not lift the curse. Using a [Basilisk Oil](../items/consumables/basilisk-oil.md) potion is needed to cure him of the status condition.
 
 #### Before or without killing the Hag
 
-When the party first meets Efrin, he is [petrified](https://bg3.wiki/wiki/Petrified). Using a [Basilisk Oil](https://bg3.wiki/wiki/Basilisk_Oil) potion at his feet cures him of the status condition and initiates a conversation with him. He reveals he has a disease called "The Bite" (also called Laduguer's Bite). Efrin yells at the party for 'saving' him while the disease is not cured and immediately dies.
+When the party first meets Efrin, he is [petrified](../conditions/petrified.md). Using a [Basilisk Oil](../items/consumables/basilisk-oil.md) potion at his feet cures him of the status condition and initiates a conversation with him. He reveals he has a disease called "The Bite" (also called Laduguer's Bite). Efrin yells at the party for 'saving' him while the disease is not cured and immediately dies.
 
-Casting [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on Efrin after he dies provides more information about his life including his surname and family status.
+Casting [Speak with Dead](../spells/level-3/speak-with-dead.md) on Efrin after he dies provides more information about his life including his surname and family status.
 
 #### After killing the Hag
 
@@ -305,14 +305,14 @@ Picking one of the above options reveals the curse was actually a magical inflic
 
 ## Loot
 
-- [Bottle](https://bg3.wiki/wiki/Bottle)
-- [Gold](https://bg3.wiki/wiki/Gold)
-- [Greataxe](https://bg3.wiki/wiki/Greataxe)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
+- [Bottle](../items/other/bottle.md)
+- [Gold](../items/other/gold.md)
+- [Greataxe](../equipment/weapons/greataxe.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
 
 ## Speak with Dead
 
-Efrin's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Efrin's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [2]
 

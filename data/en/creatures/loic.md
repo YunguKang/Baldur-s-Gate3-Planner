@@ -37,25 +37,25 @@ Male
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ### Hometown
 
-[Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+[Emerald Grove](../locations/emerald-grove.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -63,7 +63,7 @@ Male
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)[1]
+[Fighter](../classes/fighter.md)[1]
 
 - Balanced
 - Explorer
@@ -121,9 +121,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -177,9 +177,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -233,9 +233,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -259,7 +259,7 @@ Male
 
 `DEN_DruidServant`
 
-**Loic** is one of the druids in the Emerald Grove during [Act One](https://bg3.wiki/wiki/Act_One). He is civil to visitors, but wary of guests who overstay their welcome.
+**Loic** is one of the druids in the Emerald Grove during [Act One](../quests/acts/act-one.md). He is civil to visitors, but wary of guests who overstay their welcome.
 
 > “ Please leave. Our hospitality has limits - and they were crossed long ago. „
 
@@ -269,15 +269,15 @@ Male
 
 ### Act One
 
-Loic passes his time in the [Inner Sanctum](https://bg3.wiki/wiki/Inner_Sanctum), often arguing with [Marcoryl](https://bg3.wiki/wiki/Marcoryl) about violence as a justification for peace. Their idle banter varies according to the outcomes of [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha), [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove), and [Save Arabella](https://bg3.wiki/wiki/Save_Arabella).
+Loic passes his time in the [Inner Sanctum](../locations/inner-sanctum.md), often arguing with [Marcoryl](marcoryl.md) about violence as a justification for peace. Their idle banter varies according to the outcomes of [Investigate Kagha](../quests/investigate-kagha.md), [Raid the Grove](../quests/raid-the-emerald-grove.md), and [Save Arabella](../quests/save-arabella.md).
 
-If the party persuades [Kagha](https://bg3.wiki/wiki/Kagha) to turn against the shadow druids, Loic becomes an ally in the subsequent fight (and afterwards, moves to the servants quarter). However, if the party fails to persuade Kagha to redeem herself, Loic becomes hostile and fights against them alongside the [Shadow Druids](https://bg3.wiki/wiki/Shadow_Druids) and Kagha.
+If the party persuades [Kagha](kagha.md) to turn against the shadow druids, Loic becomes an ally in the subsequent fight (and afterwards, moves to the servants quarter). However, if the party fails to persuade Kagha to redeem herself, Loic becomes hostile and fights against them alongside the [Shadow Druids](../lore/shadow-druids.md) and Kagha.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Club](https://bg3.wiki/wiki/Club)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Club](../equipment/weapons/club.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -285,25 +285,25 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Club](https://bg3.wiki/wiki/Club)
+- [Club](../equipment/weapons/club.md)
 
 ## Idle banter
 
 [2]
 
 -
-  - **Marcoryl**: Ridiculous. We just let her run off! *(If [Kagha](https://bg3.wiki/wiki/Kagha) spares [Arabella](https://bg3.wiki/wiki/Arabella))*
+  - **Marcoryl**: Ridiculous. We just let her run off! *(If [Kagha](kagha.md) spares [Arabella](arabella.md))*
 -
   - **Loic**: She's a child.
 -
-  - **Marcoryl**: A *[devil](https://bg3.wiki/wiki/Tiefling)* child. One who tried to steal from us.
+  - **Marcoryl**: A *[devil](../races/tiefling.md)* child. One who tried to steal from us.
 -
   - **Loic**: Yet she failed - that's what matters.
 
 [2]
 
 -
-  - **Loic**: This will all be over, the [ritual](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)) is almost finished.
+  - **Loic**: This will all be over, the [ritual](../lore/rite-of-thorns-ritual.md) is almost finished.
 -
   - **Marcoryl**: What if they try to steal from us? Again?
 -
@@ -324,5 +324,5 @@ Make a melee attack with your equipped weapon.
 
 ## Notes and references
 
-1. ↑ Despite being nominally a [druid](https://bg3.wiki/wiki/Druid), Loic is in all gameplay measures a [fighter](https://bg3.wiki/wiki/Fighter). As the only druid of the Emerald Grove with the fighter class, it is likely this is an oversight dating all the way back to [Early Access](https://bg3.wiki/wiki/Early_Access); before the addition of druid as a class, the druids of the grove were either fighters or [wizards](https://bg3.wiki/wiki/Wizard).
+1. ↑ Despite being nominally a [druid](../classes/druid.md), Loic is in all gameplay measures a [fighter](../classes/fighter.md). As the only druid of the Emerald Grove with the fighter class, it is likely this is an oversight dating all the way back to [Early Access](../meta/early-access.md); before the addition of druid as a class, the druids of the grove were either fighters or [wizards](../classes/wizard.md).
 2. ↑ 2.0 2.1 2.2 Dialogue file: [Act1/DEN/DEN_DruidServant_AD_Debate](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_DruidServant_AD_Debate.html)

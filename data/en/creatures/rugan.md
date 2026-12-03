@@ -37,7 +37,7 @@ Male
 
 ### Faction
 
-[Zhentarim](https://bg3.wiki/wiki/Zhentarim)
+[Zhentarim](../lore/zhentarim.md)
 
 ## Stats
 
@@ -233,7 +233,7 @@ Male
 
 `PLA_Cave_Zhent_Survivor`
 
-**Rugan** is a [human](../races/human.md) agent of the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) trapped in a cave on [the Risen Road](../locations/the-risen-road.md), desperately trying to fend off [Flind's](flind.md) gnoll pack.[1]
+**Rugan** is a [human](../races/human.md) agent of the [Zhentarim](../lore/zhentarim.md) trapped in a cave on [the Risen Road](../locations/the-risen-road.md), desperately trying to fend off [Flind's](flind.md) gnoll pack.[1]
 
 > “ It's pronounced 'Zent', lad. The H is silent. „
 
@@ -243,7 +243,7 @@ Male
 
 ### Act One
 
-Rugan and [Olly](https://bg3.wiki/wiki/Olly) are taking shelter in a cave while under attack from [Flind](flind.md) and her [gnoll](../races/gnoll.md) pack. The party can intervene, saving the two Zhentarim agents, or convince the gnolls to enter the cave and kill them through various dialogue checks with Flind.
+Rugan and [Olly](olly.md) are taking shelter in a cave while under attack from [Flind](flind.md) and her [gnoll](../races/gnoll.md) pack. The party can intervene, saving the two Zhentarim agents, or convince the gnolls to enter the cave and kill them through various dialogue checks with Flind.
 
 [2]
 
@@ -253,7 +253,7 @@ Rugan and [Olly](https://bg3.wiki/wiki/Olly) are taking shelter in a cave while 
 - *Search her mind for the source of the Voice.*
   - [WISDOM] *Harness her anger - the meat in the cave must die.* (DC 10)
 
-If the party initiate combat with the gnolls, come Rugan or Olly's turn, they retreat further into the cave and disengage from initiative. They do not fully engage with the party unless the gnolls are defeated. After the battle, Rugan runs out of the cave, thanks the party for their assistance and reveals that they are part of a caravan to [Baldur's Gate](../locations/baldurs-gate.md). There, it is unveiled that Rugan and Olly are transporting a [Caravan Strongbox](https://bg3.wiki/wiki/Caravan_Strongbox). During this interaction, the party can recognise Rugan as part of the Zhentarim merchant network. In most cases, he gives the party the password (*little serpent, long shadow*) to enter the [Zhentarim Hideout](../locations/zhentarim-basement.md) beneath [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest).
+If the party initiate combat with the gnolls, come Rugan or Olly's turn, they retreat further into the cave and disengage from initiative. They do not fully engage with the party unless the gnolls are defeated. After the battle, Rugan runs out of the cave, thanks the party for their assistance and reveals that they are part of a caravan to [Baldur's Gate](../locations/baldurs-gate.md). There, it is unveiled that Rugan and Olly are transporting a [Caravan Strongbox](../items/other/caravan-strongbox.md). During this interaction, the party can recognise Rugan as part of the Zhentarim merchant network. In most cases, he gives the party the password (*little serpent, long shadow*) to enter the [Zhentarim Hideout](../locations/zhentarim-basement.md) beneath [Waukeen's Rest](../locations/waukeens-rest.md).
 
 Rugan's dialogue tree is extensive and non-linear, with every branch of his tree linked together; the party can steal the cargo, have multiple opportunities to convince him to give it up, demand gold, or let him keep it.
 
@@ -292,7 +292,7 @@ If the party have already been to the Zhentarim hideout, the following dialogue 
 
 Failing to wrest the cargo from Rugan and demanding payment from him, or saving Rugan after the party visited the hideout and then demanding payment are the two ways to earn the [Hero for Hire](../backgrounds/urchin.md) for characters with the [Urchin](../backgrounds/urchin.md) background.
 
-Receiving the quest to [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment) gives the following options:
+Receiving the quest to [Find the Missing Shipment](../quests/find-the-missing-shipment.md) gives the following options:
 
 [3]
 
@@ -304,9 +304,9 @@ Receiving the quest to [Find the Missing Shipment](https://bg3.wiki/wiki/Find_th
   - [BERSERKER] [BARBARIAN] [INTIMIDATION] MONEY, OR YOUR LIFE. **CHOOSE**. (DC 10)
   - [BARBARIAN] [INTIMIDATION] I'll buy my own drinks. Money. **Now.** (DC 10)
 
-Should the party take the chest or its contents, Rugan moves to the Zhentarim hideout and is [Restrained](https://bg3.wiki/wiki/Restrained_(chair)) to a chair, being beaten by another Zhent. [Zarys](zarys.md) berates Rugan for losing the cargo before threatening to kill the party. Zarys also reveals during the conversation that Rugan was the one who got her to join the Zhentarim. The party can either attack the Zhents, or convince Zarys not to attack. Nevertheless, any peaceful conclusion results in Zarys asking the party to kill Rugan. Rugan then begs the party to spare him; the party can either kill or release him. Releasing Rugan causes the other Zhentarim to immediately become hostile. Rugan aids the party in the ensuing fight, but flees immediately after its conclusion.
+Should the party take the chest or its contents, Rugan moves to the Zhentarim hideout and is [Restrained](../conditions/restrained-chair.md) to a chair, being beaten by another Zhent. [Zarys](zarys.md) berates Rugan for losing the cargo before threatening to kill the party. Zarys also reveals during the conversation that Rugan was the one who got her to join the Zhentarim. The party can either attack the Zhents, or convince Zarys not to attack. Nevertheless, any peaceful conclusion results in Zarys asking the party to kill Rugan. Rugan then begs the party to spare him; the party can either kill or release him. Releasing Rugan causes the other Zhentarim to immediately become hostile. Rugan aids the party in the ensuing fight, but flees immediately after its conclusion.
 
-If Rugan keeps the Caravan Strongbox, he moves with Olly (provided Olly survived as well) next to Zarys in the hideout. The Zhentarim greet the party as friends and allow them to go through their better items when trading with [Brem](https://bg3.wiki/wiki/Brem). This also grants the inspiration [Friend of the Family](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background). Rugan then makes a promise to buy the party a drink at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) once they are back in Baldur's Gate.
+If Rugan keeps the Caravan Strongbox, he moves with Olly (provided Olly survived as well) next to Zarys in the hideout. The Zhentarim greet the party as friends and allow them to go through their better items when trading with [Brem](brem.md). This also grants the inspiration [Friend of the Family](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background). Rugan then makes a promise to buy the party a drink at the [Elfsong Tavern](../locations/elfsong-tavern.md) once they are back in Baldur's Gate.
 
 ## Combat
 
@@ -324,7 +324,7 @@ Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Alchemist's Fire](https://bg3.wiki/wiki/Alchemist's_Fire_(action)) (Bonus Action)
+[Alchemist's Fire](../features/actions/alchemists-fire-action.md) (Bonus Action)
 
 Hurl a flask of liquid fire that explodes on impact.
 
@@ -371,17 +371,17 @@ Rugan can be communed with using [Speak with Dead](../spells/level-3/speak-with-
 
 ## Related quests
 
-- [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment)
+- [Find the Missing Shipment](../quests/find-the-missing-shipment.md)
 
 ## Related literature
 
-- [Keep an Eye on Rugan](https://bg3.wiki/wiki/Keep_an_Eye_on_Rugan)
+- [Keep an Eye on Rugan](../items/books/keep-an-eye-on-rugan.md)
 
 ## Datamined content
 
-> Main article: [Rugan/Cut content](https://bg3.wiki/wiki/Rugan/Cut_content)
+> Main article: [Rugan/Cut content](../meta/rugan-cut-content.md)
 
-By saving Rugan from the gnolls in Act One, and remaining on friendly terms with the Zhentarim at the hideout, the party would have originally been able to find him in the [Guildhall](https://bg3.wiki/wiki/Guildhall) alongside both members of [The Guild](../lore/the-guild.md) and the other Zhents.
+By saving Rugan from the gnolls in Act One, and remaining on friendly terms with the Zhentarim at the hideout, the party would have originally been able to find him in the [Guildhall](../locations/guildhall.md) alongside both members of [The Guild](../lore/the-guild.md) and the other Zhents.
 
 ## Notes and references
 

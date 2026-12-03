@@ -41,23 +41,23 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Archetype
 
-[Sharran Novice](https://bg3.wiki/wiki/Sharran_Novice)
+[Sharran Novice](sharran-novice.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -115,11 +115,11 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
 
 ## Explorer Difficulty Stats
 
@@ -173,11 +173,11 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
 
 ## Tactician Difficulty Stats
 
@@ -231,11 +231,11 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
 
 ## Technical
 
@@ -259,9 +259,9 @@ Male
 
 `LOW_Grotto_Sharran`
 
-**Greymask** is a [Sharran Novice](https://bg3.wiki/wiki/Sharran_Novice) within the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace).
+**Greymask** is a [Sharran Novice](sharran-novice.md) within the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md).
 
-> “ I can't believe it. Is that truly you, [Shadowheart](https://bg3.wiki/wiki/Shadowheart)? I thought you'd be the very first to die on the [Mother Superior's](https://bg3.wiki/wiki/Viconia_DeVir) mission - not the only one to return. „
+> “ I can't believe it. Is that truly you, [Shadowheart](shadowheart.md)? I thought you'd be the very first to die on the [Mother Superior's](viconia-devir.md) mission - not the only one to return. „
 
 — Greymask, to Shadowheart
 
@@ -273,7 +273,7 @@ Greymask is in the cloister at X: -408 Y: -1647.
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Mace](https://bg3.wiki/wiki/Mace)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Mace](../equipment/weapons/mace.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -281,12 +281,12 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Mace](https://bg3.wiki/wiki/Mace)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Mace](../equipment/weapons/mace.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Idle banter
 
-If [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) is defeated.
+If [Viconia DeVir](viconia-devir.md) is defeated.
 
 [1]
 

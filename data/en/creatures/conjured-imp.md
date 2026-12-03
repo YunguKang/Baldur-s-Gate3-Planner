@@ -26,21 +26,21 @@ wiki_categories:
 
 # Conjured Imp
 
-> See also: [List of summoned familiars](https://bg3.wiki/wiki/List_of_summoned_familiars)
+> See also: [List of summoned familiars](../lists/list-of-summoned-familiars.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 ### Race
 
-[Imp](https://bg3.wiki/wiki/Imp)
+[Imp](../races/imp.md)
 
 - Balanced
 - Explorer
@@ -89,9 +89,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -137,35 +137,35 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Conjured Imps** are an [imp](https://bg3.wiki/wiki/Imp) familiar that is summoned via the cantrip [Find Familiar: Imp](https://bg3.wiki/wiki/Find_Familiar:_Imp). It is only available to level 3 [Warlocks](https://bg3.wiki/wiki/Warlock) with the [Pact of the Chain](https://bg3.wiki/wiki/Pact_of_the_Chain) Pact Boon.
+**Conjured Imps** are an [imp](../races/imp.md) familiar that is summoned via the cantrip [Find Familiar: Imp](../spells/level-1/find-familiar-imp.md). It is only available to level 3 [Warlocks](../classes/warlock.md) with the [Pact of the Chain](../features/passive/pact-of-the-chain.md) Pact Boon.
 
 ## Combat
 
-[Claws](https://bg3.wiki/wiki/Claws_(Imp)) (Action)
+[Claws](../features/actions/claws-imp.md) (Action)
 
 Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Invisibility](https://bg3.wiki/wiki/Invisibility_(Imp)) (Action)
+[Invisibility](../features/actions/invisibility-imp.md) (Action)
 
 Become Invisible.
 
-[Sting](https://bg3.wiki/wiki/Sting_(Imp)) (Action)
+[Sting](../features/actions/sting-imp.md) (Action)
 
 Sting a target.
 
-Deals 1d4 + Dexterity Modifier [Piercing](https://bg3.wiki/wiki/Piercing) damage and possibly deals an additional 1d6 [Poison](https://bg3.wiki/wiki/Poison) damage.
+Deals 1d4 + Dexterity Modifier [Piercing](../core-rules/damage-types/piercing.md) damage and possibly deals an additional 1d6 [Poison](../core-rules/damage-types/poison.md) damage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)

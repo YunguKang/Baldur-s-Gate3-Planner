@@ -36,21 +36,21 @@ Female
 
 ### Faction
 
-[Church of Umberlee](https://bg3.wiki/wiki/Umberlee)
+[Church of Umberlee](umberlee.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -104,11 +104,11 @@ Female
 
 ## Conditions
 
-- [**Bless**](https://bg3.wiki/wiki/Bless_(condition))Has +1d4 bonus to [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws)
+- [**Bless**](../conditions/bless-condition.md)Has +1d4 bonus to [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -158,11 +158,11 @@ Female
 
 ## Conditions
 
-- [**Bless**](https://bg3.wiki/wiki/Bless_(condition))Has +1d4 bonus to [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws)
+- [**Bless**](../conditions/bless-condition.md)Has +1d4 bonus to [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -212,11 +212,11 @@ Female
 
 ## Conditions
 
-- [**Bless**](https://bg3.wiki/wiki/Bless_(condition))Has +1d4 bonus to [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws)
+- [**Bless**](../conditions/bless-condition.md)Has +1d4 bonus to [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -240,7 +240,7 @@ Female
 
 `BG_Commoner`
 
-**Captain Goldwake** is a [human](https://bg3.wiki/wiki/Human) follower of [Umberlee](https://bg3.wiki/wiki/Umberlee) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Captain Goldwake** is a [human](../races/human.md) follower of [Umberlee](umberlee.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Bitch Queen's blessings. „
 
@@ -250,13 +250,13 @@ Female
 
 ### Act Three
 
-Goldwake is chatting with [Captain Foharell](https://bg3.wiki/wiki/Foharell) at the front end of the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), opposite the donation chest.
+Goldwake is chatting with [Captain Foharell](foharell.md) at the front end of the [Water Queen's House](../locations/water-queens-house.md) in [Baldur's Gate](../locations/baldurs-gate.md), opposite the donation chest.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Longsword](../equipment/weapons/longsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -264,10 +264,10 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Helmet](https://bg3.wiki/wiki/Helmet)
-- [Longsword](https://bg3.wiki/wiki/Longsword)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
-- [Studded Shield](https://bg3.wiki/wiki/Studded_Shield)
+- [Helmet](../equipment/headwear/helmet.md)
+- [Longsword](../equipment/weapons/longsword.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
+- [Studded Shield](../equipment/shields/studded-shield.md)
 
 ## Idle banter
 

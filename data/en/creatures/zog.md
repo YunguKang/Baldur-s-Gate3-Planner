@@ -38,15 +38,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-orc](https://bg3.wiki/wiki/Half-orc)
+[Half-orc](../races/half-orc.md)
 
 - Balanced
 - Explorer
@@ -88,7 +88,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -126,7 +126,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -164,7 +164,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -180,7 +180,7 @@ Male
 
 `HalfOrc_Commoner`
 
-**Zog** is a [half-orc](https://bg3.wiki/wiki/Half-orc) adventurer. He is is meeting up with his group in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Zog** is a [half-orc](../races/half-orc.md) adventurer. He is is meeting up with his group in [Rivington](../locations/rivington.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Thought we'd get something steady here, but no coin is worth it - not with the Absolute breathing down our necks. „
 
@@ -190,7 +190,7 @@ Male
 
 ### Act Three
 
-Zog is between the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) and the [Rivington General](https://bg3.wiki/wiki/Rivington_General) talking to the rest of his adventuring group [Quinara](https://bg3.wiki/wiki/Quinara), [Sarafin](https://bg3.wiki/wiki/Sarafin), and [Yonks](https://bg3.wiki/wiki/Yonks) about whether to stay or go. Sarafin wants to stay the night for the comfortable beds, however Zog reminds her that the [Absolute](https://bg3.wiki/wiki/Absolute) is on its way to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) and admonishes the party to leave.
+Zog is between the [Circus of the Last Days](../locations/circus-of-the-last-days.md) and the [Rivington General](../locations/rivington-general.md) talking to the rest of his adventuring group [Quinara](quinara.md), [Sarafin](sarafin.md), and [Yonks](yonks.md) about whether to stay or go. Sarafin wants to stay the night for the comfortable beds, however Zog reminds her that the [Absolute](../unsorted/absolute.md) is on its way to [Baldur's Gate](../locations/baldurs-gate.md) and admonishes the party to leave.
 
 ## Idle banter
 

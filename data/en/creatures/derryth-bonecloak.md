@@ -170,7 +170,7 @@ Female
 
 `LOW_Apothecary_Bonecloak_HasNobleStalk`
 
-**Derryth Bonecloak** is a [gold dwarf](../races/dwarf.md) and [trader](../core-rules/traders.md) in [Ebonlake Grotto](../unsorted/ebonlake-grotto.md).
+**Derryth Bonecloak** is a [gold dwarf](../races/dwarf.md) and [trader](../core-rules/traders.md) in [Ebonlake Grotto](../locations/ebonlake-grotto.md).
 
 > “ Look at that. Got my useless old man back. „
 
@@ -182,9 +182,9 @@ Female
 
 > Main article: [Find the Mushroom Picker](../quests/find-the-mushroom-picker.md)
 
-Derryth waits impatiently near the western entrance of the [Myconid Colony](../unsorted/ebonlake-grotto.md) for her husband, [Baelen](baelen-bonecloak.md), to return from picking mushrooms. When a party member speaks to her for the first time, she asks if they have seen her husband. If not, they can ask about Baelen, which reveals – alongside her low opinion of him – that she sent Baelen on an errand he has yet to return from. She welcomes the party to find him, but refuses to pay a ransom if he is found and returned.
+Derryth waits impatiently near the western entrance of the [Myconid Colony](../locations/ebonlake-grotto.md) for her husband, [Baelen](baelen-bonecloak.md), to return from picking mushrooms. When a party member speaks to her for the first time, she asks if they have seen her husband. If not, they can ask about Baelen, which reveals – alongside her low opinion of him – that she sent Baelen on an errand he has yet to return from. She welcomes the party to find him, but refuses to pay a ransom if he is found and returned.
 
-If Baelen is rescued, Derryth rewards the party with the [Gloves of Uninhibited Kushigo](https://bg3.wiki/wiki/Gloves_of_Uninhibited_Kushigo). She begrudgingly thanks the party and explains that she and her husband arrived in the [Underdark](../locations/underdark.md) to collect [Noblestalk](../items/other/noblestalk.md), a mushroom with incredible restorative abilities. She needs it to save their shop [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md) in [Baldur's Gate](../locations/baldurs-gate.md) because Baelen has nearly bankrupted the store to purchase alcohol. If the party obtains a Noblestalk, Derryth asks for the mushroom but offers nothing in return. If a party member gives Derryth the Noblestalk, she thanks them and encourages them to visit her at Bonecloak's Apothecary when they reach The Gate.[1]
+If Baelen is rescued, Derryth rewards the party with the [Gloves of Uninhibited Kushigo](../equipment/handwear/gloves-of-uninhibited-kushigo.md). She begrudgingly thanks the party and explains that she and her husband arrived in the [Underdark](../locations/underdark.md) to collect [Noblestalk](../items/other/noblestalk.md), a mushroom with incredible restorative abilities. She needs it to save their shop [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md) in [Baldur's Gate](../locations/baldurs-gate.md) because Baelen has nearly bankrupted the store to purchase alcohol. If the party obtains a Noblestalk, Derryth asks for the mushroom but offers nothing in return. If a party member gives Derryth the Noblestalk, she thanks them and encourages them to visit her at Bonecloak's Apothecary when they reach The Gate.[1]
 
 Alternatively, the party can withhold the mushroom from Derryth, asking her to beg. Selecting and passing one of the following options results in Derryth offering her wedding ring, a [Tarnished Ring](../equipment/rings/tarnished-ring.md):
 
@@ -199,11 +199,11 @@ Alternatively, the party can withhold the mushroom from Derryth, asking her to b
 
 If Baelen is rescued in the Underdark, he and Derryth journey to [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md) in the [Lower City](../locations/lower-city.md).
 
-If Baelen is not rescued, then Derryth manages the store alone, melancholic of her late husband and lamenting that they both deserved better. She believes Baelen's soul found its way to The [City of Judgement](https://forgottenrealms.fandom.com/wiki/City_of_Judgement), wasting away unclaimed as a faithless. The party can encourage one of three cats near the store – [Barsik](https://bg3.wiki/wiki/Barsik), [Malta](https://bg3.wiki/wiki/Malta), or [Myshka](https://bg3.wiki/wiki/Myshka) – to join Derryth in her shop so that she is less lonely.[3]
+If Baelen is not rescued, then Derryth manages the store alone, melancholic of her late husband and lamenting that they both deserved better. She believes Baelen's soul found its way to The [City of Judgement](https://forgottenrealms.fandom.com/wiki/City_of_Judgement), wasting away unclaimed as a faithless. The party can encourage one of three cats near the store – [Barsik](barsik.md), [Malta](malta.md), or [Myshka](myshka.md) – to join Derryth in her shop so that she is less lonely.[3]
 
 If Derryth was given a Noblestalk in the Underdark, then she sells 2-3 Noblestalks in her shop, which are refreshed after every [long rest](../core-rules/resting.md). Unlike the Noblestalk found in the Underdark, the ones in her store cannot restore lost memories for [Shadowheart](shadowheart.md) or the [Dark Urge](the-dark-urge-origin.md).
 
-Otherwise, if Baelen was rescued and the party used the Noblestalk to heal him, he manages the store alone and has no Noblestalk to sell. Derryth then moves to the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern), where she thanks the party for healing Baelen because it finally gave her the courage leave him forever. She comments that she does not have much to her name now, but the freedom and peace of mind are worth it.
+Otherwise, if Baelen was rescued and the party used the Noblestalk to heal him, he manages the store alone and has no Noblestalk to sell. Derryth then moves to the [Elfsong Tavern](../locations/elfsong-tavern.md), where she thanks the party for healing Baelen because it finally gave her the courage leave him forever. She comments that she does not have much to her name now, but the freedom and peace of mind are worth it.
 
 ## Store
 
@@ -219,8 +219,8 @@ Otherwise, if Baelen was rescued and the party used the Noblestalk to heal him, 
 
 **Armour**
 
-- [Gloves of Hail of Thorns](https://bg3.wiki/wiki/Gloves_of_Hail_of_Thorns)
-- [Herbalist's Gloves](https://bg3.wiki/wiki/Herbalist's_Gloves)
+- [Gloves of Hail of Thorns](../equipment/handwear/gloves-of-hail-of-thorns.md)
+- [Herbalist's Gloves](../equipment/handwear/herbalists-gloves.md)
 
 **Consumables**
 
@@ -236,14 +236,14 @@ Otherwise, if Baelen was rescued and the party used the Noblestalk to heal him, 
 
 ## Related literature
 
-- [A letter from the Healer](https://bg3.wiki/wiki/A_letter_from_the_Healer)
-- [Baelen's Alchemical Notes](https://bg3.wiki/wiki/Baelen's_Alchemical_Notes)
-- [Got the Shivering Fantods](https://bg3.wiki/wiki/Got_the_Shivering_Fantods)
+- [A letter from the Healer](../items/books/a-letter-from-the-healer.md)
+- [Baelen's Alchemical Notes](../items/books/baelens-alchemical-notes.md)
+- [Got the Shivering Fantods](../items/books/got-the-shivering-fantods.md)
 
 ### Written by Derryth
 
-- [Derryth's Journal](https://bg3.wiki/wiki/Derryth's_Journal)
-- [To Glumbor from Derryth](https://bg3.wiki/wiki/To_Glumbor_from_Derryth)
+- [Derryth's Journal](../items/books/derryths-journal.md)
+- [To Glumbor from Derryth](../items/books/to-glumbor-from-derryth.md)
 
 ## Related quests
 
@@ -288,7 +288,7 @@ Derryth Bonecloak's corpse can be communed with using [Speak with Dead](../spell
 
 ## Notes and references
 
-1. ↑ After obtaining the [Noblestalk](../items/other/noblestalk.md), Derryth mentions she will be on her way and informs her husband that they are leaving. Despite this, they do not actually depart [Ebonlake Grotto](../unsorted/ebonlake-grotto.md) while the party retains access to Act One.
+1. ↑ After obtaining the [Noblestalk](../items/other/noblestalk.md), Derryth mentions she will be on her way and informs her husband that they are leaving. Despite this, they do not actually depart [Ebonlake Grotto](../locations/ebonlake-grotto.md) while the party retains access to Act One.
 2. ↑ Dialogue file: [Act1/Underdark/UND_MyconidCircle_DwarvenAlchemist](https://dialog.moxifer.com/dialog/Act1/Underdark/UND_MyconidCircle_DwarvenAlchemist.html)
-3. ↑ Derryth has always had a secret desire for an unseen character named Glumbor as is mentioned in [To Glumbor from Derryth](https://bg3.wiki/wiki/To_Glumbor_from_Derryth) and [Derryth's Journal](https://bg3.wiki/wiki/Derryth's_Journal).
+3. ↑ Derryth has always had a secret desire for an unseen character named Glumbor as is mentioned in [To Glumbor from Derryth](../items/books/to-glumbor-from-derryth.md) and [Derryth's Journal](../items/books/derryths-journal.md).
 4. ↑ Dialogue file: [Act1/Underdark/UND_Derryth_Dead](https://dialog.moxifer.com/dialog/Act1/Underdark/UND_Derryth_Dead.html)

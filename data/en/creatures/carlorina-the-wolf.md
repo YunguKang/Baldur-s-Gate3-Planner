@@ -44,15 +44,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -60,7 +60,7 @@ Female
 
 ### Class
 
-[Rogue](https://bg3.wiki/wiki/Rogue)
+[Rogue](../classes/rogue.md)
 
 - Balanced
 - Explorer
@@ -118,9 +118,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
 
 ## Explorer Difficulty Stats
 
@@ -174,9 +174,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
 
 ## Tactician Difficulty Stats
 
@@ -230,9 +230,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
 
 ## Technical
 
@@ -248,17 +248,17 @@ Female
 
 `LOW_Guildhall_Swarm_Melee_Elf`
 
-**Carlorina the Wolf** is a [high elven](https://bg3.wiki/wiki/High_Elf) rogue [Zhentarim](https://bg3.wiki/wiki/Zhentarim) member found in [Guildhall](https://bg3.wiki/wiki/Guildhall) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Carlorina the Wolf** is a [high elven](../races/elf.md) rogue [Zhentarim](../lore/zhentarim.md) member found in [Guildhall](../locations/guildhall.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
-Carlorina can be found in [Guildhall](https://bg3.wiki/wiki/Guildhall), near [Fishbait Arno](https://bg3.wiki/wiki/Fishbait_Arno) at X: -20 Y: 733.
+Carlorina can be found in [Guildhall](../locations/guildhall.md), near [Fishbait Arno](fishbait-arno.md) at X: -20 Y: 733.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Shortsword](https://bg3.wiki/wiki/Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Shortsword](../equipment/weapons/shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -266,12 +266,12 @@ Make a melee attack with your equipped weapon.
 
 ## Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Shortsword](https://bg3.wiki/wiki/Shortsword)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Shortsword](../equipment/weapons/shortsword.md)
 
 ## Related quests
 
-- [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke)
+- [Aid the Underduke](../quests/aid-the-underduke.md)
 
 ## Idle banter
 

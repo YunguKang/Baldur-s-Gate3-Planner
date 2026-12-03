@@ -35,21 +35,21 @@ Female
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -107,9 +107,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -159,9 +159,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -211,9 +211,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -237,7 +237,7 @@ Female
 
 `BG_Commoner_Wealthy`
 
-**Caerdwyn** is a high half-elf who can be found in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Caerdwyn** is a high half-elf who can be found in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Yeah, the book was a lot more... lewd than its prequels. „
 
@@ -247,7 +247,7 @@ Female
 
 ### Act Three
 
-Caerdwyn can be encountered in [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) in the [Lower City](https://bg3.wiki/wiki/Lower_City) discussing books with [Kepli](https://bg3.wiki/wiki/Kepli) and [Morgan](https://bg3.wiki/wiki/Morgan) during their book club.
+Caerdwyn can be encountered in [Bloomridge Park](../locations/bloomridge-park.md) in the [Lower City](../locations/lower-city.md) discussing books with [Kepli](kepli.md) and [Morgan](morgan.md) during their book club.
 
 ## Idle banter
 
@@ -296,7 +296,7 @@ Caerdwyn, Kepli, and Morgan discuss *Dusk's Dark Desires* at book club:
 
 ## Related literature
 
-- [Letter from Morgan](https://bg3.wiki/wiki/Letter_from_Morgan)
+- [Letter from Morgan](../items/books/letter-from-morgan.md)
 
 ## Notes and references
 

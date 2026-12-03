@@ -40,19 +40,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold dwarf](https://bg3.wiki/wiki/Gold_dwarf)
+[Gold dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -94,9 +94,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -134,9 +134,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -174,9 +174,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -192,7 +192,7 @@ Male
 
 `Dwarf_Commoner`
 
-**Balgor** is a [dwarven](https://bg3.wiki/wiki/Dwarven) resident of [Rivington](https://bg3.wiki/wiki/Rivington). He is skeptical of the complaints about the treatment of their letters at the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Balgor** is a [dwarven](https://bg3.wiki/wiki/Dwarven) resident of [Rivington](../locations/rivington.md). He is skeptical of the complaints about the treatment of their letters at the [Sword Coast Couriers](../locations/sword-coast-couriers.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Do me a favour? Box my ears in. I can't listen to any more whining about 'missing letters'. „
 
@@ -202,7 +202,7 @@ Male
 
 ### Act Three
 
-Balgor is outside the [Rivington General](https://bg3.wiki/wiki/Rivington_General) across from the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) chatting to [Randalf](https://bg3.wiki/wiki/Randalf) and [Sylvie Summerworth](https://bg3.wiki/wiki/Sylvie_Summerworth). Sylvie complains that her letters were lost, while Randalf and Balgor attempt to reassure her hopping the problem will resolve itself.
+Balgor is outside the [Rivington General](../locations/rivington-general.md) across from the [Open Hand Temple](../locations/open-hand-temple.md) chatting to [Randalf](randalf.md) and [Sylvie Summerworth](sylvie-summerworth.md). Sylvie complains that her letters were lost, while Randalf and Balgor attempt to reassure her hopping the problem will resolve itself.
 
 ## Idle banter
 
@@ -222,7 +222,7 @@ Balgor is outside the [Rivington General](https://bg3.wiki/wiki/Rivington_Genera
 [1]
 
 -
-  - **Randalf**: What did the postmaster say? [Danzo](https://bg3.wiki/wiki/Danzo_Arkwright), isn't it?
+  - **Randalf**: What did the postmaster say? [Danzo](danzo-arkwright.md), isn't it?
 -
   - **Sylvie Summerworth**: He muttered a bunch of excuses, but I wasn't having it. He has one job - deliver my post. So do it!
 -

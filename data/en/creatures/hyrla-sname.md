@@ -33,21 +33,21 @@ Female
 
 ### Family
 
-[Peetri Sname](https://bg3.wiki/wiki/Peetri_Sname) *(sister)*
+[Peetri Sname](peetri-sname.md) *(sister)*
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -101,7 +101,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -151,7 +151,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -201,7 +201,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -225,7 +225,7 @@ Female
 
 `None`
 
-**Hyrla Sname** is a [human](https://bg3.wiki/wiki/Human) civilian who may appear near [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Hyrla Sname** is a [human](../races/human.md) civilian who may appear near [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md) in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ I wonder if they have feelings somewhere in there... Well, *had.* „
 
@@ -235,4 +235,4 @@ Female
 
 ### Act Three
 
-Hyrla only appears after the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) has been destroyed and the [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature)) have been deactivated. She and her sister [Peetri](https://bg3.wiki/wiki/Peetri_Sname) stand around the motionless body of a steel watcher to gawk at it, perhaps feeling a little bit sad at their state.
+Hyrla only appears after the [Steel Watch Foundry](../locations/steel-watch-foundry.md) has been destroyed and the [Steel Watchers](steel-watcher-creature.md) have been deactivated. She and her sister [Peetri](peetri-sname.md) stand around the motionless body of a steel watcher to gawk at it, perhaps feeling a little bit sad at their state.

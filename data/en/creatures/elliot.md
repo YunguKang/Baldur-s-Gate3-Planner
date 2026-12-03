@@ -37,7 +37,7 @@ Male
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
@@ -47,15 +47,15 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-orc](https://bg3.wiki/wiki/Half-orc)
+[Half-orc](../races/half-orc.md)
 
 ### Class
 
-[Rogue](https://bg3.wiki/wiki/Rogue)
+[Rogue](../classes/rogue.md)
 
 - Balanced
 - Explorer
@@ -113,10 +113,10 @@ Medium
 
 ## Features
 
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Reliable Talent**](https://bg3.wiki/wiki/Reliable_Talent)When you make an [Ability Check](https://bg3.wiki/wiki/Ability_Check) with a [Skill](https://bg3.wiki/wiki/Skill) you are [Proficient](https://bg3.wiki/wiki/Proficient) with, the lowest result you can roll on the die is 10.
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Reliable Talent**](../features/passive/reliable-talent.md)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](../core-rules/abilities.md) you are [Proficient](../core-rules/proficiency.md) with, the lowest result you can roll on the die is 10.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Explorer Difficulty Stats
 
@@ -170,10 +170,10 @@ Medium
 
 ## Features
 
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Reliable Talent**](https://bg3.wiki/wiki/Reliable_Talent)When you make an [Ability Check](https://bg3.wiki/wiki/Ability_Check) with a [Skill](https://bg3.wiki/wiki/Skill) you are [Proficient](https://bg3.wiki/wiki/Proficient) with, the lowest result you can roll on the die is 10.
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Reliable Talent**](../features/passive/reliable-talent.md)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](../core-rules/abilities.md) you are [Proficient](../core-rules/proficiency.md) with, the lowest result you can roll on the die is 10.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Tactician Difficulty Stats
 
@@ -227,10 +227,10 @@ Medium
 
 ## Features
 
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Reliable Talent**](https://bg3.wiki/wiki/Reliable_Talent)When you make an [Ability Check](https://bg3.wiki/wiki/Ability_Check) with a [Skill](https://bg3.wiki/wiki/Skill) you are [Proficient](https://bg3.wiki/wiki/Proficient) with, the lowest result you can roll on the die is 10.
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Reliable Talent**](../features/passive/reliable-talent.md)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](../core-rules/abilities.md) you are [Proficient](../core-rules/proficiency.md) with, the lowest result you can roll on the die is 10.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Technical
 
@@ -250,35 +250,35 @@ Medium
 
 `EQP_Longbow_Dagger_Leather`
 
-**Elliot** is a member of the [Guild](https://bg3.wiki/wiki/Guild).
+**Elliot** is a member of the [Guild](../lore/the-guild.md).
 
-> “ Pay no mind to the perfumes - just Uktar's [Amnian](https://bg3.wiki/wiki/Amn) scents. Better than what they're masking, believe me. „
+> “ Pay no mind to the perfumes - just Uktar's [Amnian](../lore/amn.md) scents. Better than what they're masking, believe me. „
 
 — Elliot
 
 ## Involvement
 
-Elliot guards the bursar [Uktar](https://bg3.wiki/wiki/Uktar) together with [Snapbone](https://bg3.wiki/wiki/Snapbone) in the [Guildhall](https://bg3.wiki/wiki/Guildhall) within the [Undercity](https://bg3.wiki/wiki/Undercity) at X: -29 Y: 755.
+Elliot guards the bursar [Uktar](uktar.md) together with [Snapbone](snapbone.md) in the [Guildhall](../locations/guildhall.md) within the [Undercity](../locations/undercity.md) at X: -29 Y: 755.
 
 ## Combat
 
 ### Attacks and actions
 
-[Hamstring Shot](https://bg3.wiki/wiki/Hamstring_Shot) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Hamstring Shot](../features/actions/hamstring-shot.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
-Shoot an enemy in the thigh and possibly reduce their [movement speed](https://bg3.wiki/wiki/Movement_speed) by 50%.
+Shoot an enemy in the thigh and possibly reduce their [movement speed](../core-rules/resources.md) by 50%.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -286,6 +286,6 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Longbow](https://bg3.wiki/wiki/Longbow)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Longbow](../equipment/weapons/longbow.md)

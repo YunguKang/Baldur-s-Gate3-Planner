@@ -37,29 +37,29 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Booyahg](https://bg3.wiki/wiki/Goblin_Booyahg)
+[Goblin Booyahg](goblin-booyahg.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -118,8 +118,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -173,8 +173,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -228,9 +228,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -284,9 +284,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -310,7 +310,7 @@ Male
 
 `GOB_Goblin_Raider`
 
-**Booyahg Gnat** is a goblin stationed in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Booyahg Gnat** is a goblin stationed in the [Shattered Sanctum](../locations/shattered-sanctum.md) during [Act One](../quests/acts/act-one.md).
 
 > “ True Soul, eh? Figured the Absolute had standards. „
 
@@ -320,43 +320,43 @@ Male
 
 ### Act One
 
-Booyahg Gnat is in [Dror Ragzlin's](https://bg3.wiki/wiki/Dror_Ragzlin) throne room in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) at X: 301 Y: 33. As part of his entourage, Gnat joins him in combat if a fight breaks out.
+Booyahg Gnat is in [Dror Ragzlin's](dror-ragzlin.md) throne room in the [Shattered Sanctum](../locations/shattered-sanctum.md) at X: 301 Y: 33. As part of his entourage, Gnat joins him in combat if a fight breaks out.
 
 ## Combat
 
 ### Attacks and actions
 
-[Acid Splash](https://bg3.wiki/wiki/Acid_Splash) (Action)
+[Acid Splash](../spells/level-0/acid-splash.md) (Action)
 
 Throw a bubble of acid that damages each creature it hits.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Grease](https://bg3.wiki/wiki/Grease) (Action + Level 1 Spell Slot) – [Scroll of Grease](https://bg3.wiki/wiki/Scroll_of_Grease)
+[Grease](../spells/level-1/grease.md) (Action + Level 1 Spell Slot) – [Scroll of Grease](../items/consumables/scroll-of-grease.md)
 
-Cover the ground in flammable grease. It becomes [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) and creatures within can fall [Prone](https://bg3.wiki/wiki/Prone).
+Cover the ground in flammable grease. It becomes [Difficult Terrain](../conditions/difficult-terrain.md) and creatures within can fall [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Ritual Staff](https://bg3.wiki/wiki/Ritual_Staff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Ritual Staff](../equipment/weapons/ritual-staff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) (Action + Level 1 Spell Slot)
+[Ray of Sickness](../spells/level-1/ray-of-sickness.md) (Action + Level 1 Spell Slot)
 
-Possibly [Poisons](https://bg3.wiki/wiki/Poisoned) the target.
+Possibly [Poisons](../conditions/poisoned.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Ritual Staff](https://bg3.wiki/wiki/Ritual_Staff)
-- [Scroll of Grease](https://bg3.wiki/wiki/Scroll_of_Grease) (if unused)
-- [Scroll of Hold Person](https://bg3.wiki/wiki/Scroll_of_Hold_Person) (if unused)
-- [Void Bulb](https://bg3.wiki/wiki/Void_Bulb) (if unused)
+- [Ritual Staff](../equipment/weapons/ritual-staff.md)
+- [Scroll of Grease](../items/consumables/scroll-of-grease.md) (if unused)
+- [Scroll of Hold Person](../items/consumables/scroll-of-hold-person.md) (if unused)
+- [Void Bulb](../items/consumables/void-bulb.md) (if unused)

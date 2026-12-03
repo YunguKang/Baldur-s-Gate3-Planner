@@ -35,21 +35,21 @@ Male
 
 ### Faction
 
-[Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand)
+[Clan Ironhand](../lore/clan-ironhand.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -57,7 +57,7 @@ Male
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -115,11 +115,11 @@ Male
 
 ## Features
 
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
 
@@ -173,11 +173,11 @@ Male
 
 ## Features
 
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -231,11 +231,11 @@ Male
 
 ## Features
 
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -259,7 +259,7 @@ Male
 
 `WYR_Ironhand_Worker`
 
-**Dulbers Frint** is a [deep gnome](https://bg3.wiki/wiki/Deep_Gnome) member of [Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand).
+**Dulbers Frint** is a [deep gnome](../races/gnome.md) member of [Clan Ironhand](../lore/clan-ironhand.md).
 
 > “ Keep your stubby sausage fingers away from my instruments, xallihoon[1] - I don't have time to replace them. „
 
@@ -267,44 +267,44 @@ Male
 
 ## Involvement
 
-Dulbers is in [Angleiron's Cellar](https://bg3.wiki/wiki/Angleiron%27s_Cellar) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+Dulbers is in [Angleiron's Cellar](../locations/rivington-general.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Acid Splash](https://bg3.wiki/wiki/Acid_Splash) (Action)
+[Acid Splash](../spells/level-0/acid-splash.md) (Action)
 
 Throw a bubble of acid that damages each creature it hits.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Fog Cloud](https://bg3.wiki/wiki/Fog_Cloud) (Action + Level 1 Spell Slot)
+[Fog Cloud](../spells/level-1/fog-cloud.md) (Action + Level 1 Spell Slot)
 
-Create a cloud of dense fog to [Heavily Obscure](https://bg3.wiki/wiki/Heavily_Obscured) and [Blind](https://bg3.wiki/wiki/Blinded) creatures within.
+Create a cloud of dense fog to [Heavily Obscure](../conditions/heavily-obscured.md) and [Blind](../conditions/blinded.md) creatures within.
 
 - Range: 18 m (60 ft)
 - AoE: 4.5 m (15 ft) Radius
 
-[Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt) (Action + Level 3 Spell Slot)
+[Lightning Bolt](../spells/level-3/lightning-bolt.md) (Action + Level 3 Spell Slot)
 
 Call forth a blast of lightning that hits all creatures in the line of the eruption.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 30 m (100 ft) Line
 
-[Mage Armour](https://bg3.wiki/wiki/Mage_Armour) (Action + Level 1 Spell Slot)
+[Mage Armour](../spells/level-1/mage-armour.md) (Action + Level 1 Spell Slot)
 
-Surround an unarmoured creature in a protective magical force. Its [Armour Class](https://bg3.wiki/wiki/Armour_Class) increases to 13 + its [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart).
+Surround an unarmoured creature in a protective magical force. Its [Armour Class](../core-rules/armour-class.md) increases to 13 + its [Dexterity modifier](../core-rules/abilities/dexterity.md).
 
-This effect does not stack with [Unarmoured Defence](https://bg3.wiki/wiki/Unarmoured_Defence).
+This effect does not stack with [Unarmoured Defence](../disambiguation/unarmoured-defence.md).
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -312,13 +312,13 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)
 
 ## Related quests
 
-- [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands)
-- [Deal with the Gnomes](https://bg3.wiki/wiki/Deal_with_the_Gnomes)
+- [Avenge the Ironhands](../quests/avenge-the-ironhands.md)
+- [Deal with the Gnomes](../quests/deal-with-the-gnomes.md)
 
 ## Notes
 

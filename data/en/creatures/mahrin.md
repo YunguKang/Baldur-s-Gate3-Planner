@@ -34,21 +34,21 @@ Novice of the Absolute
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -101,9 +101,9 @@ Novice of the Absolute
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -149,9 +149,9 @@ Novice of the Absolute
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -175,7 +175,7 @@ Novice of the Absolute
 
 `MOO_Cultist`
 
-**Mahrin** is one of three halflings captured by [githyanki](https://bg3.wiki/wiki/Githyanki) who is at the entrance of [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Mahrin** is one of three halflings captured by [githyanki](../races/githyanki.md) who is at the entrance of [Crèche Y'llek](../locations/creche-yllek.md) during [Act One](../quests/acts/act-one.md).
 
 > “ If this is about that 'weapon' your friend was talking about, we don't have it, and we don't know shit about it! „
 
@@ -185,10 +185,10 @@ Novice of the Absolute
 
 ### Act One
 
-Mahrin, [Burrock](https://bg3.wiki/wiki/Burrock), and [Corliss Undertump](https://bg3.wiki/wiki/Corliss_Undertump) have been captured by two githyanki, [Add'ath](https://bg3.wiki/wiki/Add%27ath) and [Ith'dul](https://bg3.wiki/wiki/Ith%27dul), who are attempting to bring them inside for interrogation.
+Mahrin, [Burrock](burrock.md), and [Corliss Undertump](corliss-undertump.md) have been captured by two githyanki, [Add'ath](addath.md) and [Ith'dul](ithdul.md), who are attempting to bring them inside for interrogation.
 
-If she is killed, Mahrin's corpse is moved to the [Captain's Quarters](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Captain's_Quarters) and is being consumed by [Ur'uth](https://bg3.wiki/wiki/Ur%27uth).
+If she is killed, Mahrin's corpse is moved to the [Captain's Quarters](../locations/creche-yllek.md) and is being consumed by [Ur'uth](uruth.md).
 
 ## Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Leather Armour](../equipment/armour/leather-armour.md)

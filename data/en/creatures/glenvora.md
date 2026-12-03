@@ -31,29 +31,29 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Archer](https://bg3.wiki/wiki/Flaming_Fist_Archer)
+[Flaming Fist Archer](flaming-fist-archer.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -107,10 +107,10 @@ Female
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -160,10 +160,10 @@ Female
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -213,10 +213,10 @@ Female
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -240,7 +240,7 @@ Female
 
 `BG_Guard`
 
-**Fist Glenvora** is a [human](https://bg3.wiki/wiki/Human) ranger and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). She is on the streets of the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist Glenvora** is a [human](../races/human.md) ranger and a member of the [Flaming Fist](../lore/flaming-fist.md). She is on the streets of the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ These writers sure do have a lot to say. The amount of trees they must have cut down to print all these papers... And people complain about the Steel Watch taking up resources. „
 
@@ -250,30 +250,30 @@ Female
 
 ### Act Three
 
-Glenvora watches over several employees of [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth), accompanied by [Fist Jerbold](https://bg3.wiki/wiki/Jerbold) and a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature)). They are near the entrance to the building at X: -12 Y: -51, guarding [Trina](https://bg3.wiki/wiki/Trina), [Zita](https://bg3.wiki/wiki/Zita), [Falael](https://bg3.wiki/wiki/Falael), [Bronte](https://bg3.wiki/wiki/Bronte), [Delcan](https://bg3.wiki/wiki/Delcan) and [Jarlath](https://bg3.wiki/wiki/Jarlath), who are counting, packing and loading freshly printed issues of [Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette).
+Glenvora watches over several employees of [Baldur's Mouth](../locations/baldurs-mouth.md), accompanied by [Fist Jerbold](jerbold.md) and a [Steel Watcher](steel-watcher-creature.md). They are near the entrance to the building at X: -12 Y: -51, guarding [Trina](trina.md), [Zita](zita.md), [Falael](falael.md), [Bronte](bronte.md), [Delcan](delcan.md) and [Jarlath](jarlath.md), who are counting, packing and loading freshly printed issues of [Baldur's Mouth Gazette](../items/other/baldurs-mouth-gazette.md).
 
-Unlike Jerbold, Glenvora harbors no illusions on the newspaper contents, plainly claiming that the [Gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette) only prints "lies and drivel".
+Unlike Jerbold, Glenvora harbors no illusions on the newspaper contents, plainly claiming that the [Gazette](../items/other/baldurs-mouth-gazette.md) only prints "lies and drivel".
 
-After the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) is destroyed, Glenvora tries to put up a good front, and says the inactive Watcher is "experiencing a temporary reset".
+After the [Steel Watch Foundry](../locations/steel-watch-foundry.md) is destroyed, Glenvora tries to put up a good front, and says the inactive Watcher is "experiencing a temporary reset".
 
 ## Combat
 
 ### Attacks and actions
 
-[Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) (Action + Bonus Action + Level 1 Spell Slot) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md) (Action + Bonus Action + Level 1 Spell Slot) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Volley](https://bg3.wiki/wiki/Volley) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Volley](../features/actions/volley.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
@@ -282,5 +282,5 @@ Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
 ### Loot
 
-- [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)

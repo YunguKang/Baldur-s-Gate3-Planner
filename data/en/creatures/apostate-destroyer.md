@@ -32,11 +32,11 @@ wiki_categories:
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -86,12 +86,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Aura of Hate**](https://bg3.wiki/wiki/Aura_of_Hate_(aura))This creature and **all** [fiends](https://bg3.wiki/wiki/Fiends) and [undead](https://bg3.wiki/wiki/Undead) within 3 m (10 ft) gain this creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their melee weapon damage.
+- [**Aura of Hate**](../conditions/aura-of-hate-aura.md)This creature and **all** [fiends](../races/fiend.md) and [undead](../races/undead.md) within 3 m (10 ft) gain this creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their melee weapon damage.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -137,12 +137,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Aura of Hate**](https://bg3.wiki/wiki/Aura_of_Hate_(aura))This creature and **all** [fiends](https://bg3.wiki/wiki/Fiends) and [undead](https://bg3.wiki/wiki/Undead) within 3 m (10 ft) gain this creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their melee weapon damage.
+- [**Aura of Hate**](../conditions/aura-of-hate-aura.md)This creature and **all** [fiends](../races/fiend.md) and [undead](../races/undead.md) within 3 m (10 ft) gain this creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their melee weapon damage.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -188,13 +188,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Aura of Hate**](https://bg3.wiki/wiki/Aura_of_Hate_(aura))This creature and **all** [fiends](https://bg3.wiki/wiki/Fiends) and [undead](https://bg3.wiki/wiki/Undead) within 3 m (10 ft) gain this creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their melee weapon damage.
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Hate**](../conditions/aura-of-hate-aura.md)This creature and **all** [fiends](../races/fiend.md) and [undead](../races/undead.md) within 3 m (10 ft) gain this creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their melee weapon damage.
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -214,27 +214,27 @@ wiki_categories:
 
 `EQP_Greatclub_B_HalfPlate`
 
-**Apostate Destroyers** are reanimated skeletons that serve [Balthazar](https://bg3.wiki/wiki/Balthazar) in the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Apostate Destroyers** are reanimated skeletons that serve [Balthazar](balthazar.md) in the [Shadowfell](../locations/shadowfell.md) during [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
 ### Act Two
 
-If Balthazar was not defeated earlier, the party encounters him as they enter the Shadowfell via the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar). Once they reach the [Nightsong](https://bg3.wiki/wiki/Aylin), it is revealed that the Nightsong is a person named Aylin. If the player character refuses to let Balthazar take her away, he raises a number of Apostate [Defenders](https://bg3.wiki/wiki/Apostate_Defender), Destroyers, [Librarians](https://bg3.wiki/wiki/Apostate_Librarian) and [Sentinels](https://bg3.wiki/wiki/Apostate_Sentinel) from the various piles of bones surrounding the Nightsong and then attacks the party.
+If Balthazar was not defeated earlier, the party encounters him as they enter the Shadowfell via the [Gauntlet of Shar](../locations/gauntlet-of-shar.md). Once they reach the [Nightsong](aylin.md), it is revealed that the Nightsong is a person named Aylin. If the player character refuses to let Balthazar take her away, he raises a number of Apostate [Defenders](apostate-defender.md), Destroyers, [Librarians](apostate-librarian.md) and [Sentinels](apostate-sentinel.md) from the various piles of bones surrounding the Nightsong and then attacks the party.
 
 ## Combat
 
 ### Attacks and actions
 
-[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action) – [Greatclub +1](https://bg3.wiki/wiki/Greatclub_%2B1)
+[Concussive Smash](../features/actions/concussive-smash.md) (Action) – [Greatclub +1](../equipment/weapons/greatclub-plus-1.md)
 
-Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed) them.
+Hit an enemy with all your might to deal damage and possibly [Daze](../conditions/dazed.md) them.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greatclub +1](https://bg3.wiki/wiki/Greatclub_%2B1)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatclub +1](../equipment/weapons/greatclub-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -242,16 +242,16 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Greatclub +1](https://bg3.wiki/wiki/Greatclub_%2B1)
-- [Half Plate Armour](https://bg3.wiki/wiki/Half_Plate_Armour)
+- [Greatclub +1](../equipment/weapons/greatclub-plus-1.md)
+- [Half Plate Armour](../equipment/armour/half-plate-armour.md)
 
-Apostate Destroyers also carry items from the [Generic Skeleton Drop Table](https://bg3.wiki/wiki/Generic_Skeleton_Drop_Table):
+Apostate Destroyers also carry items from the [Generic Skeleton Drop Table](../items/tables/generic-skeleton-drop-table.md):
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Bone](https://bg3.wiki/wiki/Bone) | [Bone](https://bg3.wiki/wiki/Bone) | 1 | 3/8 |
-| [Bottle](https://bg3.wiki/wiki/Bottle) | [Bottle](https://bg3.wiki/wiki/Bottle) | 1 | 1/8 |
-| [Candle](https://bg3.wiki/wiki/Candle) | [Candle](https://bg3.wiki/wiki/Candle) | 1 | 1/8 |
-| [Dagger](https://bg3.wiki/wiki/Dagger) | [Dagger](https://bg3.wiki/wiki/Dagger) | 1 | 1/8 |
-| [Gold](https://bg3.wiki/wiki/Gold) | [Gold](https://bg3.wiki/wiki/Gold) | 1 - 4 | 1/8 |
+| [Bone](../items/other/bone.md) | [Bone](../items/other/bone.md) | 1 | 3/8 |
+| [Bottle](../items/other/bottle.md) | [Bottle](../items/other/bottle.md) | 1 | 1/8 |
+| [Candle](../items/other/candle.md) | [Candle](../items/other/candle.md) | 1 | 1/8 |
+| [Dagger](../equipment/weapons/dagger.md) | [Dagger](../equipment/weapons/dagger.md) | 1 | 1/8 |
+| [Gold](../items/other/gold.md) | [Gold](../items/other/gold.md) | 1 - 4 | 1/8 |
 | (Nothing) | (Nothing) |  | 1/8 |

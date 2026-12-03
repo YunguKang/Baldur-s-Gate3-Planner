@@ -33,25 +33,25 @@ Male
 
 ### Faction
 
-[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+[Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Archetype
 
-[Ardent](https://bg3.wiki/wiki/Ardent)
+[Ardent](ardent.md)
 
 - Balanced
 - Explorer
@@ -105,8 +105,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -156,8 +156,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -207,10 +207,10 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Potent Cantrip**](https://bg3.wiki/wiki/Potent_Cantrip)Enemies succeeding a [saving throw](https://bg3.wiki/wiki/Saving_throw) against a cantrip still take half the damage.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Potent Cantrip**](../features/passive/potent-cantrip.md)Enemies succeeding a [saving throw](../core-rules/saving-throws.md) against a cantrip still take half the damage.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 
 ## Technical
 
@@ -234,7 +234,7 @@ Male
 
 `CRE_Gith_Generic`
 
-**Ardent Vraalsith** is a member of [Inquisitor W'wargaz's](https://bg3.wiki/wiki/W%27wargaz) retinue in [Act One](https://bg3.wiki/wiki/Act_One).
+**Ardent Vraalsith** is a member of [Inquisitor W'wargaz's](wwargaz.md) retinue in [Act One](../quests/acts/act-one.md).
 
 > “ Unless you want to be set up as target practise, I suggest you leave, istik. „
 
@@ -244,38 +244,38 @@ Male
 
 ### Act One
 
-Vraalsith has come to the Crèche with [Inquisitor W'wargaz](https://bg3.wiki/wiki/W%27wargaz), who was sent to locate and retrieve the ultimate mystical weapon against *ghaik*. While it has not been found, Vraalsith watches over the process of training and instructing githyanki youths at the [Classroom](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Classroom). He stands on a small gallery at the far north end of the room.
+Vraalsith has come to the Crèche with [Inquisitor W'wargaz](wwargaz.md), who was sent to locate and retrieve the ultimate mystical weapon against *ghaik*. While it has not been found, Vraalsith watches over the process of training and instructing githyanki youths at the [Classroom](../locations/creche-yllek.md). He stands on a small gallery at the far north end of the room.
 
 If spoken to, Vraalsith shoos the party away, telling them that otherwise they might become a practice target. If the interacting party member is githyanki, Vraalsith mentions they are not a hatchling anymore to be trained with the other youths.
 
-Vraalsith becomes hostile if the party attack anyone in the classroom, or upon their return from the journey into the [Astral Prism](https://bg3.wiki/wiki/Mysterious_Artefact), as part of Lae'zel's [quest](https://bg3.wiki/wiki/The_Githyanki_Warrior).
+Vraalsith becomes hostile if the party attack anyone in the classroom, or upon their return from the journey into the [Astral Prism](../items/other/mysterious-artefact.md), as part of Lae'zel's [quest](../quests/the-githyanki-warrior.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Githyanki Shortsword](https://bg3.wiki/wiki/Githyanki_Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Githyanki Shortsword](../equipment/weapons/githyanki-shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Psychic Rend](https://bg3.wiki/wiki/Psychic_Rend) (Action)
+[Psychic Rend](../spells/level-0/psychic-rend.md) (Action)
 
-Reach into an enemy's mind. Tear it to pieces and inflict [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Intelligence](https://bg3.wiki/wiki/Intelligence) and [Wisdom](https://bg3.wiki/wiki/Wisdom) [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Reach into an enemy's mind. Tear it to pieces and inflict [Disadvantage](../core-rules/advantage.md) on [Intelligence](../core-rules/abilities/intelligence.md) and [Wisdom](../core-rules/abilities/wisdom.md) [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
 ### Loot
 
-- [Githyanki Shortsword](https://bg3.wiki/wiki/Githyanki_Shortsword)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Githyanki Shortsword](../equipment/weapons/githyanki-shortsword.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)

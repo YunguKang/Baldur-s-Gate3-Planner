@@ -30,7 +30,7 @@ wiki_categories:
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
@@ -40,15 +40,15 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human), [Dwarf](https://bg3.wiki/wiki/Dwarf), or [Rock Gnome](https://bg3.wiki/wiki/Rock_Gnome)
+[Human](../races/human.md), [Dwarf](../races/dwarf.md), or [Rock Gnome](../races/gnome.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -94,11 +94,11 @@ Medium
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,11 +140,11 @@ Medium
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,11 +186,11 @@ Medium
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,108 +210,108 @@ Medium
 
 `FlamingFist_Gnome_Caster`
 
-**Flaming Fist Wizards** are [wizards](https://bg3.wiki/wiki/Wizard) of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) that can be found guarding and patrolling the streets of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Flaming Fist Wizards** are [wizards](../classes/wizard.md) of the [Flaming Fist](../lore/flaming-fist.md) that can be found guarding and patrolling the streets of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-Flaming Fist Wizards can be found throughout the entire city of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), guarding strategic locations such as [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress), [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks), and [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park). They can assist the party during certain public encounters, or fight against them should they be on the wrong side of the law.
+Flaming Fist Wizards can be found throughout the entire city of [Baldur's Gate](../locations/baldurs-gate.md), guarding strategic locations such as [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md), [Basilisk Gate Barracks](../locations/basilisk-gate-barracks.md), and [Bloomridge Park](../locations/bloomridge-park.md). They can assist the party during certain public encounters, or fight against them should they be on the wrong side of the law.
 
 ## Combat
 
-Flaming Fist Wizards are powerful spellcasters that have the [spell slots](https://bg3.wiki/wiki/Spells#Spell_slots) of a level 12 caster. They are able to create diversions and debuffs to aid their fellow [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist) through upcasted [Slow](https://bg3.wiki/wiki/Slow) and [Conjure Elemental: Fire Elemental](https://bg3.wiki/wiki/Conjure_Elemental:_Fire_Elemental) spells, as well as being able to shut down party spells through [Counterspell](https://bg3.wiki/wiki/Counterspell). However, their damage output is low, consisting of upcasted [Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow) spells and [Blight](https://bg3.wiki/wiki/Blight).
+Flaming Fist Wizards are powerful spellcasters that have the [spell slots](../spells/spells.md) of a level 12 caster. They are able to create diversions and debuffs to aid their fellow [Flaming Fists](../lore/flaming-fist.md) through upcasted [Slow](../spells/level-3/slow.md) and [Conjure Elemental: Fire Elemental](../spells/level-5/conjure-elemental-fire-elemental.md) spells, as well as being able to shut down party spells through [Counterspell](../spells/level-3/counterspell.md). However, their damage output is low, consisting of upcasted [Melf's Acid Arrow](../spells/level-2/melfs-acid-arrow.md) spells and [Blight](../spells/level-4/blight.md).
 
 ### Attacks and actions
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
 - Range: 18 m (60 ft)
 
-[Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow) (Action + Level 4 Spell Slot)
+[Melf's Acid Arrow](../spells/level-2/melfs-acid-arrow.md) (Action + Level 4 Spell Slot)
 
-Shoot a green arrow that bursts in a spray of acid. Deals 4d4 [Acid](https://bg3.wiki/wiki/Acid) damage immediately and 2d4 [Acid](https://bg3.wiki/wiki/Acid) damage at the end of the target's next turn.
+Shoot a green arrow that bursts in a spray of acid. Deals 4d4 [Acid](../core-rules/damage-types/acid.md) damage immediately and 2d4 [Acid](../core-rules/damage-types/acid.md) damage at the end of the target's next turn.
 
 If the spell misses, the target still takes half the initial damage, but no damage at the end of its next turn.
 
 - Range: 18 m (60 ft)
 
-[See Invisibility](https://bg3.wiki/wiki/See_Invisibility) (Action + Level 2 Spell Slot)
+[See Invisibility](../spells/level-2/see-invisibility.md) (Action + Level 2 Spell Slot)
 
-Become able to see [Invisible](https://bg3.wiki/wiki/Invisible) creatures, and possibly reveal them to others.
+Become able to see [Invisible](../conditions/invisible.md) creatures, and possibly reveal them to others.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 9 m (30 ft) Radius
 
-[Blight](https://bg3.wiki/wiki/Blight) (Action + Level 4 Spell Slot)
+[Blight](../spells/level-4/blight.md) (Action + Level 4 Spell Slot)
 
-Deals 8d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against it.
+Deals 8d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](../core-rules/advantage.md) on the [Saving Throw](../core-rules/saving-throws.md) against it.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Conjure Elemental: Fire Elemental](https://bg3.wiki/wiki/Conjure_Elemental:_Fire_Elemental) (Action + Level 5 Spell Slot)
+[Conjure Elemental: Fire Elemental](../spells/level-5/conjure-elemental-fire-elemental.md) (Action + Level 5 Spell Slot)
 
-The fire elemental can use [Smouldering Touch](https://bg3.wiki/wiki/Smouldering_Touch), [Erupting Cinder](https://bg3.wiki/wiki/Erupting_Cinder), and can make your foes [Burn](https://bg3.wiki/wiki/Burning).
+The fire elemental can use [Smouldering Touch](../features/actions/smouldering-touch.md), [Erupting Cinder](../features/actions/erupting-cinder.md), and can make your foes [Burn](../conditions/burning.md).
 
 - Range: 18 m (60 ft)
 - Recharge: Per combat
 
-[Counterspell](https://bg3.wiki/wiki/Counterspell) (Reaction + Level 3 Spell Slot)
+[Counterspell](../spells/level-3/counterspell.md) (Reaction + Level 3 Spell Slot)
 
 Try to stop a spell being cast.
 
-If it is higher level than the spell slot you used to Counterspell, you must make a [check](https://bg3.wiki/wiki/Ability_Check) using your spellcasting ability*[[See: Bugs](https://bg3.wiki/wiki/Counterspell#Bugs)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
+If it is higher level than the spell slot you used to Counterspell, you must make a [check](../core-rules/abilities.md) using your spellcasting ability*[[See: Bugs](../spells/level-3/counterspell.md)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-[Slow](https://bg3.wiki/wiki/Slow) (Action + Level 4 Spell Slot)
+[Slow](../spells/level-3/slow.md) (Action + Level 4 Spell Slot)
 
 Alter time around up to 6 enemies to Slow them. They won't get far, they can't do much, and they're easier to hit.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)
 
 ## Known Flaming Fist wizards
 
 ### Human
 
-- [Blaze Elin](https://bg3.wiki/wiki/Elin)
-- [Blaze Savora](https://bg3.wiki/wiki/Savora)
-- [Fist Broko](https://bg3.wiki/wiki/Broko)
-- [Fist Earthdigger](https://bg3.wiki/wiki/Earthdigger)
-- [Fist Eostre](https://bg3.wiki/wiki/Eostre)
-- [Fist Ivarus](https://bg3.wiki/wiki/Ivarus)
-- [Fist Jara](https://bg3.wiki/wiki/Jara)
-- [Fist Moss](https://bg3.wiki/wiki/Moss)
-- [Fist Varone](https://bg3.wiki/wiki/Varone)
+- [Blaze Elin](elin.md)
+- [Blaze Savora](savora.md)
+- [Fist Broko](broko.md)
+- [Fist Earthdigger](earthdigger.md)
+- [Fist Eostre](eostre.md)
+- [Fist Ivarus](ivarus.md)
+- [Fist Jara](jara.md)
+- [Fist Moss](moss.md)
+- [Fist Varone](varone.md)
 
 ### Dwarf
 
-- [Fist Wizard Hartlebury](https://bg3.wiki/wiki/Hartlebury)
+- [Fist Wizard Hartlebury](hartlebury.md)
 
 ### Gnome
 
-- [Fist Reynash](https://bg3.wiki/wiki/Reynash)
+- [Fist Reynash](reynash.md)
 
 ### Halfling
 
-- [Fist Anderson](https://bg3.wiki/wiki/Anderson)
+- [Fist Anderson](anderson.md)
 
 ### Half-Orcs
 
-- [Manip Shuurga](https://bg3.wiki/wiki/Shuurga)
+- [Manip Shuurga](shuurga.md)
 
 ## Notes
 
 - Some members of this archetype may have slightly different passives, movement speed, weight, and size due to being members of different races.
-- The Flaming Fist Wizard robe exists in the game as a [Simple Robe](https://bg3.wiki/wiki/Simple_Robe), but is inaccessible to players without third-party tools.
-- Though [Anderson](https://bg3.wiki/wiki/Anderson) and [Shuurga](https://bg3.wiki/wiki/Shuurga) have a caster archetype, and ability scores and amount of spell slots due to their race and level, both have no spells or cantrips to cast.
+- The Flaming Fist Wizard robe exists in the game as a [Simple Robe](../equipment/armour/simple-robe.md), but is inaccessible to players without third-party tools.
+- Though [Anderson](anderson.md) and [Shuurga](shuurga.md) have a caster archetype, and ability scores and amount of spell slots due to their race and level, both have no spells or cantrips to cast.

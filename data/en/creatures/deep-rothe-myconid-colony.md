@@ -27,7 +27,7 @@ wiki_categories:
 
 ### Hometown
 
-[Underdark](https://bg3.wiki/wiki/Underdark)
+[Underdark](../locations/underdark.md)
 
 ### Occupation
 
@@ -41,7 +41,7 @@ Working animal
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
@@ -49,7 +49,7 @@ Beast
 
 ### Archetype
 
-[Deep Rothé](https://bg3.wiki/wiki/Deep_Roth%C3%A9)
+[Deep Rothé](deep-rothe.md)
 
 - Balanced
 - Explorer
@@ -107,7 +107,7 @@ Beast
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -161,7 +161,7 @@ Beast
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -215,7 +215,7 @@ Beast
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -231,7 +231,7 @@ Beast
 
 `Deep_Rothe`
 
-This **Deep Rothé** is livestock at the [Myconid Colony](https://bg3.wiki/wiki/Myconid_Colony) in [Act One](https://bg3.wiki/wiki/Act_One). It can be spoken to using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals).
+This **Deep Rothé** is livestock at the [Myconid Colony](../locations/ebonlake-grotto.md) in [Act One](../quests/acts/act-one.md). It can be spoken to using [Speak with Animals](../spells/level-1/speak-with-animals.md).
 
 > “ Want master back. He treats me good now. Doesn't kick me anymore. „
 
@@ -239,31 +239,31 @@ This **Deep Rothé** is livestock at the [Myconid Colony](https://bg3.wiki/wiki/
 
 ## Involvement
 
-This Deep Rothé is near [Derryth Bonecloak's](https://bg3.wiki/wiki/Derryth_Bonecloak) Shop at X: 52 Y: -89. According to the Deep Rothé, [Baelen Bonecloak](https://bg3.wiki/wiki/Baelen_Bonecloak) used to kick him before but treats him better now. The Rothé even expresses he is missing Baelen and his scratches.
+This Deep Rothé is near [Derryth Bonecloak's](derryth-bonecloak.md) Shop at X: 52 Y: -89. According to the Deep Rothé, [Baelen Bonecloak](baelen-bonecloak.md) used to kick him before but treats him better now. The Rothé even expresses he is missing Baelen and his scratches.
 
 ## Combat
 
 ### Attacks and actions
 
-[Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights) (Action)
+[Dancing Lights](../spells/level-0/dancing-lights.md) (Action)
 
 Illuminate a 9 m (30 ft) radius.
 
 - Range: 18 m (60 ft)
 - AoE: 9 m (30 ft) Radius
 
-[Frenzied Charge](https://bg3.wiki/wiki/Frenzied_Charge) (Action)
+[Frenzied Charge](../features/actions/frenzied-charge.md) (Action)
 
 Charge forward, attacking all enemies in the way and pushing them back 3 m (10 ft).
 
 - AoE: 9 m (30 ft) Line
 - Recharge: Per turn
 
-[Gore](https://bg3.wiki/wiki/Gore_(Deep_Roth%C3%A9)) (Action)
+[Gore](../features/actions/gore-deep-rothe.md) (Action)
 
 Impale a target
 
-Deals an additional 11 [Force](https://bg3.wiki/wiki/Force) damage to targets with [Lesser](https://bg3.wiki/wiki/Sturdy), [Medium](https://bg3.wiki/wiki/Medium_Toughness), or [Greater Toughness](https://bg3.wiki/wiki/Greater_Toughness).
+Deals an additional 11 [Force](../core-rules/damage-types/force.md) damage to targets with [Lesser](../conditions/sturdy.md), [Medium](../conditions/medium-toughness.md), or [Greater Toughness](../conditions/greater-toughness.md).
 
 - Melee: 1.5 m (5 ft)
 - Pushes: 1.5 m (5 ft)

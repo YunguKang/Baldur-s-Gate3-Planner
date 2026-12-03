@@ -35,15 +35,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -93,12 +93,12 @@ Male
 
 ## Conditions
 
-- [**Drunk**](https://bg3.wiki/wiki/Drunk)Has Disadvantage on Dexterity and Charisma checks.
-- [**Unconscious**](https://bg3.wiki/wiki/Unconscious_(condition))Character is unconscious.
+- [**Drunk**](../conditions/drunk.md)Has Disadvantage on Dexterity and Charisma checks.
+- [**Unconscious**](../conditions/unconscious-condition.md)Character is unconscious.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -144,12 +144,12 @@ Male
 
 ## Conditions
 
-- [**Drunk**](https://bg3.wiki/wiki/Drunk)Has Disadvantage on Dexterity and Charisma checks.
-- [**Unconscious**](https://bg3.wiki/wiki/Unconscious_(condition))Character is unconscious.
+- [**Drunk**](../conditions/drunk.md)Has Disadvantage on Dexterity and Charisma checks.
+- [**Unconscious**](../conditions/unconscious-condition.md)Character is unconscious.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -195,12 +195,12 @@ Male
 
 ## Conditions
 
-- [**Drunk**](https://bg3.wiki/wiki/Drunk)Has Disadvantage on Dexterity and Charisma checks.
-- [**Unconscious**](https://bg3.wiki/wiki/Unconscious_(condition))Character is unconscious.
+- [**Drunk**](../conditions/drunk.md)Has Disadvantage on Dexterity and Charisma checks.
+- [**Unconscious**](../conditions/unconscious-condition.md)Character is unconscious.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -224,26 +224,26 @@ Male
 
 `Gold_Pocket_Normal`
 
-**Syllabub Fran**, also known as Shimmer the Siren, is a drunk performer in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Syllabub Fran**, also known as Shimmer the Siren, is a drunk performer in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-Syllabub is unconscious near the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid) in the [Lower City](https://bg3.wiki/wiki/Lower_City). Despite his apparent success as a performer, his manager has been impersonating Syllabub during performances because he is too drunk to go onstage. A backpack near Syllabub contains a [Sword Coast Songbook](https://bg3.wiki/wiki/Sword_Coast_Songbook), which presumably belongs to him.
+Syllabub is unconscious near the [Blushing Mermaid](../locations/the-blushing-mermaid.md) in the [Lower City](../locations/lower-city.md). Despite his apparent success as a performer, his manager has been impersonating Syllabub during performances because he is too drunk to go onstage. A backpack near Syllabub contains a [Sword Coast Songbook](../items/books/sword-coast-songbook.md), which presumably belongs to him.
 
 ## Loot
 
-- [Lyre](https://bg3.wiki/wiki/Lyre)
-- [Management Warning](https://bg3.wiki/wiki/Management_Warning)
+- [Lyre](../items/other/lyre.md)
+- [Management Warning](../items/books/management-warning.md)
 
 ## Related literature
 
-- [A Heartfelt Confession](https://bg3.wiki/wiki/A_Heartfelt_Confession)
-- [Management Warning](https://bg3.wiki/wiki/Management_Warning)
-- [Shimmer the AMAZING](https://bg3.wiki/wiki/Shimmer_the_AMAZING)
-- [Sword Coast Songbook](https://bg3.wiki/wiki/Sword_Coast_Songbook)
-- [The Gate's Pub Crawl Guide](https://bg3.wiki/wiki/The_Gate%27s_Pub_Crawl_Guide)
+- [A Heartfelt Confession](../items/books/a-heartfelt-confession.md)
+- [Management Warning](../items/books/management-warning.md)
+- [Shimmer the AMAZING](../items/books/shimmer-the-amazing.md)
+- [Sword Coast Songbook](../items/books/sword-coast-songbook.md)
+- [The Gate's Pub Crawl Guide](../items/books/the-gates-pub-crawl-guide.md)
 
 ## Notes
 

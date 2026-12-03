@@ -37,29 +37,29 @@ Female
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -117,10 +117,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -174,10 +174,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -231,10 +231,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -258,7 +258,7 @@ Female
 
 `Gold_Pocket_Random`
 
-**Harper Naysa** is a [Harper](https://bg3.wiki/wiki/Harper) who patrols [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) during [Act Two](https://bg3.wiki/wiki/Act_Two). She can help the party during the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers) and be a potential ally during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain).
+**Harper Naysa** is a [Harper](https://bg3.wiki/wiki/Harper) who patrols [Last Light Inn](../locations/last-light-inn.md) during [Act Two](../quests/acts/act-two.md). She can help the party during the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md) and be a potential ally during [Confront the Elder Brain](../quests/confront-the-elder-brain.md).
 
 > “ I'd like to pull this whole heap down when we're done. A cairn for all the Harpers who died here. „
 
@@ -270,27 +270,27 @@ Female
 
 #### Last Light Inn
 
-Naysa is at the Last Light Inn, where she patrols the same northern side route of the docks area as [Hangfar](https://bg3.wiki/wiki/Hangfar).
+Naysa is at the Last Light Inn, where she patrols the same northern side route of the docks area as [Hangfar](hangfar.md).
 
 #### Resolve the Abduction
 
-When [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) attacks the inn and attempts to kidnap [Isobel](https://bg3.wiki/wiki/Isobel) during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), Naysa is amongst the Harpers who avoid being [Impaled](https://bg3.wiki/wiki/Impaled), and runs up to fight the [Winged Horrors](https://bg3.wiki/wiki/Winged_Horror). If Isobel is not saved, Naysa and everyone in [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) turn into [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)), save for [Jaheira](https://bg3.wiki/wiki/Jaheira).
+When [Marcus](marcus-falgor.md) attacks the inn and attempts to kidnap [Isobel](isobel.md) during [Resolve the Abduction](../quests/resolve-the-abduction.md), Naysa is amongst the Harpers who avoid being [Impaled](../conditions/impaled.md), and runs up to fight the [Winged Horrors](winged-horror.md). If Isobel is not saved, Naysa and everyone in [Last Light Inn](../locations/last-light-inn.md) turn into [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md), save for [Jaheira](jaheira.md).
 
 #### Assault Moonrise Towers
 
-If Isobel is saved at the Last Light Inn and the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), Naysa follows Jaheira to the assault on Moonrise Towers, where she, along with Harper [Antony](https://bg3.wiki/wiki/Antony), [Essius](https://bg3.wiki/wiki/Essius), and [Lymn](https://bg3.wiki/wiki/Lymn) survive the first assault and assist the party in the remaining fight against [Absolute](https://bg3.wiki/wiki/Absolute) forces.[1]
+If Isobel is saved at the Last Light Inn and the [Nightsong](aylin.md) is freed from her cage and heads for [Moonrise Towers](../locations/moonrise-towers.md), Naysa follows Jaheira to the assault on Moonrise Towers, where she, along with Harper [Antony](antony.md), [Essius](essius.md), and [Lymn](lymn.md) survive the first assault and assist the party in the remaining fight against [Absolute](../unsorted/absolute.md) forces.[1]
 
-After the main battle, if she survives the fight, she guards the first floor of Moonrise with the remaining [Harpers](https://bg3.wiki/wiki/Harpers).
+After the main battle, if she survives the fight, she guards the first floor of Moonrise with the remaining [Harpers](../lore/harpers.md).
 
 ### Act Three
 
-If alive, Naysa can be summoned as an ally through the [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) variant [Silver Harp Squadron](https://bg3.wiki/wiki/Silver_Harp_Squadron), if [The High Harper](https://bg3.wiki/wiki/The_High_Harper) is completed with [Minsc](https://bg3.wiki/wiki/Minsc) alive.
+If alive, Naysa can be summoned as an ally through the [Gather Your Allies](../features/actions/gather-your-allies-class-action.md) variant [Silver Harp Squadron](../features/actions/silver-harp-squadron.md), if [The High Harper](../quests/the-high-harper.md) is completed with [Minsc](minsc.md) alive.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -300,23 +300,23 @@ Make a ranged attack with your equipped weapon.
 
 ### Items (Act 3)
 
-- [Arrow of Lightning](https://bg3.wiki/wiki/Arrow_of_Lightning)[4]
+- [Arrow of Lightning](../items/consumables/arrow-of-lightning.md)[4]
 
 ### Loot
 
-- [Longbow](https://bg3.wiki/wiki/Longbow)
-- [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour)[5]
+- [Longbow](../equipment/weapons/longbow.md)
+- [Studded Leather Armour](../equipment/armour/studded-leather-armour.md)[5]
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
-- [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
+- [Confront the Elder Brain](../quests/confront-the-elder-brain.md)
 
 ## Notes and references
 
-1. ↑ If killed at any point before the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers), a replacement Harper (either [Olys](https://bg3.wiki/wiki/Olys), [Grenywald](https://bg3.wiki/wiki/Grenywald), [Lanni](https://bg3.wiki/wiki/Lanni), or [Lilineth](https://bg3.wiki/wiki/Lilineth)) will take Naysa's place. If killed during the Assault on Moonrise Towers, one of those aforementioned replacement Harpers will take her place as a [Silver Harp Squadron](https://bg3.wiki/wiki/Silver_Harp_Squadron) summon instead.
-2. ↑ Naysa has four level 1 [spell slots](https://bg3.wiki/wiki/Spell_Slot), and two level 2 spell slots, despite having no spell to cast.
-3. ↑ As of [Patch 6](https://bg3.wiki/wiki/Patch_Notes) and after, despite having [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), Naysa is not able to attack twice during her turns.
-4. ↑ When summoned during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain), Naysa has an unlimited [Arrow of Lightning](https://bg3.wiki/wiki/Arrow_of_Lightning) supply to use.
-5. ↑ Naysa wears a set of armor identical to the [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour) set, but with shorter sleeves and a scarf covering the collar of the outfit.
+1. ↑ If killed at any point before the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md), a replacement Harper (either [Olys](olys.md), [Grenywald](grenywald.md), [Lanni](lanni.md), or [Lilineth](lilineth.md)) will take Naysa's place. If killed during the Assault on Moonrise Towers, one of those aforementioned replacement Harpers will take her place as a [Silver Harp Squadron](../features/actions/silver-harp-squadron.md) summon instead.
+2. ↑ Naysa has four level 1 [spell slots](../spells/spells.md), and two level 2 spell slots, despite having no spell to cast.
+3. ↑ As of [Patch 6](../meta/patch-notes.md) and after, despite having [Extra Attack](../features/passive/extra-attack.md), Naysa is not able to attack twice during her turns.
+4. ↑ When summoned during [Confront the Elder Brain](../quests/confront-the-elder-brain.md), Naysa has an unlimited [Arrow of Lightning](../items/consumables/arrow-of-lightning.md) supply to use.
+5. ↑ Naysa wears a set of armor identical to the [Studded Leather Armour](../equipment/armour/studded-leather-armour.md) set, but with shorter sleeves and a scarf covering the collar of the outfit.

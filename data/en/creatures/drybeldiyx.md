@@ -38,15 +38,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dragonborn](https://bg3.wiki/wiki/Dragonborn)
+[Dragonborn](../races/dragonborn.md)
 
 - Balanced
 - Explorer
@@ -92,8 +92,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Explorer Difficulty Stats
 
@@ -135,8 +135,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Tactician Difficulty Stats
 
@@ -178,8 +178,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Technical
 
@@ -195,7 +195,7 @@ Male
 
 `Dragonborn_Commoner`
 
-**Drybeldiyx** is a [dragonborn](https://bg3.wiki/wiki/Dragonborn) who is concerned about access to fresh water in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Drybeldiyx** is a [dragonborn](../races/dragonborn.md) who is concerned about access to fresh water in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Bathing is going to be a problem. Last I checked, the Chionthar wasn't exactly clean. „
 
@@ -205,7 +205,7 @@ Male
 
 ### Act Three
 
-Drybeldiyx and [Garri Orne](https://bg3.wiki/wiki/Garri_Orne) are southwest of the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid), discussing their struggle to find fresh water in the [Lower City](https://bg3.wiki/wiki/Lower_City). If the interacting party member is a [dragonborn](https://bg3.wiki/wiki/Dragonborn), Drybeldiyx suggests bathing in alcohol, except that even alcohol is no match for the [humans](https://bg3.wiki/wiki/Human) in the city.
+Drybeldiyx and [Garri Orne](garri-orne.md) are southwest of the [Blushing Mermaid](../locations/the-blushing-mermaid.md), discussing their struggle to find fresh water in the [Lower City](../locations/lower-city.md). If the interacting party member is a [dragonborn](../races/dragonborn.md), Drybeldiyx suggests bathing in alcohol, except that even alcohol is no match for the [humans](../races/human.md) in the city.
 
 ## Idle banter
 
@@ -221,7 +221,7 @@ Drybeldiyx and [Garri Orne](https://bg3.wiki/wiki/Garri_Orne) are southwest of t
 [1]
 
 -
-  - **Garri Orne**: Someone should report this to the [gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette).
+  - **Garri Orne**: Someone should report this to the [gazette](../items/other/baldurs-mouth-gazette.md).
 -
   - **Drybeldiyx**: If common sense can't sway them, perhaps a publicity disaster will.
 -

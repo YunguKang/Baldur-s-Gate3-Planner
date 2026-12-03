@@ -37,7 +37,7 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
@@ -55,7 +55,7 @@ Male
 
 ### Archetype
 
-[Flaming Fist Guisarmier](https://bg3.wiki/wiki/Flaming_Fist_Guisarmier)
+[Flaming Fist Guisarmier](flaming-fist-guisarmier.md)
 
 ### Class
 
@@ -128,7 +128,7 @@ Male
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
 - [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Explorer Difficulty Stats
@@ -190,7 +190,7 @@ Male
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
 - [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Tactician Difficulty Stats
@@ -252,7 +252,7 @@ Male
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
 - [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Technical
@@ -277,7 +277,7 @@ Male
 
 `BG_Guard`
 
-**Manip Falcäo** is a [human](../races/human.md)[1] [fighter](../classes/fighter.md) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He is in [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act Three](../quests/acts/act-three.md).
+**Manip Falcäo** is a [human](../races/human.md)[1] [fighter](../classes/fighter.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). He is in [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Hey you. I've got a pest problem - and you look like the solution. „
 
@@ -287,9 +287,9 @@ Male
 
 ### Act Three
 
-Manip **Falcäo** is stationed at the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) at X: 23 Y: 64. If a party member gains access to Wyrm’s Crossing (regardless of whether the [Ironhand Gnomes](https://bg3.wiki/wiki/Clan_Ironhand) helped them or not), Falcäo calls them to come closer, promising a generous payment for some work.
+Manip **Falcäo** is stationed at the [South Span Checkpoint](../locations/south-span-checkpoint.md) at X: 23 Y: 64. If a party member gains access to Wyrm’s Crossing (regardless of whether the [Ironhand Gnomes](../lore/clan-ironhand.md) helped them or not), Falcäo calls them to come closer, promising a generous payment for some work.
 
-If spoken to, Falcäo offers the party a deal to kill the Ironhand gnomes and bring him [Wulbren's Head](https://bg3.wiki/wiki/Wulbren's_Head)[2], whose crusade against the [Steel Watch](../races/steel-watcher.md) has made them a thorn in the side of the Fist. The party can agree or refuse to hunt down [Wulbren](wulbren-bongle.md), the gnomes' leader; their decision does not have any impact on how Falcäo and other Fists treat them.
+If spoken to, Falcäo offers the party a deal to kill the Ironhand gnomes and bring him [Wulbren's Head](../items/other/wulbrens-head.md)[2], whose crusade against the [Steel Watch](../races/steel-watcher.md) has made them a thorn in the side of the Fist. The party can agree or refuse to hunt down [Wulbren](wulbren-bongle.md), the gnomes' leader; their decision does not have any impact on how Falcäo and other Fists treat them.
 
 Upon completing the quest, Falcäo rewards the party with 800 gold and advises them to keep their noses clean, lest they suffer the same fate as the gnomes.
 
@@ -314,7 +314,7 @@ Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sweeping Attack](https://bg3.wiki/wiki/Sweeping_Attack) (Action + Superiority Die) – [Halberd](../equipment/weapons/halberd.md)
+[Sweeping Attack](../features/actions/sweeping-attack.md) (Action + Superiority Die) – [Halberd](../equipment/weapons/halberd.md)
 
 Swing your weapon in a rapid, sweeping arc to attack multiple enemies at once. Roll your superiority die for damage.
 
@@ -326,11 +326,11 @@ Swing your weapon in a rapid, sweeping arc to attack multiple enemies at once. R
 - [Chain Mail](../equipment/armour/chain-mail.md)
 - [Halberd](../equipment/weapons/halberd.md)
 - [Helmet](../equipment/headwear/helmet.md)[3]
-- [Key (Falcäo)](https://bg3.wiki/wiki/Key_(Falc%C3%A4o))
+- [Key (Falcäo)](../items/other/key-falcao.md)
 
 ## Related quests
 
-- [Deal with the Gnomes](https://bg3.wiki/wiki/Deal_with_the_Gnomes)
+- [Deal with the Gnomes](../quests/deal-with-the-gnomes.md)
 
 ## Notes and references
 

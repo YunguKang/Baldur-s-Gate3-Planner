@@ -41,11 +41,11 @@ Livestock
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 - Balanced
 - Explorer
@@ -203,7 +203,7 @@ Livestock
 
 `Ox`
 
-**Bored Ox** is an [ox](https://bg3.wiki/wiki/Ox) which can be found in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Bored Ox** is an [ox](../races/ox.md) which can be found in the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md).
 
 > “ The keepers of this place. They change their form to fit their need. They become birds, to hunt on the wing. Bears, to tear flesh with teeth. But for me - only oxen. Only same old hay. „
 
@@ -213,7 +213,7 @@ Livestock
 
 ### Act One
 
-A party character can use [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) to converse with Bored Ox. The ox reveals that he is envious of the [druids](https://bg3.wiki/wiki/Druid) for their [shape shifting](https://bg3.wiki/wiki/Wild_Shape) and annoyed with the [tieflings](https://bg3.wiki/wiki/Tiefling) for hiding some "shiny bits" in their food. If the party ask about the "shiny bits", the Bored Ox reveals the location of a hidden [Pouch](https://bg3.wiki/wiki/Pouch) in haystack nearby.
+A party character can use [Speak with Animals](../spells/level-1/speak-with-animals.md) to converse with Bored Ox. The ox reveals that he is envious of the [druids](../classes/druid.md) for their [shape shifting](../features/actions/wild-shape.md) and annoyed with the [tieflings](../races/tiefling.md) for hiding some "shiny bits" in their food. If the party ask about the "shiny bits", the Bored Ox reveals the location of a hidden [Pouch](../items/other/pouch.md) in haystack nearby.
 
 If the interacting party member is a druid, they can encourage the ox to meditate so that, one day, they may also change form. However, this does not change the ox's dour outlook on life.
 
@@ -221,7 +221,7 @@ If the interacting party member is a druid, they can encourage the ox to meditat
 
 ### Attacks and actions
 
-[Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike) (Action)
+[Unarmed Strike](../features/actions/unarmed-strike.md) (Action)
 
 Hit a target with your bare fists.
 

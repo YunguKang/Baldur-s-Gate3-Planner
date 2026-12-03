@@ -20,7 +20,7 @@ wiki_categories:
 
 # Cursed Kuo-Toa (ranged)
 
-> See also: [Cursed Kuo-Toa (melee)](https://bg3.wiki/wiki/Cursed_Kuo-Toa_(melee))
+> See also: [Cursed Kuo-Toa (melee)](cursed-kuo-toa-melee.md)
 
 ## Cursed Kuo-Toa
 
@@ -31,15 +31,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Kuo-toa](https://bg3.wiki/wiki/Kuo-toa)
+[Kuo-toa](../races/kuo-toa.md)
 
 - Balanced
 - Explorer
@@ -85,15 +85,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shadow-Cursed Undead**](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition))Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
-- [**Drenched**](https://bg3.wiki/wiki/Drenched)Your melee attacks inflict [Wet](https://bg3.wiki/wiki/Wet) on the target.
+- [**Shadow-Cursed Undead**](../conditions/shadow-cursed-undead-condition.md)Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
+- [**Drenched**](../conditions/drenched.md)Your melee attacks inflict [Wet](../conditions/wet.md) on the target.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Electrocution Immunity**](https://bg3.wiki/wiki/Electrocution_Immunity)Years of ambushing ships during lightning storms means that this creature cannot be [Electrocuted](https://bg3.wiki/wiki/Electrocuted_(condition)).
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Electrocution Immunity**](../features/passive/electrocution-immunity.md)Years of ambushing ships during lightning storms means that this creature cannot be [Electrocuted](../conditions/electrocuted.md).
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -135,15 +135,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shadow-Cursed Undead**](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition))Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
-- [**Drenched**](https://bg3.wiki/wiki/Drenched)Your melee attacks inflict [Wet](https://bg3.wiki/wiki/Wet) on the target.
+- [**Shadow-Cursed Undead**](../conditions/shadow-cursed-undead-condition.md)Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
+- [**Drenched**](../conditions/drenched.md)Your melee attacks inflict [Wet](../conditions/wet.md) on the target.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Electrocution Immunity**](https://bg3.wiki/wiki/Electrocution_Immunity)Years of ambushing ships during lightning storms means that this creature cannot be [Electrocuted](https://bg3.wiki/wiki/Electrocuted_(condition)).
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Electrocution Immunity**](../features/passive/electrocution-immunity.md)Years of ambushing ships during lightning storms means that this creature cannot be [Electrocuted](../conditions/electrocuted.md).
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -185,16 +185,16 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shadow-Cursed Undead**](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition))Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
-- [**Drenched**](https://bg3.wiki/wiki/Drenched)Your melee attacks inflict [Wet](https://bg3.wiki/wiki/Wet) on the target.
+- [**Shadow-Cursed Undead**](../conditions/shadow-cursed-undead-condition.md)Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
+- [**Drenched**](../conditions/drenched.md)Your melee attacks inflict [Wet](../conditions/wet.md) on the target.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Electrocution Immunity**](https://bg3.wiki/wiki/Electrocution_Immunity)Years of ambushing ships during lightning storms means that this creature cannot be [Electrocuted](https://bg3.wiki/wiki/Electrocuted_(condition)).
-- [**Rend With White Lightning**](https://bg3.wiki/wiki/Rend_With_White_Lightning)Successful weapon attacks deal an additional 1d8 [Lightning](https://bg3.wiki/wiki/Lightning).
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Electrocution Immunity**](../features/passive/electrocution-immunity.md)Years of ambushing ships during lightning storms means that this creature cannot be [Electrocuted](../conditions/electrocuted.md).
+- [**Rend With White Lightning**](../features/passive/rend-with-white-lightning.md)Successful weapon attacks deal an additional 1d8 [Lightning](../core-rules/damage-types/lightning.md).
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -218,35 +218,35 @@ wiki_categories:
 
 `SCL_CursedKuoToa`
 
-**Cursed Kuo-Toa** is an [Undead](https://bg3.wiki/wiki/Undead) creature encountered in [Act Two](https://bg3.wiki/wiki/Act_Two). It can be found by the abandoned fishing shack north of the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue).
+**Cursed Kuo-Toa** is an [Undead](../races/undead.md) creature encountered in [Act Two](../quests/acts/act-two.md). It can be found by the abandoned fishing shack north of the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue).
 
 ## Involvement
 
 ### Act Two
 
-Twelve **Cursed Kuo-Toa** and two [Cursed Kuo-Toa Chiefs](https://bg3.wiki/wiki/Cursed_Kuo-Toa_Chief) lie beside the water in ambush along the far northern coast of [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town). They can be spotted by passing a DC 30 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check), or with [See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(condition)).
+Twelve **Cursed Kuo-Toa** and two [Cursed Kuo-Toa Chiefs](cursed-kuo-toa-chief.md) lie beside the water in ambush along the far northern coast of [Reithwin Town](../locations/reithwin-town.md). They can be spotted by passing a DC 30 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md), or with [See Invisibility](../conditions/see-invisibility-condition.md).
 
-They are continuously affected by [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)), reducing them to a shadow of their former glory, and [Drenched](https://bg3.wiki/wiki/Drenched), rendering their opponents soaking [wet](https://bg3.wiki/wiki/Wet) with each attack.
+They are continuously affected by [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md), reducing them to a shadow of their former glory, and [Drenched](../conditions/drenched.md), rendering their opponents soaking [wet](../conditions/wet.md) with each attack.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Net](https://bg3.wiki/wiki/Net) (Action)
+[Net](../features/actions/net.md) (Action)
 
-Throw a net to [Ensnare](https://bg3.wiki/wiki/Ensnared_(Net)) your target.
+Throw a net to [Ensnare](../conditions/ensnared-net.md) your target.
 
-[Helping](https://bg3.wiki/wiki/Help) the target frees them from the net.
+[Helping](../features/actions/help.md) the target frees them from the net.
 
 - Range: 8 m (27 ft)
 - Recharge: Per combat
 
 ### Loot
 
-- [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+- [Light Crossbow](../equipment/weapons/light-crossbow.md)

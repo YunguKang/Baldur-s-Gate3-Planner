@@ -33,7 +33,7 @@ wiki_categories:
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ### Occupation
 
@@ -43,15 +43,15 @@ Guard
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -97,14 +97,14 @@ Guard
 
 ## Conditions
 
-- [**See Invisibility**](https://bg3.wiki/wiki/See_Invisibility_(condition))Can see Invisible creatures within 9m (30ft).
+- [**See Invisibility**](../conditions/see-invisibility-condition.md)Can see Invisible creatures within 9m (30ft).
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Padding**](https://bg3.wiki/wiki/Superior_Padding_(-1))Takes -1 bludgeoning damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Padding**](../features/passive/superior-padding-1.md)Takes -1 bludgeoning damage.
 
 ## Explorer Difficulty Stats
 
@@ -146,14 +146,14 @@ Guard
 
 ## Conditions
 
-- [**See Invisibility**](https://bg3.wiki/wiki/See_Invisibility_(condition))Can see Invisible creatures within 9m (30ft).
+- [**See Invisibility**](../conditions/see-invisibility-condition.md)Can see Invisible creatures within 9m (30ft).
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Padding**](https://bg3.wiki/wiki/Superior_Padding_(-1))Takes -1 bludgeoning damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Padding**](../features/passive/superior-padding-1.md)Takes -1 bludgeoning damage.
 
 ## Tactician Difficulty Stats
 
@@ -195,14 +195,14 @@ Guard
 
 ## Conditions
 
-- [**See Invisibility**](https://bg3.wiki/wiki/See_Invisibility_(condition))Can see Invisible creatures within 9m (30ft).
+- [**See Invisibility**](../conditions/see-invisibility-condition.md)Can see Invisible creatures within 9m (30ft).
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Padding**](https://bg3.wiki/wiki/Superior_Padding_(-1))Takes -1 bludgeoning damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Padding**](../features/passive/superior-padding-1.md)Takes -1 bludgeoning damage.
 
 ## Technical
 
@@ -216,7 +216,7 @@ Guard
 
 `END_Inquisitor_Tiefling`
 
-**Inquisitors of the Absolute** are ranged combatants of the [Absolute army](https://bg3.wiki/wiki/Absolute), serving as lookouts and mobile patrollers.
+**Inquisitors of the Absolute** are ranged combatants of the [Absolute army](../unsorted/absolute.md), serving as lookouts and mobile patrollers.
 
 > “ I strike for Her! „
 
@@ -224,79 +224,79 @@ Guard
 
 ## Overview
 
-Inquisitors are long-range combatants and expert marksmen of the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute). It's not clear if, like the [zealots](https://bg3.wiki/wiki/Zealot_of_the_Absolute) and [adepts](https://bg3.wiki/wiki/Adept), the inquisitors are oblivious to the Absolute's standing as a false goddess, or like the [Mistresses of Souls](https://bg3.wiki/wiki/Mistress_of_Souls), if they are aware of the hoax-like nature of the Absolutist plot.
+Inquisitors are long-range combatants and expert marksmen of the [Cult of the Absolute](../unsorted/absolute.md). It's not clear if, like the [zealots](zealot-of-the-absolute.md) and [adepts](https://bg3.wiki/wiki/Adept), the inquisitors are oblivious to the Absolute's standing as a false goddess, or like the [Mistresses of Souls](mistress-of-souls.md), if they are aware of the hoax-like nature of the Absolutist plot.
 
 ## Involvement
 
 ### Act Three
 
-Inquisitors make their first and only appearance during the battle for [High Hall](https://bg3.wiki/wiki/High_Hall) as mobile patrollers and lookouts. Two inquisitors can be observed patrolling the northern-most and southern-most sides of High Hall respectively, escorted by a [Mind Flayer (creature)](https://bg3.wiki/wiki/Mind_Flayer_(creature)) and [Winged Horror](https://bg3.wiki/wiki/Winged_Horror). They join combat whenever they are in range of the party. The third and last inquisitor is immediately encountered upon entering through the main gate, stationed by herself on the southern rampart.
+Inquisitors make their first and only appearance during the battle for [High Hall](../locations/high-hall.md) as mobile patrollers and lookouts. Two inquisitors can be observed patrolling the northern-most and southern-most sides of High Hall respectively, escorted by a [Mind Flayer (creature)](mind-flayer-creature.md) and [Winged Horror](winged-horror.md). They join combat whenever they are in range of the party. The third and last inquisitor is immediately encountered upon entering through the main gate, stationed by herself on the southern rampart.
 
 ## Combat
 
-Inquisitors are [Dexterity](https://bg3.wiki/wiki/Dexterity)-based [rangers](https://bg3.wiki/wiki/Ranger), being mobile enemies capable of slowing down and harassing both the party and their [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) summons. They are able to disrupt [Concentrations](https://bg3.wiki/wiki/Concentration) through the use of their [Arrow of Arcane Interference](https://bg3.wiki/wiki/Arrow_of_Arcane_Interference), and can render characters immobile through the use of [Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike).
+Inquisitors are [Dexterity](../core-rules/abilities/dexterity.md)-based [rangers](../classes/ranger.md), being mobile enemies capable of slowing down and harassing both the party and their [Gather Your Allies](../features/actions/gather-your-allies-class-action.md) summons. They are able to disrupt [Concentrations](../core-rules/concentration.md) through the use of their [Arrow of Arcane Interference](../items/consumables/arrow-of-arcane-interference.md), and can render characters immobile through the use of [Ensnaring Strike](../spells/level-1/ensnaring-strike.md).
 
 ### Attacks and actions
 
-[Brace (Ranged)](https://bg3.wiki/wiki/Brace_(Ranged)) (Movement Speed) – [Heavy Crossbow +1](https://bg3.wiki/wiki/Heavy_Crossbow_%2B1)
+[Brace (Ranged)](../features/actions/brace-ranged.md) (Movement Speed) – [Heavy Crossbow +1](../equipment/weapons/heavy-crossbow-plus-1.md)
 
-Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed). For the rest of your turn, roll ranged damage twice and use the highest result.
+Spend 6 m (20 ft) of your [movement](../core-rules/resources.md). For the rest of your turn, roll ranged damage twice and use the highest result.
 
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Conjure Barrage](https://bg3.wiki/wiki/Conjure_Barrage) (Action + Level 3 Spell Slot)
+[Conjure Barrage](../spells/level-3/conjure-barrage.md) (Action + Level 3 Spell Slot)
 
 Channel your weapon's essence into a destructive, widespread volley.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 9 m (30 ft) Cone
 
-[Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike) (Action + Bonus Action + Level 1 Spell Slot)
+[Ensnaring Strike](../spells/level-1/ensnaring-strike.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-Ensnared creatures cannot move and take 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage at the start of each turn. An ally can use their [Help](https://bg3.wiki/wiki/Help) action to try and tear away the vines.
+Ensnared creatures cannot move and take 1d6 [Piercing](../core-rules/damage-types/piercing.md) damage at the start of each turn. An ally can use their [Help](../features/actions/help.md) action to try and tear away the vines.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Spear +1](https://bg3.wiki/wiki/Spear_%2B1)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Spear +1](../equipment/weapons/spear-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow +1](https://bg3.wiki/wiki/Heavy_Crossbow_%2B1)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow +1](../equipment/weapons/heavy-crossbow-plus-1.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) (Action) – [Heavy Crossbow +1](https://bg3.wiki/wiki/Heavy_Crossbow_%2B1)
+[Piercing Shot](../features/actions/piercing-shot.md) (Action) – [Heavy Crossbow +1](../equipment/weapons/heavy-crossbow-plus-1.md)
 
-Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds) which cause extra damage on attacks.
+Deal regular damage and possibly inflict [Gaping Wounds](../conditions/gaping-wounds.md) which cause extra damage on attacks.
 
-[Undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs) can't receive Gaping Wounds.
+[Undead](../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs) can't receive Gaping Wounds.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action) – [Spear +1](https://bg3.wiki/wiki/Spear_%2B1)
+[Rush Attack](../features/actions/rush-attack.md) (Action) – [Spear +1](../equipment/weapons/spear-plus-1.md)
 
-Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance).
+Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](../conditions/off-balance.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Loot
 
-- [Arrow of Arcane Interference](https://bg3.wiki/wiki/Arrow_of_Arcane_Interference)
-- [Arrow of Humanoid Slaying](https://bg3.wiki/wiki/Arrow_of_Humanoid_Slaying) - 2x
-- [Heavy Crossbow +1](https://bg3.wiki/wiki/Heavy_Crossbow_%2B1)
-- [Spear +1](https://bg3.wiki/wiki/Spear_%2B1)
-- [Studded Leather Armour +1](https://bg3.wiki/wiki/Studded_Leather_Armour_%2B1)
+- [Arrow of Arcane Interference](../items/consumables/arrow-of-arcane-interference.md)
+- [Arrow of Humanoid Slaying](../items/consumables/arrow-of-humanoid-slaying.md) - 2x
+- [Heavy Crossbow +1](../equipment/weapons/heavy-crossbow-plus-1.md)
+- [Spear +1](../equipment/weapons/spear-plus-1.md)
+- [Studded Leather Armour +1](../equipment/armour/studded-leather-armour-plus-1.md)
 
 ## Notes
 

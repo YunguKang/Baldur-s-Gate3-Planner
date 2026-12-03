@@ -32,21 +32,21 @@ wiki_categories:
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -96,7 +96,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -142,7 +142,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -188,7 +188,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -212,7 +212,7 @@ wiki_categories:
 
 `None`
 
-**Conall** is a [Human](https://bg3.wiki/wiki/Human) child in the Steeps district of the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Conall** is a [Human](../races/human.md) child in the Steeps district of the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ I don't care what Emen said, I'm not getting the ball. And you can't make me. „
 
@@ -222,11 +222,11 @@ wiki_categories:
 
 ### Act Three
 
-Conall is playing in the [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) with his friend [Emen](https://bg3.wiki/wiki/Emen). Emen and Conall were happily playing ball in the park, until Conall threw it far aside, right into the fountain bowl. Now both kids are arguing about which one of them should go and bring it back.
+Conall is playing in the [Bloomridge Park](../locations/bloomridge-park.md) with his friend [Emen](emen.md). Emen and Conall were happily playing ball in the park, until Conall threw it far aside, right into the fountain bowl. Now both kids are arguing about which one of them should go and bring it back.
 
 If spoken to, Conall is obstinate about not going to fetch the ball. Meanwhile, he mocks his friend about the toy.
 
-However, he does not ask the party to do it instead of him. The party can take the ball themselves and return it to the boys, but doing so risks stepping into an ambush set up by Bhaal cultists. If the party retrieves the ball without being spotted (e.g., with [Greater Invisibility](https://bg3.wiki/wiki/Greater_Invisibility)), they can return the ball to the boys using reverse pickpocketing. However, the boys do not react to this, and no new dialogue is unlocked for returning the ball.
+However, he does not ask the party to do it instead of him. The party can take the ball themselves and return it to the boys, but doing so risks stepping into an ambush set up by Bhaal cultists. If the party retrieves the ball without being spotted (e.g., with [Greater Invisibility](../spells/level-4/greater-invisibility.md)), they can return the ball to the boys using reverse pickpocketing. However, the boys do not react to this, and no new dialogue is unlocked for returning the ball.
 
 ## Idle banter
 

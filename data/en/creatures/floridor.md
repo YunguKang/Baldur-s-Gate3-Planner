@@ -35,21 +35,21 @@ Female
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -105,10 +105,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -132,7 +132,7 @@ Female
 
 `Empty`
 
-**Floridor** is a [rock gnome](https://bg3.wiki/wiki/Rock_Gnome) guest of the [Guild](https://bg3.wiki/wiki/Guild) near the bar in the [Guildhall](https://bg3.wiki/wiki/Guildhall) within the [Undercity](https://bg3.wiki/wiki/Undercity).
+**Floridor** is a [rock gnome](../races/gnome.md) guest of the [Guild](../lore/the-guild.md) near the bar in the [Guildhall](../locations/guildhall.md) within the [Undercity](../locations/undercity.md).
 
 > “ May Mask cast his cloak on you. An honest thief needs all the cover she can get these days. „
 
@@ -144,7 +144,7 @@ She comments on the events happening in the Guildhall, but as a visitor, and doe
 
 ## Idle banter
 
-Floridor periodically chats with [Mol](https://bg3.wiki/wiki/Mol) if she is around:
+Floridor periodically chats with [Mol](mol.md) if she is around:
 
 [1]
 
@@ -184,7 +184,7 @@ Floridor periodically chats with [Mol](https://bg3.wiki/wiki/Mol) if she is arou
 
 ### Li'l Fezmor
 
-Floridor also periodically chats with [Li'l Fezmor](https://bg3.wiki/wiki/Li%27l_Fezmor) if she is around instead of Mol:
+Floridor also periodically chats with [Li'l Fezmor](lil-fezmor.md) if she is around instead of Mol:
 
 [2]
 

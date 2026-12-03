@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-orc](https://bg3.wiki/wiki/Half-orc)
+[Half-orc](../races/half-orc.md)
 
 - Balanced
 - Explorer
@@ -98,8 +98,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -149,8 +149,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -200,8 +200,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -225,7 +225,7 @@ Male
 
 `None`
 
-**Crak** is in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Crak** is in [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ The missus and I have been dreaming about the city - no more sleeping rough. Didn't expect to find it locked down tighter than a Watcher's fist. „
 
@@ -235,7 +235,7 @@ Male
 
 ### Act Three
 
-Crak is standing near the entrance to [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse), speaking with his mate [Rilia](https://bg3.wiki/wiki/Rilia). The couple has travelled to Wyrm's Crossing and got stuck here, because all available corners to stay have been occupied by refugees, adventurers or people who gathered to witness or hear a word about [Gortash's](https://bg3.wiki/wiki/Enver_Gortash) ordination.
+Crak is standing near the entrance to [Fraygo's Flophouse](../locations/fraygos-flophouse.md), speaking with his mate [Rilia](rilia.md). The couple has travelled to Wyrm's Crossing and got stuck here, because all available corners to stay have been occupied by refugees, adventurers or people who gathered to witness or hear a word about [Gortash's](enver-gortash.md) ordination.
 
 Crak has been standing on guard all nights on their way to the city and is exhausted. He offers Rilia several possibilities for lodging, wishing only to obtain a warm meal and a bed. Alas, while worrying about him in words, in deeds she finds a reason to reject any option he proposes.
 
@@ -268,7 +268,7 @@ Crak has been standing on guard all nights on their way to the city and is exhau
 [1]
 
 -
-  - **Crak**: Right, hear me out. [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) also has rooms -
+  - **Crak**: Right, hear me out. [Sharess' Caress](../locations/sharess-caress.md) also has rooms -
 -
   - **Rilia**: We are NOT staying in a *brothel.*
 -

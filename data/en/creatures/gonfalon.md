@@ -40,33 +40,33 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Archetype
 
-[Flaming Fist Archer](https://bg3.wiki/wiki/Flaming_Fist_Archer)
+[Flaming Fist Archer](flaming-fist-archer.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -124,12 +124,12 @@ Male
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -183,12 +183,12 @@ Male
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -242,12 +242,12 @@ Male
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -263,7 +263,7 @@ Male
 
 `FlamingFist_Dwarf_Ranger`
 
-**Fist Gonfalon** is a [dwarven](https://bg3.wiki/wiki/Dwarf) ranger and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He can be found in the streets of the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist Gonfalon** is a [dwarven](../races/dwarf.md) ranger and a member of the [Flaming Fist](../lore/flaming-fist.md). He can be found in the streets of the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Why don't you climb those stairs and see if the Absolute's army is at the gates? „
 
@@ -271,28 +271,28 @@ Male
 
 ## Involvement
 
-Gonfalon together with [Gauntlet Soapstone](https://bg3.wiki/wiki/Soapstone) is guarding the entrance to the [Central Watch Tower](https://bg3.wiki/wiki/Central_Watch_Tower) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Gonfalon together with [Gauntlet Soapstone](soapstone.md) is guarding the entrance to the [Central Watch Tower](../locations/central-watch-tower.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
-Gonfalon’s reaction to the player character might differ depending on the positive/negative article printed about them in the [Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette) (or neither printed at all), as an outcome for [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses) quest.
+Gonfalon’s reaction to the player character might differ depending on the positive/negative article printed about them in the [Baldur's Mouth Gazette](../items/other/baldurs-mouth-gazette.md) (or neither printed at all), as an outcome for [Stop the Presses](../quests/stop-the-presses.md) quest.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) (Action + Bonus Action + Level 1 Spell Slot)
+[Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Volley](https://bg3.wiki/wiki/Volley) (Action)
+[Volley](../features/actions/volley.md) (Action)
 
 Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
@@ -301,12 +301,12 @@ Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
 ### Notable loot
 
-- [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Idle banter
 
-Gonfalon has idle banter with [Gauntlet Soapstone](https://bg3.wiki/wiki/Soapstone):
+Gonfalon has idle banter with [Gauntlet Soapstone](soapstone.md):
 
 [1]
 

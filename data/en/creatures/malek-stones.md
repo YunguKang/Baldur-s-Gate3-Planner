@@ -35,21 +35,21 @@ Male
 
 ### Occupation
 
-Investigative journalist for the *[Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette)*
+Investigative journalist for the *[Baldur's Mouth Gazette](../items/other/baldurs-mouth-gazette.md)*
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
@@ -105,9 +105,9 @@ Investigative journalist for the *[Baldur's Mouth Gazette](https://bg3.wiki/wiki
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -131,7 +131,7 @@ Investigative journalist for the *[Baldur's Mouth Gazette](https://bg3.wiki/wiki
 
 `None`
 
-**Malek Stones** is an investigative journalist for the *[Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette).* He is inside the [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth) building in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Malek Stones** is an investigative journalist for the *[Baldur's Mouth Gazette](../items/other/baldurs-mouth-gazette.md).* He is inside the [Baldur's Mouth](../locations/baldurs-mouth.md) building in the [Lower City](../locations/lower-city.md).
 
 > “ 'The pen is mightier than the -' no, that's horseshit, *RUN!* „
 
@@ -141,16 +141,16 @@ Investigative journalist for the *[Baldur's Mouth Gazette](https://bg3.wiki/wiki
 
 ### Act Three
 
-Malek is usually busy working on his next scoop in the writer's room of the Baldur's Mouth. He is somewhat paranoid as a result of his strong desire to find the truth in a city where many truths are being hidden, often at considerable expense. The editor in chief [Ettvard Needle](https://bg3.wiki/wiki/Ettvard_Needle) believes him 'unhinged' enough to consider firing him while [Churg Elvek](https://bg3.wiki/wiki/Churg_Elvek) praises him for telling the truth.
+Malek is usually busy working on his next scoop in the writer's room of the Baldur's Mouth. He is somewhat paranoid as a result of his strong desire to find the truth in a city where many truths are being hidden, often at considerable expense. The editor in chief [Ettvard Needle](ettvard-needle.md) believes him 'unhinged' enough to consider firing him while [Churg Elvek](churg-elvek.md) praises him for telling the truth.
 
-If Ettvard is killed, Malek is promoted to editor in chief. If Malek Stones is also killed, then a new character called [Syril Valdemar](https://bg3.wiki/wiki/Syril_Valdemar) takes their place after a long rest.
+If Ettvard is killed, Malek is promoted to editor in chief. If Malek Stones is also killed, then a new character called [Syril Valdemar](syril-valdemar.md) takes their place after a long rest.
 
 ## Loot
 
-- [To Malek Stones](https://bg3.wiki/wiki/To_Malek_Stones)
-- [Silver Key](https://bg3.wiki/wiki/Silver_Key_(Baldur%27s_Mouth))
+- [To Malek Stones](../items/books/to-malek-stones.md)
+- [Silver Key](../items/other/silver-key-baldurs-mouth.md)
 
 ## Related literature
 
-- [Reminder to fire Malek](https://bg3.wiki/wiki/Reminder_to_fire_Malek)
-- [To Malek Stones](https://bg3.wiki/wiki/To_Malek_Stones)
+- [Reminder to fire Malek](../items/books/reminder-to-fire-malek.md)
+- [To Malek Stones](../items/books/to-malek-stones.md)

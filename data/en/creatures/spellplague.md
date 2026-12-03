@@ -28,25 +28,25 @@ Countermeasure: Wizard
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Tactician
@@ -91,12 +91,12 @@ Countermeasure: Wizard
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -138,12 +138,12 @@ Countermeasure: Wizard
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -159,71 +159,71 @@ Countermeasure: Wizard
 
 `KillerReplica_Wizard`
 
-**Spellplague** is a hostile [Countermeasure](https://bg3.wiki/wiki/Countermeasure) Aberration in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Spellplague** is a hostile [Countermeasure](countermeasure.md) Aberration in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Involvement
 
-Spellplague may appear during the fight [Atop the Netherbrain](https://bg3.wiki/wiki/Confront_the_Elder_Brain#Atop_the_Netherbrain) if the party side with [the Emperor](https://bg3.wiki/wiki/The_Emperor) and a [Wizard](https://bg3.wiki/wiki/Wizard) is present.
+Spellplague may appear during the fight [Atop the Netherbrain](../quests/confront-the-elder-brain.md) if the party side with [the Emperor](the-emperor.md) and a [Wizard](../classes/wizard.md) is present.
 
 ## Combat
 
 ### Actions and Abilities
 
-[Absorb Intellect](https://bg3.wiki/wiki/Absorb_Intellect) (Action)
+[Absorb Intellect](../features/illithid-powers/absorb-intellect.md) (Action)
 
-Gobble up a foe's intellect, lowering their [Intelligence](https://bg3.wiki/wiki/Intelligence) by 1 per turn and healing your wounds for 5 turns.
+Gobble up a foe's intellect, lowering their [Intelligence](../core-rules/abilities/intelligence.md) by 1 per turn and healing your wounds for 5 turns.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Counterspell](https://bg3.wiki/wiki/Counterspell) (Reaction + Level 3 Spell Slot)
+[Counterspell](../spells/level-3/counterspell.md) (Reaction + Level 3 Spell Slot)
 
 Try to stop a spell being cast.
 
-If it is higher level than the spell slot you used to Counterspell, you must make a [check](https://bg3.wiki/wiki/Ability_Check) using your spellcasting ability*[[See: Bugs](https://bg3.wiki/wiki/Counterspell#Bugs)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
+If it is higher level than the spell slot you used to Counterspell, you must make a [check](../core-rules/abilities.md) using your spellcasting ability*[[See: Bugs](../spells/level-3/counterspell.md)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-[Disintegrate](https://bg3.wiki/wiki/Disintegrate) (Action + Level 6 Spell Slot)
+[Disintegrate](../spells/level-6/disintegrate.md) (Action + Level 6 Spell Slot)
 
-If the target fails a Dexterity [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), and the spell reduces it to 0 hit points, it disintegrates into a crumbly ash.
+If the target fails a Dexterity [Saving Throw](../core-rules/saving-throws.md), and the spell reduces it to 0 hit points, it disintegrates into a crumbly ash.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Ice Storm](https://bg3.wiki/wiki/Ice_Storm) (Action + Level 4 Spell Slot)
+[Ice Storm](../spells/level-4/ice-storm.md) (Action + Level 4 Spell Slot)
 
-Impel a storm of hail and ice to crash from the sky, covering the ground and striking all objects and creatures within range, dealing [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) and [Cold](https://bg3.wiki/wiki/Cold) damage. It also creates an [Ice](https://bg3.wiki/wiki/Ice) surface that lasts 2 turns.
+Impel a storm of hail and ice to crash from the sky, covering the ground and striking all objects and creatures within range, dealing [Bludgeoning](../core-rules/damage-types/bludgeoning.md) and [Cold](../core-rules/damage-types/cold.md) damage. It also creates an [Ice](../core-rules/surfaces/ice.md) surface that lasts 2 turns.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
-[Magic Missile](https://bg3.wiki/wiki/Magic_Missile) (Action + Level 1 Spell Slot)
+[Magic Missile](../spells/level-1/magic-missile.md) (Action + Level 1 Spell Slot)
 
-Shoot 3 magical darts, each dealing 1d4 + 1 [Force](https://bg3.wiki/wiki/Force) damage. They always hit their target.
+Shoot 3 magical darts, each dealing 1d4 + 1 [Force](../core-rules/damage-types/force.md) damage. They always hit their target.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger +2](https://bg3.wiki/wiki/Dagger_%2B2)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger +2](../equipment/weapons/dagger-plus-2.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Polymorph](https://bg3.wiki/wiki/Polymorph) (Action + Level 4 Spell Slot)
+[Polymorph](../spells/level-4/polymorph.md) (Action + Level 4 Spell Slot)
 
 Transform a creature into a harmless sheep.
 
-If the sheep's [Hit Points](https://bg3.wiki/wiki/Hit_Points) drop to 0, the target reverts to its original form with its original Hit Points.
+If the sheep's [Hit Points](../core-rules/hit-points.md) drop to 0, the target reverts to its original form with its original Hit Points.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ## Loot
 
-- [Dagger +2](https://bg3.wiki/wiki/Dagger_%2B2)
+- [Dagger +2](../equipment/weapons/dagger-plus-2.md)
 
 ## Notes
 

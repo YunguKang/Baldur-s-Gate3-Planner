@@ -34,25 +34,25 @@ wiki_categories:
 
 ### Faction
 
-[House of Hope](https://bg3.wiki/wiki/House_of_Hope)
+[House of Hope](../locations/house-of-hope.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 ### Archetype
 
-[Eternal Debtor](https://bg3.wiki/wiki/Eternal_Debtor)
+[Eternal Debtor](eternal-debtor.md)
 
 - Balanced
 
@@ -104,9 +104,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Forever Indebted**](https://bg3.wiki/wiki/Forever_Indebted_(passive_feature))Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Forever Indebted**](../features/passive/forever-indebted-passive-feature.md)Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -130,7 +130,7 @@ wiki_categories:
 
 `None`
 
-**Librarian Eternal Debtor** is an [Eternal Debtor](https://bg3.wiki/wiki/Eternal_Debtor) bound in servitude to [Raphael](https://bg3.wiki/wiki/Raphael).
+**Librarian Eternal Debtor** is an [Eternal Debtor](eternal-debtor.md) bound in servitude to [Raphael](raphael.md).
 
 > “ I will make them perfect! Pages crisp with lines and letters. I will make them beautiful for him, I promise. I promise. „
 
@@ -140,22 +140,22 @@ wiki_categories:
 
 ### Act Three
 
-Four Librarian Eternal Debtors are within the Archive of the [House of Hope](https://bg3.wiki/wiki/House_of_Hope). They are busy with various routine tasks.
+Four Librarian Eternal Debtors are within the Archive of the [House of Hope](../locations/house-of-hope.md). They are busy with various routine tasks.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bone Chill](https://bg3.wiki/wiki/Bone_Chill) (Action)
+[Bone Chill](../spells/level-0/bone-chill.md) (Action)
 
-Prevent the target from healing until your next turn. The target cannot help [Downed](https://bg3.wiki/wiki/Downed) characters. An undead target receives [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+Prevent the target from healing until your next turn. The target cannot help [Downed](../conditions/downed.md) characters. An undead target receives [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).
 
 - Range: 18 m (60 ft)
 
-[Forever Indebted](https://bg3.wiki/wiki/Forever_Indebted)
+[Forever Indebted](../features/actions/forever-indebted.md)
 
 On dying, explode and reincarnate as another fiendish creature - the debt must be paid, even in death.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 - AoE: 4 m (13 ft) Radius

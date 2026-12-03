@@ -17,7 +17,7 @@ wiki_categories:
 
 # Redcap (creature)
 
-> This page is for the creature. For the Redcap race, see [Redcap](https://bg3.wiki/wiki/Redcap).
+> This page is for the creature. For the Redcap race, see [Redcap](../races/redcap.md).
 
 ## Redcap
 
@@ -33,15 +33,15 @@ wiki_categories:
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Fey](https://bg3.wiki/wiki/Fey)
+[Fey](fey.md)
 
 ### Race
 
-[Redcap](https://bg3.wiki/wiki/Redcap)
+[Redcap](../races/redcap.md)
 
 - Balanced
 - Explorer
@@ -91,9 +91,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Bloodlust**](https://bg3.wiki/wiki/Multiattack:_Bloodlust)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) while under the effects of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Bloodlust**](../features/passive/multiattack-bloodlust.md)Can [Multiattack](../features/actions/multiattack-redcap.md) while under the effects of [Bloodlust](../conditions/bloodlust-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -139,9 +139,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Bloodlust**](https://bg3.wiki/wiki/Multiattack:_Bloodlust)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) while under the effects of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Bloodlust**](../features/passive/multiattack-bloodlust.md)Can [Multiattack](../features/actions/multiattack-redcap.md) while under the effects of [Bloodlust](../conditions/bloodlust-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -187,10 +187,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Bloodlust**](https://bg3.wiki/wiki/Multiattack:_Bloodlust)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) while under the effects of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Steeped in Slaughter**](https://bg3.wiki/wiki/Steeped_in_Slaughter)[Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) made against [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)) foes.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Bloodlust**](../features/passive/multiattack-bloodlust.md)Can [Multiattack](../features/actions/multiattack-redcap.md) while under the effects of [Bloodlust](../conditions/bloodlust-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Steeped in Slaughter**](../features/passive/steeped-in-slaughter.md)[Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) made against [Bleeding](../conditions/bleeding.md) foes.
 
 ## Technical
 
@@ -214,7 +214,7 @@ wiki_categories:
 
 `Hag_Redcap`
 
-**Redcaps** are a type of [Fey](https://bg3.wiki/wiki/List_of_Creature_Types#Fey) creature in the service of [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel). They are in the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) during [Act One](https://bg3.wiki/wiki/Act_One). Small, homicidal creatures born of bloodlust, they must keep their caps steeped in blood to survive.
+**Redcaps** are a type of [Fey](../lists/list-of-creature-types.md) creature in the service of [Auntie Ethel](auntie-ethel.md). They are in the [Sunlit Wetlands](../locations/sunlit-wetlands.md) during [Act One](../quests/acts/act-one.md). Small, homicidal creatures born of bloodlust, they must keep their caps steeped in blood to survive.
 
 They are not initially hostile, as they pretend to be sheep if the party does not overcome the illusion of the wetlands. However, they become hostile if Ethel does.
 
@@ -222,23 +222,23 @@ They are not initially hostile, as they pretend to be sheep if the party does no
 
 ### Attacks and actions
 
-[Ironbound Pursuit](https://bg3.wiki/wiki/Ironbound_Pursuit) (Action)
+[Ironbound Pursuit](../features/actions/ironbound-pursuit.md) (Action)
 
-Launch a flying kick that pushes the target back 2 m (7 ft) and knocks it [Prone](https://bg3.wiki/wiki/Prone).
+Launch a flying kick that pushes the target back 2 m (7 ft) and knocks it [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - Pushes: 2 m (7 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Sickle (Redcap)](https://bg3.wiki/wiki/Sickle_(Redcap))
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Sickle (Redcap)](../equipment/weapons/sickle-redcap.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-Only usable while under the effect of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)):
+Only usable while under the effect of [Bloodlust](../conditions/bloodlust-condition.md):
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) (Action)
+[Multiattack](../features/actions/multiattack-redcap.md) (Action)
 
 Aim multiple attacks at a target
 
@@ -247,14 +247,14 @@ Aim multiple attacks at a target
 
 ### Tactics
 
-**Redcaps** are dangerous enemies to cross early in [Act One](https://bg3.wiki/wiki/Act_One) due to their high [Strength](https://bg3.wiki/wiki/Strength) and [Hit Points](https://bg3.wiki/wiki/Hit_Points). They will likely receive Bloodlust from a [Blood Sage](https://bg3.wiki/wiki/Redcap_Blood_Sage), allowing them to [Multiattack](https://bg3.wiki/wiki/Multiattack). Their dropkick knocks enemies down and they gain [Advantage](https://bg3.wiki/wiki/Advantage) against bleeding foes, which can be caused by Blood Sages.
+**Redcaps** are dangerous enemies to cross early in [Act One](../quests/acts/act-one.md) due to their high [Strength](../core-rules/abilities/strength.md) and [Hit Points](../core-rules/hit-points.md). They will likely receive Bloodlust from a [Blood Sage](redcap-blood-sage.md), allowing them to [Multiattack](../disambiguation/multiattack.md). Their dropkick knocks enemies down and they gain [Advantage](../core-rules/advantage.md) against bleeding foes, which can be caused by Blood Sages.
 
-While powerful combatants, they lack resistance to most spells and abilities that target [Dexterity](https://bg3.wiki/wiki/Dexterity), [Intelligence](https://bg3.wiki/wiki/Intelligence), and [Wisdom](https://bg3.wiki/wiki/Wisdom). Ranged attacks work well against them because they typically must traverse [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) to reach the party.
+While powerful combatants, they lack resistance to most spells and abilities that target [Dexterity](../core-rules/abilities/dexterity.md), [Intelligence](../core-rules/abilities/intelligence.md), and [Wisdom](../core-rules/abilities/wisdom.md). Ranged attacks work well against them because they typically must traverse [Difficult Terrain](../conditions/difficult-terrain.md) to reach the party.
 
 ### Notable loot
 
-- [Bonecap](https://bg3.wiki/wiki/Bonecap)
-- [Wispweed](https://bg3.wiki/wiki/Wispweed)
+- [Bonecap](../items/other/bonecap.md)
+- [Wispweed](../items/other/wispweed.md)
 
 ## Companion approval
 

@@ -35,29 +35,29 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Protector](https://bg3.wiki/wiki/Flaming_Fist_Protector)
+[Flaming Fist Protector](flaming-fist-protector.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -115,9 +115,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Explorer Difficulty Stats
 
@@ -171,9 +171,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Tactician Difficulty Stats
 
@@ -227,9 +227,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Technical
 
@@ -253,7 +253,7 @@ Male
 
 `BG_Guard`
 
-**Fist Richter** is a [human](https://bg3.wiki/wiki/Human) [fighter](https://bg3.wiki/wiki/Fighter) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He is in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist Richter** is a [human](../races/human.md) [fighter](../classes/fighter.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). He is in [Rivington](../locations/rivington.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ You keep your distance, and I'll keep mine. „
 
@@ -261,9 +261,9 @@ Male
 
 ## Involvement
 
-Richter is stationed together with [Fist Mîran](https://bg3.wiki/wiki/M%C3%AEran), [Fist Jepsen](https://bg3.wiki/wiki/Jepsen), [Gauntlet Edwynna](https://bg3.wiki/wiki/Edwynna) and a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature)) at the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint). They guard the proper entrance to [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing), preventing refugees from entering [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) through it. Richter is unwilling to discuss anything with the party, sending them to the Gauntlet with any requests.
+Richter is stationed together with [Fist Mîran](miran.md), [Fist Jepsen](jepsen.md), [Gauntlet Edwynna](edwynna.md) and a [Steel Watcher](steel-watcher-creature.md) at the [South Span Checkpoint](../locations/south-span-checkpoint.md). They guard the proper entrance to [Wyrm's Crossing](../locations/wyrms-crossing.md), preventing refugees from entering [Baldur's Gate](../locations/baldurs-gate.md) through it. Richter is unwilling to discuss anything with the party, sending them to the Gauntlet with any requests.
 
-If the party gains access into Wyrm's Crossing with the help of [Ironhand](https://bg3.wiki/wiki/Ironhand) gnomes, Richter chases them (to no avail) together with Fist Jepsen to the wooden footway edge where [Manip Falcäo](https://bg3.wiki/wiki/Falc%C3%A4o) stands, and remains there for some time, trying to suss out the gnomes.
+If the party gains access into Wyrm's Crossing with the help of [Ironhand](https://bg3.wiki/wiki/Ironhand) gnomes, Richter chases them (to no avail) together with Fist Jepsen to the wooden footway edge where [Manip Falcäo](falcao.md) stands, and remains there for some time, trying to suss out the gnomes.
 
 After a party member gains access to Wyrm's Crossing (by any means) and takes a long rest, Richter treats the party as citizens eligible to cross the checkpoint in any direction.
 
@@ -271,33 +271,33 @@ After a party member gains access to Wyrm's Crossing (by any means) and takes a 
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Spear](https://bg3.wiki/wiki/Spear)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Spear](../equipment/weapons/spear.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Javelin](https://bg3.wiki/wiki/Javelin)
+[Throw](../features/actions/throw.md) (Action) – [Javelin](../equipment/weapons/javelin.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
-[Trip Attack (Melee)](https://bg3.wiki/wiki/Trip_Attack_(Melee)) (Action + Superiority Die) – [Spear](https://bg3.wiki/wiki/Spear)
+[Trip Attack (Melee)](../features/actions/trip-attack-melee.md) (Action + Superiority Die) – [Spear](../equipment/weapons/spear.md)
 
-A powerful attack that possibly knocks the target [Prone](https://bg3.wiki/wiki/Prone).
+A powerful attack that possibly knocks the target [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
 ### Loot
 
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Helmet](https://bg3.wiki/wiki/Helmet)
-- [Javelin](https://bg3.wiki/wiki/Javelin) - x2
-- [Metal Shield](https://bg3.wiki/wiki/Metal_Shield)
-- [Spear](https://bg3.wiki/wiki/Spear)
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Helmet](../equipment/headwear/helmet.md)
+- [Javelin](../equipment/weapons/javelin.md) - x2
+- [Metal Shield](../equipment/shields/metal-shield.md)
+- [Spear](../equipment/weapons/spear.md)

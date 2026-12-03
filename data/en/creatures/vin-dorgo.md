@@ -31,15 +31,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -89,12 +89,12 @@ Female
 
 ## Conditions
 
-- [**Drunk**](https://bg3.wiki/wiki/Drunk)Has Disadvantage on Dexterity and Charisma checks.
-- [**Unconscious**](https://bg3.wiki/wiki/Unconscious_(condition))Character is unconscious.
+- [**Drunk**](../conditions/drunk.md)Has Disadvantage on Dexterity and Charisma checks.
+- [**Unconscious**](../conditions/unconscious-condition.md)Character is unconscious.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,12 +140,12 @@ Female
 
 ## Conditions
 
-- [**Drunk**](https://bg3.wiki/wiki/Drunk)Has Disadvantage on Dexterity and Charisma checks.
-- [**Unconscious**](https://bg3.wiki/wiki/Unconscious_(condition))Character is unconscious.
+- [**Drunk**](../conditions/drunk.md)Has Disadvantage on Dexterity and Charisma checks.
+- [**Unconscious**](../conditions/unconscious-condition.md)Character is unconscious.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -191,12 +191,12 @@ Female
 
 ## Conditions
 
-- [**Drunk**](https://bg3.wiki/wiki/Drunk)Has Disadvantage on Dexterity and Charisma checks.
-- [**Unconscious**](https://bg3.wiki/wiki/Unconscious_(condition))Character is unconscious.
+- [**Drunk**](../conditions/drunk.md)Has Disadvantage on Dexterity and Charisma checks.
+- [**Unconscious**](../conditions/unconscious-condition.md)Character is unconscious.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -220,7 +220,7 @@ Female
 
 `ST_Finesse_MeleeWeapons`
 
-**Vin Dorgo** is a drunk patron of the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Vin Dorgo** is a drunk patron of the [Blushing Mermaid](../locations/the-blushing-mermaid.md) in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
@@ -230,4 +230,4 @@ Vin Dorgo is drunk and unconscious on the first floor of the Blushing Mermaid. S
 
 ## Loot
 
-- [Terazul](https://bg3.wiki/wiki/Terazul)
+- [Terazul](../items/consumables/terazul.md)

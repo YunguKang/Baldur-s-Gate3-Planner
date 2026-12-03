@@ -32,25 +32,25 @@ wiki_categories:
 
 ### Faction
 
-[Zhentarim](https://bg3.wiki/wiki/Zhentarim)
+[Zhentarim](../lore/zhentarim.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger), [Rogue](https://bg3.wiki/wiki/Rogue)
+[Ranger](../classes/ranger.md), [Rogue](../classes/rogue.md)
 
 - Balanced
 - Explorer
@@ -108,7 +108,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -162,7 +162,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -216,7 +216,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -240,7 +240,7 @@ wiki_categories:
 
 `PLA_ZhentHideout_Guard`
 
-**Karad** is one of the human guards patrolling the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Karad** is one of the human guards patrolling the [Zhentarim Basement](../locations/zhentarim-basement.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Wouldn't linger down here, I were you - see all that smokepowder? The Flaming Fist won't find nothing here but rubble. „
 
@@ -250,13 +250,13 @@ wiki_categories:
 
 ### Act One
 
-Karad tells the party to make haste from the area because the hideout will be destroyed soon, despite the Zhentarim's generous payout to the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) to overlook their business.
+Karad tells the party to make haste from the area because the hideout will be destroyed soon, despite the Zhentarim's generous payout to the [Flaming Fist](../lore/flaming-fist.md) to overlook their business.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -264,24 +264,24 @@ Make a ranged attack with your equipped weapon.
 
 #### Tactician only
 
-[Sneak Attack (Ranged)](https://bg3.wiki/wiki/Sneak_Attack_(Ranged)) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Sneak Attack (Ranged)](../features/actions/sneak-attack-ranged.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
 ### Loot
 
-- [Basic Poison](https://bg3.wiki/wiki/Basic_Poison)
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Mechanical Key](https://bg3.wiki/wiki/Mechanical_Key)
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
+- [Basic Poison](../items/consumables/basic-poison.md)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Mechanical Key](../items/other/mechanical-key.md)
+- [Shortbow](../equipment/weapons/shortbow.md)
 
 ## Notes
 
-- Despite being a [ranger](https://bg3.wiki/wiki/Ranger), and having 3 [spell slots](https://bg3.wiki/wiki/Spell_Slot), Karad does not have any ranger abilities or spells to make use of.
-  - Nevertheless, Karad has access to [Sneak Attack (Ranged)](https://bg3.wiki/wiki/Sneak_Attack_(Ranged)).
+- Despite being a [ranger](../classes/ranger.md), and having 3 [spell slots](../spells/spells.md), Karad does not have any ranger abilities or spells to make use of.
+  - Nevertheless, Karad has access to [Sneak Attack (Ranged)](../features/actions/sneak-attack-ranged.md).

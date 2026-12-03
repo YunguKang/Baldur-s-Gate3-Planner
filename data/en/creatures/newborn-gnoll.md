@@ -26,15 +26,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnoll](https://bg3.wiki/wiki/Gnoll)
+[Gnoll](../races/gnoll.md)
 
 - Balanced
 - Explorer
@@ -84,10 +84,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
-- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](https://bg3.wiki/wiki/Downed_(condition)) a creature with a melee attack, can use a [bonus action](https://bg3.wiki/wiki/Bonus_action) to move up to half its [movement speed](https://bg3.wiki/wiki/Movement_speed) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
+- [**Rampage**](../features/passive/rampage.md)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](../features/actions/bite-gnoll.md).
 
 ## Explorer Difficulty Stats
 
@@ -133,10 +133,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
-- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](https://bg3.wiki/wiki/Downed_(condition)) a creature with a melee attack, can use a [bonus action](https://bg3.wiki/wiki/Bonus_action) to move up to half its [movement speed](https://bg3.wiki/wiki/Movement_speed) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
+- [**Rampage**](../features/passive/rampage.md)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](../features/actions/bite-gnoll.md).
 
 ## Tactician Difficulty Stats
 
@@ -182,10 +182,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
-- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](https://bg3.wiki/wiki/Downed_(condition)) a creature with a melee attack, can use a [bonus action](https://bg3.wiki/wiki/Bonus_action) to move up to half its [movement speed](https://bg3.wiki/wiki/Movement_speed) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
+- [**Rampage**](../features/passive/rampage.md)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](../features/actions/bite-gnoll.md).
 
 ## Technical
 
@@ -205,30 +205,30 @@ wiki_categories:
 
 `Monster_Gnoll`
 
-**Newborn Gnolls** are gnoll enemies found in [Act One](https://bg3.wiki/wiki/Act_One) along [The Risen Road](https://bg3.wiki/wiki/The_Risen_Road).
+**Newborn Gnolls** are gnoll enemies found in [Act One](../quests/acts/act-one.md) along [The Risen Road](../locations/the-risen-road.md).
 
 ## About Newborn Gnolls
 
-They are feral, hyena-like humanoids that slaughter indiscriminately in an attempt to quell the insatiable hunger bestowed upon them by their demonic creator, [Yeenoghu](https://bg3.wiki/wiki/Yeenoghu).
+They are feral, hyena-like humanoids that slaughter indiscriminately in an attempt to quell the insatiable hunger bestowed upon them by their demonic creator, [Yeenoghu](yeenoghu.md).
 
-Despite being freshly spawned from the body of a [Bloated Hyena](https://bg3.wiki/wiki/Bloated_Hyena), they have shocking strength and can coordinate fiercely with each other.
+Despite being freshly spawned from the body of a [Bloated Hyena](bloated-hyena.md), they have shocking strength and can coordinate fiercely with each other.
 
 ## Combat
 
 ### Attack and abilities
 
-[Bite](https://bg3.wiki/wiki/Bite_(Gnoll)) (Action)
+[Bite](../features/actions/bite-gnoll.md) (Action)
 
 Bite a target.
 
 - Melee: 1.5 m (5 ft)
 
-[Sudden Rush](https://bg3.wiki/wiki/Sudden_Rush) (Action)
+[Sudden Rush](../features/actions/sudden-rush.md) (Action)
 
-Increase your [movement speed](https://bg3.wiki/wiki/Movement_speed) to 18 m (60 ft). Moving no longer provokes Opportunity Attacks.
+Increase your [movement speed](../core-rules/resources.md) to 18 m (60 ft). Moving no longer provokes Opportunity Attacks.
 
 - Range: Self
 
 ### Notable loot
 
-- [Hyena Ear](https://bg3.wiki/wiki/Hyena_Ear)
+- [Hyena Ear](../items/other/hyena-ear.md)

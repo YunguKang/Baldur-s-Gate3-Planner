@@ -33,7 +33,7 @@ Revolutionary
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
@@ -43,11 +43,11 @@ Tiny
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Rat](https://bg3.wiki/wiki/Rat)
+[Rat](../races/rat.md)
 
 ## Technical
 
@@ -71,7 +71,7 @@ Tiny
 
 `None`
 
-**Rat** is an unnamed [rat](https://bg3.wiki/wiki/Rat) who steals scraps from the basement of [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) during [Act 3](https://bg3.wiki/wiki/Act_3).
+**Rat** is an unnamed [rat](../races/rat.md) who steals scraps from the basement of [Sharess' Caress](../locations/sharess-caress.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md) during [Act 3](https://bg3.wiki/wiki/Act_3).
 
 > “ Leave no crust unnibbled! „
 
@@ -81,6 +81,6 @@ Tiny
 
 ### Act Three
 
-Rat can be found in the basement of Sharess' Caress, which is behind a locked door in the kitchen. They can be spoken with by using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals).
+Rat can be found in the basement of Sharess' Caress, which is behind a locked door in the kitchen. They can be spoken with by using [Speak with Animals](../spells/level-1/speak-with-animals.md).
 
 Rat is reclaiming victuals from the basement, working towards enacting societal change for their fellow rats. They believe in equal distribution of food, regardless of species.

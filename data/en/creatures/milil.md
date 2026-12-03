@@ -36,19 +36,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
 ### Class
 
-[Bard](https://bg3.wiki/wiki/Bard)
+[Bard](../classes/bard.md)
 
 - Balanced
 - Tactician
@@ -109,11 +109,11 @@ Male
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Immutable Form**](https://bg3.wiki/wiki/Immutable_Form)Immune to form-altering spells. +5 on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [Banishment](https://bg3.wiki/wiki/Banishment).
-- [**Improved Bardic Inspiration**](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature))Increases the bonus of [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Immutable Form**](../features/passive/immutable-form.md)Immune to form-altering spells. +5 on [saving throws](../core-rules/saving-throws.md) against [Banishment](../spells/level-4/banishment.md).
+- [**Improved Bardic Inspiration**](../features/passive/improved-bardic-inspiration-passive-feature.md)Increases the bonus of [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -171,11 +171,11 @@ Male
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Immutable Form**](https://bg3.wiki/wiki/Immutable_Form)Immune to form-altering spells. +5 on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [Banishment](https://bg3.wiki/wiki/Banishment).
-- [**Improved Bardic Inspiration**](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature))Increases the bonus of [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Immutable Form**](../features/passive/immutable-form.md)Immune to form-altering spells. +5 on [saving throws](../core-rules/saving-throws.md) against [Banishment](../spells/level-4/banishment.md).
+- [**Improved Bardic Inspiration**](../features/passive/improved-bardic-inspiration-passive-feature.md)Increases the bonus of [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -191,7 +191,7 @@ Male
 
 `EPI_DivineBard`
 
-**Milil** is a divine entity encountered in the [Epilogue](https://bg3.wiki/wiki/Epilogue). He is a dour [bard](https://bg3.wiki/wiki/Bard) who plays a [Lute](https://bg3.wiki/wiki/Lute) and supplements his music with a band of spiritual instruments.
+**Milil** is a divine entity encountered in the [Epilogue](../quests/acts/epilogue.md). He is a dour [bard](../classes/bard.md) who plays a [Lute](../items/other/lute.md) and supplements his music with a band of spiritual instruments.
 
 > “ Your wish is my et cetera - what song do you want? „
 
@@ -199,23 +199,23 @@ Male
 
 ## Involvement
 
-Milil is a minor deity of song, who was cast out of [Faerûn's](https://bg3.wiki/wiki/Faer%C3%BBn) pantheon and banished to the [Fugue Plane](https://forgottenrealms.fandom.com/wiki/Fugue_Plane) by [Cyric](https://forgottenrealms.fandom.com/wiki/Cyric). [Withers](https://bg3.wiki/wiki/Withers) pulled him back to "honour the worthy" with his songs.
+Milil is a minor deity of song, who was cast out of [Faerûn's](../locations/faerun.md) pantheon and banished to the [Fugue Plane](https://forgottenrealms.fandom.com/wiki/Fugue_Plane) by [Cyric](https://forgottenrealms.fandom.com/wiki/Cyric). [Withers](withers.md) pulled him back to "honour the worthy" with his songs.
 
-The player character can pass a passive [Religion](https://bg3.wiki/wiki/Religion) [Check](https://bg3.wiki/wiki/Ability_check) during conversation to recognize him, greatly improving his spirits. Alternatively, the player character can pretend to recognize him by passing a DC 18 [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check).
+The player character can pass a passive [Religion](../core-rules/skills/religion.md) [Check](../core-rules/abilities.md) during conversation to recognize him, greatly improving his spirits. Alternatively, the player character can pretend to recognize him by passing a DC 18 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md).
 
 He functions as a jukebox for the Epilogue celebration; talking to him allows the player character to change the song that is playing.
 
 ## Combat
 
-Milil is immune to all damage. If attacked, he casts [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery) until the player character is nearly downed, then vanishes from the celebration entirely.
+Milil is immune to all damage. If attacked, he casts [Vicious Mockery](../spells/level-0/vicious-mockery.md) until the player character is nearly downed, then vanishes from the celebration entirely.
 
 ### Attacks and actions
 
-[Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery_(Milil)) (Action)
+[Vicious Mockery](../spells/level-0/vicious-mockery-milil.md) (Action)
 
-Insult a creature: it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Insult a creature: it has [Disadvantage](../core-rules/advantage.md) on its next [Attack Roll](../core-rules/attacks.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 26 m (87 ft)
 - Pushes: 10 m (33 ft)
 
@@ -232,5 +232,5 @@ Milil plays six new variations of songs:
 
 ## Notes
 
-- Milil bears a close physical resemblance to [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3) composer [Borislav Slavov](https://www.imdb.com/name/nm2828130).[[1]](https://www.reddit.com/r/BaldursGate3/comments/188cdls/an_unexpected_but_awesome_cameo_at_the_party_camp/)
-- Will de Renzy-Martin was the final actor to be cast in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+- Milil bears a close physical resemblance to [Baldur's Gate 3](../meta/baldurs-gate-3.md) composer [Borislav Slavov](https://www.imdb.com/name/nm2828130).[[1]](https://www.reddit.com/r/BaldursGate3/comments/188cdls/an_unexpected_but_awesome_cameo_at_the_party_camp/)
+- Will de Renzy-Martin was the final actor to be cast in [Baldur's Gate 3](../meta/baldurs-gate-3.md).

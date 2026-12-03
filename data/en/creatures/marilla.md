@@ -37,21 +37,21 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -101,11 +101,11 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -151,11 +151,11 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -201,11 +201,11 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -229,17 +229,17 @@ Female
 
 `PLA_Tavern_Paladin`
 
-**Gauntlet Marilla**, named **Flaming Fist Mercenary**, can be found dead in front of [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Gauntlet Marilla**, named **Flaming Fist Mercenary**, can be found dead in front of [Waukeen's Rest](../locations/waukeens-rest.md) in [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Marilla was a member of the Flaming Fist who defended the inn from the [Absolutist](https://bg3.wiki/wiki/Absolute) raiders.
+Marilla was a member of the Flaming Fist who defended the inn from the [Absolutist](../unsorted/absolute.md) raiders.
 
 ## Speak with Dead
 
-Marilla can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Marilla can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 
@@ -249,15 +249,15 @@ Marilla can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak
 
 - Where are you from?
   -
-    - **Flaming Fist Mercenary**: ... [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)...
+    - **Flaming Fist Mercenary**: ... [Baldur's Gate](../locations/baldurs-gate.md)...
 
 - What happened at the inn?
   -
-    - **Flaming Fist Mercenary**: ... [drow](https://bg3.wiki/wiki/Drow)... [goblins](https://bg3.wiki/wiki/Goblin)... had one... in my sights... then darkness...
+    - **Flaming Fist Mercenary**: ... [drow](../races/drow.md)... [goblins](../races/goblin.md)... had one... in my sights... then darkness...
 
 - Why were you at the inn?
   -
-    - **Flaming Fist Mercenary**: ... guarding... the [Grand Duke](https://bg3.wiki/wiki/Ulder_Ravengard)...
+    - **Flaming Fist Mercenary**: ... guarding... the [Grand Duke](ulder-ravengard.md)...
 
 - What happened to the Duke?
   -

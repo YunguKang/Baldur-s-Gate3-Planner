@@ -44,19 +44,19 @@ Scout
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -114,9 +114,9 @@ Scout
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -170,9 +170,9 @@ Scout
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -226,9 +226,9 @@ Scout
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -252,7 +252,7 @@ Scout
 
 `PLA_ZhentHidehout_Guard`
 
-**Ellyka** is a scout near the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) entrance to the west of [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Ellyka** is a scout near the [Mountain Pass](../locations/mountain-pass.md) entrance to the west of [Waukeen's Rest](../locations/waukeens-rest.md) in [Act One](../quests/acts/act-one.md).
 
 > “ That bridge was going to be my passage to Baldur's Gate. To safety. Now I've to find another way. „
 
@@ -262,24 +262,24 @@ Scout
 
 ### Act One
 
-At the entrance to the Mountain Pass, Ellyka warns the party about a group of [githyanki](https://bg3.wiki/wiki/Githyanki) on the road ahead.[1] However, if the interacting party member appears to be a githyanki, Ellyka refers to them as 'flatface', and the party has a few unique dialogue responses. While speaking to Ellyka with a githyanki appearance, she attacks the party if they select:
+At the entrance to the Mountain Pass, Ellyka warns the party about a group of [githyanki](../races/githyanki.md) on the road ahead.[1] However, if the interacting party member appears to be a githyanki, Ellyka refers to them as 'flatface', and the party has a few unique dialogue responses. While speaking to Ellyka with a githyanki appearance, she attacks the party if they select:
 
 [2]
 
 - [GITHYANKI] They may be my kin. I will investigate.
 - [GITHYANKI] First and last warning - lower that weapon.
 
-Ellyka is later captured and killed. Her corpse is in the cell room of [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek).[3] Using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on it can reveal she traveled to [Rosymorn](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) searching for [The Blood of Lathander](https://bg3.wiki/wiki/The_Blood_of_Lathander), but was captured and tortured by the githyanki for information on [Moonrise](https://bg3.wiki/wiki/Moonrise_Towers). If Ellyka is killed at the Mountain Pass, it is not possible to commune with her using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Ellyka is later captured and killed. Her corpse is in the cell room of [Crèche Y'llek](../locations/creche-yllek.md).[3] Using [Speak with Dead](../spells/level-3/speak-with-dead.md) on it can reveal she traveled to [Rosymorn](../locations/rosymorn-monastery-trail.md) searching for [The Blood of Lathander](../equipment/weapons/the-blood-of-lathander.md), but was captured and tortured by the githyanki for information on [Moonrise](../locations/moonrise-towers.md). If Ellyka is killed at the Mountain Pass, it is not possible to commune with her using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 ## Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Longbow](https://bg3.wiki/wiki/Longbow)
-- [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Longbow](../equipment/weapons/longbow.md)
+- [Potion of Healing](../items/consumables/potion-of-healing.md)
 
 ## Speak with Dead
 
-Ellyka's corpse *can* be communed with at Crèche Y'llek using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Ellyka's corpse *can* be communed with at Crèche Y'llek using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [4]
 
@@ -289,11 +289,11 @@ Ellyka's corpse *can* be communed with at Crèche Y'llek using [Speak with Dead]
 
 - Where are you from?
   -
-    - **Ellyka**: [Elturel](https://bg3.wiki/wiki/Elturel)... near Maiden's Bridge... Exiled... lost everything...
+    - **Ellyka**: [Elturel](../lore/elturel.md)... near Maiden's Bridge... Exiled... lost everything...
 
 - How did you end up *here?*
   -
-    - **Ellyka**: Road to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)... blocked... Took new path... found monastery... remembered...
+    - **Ellyka**: Road to [Baldur's Gate](../locations/baldurs-gate.md)... blocked... Took new path... found monastery... remembered...
     - What did you remember?
       -
         - **Ellyka**: A rhyme... Blood of Lathander... hidden... guarded by monks... Decided to... look for it...
@@ -312,15 +312,15 @@ Ellyka's corpse *can* be communed with at Crèche Y'llek using [Speak with Dead]
     - **Ellyka**: Githyanki... slowly... painfully...
     - What did they want with you?
       -
-        - **Ellyka**: [Absolute](https://bg3.wiki/wiki/Absolute)... Moonrise... couldn't understand...
+        - **Ellyka**: [Absolute](../unsorted/absolute.md)... Moonrise... couldn't understand...
 
 ## Related quests
 
-- [Find the Blood of Lathander](https://bg3.wiki/wiki/Find_the_Blood_of_Lathander)
+- [Find the Blood of Lathander](../quests/find-the-blood-of-lathander.md)
 
 ## Notes and references
 
 1. ↑ While in combat with Ellyka, it is still possible for a character to enter the trigger zone for the usual cutscene that occurs at the Mountain Pass area. This abruptly ends the combat encounter, and Ellyka then flees from the location, but remains marked as 'hostile.'[*verify*]
 2. ↑ Dialogue file: [Act1/Plains/PLA_GithChokepoint_TieflingScout](https://dialog.moxifer.com/dialog/Act1/Plains/PLA_GithChokepoint_TieflingScout.html)
-3. ↑ If her corpse is examined there, she is level 5 and has an [Extra Attack](https://bg3.wiki/wiki/Extra_Attack).
+3. ↑ If her corpse is examined there, she is level 5 and has an [Extra Attack](../features/passive/extra-attack.md).
 4. ↑ Dialogue file: [Act1b/UpperCreche/CRE_Pilgrim_Dead](https://dialog.moxifer.com/dialog/Act1b/UpperCreche/CRE_Pilgrim_Dead.html)

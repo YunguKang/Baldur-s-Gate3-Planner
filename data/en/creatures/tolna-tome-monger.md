@@ -34,29 +34,29 @@ Female
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
-Rare book curator at [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries)
+Rare book curator at [Sorcerous Sundries](../locations/sorcerous-sundries.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -106,7 +106,7 @@ Rare book curator at [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundri
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -152,7 +152,7 @@ Rare book curator at [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundri
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -198,7 +198,7 @@ Rare book curator at [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundri
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -222,7 +222,7 @@ Rare book curator at [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundri
 
 `LOW_SorcerousSundries_TolnaTomeMonger`
 
-**Tolna Tome-Monger** is a merchant and curator of rare books and scrolls at the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Tolna Tome-Monger** is a merchant and curator of rare books and scrolls at the [Sorcerous Sundries](../locations/sorcerous-sundries.md) in the [Lower City](../locations/lower-city.md).
 
 > “ *(Look what you've done! By all the gods! I'd give my ear for the least bit of respect for the written word.)* „
 
@@ -238,7 +238,7 @@ Tolna is also a merchant who sells scrolls and books.
 
 If a party member chooses the dialogue option "IS THAT TRUE BOOKS? ARE YOU SENSITIVE?", the books on either side of her erupt in fireballs. She then (understandably) becomes extremely upset and refuses to reveal the location of these rare books or trade with the party until they pay her 400 gold to cover the damages.
 
-Tolna's [attitude](https://bg3.wiki/wiki/Attitude) towards the party often changes depending on the outcome of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses) quest.
+Tolna's [attitude](../core-rules/attitude.md) towards the party often changes depending on the outcome of [Stop the Presses](../quests/stop-the-presses.md) quest.
 
 ## Store
 
@@ -246,60 +246,60 @@ Tolna's [attitude](https://bg3.wiki/wiki/Attitude) towards the party often chang
 
 ### Books
 
-[ABC, the Liches and Me](https://bg3.wiki/wiki/ABC,_the_Liches_and_Me) [An Alternative Perspective: The Weave](https://bg3.wiki/wiki/An_Alternative_Perspective:_The_Weave) [Elminster by Cherish Holdomen](https://bg3.wiki/wiki/Elminster_by_Cherish_Holdomen) [Enchanted Me](https://bg3.wiki/wiki/Enchanted_Me) [Harping By Moonlight: An Approach To Life](https://bg3.wiki/wiki/Harping_By_Moonlight:_An_Approach_To_Life) [Impractical Magic, Volume 1](https://bg3.wiki/wiki/Impractical_Magic,_Volume_1) [Impractical Magic, Volume 2](https://bg3.wiki/wiki/Impractical_Magic,_Volume_2) [Magic of the Weave - An Introduction](https://bg3.wiki/wiki/Magic_of_the_Weave_-_An_Introduction) [Magical Histories, Volume 1: The Origins of Mystra](https://bg3.wiki/wiki/Magical_Histories,_Volume_1:_The_Origins_of_Mystra) [Magical Histories, Volume 2: The Spellplague](https://bg3.wiki/wiki/Magical_Histories,_Volume_2:_The_Spellplague) [Magical Histories, Volume 3: The Second Sundering](https://bg3.wiki/wiki/Magical_Histories,_Volume_3:_The_Second_Sundering) [Magical Histories, Volume 4: The Chosen of Mystra](https://bg3.wiki/wiki/Magical_Histories,_Volume_4:_The_Chosen_of_Mystra) [Myth Drannan Amphigory](https://bg3.wiki/wiki/Myth_Drannan_Amphigory) [Ramazith](https://bg3.wiki/wiki/Ramazith_(book)) [Schools of Magic: Abjuration](https://bg3.wiki/wiki/Schools_of_Magic:_Abjuration) [Schools of Magic: Conjuration](https://bg3.wiki/wiki/Schools_of_Magic:_Conjuration) [Schools of Magic: Divination](https://bg3.wiki/wiki/Schools_of_Magic:_Divination) [Schools of Magic: Enchantment](https://bg3.wiki/wiki/Schools_of_Magic:_Enchantment) [Schools of Magic: Evocation](https://bg3.wiki/wiki/Schools_of_Magic:_Evocation) [Schools of Magic: Illusion](https://bg3.wiki/wiki/Schools_of_Magic:_Illusion) [Schools of Magic: Necromancy](https://bg3.wiki/wiki/Schools_of_Magic:_Necromancy) [Schools of Magic: Transmutation](https://bg3.wiki/wiki/Schools_of_Magic:_Transmutation) [Songs of the Wind](https://bg3.wiki/wiki/Songs_of_the_Wind) [The Shadow Weave](https://bg3.wiki/wiki/The_Shadow_Weave) [The Apprentice's Companion, Book the First](https://bg3.wiki/wiki/The_Apprentice%27s_Companion,_Book_the_First) [The Apprentice's Companion, Book the Second](https://bg3.wiki/wiki/The_Apprentice%27s_Companion,_Book_the_Second) [The Apprentice's Companion, Book the Third](https://bg3.wiki/wiki/The_Apprentice%27s_Companion,_Book_the_Third) [The Apprentice's Companion, Book the Fourth](https://bg3.wiki/wiki/The_Apprentice%27s_Companion,_Book_the_Fourth) [The Apprentice's Companion, Book the Fifth](https://bg3.wiki/wiki/The_Apprentice%27s_Companion,_Book_the_Fifth) [Wizards of Note: Lorroakan (Editor's Edition)](https://bg3.wiki/wiki/Wizards_of_Note:_Lorroakan_(Editor%27s_Edition)) [Ye Follye of Karsus](https://bg3.wiki/wiki/Ye_Follye_of_Karsus)
+[ABC, the Liches and Me](../items/books/abc-the-liches-and-me.md) [An Alternative Perspective: The Weave](../items/books/an-alternative-perspective-the-weave.md) [Elminster by Cherish Holdomen](../items/books/elminster-by-cherish-holdomen.md) [Enchanted Me](../items/books/enchanted-me.md) [Harping By Moonlight: An Approach To Life](../items/books/harping-by-moonlight-an-approach-to-life.md) [Impractical Magic, Volume 1](../items/books/impractical-magic-volume-1.md) [Impractical Magic, Volume 2](../items/books/impractical-magic-volume-2.md) [Magic of the Weave - An Introduction](../items/books/magic-of-the-weave-an-introduction.md) [Magical Histories, Volume 1: The Origins of Mystra](../items/books/magical-histories-volume-1-the-origins-of-mystra.md) [Magical Histories, Volume 2: The Spellplague](../items/books/magical-histories-volume-2-the-spellplague.md) [Magical Histories, Volume 3: The Second Sundering](../items/books/magical-histories-volume-3-the-second-sundering.md) [Magical Histories, Volume 4: The Chosen of Mystra](../items/books/magical-histories-volume-4-the-chosen-of-mystra.md) [Myth Drannan Amphigory](../items/books/myth-drannan-amphigory.md) [Ramazith](../items/books/ramazith-book.md) [Schools of Magic: Abjuration](../items/books/schools-of-magic-abjuration.md) [Schools of Magic: Conjuration](../items/books/schools-of-magic-conjuration.md) [Schools of Magic: Divination](../items/books/schools-of-magic-divination.md) [Schools of Magic: Enchantment](../items/books/schools-of-magic-enchantment.md) [Schools of Magic: Evocation](../items/books/schools-of-magic-evocation.md) [Schools of Magic: Illusion](../items/books/schools-of-magic-illusion.md) [Schools of Magic: Necromancy](../items/books/schools-of-magic-necromancy.md) [Schools of Magic: Transmutation](../items/books/schools-of-magic-transmutation.md) [Songs of the Wind](../items/books/songs-of-the-wind.md) [The Shadow Weave](../items/books/the-shadow-weave.md) [The Apprentice's Companion, Book the First](../items/books/the-apprentices-companion-book-the-first.md) [The Apprentice's Companion, Book the Second](../items/books/the-apprentices-companion-book-the-second.md) [The Apprentice's Companion, Book the Third](../items/books/the-apprentices-companion-book-the-third.md) [The Apprentice's Companion, Book the Fourth](../items/books/the-apprentices-companion-book-the-fourth.md) [The Apprentice's Companion, Book the Fifth](../items/books/the-apprentices-companion-book-the-fifth.md) [Wizards of Note: Lorroakan (Editor's Edition)](../items/books/wizards-of-note-lorroakan-editors-edition.md) [Ye Follye of Karsus](../items/books/ye-follye-of-karsus.md)
 
 ### Scrolls
 
-- [Scroll of Chain Lightning](https://bg3.wiki/wiki/Scroll_of_Chain_Lightning)
-- [Scroll of Circle of Death](https://bg3.wiki/wiki/Scroll_of_Circle_of_Death)
-- [Scroll of Cloudkill](https://bg3.wiki/wiki/Scroll_of_Cloudkill)
-- [Scroll of Disintegrate](https://bg3.wiki/wiki/Scroll_of_Disintegrate)
-- [Scroll of Eyebite](https://bg3.wiki/wiki/Scroll_of_Eyebite)
-- [Scroll of Globe of Invulnerability](https://bg3.wiki/wiki/Scroll_of_Globe_of_Invulnerability)
-- [Scroll of Hold Monster](https://bg3.wiki/wiki/Scroll_of_Hold_Monster)
-- [Scroll of Otiluke's Freezing Sphere](https://bg3.wiki/wiki/Scroll_of_Otiluke%27s_Freezing_Sphere)
-- [Scroll of Otto's Irresistible Dance](https://bg3.wiki/wiki/Scroll_of_Otto%27s_Irresistible_Dance)
-- [Scroll of Revivify](https://bg3.wiki/wiki/Scroll_of_Revivify)
-- [Scroll of Sunbeam](https://bg3.wiki/wiki/Scroll_of_Sunbeam)
-- [Scroll of Wall of Ice](https://bg3.wiki/wiki/Scroll_of_Wall_of_Ice)
-- [Scroll of Wall of Stone](https://bg3.wiki/wiki/Scroll_of_Wall_of_Stone)
+- [Scroll of Chain Lightning](../items/consumables/scroll-of-chain-lightning.md)
+- [Scroll of Circle of Death](../items/consumables/scroll-of-circle-of-death.md)
+- [Scroll of Cloudkill](../items/consumables/scroll-of-cloudkill.md)
+- [Scroll of Disintegrate](../items/consumables/scroll-of-disintegrate.md)
+- [Scroll of Eyebite](../items/consumables/scroll-of-eyebite.md)
+- [Scroll of Globe of Invulnerability](../items/consumables/scroll-of-globe-of-invulnerability.md)
+- [Scroll of Hold Monster](../items/consumables/scroll-of-hold-monster.md)
+- [Scroll of Otiluke's Freezing Sphere](../items/consumables/scroll-of-otilukes-freezing-sphere.md)
+- [Scroll of Otto's Irresistible Dance](../items/consumables/scroll-of-ottos-irresistible-dance.md)
+- [Scroll of Revivify](../items/consumables/scroll-of-revivify.md)
+- [Scroll of Sunbeam](../items/consumables/scroll-of-sunbeam.md)
+- [Scroll of Wall of Ice](../items/consumables/scroll-of-wall-of-ice.md)
+- [Scroll of Wall of Stone](../items/consumables/scroll-of-wall-of-stone.md)
 
 ## Combat
 
 ### Attacks and actions
 
-[Command: Drop](https://bg3.wiki/wiki/Command:_Drop) (Action + Level 1 Spell Slot)
+[Command: Drop](../spells/level-1/command-drop.md) (Action + Level 1 Spell Slot)
 
 Command a creature to drop its weapon.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Command: Flee](https://bg3.wiki/wiki/Command:_Flee) (Action + Level 1 Spell Slot)
+[Command: Flee](../spells/level-1/command-flee.md) (Action + Level 1 Spell Slot)
 
 Command a creature to flee from you on its turn and do nothing else.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Command: Grovel](https://bg3.wiki/wiki/Command:_Grovel) (Action + Level 1 Spell Slot)
+[Command: Grovel](../spells/level-1/command-grovel.md) (Action + Level 1 Spell Slot)
 
-Command a creature to fall [Prone](https://bg3.wiki/wiki/Prone) immediately and do nothing else.
+Command a creature to fall [Prone](../conditions/prone.md) immediately and do nothing else.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [A Hunter's Guide to Hags](https://bg3.wiki/wiki/A_Hunter%27s_Guide_to_Hags)
-- [Sorcerous Sundries Office Key](https://bg3.wiki/wiki/Sorcerous_Sundries_Office_Key)
+- [A Hunter's Guide to Hags](../items/books/a-hunters-guide-to-hags.md)
+- [Sorcerous Sundries Office Key](../items/other/sorcerous-sundries-office-key.md)
 
 ## Related quests
 
-- [The Wizard of Waterdeep](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep)
+- [The Wizard of Waterdeep](../quests/the-wizard-of-waterdeep.md)

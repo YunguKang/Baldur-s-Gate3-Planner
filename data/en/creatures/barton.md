@@ -40,19 +40,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Rogue](https://bg3.wiki/wiki/Rogue)
+[Rogue](../classes/rogue.md)
 
 - Balanced
 - Explorer
@@ -230,7 +230,7 @@ Male
 
 `CHA_FL1_BanditSanctum`
 
-**Barton** is one of the bandits raiding the [Overgrown Ruins](https://bg3.wiki/wiki/Overgrown_Ruins) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Barton** is one of the bandits raiding the [Overgrown Ruins](../locations/overgrown-ruins.md) in [Act One](../quests/acts/act-one.md).
 
 > “ At least there's no skeletons this time. „
 
@@ -240,53 +240,53 @@ Male
 
 ### Act One
 
-Barton is in the [Refectory](https://bg3.wiki/wiki/Refectory) inspecting the library for loot together with [Cefrey](https://bg3.wiki/wiki/Cefrey), [Haseid](https://bg3.wiki/wiki/Haseid), and [Torgga](https://bg3.wiki/wiki/Torgga), while [Mari](https://bg3.wiki/wiki/Mari) patrols the antechamber and [Andorn](https://bg3.wiki/wiki/Andorn) guards the Chapel Entrance. Barton and the others are instantly hostile to the party.
+Barton is in the [Refectory](https://bg3.wiki/wiki/Refectory) inspecting the library for loot together with [Cefrey](cefrey.md), [Haseid](haseid.md), and [Torgga](torgga.md), while [Mari](mari.md) patrols the antechamber and [Andorn](andorn.md) guards the Chapel Entrance. Barton and the others are instantly hostile to the party.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Sneak Attack (Ranged)](https://bg3.wiki/wiki/Sneak_Attack_(Ranged)) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Sneak Attack (Ranged)](../features/actions/sneak-attack-ranged.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire)
+[Throw](../features/actions/throw.md) (Action) – [Alchemist's Fire](../items/consumables/alchemists-fire.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
 ### Allies
 
-- [Cefrey](https://bg3.wiki/wiki/Cefrey)
-- [Haseid](https://bg3.wiki/wiki/Haseid)
-- [Mari](https://bg3.wiki/wiki/Mari)
-- [Torgga](https://bg3.wiki/wiki/Torgga)
+- [Cefrey](cefrey.md)
+- [Haseid](haseid.md)
+- [Mari](mari.md)
+- [Torgga](torgga.md)
 
 ### Loot
 
-- [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire) (if unused)
-- [Gold](https://bg3.wiki/wiki/Gold)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
-- [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin)
-- [Torch](https://bg3.wiki/wiki/Torch)
+- [Alchemist's Fire](../items/consumables/alchemists-fire.md) (if unused)
+- [Gold](../items/other/gold.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Shortbow](../equipment/weapons/shortbow.md)
+- [Simple Toxin](../items/consumables/simple-toxin.md)
+- [Torch](../equipment/weapons/torch.md)
 
 ## Related quests
 
-- [Explore the Ruins](https://bg3.wiki/wiki/Explore_the_Ruins)
+- [Explore the Ruins](../quests/explore-the-ruins.md)

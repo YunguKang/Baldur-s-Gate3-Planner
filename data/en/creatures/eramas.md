@@ -38,25 +38,25 @@ Female
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -110,9 +110,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -162,9 +162,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -214,9 +214,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -236,7 +236,7 @@ Female
 
 `EQP_Shortbow_Dagger_Leather`
 
-**Eramas** is one of the tiefling refugees sheltering at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One).[1] She is packing her belongings by the entrance to the [Makeshift Prison](https://bg3.wiki/wiki/Makeshift_Prison).
+**Eramas** is one of the tiefling refugees sheltering at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md).[1] She is packing her belongings by the entrance to the [Makeshift Prison](https://bg3.wiki/wiki/Makeshift_Prison).
 
 > “ Easy now! Not going to let the goblins get you. „
 
@@ -246,21 +246,21 @@ Female
 
 ### Act One
 
-Eramas is packing her belongings in the Grove near X: 190 Y: 575. If a party member converses with her, she expresses fear and panic around the recent [goblin](https://bg3.wiki/wiki/Goblin) attack, suggesting to they should also pack and leave.
+Eramas is packing her belongings in the Grove near X: 190 Y: 575. If a party member converses with her, she expresses fear and panic around the recent [goblin](../races/goblin.md) attack, suggesting to they should also pack and leave.
 
-If the party travels to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) before resolving [Kagha's](https://bg3.wiki/wiki/Kagha) ritual the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)), the [tieflings](https://bg3.wiki/wiki/Tiefling) are expelled from the Emerald Grove and Eramas corpse is among the pile of refugees near the bridge to the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village).
+If the party travels to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) before resolving [Kagha's](kagha.md) ritual the [Rite of Thorns](../lore/rite-of-thorns-ritual.md), the [tieflings](../races/tiefling.md) are expelled from the Emerald Grove and Eramas corpse is among the pile of refugees near the bridge to the [Blighted Village](../meta/blighted-village.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -268,9 +268,9 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)[2]
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)[2]
+- [Shortbow](../equipment/weapons/shortbow.md)
 
 ## Companion approval
 
@@ -278,8 +278,8 @@ Make a ranged attack with your equipped weapon.
 
 ## Related quests
 
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Idle banter
 
@@ -307,6 +307,6 @@ Eramas talks to herself as she packs her belongings in the Emerald Grove during 
 
 ## Notes and references
 
-1. ↑ Eramas was once meant to be associated with a [Cut and unimplemented content](https://bg3.wiki/wiki/Cut_and_unimplemented_content) NPC named Spencer, who has since then been cut, removed, or entirely abandoned before Early Access, see [These Dev Secrets Are Hidden Out of Sight in BG3 Act 1](https://www.youtube.com/watch?v=CcZxy4EoaD4&t=16m05s) – SlimX
-2. ↑ Despite visually wearing a hood in [Early Access](https://bg3.wiki/wiki/Early_Access), Eramas in the final release of the game does not show any headgear or hood except in her portrait, and she has also none of them equipped.
+1. ↑ Eramas was once meant to be associated with a [Cut and unimplemented content](../meta/cut-and-unimplemented-content.md) NPC named Spencer, who has since then been cut, removed, or entirely abandoned before Early Access, see [These Dev Secrets Are Hidden Out of Sight in BG3 Act 1](https://www.youtube.com/watch?v=CcZxy4EoaD4&t=16m05s) – SlimX
+2. ↑ Despite visually wearing a hood in [Early Access](../meta/early-access.md), Eramas in the final release of the game does not show any headgear or hood except in her portrait, and she has also none of them equipped.
 3. ↑ 3.0 3.1 3.2 3.3 Dialogue file: [Act1/DEN/DEN_General_AD_Refugee1](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_General_AD_Refugee1.html)

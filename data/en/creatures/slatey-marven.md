@@ -36,15 +36,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Female
 
 `BG_Commoner`
 
-**Slatey Marven** provides unsolicited art criticism in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Slatey Marven** provides unsolicited art criticism in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ These artist types are always so soft, aren't they? You make one little comment and their egos crumble to dust. „
 
@@ -220,7 +220,7 @@ Female
 
 ### Act Three
 
-Slatey Marven is assessing the murals on the wall east of [Lora's House](https://bg3.wiki/wiki/Lora%27s_House) and providing a harsh review to the artist, [Splatters Doolug](https://bg3.wiki/wiki/Splatters_Doolug).
+Slatey Marven is assessing the murals on the wall east of [Lora's House](../locations/loras-house.md) and providing a harsh review to the artist, [Splatters Doolug](splatters-doolug.md).
 
 ## Idle banter
 
@@ -236,7 +236,7 @@ Slatey Marven is assessing the murals on the wall east of [Lora's House](https:/
 [1]
 
 -
-  - **Slatey Marven**: Is that supposed to be a [bard](https://bg3.wiki/wiki/Bard) or a [druid](https://bg3.wiki/wiki/Druid)?
+  - **Slatey Marven**: Is that supposed to be a [bard](../classes/bard.md) or a [druid](../classes/druid.md)?
 -
   - **Splatters Doolug**: It's open to interpretation.
 -

@@ -34,15 +34,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-orc](https://bg3.wiki/wiki/Half-orc)
+[Half-orc](../races/half-orc.md)
 
 - Balanced
 - Explorer
@@ -92,12 +92,12 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -143,12 +143,12 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -194,12 +194,12 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -223,18 +223,18 @@ Female
 
 `None`
 
-**Harfang** is a dead sailor on a ship in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Harfang** is a dead sailor on a ship in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-Harfang's corpse is onboard the [Lustrous Lass](https://bg3.wiki/wiki/Lustrous_Lass) at the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) at X: -181 Y: -221. She carries the book [The Rest of My Life](https://bg3.wiki/wiki/The_Rest_of_My_Life).
+Harfang's corpse is onboard the [Lustrous Lass](../locations/lustrous-lass.md) at the [Grey Harbour Docks](../locations/grey-harbour-docks.md) at X: -181 Y: -221. She carries the book [The Rest of My Life](../items/books/the-rest-of-my-life.md).
 
 ## Related literature
 
-- [The Rest of My Life](https://bg3.wiki/wiki/The_Rest_of_My_Life)
+- [The Rest of My Life](../items/books/the-rest-of-my-life.md)
 
 ## Notes
 
-- All victims of the curse aboard the [Lustrous Lass](https://bg3.wiki/wiki/Lustrous_Lass) are bald.
+- All victims of the curse aboard the [Lustrous Lass](../locations/lustrous-lass.md) are bald.

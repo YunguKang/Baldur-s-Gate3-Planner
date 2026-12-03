@@ -33,15 +33,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
@@ -99,13 +99,13 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -155,13 +155,13 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -211,13 +211,13 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -241,18 +241,18 @@ Female
 
 `WYR_Refugee_Belongings`
 
-**Brekka** is a deceased [Tiefling](https://bg3.wiki/wiki/Tiefling) refugee who was being hidden by [Father Lorgan](https://bg3.wiki/wiki/Lorgan) underneath the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple).
+**Brekka** is a deceased [Tiefling](../races/tiefling.md) refugee who was being hidden by [Father Lorgan](lorgan.md) underneath the [Open Hand Temple](../locations/open-hand-temple.md).
 
 > “ Trapped like cubs in a burrow. Do not look, Boo. „
 
-— [Minsc](https://bg3.wiki/wiki/Minsc) on finding the group of dead tieflings
+— [Minsc](minsc.md) on finding the group of dead tieflings
 
 ## Involvement
 
-Brekka's corpse is in the [Under Temple Cave Area](https://bg3.wiki/wiki/Under_Temple_Cave_Area) together with those of [Melkor](https://bg3.wiki/wiki/Melkor) and [Reddil](https://bg3.wiki/wiki/Reddil) at around X: 92 Y: -1046.
+Brekka's corpse is in the [Under Temple Cave Area](../locations/open-hand-temple-underground-area.md) together with those of [Melkor](melkor.md) and [Reddil](reddil.md) at around X: 92 Y: -1046.
 
-She was part of a group of refugees Father Lorgan tried to hide from the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He was presumably killed, either by [Dolor](https://bg3.wiki/wiki/Dolor) or the group of doppelgangers in the cave.
+She was part of a group of refugees Father Lorgan tried to hide from the [Flaming Fist](../lore/flaming-fist.md). He was presumably killed, either by [Dolor](dolor.md) or the group of doppelgangers in the cave.
 
 ## Loot
 
-- [Dear Missus Priest](https://bg3.wiki/wiki/Dear_Missus_Priest)
+- [Dear Missus Priest](../items/books/dear-missus-priest.md)

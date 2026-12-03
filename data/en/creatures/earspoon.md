@@ -37,29 +37,29 @@ Male
 
 ### Faction
 
-[Rivington Rats](https://bg3.wiki/wiki/Rivington_Rats)[1]
+[Rivington Rats](../lore/rivington-rats.md)[1]
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Class
 
-[Rogue](https://bg3.wiki/wiki/Rogue)
+[Rogue](../classes/rogue.md)
 
 - Balanced
 - Explorer
@@ -117,11 +117,11 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Explorer Difficulty Stats
 
@@ -175,11 +175,11 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Tactician Difficulty Stats
 
@@ -233,11 +233,11 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Technical
 
@@ -261,7 +261,7 @@ Male
 
 `BG_Commoner`
 
-**Earspoon** is a [dwarven](https://bg3.wiki/wiki/Dwarf) member of the [Rivington rats](https://bg3.wiki/wiki/Rivington_rats) visiting [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing). He is whispering to [Borgus Elamin](https://bg3.wiki/wiki/Borgus_Elamin).
+**Earspoon** is a [dwarven](../races/dwarf.md) member of the [Rivington rats](https://bg3.wiki/wiki/Rivington_rats) visiting [Sharess' Caress](../locations/sharess-caress.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md). He is whispering to [Borgus Elamin](borgus-elamin.md).
 
 > “ I want to be sandwiched between a pair of nymphs. „
 
@@ -269,13 +269,13 @@ Male
 
 ## History
 
-According to Wyrm's Rock Prison's [Prison Log](https://bg3.wiki/wiki/Prison_Log), Earspoon was previously arrested for indecent exposure but was released by [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash).
+According to Wyrm's Rock Prison's [Prison Log](../items/books/prison-log.md), Earspoon was previously arrested for indecent exposure but was released by [Enver Gortash](enver-gortash.md).
 
 ## Involvement
 
 ### Act Three
 
-Earspoon is whispering to Borgus in the rear of Sharess' Caress. Approaching them triggers a passive DC 15 [History](https://bg3.wiki/wiki/History) [Check](https://bg3.wiki/wiki/Ability_check) (with Rogues and Baldurians having advantage) and a DC 10 [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check) or DC 15 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) to determine they are talking about [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene). The party can then ask Earspoon where Nine-Fingers is by passing one of these ability checks:
+Earspoon is whispering to Borgus in the rear of Sharess' Caress. Approaching them triggers a passive DC 15 [History](../core-rules/skills/history.md) [Check](../core-rules/abilities.md) (with Rogues and Baldurians having advantage) and a DC 10 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md) or DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) to determine they are talking about [Nine-Fingers Keene](nine-fingers-keene.md). The party can then ask Earspoon where Nine-Fingers is by passing one of these ability checks:
 
 [2]
 
@@ -290,26 +290,26 @@ Earspoon is whispering to Borgus in the rear of Sharess' Caress. Approaching the
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee)) (Action)
+[Sneak Attack (Melee)](../features/actions/sneak-attack-melee.md) (Action)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
 ### Loot
 
-- [Basic Poison](https://bg3.wiki/wiki/Basic_Poison)
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Basic Poison](../items/consumables/basic-poison.md)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Idle banter
 
@@ -331,7 +331,7 @@ Also works if you have an ally within 1.5 m (5 ft) of the target and you don't h
 -
   - **Borgus Elamin**: ...new guy... trouble?
 -
-  - **Earspoon**: ...got that right... [Guild](https://bg3.wiki/wiki/Guild)...
+  - **Earspoon**: ...got that right... [Guild](../lore/the-guild.md)...
 -
   - **Borgus Elamin**: ...your tongue, Spoon... cut out...
 -
@@ -352,7 +352,7 @@ Also works if you have an ally within 1.5 m (5 ft) of the target and you don't h
 
 ## Related literature
 
-- [Prison Log](https://bg3.wiki/wiki/Prison_Log)
+- [Prison Log](../items/books/prison-log.md)
 
 ## Notes and references
 

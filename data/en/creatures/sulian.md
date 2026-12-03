@@ -34,21 +34,21 @@ Female
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -56,7 +56,7 @@ Female
 
 ### Class
 
-[Druid](https://bg3.wiki/wiki/Druid)
+[Druid](../classes/druid.md)
 
 - Balanced
 - Explorer
@@ -114,10 +114,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -171,10 +171,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -228,10 +228,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -251,60 +251,60 @@ Female
 
 `BG_Agent`
 
-**Harper Sulian** is a [rock gnome](https://bg3.wiki/wiki/Rock_gnome) [druid](https://bg3.wiki/wiki/Druid) and a member of the [Harpers](https://bg3.wiki/wiki/Harpers)[1] in [Act Three](https://bg3.wiki/wiki/Act_Three). She joins [Jaheira](https://bg3.wiki/wiki/Jaheira) in the battle against the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge), should the latter choose to accept and embrace their heritage.
+**Harper Sulian** is a [rock gnome](https://bg3.wiki/wiki/Rock_gnome) [druid](../classes/druid.md) and a member of the [Harpers](../lore/harpers.md)[1] in [Act Three](../quests/acts/act-three.md). She joins [Jaheira](jaheira.md) in the battle against the [Dark Urge](the-dark-urge-origin.md), should the latter choose to accept and embrace their heritage.
 
 ## Involvement
 
 ### Temple of Bhaal
 
-Should the Dark Urge defeat [Orin the Red](https://bg3.wiki/wiki/Orin) and embrace Bhaal's gift, becoming the latter's Chosen, the [Harpers](https://bg3.wiki/wiki/Harpers) set up an ambush at the entrance of the [Temple of Bhaal](https://bg3.wiki/wiki/Temple_of_Bhaal), provided [Jaheira](https://bg3.wiki/wiki/Jaheira) is alive.
+Should the Dark Urge defeat [Orin the Red](orin.md) and embrace Bhaal's gift, becoming the latter's Chosen, the [Harpers](../lore/harpers.md) set up an ambush at the entrance of the [Temple of Bhaal](../locations/bhaal-temple.md), provided [Jaheira](jaheira.md) is alive.
 
-Led by Jaheira and accompanied by [Minsc](https://bg3.wiki/wiki/Minsc) (if rescued), the Harpers stand guard on the bridge leading out of the temple, preventing the party from leaving. The player character then has a brief exchange with Jaheira concerning the Dark Urge's role as the Chosen of [Bhaal](https://bg3.wiki/wiki/Bhaal), and should Minsc be present, has the ability to psionically control him into stabbing Jaheira in the back through his [Mind Flayer Tadpole](https://bg3.wiki/wiki/Mind_Flayer_Tadpole). Doing so immediately kills Jaheira, and triggers combat with Minsc, Sulian, and the rest of the Harpers.
+Led by Jaheira and accompanied by [Minsc](minsc.md) (if rescued), the Harpers stand guard on the bridge leading out of the temple, preventing the party from leaving. The player character then has a brief exchange with Jaheira concerning the Dark Urge's role as the Chosen of [Bhaal](bhaal.md), and should Minsc be present, has the ability to psionically control him into stabbing Jaheira in the back through his [Mind Flayer Tadpole](mind-flayer-tadpole.md). Doing so immediately kills Jaheira, and triggers combat with Minsc, Sulian, and the rest of the Harpers.
 
 [2]
 
 - [WISDOM] *Ease his confusion. Try to control him.* (DC 25)
 
-Alternatively, if the Dark Urge withdraws from Minsc's mind, Jaheira can potentially convince [Gale](https://bg3.wiki/wiki/Gale) (if under 20 approval), [Karlach](https://bg3.wiki/wiki/Karlach) (if under 40 approval), or [Wyll](https://bg3.wiki/wiki/Wyll) (always) to turn their side, forcing the party to kill them in the ensuing fight with the Harpers.
+Alternatively, if the Dark Urge withdraws from Minsc's mind, Jaheira can potentially convince [Gale](gale.md) (if under 20 approval), [Karlach](karlach.md) (if under 40 approval), or [Wyll](wyll.md) (always) to turn their side, forcing the party to kill them in the ensuing fight with the Harpers.
 
 ## Combat
 
 ### Attacks and actions
 
-[Conjure Woodland Being](https://bg3.wiki/wiki/Conjure_Woodland_Being) (Action + Level 4 Spell Slot)
+[Conjure Woodland Being](../spells/level-4/conjure-woodland-being.md) (Action + Level 4 Spell Slot)
 
-Conjure a [dryad](https://bg3.wiki/wiki/Dryad) to fight alongside you. She can use [Nature's Step](https://bg3.wiki/wiki/Nature%27s_Step), [Entangle](https://bg3.wiki/wiki/Entangle) enemies, and [Summon](https://bg3.wiki/wiki/Fallen_Lover) a wood woad.
+Conjure a [dryad](dryad.md) to fight alongside you. She can use [Nature's Step](../features/passive/natures-step.md), [Entangle](../spells/level-1/entangle.md) enemies, and [Summon](../features/actions/fallen-lover.md) a wood woad.
 
 - Range: 18 m (60 ft)
 
-[Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire) (Action + Level 1 Spell Slot)
+[Faerie Fire](../spells/level-1/faerie-fire.md) (Action + Level 1 Spell Slot)
 
-All targets within the light turn visible, and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against them have [Advantage](https://bg3.wiki/wiki/Advantage).
+All targets within the light turn visible, and [Attack Rolls](../core-rules/attacks.md) against them have [Advantage](../core-rules/advantage.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
-[Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) (Action + Level 2 Spell Slot)
+[Lesser Restoration](../spells/level-2/lesser-restoration.md) (Action + Level 2 Spell Slot)
 
-Cure a creature from [Diseased](https://bg3.wiki/wiki/Diseased_(status_group)), [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)), [Paralysis](https://bg3.wiki/wiki/Paralysed), or [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)).
+Cure a creature from [Diseased](../conditions/technical/diseased-status-group.md), [Poisoned](../conditions/technical/poisoned-status-group.md), [Paralysis](../conditions/paralysed.md), or [Blinded](../conditions/technical/blinded-status-group.md).
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Mass Healing Word](https://bg3.wiki/wiki/Mass_Healing_Word) (Bonus Action + Level 3 Spell Slot)
+[Mass Healing Word](../spells/level-3/mass-healing-word.md) (Bonus Action + Level 3 Spell Slot)
 
 Heal your nearby allies.
 
 - Range: Self
 - AoE: 18 m (60 ft) Radius
 
-[Thorn Whip](https://bg3.wiki/wiki/Thorn_Whip) (Action)
+[Thorn Whip](../spells/level-0/thorn-whip.md) (Action)
 
 Pulls the creature 3 m (10 ft) closer to you.
 
@@ -313,23 +313,23 @@ Pulls the creature 3 m (10 ft) closer to you.
 
 ### Allies
 
-- [Jaheira](https://bg3.wiki/wiki/Jaheira)
-- [Captain Leafsong](https://bg3.wiki/wiki/Leafsong)
-- [Blaird](https://bg3.wiki/wiki/Blaird)
-- [Freddo](https://bg3.wiki/wiki/Freddo)
-- [Glist](https://bg3.wiki/wiki/Glist)
-- [Minsc](https://bg3.wiki/wiki/Minsc) (if present)
-- [Wyll](https://bg3.wiki/wiki/Wyll) (if present)
-- [Gale](https://bg3.wiki/wiki/Gale) (if turned)
-- [Karlach](https://bg3.wiki/wiki/Karlach) (if turned)
+- [Jaheira](jaheira.md)
+- [Captain Leafsong](leafsong.md)
+- [Blaird](blaird.md)
+- [Freddo](freddo.md)
+- [Glist](glist.md)
+- [Minsc](minsc.md) (if present)
+- [Wyll](wyll.md) (if present)
+- [Gale](gale.md) (if turned)
+- [Karlach](karlach.md) (if turned)
 
 ### Loot
 
-- [Elixir of Barkskin](https://bg3.wiki/wiki/Elixir_of_Barkskin)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+- [Elixir of Barkskin](../items/consumables/elixir-of-barkskin.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 ## Notes and references
 
-1. ↑ Unlike other [Harpers](https://bg3.wiki/wiki/Harpers), Sulian and the nearby Harpers do not conform to their organization's brown and blue colour patterns. Instead, Sulian, as well as [Leafsong](https://bg3.wiki/wiki/Leafsong) and [Freddo](https://bg3.wiki/wiki/Freddo), wear [Druid Leather Armour](https://bg3.wiki/wiki/Druid_Leather_Armour) identical to the ones worn by the [Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove) and their insignias.
+1. ↑ Unlike other [Harpers](../lore/harpers.md), Sulian and the nearby Harpers do not conform to their organization's brown and blue colour patterns. Instead, Sulian, as well as [Leafsong](leafsong.md) and [Freddo](freddo.md), wear [Druid Leather Armour](../equipment/armour/druid-leather-armour.md) identical to the ones worn by the [Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md) and their insignias.
 2. ↑ Dialogue file: [Act3/LowerCity/BhaalTemple/LOW_BhaalTemple_PostBattleDarkUrge_Acceptance](https://dialog.moxifer.com/dialog/Act3/LowerCity/BhaalTemple/LOW_BhaalTemple_PostBattleDarkUrge_Acceptance.html)

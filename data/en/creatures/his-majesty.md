@@ -33,7 +33,7 @@ wiki_categories:
 
 ### Hometown
 
-[Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands)
+[Last Light Inn](../locations/last-light-inn.md), [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md)
 
 ## Stats
 
@@ -43,11 +43,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Cat](https://bg3.wiki/wiki/Cat)
+[Cat](../races/cat.md)
 
 - Balanced
 - Explorer
@@ -105,9 +105,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -161,9 +161,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -217,9 +217,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -235,7 +235,7 @@ wiki_categories:
 
 `Cat`
 
-**His Majesty** is a hairless [Sphynx cat](https://en.wikipedia.org/wiki/Sphynx_cat) with blue eyes in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**His Majesty** is a hairless [Sphynx cat](https://en.wikipedia.org/wiki/Sphynx_cat) with blue eyes in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) during [Act Two](../quests/acts/act-two.md).
 
 > “ Hiss! I say: *HISS!* „
 
@@ -245,11 +245,11 @@ wiki_categories:
 
 ### Act Two
 
-His Majesty is on the ground floor of the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). He is rather stand-offish and hisses immediately when approached and more throughout any interactions with him. [Rangers](https://bg3.wiki/wiki/Ranger) immediately recognise him as territorial.
+His Majesty is on the ground floor of the [Last Light Inn](../locations/last-light-inn.md). He is rather stand-offish and hisses immediately when approached and more throughout any interactions with him. [Rangers](../classes/ranger.md) immediately recognise him as territorial.
 
 #### Without Speak with Animals:
 
-A party member without [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) active may try to call the cat to them with a DC 14 [Animal Handling](https://bg3.wiki/wiki/Animal_Handling) [Check](https://bg3.wiki/wiki/Ability_check) and, at their own peril, attempt to pet him:
+A party member without [Speak with Animals](../spells/level-1/speak-with-animals.md) active may try to call the cat to them with a DC 14 [Animal Handling](../core-rules/skills/animal-handling.md) [Check](../core-rules/abilities.md) and, at their own peril, attempt to pet him:
 
 [1]
 
@@ -262,7 +262,7 @@ A party member without [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Ani
 
 #### While using Speak with Animals:
 
-If [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) is active, a party member can ask him why they are so angry at them:
+If [Speak with Animals](../spells/level-1/speak-with-animals.md) is active, a party member can ask him why they are so angry at them:
 
 [1]
 
@@ -308,7 +308,7 @@ The party character can then either apologize, or express that their intentions 
         -
           - **His Majesty**: She promised me a bit of milk. But do you see any milk? Do you? Nor do I. Disgraceful.
 
-When asked if he has heard anything interesting, His Majesty relays his belief that [Isobel](https://bg3.wiki/wiki/Isobel) is a liar because she promised him milk but he has yet to receive any. The party can corroborate this story by finding a [milk bowl](https://bg3.wiki/wiki/Milk_bowl) in Isobel's room. However, stealing it and presenting it to His Majesty does not improve favour with him, nor results in him drinking it.
+When asked if he has heard anything interesting, His Majesty relays his belief that [Isobel](isobel.md) is a liar because she promised him milk but he has yet to receive any. The party can corroborate this story by finding a [milk bowl](../items/consumables/milk-bowl.md) in Isobel's room. However, stealing it and presenting it to His Majesty does not improve favour with him, nor results in him drinking it.
 
 If the interacting party member decides to intimidate him instead and passes the ability check, they can immediately ask a few questions or demand he get out:
 
@@ -320,11 +320,11 @@ If the interacting party member decides to intimidate him instead and passes the
 - I could use someone like you in my camp. Care to join?
 - You're in my territory. Get out. +1 -1 -1 -1 +2 -1 -2 -1
 
-Speaking with His Majesty via Speak with Animals grants the [Noble Feline](https://bg3.wiki/wiki/Noble#Noble_Feline) to party members with the [Noble](https://bg3.wiki/wiki/Noble) background. Meeting [Steelclaw](https://bg3.wiki/wiki/Steelclaw) in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) as well also grants the [Alley Cats](https://bg3.wiki/wiki/Urchin#Alley_Cats) inspiration to party members with the [Urchin](https://bg3.wiki/wiki/Urchin) background (regardless of the order).
+Speaking with His Majesty via Speak with Animals grants the [Noble Feline](../backgrounds/noble.md) to party members with the [Noble](../backgrounds/noble.md) background. Meeting [Steelclaw](steelclaw.md) in [Moonrise Towers](../locations/moonrise-towers.md) as well also grants the [Alley Cats](../backgrounds/urchin.md) inspiration to party members with the [Urchin](../backgrounds/urchin.md) background (regardless of the order).
 
 ## Appearance changes
 
-His Majesty was hairless when he was first implemented in Early Access and through launch. However, Larian gave him the fur of a long-haired cat in [Patch #3](https://baldursgate3.game/news/patch-3-mac-support-magic-mirror-more_93) on September 22, 2023 with the following patch note: *"Updated the visuals of His Majesty, who previously looked like [Steelclaw](https://bg3.wiki/wiki/Steelclaw). His Majesty's appearance now befits his name and nature."* This resulted in players complaining that they felt the Sphynx cat breed perfectly fit the character of His Majesty. Larian restored his appearance soon after in [Hotfix #8](https://store.steampowered.com/news/app/1086940?emclan=103582791464711919&emgid=3716089610947840482) on October 3, 2023, deciding to change Steelclaw's appearance instead of His Majesty's: *"Shaved His Majesty, who is once again a Sphynx. [Steelclaw's](https://bg3.wiki/wiki/Steelclaw) eye colour has been adjusted so they are no longer identical twins."*
+His Majesty was hairless when he was first implemented in Early Access and through launch. However, Larian gave him the fur of a long-haired cat in [Patch #3](https://baldursgate3.game/news/patch-3-mac-support-magic-mirror-more_93) on September 22, 2023 with the following patch note: *"Updated the visuals of His Majesty, who previously looked like [Steelclaw](steelclaw.md). His Majesty's appearance now befits his name and nature."* This resulted in players complaining that they felt the Sphynx cat breed perfectly fit the character of His Majesty. Larian restored his appearance soon after in [Hotfix #8](https://store.steampowered.com/news/app/1086940?emclan=103582791464711919&emgid=3716089610947840482) on October 3, 2023, deciding to change Steelclaw's appearance instead of His Majesty's: *"Shaved His Majesty, who is once again a Sphynx. [Steelclaw's](steelclaw.md) eye colour has been adjusted so they are no longer identical twins."*
 
 ## Notes and references
 

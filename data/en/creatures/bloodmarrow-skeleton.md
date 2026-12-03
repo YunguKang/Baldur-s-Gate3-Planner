@@ -32,15 +32,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -86,9 +86,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
 
 ## Explorer Difficulty Stats
 
@@ -130,9 +130,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
 
 ## Tactician Difficulty Stats
 
@@ -174,22 +174,22 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
 
-**Bloodmarrow Skeleton** is an Undead creature in Baldur's Gate 3. It is summoned by [Orin](https://bg3.wiki/wiki/Orin) from the corpses of nearby enemies during her fight in the [Temple of Bhaal](https://bg3.wiki/wiki/Temple_of_Bhaal).
+**Bloodmarrow Skeleton** is an Undead creature in Baldur's Gate 3. It is summoned by [Orin](orin.md) from the corpses of nearby enemies during her fight in the [Temple of Bhaal](../locations/bhaal-temple.md).
 
 ## About
 
-As skeletons, Bloodmarrow Skeletons are vulnerable to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, but immune to [Poison](https://bg3.wiki/wiki/Poison).
+As skeletons, Bloodmarrow Skeletons are vulnerable to [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage, but immune to [Poison](../core-rules/damage-types/poison.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Blood Skeleton Slam](https://bg3.wiki/wiki/Blood_Skeleton_Slam) (Action)
+[Blood Skeleton Slam](../features/actions/blood-skeleton-slam.md) (Action)
 
-Slam your foes with bones adrip with blood and inflict [Bleeding](https://bg3.wiki/wiki/Bleeding).
+Slam your foes with bones adrip with blood and inflict [Bleeding](../conditions/bleeding.md).
 
 - Melee: 1.5 m (5 ft)

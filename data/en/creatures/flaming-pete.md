@@ -39,15 +39,15 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Fey](https://bg3.wiki/wiki/Fey)
+[Fey](fey.md)
 
 ### Race
 
-[Redcap](https://bg3.wiki/wiki/Redcap)
+[Redcap](../races/redcap.md)
 
 - Balanced
 - Explorer
@@ -101,12 +101,12 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethel's Twisted Blessing**](https://bg3.wiki/wiki/Ethel%27s_Twisted_Blessing)As one of Ethel's loyal servants, this redcap has an additional 40 [hit points](https://bg3.wiki/wiki/Hit_points), their [Strength](https://bg3.wiki/wiki/Strength) and [Constitution](https://bg3.wiki/wiki/Constitution) scores are increased +2, and their attacks deal an additional 1~12 [Slashing](https://bg3.wiki/wiki/Slashing) damage.
-- [**Merry Revelry**](https://bg3.wiki/wiki/Merry_Revelry)This Redcap's Bloodlust is subdued when there are traces of alcohol in a target's blood, which means they will primarily target creatures who are sober.
-- [**Multiattack: Bloodlust**](https://bg3.wiki/wiki/Multiattack:_Bloodlust)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) while under the effects of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Steeped in Slaughter**](https://bg3.wiki/wiki/Steeped_in_Slaughter)[Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) made against [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)) foes.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethel's Twisted Blessing**](../features/passive/ethels-twisted-blessing.md)As one of Ethel's loyal servants, this redcap has an additional 40 [hit points](../core-rules/hit-points.md), their [Strength](../core-rules/abilities/strength.md) and [Constitution](../core-rules/abilities/constitution.md) scores are increased +2, and their attacks deal an additional 1~12 [Slashing](../core-rules/damage-types/slashing.md) damage.
+- [**Merry Revelry**](../features/passive/merry-revelry.md)This Redcap's Bloodlust is subdued when there are traces of alcohol in a target's blood, which means they will primarily target creatures who are sober.
+- [**Multiattack: Bloodlust**](../features/passive/multiattack-bloodlust.md)Can [Multiattack](../features/actions/multiattack-redcap.md) while under the effects of [Bloodlust](../conditions/bloodlust-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Steeped in Slaughter**](../features/passive/steeped-in-slaughter.md)[Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) made against [Bleeding](../conditions/bleeding.md) foes.
 
 ## Explorer Difficulty Stats
 
@@ -156,12 +156,12 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethel's Twisted Blessing**](https://bg3.wiki/wiki/Ethel%27s_Twisted_Blessing)As one of Ethel's loyal servants, this redcap has an additional 40 [hit points](https://bg3.wiki/wiki/Hit_points), their [Strength](https://bg3.wiki/wiki/Strength) and [Constitution](https://bg3.wiki/wiki/Constitution) scores are increased +2, and their attacks deal an additional 1~12 [Slashing](https://bg3.wiki/wiki/Slashing) damage.
-- [**Merry Revelry**](https://bg3.wiki/wiki/Merry_Revelry)This Redcap's Bloodlust is subdued when there are traces of alcohol in a target's blood, which means they will primarily target creatures who are sober.
-- [**Multiattack: Bloodlust**](https://bg3.wiki/wiki/Multiattack:_Bloodlust)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) while under the effects of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Steeped in Slaughter**](https://bg3.wiki/wiki/Steeped_in_Slaughter)[Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) made against [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)) foes.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethel's Twisted Blessing**](../features/passive/ethels-twisted-blessing.md)As one of Ethel's loyal servants, this redcap has an additional 40 [hit points](../core-rules/hit-points.md), their [Strength](../core-rules/abilities/strength.md) and [Constitution](../core-rules/abilities/constitution.md) scores are increased +2, and their attacks deal an additional 1~12 [Slashing](../core-rules/damage-types/slashing.md) damage.
+- [**Merry Revelry**](../features/passive/merry-revelry.md)This Redcap's Bloodlust is subdued when there are traces of alcohol in a target's blood, which means they will primarily target creatures who are sober.
+- [**Multiattack: Bloodlust**](../features/passive/multiattack-bloodlust.md)Can [Multiattack](../features/actions/multiattack-redcap.md) while under the effects of [Bloodlust](../conditions/bloodlust-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Steeped in Slaughter**](../features/passive/steeped-in-slaughter.md)[Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) made against [Bleeding](../conditions/bleeding.md) foes.
 
 ## Tactician Difficulty Stats
 
@@ -211,12 +211,12 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethel's Twisted Blessing**](https://bg3.wiki/wiki/Ethel%27s_Twisted_Blessing)As one of Ethel's loyal servants, this redcap has an additional 40 [hit points](https://bg3.wiki/wiki/Hit_points), their [Strength](https://bg3.wiki/wiki/Strength) and [Constitution](https://bg3.wiki/wiki/Constitution) scores are increased +2, and their attacks deal an additional 1~12 [Slashing](https://bg3.wiki/wiki/Slashing) damage.
-- [**Merry Revelry**](https://bg3.wiki/wiki/Merry_Revelry)This Redcap's Bloodlust is subdued when there are traces of alcohol in a target's blood, which means they will primarily target creatures who are sober.
-- [**Multiattack: Bloodlust**](https://bg3.wiki/wiki/Multiattack:_Bloodlust)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) while under the effects of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Steeped in Slaughter**](https://bg3.wiki/wiki/Steeped_in_Slaughter)[Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) made against [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)) foes.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethel's Twisted Blessing**](../features/passive/ethels-twisted-blessing.md)As one of Ethel's loyal servants, this redcap has an additional 40 [hit points](../core-rules/hit-points.md), their [Strength](../core-rules/abilities/strength.md) and [Constitution](../core-rules/abilities/constitution.md) scores are increased +2, and their attacks deal an additional 1~12 [Slashing](../core-rules/damage-types/slashing.md) damage.
+- [**Merry Revelry**](../features/passive/merry-revelry.md)This Redcap's Bloodlust is subdued when there are traces of alcohol in a target's blood, which means they will primarily target creatures who are sober.
+- [**Multiattack: Bloodlust**](../features/passive/multiattack-bloodlust.md)Can [Multiattack](../features/actions/multiattack-redcap.md) while under the effects of [Bloodlust](../conditions/bloodlust-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Steeped in Slaughter**](../features/passive/steeped-in-slaughter.md)[Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) made against [Bleeding](../conditions/bleeding.md) foes.
 
 ## Technical
 
@@ -262,7 +262,7 @@ Male
 
 `None`
 
-**Flaming Pete**, disguised as a **Tipplesome Patron**, is a [Redcap Boatswain](https://bg3.wiki/wiki/Redcap_Boatswain) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Flaming Pete**, disguised as a **Tipplesome Patron**, is a [Redcap Boatswain](redcap-boatswain.md) in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ You know Captain Grisly? She glared at me once - nearly pissed myself. It was *amazing*. „
 
@@ -272,27 +272,27 @@ Male
 
 ### Act Three
 
-Flaming Pete is on the first floor of the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid) having a jolly good time. He remains disguised as long as combat does not start.
+Flaming Pete is on the first floor of the [Blushing Mermaid](../locations/the-blushing-mermaid.md) having a jolly good time. He remains disguised as long as combat does not start.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ironbound Pursuit](https://bg3.wiki/wiki/Ironbound_Pursuit) (Action)
+[Ironbound Pursuit](../features/actions/ironbound-pursuit.md) (Action)
 
-Launch a flying kick that pushes the target back 2 m (7 ft) and knocks it [Prone](https://bg3.wiki/wiki/Prone).
+Launch a flying kick that pushes the target back 2 m (7 ft) and knocks it [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - Pushes: 2 m (7 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Scimitar +1](https://bg3.wiki/wiki/Scimitar_%2B1)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Scimitar +1](../equipment/weapons/scimitar-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) (Action)
+[Multiattack](../features/actions/multiattack-redcap.md) (Action)
 
 Aim multiple attacks at a target
 
@@ -301,12 +301,12 @@ Aim multiple attacks at a target
 
 ### Loot
 
-- [Scimitar +1](https://bg3.wiki/wiki/Scimitar_%2B1)
+- [Scimitar +1](../equipment/weapons/scimitar-plus-1.md)
 
 ### Allies
 
-- [Bert 'The Weasel' Adams](https://bg3.wiki/wiki/Bert_Adams)
-- [Blunder Bob](https://bg3.wiki/wiki/Blunder_Bob)
-- [Maggoty Jim](https://bg3.wiki/wiki/Maggoty_Jim)
-- [Silas Silvertongue](https://bg3.wiki/wiki/Silas_Silvertongue)
-- [Two-Toes Rischer](https://bg3.wiki/wiki/Two-Toes_Rischer)
+- [Bert 'The Weasel' Adams](bert-adams.md)
+- [Blunder Bob](blunder-bob.md)
+- [Maggoty Jim](maggoty-jim.md)
+- [Silas Silvertongue](silas-silvertongue.md)
+- [Two-Toes Rischer](two-toes-rischer.md)

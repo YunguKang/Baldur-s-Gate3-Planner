@@ -35,15 +35,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Plant](https://bg3.wiki/wiki/Plant)
+[Plant](../races/plant.md)
 
 ### Race
 
-[Myconid](https://bg3.wiki/wiki/Myconid)
+[Myconid](../races/myconid.md)
 
 - Balanced
 
@@ -95,13 +95,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sun Sickness**](https://bg3.wiki/wiki/Sun_Sickness)While in sunlight, has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Checks), [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls), and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sun Sickness**](../features/passive/sun-sickness.md)While in sunlight, has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md), [Attack Rolls](../core-rules/attacks.md), and [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical
 
@@ -121,11 +121,11 @@ wiki_categories:
 
 `UND_Myconid_GenericCorpse`
 
-**Dead Myconid Sprout** is a myconid character in the [Underdark](https://bg3.wiki/wiki/Underdark).
+**Dead Myconid Sprout** is a myconid character in the [Underdark](../locations/underdark.md).
 
 ## Involvement
 
-The Dead Myconid Sprout's corpse can be found dead in the [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) at X: 105 Y: -110.
+The Dead Myconid Sprout's corpse can be found dead in the [Ebonlake Grotto](../locations/ebonlake-grotto.md) at X: 105 Y: -110.
 
 ## Speak with Dead
 

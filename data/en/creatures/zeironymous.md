@@ -38,15 +38,15 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Night Blade](https://bg3.wiki/wiki/Night_Blade)
+[Night Blade](night-blade.md)
 
 - Balanced
 - Explorer
@@ -100,12 +100,12 @@ Medium
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -155,12 +155,12 @@ Medium
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -210,12 +210,12 @@ Medium
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -231,17 +231,17 @@ Medium
 
 `Human_Cultist_Bhaal_NightBlade`
 
-**Night Blade Zeironymous** is a human [Night Blade](https://bg3.wiki/wiki/Night_Blade) in the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins) within the [Undercity](https://bg3.wiki/wiki/Undercity) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Night Blade Zeironymous** is a human [Night Blade](night-blade.md) in the [Undercity Ruins](../locations/undercity-ruins.md) within the [Undercity](../locations/undercity.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Involvement
 
-As part of the 'test' to enter the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple), the [Farslayer of Bhaal Ghislev](https://bg3.wiki/wiki/Ghislev) surprises the party with a combat encounter. He begins casting a ritual spell to kill the party after a certain number of turns, and his minions (including Zeironymous) appear and attack the party as they attempt to cross the bridge to stop Ghislev.
+As part of the 'test' to enter the [Bhaal Temple](../locations/bhaal-temple.md), the [Farslayer of Bhaal Ghislev](ghislev.md) surprises the party with a combat encounter. He begins casting a ritual spell to kill the party after a certain number of turns, and his minions (including Zeironymous) appear and attack the party as they attempt to cross the bridge to stop Ghislev.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -249,5 +249,5 @@ Make a ranged attack with your equipped weapon.
 
 ### Notable loot
 
-- [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
-- [Smokepowder Arrow](https://bg3.wiki/wiki/Smokepowder_Arrow)
+- [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
+- [Smokepowder Arrow](../items/consumables/smokepowder-arrow.md)

@@ -43,27 +43,27 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Invoker of Bhaal](https://bg3.wiki/wiki/Invoker_of_Bhaal)
+[Invoker of Bhaal](invoker-of-bhaal.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 ### Subclass
 
-[Conjuration School](https://bg3.wiki/wiki/Conjuration_School)
+[Conjuration School](../classes/subclasses/conjuration-school.md)
 
 - Balanced
 - Explorer
@@ -121,15 +121,15 @@ Male
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Focused Conjuration**](https://bg3.wiki/wiki/Focused_Conjuration)Damage taken while you are [Concentrating](https://bg3.wiki/wiki/Concentration) on a Conjuration spell will not break your [Concentration](https://bg3.wiki/wiki/Concentration).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Spell Sniper**](https://bg3.wiki/wiki/Spell_Sniper)The number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking with a [Spell](https://bg3.wiki/wiki/Spells) is reduced by 1. This effect can stack.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Focused Conjuration**](../features/passive/focused-conjuration.md)Damage taken while you are [Concentrating](../core-rules/concentration.md) on a Conjuration spell will not break your [Concentration](../core-rules/concentration.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Spell Sniper**](../features/passive/spell-sniper.md)The number you need to roll a [Critical Hit](../core-rules/critical-hit.md) while attacking with a [Spell](../spells/spells.md) is reduced by 1. This effect can stack.
 
 ## Explorer Difficulty Stats
 
@@ -183,15 +183,15 @@ Male
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Focused Conjuration**](https://bg3.wiki/wiki/Focused_Conjuration)Damage taken while you are [Concentrating](https://bg3.wiki/wiki/Concentration) on a Conjuration spell will not break your [Concentration](https://bg3.wiki/wiki/Concentration).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Spell Sniper**](https://bg3.wiki/wiki/Spell_Sniper)The number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking with a [Spell](https://bg3.wiki/wiki/Spells) is reduced by 1. This effect can stack.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Focused Conjuration**](../features/passive/focused-conjuration.md)Damage taken while you are [Concentrating](../core-rules/concentration.md) on a Conjuration spell will not break your [Concentration](../core-rules/concentration.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Spell Sniper**](../features/passive/spell-sniper.md)The number you need to roll a [Critical Hit](../core-rules/critical-hit.md) while attacking with a [Spell](../spells/spells.md) is reduced by 1. This effect can stack.
 
 ## Tactician Difficulty Stats
 
@@ -245,15 +245,15 @@ Male
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Focused Conjuration**](https://bg3.wiki/wiki/Focused_Conjuration)Damage taken while you are [Concentrating](https://bg3.wiki/wiki/Concentration) on a Conjuration spell will not break your [Concentration](https://bg3.wiki/wiki/Concentration).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Spell Sniper**](https://bg3.wiki/wiki/Spell_Sniper)The number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking with a [Spell](https://bg3.wiki/wiki/Spells) is reduced by 1. This effect can stack.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Focused Conjuration**](../features/passive/focused-conjuration.md)Damage taken while you are [Concentrating](../core-rules/concentration.md) on a Conjuration spell will not break your [Concentration](../core-rules/concentration.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Spell Sniper**](../features/passive/spell-sniper.md)The number you need to roll a [Critical Hit](../core-rules/critical-hit.md) while attacking with a [Spell](../spells/spells.md) is reduced by 1. This effect can stack.
 
 ## Technical
 
@@ -269,7 +269,7 @@ Male
 
 `Human_Cultist_Bhaal_Invoker`
 
-**Invoker of Bhaal Hivune** is a human follower of [Bhaal](https://bg3.wiki/wiki/Bhaal).
+**Invoker of Bhaal Hivune** is a human follower of [Bhaal](bhaal.md).
 
 > “ He allowed you - an unfaithful whelp - to behold him... Only for the Bastard Child of Murder to spurn him. **Blasphemy.** „
 
@@ -279,77 +279,77 @@ Male
 
 ### Act Three
 
-Hivune is in the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) within the [Undercity](https://bg3.wiki/wiki/Undercity) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Hivune is in the [Bhaal Temple](../locations/bhaal-temple.md) within the [Undercity](../locations/undercity.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
-Initially he accompanies [Orin the Red](https://bg3.wiki/wiki/Orin) on the central altar ground, trying to distract her from torturing the victim she abducted from the campsite.
+Initially he accompanies [Orin the Red](orin.md) on the central altar ground, trying to distract her from torturing the victim she abducted from the campsite.
 
-If the player character is not the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)), Hivune takes part in the fight against them, allying with Orin.
+If the player character is not the [Dark Urge](the-dark-urge-origin.md), Hivune takes part in the fight against them, allying with Orin.
 
 If the player character is the Dark Urge and defeats Orin, Hivune remains neutral to the party and patrols the chamber of Bhaal's Chosen. His one-liners[1] depend on whether the Dark Urge embraces or rejects their Bhaalspawn legacy.
 
-If the Dark Urge embraces Bhaal, and [Jaheira](https://bg3.wiki/wiki/Jaheira) and [Minsc](https://bg3.wiki/wiki/Minsc) were recruited and did not leave the party up to the moment, they both confront the player character on their way back from the temple. In this case, Hivune joins the fight as the party's ally.
+If the Dark Urge embraces Bhaal, and [Jaheira](jaheira.md) and [Minsc](minsc.md) were recruited and did not leave the party up to the moment, they both confront the player character on their way back from the temple. In this case, Hivune joins the fight as the party's ally.
 
 ## Combat
 
 ### Attacks and actions
 
-[Benign Transposition: Teleport](https://bg3.wiki/wiki/Benign_Transposition:_Teleport) (Action)
+[Benign Transposition: Teleport](../features/actions/benign-transposition-teleport.md) (Action)
 
 Teleport to a nearby, unoccupied space, or swap places with an ally.
 
 - Range: 9 m (30 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Ice Knife](https://bg3.wiki/wiki/Ice_Knife) (Action + Level 1 Spell Slot)
+[Ice Knife](../spells/level-1/ice-knife.md) (Action + Level 1 Spell Slot)
 
-Throw a shard of ice that deals 1d10 [Piercing](https://bg3.wiki/wiki/Piercing) damage. It explodes and deals 2d6 [Cold](https://bg3.wiki/wiki/Cold) damage to anyone nearby. It leaves an [Ice](https://bg3.wiki/wiki/Ice) surface. On miss, the shard of ice still explodes.
+Throw a shard of ice that deals 1d10 [Piercing](../core-rules/damage-types/piercing.md) damage. It explodes and deals 2d6 [Cold](../core-rules/damage-types/cold.md) damage to anyone nearby. It leaves an [Ice](../core-rules/surfaces/ice.md) surface. On miss, the shard of ice still explodes.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Spear](https://bg3.wiki/wiki/Spear)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Spear](../equipment/weapons/spear.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Murderous Cloud of Daggers](https://bg3.wiki/wiki/Murderous_Cloud_of_Daggers) (Action + Level 2 Spell Slot)
+[Murderous Cloud of Daggers](../spells/level-2/murderous-cloud-of-daggers.md) (Action + Level 2 Spell Slot)
 
 Conjure a cloud of spinning daggers that attack anyone inside.
 
 - Range: 18 m (60 ft)
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
-[Slow](https://bg3.wiki/wiki/Slow) (Action + Level 3 Spell Slot)
+[Slow](../spells/level-3/slow.md) (Action + Level 3 Spell Slot)
 
 Alter time around up to 6 enemies to Slow them. They won't get far, they can't do much, and they're easier to hit.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Spear](https://bg3.wiki/wiki/Spear)
+- [Spear](../equipment/weapons/spear.md)
 
 ### Allies
 
-- [Boon of Bhaal](https://bg3.wiki/wiki/Boon_of_Bhaal) (Only while [Reapers of Bhaal](https://bg3.wiki/wiki/Reaper_of_Bhaal) are chanting)
-- [Death's Head of Bhaal Fustian](https://bg3.wiki/wiki/Fustian)
-- [Orin the Red](https://bg3.wiki/wiki/Orin)
-- [Reaper of Bhaal Dhoria](https://bg3.wiki/wiki/Dhoria)
-- [Reaper of Bhaal Eglantine](https://bg3.wiki/wiki/Eglantine)
-- [Reaper of Bhaal Hiila](https://bg3.wiki/wiki/Hiila)
-- [Reaper of Bhaal Liya](https://bg3.wiki/wiki/Liya)
-- [Reaper of Bhaal Ogga](https://bg3.wiki/wiki/Ogga)
-- [Reaper of Bhaal Snirr](https://bg3.wiki/wiki/Snirr)
+- [Boon of Bhaal](boon-of-bhaal.md) (Only while [Reapers of Bhaal](reaper-of-bhaal.md) are chanting)
+- [Death's Head of Bhaal Fustian](fustian.md)
+- [Orin the Red](orin.md)
+- [Reaper of Bhaal Dhoria](dhoria.md)
+- [Reaper of Bhaal Eglantine](eglantine.md)
+- [Reaper of Bhaal Hiila](hiila.md)
+- [Reaper of Bhaal Liya](liya.md)
+- [Reaper of Bhaal Ogga](ogga.md)
+- [Reaper of Bhaal Snirr](snirr.md)
 
 ## Notes and references
 

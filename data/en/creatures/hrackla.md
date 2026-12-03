@@ -41,15 +41,15 @@ Warriors of the Comet
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 - Balanced
 - Explorer
@@ -111,20 +111,20 @@ Warriors of the Comet
 
 ## Features
 
-- [**Advanced Unarmoured Movement**](https://bg3.wiki/wiki/Advanced_Unarmoured_Movement)[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)) doesn't slow you down and you can [Jump](https://bg3.wiki/wiki/Jump) an additional 6 m (20 ft) while you are not wearing [armour](https://bg3.wiki/wiki/Armour) or using a [shield](https://bg3.wiki/wiki/Shields).
-- [**Deflect Missiles**](https://bg3.wiki/wiki/Deflect_Missiles)Use your reaction to reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [Modifier](https://bg3.wiki/wiki/Modifier) + your monk level.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Ki-Empowered Strikes**](https://bg3.wiki/wiki/Ki-Empowered_Strikes)Your unarmed attacks count as magical for the purpose of overcoming enemies' Resistance and Immunity to non-magical damage.
-- [**Martial Arts: Bonus Unarmed Strike**](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike)After making an attack with a melee [Monk weapon](https://bg3.wiki/wiki/Monk_weapon) or while unarmed, you can make another unarmed attack as a bonus action.
-- [**Martial Arts: Deft Strikes**](https://bg3.wiki/wiki/Martial_Arts:_Deft_Strikes)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, unless their normal damage is higher.
-- [**Martial Arts: Dextrous Attacks**](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks)Attacks with [Monk weapons](https://bg3.wiki/wiki/Monk#Monk_weapons) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
-- [**Slow Fall**](https://bg3.wiki/wiki/Slow_Fall)When you fall, you can use your reaction to gain [Resistance](https://bg3.wiki/wiki/Resistance) to Falling damage.
-- [**Stillness of Mind**](https://bg3.wiki/wiki/Stillness_of_Mind_(passive_feature))If [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)), automatically cast [Stillness of Mind](https://bg3.wiki/wiki/Stillness_of_Mind) to remove them.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(monk))Your reflexes are as effective as any [armour](https://bg3.wiki/wiki/Armour). While not wearing armour, you add your [Wisdom Modifier](https://bg3.wiki/wiki/Wisdom#Wisdom_Modifier_Chart) to your [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- [**Unarmoured Movement**](https://bg3.wiki/wiki/Unarmoured_Movement)Your movement speed increases by 3 m (10 ft) while you are not wearing armour or using a shield.
+- [**Advanced Unarmoured Movement**](../features/passive/advanced-unarmoured-movement.md)[Difficult Terrain](../conditions/difficult-terrain.md) doesn't slow you down and you can [Jump](../features/actions/jump.md) an additional 6 m (20 ft) while you are not wearing [armour](../equipment/armour/armour.md) or using a [shield](../equipment/other/shields-equipment.md).
+- [**Deflect Missiles**](../features/passive/deflect-missiles.md)Use your reaction to reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [Modifier](../core-rules/abilities.md) + your monk level.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Ki-Empowered Strikes**](../features/passive/ki-empowered-strikes.md)Your unarmed attacks count as magical for the purpose of overcoming enemies' Resistance and Immunity to non-magical damage.
+- [**Martial Arts: Bonus Unarmed Strike**](../features/passive/martial-arts-bonus-unarmed-strike.md)After making an attack with a melee [Monk weapon](../classes/monk.md) or while unarmed, you can make another unarmed attack as a bonus action.
+- [**Martial Arts: Deft Strikes**](../features/passive/martial-arts-deft-strikes.md)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage, unless their normal damage is higher.
+- [**Martial Arts: Dextrous Attacks**](../features/passive/martial-arts-dextrous-attacks.md)Attacks with [Monk weapons](../classes/monk.md) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**Slow Fall**](../features/passive/slow-fall.md)When you fall, you can use your reaction to gain [Resistance](../core-rules/resistances.md) to Falling damage.
+- [**Stillness of Mind**](../features/passive/stillness-of-mind-passive-feature.md)If [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md), automatically cast [Stillness of Mind](../features/actions/stillness-of-mind.md) to remove them.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-monk.md)Your reflexes are as effective as any [armour](../equipment/armour/armour.md). While not wearing armour, you add your [Wisdom Modifier](../core-rules/abilities/wisdom.md) to your [Armour Class](../core-rules/armour-class.md).
+- [**Unarmoured Movement**](../features/passive/unarmoured-movement.md)Your movement speed increases by 3 m (10 ft) while you are not wearing armour or using a shield.
 
 ## Explorer Difficulty Stats
 
@@ -182,20 +182,20 @@ Warriors of the Comet
 
 ## Features
 
-- [**Advanced Unarmoured Movement**](https://bg3.wiki/wiki/Advanced_Unarmoured_Movement)[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)) doesn't slow you down and you can [Jump](https://bg3.wiki/wiki/Jump) an additional 6 m (20 ft) while you are not wearing [armour](https://bg3.wiki/wiki/Armour) or using a [shield](https://bg3.wiki/wiki/Shields).
-- [**Deflect Missiles**](https://bg3.wiki/wiki/Deflect_Missiles)Use your reaction to reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [Modifier](https://bg3.wiki/wiki/Modifier) + your monk level.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Ki-Empowered Strikes**](https://bg3.wiki/wiki/Ki-Empowered_Strikes)Your unarmed attacks count as magical for the purpose of overcoming enemies' Resistance and Immunity to non-magical damage.
-- [**Martial Arts: Bonus Unarmed Strike**](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike)After making an attack with a melee [Monk weapon](https://bg3.wiki/wiki/Monk_weapon) or while unarmed, you can make another unarmed attack as a bonus action.
-- [**Martial Arts: Deft Strikes**](https://bg3.wiki/wiki/Martial_Arts:_Deft_Strikes)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, unless their normal damage is higher.
-- [**Martial Arts: Dextrous Attacks**](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks)Attacks with [Monk weapons](https://bg3.wiki/wiki/Monk#Monk_weapons) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
-- [**Slow Fall**](https://bg3.wiki/wiki/Slow_Fall)When you fall, you can use your reaction to gain [Resistance](https://bg3.wiki/wiki/Resistance) to Falling damage.
-- [**Stillness of Mind**](https://bg3.wiki/wiki/Stillness_of_Mind_(passive_feature))If [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)), automatically cast [Stillness of Mind](https://bg3.wiki/wiki/Stillness_of_Mind) to remove them.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(monk))Your reflexes are as effective as any [armour](https://bg3.wiki/wiki/Armour). While not wearing armour, you add your [Wisdom Modifier](https://bg3.wiki/wiki/Wisdom#Wisdom_Modifier_Chart) to your [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- [**Unarmoured Movement**](https://bg3.wiki/wiki/Unarmoured_Movement)Your movement speed increases by 3 m (10 ft) while you are not wearing armour or using a shield.
+- [**Advanced Unarmoured Movement**](../features/passive/advanced-unarmoured-movement.md)[Difficult Terrain](../conditions/difficult-terrain.md) doesn't slow you down and you can [Jump](../features/actions/jump.md) an additional 6 m (20 ft) while you are not wearing [armour](../equipment/armour/armour.md) or using a [shield](../equipment/other/shields-equipment.md).
+- [**Deflect Missiles**](../features/passive/deflect-missiles.md)Use your reaction to reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [Modifier](../core-rules/abilities.md) + your monk level.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Ki-Empowered Strikes**](../features/passive/ki-empowered-strikes.md)Your unarmed attacks count as magical for the purpose of overcoming enemies' Resistance and Immunity to non-magical damage.
+- [**Martial Arts: Bonus Unarmed Strike**](../features/passive/martial-arts-bonus-unarmed-strike.md)After making an attack with a melee [Monk weapon](../classes/monk.md) or while unarmed, you can make another unarmed attack as a bonus action.
+- [**Martial Arts: Deft Strikes**](../features/passive/martial-arts-deft-strikes.md)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage, unless their normal damage is higher.
+- [**Martial Arts: Dextrous Attacks**](../features/passive/martial-arts-dextrous-attacks.md)Attacks with [Monk weapons](../classes/monk.md) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**Slow Fall**](../features/passive/slow-fall.md)When you fall, you can use your reaction to gain [Resistance](../core-rules/resistances.md) to Falling damage.
+- [**Stillness of Mind**](../features/passive/stillness-of-mind-passive-feature.md)If [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md), automatically cast [Stillness of Mind](../features/actions/stillness-of-mind.md) to remove them.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-monk.md)Your reflexes are as effective as any [armour](../equipment/armour/armour.md). While not wearing armour, you add your [Wisdom Modifier](../core-rules/abilities/wisdom.md) to your [Armour Class](../core-rules/armour-class.md).
+- [**Unarmoured Movement**](../features/passive/unarmoured-movement.md)Your movement speed increases by 3 m (10 ft) while you are not wearing armour or using a shield.
 
 ## Tactician Difficulty Stats
 
@@ -253,20 +253,20 @@ Warriors of the Comet
 
 ## Features
 
-- [**Advanced Unarmoured Movement**](https://bg3.wiki/wiki/Advanced_Unarmoured_Movement)[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)) doesn't slow you down and you can [Jump](https://bg3.wiki/wiki/Jump) an additional 6 m (20 ft) while you are not wearing [armour](https://bg3.wiki/wiki/Armour) or using a [shield](https://bg3.wiki/wiki/Shields).
-- [**Deflect Missiles**](https://bg3.wiki/wiki/Deflect_Missiles)Use your reaction to reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [Modifier](https://bg3.wiki/wiki/Modifier) + your monk level.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Ki-Empowered Strikes**](https://bg3.wiki/wiki/Ki-Empowered_Strikes)Your unarmed attacks count as magical for the purpose of overcoming enemies' Resistance and Immunity to non-magical damage.
-- [**Martial Arts: Bonus Unarmed Strike**](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike)After making an attack with a melee [Monk weapon](https://bg3.wiki/wiki/Monk_weapon) or while unarmed, you can make another unarmed attack as a bonus action.
-- [**Martial Arts: Deft Strikes**](https://bg3.wiki/wiki/Martial_Arts:_Deft_Strikes)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, unless their normal damage is higher.
-- [**Martial Arts: Dextrous Attacks**](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks)Attacks with [Monk weapons](https://bg3.wiki/wiki/Monk#Monk_weapons) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
-- [**Slow Fall**](https://bg3.wiki/wiki/Slow_Fall)When you fall, you can use your reaction to gain [Resistance](https://bg3.wiki/wiki/Resistance) to Falling damage.
-- [**Stillness of Mind**](https://bg3.wiki/wiki/Stillness_of_Mind_(passive_feature))If [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)), automatically cast [Stillness of Mind](https://bg3.wiki/wiki/Stillness_of_Mind) to remove them.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(monk))Your reflexes are as effective as any [armour](https://bg3.wiki/wiki/Armour). While not wearing armour, you add your [Wisdom Modifier](https://bg3.wiki/wiki/Wisdom#Wisdom_Modifier_Chart) to your [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- [**Unarmoured Movement**](https://bg3.wiki/wiki/Unarmoured_Movement)Your movement speed increases by 3 m (10 ft) while you are not wearing armour or using a shield.
+- [**Advanced Unarmoured Movement**](../features/passive/advanced-unarmoured-movement.md)[Difficult Terrain](../conditions/difficult-terrain.md) doesn't slow you down and you can [Jump](../features/actions/jump.md) an additional 6 m (20 ft) while you are not wearing [armour](../equipment/armour/armour.md) or using a [shield](../equipment/other/shields-equipment.md).
+- [**Deflect Missiles**](../features/passive/deflect-missiles.md)Use your reaction to reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [Modifier](../core-rules/abilities.md) + your monk level.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Ki-Empowered Strikes**](../features/passive/ki-empowered-strikes.md)Your unarmed attacks count as magical for the purpose of overcoming enemies' Resistance and Immunity to non-magical damage.
+- [**Martial Arts: Bonus Unarmed Strike**](../features/passive/martial-arts-bonus-unarmed-strike.md)After making an attack with a melee [Monk weapon](../classes/monk.md) or while unarmed, you can make another unarmed attack as a bonus action.
+- [**Martial Arts: Deft Strikes**](../features/passive/martial-arts-deft-strikes.md)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage, unless their normal damage is higher.
+- [**Martial Arts: Dextrous Attacks**](../features/passive/martial-arts-dextrous-attacks.md)Attacks with [Monk weapons](../classes/monk.md) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**Slow Fall**](../features/passive/slow-fall.md)When you fall, you can use your reaction to gain [Resistance](../core-rules/resistances.md) to Falling damage.
+- [**Stillness of Mind**](../features/passive/stillness-of-mind-passive-feature.md)If [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md), automatically cast [Stillness of Mind](../features/actions/stillness-of-mind.md) to remove them.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-monk.md)Your reflexes are as effective as any [armour](../equipment/armour/armour.md). While not wearing armour, you add your [Wisdom Modifier](../core-rules/abilities/wisdom.md) to your [Armour Class](../core-rules/armour-class.md).
+- [**Unarmoured Movement**](../features/passive/unarmoured-movement.md)Your movement speed increases by 3 m (10 ft) while you are not wearing armour or using a shield.
 
 ## Technical
 
@@ -290,56 +290,56 @@ Warriors of the Comet
 
 `INT_Gith_PortalGithyanki`
 
-**Zephyr Gish'ra Hr'ack'la** is a [githyanki](https://bg3.wiki/wiki/Githyanki) character encountered at the Wyrm's Crossing [campsite](https://bg3.wiki/wiki/Campsite) at the end of [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Zephyr Gish'ra Hr'ack'la** is a [githyanki](../races/githyanki.md) character encountered at the Wyrm's Crossing [campsite](../locations/campsite.md) at the end of [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
 ### Act Two
 
-Hr'ack'la, alongside her fellow githyanki [Ghik'lir](https://bg3.wiki/wiki/Ghik%27lir), [Jyd'i'](https://bg3.wiki/wiki/Jyd%27i%27), [K'i'lar](https://bg3.wiki/wiki/K%27i%27lar), [Nyk](https://bg3.wiki/wiki/Nyk), and [Zelrin](https://bg3.wiki/wiki/Zelrin) are members of [Orpheus'](https://bg3.wiki/wiki/Orpheus) honour guard. As the guard attempts to free Orpheus and escape the [Astral Prism](https://bg3.wiki/wiki/Mysterious_Artefact), they clash with the party during their first long rest outside the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands), at the end of [Act Two](https://bg3.wiki/wiki/Act_Two) on the road to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Hr'ack'la, alongside her fellow githyanki [Ghik'lir](ghiklir.md), [Jyd'i'](jydi.md), [K'i'lar](kilar.md), [Nyk](nyk.md), and [Zelrin](zelrin.md) are members of [Orpheus'](orpheus.md) honour guard. As the guard attempts to free Orpheus and escape the [Astral Prism](../items/other/mysterious-artefact.md), they clash with the party during their first long rest outside the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md), at the end of [Act Two](../quests/acts/act-two.md) on the road to [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Embrace of the Inferno](https://bg3.wiki/wiki/Embrace_of_the_Inferno) (Action + 3 Ki Point)
+[Embrace of the Inferno](../features/actions/embrace-of-the-inferno.md) (Action + 3 Ki Point)
 
-Expel the fire burning through your veins as 3 flaming rays. Each ray deals 2d6 [Fire](https://bg3.wiki/wiki/Fire).
+Expel the fire burning through your veins as 3 flaming rays. Each ray deals 2d6 [Fire](../core-rules/damage-types/fire.md).
 
 - Range: 18 m (60 ft)
 
-[Fist of Unbroken Air](https://bg3.wiki/wiki/Fist_of_Unbroken_Air) (Action + 2 Ki Point)
+[Fist of Unbroken Air](../features/actions/fist-of-unbroken-air.md) (Action + 2 Ki Point)
 
-Push the target back 6 m (20 ft) and knock it [Prone](https://bg3.wiki/wiki/Prone).
+Push the target back 6 m (20 ft) and knock it [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 - Pushes: 6 m (20 ft)
 
-[Flames of the Phoenix](https://bg3.wiki/wiki/Flames_of_the_Phoenix) (Action + 4 Ki Point)
+[Flames of the Phoenix](../features/actions/flames-of-the-phoenix.md) (Action + 4 Ki Point)
 
 Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 4 m (13 ft) Radius
 
-[Flurry of Blows](https://bg3.wiki/wiki/Flurry_of_Blows) (Bonus Action + Ki Point)
+[Flurry of Blows](../features/actions/flurry-of-blows.md) (Bonus Action + Ki Point)
 
 Punch twice in quick succession.
 
 - Melee: 1.5 m (5 ft)
 
-[Stunning Strike (Unarmed)](https://bg3.wiki/wiki/Stunning_Strike_(Unarmed)) (Action + Ki Point)
+[Stunning Strike (Unarmed)](../features/actions/stunning-strike-unarmed.md) (Action + Ki Point)
 
-Spend a [Ki Point](https://bg3.wiki/wiki/Ki_Point) to deal normal unarmed damage and possibly [Stun](https://bg3.wiki/wiki/Stunned) the target.
+Spend a [Ki Point](../features/other/ki-point.md) to deal normal unarmed damage and possibly [Stun](../conditions/stunned.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
 ### Allies
 
-- [Ghik'lir](https://bg3.wiki/wiki/Ghik%27lir)
-- [Jyd'i'](https://bg3.wiki/wiki/Jyd%27i%27)
-- [Nyk](https://bg3.wiki/wiki/Nyk)
-- [Zelrin](https://bg3.wiki/wiki/Zelrin)
+- [Ghik'lir](ghiklir.md)
+- [Jyd'i'](jydi.md)
+- [Nyk](nyk.md)
+- [Zelrin](zelrin.md)

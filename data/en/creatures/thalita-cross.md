@@ -34,25 +34,25 @@ Female
 
 ### Family
 
-[Heder Cross](https://bg3.wiki/wiki/Heder_Cross) (son)
+[Heder Cross](heder-cross.md) (son)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -102,7 +102,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,7 +148,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -194,7 +194,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -218,7 +218,7 @@ Female
 
 `None`
 
-**Thalita Cross** is a [human](https://bg3.wiki/wiki/Human) customer of the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) shop in the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Thalita Cross** is a [human](../races/human.md) customer of the [Sorcerous Sundries](../locations/sorcerous-sundries.md) shop in the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Have you seen how much the prices have risen? Might as well be throwing my gold straight into the lava elemental! „
 
@@ -228,7 +228,7 @@ Female
 
 ### Act Three
 
-Thalita Cross and her son [Heder Cross](https://bg3.wiki/wiki/Heder_Cross) pause to see the water and lava elementals in the hall of the magic shop while Thalita looks for supplies. As they look, her son barrages her with a series of childish questions on elementals, and when they are going to go home.
+Thalita Cross and her son [Heder Cross](heder-cross.md) pause to see the water and lava elementals in the hall of the magic shop while Thalita looks for supplies. As they look, her son barrages her with a series of childish questions on elementals, and when they are going to go home.
 
 ## Idle banter
 

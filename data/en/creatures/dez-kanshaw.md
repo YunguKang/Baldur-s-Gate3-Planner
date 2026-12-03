@@ -37,15 +37,15 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -103,10 +103,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -156,10 +156,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -209,10 +209,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -236,7 +236,7 @@ Male
 
 `BG_Commoner`
 
-**Dez Kanshaw** is a [rock gnome](https://bg3.wiki/wiki/Rock_gnome) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Dez Kanshaw** is a [rock gnome](https://bg3.wiki/wiki/Rock_gnome) in [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ I wonder if this was brewed with my barley? „
 
@@ -246,9 +246,9 @@ Male
 
 ### Act Three
 
-Dez is a patron of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). When spoken with, he tells the party that he is a farmer and all his crops are gone thanks to the Absolute. He mentions needing to find a place for his son Korson as he eats as much as the rest of the family put together, but does not know where he should send him.
+Dez is a patron of the [Elfsong Tavern](../locations/elfsong-tavern.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md). When spoken with, he tells the party that he is a farmer and all his crops are gone thanks to the Absolute. He mentions needing to find a place for his son Korson as he eats as much as the rest of the family put together, but does not know where he should send him.
 
-The party can tell him to send him to the [Counting House](https://bg3.wiki/wiki/Counting_House), the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist), the wilds (barbarian, ranger, and oath of the crown paladins only), the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple), or if the player character is a rogue, the [Thieves' Guild](https://bg3.wiki/wiki/Guildhall):
+The party can tell him to send him to the [Counting House](../locations/the-counting-house.md), the [Flaming Fist](../lore/flaming-fist.md), the wilds (barbarian, ranger, and oath of the crown paladins only), the [Open Hand Temple](../locations/open-hand-temple.md), or if the player character is a rogue, the [Thieves' Guild](../locations/guildhall.md):
 
 [1]
 
@@ -259,7 +259,7 @@ The party can tell him to send him to the [Counting House](https://bg3.wiki/wiki
 - [BARBARIAN] [RANGER] Forget the city - the wilds have everything you need.
 - Enrol with the Fists. It's honourable work.
 
-Suggesting the Thieves' Guild grants the inspiration [Next Generation of Pockets](https://bg3.wiki/wiki/Criminal#Next_Generation_of_Pockets) for party members with the [Criminal](https://bg3.wiki/wiki/Criminal) background.
+Suggesting the Thieves' Guild grants the inspiration [Next Generation of Pockets](../backgrounds/criminal.md) for party members with the [Criminal](../backgrounds/criminal.md) background.
 
 ## Idle banter
 
@@ -270,7 +270,7 @@ Suggesting the Thieves' Guild grants the inspiration [Next Generation of Pockets
 
 ## Loot
 
-- [Hey Dez](https://bg3.wiki/wiki/Hey_Dez)
+- [Hey Dez](../items/books/hey-dez.md)
 
 ## Notes and references
 

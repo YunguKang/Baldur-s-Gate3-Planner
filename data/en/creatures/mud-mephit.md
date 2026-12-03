@@ -91,7 +91,7 @@ wiki_categories:
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).
+- [**Death Burst: Force**](../features/passive/death-burst-force.md)Explodes upon death, dealing 2d6 [force](../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -110,9 +110,9 @@ Curious and impish creatures from the Elemental Planes, they are quite mischievo
 
 ### Attacks and actions
 
-[Death Burst](https://bg3.wiki/wiki/Death_Burst_(Mud)) (Action)
+[Death Burst](../features/actions/death-burst-mud.md) (Action)
 
-Explode in a burst of sticky mud. It dries instantly on any nearby creatures not made of mud, [Restraining](https://bg3.wiki/wiki/Muddy) and hurting them.
+Explode in a burst of sticky mud. It dries instantly on any nearby creatures not made of mud, [Restraining](../conditions/muddy.md) and hurting them.
 
 - [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
@@ -124,21 +124,21 @@ Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Mud Breath](https://bg3.wiki/wiki/Mud_Breath) (Action)
+[Mud Breath](../features/actions/mud-breath.md) (Action)
 
-Belch viscid mud at a foe to [Restrain](https://bg3.wiki/wiki/Muddy) it.
+Belch viscid mud at a foe to [Restrain](../conditions/muddy.md) it.
 
 - [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Cone
 - Recharge: Per turn
 
-[Muddy Claws](https://bg3.wiki/wiki/Muddy_Claws) (Action)
+[Muddy Claws](../features/actions/muddy-claws.md) (Action)
 
 Lash out with deadly fists.
 
 - Melee: 1.5 m (5 ft)
 
-[Mud Fling](https://bg3.wiki/wiki/Mud_Fling) (Action)
+[Mud Fling](../features/actions/mud-fling.md) (Action)
 
 Throw a hunk of mud.
 
@@ -146,5 +146,5 @@ Throw a hunk of mud.
 
 ### Variants
 
-- [Ancient Mud Mephit](https://bg3.wiki/wiki/Ancient_Mud_Mephit)
-- [Young Mud Mephit](https://bg3.wiki/wiki/Young_Mud_Mephit)
+- [Ancient Mud Mephit](ancient-mud-mephit.md)
+- [Young Mud Mephit](young-mud-mephit.md)

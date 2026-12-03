@@ -37,11 +37,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Giant eagle](https://bg3.wiki/wiki/Giant_eagle)
+[Giant eagle](giant-eagle.md)
 
 - Balanced
 - Explorer
@@ -99,8 +99,8 @@ wiki_categories:
 
 ## Features
 
-- [**Multiattack**](https://bg3.wiki/wiki/Multiattack_(Giant_Eagle)_(passive_feature))The giant eagle can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Giant_Eagle)) if its target is [Prone](https://bg3.wiki/wiki/Prone_(condition)) or [Restrained](https://bg3.wiki/wiki/Restrained_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Multiattack**](../features/passive/multiattack-giant-eagle-passive-feature.md)The giant eagle can [Multiattack](../features/actions/multiattack-giant-eagle.md) if its target is [Prone](../conditions/prone.md) or [Restrained](../conditions/restrained.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -154,8 +154,8 @@ wiki_categories:
 
 ## Features
 
-- [**Multiattack**](https://bg3.wiki/wiki/Multiattack_(Giant_Eagle)_(passive_feature))The giant eagle can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Giant_Eagle)) if its target is [Prone](https://bg3.wiki/wiki/Prone_(condition)) or [Restrained](https://bg3.wiki/wiki/Restrained_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Multiattack**](../features/passive/multiattack-giant-eagle-passive-feature.md)The giant eagle can [Multiattack](../features/actions/multiattack-giant-eagle.md) if its target is [Prone](../conditions/prone.md) or [Restrained](../conditions/restrained.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -209,8 +209,8 @@ wiki_categories:
 
 ## Features
 
-- [**Multiattack**](https://bg3.wiki/wiki/Multiattack_(Giant_Eagle)_(passive_feature))The giant eagle can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Giant_Eagle)) if its target is [Prone](https://bg3.wiki/wiki/Prone_(condition)) or [Restrained](https://bg3.wiki/wiki/Restrained_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Multiattack**](../features/passive/multiattack-giant-eagle-passive-feature.md)The giant eagle can [Multiattack](../features/actions/multiattack-giant-eagle.md) if its target is [Prone](../conditions/prone.md) or [Restrained](../conditions/restrained.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -230,7 +230,7 @@ wiki_categories:
 
 `Monster_Eagle`
 
-The **Ancient Giant Eagle** is a type of [beast](https://bg3.wiki/wiki/List_of_Creature_Types#Beast) creature in her nest atop the roof of the [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) in [Act One](https://bg3.wiki/wiki/Act_One).
+The **Ancient Giant Eagle** is a type of [beast](../lists/list-of-creature-types.md) creature in her nest atop the roof of the [Rosymorn Monastery](../locations/rosymorn-monastery.md) in [Act One](../quests/acts/act-one.md).
 
 > “ INTRUDER! In MY NEST! This area was meant to be SAFE! Xavier, get behind mummy. „
 
@@ -238,7 +238,7 @@ The **Ancient Giant Eagle** is a type of [beast](https://bg3.wiki/wiki/List_of_C
 
 ## Involvement
 
-The Ancient Giant Eagle is perched in her nest with her son [Xavier](https://bg3.wiki/wiki/Xavier) wandering around the roof. If the party approaches without [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) and are spotted, Xavier and his mother immediately screech and prepare to attack, unless the talking party member passes an [animal handling](https://bg3.wiki/wiki/Animal_Handling) check:
+The Ancient Giant Eagle is perched in her nest with her son [Xavier](xavier.md) wandering around the roof. If the party approaches without [Speak with Animals](../spells/level-1/speak-with-animals.md) and are spotted, Xavier and his mother immediately screech and prepare to attack, unless the talking party member passes an [animal handling](../core-rules/skills/animal-handling.md) check:
 
 [1]
 
@@ -259,44 +259,44 @@ Passing either check allows the party to explore the entirety of the roof area w
 
 ## Combat
 
-If combat begins, the Ancient Giant Eagle uses [Cry for Help](https://bg3.wiki/wiki/Cry_for_Help), summoning between 3-5 additional Giant Eagles using [Signalling Cry](https://bg3.wiki/wiki/Signalling_Cry) the following turn.
+If combat begins, the Ancient Giant Eagle uses [Cry for Help](../features/actions/cry-for-help.md), summoning between 3-5 additional Giant Eagles using [Signalling Cry](../features/actions/signalling-cry.md) the following turn.
 
 ### Attacks and actions
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Gale](https://bg3.wiki/wiki/Gale_(class_action)) (Action)
+[Gale](../features/actions/gale-class-action.md) (Action)
 
-Beat your majestic wings to create a gust that knocks creatures back 5 m (17 ft) and makes them fall [Prone](https://bg3.wiki/wiki/Prone).
+Beat your majestic wings to create a gust that knocks creatures back 5 m (17 ft) and makes them fall [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 6 m (20 ft) Cone
 - Pushes: 5 m (17 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Giant_Eagle)) (Action)
+[Multiattack](../features/actions/multiattack-giant-eagle.md) (Action)
 
 Aim multiple attacks at a target.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Cry for Help](https://bg3.wiki/wiki/Cry_for_Help) (Action)
+[Cry for Help](../features/actions/cry-for-help.md) (Action)
 
 The creature cries out in alarm to alert its allies.
 
 - Recharge: Per combat
 
-[Signalling Cry](https://bg3.wiki/wiki/Signalling_Cry)
+[Signalling Cry](../features/actions/signalling-cry.md)
 
 As its allies draw near, the creature informs them of its exact location.
 
 - Recharge: Per combat
 
-[Talons](https://bg3.wiki/wiki/Talons) (Action)
+[Talons](../features/actions/talons.md) (Action)
 
 Lash out with mighty talons.
 
@@ -304,11 +304,11 @@ Lash out with mighty talons.
 
 ### Loot
 
-- [Eagle Feather](https://bg3.wiki/wiki/Eagle_Feather) - 1-3x
+- [Eagle Feather](../items/other/eagle-feather.md) - 1-3x
 
 ## Related quests
 
-- [Reclaim the Blue Jay's Nest](https://bg3.wiki/wiki/Reclaim_the_Blue_Jay%27s_Nest)
+- [Reclaim the Blue Jay's Nest](../quests/reclaim-the-blue-jays-nest.md)
 
 ## Notes and references
 

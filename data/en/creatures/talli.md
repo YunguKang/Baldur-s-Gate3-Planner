@@ -20,7 +20,7 @@ wiki_categories:
 
 # Talli
 
-> Not to be confused with [Talli Armbrust](https://bg3.wiki/wiki/Talli_Armbrust)
+> Not to be confused with [Talli Armbrust](talli-armbrust.md)
 
 ## Quartermaster Talli
 
@@ -38,29 +38,29 @@ Female
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -114,8 +114,8 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -165,8 +165,8 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -216,8 +216,8 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -241,7 +241,7 @@ Female
 
 `HAV_HarperQuarterMaster_Magic_Trade`
 
-**Quartermaster Talli** is a [human](https://bg3.wiki/wiki/Human) [Harper](https://bg3.wiki/wiki/Harper) quartermaster at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Quartermaster Talli** is a [human](../races/human.md) [Harper](https://bg3.wiki/wiki/Harper) quartermaster at the [Last Light Inn](../locations/last-light-inn.md) in [Act Two](../quests/acts/act-two.md).
 
 > “ If you're all right by Jaheira, you're all right by me. „
 
@@ -253,19 +253,19 @@ Female
 
 #### Last Light Inn
 
-Talli is in [Last Light Inn's](https://bg3.wiki/wiki/Last_Light_Inn) courtyard during at X: -30 Y: 128, managing the Harpers' supplies.
+Talli is in [Last Light Inn's](../locations/last-light-inn.md) courtyard during at X: -30 Y: 128, managing the Harpers' supplies.
 
-If [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) is exposed as a [True Soul](https://bg3.wiki/wiki/True_Soul), Talli gets [Stunned](https://bg3.wiki/wiki/Stunned) and joins the fight against his summoned [Crawling Claws](https://bg3.wiki/wiki/Crawling_Claw_(creature)).
+If [Marcus](marcus-falgor.md) is exposed as a [True Soul](../unsorted/absolute.md), Talli gets [Stunned](../conditions/stunned.md) and joins the fight against his summoned [Crawling Claws](crawling-claw-creature.md).
 
 #### Resolve the Abduction
 
-When [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) attacks the inn and attempts to kidnap [Isobel](https://bg3.wiki/wiki/Isobel) during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), Talli always fails the save and is [Impaled](https://bg3.wiki/wiki/Impaled) for the remainder of the battle. If Isobel is not saved, she and everyone in [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) turn into [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)), save for [Jaheira](https://bg3.wiki/wiki/Jaheira).
+When [Marcus](marcus-falgor.md) attacks the inn and attempts to kidnap [Isobel](isobel.md) during [Resolve the Abduction](../quests/resolve-the-abduction.md), Talli always fails the save and is [Impaled](../conditions/impaled.md) for the remainder of the battle. If Isobel is not saved, she and everyone in [Last Light Inn](../locations/last-light-inn.md) turn into [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md), save for [Jaheira](jaheira.md).
 
 #### Assault Moonrise Towers
 
-If Isobel is saved at the Last Light Inn, and once the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for Moonrise, Talli follows Jaheira to Moonrise Towers. There, she survives the initial off-screen assault, and moves near the entrance. She still can be traded with.
+If Isobel is saved at the Last Light Inn, and once the [Nightsong](aylin.md) is freed from her cage and heads for Moonrise, Talli follows Jaheira to Moonrise Towers. There, she survives the initial off-screen assault, and moves near the entrance. She still can be traded with.
 
-Talli does not usually partake in the ensuing battle within Moonrise Towers itself. However, after the ensuing assault within Moonrise Towers' hall, Talli moves in and starts salvaging the equipment and remains there until the very end of [Act Two](https://bg3.wiki/wiki/Act_Two).
+Talli does not usually partake in the ensuing battle within Moonrise Towers itself. However, after the ensuing assault within Moonrise Towers' hall, Talli moves in and starts salvaging the equipment and remains there until the very end of [Act Two](../quests/acts/act-two.md).
 
 ## Store
 
@@ -273,38 +273,38 @@ Talli does not usually partake in the ensuing battle within Moonrise Towers itse
 
 ### Weapons
 
-- [Defender Greataxe](https://bg3.wiki/wiki/Defender_Greataxe)
-- [Incandescent Staff](https://bg3.wiki/wiki/Incandescent_Staff)
-- [Rapier +2](https://bg3.wiki/wiki/Rapier_%2B2)
-- [Scimitar +2](https://bg3.wiki/wiki/Scimitar_%2B2)
-- [Shortsword +2](https://bg3.wiki/wiki/Shortsword_%2B2)
+- [Defender Greataxe](../equipment/weapons/defender-greataxe.md)
+- [Incandescent Staff](../equipment/weapons/incandescent-staff.md)
+- [Rapier +2](../equipment/weapons/rapier-plus-2.md)
+- [Scimitar +2](../equipment/weapons/scimitar-plus-2.md)
+- [Shortsword +2](../equipment/weapons/shortsword-plus-2.md)
 
 ### Armour
 
-- [Barkskin Armour](https://bg3.wiki/wiki/Barkskin_Armour)
-- [Cindersnap Gloves](https://bg3.wiki/wiki/Cindersnap_Gloves)
-- [Gloves of the Balanced Hands](https://bg3.wiki/wiki/Gloves_of_the_Balanced_Hands)
-- [Hat of Uninhibited Kushigo](https://bg3.wiki/wiki/Hat_of_Uninhibited_Kushigo)
-- [Obsidian Laced Robe](https://bg3.wiki/wiki/Obsidian_Laced_Robe)
-- [Shadeclinger Armour](https://bg3.wiki/wiki/Shadeclinger_Armour)
-- [Shield of Devotion](https://bg3.wiki/wiki/Shield_of_Devotion)
-- [The Mighty Cloth](https://bg3.wiki/wiki/The_Mighty_Cloth)
-- [Yuan-Ti Scale Mail](https://bg3.wiki/wiki/Yuan-Ti_Scale_Mail)
+- [Barkskin Armour](../equipment/armour/barkskin-armour.md)
+- [Cindersnap Gloves](../equipment/handwear/cindersnap-gloves.md)
+- [Gloves of the Balanced Hands](../equipment/handwear/gloves-of-the-balanced-hands.md)
+- [Hat of Uninhibited Kushigo](../equipment/headwear/hat-of-uninhibited-kushigo.md)
+- [Obsidian Laced Robe](../equipment/armour/obsidian-laced-robe.md)
+- [Shadeclinger Armour](../equipment/armour/shadeclinger-armour.md)
+- [Shield of Devotion](../equipment/shields/shield-of-devotion.md)
+- [The Mighty Cloth](../equipment/armour/the-mighty-cloth.md)
+- [Yuan-Ti Scale Mail](../equipment/armour/yuan-ti-scale-mail.md)
 
 ### Accessories
 
-- [Amulet of the Harpers](https://bg3.wiki/wiki/Amulet_of_the_Harpers)
-- [Cloak of Protection](https://bg3.wiki/wiki/Cloak_of_Protection)
+- [Amulet of the Harpers](../equipment/amulets/amulet-of-the-harpers.md)
+- [Cloak of Protection](../equipment/cloaks/cloak-of-protection.md)
 
 ### Dyes
 
-Talli sells all dyes from the [Dye Subtable](https://bg3.wiki/wiki/Dye_Subtable) and [Rare Dye Subtable](https://bg3.wiki/wiki/Rare_Dye_Subtable).
+Talli sells all dyes from the [Dye Subtable](../items/dyes/dye-subtable.md) and [Rare Dye Subtable](../items/dyes/rare-dye-subtable.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Light Hammer](https://bg3.wiki/wiki/Light_Hammer)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Light Hammer](../equipment/weapons/light-hammer.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -312,18 +312,18 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Light Hammer](https://bg3.wiki/wiki/Light_Hammer)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Light Hammer](../equipment/weapons/light-hammer.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
 
 ## Notes
 
-- As of [Patch 7](https://bg3.wiki/wiki/Patch_7), despite having [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), Talli is not able to attack twice during her turns.
+- As of [Patch 7](../meta/patch-notes.md), despite having [Extra Attack](../features/passive/extra-attack.md), Talli is not able to attack twice during her turns.
 
 ## Bugs
 
-- If the party goes to camp between defeating the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute) members at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and entering the rooftop, Talli might be fighting against [Farimorn](https://bg3.wiki/wiki/Farimorn) and the other pilgrims of the Absolute [Iong](https://bg3.wiki/wiki/Iong), [Nalira](https://bg3.wiki/wiki/Nalira), [Sul](https://bg3.wiki/wiki/Sul_(pilgrim)), and [Taima](https://bg3.wiki/wiki/Taima). It is not necessary to long rest at camp for this to occur; [Reported by several Steam users](https://steamcommunity.com/app/1086940/discussions/0/3819669231701481446/).
+- If the party goes to camp between defeating the [Cult of the Absolute](../unsorted/absolute.md) members at [Moonrise Towers](../locations/moonrise-towers.md) and entering the rooftop, Talli might be fighting against [Farimorn](farimorn.md) and the other pilgrims of the Absolute [Iong](iong.md), [Nalira](nalira.md), [Sul](sul-pilgrim.md), and [Taima](taima.md). It is not necessary to long rest at camp for this to occur; [Reported by several Steam users](https://steamcommunity.com/app/1086940/discussions/0/3819669231701481446/).

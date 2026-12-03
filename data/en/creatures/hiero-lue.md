@@ -42,35 +42,35 @@ Male
 
 ### Faction
 
-[Dead Eyes](https://bg3.wiki/wiki/Dead_Eyes)
+[Dead Eyes](../lore/dead-eyes.md)
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Class
 
-[Bard](https://bg3.wiki/wiki/Bard)
+[Bard](../classes/bard.md)
 
 ### Subclass
 
-[College of Lore](https://bg3.wiki/wiki/College_of_Lore)
+[College of Lore](../classes/subclasses/college-of-lore.md)
 
 - Balanced
 - Explorer
@@ -132,12 +132,12 @@ Male
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -195,12 +195,12 @@ Male
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -258,12 +258,12 @@ Male
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -287,7 +287,7 @@ Male
 
 `None`
 
-**Hiero Lue** is a member of the [Dead Eyes](https://bg3.wiki/wiki/Dead_Eyes), a bandit group which might be found in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Hiero Lue** is a member of the [Dead Eyes](../lore/dead-eyes.md), a bandit group which might be found in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Wondrous - I could do with a dance partner. I'm dying of boredom in here. „
 
@@ -297,56 +297,56 @@ Male
 
 ### Act Three
 
-Hiero Lue resides in [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) with the Dead Eyes. If [Save Mayrina](https://bg3.wiki/wiki/Save_Mayrina) was not completed in [Act One](https://bg3.wiki/wiki/Act_One), the Dead Eyes replace [Mayrina](https://bg3.wiki/wiki/Mayrina) and her [Anti-Hag Support Group](https://bg3.wiki/wiki/Anti-Hag_Support_Group). The group is immediately hostile to the party.
+Hiero Lue resides in [Old Garlow's Place](../locations/old-garlows-place.md) with the Dead Eyes. If [Save Mayrina](../quests/save-mayrina.md) was not completed in [Act One](../quests/acts/act-one.md), the Dead Eyes replace [Mayrina](mayrina.md) and her [Anti-Hag Support Group](../lore/anti-hag-support-group.md). The group is immediately hostile to the party.
 
-According to the [Hastily Written Note](https://bg3.wiki/wiki/Hastily-Written_Note_(Dead_Eyes)) which Hiero carries with him, he is a double agent loyal to [The Guild](https://bg3.wiki/wiki/The_Guild).
+According to the [Hastily Written Note](../items/books/hastily-written-note-dead-eyes.md) which Hiero carries with him, he is a double agent loyal to [The Guild](../lore/the-guild.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)) (Bonus Action + Bardic Inspiration)
+[Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md) (Bonus Action + Bardic Inspiration)
 
-Inspire an ally to go beyond their capabilities with your performance. They can add a +1d6 bonus to their next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Inspire an ally to go beyond their capabilities with your performance. They can add a +1d6 bonus to their next [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), or [Saving Throw](../core-rules/saving-throws.md).
 
 - Range: 18 m (60 ft)
 
-[Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers) (Action + Level 2 Spell Slot)
+[Cloud of Daggers](../spells/level-2/cloud-of-daggers.md) (Action + Level 2 Spell Slot)
 
 Conjure a cloud of spinning daggers that attack anyone inside.
 
 - Range: 18 m (60 ft)
 
-[Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) (Action + Level 1 Spell Slot)
+[Cure Wounds](../spells/level-1/cure-wounds.md) (Action + Level 1 Spell Slot)
 
 Heal a creature you can touch.
 
 - Melee: 1.5 m (5 ft)
 
-[Cutting Words](https://bg3.wiki/wiki/Cutting_Words) (Reaction + Bardic Inspiration)
+[Cutting Words](../features/passive/cutting-words.md) (Reaction + Bardic Inspiration)
 
-The target receives a -1d6 penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), [Ability Checks](https://bg3.wiki/wiki/Ability_Check) or damage dealt.
+The target receives a -1d6 penalty to [Attack Rolls](../core-rules/attacks.md), [Ability Checks](../core-rules/abilities.md) or damage dealt.
 
 - Ask
 - UID `Interrupt_CuttingWords`
 
-[Hypnotic Pattern](https://bg3.wiki/wiki/Hypnotic_Pattern) (Action + Level 3 Spell Slot)
+[Hypnotic Pattern](../spells/level-3/hypnotic-pattern.md) (Action + Level 3 Spell Slot)
 
-[Hypnotise](https://bg3.wiki/wiki/Hypnotised) creatures that can see the pattern. They cannot attack you. They cannot move nor act.
+[Hypnotise](../conditions/hypnotised.md) creatures that can see the pattern. They cannot attack you. They cannot move nor act.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 9 m (30 ft) Radius
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Rapier](https://bg3.wiki/wiki/Rapier)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Rapier](../equipment/weapons/rapier.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -354,25 +354,25 @@ Make a ranged attack with your equipped weapon.
 
 ### Allies
 
-- [Aideen Ni Chuirc](https://bg3.wiki/wiki/Aideen_Ni_Chuirc)
-- [Inku Neza](https://bg3.wiki/wiki/Inku_Neza)
-- [Jivin Mizzrym](https://bg3.wiki/wiki/Jivin_Mizzrym)
-- [Maggie Ni Chuirc](https://bg3.wiki/wiki/Maggie_Ni_Chuirc)
-- [Ulumpha](https://bg3.wiki/wiki/Ulumpha)
+- [Aideen Ni Chuirc](aideen-ni-chuirc.md)
+- [Inku Neza](inku-neza.md)
+- [Jivin Mizzrym](jivin-mizzrym.md)
+- [Maggie Ni Chuirc](maggie-ni-chuirc.md)
+- [Ulumpha](ulumpha.md)
 
 ### Loot
 
-- [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
-- [Hastily-Written Note (Dead Eyes)](https://bg3.wiki/wiki/Hastily-Written_Note_(Dead_Eyes))
-- [Lute](https://bg3.wiki/wiki/Lute)
-- [Rapier](https://bg3.wiki/wiki/Rapier)
+- [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
+- [Hastily-Written Note (Dead Eyes)](../items/books/hastily-written-note-dead-eyes.md)
+- [Lute](../items/other/lute.md)
+- [Rapier](../equipment/weapons/rapier.md)
 
 ## Idle banter
 
 [1]
 
 -
-  - **Aideen Ni Chuirc**: Since you're all too cowardly to say it, I will - what if the [Steel Watch](https://bg3.wiki/wiki/Steel_Watcher) storm this place?
+  - **Aideen Ni Chuirc**: Since you're all too cowardly to say it, I will - what if the [Steel Watch](../races/steel-watcher.md) storm this place?
 -
   - **Hiero Lue**: We run for our lives - I'm not dancing with one of those murder machines.
 -
@@ -404,7 +404,7 @@ Make a ranged attack with your equipped weapon.
 -
   - **Maggie Ni Chuirc**: It wasn't me who blew our cover, it was the bloody warlock.
 -
-  - **Jivin Mizzrym**: *Me?* A feral [gnoll](https://bg3.wiki/wiki/Gnoll) in the throes of mating is quieter than you, you blundering luddite!
+  - **Jivin Mizzrym**: *Me?* A feral [gnoll](../races/gnoll.md) in the throes of mating is quieter than you, you blundering luddite!
 -
   - **Aideen Ni Chuirc**: My friends, do you wish to bring a Steel Watcher down on our heads? Then *shut up.*
 

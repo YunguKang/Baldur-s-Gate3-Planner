@@ -32,7 +32,7 @@ wiki_categories:
 
 ### Type
 
-[Plant](https://bg3.wiki/wiki/Plant)
+[Plant](../races/plant.md)
 
 ### Race
 
@@ -74,10 +74,10 @@ wiki_categories:
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Prone**](https://bg3.wiki/wiki/Multiattack:_Prone_(Hook_Horror))Can [multiattack](https://bg3.wiki/wiki/Multiattack_(Hook_Horror)) targets that are [prone](https://bg3.wiki/wiki/Prone_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Prone**](../features/passive/multiattack-prone-hook-horror.md)Can [multiattack](../features/actions/multiattack-hook-horror.md) targets that are [prone](../conditions/prone.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -111,10 +111,10 @@ wiki_categories:
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Prone**](https://bg3.wiki/wiki/Multiattack:_Prone_(Hook_Horror))Can [multiattack](https://bg3.wiki/wiki/Multiattack_(Hook_Horror)) targets that are [prone](https://bg3.wiki/wiki/Prone_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Prone**](../features/passive/multiattack-prone-hook-horror.md)Can [multiattack](../features/actions/multiattack-hook-horror.md) targets that are [prone](../conditions/prone.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -148,10 +148,10 @@ wiki_categories:
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Prone**](https://bg3.wiki/wiki/Multiattack:_Prone_(Hook_Horror))Can [multiattack](https://bg3.wiki/wiki/Multiattack_(Hook_Horror)) targets that are [prone](https://bg3.wiki/wiki/Prone_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Prone**](../features/passive/multiattack-prone-hook-horror.md)Can [multiattack](../features/actions/multiattack-hook-horror.md) targets that are [prone](../conditions/prone.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -167,45 +167,45 @@ wiki_categories:
 
 `HookHorror`
 
-A **Hook Horror Spore Servant** is a reanimated version of a [Hook Horror (creature)](https://bg3.wiki/wiki/Hook_Horror_(creature)) found in the [Act One](https://bg3.wiki/wiki/Act_One).
+A **Hook Horror Spore Servant** is a reanimated version of a [Hook Horror (creature)](hook-horror-creature.md) found in the [Act One](../quests/acts/act-one.md).
 
 ## Overview
 
-Hook Horror Spore Servants can be encountered in the [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) of the [Underdark](https://bg3.wiki/wiki/Underdark) region only. It is a dead mostrosity, reanimated by Myconids through their [Animating Spores](https://bg3.wiki/wiki/Animating_Spores) ability. Brought back from the dead, this creature implicitly obeys the myconids' sovereign (the colony leader) and defends the colony inhabitants against any threat.
+Hook Horror Spore Servants can be encountered in the [Ebonlake Grotto](../locations/ebonlake-grotto.md) of the [Underdark](../locations/underdark.md) region only. It is a dead mostrosity, reanimated by Myconids through their [Animating Spores](../features/actions/animating-spores.md) ability. Brought back from the dead, this creature implicitly obeys the myconids' sovereign (the colony leader) and defends the colony inhabitants against any threat.
 
-Hook Horror Spore Servant guards the entrance to the Ebonlake Grotto that leads to the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village).
+Hook Horror Spore Servant guards the entrance to the Ebonlake Grotto that leads to the [Decrepit Village](../locations/decrepit-village.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Hook](https://bg3.wiki/wiki/Hook_(class_action)) (Action)
+[Hook](../features/actions/hook-class-action.md) (Action)
 
-Lash out at a target to push it back 2 m (7 ft) and possibly make it [Bleed](https://bg3.wiki/wiki/Bleeding).
+Lash out at a target to push it back 2 m (7 ft) and possibly make it [Bleed](../conditions/bleeding.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - Pushes: 2 m (7 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Hook_Horror)) (Action)
+[Multiattack](../features/actions/multiattack-hook-horror.md) (Action)
 
-Aim two attacks at a [Prone](https://bg3.wiki/wiki/Prone) target and possibly make it [Bleed](https://bg3.wiki/wiki/Bleeding).
+Aim two attacks at a [Prone](../conditions/prone.md) target and possibly make it [Bleed](../conditions/bleeding.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 - Recharge: Per turn
 
-[Pounce](https://bg3.wiki/wiki/Pounce_(Hook_Horror)) (Bonus Action + Movement Speed)
+[Pounce](../features/actions/pounce-hook-horror.md) (Bonus Action + Movement Speed)
 
-Leap at a target, possibly knocking it [Prone](https://bg3.wiki/wiki/Prone).
+Leap at a target, possibly knocking it [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
 ### Loot
 
-- [Hook](https://bg3.wiki/wiki/Hook)
+- [Hook](../items/other/hook.md)
 
 ## Notes
 

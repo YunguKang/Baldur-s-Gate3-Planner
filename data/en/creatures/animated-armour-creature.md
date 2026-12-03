@@ -36,15 +36,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Construct](https://bg3.wiki/wiki/Construct)
+[Construct](construct.md)
 
 ### Race
 
-[Animated armour](https://bg3.wiki/wiki/Animated_armour)
+[Animated armour](../races/animated-armour.md)
 
 - Balanced
 - Explorer
@@ -82,10 +82,10 @@ wiki_categories:
 
 ## Features
 
-- [**Antimagic Susceptibility**](https://bg3.wiki/wiki/Antimagic_Susceptibility)[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) by antimagic fields.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Antimagic Susceptibility**](../features/passive/antimagic-susceptibility.md)[Incapacitated](../conditions/incapacitated-condition.md) by antimagic fields.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -119,10 +119,10 @@ wiki_categories:
 
 ## Features
 
-- [**Antimagic Susceptibility**](https://bg3.wiki/wiki/Antimagic_Susceptibility)[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) by antimagic fields.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Antimagic Susceptibility**](../features/passive/antimagic-susceptibility.md)[Incapacitated](../conditions/incapacitated-condition.md) by antimagic fields.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -156,42 +156,42 @@ wiki_categories:
 
 ## Features
 
-- [**Antimagic Susceptibility**](https://bg3.wiki/wiki/Antimagic_Susceptibility)[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) by antimagic fields.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Antimagic Susceptibility**](../features/passive/antimagic-susceptibility.md)[Incapacitated](../conditions/incapacitated-condition.md) by antimagic fields.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Animated Armour** is a [construct](https://bg3.wiki/wiki/Construct) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). They are in the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower), [Grymforge](https://bg3.wiki/wiki/Grymforge), and [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries). Animated Armour can be disabled by anti-magic effects.
+**Animated Armour** is a [construct](construct.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md). They are in the [Arcane Tower](../locations/arcane-tower.md), [Grymforge](../locations/grymforge.md), and [Sorcerous Sundries](../locations/sorcerous-sundries.md). Animated Armour can be disabled by anti-magic effects.
 
 ## Involvement
 
 ### Act One
 
-Four (or six, on Tactician difficulty and above) animated armours armed with crossbows are on the top floor of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) with [Bernard](https://bg3.wiki/wiki/Bernard). Several more defend [Grymforge](https://bg3.wiki/wiki/Grymforge).
+Four (or six, on Tactician difficulty and above) animated armours armed with crossbows are on the top floor of the [Arcane Tower](../locations/arcane-tower.md) with [Bernard](bernard.md). Several more defend [Grymforge](../locations/grymforge.md).
 
 ### Act Three
 
-[Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) uses several animated armours as guards, some of whom take part in the fight with [Lorroakan](https://bg3.wiki/wiki/Lorroakan).
+[Sorcerous Sundries](../locations/sorcerous-sundries.md) uses several animated armours as guards, some of whom take part in the fight with [Lorroakan](lorroakan.md).
 
 ## Combat
 
-Animated armours are equipped with basic weapons, usually a [Greatsword](https://bg3.wiki/wiki/Greatsword) or [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow).
+Animated armours are equipped with basic weapons, usually a [Greatsword](../equipment/weapons/greatsword.md) or [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md).
 
-Animated armours can be disabled by [Sussur Antimagic Field](https://bg3.wiki/wiki/Sussur_Antimagic_Field) from [Sussar Blooms](https://bg3.wiki/wiki/Sussur_Bloom). This works either when the Sussur Bloom is placed near them or held by a nearby character. The number of flowers in the [Underdark](https://bg3.wiki/wiki/Underdark) is enough to disable all animated armours when fighting Bernard.
+Animated armours can be disabled by [Sussur Antimagic Field](../conditions/sussur-antimagic-field.md) from [Sussar Blooms](../items/other/sussur-bloom.md). This works either when the Sussur Bloom is placed near them or held by a nearby character. The number of flowers in the [Underdark](../locations/underdark.md) is enough to disable all animated armours when fighting Bernard.
 
-Due to their low [Wisdom](https://bg3.wiki/wiki/Wisdom), animated armours are susceptible to spells or effects targeting a Wisdom [saving throws](https://bg3.wiki/wiki/Saving_throw), such as [Command](https://bg3.wiki/wiki/Command) However, animated armours are immune to many mental effects like [Frightened](https://bg3.wiki/wiki/Frightened), [Hold Person](https://bg3.wiki/wiki/Hold_Person), and [Crown of Madness](https://bg3.wiki/wiki/Crown_of_Madness).
+Due to their low [Wisdom](../core-rules/abilities/wisdom.md), animated armours are susceptible to spells or effects targeting a Wisdom [saving throws](../core-rules/saving-throws.md), such as [Command](../spells/level-1/command.md) However, animated armours are immune to many mental effects like [Frightened](../conditions/frightened.md), [Hold Person](../spells/level-2/hold-person.md), and [Crown of Madness](../spells/level-2/crown-of-madness.md).
 
-Their weight is low at 40 kg / 80 lb. A character with a minimum of 15 strength can attempt to pick up and throw them with the [Throw](https://bg3.wiki/wiki/Throw) action. In the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) and [Grymforge](https://bg3.wiki/wiki/Grymforge) encounters, they can be thrown into the surrounding chasms to instantly destroy them.
+Their weight is low at 40 kg / 80 lb. A character with a minimum of 15 strength can attempt to pick up and throw them with the [Throw](../features/actions/throw.md) action. In the [Arcane Tower](../locations/arcane-tower.md) and [Grymforge](../locations/grymforge.md) encounters, they can be thrown into the surrounding chasms to instantly destroy them.
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greatsword](https://bg3.wiki/wiki/Greatsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatsword](../equipment/weapons/greatsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 

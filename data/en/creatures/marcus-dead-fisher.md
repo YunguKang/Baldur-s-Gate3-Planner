@@ -24,7 +24,7 @@ wiki_categories:
 
 # Marcus (dead fisher)
 
-> Not to be confused with [Marcus Falgor](https://bg3.wiki/wiki/Marcus_Falgor)
+> Not to be confused with [Marcus Falgor](marcus-falgor.md)
 
 ## Dead Fisher
 
@@ -48,15 +48,15 @@ Fisher
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -102,11 +102,11 @@ Fisher
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,11 +148,11 @@ Fisher
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -194,11 +194,11 @@ Fisher
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -218,17 +218,17 @@ Fisher
 
 `Gold_Pocket_Poor`
 
-**Marcus**, named in-game as **Dead Fisher**, was a fisher who died on the [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Marcus**, named in-game as **Dead Fisher**, was a fisher who died on the [Ravaged Beach](../locations/ravaged-beach.md) in [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Marcus' corpse is north of where the player character awakens in Act One at X: 296 Y: 253. After the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) fell from the sky, Marcus rushed to the crash site to search for survivors, but was charmed by a [Mind Flayer (creature)](https://bg3.wiki/wiki/Mind_Flayer_(creature)) disguised as a beautiful woman. The creature enraptured him and several others, leading to their demise.
+Marcus' corpse is north of where the player character awakens in Act One at X: 296 Y: 253. After the [Nautiloid](../locations/nautiloid.md) fell from the sky, Marcus rushed to the crash site to search for survivors, but was charmed by a [Mind Flayer (creature)](mind-flayer-creature.md) disguised as a beautiful woman. The creature enraptured him and several others, leading to their demise.
 
 ## Speak with Dead
 
-Marcus' corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Marcus' corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 

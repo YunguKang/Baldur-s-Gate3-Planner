@@ -34,21 +34,21 @@ Male
 
 ### Family
 
-[Albert](https://bg3.wiki/wiki/Albert)
+[Albert](albert.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
@@ -56,7 +56,7 @@ Beast
 
 ### Archetype
 
-[Dog](https://bg3.wiki/wiki/Dog)
+[Dog](dog.md)
 
 - Balanced
 
@@ -124,7 +124,7 @@ Beast
 
 `None`
 
-**Sparky** is a dog who can be found at [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Sparky** is a dog who can be found at [Bloomridge Park](../locations/bloomridge-park.md) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Runrunrunrunrunrunrun - oh! Friend? Hello! „
 
@@ -134,7 +134,7 @@ Beast
 
 ### Act Three
 
-Sparky excitedly runs around park, just beyond the gate. If the interacting party member passes one of various checks, Sparky returns with his human [Albert](https://bg3.wiki/wiki/Albert) to the [Upper City](https://bg3.wiki/wiki/Upper_City). Otherwise, he continues to run around the park.
+Sparky excitedly runs around park, just beyond the gate. If the interacting party member passes one of various checks, Sparky returns with his human [Albert](albert.md) to the [Upper City](../locations/upper-city.md). Otherwise, he continues to run around the park.
 
 #### Without Speak with Animals
 

@@ -33,21 +33,21 @@ Playwright
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -101,7 +101,7 @@ Playwright
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -151,7 +151,7 @@ Playwright
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -201,7 +201,7 @@ Playwright
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -225,7 +225,7 @@ Playwright
 
 `BG_Commoner`
 
-**Oloric Witmirth** is a [human](https://bg3.wiki/wiki/Human) playwright suffering from writer's block. He is in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern).[1]
+**Oloric Witmirth** is a [human](../races/human.md) playwright suffering from writer's block. He is in the [Elfsong Tavern](../locations/elfsong-tavern.md).[1]
 
 > “ A worried man, a playwright who'd lost the will to write. Now I worry no more! Can't write a word? What does it matter? „
 
@@ -235,7 +235,7 @@ Playwright
 
 ### Act Three
 
-Oloric can be encountered sitting at a table with a pamphlet of the [House of Grief](https://bg3.wiki/wiki/House_of_Grief), [Surrender your Burdens](https://bg3.wiki/wiki/Surrender_your_Burdens), and he does not seem sure whether or not he actually knows the player character. The [Client List](https://bg3.wiki/wiki/Client_List) confirms he was determined by the [Mapping of the Heart](https://bg3.wiki/wiki/Mapping_of_the_Heart) to have a "[melancholy heart](https://bg3.wiki/wiki/Warming_the_Melancholy_Heart)" and had his memories removed. The events of *Descent into Avernus* were probably too traumatic.
+Oloric can be encountered sitting at a table with a pamphlet of the [House of Grief](../locations/house-of-grief.md), [Surrender your Burdens](../items/books/surrender-your-burdens.md), and he does not seem sure whether or not he actually knows the player character. The [Client List](../items/books/client-list.md) confirms he was determined by the [Mapping of the Heart](../locations/mapping-of-the-heart.md) to have a "[melancholy heart](../items/books/warming-the-melancholy-heart.md)" and had his memories removed. The events of *Descent into Avernus* were probably too traumatic.
 
 ## Notes and references
 

@@ -34,7 +34,7 @@ Guild Bursar Guard
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
@@ -44,15 +44,15 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Rogue](https://bg3.wiki/wiki/Rogue)
+[Rogue](../classes/rogue.md)
 
 - Balanced
 - Explorer
@@ -106,10 +106,10 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Reliable Talent**](https://bg3.wiki/wiki/Reliable_Talent)When you make an [Ability Check](https://bg3.wiki/wiki/Ability_Check) with a [Skill](https://bg3.wiki/wiki/Skill) you are [Proficient](https://bg3.wiki/wiki/Proficient) with, the lowest result you can roll on the die is 10.
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Reliable Talent**](../features/passive/reliable-talent.md)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](../core-rules/abilities.md) you are [Proficient](../core-rules/proficiency.md) with, the lowest result you can roll on the die is 10.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Explorer Difficulty Stats
 
@@ -159,10 +159,10 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Reliable Talent**](https://bg3.wiki/wiki/Reliable_Talent)When you make an [Ability Check](https://bg3.wiki/wiki/Ability_Check) with a [Skill](https://bg3.wiki/wiki/Skill) you are [Proficient](https://bg3.wiki/wiki/Proficient) with, the lowest result you can roll on the die is 10.
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Reliable Talent**](../features/passive/reliable-talent.md)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](../core-rules/abilities.md) you are [Proficient](../core-rules/proficiency.md) with, the lowest result you can roll on the die is 10.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Tactician Difficulty Stats
 
@@ -212,10 +212,10 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Reliable Talent**](https://bg3.wiki/wiki/Reliable_Talent)When you make an [Ability Check](https://bg3.wiki/wiki/Ability_Check) with a [Skill](https://bg3.wiki/wiki/Skill) you are [Proficient](https://bg3.wiki/wiki/Proficient) with, the lowest result you can roll on the die is 10.
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Reliable Talent**](../features/passive/reliable-talent.md)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](../core-rules/abilities.md) you are [Proficient](../core-rules/proficiency.md) with, the lowest result you can roll on the die is 10.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Technical
 
@@ -231,7 +231,7 @@ Medium
 
 `LOW_Guildhall_Swarm_Melee_Human`
 
-**Snapbone** is a member of [The Guild](https://bg3.wiki/wiki/The_Guild).
+**Snapbone** is a member of [The Guild](../lore/the-guild.md).
 
 > “ Don't let him fool you. Uktar's actually quite a cheerful sort, behind the mask. „
 
@@ -239,13 +239,13 @@ Medium
 
 ## Involvement
 
-Snapbone guards the bursar [Uktar](https://bg3.wiki/wiki/Uktar) together with [Elliot](https://bg3.wiki/wiki/Elliot) in the [Guildhall](https://bg3.wiki/wiki/Guildhall) within the [Undercity](https://bg3.wiki/wiki/Undercity) at X: -33 Y: 751.
+Snapbone guards the bursar [Uktar](uktar.md) together with [Elliot](elliot.md) in the [Guildhall](../locations/guildhall.md) within the [Undercity](../locations/undercity.md) at X: -33 Y: 751.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Scimitar](https://bg3.wiki/wiki/Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Scimitar](../equipment/weapons/scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -253,6 +253,6 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Longbow](https://bg3.wiki/wiki/Longbow)
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Longbow](../equipment/weapons/longbow.md)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)

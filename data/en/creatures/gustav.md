@@ -37,11 +37,11 @@ Courier dog
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
@@ -49,7 +49,7 @@ Beast
 
 ### Archetype
 
-[Dog](https://bg3.wiki/wiki/Dog)
+[Dog](dog.md)
 
 - Balanced
 
@@ -113,7 +113,7 @@ Beast
 
 `Dog`
 
-**Gustav** is a courier dog employed by [Angry Mar'hyah](https://bg3.wiki/wiki/Mar%27hyah) at the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Gustav** is a courier dog employed by [Angry Mar'hyah](marhyah.md) at the [Sword Coast Couriers](../locations/sword-coast-couriers.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Mistress is gone?! MISTRESS IS GONE! I mean, ahem, such terrible news. She will be missed. „
 
@@ -123,7 +123,7 @@ Beast
 
 ### Act Three
 
-In [Rivington](https://bg3.wiki/wiki/Rivington), the party can meet Gustav at the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers), the messenger service that employed Scratch. The dog kennels adjoined to the building are overseen by the abusive [Angry Mar'hyah](https://bg3.wiki/wiki/Mar%27hyah) and her put-upon assistant [Oyster Boy Dringo](https://bg3.wiki/wiki/Dringo).
+In [Rivington](../locations/rivington.md), the party can meet Gustav at the [Sword Coast Couriers](../locations/sword-coast-couriers.md), the messenger service that employed Scratch. The dog kennels adjoined to the building are overseen by the abusive [Angry Mar'hyah](marhyah.md) and her put-upon assistant [Oyster Boy Dringo](dringo.md).
 
 If freed from his cage, Gustav runs away soon after and disappears off the map.
 
@@ -131,7 +131,7 @@ If freed from his cage, Gustav runs away soon after and disappears off the map.
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(dog)) (Action)
+[Bite](../features/actions/bite-dog.md) (Action)
 
 Bite a target.
 
@@ -140,4 +140,4 @@ Bite a target.
 ## Notes
 
 - "Gustav" is the name of Larian CEO Swen Vincke's dog, who passed away: [https://x.com/laratlarian/status/1048252080509648898](https://x.com/laratlarian/status/1048252080509648898)
-- "Gustav" was also the project name for [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)
+- "Gustav" was also the project name for [Baldur's Gate 3](../meta/baldurs-gate-3.md)

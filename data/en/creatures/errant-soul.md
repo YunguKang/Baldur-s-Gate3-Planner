@@ -52,7 +52,7 @@ Varies
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
@@ -94,8 +94,8 @@ Varies
 
 ## Features
 
-- [**Forever Indebted**](https://bg3.wiki/wiki/Forever_Indebted_(passive_feature))Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Forever Indebted**](../features/passive/forever-indebted-passive-feature.md)Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -129,8 +129,8 @@ Varies
 
 ## Features
 
-- [**Forever Indebted**](https://bg3.wiki/wiki/Forever_Indebted_(passive_feature))Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Forever Indebted**](../features/passive/forever-indebted-passive-feature.md)Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -164,8 +164,8 @@ Varies
 
 ## Features
 
-- [**Forever Indebted**](https://bg3.wiki/wiki/Forever_Indebted_(passive_feature))Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Forever Indebted**](../features/passive/forever-indebted-passive-feature.md)Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -177,7 +177,7 @@ Varies
 
 `None`
 
-**Errant Souls** spawn randomly for a few seconds in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Errant Souls** spawn randomly for a few seconds in the [House of Hope](../locations/house-of-hope.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Always read the fine print. „
 
@@ -187,7 +187,7 @@ Varies
 
 ### Act Three
 
-Errant Souls are inside the [House of Hope](https://bg3.wiki/wiki/House_of_Hope). They spawn randomly near the party and utter some words before disappearing again. They cannot be interacted with, and do not [raise the alarm](https://bg3.wiki/wiki/House_of_Hope#Raising_the_alarm) if they see a party member without a disguise.
+Errant Souls are inside the [House of Hope](../locations/house-of-hope.md). They spawn randomly near the party and utter some words before disappearing again. They cannot be interacted with, and do not [raise the alarm](../locations/house-of-hope.md) if they see a party member without a disguise.
 
 ## Quotes
 

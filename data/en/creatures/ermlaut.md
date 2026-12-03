@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Male
 
 `None`
 
-**Ermlaut** is one of the audience members at the show in front of [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Ermlaut** is one of the audience members at the show in front of [Sorcerous Sundries](../locations/sorcerous-sundries.md) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ I guess there are other uses for magic besides fighting off invading cultists. But I wonder if these mages shouldn't be in the battle. „
 
@@ -220,7 +220,7 @@ Male
 
 ### Act Three
 
-Ermlaut is among the audience watching the magic show performed by [Astoundo the Greater](https://bg3.wiki/wiki/Astoundo_the_Greater), [Astoundo the Lesser](https://bg3.wiki/wiki/Astoundo_the_Lesser), and [Salamander](https://bg3.wiki/wiki/Salamander). He talks with [Zerillo](https://bg3.wiki/wiki/Zerillo), [Ma Festina](https://bg3.wiki/wiki/Ma_Festina), and [Duddy Dudderken](https://bg3.wiki/wiki/Duddy_Dudderken).
+Ermlaut is among the audience watching the magic show performed by [Astoundo the Greater](astoundo-the-greater.md), [Astoundo the Lesser](astoundo-the-lesser.md), and [Salamander](salamander.md). He talks with [Zerillo](zerillo.md), [Ma Festina](ma-festina.md), and [Duddy Dudderken](duddy-dudderken.md).
 
 ## Idle banter
 

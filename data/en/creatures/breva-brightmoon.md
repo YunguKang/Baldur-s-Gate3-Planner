@@ -40,33 +40,33 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold dwarf](https://bg3.wiki/wiki/Gold_dwarf)
+[Gold dwarf](../races/dwarf.md)
 
 ### Archetype
 
-[Flaming Fist Protector](https://bg3.wiki/wiki/Flaming_Fist_Protector)
+[Flaming Fist Protector](flaming-fist-protector.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -128,15 +128,15 @@ Female
 
 ## Conditions
 
-- [**Sleeping**](https://bg3.wiki/wiki/Sleeping)Cannot move or act and automatically fails [Strength](https://bg3.wiki/wiki/Strength)/[Dexterity](https://bg3.wiki/wiki/Dexterity) saving throws. Attacks against it have [Advantage](https://bg3.wiki/wiki/Advantage) and automatically critical hits within melee distance.
+- [**Sleeping**](../conditions/sleeping.md)Cannot move or act and automatically fails [Strength](../core-rules/abilities/strength.md)/[Dexterity](../core-rules/abilities/dexterity.md) saving throws. Attacks against it have [Advantage](../core-rules/advantage.md) and automatically critical hits within melee distance.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Explorer Difficulty Stats
 
@@ -194,15 +194,15 @@ Female
 
 ## Conditions
 
-- [**Sleeping**](https://bg3.wiki/wiki/Sleeping)Cannot move or act and automatically fails [Strength](https://bg3.wiki/wiki/Strength)/[Dexterity](https://bg3.wiki/wiki/Dexterity) saving throws. Attacks against it have [Advantage](https://bg3.wiki/wiki/Advantage) and automatically critical hits within melee distance.
+- [**Sleeping**](../conditions/sleeping.md)Cannot move or act and automatically fails [Strength](../core-rules/abilities/strength.md)/[Dexterity](../core-rules/abilities/dexterity.md) saving throws. Attacks against it have [Advantage](../core-rules/advantage.md) and automatically critical hits within melee distance.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Tactician Difficulty Stats
 
@@ -260,15 +260,15 @@ Female
 
 ## Conditions
 
-- [**Sleeping**](https://bg3.wiki/wiki/Sleeping)Cannot move or act and automatically fails [Strength](https://bg3.wiki/wiki/Strength)/[Dexterity](https://bg3.wiki/wiki/Dexterity) saving throws. Attacks against it have [Advantage](https://bg3.wiki/wiki/Advantage) and automatically critical hits within melee distance.
+- [**Sleeping**](../conditions/sleeping.md)Cannot move or act and automatically fails [Strength](../core-rules/abilities/strength.md)/[Dexterity](../core-rules/abilities/dexterity.md) saving throws. Attacks against it have [Advantage](../core-rules/advantage.md) and automatically critical hits within melee distance.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Technical
 
@@ -292,17 +292,17 @@ Female
 
 `BG_Guard`
 
-**Breva Brightmoon** is a [dwarven](https://bg3.wiki/wiki/Dwarf) [fighter](https://bg3.wiki/wiki/Fighter) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). She can be found in [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Breva Brightmoon** is a [dwarven](../races/dwarf.md) [fighter](../classes/fighter.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). She can be found in [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Inspection? Not had one of those for nigh on a decade. I should know - I'm the inspector. „
 
-— Breva Brightmoon, reacting to a failed [Intimidation](https://bg3.wiki/wiki/Intimidation) attempt
+— Breva Brightmoon, reacting to a failed [Intimidation](../core-rules/skills/intimidation.md) attempt
 
 ## Involvement
 
 ### Act Three
 
-Breva Brightmoon guards the entrance to the [Wyrm's Rock Prison](https://bg3.wiki/wiki/Wyrm%27s_Rock_Prison). As the party approach her, she sits asleep at the desk near the door. Upon starting dialogue with her, Breva first remains slumbering, and in her sleep mutters random phrases. With a successful [Perception](https://bg3.wiki/wiki/Perception) roll, the player character may find some useful information:
+Breva Brightmoon guards the entrance to the [Wyrm's Rock Prison](../locations/wyrms-rock-prison.md). As the party approach her, she sits asleep at the desk near the door. Upon starting dialogue with her, Breva first remains slumbering, and in her sleep mutters random phrases. With a successful [Perception](../core-rules/skills/perception.md) roll, the player character may find some useful information:
 
 [1]
 
@@ -319,39 +319,39 @@ If the player character wakes Breva up, they can try and get access into the pri
 - [DETECT THOUGHTS] *Read the guard's mind.*
   - You let me through, and I won't tell the manip of your lunchtime tipples.
 
-Failing any of checks except for [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) prevents the party from gaining free access inside the prison. Failing the Detect Thoughts attempt makes Breva hostile.
+Failing any of checks except for [Detect Thoughts](../spells/level-2/detect-thoughts.md) prevents the party from gaining free access inside the prison. Failing the Detect Thoughts attempt makes Breva hostile.
 
 Alternatively, the party can bypass Breva's post while she is still asleep, steal the key from her or simply lockpick the prison door, and sneak inside.
 
 Breva's reactions after she has agreed to let the party in differ depending on whether the door is locked, already unlocked / lockpicked or destroyed. Also, she is exasperated if she finds out the key disappeared (i.e. has been picked from her pockets beforehand).
 
-None of the options that allow to get access into the prison past Breva gain any companion [approval](https://bg3.wiki/wiki/Approval) or [inspiration](https://bg3.wiki/wiki/Inspiration).
+None of the options that allow to get access into the prison past Breva gain any companion [approval](../core-rules/approval.md) or [inspiration](../core-rules/inspiration.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Spear](https://bg3.wiki/wiki/Spear)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Spear](../equipment/weapons/spear.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Trip Attack (Melee)](https://bg3.wiki/wiki/Trip_Attack_(Melee)) (Action + Superiority Die) – [Spear](https://bg3.wiki/wiki/Spear)
+[Trip Attack (Melee)](../features/actions/trip-attack-melee.md) (Action + Superiority Die) – [Spear](../equipment/weapons/spear.md)
 
-A powerful attack that possibly knocks the target [Prone](https://bg3.wiki/wiki/Prone).
+A powerful attack that possibly knocks the target [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 - Recharge: Per turn
 
 ## Loot
 
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Helmet](https://bg3.wiki/wiki/Helmet)
-- [Metal Shield](https://bg3.wiki/wiki/Metal_Shield)
-- [Spear](https://bg3.wiki/wiki/Spear)
-- [Wyrm's Rock Prison Key](https://bg3.wiki/wiki/Wyrm%27s_Rock_Prison_Key)
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Helmet](../equipment/headwear/helmet.md)
+- [Metal Shield](../equipment/shields/metal-shield.md)
+- [Spear](../equipment/weapons/spear.md)
+- [Wyrm's Rock Prison Key](../items/other/wyrms-rock-prison-key.md)
 
 ## Notes and references
 

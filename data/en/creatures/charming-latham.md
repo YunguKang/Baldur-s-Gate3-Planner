@@ -31,29 +31,29 @@ Male
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 ### Subclass
 
-[Evocation School](https://bg3.wiki/wiki/Evocation_School)
+[Evocation School](../classes/subclasses/evocation-school.md)
 
 - Balanced
 - Explorer
@@ -111,8 +111,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sculpt Spells**](https://bg3.wiki/wiki/Sculpt_Spells)Allies automatically succeed Saving Throws against the user's spells.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sculpt Spells**](../features/passive/sculpt-spells.md)Allies automatically succeed Saving Throws against the user's spells.
 
 ## Explorer Difficulty Stats
 
@@ -166,8 +166,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sculpt Spells**](https://bg3.wiki/wiki/Sculpt_Spells)Allies automatically succeed Saving Throws against the user's spells.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sculpt Spells**](../features/passive/sculpt-spells.md)Allies automatically succeed Saving Throws against the user's spells.
 
 ## Tactician Difficulty Stats
 
@@ -221,8 +221,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sculpt Spells**](https://bg3.wiki/wiki/Sculpt_Spells)Allies automatically succeed Saving Throws against the user's spells.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sculpt Spells**](../features/passive/sculpt-spells.md)Allies automatically succeed Saving Throws against the user's spells.
 
 ## Technical
 
@@ -246,11 +246,11 @@ Male
 
 `BG_Bandit`
 
-**Charming Latham** is a member of [the Guild](https://bg3.wiki/wiki/The_Guild).
+**Charming Latham** is a member of [the Guild](../lore/the-guild.md).
 
 ## Involvement
 
-Charming Latham is with a group from the Guild, arguing with the [Stone Lord's](https://bg3.wiki/wiki/Minsc) thugs on a beach in Rivington. This beach is accessed by following the path west of [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) to an area with a ship which sailed from [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -212 Y: 87.
+Charming Latham is with a group from the Guild, arguing with the [Stone Lord's](minsc.md) thugs on a beach in Rivington. This beach is accessed by following the path west of [South Span Checkpoint](../locations/south-span-checkpoint.md) to an area with a ship which sailed from [Moonrise Towers](../locations/moonrise-towers.md) at X: -212 Y: 87.
 
 If the Guild is assisted, Velicia helps them to unload goods from the ship.
 
@@ -258,53 +258,53 @@ If the Guild is assisted, Velicia helps them to unload goods from the ship.
 
 ### Attacks and actions
 
-[Conjure Elemental: Water Elemental](https://bg3.wiki/wiki/Conjure_Elemental:_Water_Elemental) (Action + Level 5 Spell Slot)
+[Conjure Elemental: Water Elemental](../spells/level-5/conjure-elemental-water-elemental.md) (Action + Level 5 Spell Slot)
 
-The water elemental can use [Winter's Breath](https://bg3.wiki/wiki/Winter%27s_Breath), [Slam](https://bg3.wiki/wiki/Slam_(Water_Elemental)), and can mete out cold punishment upon foes with its fists.
+The water elemental can use [Winter's Breath](../features/actions/winters-breath.md), [Slam](../features/actions/slam-water-elemental.md), and can mete out cold punishment upon foes with its fists.
 
 - Range: 18 m (60 ft)
 
-[Ice Knife](https://bg3.wiki/wiki/Ice_Knife) (Action + Level 1 Spell Slot)
+[Ice Knife](../spells/level-1/ice-knife.md) (Action + Level 1 Spell Slot)
 
-Throw a shard of ice that deals 1d10 [Piercing](https://bg3.wiki/wiki/Piercing) damage. It explodes and deals 2d6 [Cold](https://bg3.wiki/wiki/Cold) damage to anyone nearby. It leaves an [Ice](https://bg3.wiki/wiki/Ice) surface. On miss, the shard of ice still explodes.
+Throw a shard of ice that deals 1d10 [Piercing](../core-rules/damage-types/piercing.md) damage. It explodes and deals 2d6 [Cold](../core-rules/damage-types/cold.md) damage to anyone nearby. It leaves an [Ice](../core-rules/surfaces/ice.md) surface. On miss, the shard of ice still explodes.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Ice Storm](https://bg3.wiki/wiki/Ice_Storm) (Action + Level 4 Spell Slot)
+[Ice Storm](../spells/level-4/ice-storm.md) (Action + Level 4 Spell Slot)
 
-Impel a storm of hail and ice to crash from the sky, covering the ground and striking all objects and creatures within range, dealing [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) and [Cold](https://bg3.wiki/wiki/Cold) damage. It also creates an [Ice](https://bg3.wiki/wiki/Ice) surface that lasts 2 turns.
+Impel a storm of hail and ice to crash from the sky, covering the ground and striking all objects and creatures within range, dealing [Bludgeoning](../core-rules/damage-types/bludgeoning.md) and [Cold](../core-rules/damage-types/cold.md) damage. It also creates an [Ice](../core-rules/surfaces/ice.md) surface that lasts 2 turns.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)
 
 ### Allies
 
-- [Archer Velicia](https://bg3.wiki/wiki/Archer_Velicia)
-- [Bug Bludgeon](https://bg3.wiki/wiki/Bug_Bludgeon)
-- [Farlin](https://bg3.wiki/wiki/Farlin)
+- [Archer Velicia](archer-velicia.md)
+- [Bug Bludgeon](bug-bludgeon.md)
+- [Farlin](farlin.md)
 
 ## Notes
 
-- Despite having [Conjure Elemental: Water Elemental](https://bg3.wiki/wiki/Conjure_Elemental:_Water_Elemental) and [Ice Storm](https://bg3.wiki/wiki/Ice_Storm) spells Latham is unable to cast it because he lacks required [Spell Slots](https://bg3.wiki/wiki/Spell_Slot).[*verify*]
+- Despite having [Conjure Elemental: Water Elemental](../spells/level-5/conjure-elemental-water-elemental.md) and [Ice Storm](../spells/level-4/ice-storm.md) spells Latham is unable to cast it because he lacks required [Spell Slots](../spells/spells.md).[*verify*]

@@ -30,21 +30,21 @@ wiki_categories:
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ wiki_categories:
 
 `None`
 
-**Dyrovell** is a [human](https://bg3.wiki/wiki/Human) child in the Steeps district of the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Dyrovell** is a [human](../races/human.md) child in the Steeps district of the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Twelve, thirteen, fourteen - rats, I'm short. „
 
@@ -220,6 +220,6 @@ wiki_categories:
 
 ### Act Three
 
-Dyrovell, together with her tiefling friend [Rascal Borys](https://bg3.wiki/wiki/Rascal_Borys) can be encountered on a stone-paved space in front of [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) shop. They are standing near the main entrance to the fireworks shop, counting their pocket money, planning to buy a huge firework and throw it at some [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) guard or even a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher). The idea seems to be their common interest, and now each is trying to persuade the other to do the actual mischief. However, both are lacking coin to obtain something they want.
+Dyrovell, together with her tiefling friend [Rascal Borys](rascal-borys.md) can be encountered on a stone-paved space in front of [Felogyr's Fireworks](../locations/felogyrs-fireworks.md) shop. They are standing near the main entrance to the fireworks shop, counting their pocket money, planning to buy a huge firework and throw it at some [Flaming Fist](../lore/flaming-fist.md) guard or even a [Steel Watcher](../races/steel-watcher.md). The idea seems to be their common interest, and now each is trying to persuade the other to do the actual mischief. However, both are lacking coin to obtain something they want.
 
 If spoken with, Dyrovell ponders on saving pocket money for another tenday to purchase a bigger firework than she can afford right now.

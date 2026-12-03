@@ -110,7 +110,7 @@ Female
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Dwarven Combat Training**](https://bg3.wiki/wiki/Dwarven_Combat_Training)You have [Proficiency](../core-rules/proficiency.md) with [Battleaxes](../equipment/other/battleaxes.md), [Handaxes](../equipment/other/handaxes.md), [Light Hammers](../equipment/other/light-hammers.md), and [Warhammers](../equipment/other/warhammers.md).
+- [**Dwarven Combat Training**](../features/passive/dwarven-combat-training.md)You have [Proficiency](../core-rules/proficiency.md) with [Battleaxes](../equipment/other/battleaxes.md), [Handaxes](../equipment/other/handaxes.md), [Light Hammers](../equipment/other/light-hammers.md), and [Warhammers](../equipment/other/warhammers.md).
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).

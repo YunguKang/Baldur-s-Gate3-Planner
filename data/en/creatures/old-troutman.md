@@ -38,11 +38,11 @@ Male
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -52,15 +52,15 @@ Fish Trader
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
@@ -118,9 +118,9 @@ Fish Trader
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -170,9 +170,9 @@ Fish Trader
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -222,9 +222,9 @@ Fish Trader
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -244,7 +244,7 @@ Fish Trader
 
 `Supplies_Vendor_Fish`
 
-**Old Troutman** is a [shield dwarven](https://bg3.wiki/wiki/Shield_dwarf) trader at the docks east of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) in the [Lower City](https://bg3.wiki/wiki/Lower_City).[1]
+**Old Troutman** is a [shield dwarven](https://bg3.wiki/wiki/Shield_dwarf) trader at the docks east of [Philgrave's Mansion](../locations/philgraves-mansion.md) in the [Lower City](../locations/lower-city.md).[1]
 
 > “ Our hero's back! Fancy any celebratory seafood? „
 
@@ -256,7 +256,7 @@ Fish Trader
 
 Old Troutman sells fish.
 
-If a party member drops any of the [Netherstones](https://bg3.wiki/wiki/Netherstone_(disambiguation)) anywhere in the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) and leaves the area without recovering them, and the [Sahuagin](https://bg3.wiki/wiki/Sahuagin) encounter near Old Troutman has already been resolved, he has the missing Netherstones in his inventory. He is unaware of their true nature, referring to them as "shiny bits" he found while fishing, and sells them to the party for some gold each.
+If a party member drops any of the [Netherstones](../disambiguation/netherstone-disambiguation.md) anywhere in the [Iron Throne](../locations/iron-throne.md) and leaves the area without recovering them, and the [Sahuagin](sahuagin.md) encounter near Old Troutman has already been resolved, he has the missing Netherstones in his inventory. He is unaware of their true nature, referring to them as "shiny bits" he found while fishing, and sells them to the party for some gold each.
 
 ## Shop
 
@@ -264,7 +264,7 @@ If a party member drops any of the [Netherstones](https://bg3.wiki/wiki/Netherst
 
 #### Fish
 
-*Rolls 10-12 times on the [Fish Supply Table](https://bg3.wiki/wiki/Fish_Supply_Table). The average drop from the [Fish Trader Table](https://bg3.wiki/wiki/Fish_Trader_Table) table is worth 49.0 [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies).*
+*Rolls 10-12 times on the [Fish Supply Table](../items/tables/fish-supply-table.md). The average drop from the [Fish Trader Table](../items/tables/fish-trader-table.md) table is worth 49.0 [Camp Supplies](../items/consumables/camp-supplies.md).*
 
 | Quantity | 10 | 11 | 12 |
 |---|---|---|---|
@@ -272,10 +272,10 @@ If a party member drops any of the [Netherstones](https://bg3.wiki/wiki/Netherst
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Fish](https://bg3.wiki/wiki/Fish) | [Fish](https://bg3.wiki/wiki/Fish) | 1 | 1/13 |
-| [Fish](https://bg3.wiki/wiki/Fish) | [Fish](https://bg3.wiki/wiki/Fish) | 1 | 4/13 |
-| [Fish](https://bg3.wiki/wiki/Fish) | [Fish](https://bg3.wiki/wiki/Fish) | 1 | 4/13 |
-| [Fish](https://bg3.wiki/wiki/Fish) | [Fish](https://bg3.wiki/wiki/Fish) | 1 | 4/13 |
+| [Fish](../items/consumables/fish.md) | [Fish](../items/consumables/fish.md) | 1 | 1/13 |
+| [Fish](../items/consumables/fish.md) | [Fish](../items/consumables/fish.md) | 1 | 4/13 |
+| [Fish](../items/consumables/fish.md) | [Fish](../items/consumables/fish.md) | 1 | 4/13 |
+| [Fish](../items/consumables/fish.md) | [Fish](../items/consumables/fish.md) | 1 | 4/13 |
 
 #### Gold
 
@@ -283,7 +283,7 @@ Old Troutman has a small amount of gold for offer. *Corresponds to `Gold_Trader_
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Gold](https://bg3.wiki/wiki/Gold) [2] | [Gold](https://bg3.wiki/wiki/Gold) [2] | 144 - 576 | Always |
+| [Gold](../items/other/gold.md) [2] | [Gold](../items/other/gold.md) [2] | 144 - 576 | Always |
 
 ## Idle banter
 
@@ -298,7 +298,7 @@ Old Troutman has a small amount of gold for offer. *Corresponds to `Gold_Trader_
 
 ## Related literature
 
-- [Employment Opportunities](https://bg3.wiki/wiki/Employment_Opportunities)
+- [Employment Opportunities](../items/books/employment-opportunities.md)
 
 ## Notes and references
 

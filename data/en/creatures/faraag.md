@@ -53,7 +53,7 @@ Female
 
 ### Archetype
 
-[Gish](https://bg3.wiki/wiki/Gish)
+[Gish](gish.md)
 
 ### Class
 
@@ -118,7 +118,7 @@ Female
 
 ## Features
 
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Synergetic Cantrips**](../features/passive/synergetic-cantrips.md)When you deal damage with a [Cantrip](../spells/lists/list-of-cantrips.md), you gain [Arcane Synergy](../conditions/arcane-synergy.md) for 2 turns.
 
@@ -174,9 +174,9 @@ Female
 
 ## Features
 
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 - [**Synergetic Cantrips**](../features/passive/synergetic-cantrips.md)When you deal damage with a [Cantrip](../spells/lists/list-of-cantrips.md), you gain [Arcane Synergy](../conditions/arcane-synergy.md) for 2 turns.
 - [**War Caster: Concentration**](../features/passive/war-caster-concentration.md)You have [Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) to maintain [Concentration](../core-rules/concentration.md) on a spell.
 - [**War Caster: Opportunity Spell**](../features/passive/war-caster-opportunity-spell.md)You can also use a [reaction](../core-rules/resources.md) to cast [Shocking Grasp](../spells/level-0/shocking-grasp.md) at a target moving out of melee range.
@@ -242,13 +242,13 @@ There is also the option to reveal that they seek a cure for their tadpole. Lett
 - [RANGER] [INTIMIDATION] I hunt monsters. Either that's you, or it's the mind flayers - your choice. (DC 18)
 - [FIGHTER] [HISTORY] *Try to recall and invoke the ancient githyanki war rites of parley. (DC 18)*
 
-One way or another, Far'aag relents without much convincing to let the players pass and seek out the *[ghustil](https://bg3.wiki/wiki/Stornugoss)* in the infirmary, though her speaking tone becomes less friendly.
+One way or another, Far'aag relents without much convincing to let the players pass and seek out the *[ghustil](stornugoss.md)* in the infirmary, though her speaking tone becomes less friendly.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bestow Curse: Attack Disadvantage](https://bg3.wiki/wiki/Bestow_Curse:_Attack_Disadvantage) (Action + Level 3 Spell Slot)
+[Bestow Curse: Attack Disadvantage](../spells/level-3/bestow-curse-attack-disadvantage.md) (Action + Level 3 Spell Slot)
 
 Curse a creature with your touch. It has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against you.
 
@@ -257,7 +257,7 @@ Curse a creature with your touch. It has [Disadvantage](../core-rules/advantage.
 
 [Blindness](../spells/level-2/blindness.md) (Action + Level 2 Spell Slot)
 
-[Blind](https://bg3.wiki/wiki/Blindness_(condition)) a creature. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md) and the foe attacks with [Disadvantage](../core-rules/advantage.md).
+[Blind](../conditions/blindness-condition.md) a creature. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md) and the foe attacks with [Disadvantage](../core-rules/advantage.md).
 
 - [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)

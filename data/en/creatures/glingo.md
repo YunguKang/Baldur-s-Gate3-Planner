@@ -37,25 +37,25 @@ Male
 
 ### Faction
 
-[Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+[Circus of the Last Days](../locations/circus-of-the-last-days.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Bard](https://bg3.wiki/wiki/Bard)
+[Bard](../classes/bard.md)
 
 - Balanced
 - Explorer
@@ -117,8 +117,8 @@ Male
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -176,8 +176,8 @@ Male
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -235,8 +235,8 @@ Male
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -256,35 +256,35 @@ Male
 
 `WYR_Circus_GenericPerformer`
 
-**Glingo Trapeze-Master** is a human [Bard](https://bg3.wiki/wiki/Bard) at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days).
+**Glingo Trapeze-Master** is a human [Bard](../classes/bard.md) at the [Circus of the Last Days](../locations/circus-of-the-last-days.md).
 
-> “ [Dribbles'](https://bg3.wiki/wiki/Dribbles) show isn't just entertainment - it's art. I hope to one day open for him! „
+> “ [Dribbles'](dribbles.md) show isn't just entertainment - it's art. I hope to one day open for him! „
 
 — Glingo
 
 ## Involvement
 
-Glingo performs as a juggler. He was mentored by [Dribbles](https://bg3.wiki/wiki/Dribbles), and hopes to open for him one day.
+Glingo performs as a juggler. He was mentored by [Dribbles](dribbles.md), and hopes to open for him one day.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)) (Bonus Action + Bardic Inspiration)
+[Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md) (Bonus Action + Bardic Inspiration)
 
-Inspire an ally to go beyond their capabilities with your performance. They can add a +1d6 bonus to their next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Inspire an ally to go beyond their capabilities with your performance. They can add a +1d6 bonus to their next [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), or [Saving Throw](../core-rules/saving-throws.md).
 
 - Range: 18 m (60 ft)
 
-[Heroism](https://bg3.wiki/wiki/Heroism) (Action + Level 1 Spell Slot)
+[Heroism](../spells/level-1/heroism.md) (Action + Level 1 Spell Slot)
 
-Make yourself or a target immune to [Frightened](https://bg3.wiki/wiki/Frightened) and gain 5 [Temporary Hit Points](https://bg3.wiki/wiki/Hit_Points#Temporary_Hit_Points) each turn.
+Make yourself or a target immune to [Frightened](../conditions/frightened.md) and gain 5 [Temporary Hit Points](../core-rules/hit-points.md) each turn.
 
 - Melee: 1.5 m (5 ft)
 
-[Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery) (Action)
+[Vicious Mockery](../spells/level-0/vicious-mockery.md) (Action)
 
-Insult a creature: it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Insult a creature: it has [Disadvantage](../core-rules/advantage.md) on its next [Attack Roll](../core-rules/attacks.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)

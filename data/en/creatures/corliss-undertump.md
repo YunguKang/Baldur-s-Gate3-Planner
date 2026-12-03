@@ -23,7 +23,7 @@ wiki_categories:
 
 # Corliss Undertump
 
-> "Corliss" redirects here. For the deceased member of the Cult of the Absolute, see [Korliss](https://bg3.wiki/wiki/Korliss).
+> "Corliss" redirects here. For the deceased member of the Cult of the Absolute, see [Korliss](korliss.md).
 
 ## Corliss
 
@@ -46,21 +46,21 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -68,7 +68,7 @@ Female
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -126,10 +126,10 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -183,10 +183,10 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -240,10 +240,10 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -267,7 +267,7 @@ Female
 
 `MOO_Cultist`
 
-**Corliss** is a is an Absolute cultist who attempts to leave the [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Corliss** is a is an Absolute cultist who attempts to leave the [Rosymorn Monastery](../locations/rosymorn-monastery.md) during [Act One](../quests/acts/act-one.md).
 
 > “ No. No no no. I'm not going in there. I won't! „
 
@@ -277,17 +277,17 @@ Female
 
 ### Act One
 
-When the party first approaches the monastery gate at X: 73 Y: 40, a cutscene plays. [Raider Add'ath](https://bg3.wiki/wiki/Add%27ath) and [Warrior Ith'dul](https://bg3.wiki/wiki/Ith%27dul) are moving a group of [halfling](https://bg3.wiki/wiki/Halfling) cultists ([Burrock](https://bg3.wiki/wiki/Burrock), Corliss, and [Mahrin](https://bg3.wiki/wiki/Mahrin)) to the [Crêche](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) for interrogation by the Captain. Corliss attempts to flee and is shot in the back. If the raiders are allowed to proceed, the monastery gates are magically locked behind them. Choosing to attack them leaves the gates open.[1] There are, however, several other routes inside – including via the Firewine storage and Gremiska den.
+When the party first approaches the monastery gate at X: 73 Y: 40, a cutscene plays. [Raider Add'ath](addath.md) and [Warrior Ith'dul](ithdul.md) are moving a group of [halfling](../races/halfling.md) cultists ([Burrock](burrock.md), Corliss, and [Mahrin](mahrin.md)) to the [Crêche](../locations/creche-yllek.md) for interrogation by the Captain. Corliss attempts to flee and is shot in the back. If the raiders are allowed to proceed, the monastery gates are magically locked behind them. Choosing to attack them leaves the gates open.[1] There are, however, several other routes inside – including via the Firewine storage and Gremiska den.
 
 If the area is approached from the parapet above the gate via the path leading from the ledge into the Monastery through the barricade at X: 33 Y: 29, the cutscene does not play and the cultists scatter and escape. Moving on to the parapet triggers the raiders to attack the cultists, but the party can enter combat as close as X: 67 Y: 44, just inside the room above the gate, to jump down and prevent the raiders from attacking the cultists.
 
 ## Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Speak with Dead
 
-Corliss' corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Corliss' corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [2]
 
@@ -295,7 +295,7 @@ Corliss' corpse can be communed with using [Speak with Dead](https://bg3.wiki/wi
   -
     - **Corliss**: Corliss... Undertump... Novice of... The Absolute...
 
-- What do [githyanki](https://bg3.wiki/wiki/Githyanki) want with cultists?
+- What do [githyanki](../races/githyanki.md) want with cultists?
   -
     - **Corliss**: Searching... Hunting... For 'weapon'...
 
@@ -313,13 +313,13 @@ Corliss' corpse can be communed with using [Speak with Dead](https://bg3.wiki/wi
 
 - What were you doing here?
   -
-    - **Corliss**: Path to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)... Absolute... Answering the call...
+    - **Corliss**: Path to [Moonrise Towers](../locations/moonrise-towers.md)... Absolute... Answering the call...
     - What is happening at Moonrise Towers?
       -
         - **Corliss**: Gathering... Coalescing... Preparing...
         - Preparing for what?
           -
-            - **Corliss**: Orders... from... the [General](https://bg3.wiki/wiki/Ketheric_Thorm)...
+            - **Corliss**: Orders... from... the [General](ketheric-thorm.md)...
             - What 'General'?
               -
                 - **Corliss**: Chosen... Of the... Absolute...

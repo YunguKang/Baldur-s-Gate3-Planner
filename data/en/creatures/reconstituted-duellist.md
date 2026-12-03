@@ -35,15 +35,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Tactician
@@ -88,7 +88,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -130,7 +130,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -154,103 +154,103 @@ wiki_categories:
 
 `Monster_Skeleton`
 
-**Reconstituted Duellists** are summoned [skeleton](https://bg3.wiki/wiki/Skeleton) creatures in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Reconstituted Duellists** are summoned [skeleton](../races/skeleton.md) creatures in [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
 ### Act Two
 
-[Balthazar](https://bg3.wiki/wiki/Balthazar) summons Reconstituted Duellists and [Reconstituted Marksmen](https://bg3.wiki/wiki/Reconstituted_Marksman) to defeat the [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar)s at the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) and retrieve the [Nightsong](https://bg3.wiki/wiki/Aylin).
+[Balthazar](balthazar.md) summons Reconstituted Duellists and [Reconstituted Marksmen](reconstituted-marksman.md) to defeat the [Dark Justiciar](../races/dark-justiciar.md)s at the [Gauntlet of Shar](../locations/gauntlet-of-shar.md) and retrieve the [Nightsong](aylin.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action) – [Rusty Longsword](https://bg3.wiki/wiki/Rusty_Longsword)
+[Lacerate](../features/actions/lacerate.md) (Action) – [Rusty Longsword](../equipment/weapons/rusty-longsword.md)
 
-Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding).
+Slash at your target's vital points to make it [Bleed](../conditions/bleeding.md).
 
-[Undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs) can't bleed.
+[Undead](../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs) can't bleed.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Rusty Longsword](https://bg3.wiki/wiki/Rusty_Longsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Rusty Longsword](../equipment/weapons/rusty-longsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action) – [Rusty Longsword](https://bg3.wiki/wiki/Rusty_Longsword)
+[Pommel Strike](../features/actions/pommel-strike.md) (Bonus Action) – [Rusty Longsword](../equipment/weapons/rusty-longsword.md)
 
-Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them.
+Make a non-lethal attack against an enemy and possibly [Daze](../conditions/dazed.md) them.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action) – [Rusty Longsword](https://bg3.wiki/wiki/Rusty_Longsword)
+[Rush Attack](../features/actions/rush-attack.md) (Action) – [Rusty Longsword](../equipment/weapons/rusty-longsword.md)
 
-Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance).
+Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](../conditions/off-balance.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 or
 
-[Cleave](https://bg3.wiki/wiki/Cleave) (Action) – [Rusty Greatsword](https://bg3.wiki/wiki/Rusty_Greatsword)
+[Cleave](../features/actions/cleave.md) (Action) – [Rusty Greatsword](../equipment/weapons/rusty-greatsword.md)
 
 Swing your weapon in a large arc to attack up to 3 enemies at once. They each take half the damage your weapon usually deals.
 
 - AoE: 2 m (7 ft) Cone
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action) – [Rusty Greatsword](https://bg3.wiki/wiki/Rusty_Greatsword)
+[Lacerate](../features/actions/lacerate.md) (Action) – [Rusty Greatsword](../equipment/weapons/rusty-greatsword.md)
 
-Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding).
+Slash at your target's vital points to make it [Bleed](../conditions/bleeding.md).
 
-[Undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs) can't bleed.
+[Undead](../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs) can't bleed.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Rusty Greatsword](https://bg3.wiki/wiki/Rusty_Greatsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Rusty Greatsword](../equipment/weapons/rusty-greatsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Pommel Strike](https://bg3.wiki/wiki/Pommel_Strike) (Bonus Action) – [Rusty Greatsword](https://bg3.wiki/wiki/Rusty_Greatsword)
+[Pommel Strike](../features/actions/pommel-strike.md) (Bonus Action) – [Rusty Greatsword](../equipment/weapons/rusty-greatsword.md)
 
-Make a non-lethal attack against an enemy and possibly [Daze](https://bg3.wiki/wiki/Dazed) them.
+Make a non-lethal attack against an enemy and possibly [Daze](../conditions/dazed.md) them.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Loot
 
-The Duellist drops its main hand and off hand [Equipment](https://bg3.wiki/wiki/Equipment).
+The Duellist drops its main hand and off hand [Equipment](../equipment/equipment.md).
 
-- [Rusty Greatsword](https://bg3.wiki/wiki/Rusty_Greatsword)
+- [Rusty Greatsword](../equipment/weapons/rusty-greatsword.md)
 
 or
 
-- [Rusty Longsword](https://bg3.wiki/wiki/Rusty_Longsword)
-- [Rusty Studded Shield](https://bg3.wiki/wiki/Rusty_Studded_Shield)
+- [Rusty Longsword](../equipment/weapons/rusty-longsword.md)
+- [Rusty Studded Shield](../equipment/shields/rusty-studded-shield.md)
 
-It additionally has items from the [Generic Skeleton Drop Table](https://bg3.wiki/wiki/Generic_Skeleton_Drop_Table):
+It additionally has items from the [Generic Skeleton Drop Table](../items/tables/generic-skeleton-drop-table.md):
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Bone](https://bg3.wiki/wiki/Bone) | [Bone](https://bg3.wiki/wiki/Bone) | 1 | 3/8 |
-| [Bottle](https://bg3.wiki/wiki/Bottle) | [Bottle](https://bg3.wiki/wiki/Bottle) | 1 | 1/8 |
-| [Candle](https://bg3.wiki/wiki/Candle) | [Candle](https://bg3.wiki/wiki/Candle) | 1 | 1/8 |
-| [Dagger](https://bg3.wiki/wiki/Dagger) | [Dagger](https://bg3.wiki/wiki/Dagger) | 1 | 1/8 |
-| [Gold](https://bg3.wiki/wiki/Gold) | [Gold](https://bg3.wiki/wiki/Gold) | 1 - 4 | 1/8 |
+| [Bone](../items/other/bone.md) | [Bone](../items/other/bone.md) | 1 | 3/8 |
+| [Bottle](../items/other/bottle.md) | [Bottle](../items/other/bottle.md) | 1 | 1/8 |
+| [Candle](../items/other/candle.md) | [Candle](../items/other/candle.md) | 1 | 1/8 |
+| [Dagger](../equipment/weapons/dagger.md) | [Dagger](../equipment/weapons/dagger.md) | 1 | 1/8 |
+| [Gold](../items/other/gold.md) | [Gold](../items/other/gold.md) | 1 - 4 | 1/8 |
 | (Nothing) | (Nothing) |  | 1/8 |
 
 ## Notes

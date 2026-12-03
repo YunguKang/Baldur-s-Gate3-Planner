@@ -33,15 +33,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -87,7 +87,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -129,7 +129,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -171,7 +171,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -195,42 +195,42 @@ wiki_categories:
 
 `Monster_Skeleton`
 
-**Reconstituted Marksman** is a [skeleton](https://bg3.wiki/wiki/Skeleton) creature in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Reconstituted Marksman** is a [skeleton](../races/skeleton.md) creature in [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
 ### Act Two
 
-Reconstituted Marksmen are ranged undead attackers. [Balthazar](https://bg3.wiki/wiki/Balthazar) summons Reconstituted Marksmen and [Reconstituted Duellists](https://bg3.wiki/wiki/Reconstituted_Duellist) to defeat the [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar)s at the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) and retrieve the [Nightsong](https://bg3.wiki/wiki/Aylin).
+Reconstituted Marksmen are ranged undead attackers. [Balthazar](balthazar.md) summons Reconstituted Marksmen and [Reconstituted Duellists](reconstituted-duellist.md) to defeat the [Dark Justiciar](../races/dark-justiciar.md)s at the [Gauntlet of Shar](../locations/gauntlet-of-shar.md) and retrieve the [Nightsong](aylin.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Brace (Ranged)](https://bg3.wiki/wiki/Brace_(Ranged)) (Movement Speed) – [Rusty Heavy Crossbow](https://bg3.wiki/wiki/Rusty_Heavy_Crossbow)
+[Brace (Ranged)](../features/actions/brace-ranged.md) (Movement Speed) – [Rusty Heavy Crossbow](../equipment/weapons/rusty-heavy-crossbow.md)
 
-Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed). For the rest of your turn, roll ranged damage twice and use the highest result.
+Spend 6 m (20 ft) of your [movement](../core-rules/resources.md). For the rest of your turn, roll ranged damage twice and use the highest result.
 
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Mark of Putrefaction](https://bg3.wiki/wiki/Mark_of_Putrefaction) (Bonus Action)
+[Mark of Putrefaction](../spells/level-4/mark-of-putrefaction.md) (Bonus Action)
 
-Mark a target to make it [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+Mark a target to make it [Vulnerable](../core-rules/resistances.md) to [Necrotic](../core-rules/damage-types/necrotic.md) damage.
 
 - Range: 12 m (40 ft)
 - Recharge: Per turn
 
-[Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) (Action) – [Rusty Heavy Crossbow](https://bg3.wiki/wiki/Rusty_Heavy_Crossbow)
+[Piercing Shot](../features/actions/piercing-shot.md) (Action) – [Rusty Heavy Crossbow](../equipment/weapons/rusty-heavy-crossbow.md)
 
-Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds) which cause extra damage on attacks.
+Deal regular damage and possibly inflict [Gaping Wounds](../conditions/gaping-wounds.md) which cause extra damage on attacks.
 
-[Undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs) can't receive Gaping Wounds.
+[Undead](../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs) can't receive Gaping Wounds.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Rusty Heavy Crossbow](https://bg3.wiki/wiki/Rusty_Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Rusty Heavy Crossbow](../equipment/weapons/rusty-heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -238,7 +238,7 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Rusty Heavy Crossbow](https://bg3.wiki/wiki/Rusty_Heavy_Crossbow)
+- [Rusty Heavy Crossbow](../equipment/weapons/rusty-heavy-crossbow.md)
 
 ## Notes
 
@@ -246,4 +246,4 @@ Make a ranged attack with your equipped weapon.
 
 ## Bugs
 
-- Skeletons are not proficient with crossbows, which means this creature's ranged attacks do not benefit from a [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus).
+- Skeletons are not proficient with crossbows, which means this creature's ranged attacks do not benefit from a [proficiency bonus](../core-rules/proficiency.md).

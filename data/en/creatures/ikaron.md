@@ -38,33 +38,33 @@ Male
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Family
 
-[Okta](https://bg3.wiki/wiki/Okta) (mother)
+[Okta](okta.md) (mother)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -122,9 +122,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -178,9 +178,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -234,9 +234,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -260,7 +260,7 @@ Male
 
 `DEN_Refugee`
 
-**Ikaron** is a guard for the tiefling refugees at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One). He is responsible for maintaining order and preventing crime within the refugees' group.
+**Ikaron** is a guard for the tiefling refugees at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md). He is responsible for maintaining order and preventing crime within the refugees' group.
 
 > “ Child, you promised to stop stealing. You disgrace us all. Give it back. „
 
@@ -270,23 +270,23 @@ Male
 
 ### Act One
 
-Ikaron usually patrols [The Hollow](https://bg3.wiki/wiki/The_Hollow). When [Meli](https://bg3.wiki/wiki/Meli) steals [Barth's](https://bg3.wiki/wiki/Barth) locket, the party can try to resolve their conflict peacefully or allow Barth to strike the child. If Barth is violent toward Meli, Ikaron intervenes.
+Ikaron usually patrols [The Hollow](../locations/the-hollow.md). When [Meli](meli.md) steals [Barth's](barth.md) locket, the party can try to resolve their conflict peacefully or allow Barth to strike the child. If Barth is violent toward Meli, Ikaron intervenes.
 
-If the party anger [Mol](https://bg3.wiki/wiki/Mol) in any way, Ikaron confronts the party about "threatening children".
+If the party anger [Mol](mol.md) in any way, Ikaron confronts the party about "threatening children".
 
-If the party travel to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) before resolving [Kagha's](https://bg3.wiki/wiki/Kagha) ritual the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)), the tieflings are expelled from the Grove and Ikaron's corpse is among the pile of refugees near the bridge to the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village).
+If the party travel to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) before resolving [Kagha's](kagha.md) ritual the [Rite of Thorns](../lore/rite-of-thorns-ritual.md), the tieflings are expelled from the Grove and Ikaron's corpse is among the pile of refugees near the bridge to the [Blighted Village](../meta/blighted-village.md).
 
-In the event that [Minthara](https://bg3.wiki/wiki/Minthara) and her raiding party are primed to assault the Emerald Grove, Ikaron guards and protects the rest of the non-fighting tieflings sheltered in the [Secluded Chamber](https://bg3.wiki/wiki/Secluded_Chamber). After the raid or the goblins from the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) are defeated and the tieflings are prepared to leave, Ikaron attends the celebration at the [Campsite](https://bg3.wiki/wiki/Campsite) but broods from a distance. He is annoyed that the others are celebrating instead of grieving their fallen comrades. If the player character passes a [Charisma](https://bg3.wiki/wiki/Charisma) [Check](https://bg3.wiki/wiki/Ability_check), he can be persuaded to join [the celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration).
+In the event that [Minthara](minthara.md) and her raiding party are primed to assault the Emerald Grove, Ikaron guards and protects the rest of the non-fighting tieflings sheltered in the [Secluded Chamber](../locations/the-hollow.md). After the raid or the goblins from the [Goblin Camp](../locations/goblin-camp.md) are defeated and the tieflings are prepared to leave, Ikaron attends the celebration at the [Campsite](../locations/campsite.md) but broods from a distance. He is annoyed that the others are celebrating instead of grieving their fallen comrades. If the player character passes a [Charisma](../core-rules/abilities/charisma.md) [Check](../core-rules/abilities.md), he can be persuaded to join [the celebration](../locations/tiefling-refugee-celebration.md).
 
 ### Act Two
 
-If Ikaron survives the events at the Emerald Grove, his murdered body is in the Shadow-Cursed Lands X: -9 Y: 54 among the tiefling refugees who did not make it to the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn).
+If Ikaron survives the events at the Emerald Grove, his murdered body is in the Shadow-Cursed Lands X: -9 Y: 54 among the tiefling refugees who did not make it to the [Last Light Inn](../locations/last-light-inn.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greataxe](https://bg3.wiki/wiki/Greataxe)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greataxe](../equipment/weapons/greataxe.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -294,10 +294,10 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Greataxe](https://bg3.wiki/wiki/Greataxe)
-- [Prison Key (Emerald Grove)](https://bg3.wiki/wiki/Prison_Key_(Emerald_Grove))
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
-- [Storage Key (Emerald Grove)](https://bg3.wiki/wiki/Storage_Key_(Emerald_Grove))
+- [Greataxe](../equipment/weapons/greataxe.md)
+- [Prison Key (Emerald Grove)](../items/other/prison-key-emerald-grove.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
+- [Storage Key (Emerald Grove)](../items/other/storage-key-emerald-grove.md)
 
 ## Idle banter
 
@@ -487,8 +487,8 @@ If Ikaron was convinced to drink, his idle banter changes:
 
 ## Related quests
 
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Notes and references
 

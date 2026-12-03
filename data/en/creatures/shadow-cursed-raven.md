@@ -84,7 +84,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shadow-Cursed Undead**](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition))Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
+- [**Shadow-Cursed Undead**](../conditions/shadow-cursed-undead-condition.md)Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
 
 ## Explorer Difficulty Stats
 
@@ -130,7 +130,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shadow-Cursed Undead**](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition))Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
+- [**Shadow-Cursed Undead**](../conditions/shadow-cursed-undead-condition.md)Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
 
 ## Tactician Difficulty Stats
 
@@ -176,13 +176,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shadow-Cursed Undead**](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition))Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
+- [**Shadow-Cursed Undead**](../conditions/shadow-cursed-undead-condition.md)Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
 
 ## Features
 
-- [**Dazzling Blows**](https://bg3.wiki/wiki/Dazzling_Blows)Attacks from this creature can possibly [Blind](https://bg3.wiki/wiki/Blind) the target.
+- [**Dazzling Blows**](../features/passive/dazzling-blows.md)Attacks from this creature can possibly [Blind](../disambiguation/blind.md) the target.
 - [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Technical
 
@@ -206,11 +206,11 @@ wiki_categories:
 
 A conspiracy of twelve ravens appear after interacting with a dead, ominously [cursed raven](../locations/ruined-battlefield.md) at X: 30 Y: 114.
 
-Shadow-Cursed Ravens also appear once [Halsin](halsin.md) opens a portal to the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) during [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse). The party must defend the portal while various shadow creatures, including Shadow-Cursed Ravens, attempt to attack it.
+Shadow-Cursed Ravens also appear once [Halsin](halsin.md) opens a portal to the [Shadowfell](../locations/shadowfell.md) during [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md). The party must defend the portal while various shadow creatures, including Shadow-Cursed Ravens, attempt to attack it.
 
 ## Actions
 
-[Beak Attack](https://bg3.wiki/wiki/Beak_Attack_(Shadow-Cursed_Raven)) (Action)
+[Beak Attack](../features/actions/beak-attack-shadow-cursed-raven.md) (Action)
 
 Peck at a target.
 

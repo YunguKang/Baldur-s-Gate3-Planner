@@ -25,15 +25,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnoll](https://bg3.wiki/wiki/Gnoll)
+[Gnoll](../races/gnoll.md)
 
 - Balanced
 - Explorer
@@ -83,9 +83,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](https://bg3.wiki/wiki/Downed_(condition)) a creature with a melee attack, can use a [bonus action](https://bg3.wiki/wiki/Bonus_action) to move up to half its [movement speed](https://bg3.wiki/wiki/Movement_speed) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Rampage**](../features/passive/rampage.md)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](../features/actions/bite-gnoll.md).
 
 ## Explorer Difficulty Stats
 
@@ -131,9 +131,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](https://bg3.wiki/wiki/Downed_(condition)) a creature with a melee attack, can use a [bonus action](https://bg3.wiki/wiki/Bonus_action) to move up to half its [movement speed](https://bg3.wiki/wiki/Movement_speed) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Rampage**](../features/passive/rampage.md)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](../features/actions/bite-gnoll.md).
 
 ## Tactician Difficulty Stats
 
@@ -179,9 +179,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](https://bg3.wiki/wiki/Downed_(condition)) a creature with a melee attack, can use a [bonus action](https://bg3.wiki/wiki/Bonus_action) to move up to half its [movement speed](https://bg3.wiki/wiki/Movement_speed) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Rampage**](../features/passive/rampage.md)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](../features/actions/bite-gnoll.md).
 
 ## Technical
 
@@ -205,39 +205,39 @@ wiki_categories:
 
 `Monster_Gnoll`
 
-**Gnoll Fang of Yeenoghu** are a unique type of gnoll enemy in [Act One](https://bg3.wiki/wiki/Act_One). They are feral hyena-like humanoids that slaughter indiscriminately in an attempt to quell the insatiable hunger of their demonic creator, [Yeenoghu](https://bg3.wiki/wiki/Yeenoghu).
+**Gnoll Fang of Yeenoghu** are a unique type of gnoll enemy in [Act One](../quests/acts/act-one.md). They are feral hyena-like humanoids that slaughter indiscriminately in an attempt to quell the insatiable hunger of their demonic creator, [Yeenoghu](yeenoghu.md).
 
-The closest form of a [cleric](https://bg3.wiki/wiki/Cleric) among gnolls, fangs of Yennoghu tap into the unholy powers of their demonic god to unleash soul sapping magic that weakens their prey.
+The closest form of a [cleric](../classes/cleric.md) among gnolls, fangs of Yennoghu tap into the unholy powers of their demonic god to unleash soul sapping magic that weakens their prey.
 
 ## Combat
 
 ### Attacks and actions
 
-[Demonic Bite](https://bg3.wiki/wiki/Demonic_Bite) (Action)
+[Demonic Bite](../features/actions/demonic-bite.md) (Action)
 
 Bite a target.
 
-Deals 1d6+Strength modifier [Piercing](https://bg3.wiki/wiki/Piercing) damage and possibly exudes a demonic energy that deals 2d6 [Poison](https://bg3.wiki/wiki/Poison) damage.
+Deals 1d6+Strength modifier [Piercing](../core-rules/damage-types/piercing.md) damage and possibly exudes a demonic energy that deals 2d6 [Poison](../core-rules/damage-types/poison.md) damage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Spear](https://bg3.wiki/wiki/Spear)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Spear](../equipment/weapons/spear.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Soul Offering](https://bg3.wiki/wiki/Soul_Offering) (Bonus Action)
+[Soul Offering](../spells/level-3/soul-offering.md) (Bonus Action)
 
-Numb a creature's soul and offer it to Yeenoghu to prevent it from taking [Bonus Actions](https://bg3.wiki/wiki/Resources#Bonus_Action) or [Reactions](https://bg3.wiki/wiki/Resources#Reaction).
+Numb a creature's soul and offer it to Yeenoghu to prevent it from taking [Bonus Actions](../core-rules/resources.md) or [Reactions](../core-rules/resources.md).
 
-- [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CHA](../core-rules/abilities/charisma.md) [Save](../core-rules/saving-throws.md)
 - Range: 8 m (27 ft)
 
 ### Loot
 
-- [Hyena Ear](https://bg3.wiki/wiki/Hyena_Ear)
+- [Hyena Ear](../items/other/hyena-ear.md)
 
 ## Notes
 

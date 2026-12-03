@@ -20,7 +20,7 @@ wiki_categories:
 
 # Sul (pilgrim)
 
-> Not to be confused with [Sul (goblin)](https://bg3.wiki/wiki/Sul_(goblin))
+> Not to be confused with [Sul (goblin)](sul-goblin.md)
 
 ## Pilgrim Sul
 
@@ -37,21 +37,21 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -105,7 +105,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -155,7 +155,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -205,7 +205,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -225,7 +225,7 @@ Male
 
 `MOO_Cultist`
 
-**Pilgrim Sul** is a human in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Pilgrim Sul** is a human in [Moonrise Towers](../locations/moonrise-towers.md) in [Act Two](../quests/acts/act-two.md).
 
 > “ There's eyes in the dark... in the walls. Please stop looking at me. Please. „
 
@@ -235,8 +235,8 @@ Male
 
 ### Act Two
 
-Sul is in a side room at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) near [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra). He is part a group of new [Absolutist](https://bg3.wiki/wiki/Absolute) pilgrims, consisting of him and [Farimorn](https://bg3.wiki/wiki/Farimorn), [Iong](https://bg3.wiki/wiki/Iong), [Nalira](https://bg3.wiki/wiki/Nalira), and [Taima](https://bg3.wiki/wiki/Taima).
+Sul is in a side room at [Moonrise Towers](../locations/moonrise-towers.md) near [Araj Oblodra](araj-oblodra.md). He is part a group of new [Absolutist](../unsorted/absolute.md) pilgrims, consisting of him and [Farimorn](farimorn.md), [Iong](iong.md), [Nalira](nalira.md), and [Taima](taima.md).
 
 ## Bugs
 
-- If the party go to camp or change (i.e.,: going down stairs and returning) between defeating the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute) members at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and entering the rooftop, they may find Talli fighting against [Farimorn](https://bg3.wiki/wiki/Farimorn) and the other pilgrims of the Absolute [Iong](https://bg3.wiki/wiki/Iong), [Nalira](https://bg3.wiki/wiki/Nalira), Sul, and [Taima](https://bg3.wiki/wiki/Taima). It is not necessary to long rest at camp for this to occur; [Reported by several Steam users](https://steamcommunity.com/app/1086940/discussions/0/3819669231701481446/).
+- If the party go to camp or change (i.e.,: going down stairs and returning) between defeating the [Cult of the Absolute](../unsorted/absolute.md) members at [Moonrise Towers](../locations/moonrise-towers.md) and entering the rooftop, they may find Talli fighting against [Farimorn](farimorn.md) and the other pilgrims of the Absolute [Iong](iong.md), [Nalira](nalira.md), Sul, and [Taima](taima.md). It is not necessary to long rest at camp for this to occur; [Reported by several Steam users](https://steamcommunity.com/app/1086940/discussions/0/3819669231701481446/).

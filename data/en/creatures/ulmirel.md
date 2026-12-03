@@ -36,21 +36,21 @@ Female
 
 ### Faction
 
-[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+[Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 - Balanced
 - Tactician
@@ -91,7 +91,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -133,7 +133,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -149,7 +149,7 @@ Female
 
 `Githyanki_Child`
 
-**Ul'mirel** is a member of a new githyanki generation hatched and raised in the Crèche Y’llek during [Act One](https://bg3.wiki/wiki/Act_One).
+**Ul'mirel** is a member of a new githyanki generation hatched and raised in the Crèche Y’llek during [Act One](../quests/acts/act-one.md).
 
 > “ Sa'varsh Kethk won't let us do anything fun 'til we pass this test. I just want to learn how to crush someone's brain with my mind. Splat! „
 
@@ -159,6 +159,6 @@ Female
 
 ### Act One
 
-Ul'mirel and several other githyanki youths and children are training in the Crèche [Classroom](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Classroom). When the party arrive, Ul'mirel is one of the students watching their teacher, [Sa'varsh Kethk](https://bg3.wiki/wiki/Kethk), mock and kick the trainee [Youth Varrl](https://bg3.wiki/wiki/Varrl).
+Ul'mirel and several other githyanki youths and children are training in the Crèche [Classroom](../locations/creche-yllek.md). When the party arrive, Ul'mirel is one of the students watching their teacher, [Sa'varsh Kethk](kethk.md), mock and kick the trainee [Youth Varrl](varrl.md).
 
 After the spectacle, Ul'mirel wonders why Varrl did not fight back, and claims that standing there getting hit is "stupid".

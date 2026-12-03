@@ -40,29 +40,29 @@ Male
 
 ### Faction
 
-[Zhentarim](https://bg3.wiki/wiki/Zhentarim)
+[Zhentarim](../lore/zhentarim.md)
 
 ### Family
 
-[Garias](https://bg3.wiki/wiki/Garias) (younger sibling)
+[Garias](garias.md) (younger sibling)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)[1]
+[Ranger](../classes/ranger.md)[1]
 
 - Balanced
 - Explorer
@@ -120,7 +120,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -174,7 +174,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -228,7 +228,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -258,7 +258,7 @@ Male
 
 `PLA_ZhentarimTrader`
 
-**Brem** is a [trader](https://bg3.wiki/wiki/Trader) in the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Brem** is a [trader](../core-rules/traders.md) in the [Zhentarim Basement](../locations/zhentarim-basement.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Well don't you cut a fine figure. Want your portrait done? If you have the gold, my pet artist will make you a most heroical likeness. „
 
@@ -268,7 +268,7 @@ Male
 
 ### Act One
 
-Brem offers the interacting party member to have their portrait painted by [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras). The party can purchase Oscar's freedom, which advances [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist). Brem and [Garias](https://bg3.wiki/wiki/Garias) banter about Oscar and his art and family affairs.
+Brem offers the interacting party member to have their portrait painted by [Oskar Fevras](oskar-fevras.md). The party can purchase Oscar's freedom, which advances [Free the Artist](../quests/free-the-artist.md). Brem and [Garias](garias.md) banter about Oscar and his art and family affairs.
 
 ## Shop
 
@@ -278,17 +278,17 @@ Brem offers the interacting party member to have their portrait painted by [Oska
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire) | [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire) | 2-3 | Always |
-| [Dye Remover](https://bg3.wiki/wiki/Dye_Remover) | [Dye Remover](https://bg3.wiki/wiki/Dye_Remover) | 10 | Always |
-| [Rare Dye Subtable](https://bg3.wiki/wiki/Rare_Dye_Subtable) | [Rare Dye Subtable](https://bg3.wiki/wiki/Rare_Dye_Subtable) | 7 | Always |
-| [Shovel (item)](https://bg3.wiki/wiki/Shovel_(item)) | [Shovel (item)](https://bg3.wiki/wiki/Shovel_(item)) | 1 | Always |
-| [Thieves' Tools](https://bg3.wiki/wiki/Thieves%27_Tools) | [Thieves' Tools](https://bg3.wiki/wiki/Thieves%27_Tools) | 3 | Always |
-| [Trap Disarm Toolkit](https://bg3.wiki/wiki/Trap_Disarm_Toolkit) | [Trap Disarm Toolkit](https://bg3.wiki/wiki/Trap_Disarm_Toolkit) | 3 | Always |
-| [Gold](https://bg3.wiki/wiki/Gold) [2] | [Gold](https://bg3.wiki/wiki/Gold) [2] | 120 - 720 | Always |
+| [Alchemist's Fire](../items/consumables/alchemists-fire.md) | [Alchemist's Fire](../items/consumables/alchemists-fire.md) | 2-3 | Always |
+| [Dye Remover](../items/other/dye-remover.md) | [Dye Remover](../items/other/dye-remover.md) | 10 | Always |
+| [Rare Dye Subtable](../items/dyes/rare-dye-subtable.md) | [Rare Dye Subtable](../items/dyes/rare-dye-subtable.md) | 7 | Always |
+| [Shovel (item)](../items/other/shovel-item.md) | [Shovel (item)](../items/other/shovel-item.md) | 1 | Always |
+| [Thieves' Tools](../items/consumables/thieves-tools.md) | [Thieves' Tools](../items/consumables/thieves-tools.md) | 3 | Always |
+| [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md) | [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md) | 3 | Always |
+| [Gold](../items/other/gold.md) [2] | [Gold](../items/other/gold.md) [2] | 120 - 720 | Always |
 
 ### Coatings
 
-*Rolls 2-3 times on the [Coating Table](https://bg3.wiki/wiki/Coating_Table).*
+*Rolls 2-3 times on the [Coating Table](../items/tables/coating-table.md).*
 
 | Quantity | 2 | 3 |
 |---|---|---|
@@ -296,58 +296,58 @@ Brem offers the interacting party member to have their portrait painted by [Oska
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Oil Table](https://bg3.wiki/wiki/Oil_Table) | [Oil Table](https://bg3.wiki/wiki/Oil_Table) | 1 | 1/2 |
-| [Poison Table](https://bg3.wiki/wiki/Poison_Table) | [Poison Table](https://bg3.wiki/wiki/Poison_Table) | 1 | 1/2 |
+| [Oil Table](../items/tables/oil-table.md) | [Oil Table](../items/tables/oil-table.md) | 1 | 1/2 |
+| [Poison Table](../items/tables/poison-table.md) | [Poison Table](../items/tables/poison-table.md) | 1 | 1/2 |
 
 *The following is the contents of the Coating Table.*
 
-- [Arsonist's Oil](https://bg3.wiki/wiki/Arsonist%27s_Oil)
-- [Diluted Oil of Sharpness](https://bg3.wiki/wiki/Diluted_Oil_of_Sharpness)
-- [Oil of Accuracy](https://bg3.wiki/wiki/Oil_of_Accuracy)
-- [Oil of Bane](https://bg3.wiki/wiki/Oil_of_Bane)
-- [Oil of Combustion](https://bg3.wiki/wiki/Oil_of_Combustion)
-- [Oil of Diminution](https://bg3.wiki/wiki/Oil_of_Diminution)
-- [Wizardsbane Oil](https://bg3.wiki/wiki/Wizardsbane_Oil)
-- [Basic Poison](https://bg3.wiki/wiki/Basic_Poison)
-- [Crawler Mucus](https://bg3.wiki/wiki/Crawler_Mucus)
-- [Drow Poison](https://bg3.wiki/wiki/Drow_Poison)
-- [Malice](https://bg3.wiki/wiki/Malice)
-- [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin)
-- [Serpent Fang Toxin](https://bg3.wiki/wiki/Serpent_Fang_Toxin)
-- [Simple Toxin](https://bg3.wiki/wiki/Simple_Toxin)
-- [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin)
+- [Arsonist's Oil](../items/consumables/arsonists-oil.md)
+- [Diluted Oil of Sharpness](../items/consumables/diluted-oil-of-sharpness.md)
+- [Oil of Accuracy](../items/consumables/oil-of-accuracy.md)
+- [Oil of Bane](../items/consumables/oil-of-bane.md)
+- [Oil of Combustion](../items/consumables/oil-of-combustion.md)
+- [Oil of Diminution](../items/consumables/oil-of-diminution.md)
+- [Wizardsbane Oil](../items/consumables/wizardsbane-oil.md)
+- [Basic Poison](../items/consumables/basic-poison.md)
+- [Crawler Mucus](../items/consumables/crawler-mucus.md)
+- [Drow Poison](../items/consumables/drow-poison.md)
+- [Malice](../items/consumables/malice.md)
+- [Purple Worm Toxin](../items/consumables/purple-worm-toxin.md)
+- [Serpent Fang Toxin](../items/consumables/serpent-fang-toxin.md)
+- [Simple Toxin](../items/consumables/simple-toxin.md)
+- [Wyvern Toxin](../items/consumables/wyvern-toxin.md)
 
 ### Secret shop
 
-These items are added to Brem's trade inventory if [Zarys](https://bg3.wiki/wiki/Zarys) is spoken to after gaining Zarys' trust through [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment), which can be accomplished through delivering the unopened chest or by executing [Rugan](https://bg3.wiki/wiki/Rugan) after he betrays the Zhentarim. The party cannot first take the chest and spare Rugan if they wish to have any of the items below (the chest can be stolen from Zarys after). Without Zarys' approval, the items are unavailable to pickpocket, loot, or purchase.
+These items are added to Brem's trade inventory if [Zarys](zarys.md) is spoken to after gaining Zarys' trust through [Find the Missing Shipment](../quests/find-the-missing-shipment.md), which can be accomplished through delivering the unopened chest or by executing [Rugan](rugan.md) after he betrays the Zhentarim. The party cannot first take the chest and spare Rugan if they wish to have any of the items below (the chest can be stolen from Zarys after). Without Zarys' approval, the items are unavailable to pickpocket, loot, or purchase.
 
 *Corresponds to `PLA_ZhentarimTrader_Extra`*
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Dagger +1](https://bg3.wiki/wiki/Dagger_%2B1) | [Dagger +1](https://bg3.wiki/wiki/Dagger_%2B1) | 1 | Always |
-| [Giantbreaker](https://bg3.wiki/wiki/Giantbreaker) | [Giantbreaker](https://bg3.wiki/wiki/Giantbreaker) | 1 | Always |
-| [Gloves of Hail of Thorns](https://bg3.wiki/wiki/Gloves_of_Hail_of_Thorns) | [Gloves of Hail of Thorns](https://bg3.wiki/wiki/Gloves_of_Hail_of_Thorns) | 1 | Always |
-| [Gloves of Thievery](https://bg3.wiki/wiki/Gloves_of_Thievery) | [Gloves of Thievery](https://bg3.wiki/wiki/Gloves_of_Thievery) | 1 | Always |
-| [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1) | [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1) | 1 | Always |
-| [Magic Armour Trader Table](https://bg3.wiki/wiki/Magic_Armour_Trader_Table) | [Magic Armour Trader Table](https://bg3.wiki/wiki/Magic_Armour_Trader_Table) | 1 | Always |
-| [Martial Melee Weapon Subtable +1](https://bg3.wiki/wiki/Martial_Melee_Weapon_Subtable_%2B1) | [Martial Melee Weapon Subtable +1](https://bg3.wiki/wiki/Martial_Melee_Weapon_Subtable_%2B1) | 2 | Always |
-| [Potion of Invisibility](https://bg3.wiki/wiki/Potion_of_Invisibility) | [Potion of Invisibility](https://bg3.wiki/wiki/Potion_of_Invisibility) | 2-3 | Always |
-| [Rupturing Blade](https://bg3.wiki/wiki/Rupturing_Blade) | [Rupturing Blade](https://bg3.wiki/wiki/Rupturing_Blade) | 1 | Always |
-| [The Jolty Vest](https://bg3.wiki/wiki/The_Jolty_Vest) | [The Jolty Vest](https://bg3.wiki/wiki/The_Jolty_Vest) | 1 | Always |
-| [Titanstring Bow](https://bg3.wiki/wiki/Titanstring_Bow) | [Titanstring Bow](https://bg3.wiki/wiki/Titanstring_Bow) | 1 | Always |
+| [Dagger +1](../equipment/weapons/dagger-plus-1.md) | [Dagger +1](../equipment/weapons/dagger-plus-1.md) | 1 | Always |
+| [Giantbreaker](../equipment/weapons/giantbreaker.md) | [Giantbreaker](../equipment/weapons/giantbreaker.md) | 1 | Always |
+| [Gloves of Hail of Thorns](../equipment/handwear/gloves-of-hail-of-thorns.md) | [Gloves of Hail of Thorns](../equipment/handwear/gloves-of-hail-of-thorns.md) | 1 | Always |
+| [Gloves of Thievery](../equipment/handwear/gloves-of-thievery.md) | [Gloves of Thievery](../equipment/handwear/gloves-of-thievery.md) | 1 | Always |
+| [Longbow +1](../equipment/weapons/longbow-plus-1.md) | [Longbow +1](../equipment/weapons/longbow-plus-1.md) | 1 | Always |
+| [Magic Armour Trader Table](../items/tables/magic-armour-trader-table.md) | [Magic Armour Trader Table](../items/tables/magic-armour-trader-table.md) | 1 | Always |
+| [Martial Melee Weapon Subtable +1](../items/tables/martial-melee-weapon-subtable-plus-1.md) | [Martial Melee Weapon Subtable +1](../items/tables/martial-melee-weapon-subtable-plus-1.md) | 2 | Always |
+| [Potion of Invisibility](../items/consumables/potion-of-invisibility.md) | [Potion of Invisibility](../items/consumables/potion-of-invisibility.md) | 2-3 | Always |
+| [Rupturing Blade](../equipment/weapons/rupturing-blade.md) | [Rupturing Blade](../equipment/weapons/rupturing-blade.md) | 1 | Always |
+| [The Jolty Vest](../equipment/armour/the-jolty-vest.md) | [The Jolty Vest](../equipment/armour/the-jolty-vest.md) | 1 | Always |
+| [Titanstring Bow](../equipment/weapons/titanstring-bow.md) | [Titanstring Bow](../equipment/weapons/titanstring-bow.md) | 1 | Always |
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -355,11 +355,11 @@ Make a ranged attack with your equipped weapon.
 
 ## Related literature
 
-- [Toxin Recipe](https://bg3.wiki/wiki/Toxin_Recipe)
+- [Toxin Recipe](../items/books/toxin-recipe.md)
 
 ## Related quests
 
-- [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist)
+- [Free the Artist](../quests/free-the-artist.md)
 
 ## Idle banter
 
@@ -436,6 +436,6 @@ If the party freed Oskar:
 
 ## Notes and references
 
-1. ↑ Despite being a [ranger](https://bg3.wiki/wiki/Ranger) and having 3 [spell slots](https://bg3.wiki/wiki/Spell_Slot), Brem does not have any ranger abilities or spells to make use of.
+1. ↑ Despite being a [ranger](../classes/ranger.md) and having 3 [spell slots](../spells/spells.md), Brem does not have any ranger abilities or spells to make use of.
 2. ↑ Gold for a modest trader from levels 1 to 6
 3. ↑ 3.0 3.1 3.2 3.3 3.4 Dialogue file: [Act1/Plains/PLA_ZhentDungeon_Zhent03_AD_Zhent04](https://dialog.moxifer.com/dialog/Act1/Plains/PLA_ZhentDungeon_Zhent03_AD_Zhent04.html)

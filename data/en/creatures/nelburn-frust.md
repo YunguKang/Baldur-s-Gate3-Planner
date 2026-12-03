@@ -36,25 +36,25 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -104,9 +104,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -152,9 +152,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -200,9 +200,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -226,7 +226,7 @@ Male
 
 `BG_Commoner`
 
-**Nelburn Frust** is a [Baldurian](https://bg3.wiki/wiki/Baldur%27s_Gate) in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Nelburn Frust** is a [Baldurian](../locations/baldurs-gate.md) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Scarab scrap - DAMMIT! Can't you see I'm trying to concentrate? „
 
@@ -236,7 +236,7 @@ Male
 
 ### Act Three
 
-Nelburn Frust is standing near the entrance of [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee), attempting to activate an enchantment that he bought from [Helsik](https://bg3.wiki/wiki/Helsik). If interacting, Nelburn is frustrated that he cannot say the tongue twister "scarab sap" three times in a row.[1]
+Nelburn Frust is standing near the entrance of [Devil's Fee](../locations/devils-fee.md), attempting to activate an enchantment that he bought from [Helsik](helsik.md). If interacting, Nelburn is frustrated that he cannot say the tongue twister "scarab sap" three times in a row.[1]
 
 ## Idle banter
 
@@ -260,5 +260,5 @@ Nelburn can be heard talking to himself, repeatedly attempting the tongue twiste
 
 ## Notes and references
 
-1. ↑ This tongue twister is a [cultural reference](https://bg3.wiki/wiki/Cultural_references#Beetlejuice) to the Tim Burton film, *Beetlejuice.*
+1. ↑ This tongue twister is a [cultural reference](../lore/cultural-references.md) to the Tim Burton film, *Beetlejuice.*
 2. ↑ 2.0 2.1 Dialogue file: [Act3/LowerCity/LOW_ScarabSap_AD_Customer](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_ScarabSap_AD_Customer.html)

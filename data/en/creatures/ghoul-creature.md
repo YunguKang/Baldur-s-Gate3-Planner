@@ -20,7 +20,7 @@ wiki_categories:
 
 # Ghoul (creature)
 
-> This article is about the standard creature that can be encountered. For other uses, see [Ghoul (disambiguation)](https://bg3.wiki/wiki/Ghoul_(disambiguation)).
+> This article is about the standard creature that can be encountered. For other uses, see [Ghoul (disambiguation)](../disambiguation/ghoul-disambiguation.md).
 
 ## Ghoul
 
@@ -37,15 +37,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Ghoul](https://bg3.wiki/wiki/Ghoul)
+[Ghoul](../races/ghoul.md)
 
 - Balanced
 - Tactician
@@ -98,8 +98,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -149,8 +149,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -166,31 +166,31 @@ wiki_categories:
 
 `Ghoul`
 
-**Ghouls** are an [undead](https://bg3.wiki/wiki/Undead) creature in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Ghouls** are an [undead](../races/undead.md) creature in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Involvement
 
-Ghouls can be found on the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) during [Act One](https://bg3.wiki/wiki/Act_One), and as guards in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+Ghouls can be found on the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) during [Act One](../quests/acts/act-one.md), and as guards in [Moonrise Towers](../locations/moonrise-towers.md) during [Act Two](../quests/acts/act-two.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Ghoul)) (Action)
+[Claws](../features/actions/claws-ghoul.md) (Action)
 
-Lash out with deadly claws and possibly [Paralyse](https://bg3.wiki/wiki/Paralysed) the target.
+Lash out with deadly claws and possibly [Paralyse](../conditions/paralysed.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Devour](https://bg3.wiki/wiki/Devour_(Ghoul)) (Action)
+[Devour](../features/actions/devour-ghoul.md) (Action)
 
-Devour a [Downed](https://bg3.wiki/wiki/Downed) creature, killing it instantly.
+Devour a [Downed](../conditions/downed.md) creature, killing it instantly.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
 ### Immunities
 
-- [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)) conditions, such as [Charmed](https://bg3.wiki/wiki/Charmed) and [Dominated](https://bg3.wiki/wiki/Dominated)
-- [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)) conditions, such as [Poisoned](https://bg3.wiki/wiki/Poisoned) and [Nauseous](https://bg3.wiki/wiki/Nauseous)
+- [Charmed](../conditions/technical/charmed-status-group.md) conditions, such as [Charmed](../conditions/charmed.md) and [Dominated](../conditions/dominated.md)
+- [Poisoned](../conditions/technical/poisoned-status-group.md) conditions, such as [Poisoned](../conditions/poisoned.md) and [Nauseous](../conditions/nauseous.md)

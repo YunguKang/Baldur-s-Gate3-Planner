@@ -35,25 +35,25 @@ Male
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ### Hometown
 
-[Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+[Emerald Grove](../locations/emerald-grove.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Bear](https://bg3.wiki/wiki/Bear)
+[Bear](../races/bear.md)
 
 - Balanced
 - Explorer
@@ -111,7 +111,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -165,7 +165,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -219,7 +219,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -235,23 +235,23 @@ Male
 
 `Bear_Black`
 
-**Bosk** is a [Bear](https://bg3.wiki/wiki/Bear) in the [Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Bosk** is a [Bear](../races/bear.md) in the [Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Come on... all the druids can understand me, you can - why can't the man with the pen? „
 
-— Bosk, expressing a sentiment common to [Volo's](https://bg3.wiki/wiki/Volo) interviewees
+— Bosk, expressing a sentiment common to [Volo's](volo.md) interviewees
 
 ## Involvement
 
 ### Act One
 
-Bosk is in the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) with [Volo](https://bg3.wiki/wiki/Volo), attempting to recount his story to the bard. Unfortunately, Volo cannot understand him and instead draws a crude sketch of a bear disembowelling the [tieflings](https://bg3.wiki/wiki/Tiefling). The party can speak to Bosk with [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) and share their own story of how they arrived on the [Sword Coast](https://forgottenrealms.fandom.com/wiki/Sword_Coast). Bosk has a unique response for each [Origin](https://bg3.wiki/wiki/Origin).
+Bosk is in the [Sacred Pool](../locations/sacred-pool.md) with [Volo](volo.md), attempting to recount his story to the bard. Unfortunately, Volo cannot understand him and instead draws a crude sketch of a bear disembowelling the [tieflings](../races/tiefling.md). The party can speak to Bosk with [Speak with Animals](../spells/level-1/speak-with-animals.md) and share their own story of how they arrived on the [Sword Coast](https://forgottenrealms.fandom.com/wiki/Sword_Coast). Bosk has a unique response for each [Origin](../character-creation/origins.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Bear)) (Action)
+[Claws](../features/actions/claws-bear.md) (Action)
 
 Lash out with deadly claws.
 

@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -90,7 +90,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -132,7 +132,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -174,7 +174,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -198,7 +198,7 @@ Male
 
 `BG_Commoner_Poor`
 
-**Ormont** is intent on forming an employee strike in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Ormont** is intent on forming an employee strike in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ They grind you down to a nub in these parts. Work you into an early grave, then don't even send flowers to your widow. „
 
@@ -208,7 +208,7 @@ Male
 
 ### Act Three
 
-Ormont and [Tugelnhorn](https://bg3.wiki/wiki/Tugelnhorn) are members of the Harborhand crew. While Ormont is intent on striking, Tugelnhorn is wary that their living conditions will worsen. The pair are in the [Lower City](https://bg3.wiki/wiki/Lower_City), north of [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place).
+Ormont and [Tugelnhorn](tugelnhorn.md) are members of the Harborhand crew. While Ormont is intent on striking, Tugelnhorn is wary that their living conditions will worsen. The pair are in the [Lower City](../locations/lower-city.md), north of [Old Garlow's Place](../locations/old-garlows-place.md).
 
 ## Idle banter
 
@@ -232,9 +232,9 @@ Ormont and [Tugelnhorn](https://bg3.wiki/wiki/Tugelnhorn) are members of the Har
 -
   - **Tugelnhorn**: I know, but moaning isn't helping anyone, is it?
 -
-  - **Ormont**: Helps me - good to get it off your chest. Anyway, we just going to let [what's-his-name](https://bg3.wiki/wiki/Enver_Gortash) and his [toy soldiers](https://bg3.wiki/wiki/Steel_Watcher) take over the whole city?
+  - **Ormont**: Helps me - good to get it off your chest. Anyway, we just going to let [what's-his-name](enver-gortash.md) and his [toy soldiers](../races/steel-watcher.md) take over the whole city?
 -
-  - **Tugelnhorn**: He's not gone that far. Not even close. And if you keep talking the way you're talking, the [Fists](https://bg3.wiki/wiki/Flaming_Fist) will start breaking heads.
+  - **Tugelnhorn**: He's not gone that far. Not even close. And if you keep talking the way you're talking, the [Fists](../lore/flaming-fist.md) will start breaking heads.
 -
   - **Ormont**: Good - I might get some sleep if I took a crack on the noggin.
 

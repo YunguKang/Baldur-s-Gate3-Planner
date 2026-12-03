@@ -17,7 +17,7 @@ wiki_categories:
 
 # Harvard Willoughby (Nature's Vengeance)
 
-> Not to be confused with [Harvard Willoughby](https://bg3.wiki/wiki/Harvard_Willoughby)
+> Not to be confused with [Harvard Willoughby](harvard-willoughby.md)
 
 ## Harvard Willoughby
 
@@ -34,11 +34,11 @@ Nature's Vengeance
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 - Balanced
 - Explorer
@@ -198,72 +198,72 @@ Nature's Vengeance
 
 `WYR_MysterySpawn`
 
-**Harvard Willoughby** is a Lvl 1 [Sheep](https://bg3.wiki/wiki/Sheep) located in the Rivington [Campsite](https://bg3.wiki/wiki/Campsite), not to be confused with [Harvard Willoughby](https://bg3.wiki/wiki/Harvard_Willoughby), the human comedian found in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern). Harvard Willoughby (the sheep) can only be summoned if a series of non-quest-related tasks are completed, which are listed below.
+**Harvard Willoughby** is a Lvl 1 [Sheep](sheep.md) located in the Rivington [Campsite](../locations/campsite.md), not to be confused with [Harvard Willoughby](harvard-willoughby.md), the human comedian found in the [Elfsong Tavern](../locations/elfsong-tavern.md). Harvard Willoughby (the sheep) can only be summoned if a series of non-quest-related tasks are completed, which are listed below.
 
 ## Conditions for Appearance
 
-Three conditions must be met for Harvard Willloughby's summoning item, the Mysterious Egg, to appear in the Rivington [Campsite](https://bg3.wiki/wiki/Campsite).
+Three conditions must be met for Harvard Willloughby's summoning item, the Mysterious Egg, to appear in the Rivington [Campsite](../locations/campsite.md).
 
-1. [Harvard Willoughby](https://bg3.wiki/wiki/Harvard_Willoughby) (the human comedian), located in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern), must be dead.
-2. The party must ring the bell in the bell tower atop the Lower City Central Wall in the [Lower City](https://bg3.wiki/wiki/Lower_City), outside the entrance to the [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace).
-3. The party must ring the bell in the bell tower atop the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) in [Rivington](https://bg3.wiki/wiki/Rivington).
+1. [Harvard Willoughby](harvard-willoughby.md) (the human comedian), located in the [Elfsong Tavern](../locations/elfsong-tavern.md), must be dead.
+2. The party must ring the bell in the bell tower atop the Lower City Central Wall in the [Lower City](../locations/lower-city.md), outside the entrance to the [Szarr Palace](../locations/szarr-palace.md).
+3. The party must ring the bell in the bell tower atop the [Open Hand Temple](../locations/open-hand-temple.md) in [Rivington](../locations/rivington.md).
 
-These conditions can be met in any order, as long as [Harvard Willoughby](https://bg3.wiki/wiki/Harvard_Willoughby) (the human comedian) is dead before the second bell is rung. Once these conditions are met correctly, the Mysterious Egg will appear in the Rivington [Campsite](https://bg3.wiki/wiki/Campsite) in the Bird's Nest at X: 405 Y: -747.
+These conditions can be met in any order, as long as [Harvard Willoughby](harvard-willoughby.md) (the human comedian) is dead before the second bell is rung. Once these conditions are met correctly, the Mysterious Egg will appear in the Rivington [Campsite](../locations/campsite.md) in the Bird's Nest at X: 405 Y: -747.
 
-Interacting with the Mysterious Egg drops Harvard Willoughby from the sky. He is temporarily affected by [Feather Fall](https://bg3.wiki/wiki/Feather_Fall) during his descent, which is then removed. Since interacting with the Mysterious Egg requires melee distance, it should be noted that he likely falls directly on top of the interacting party member, dealing them bludgeoning damage. He then follows the party member as a controllable [summon](https://bg3.wiki/wiki/Summon). Until he is killed, he can be dismissed and resummoned by interacting with the Mysterious Egg again.
+Interacting with the Mysterious Egg drops Harvard Willoughby from the sky. He is temporarily affected by [Feather Fall](../spells/level-1/feather-fall.md) during his descent, which is then removed. Since interacting with the Mysterious Egg requires melee distance, it should be noted that he likely falls directly on top of the interacting party member, dealing them bludgeoning damage. He then follows the party member as a controllable [summon](../disambiguation/summon.md). Until he is killed, he can be dismissed and resummoned by interacting with the Mysterious Egg again.
 
 ## Combat
 
-Immediately upon the start of combat, Harvard Willoughby receives [Burning](https://bg3.wiki/wiki/Burning) condition. His immunity to fire damage renders this purely cosmetic. Once killed, he cannot be revived or re-summoned.
+Immediately upon the start of combat, Harvard Willoughby receives [Burning](../conditions/burning.md) condition. His immunity to fire damage renders this purely cosmetic. Once killed, he cannot be revived or re-summoned.
 
 ### Attacks and actions
 
-Every round, at the start of Harvard Willoughby's turn, a random number from 0-27 is rolled and added to the round number. When the combined total is 30, Harvard Willoughby will explode, dealing fire damage to all nearby creatures in a manner identical to using [Fireball](https://bg3.wiki/wiki/Fireball). Despite his immunity to fire damage, he is disintegrated in the process.
+Every round, at the start of Harvard Willoughby's turn, a random number from 0-27 is rolled and added to the round number. When the combined total is 30, Harvard Willoughby will explode, dealing fire damage to all nearby creatures in a manner identical to using [Fireball](../spells/level-3/fireball.md). Despite his immunity to fire damage, he is disintegrated in the process.
 
-[Call Lightning](https://bg3.wiki/wiki/Call_Lightning) (Action + Level 3 Spell Slot)
+[Call Lightning](../spells/level-3/call-lightning.md) (Action + Level 3 Spell Slot)
 
-Lightning strikes all targets within the area of effect for 3d10 [Lightning](https://bg3.wiki/wiki/Lightning) damage. Then for 10 turns, you can call down lightning again without expending a spell slot.
+Lightning strikes all targets within the area of effect for 3d10 [Lightning](../core-rules/damage-types/lightning.md) damage. Then for 10 turns, you can call down lightning again without expending a spell slot.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Entangle](https://bg3.wiki/wiki/Entangle) (Action + Level 1 Spell Slot)
+[Entangle](../spells/level-1/entangle.md) (Action + Level 1 Spell Slot)
 
-Vines sprout from the ground, turning it into [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) and possibly [Entangling](https://bg3.wiki/wiki/Entangled) creatures within.
+Vines sprout from the ground, turning it into [Difficult Terrain](../conditions/difficult-terrain.md) and possibly [Entangling](../conditions/entangled.md) creatures within.
 
 Entangled creatures cannot move. An ally can use its help action to try and tear away the vines.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 3 m (10 ft) Radius
 
-[Thorn Whip](https://bg3.wiki/wiki/Thorn_Whip) (Action)
+[Thorn Whip](../spells/level-0/thorn-whip.md) (Action)
 
 Pulls the creature 3 m (10 ft) closer to you.
 
 - Range: 9 m (30 ft)
 - Pulls: 3 m (10 ft)
 
-[Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike) (Action)
+[Unarmed Strike](../features/actions/unarmed-strike.md) (Action)
 
 Hit a target with your bare fists.
 
 - Melee: 1.5 m (5 ft)
 
-[Wall of Thorns](https://bg3.wiki/wiki/Wall_of_Thorns) (Action + Level 6 Spell Slot)
+[Wall of Thorns](../spells/level-6/wall-of-thorns.md) (Action + Level 6 Spell Slot)
 
-Create a wall of pliable, twisting thorns surrounded by [Entangling](https://bg3.wiki/wiki/Entangled) vines.
+Create a wall of pliable, twisting thorns surrounded by [Entangling](../conditions/entangled.md) vines.
 
-Creatures can move through the wall, but take 7d8 [Piercing](https://bg3.wiki/wiki/Piercing) damage per turn, their [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is quartered.
+Creatures can move through the wall, but take 7d8 [Piercing](../core-rules/damage-types/piercing.md) damage per turn, their [Movement Speed](../core-rules/resources.md) is quartered.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-Like most summons, he can also [Dash](https://bg3.wiki/wiki/Dash), [Jump](https://bg3.wiki/wiki/Jump), [Hide](https://bg3.wiki/wiki/Hide), and [Disengage](https://bg3.wiki/wiki/Disengage), and cannot [Throw](https://bg3.wiki/wiki/Throw), [Dip](https://bg3.wiki/wiki/Dip), [Shove](https://bg3.wiki/wiki/Shove), [Help](https://bg3.wiki/wiki/Help) or use an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon). Unlike most summons, he can use more [Consumables](https://bg3.wiki/wiki/Consumables), such as [Scrolls](https://bg3.wiki/wiki/Scrolls) and [Arrows](https://bg3.wiki/wiki/Arrows) (if equipped with a ranged weapon).
+Like most summons, he can also [Dash](../features/actions/dash.md), [Jump](../features/actions/jump.md), [Hide](../features/actions/hide.md), and [Disengage](../features/actions/disengage.md), and cannot [Throw](../features/actions/throw.md), [Dip](../features/actions/dip.md), [Shove](../features/actions/shove.md), [Help](../features/actions/help.md) or use an [Improvised Melee Weapon](../features/actions/improvised-melee-weapon.md). Unlike most summons, he can use more [Consumables](../items/consumables/consumables.md), such as [Scrolls](../items/consumables/scrolls.md) and [Arrows](../items/consumables/arrows.md) (if equipped with a ranged weapon).
 
 ## Notes
 
-- Attempting to harm him in camp makes all characters in the vicinity immediately hostile, similar to harming [Scratch](https://bg3.wiki/wiki/Scratch) or the [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub).
-- His Spell Save DC is Strength, which means a consistent way to increase it is to give him an [Elixir of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength) or an [Elixir of Cloud Giant Strength](https://bg3.wiki/wiki/Elixir_of_Cloud_Giant_Strength).
-- [Harvard Willoughby](https://bg3.wiki/wiki/Harvard_Willoughby) (the human comedian) has a DevComment in the internal files reading, "This is a tribute to our favorite sheep". This implies that Harvard Willoughby (Nature's Vengeance) came first.
+- Attempting to harm him in camp makes all characters in the vicinity immediately hostile, similar to harming [Scratch](scratch.md) or the [Owlbear Cub](owlbear-cub.md).
+- His Spell Save DC is Strength, which means a consistent way to increase it is to give him an [Elixir of Hill Giant Strength](../items/consumables/elixir-of-hill-giant-strength.md) or an [Elixir of Cloud Giant Strength](../items/consumables/elixir-of-cloud-giant-strength.md).
+- [Harvard Willoughby](harvard-willoughby.md) (the human comedian) has a DevComment in the internal files reading, "This is a tribute to our favorite sheep". This implies that Harvard Willoughby (Nature's Vengeance) came first.

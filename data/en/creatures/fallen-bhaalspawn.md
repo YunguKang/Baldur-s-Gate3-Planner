@@ -16,7 +16,7 @@ wiki_categories:
 
 # Fallen Bhaalspawn
 
-> This article is about the corpse in the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple). For the Dark Urge as playable character and the background of the Fallen Bhaalspawn, see [The Dark Urge (origin)](https://bg3.wiki/wiki/The_Dark_Urge_(origin)).
+> This article is about the corpse in the [Bhaal Temple](../locations/bhaal-temple.md). For the Dark Urge as playable character and the background of the Fallen Bhaalspawn, see [The Dark Urge (origin)](the-dark-urge-origin.md).
 
 |  | This article contains sensitive content, including brief descriptions of realistic or graphic violence, cruelty toward animals, and sexual violence. |
 |---|---|
@@ -32,21 +32,21 @@ wiki_categories:
 
 ### Family
 
-[Bhaal](https://bg3.wiki/wiki/Bhaal) ("father"/creator)<br>[Orin the Red](https://bg3.wiki/wiki/Orin_the_Red) (Bhaalspawn relative)<br>[Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev) (Bhaalspawn relative)<br>Unnamed foster parents<br>[Minsc](https://bg3.wiki/wiki/Minsc) ("uncle", determinant)
+[Bhaal](bhaal.md) ("father"/creator)<br>[Orin the Red](https://bg3.wiki/wiki/Orin_the_Red) (Bhaalspawn relative)<br>[Sarevok Anchev](sarevok-anchev.md) (Bhaalspawn relative)<br>Unnamed foster parents<br>[Minsc](minsc.md) ("uncle", determinant)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dragonborn](https://bg3.wiki/wiki/Dragonborn)
+[Dragonborn](../races/dragonborn.md)
 
 ### Subrace
 
@@ -54,7 +54,7 @@ wiki_categories:
 
 ### Deity
 
-[Bhaal](https://bg3.wiki/wiki/Bhaal)
+[Bhaal](bhaal.md)
 
 - Balanced
 - Explorer
@@ -104,12 +104,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Explorer Difficulty Stats
 
@@ -155,12 +155,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Tactician Difficulty Stats
 
@@ -206,12 +206,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Technical
 
@@ -227,32 +227,32 @@ wiki_categories:
 
 `Dragonborn_Commoner`
 
-| [The Dark Urge (Origin)](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) | Fallen Bhaalspawn |
+| [The Dark Urge (Origin)](the-dark-urge-origin.md) | Fallen Bhaalspawn |
 |---|---|
 
-The **Fallen Bhaalspawn** is a corpse in the [Temple of Bhaal](https://bg3.wiki/wiki/Temple_of_Bhaal) in Baldur's Gate 3.
+The **Fallen Bhaalspawn** is a corpse in the [Temple of Bhaal](../locations/bhaal-temple.md) in Baldur's Gate 3.
 
 ## Involvement
 
-If the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) is not selected as an [origin](https://bg3.wiki/wiki/Origin), a corpse labelled *Fallen Bhaalspawn* is next to [Orin's](https://bg3.wiki/wiki/Orin) bed inside the Chosen's Room at the back of the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple), and interacting with it prompts the player character to remark, *"Orin relished tormenting this poor soul."*
+If the [Dark Urge](the-dark-urge-origin.md) is not selected as an [origin](../character-creation/origins.md), a corpse labelled *Fallen Bhaalspawn* is next to [Orin's](orin.md) bed inside the Chosen's Room at the back of the [Bhaal Temple](../locations/bhaal-temple.md), and interacting with it prompts the player character to remark, *"Orin relished tormenting this poor soul."*
 
-The [Journal of Magthew Budj](https://bg3.wiki/wiki/Journal_of_Magthew_Budj) references Kressa's obsession with the "pet" she used for her experiments, and the plot to have it sent to the Nautiloid Ship can be found like it would be when the Dark Urge were selected as origin. Likewise, notes penned by the Dark Urge themself that refer to their collaboration with Gortash and a letter that berates Orin for her incompetence can be found regardless of whether the Dark Urge has been chosen as origin.
+The [Journal of Magthew Budj](../items/books/journal-of-magthew-budj.md) references Kressa's obsession with the "pet" she used for her experiments, and the plot to have it sent to the Nautiloid Ship can be found like it would be when the Dark Urge were selected as origin. Likewise, notes penned by the Dark Urge themself that refer to their collaboration with Gortash and a letter that berates Orin for her incompetence can be found regardless of whether the Dark Urge has been chosen as origin.
 
-These facts lead to the conclusion that the Fallen Bhaalspawn was the Dark Urge when not chosen as origin and therefore has the same [history](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)#Background) and [relationships](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)#Past_relationships) as the origin character.
+These facts lead to the conclusion that the Fallen Bhaalspawn was the Dark Urge when not chosen as origin and therefore has the same [history](the-dark-urge-origin.md) and [relationships](the-dark-urge-origin.md) as the origin character.
 
 ## Related literature
 
-- [Bhaal Butler's Checklist – Morning](https://bg3.wiki/wiki/Bhaal_Butler%27s_Checklist_%E2%80%93_Morning)
-- [Blood-Envy for the Unworthy](https://bg3.wiki/wiki/Blood-Envy_for_the_Unworthy)
-- [Clasped Book (Moonrise Towers)](https://bg3.wiki/wiki/Clasped_Book_(Moonrise_Towers))
-- [Concerning Orin the Red](https://bg3.wiki/wiki/Concerning_Orin_the_Red)
-- [Devil's Fee Observer's Report](https://bg3.wiki/wiki/Devil%27s_Fee_Observer%27s_Report)
-- [Journal of Magthew Budj](https://bg3.wiki/wiki/Journal_of_Magthew_Budj)
-- [Letter from Alfira](https://bg3.wiki/wiki/Letter_from_Alfira)
-- [Letter from Sarevok](https://bg3.wiki/wiki/Letter_from_Sarevok)
-- [Memoir Notes with Recent Addenda](https://bg3.wiki/wiki/Memoir_Notes_with_Recent_Addenda)
-- [Mistress of Souls' Research Log](https://bg3.wiki/wiki/Mistress_of_Souls%27_Research_Log)
-- [Prayer for Forgiveness](https://bg3.wiki/wiki/Prayer_for_Forgiveness)
-- [Report on Activities of Enver Gortash](https://bg3.wiki/wiki/Report_on_Activities_of_Enver_Gortash)
-- [Scrapbook of Letters](https://bg3.wiki/wiki/Scrapbook_of_Letters)
-- [Test Mission with Gortash](https://bg3.wiki/wiki/Test_Mission_with_Gortash)
+- [Bhaal Butler's Checklist – Morning](../items/books/bhaal-butlers-checklist-morning.md)
+- [Blood-Envy for the Unworthy](../items/books/blood-envy-for-the-unworthy.md)
+- [Clasped Book (Moonrise Towers)](../items/books/clasped-book-moonrise-towers.md)
+- [Concerning Orin the Red](../items/books/concerning-orin-the-red.md)
+- [Devil's Fee Observer's Report](../items/books/devils-fee-observers-report.md)
+- [Journal of Magthew Budj](../items/books/journal-of-magthew-budj.md)
+- [Letter from Alfira](../items/books/letter-from-alfira.md)
+- [Letter from Sarevok](../items/books/letter-from-sarevok.md)
+- [Memoir Notes with Recent Addenda](../items/books/memoir-notes-with-recent-addenda.md)
+- [Mistress of Souls' Research Log](../items/books/mistress-of-souls-research-log.md)
+- [Prayer for Forgiveness](../items/books/prayer-for-forgiveness.md)
+- [Report on Activities of Enver Gortash](../items/books/report-on-activities-of-enver-gortash.md)
+- [Scrapbook of Letters](../items/books/scrapbook-of-letters.md)
+- [Test Mission with Gortash](../items/books/test-mission-with-gortash.md)

@@ -21,7 +21,7 @@ wiki_categories:
 
 # Nansi Gretta
 
-> Not to be confused with [Gretta](https://bg3.wiki/wiki/Gretta)
+> Not to be confused with [Gretta](gretta.md)
 
 ## Nansi Gretta
 
@@ -38,25 +38,25 @@ Female
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Occupation
 
-Owner of [The Bibliophile](https://bg3.wiki/wiki/The_Bibliophile)
+Owner of [The Bibliophile](../locations/the-bibliophile.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -110,7 +110,7 @@ Owner of [The Bibliophile](https://bg3.wiki/wiki/The_Bibliophile)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -160,7 +160,7 @@ Owner of [The Bibliophile](https://bg3.wiki/wiki/The_Bibliophile)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -210,7 +210,7 @@ Owner of [The Bibliophile](https://bg3.wiki/wiki/The_Bibliophile)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -230,9 +230,9 @@ Owner of [The Bibliophile](https://bg3.wiki/wiki/The_Bibliophile)
 
 `LOW_SteepsTrader_BooksAndScrolls`
 
-**Nansi Gretta** is a character in [Act Three](https://bg3.wiki/wiki/Act_Three) who owns [The Bibliophile](https://bg3.wiki/wiki/The_Bibliophile), a bookstore in the [Lower City](https://bg3.wiki/wiki/Lower_City) X: -109 Y: -123.
+**Nansi Gretta** is a character in [Act Three](../quests/acts/act-three.md) who owns [The Bibliophile](../locations/the-bibliophile.md), a bookstore in the [Lower City](../locations/lower-city.md) X: -109 Y: -123.
 
-> “ My stall's no [Candlekeep](https://bg3.wiki/wiki/Candlekeep) Library, I'll admit. But I've got a few nice finds tucked away. „
+> “ My stall's no [Candlekeep](../lore/candlekeep.md) Library, I'll admit. But I've got a few nice finds tucked away. „
 
 — Nansi Gretta
 
@@ -240,35 +240,35 @@ Owner of [The Bibliophile](https://bg3.wiki/wiki/The_Bibliophile)
 
 ### Act Three
 
-Nansi Gretta sells [books](https://bg3.wiki/wiki/Books) and [scrolls](https://bg3.wiki/wiki/Scrolls), including [Scrolls of Revivify](https://bg3.wiki/wiki/Scroll_of_Revivify). Nansi donated several copies of Lord Gortash's memoirs to the refugees at Baldur's Gate, as recorded in the [Donation Record](https://bg3.wiki/wiki/Donation_Record).
+Nansi Gretta sells [books](../lore/books.md) and [scrolls](../items/consumables/scrolls.md), including [Scrolls of Revivify](../items/consumables/scroll-of-revivify.md). Nansi donated several copies of Lord Gortash's memoirs to the refugees at Baldur's Gate, as recorded in the [Donation Record](../items/books/donation-record.md).
 
-Her [Attitude](https://bg3.wiki/wiki/Attitude) towards the party often changes depending on the outcome of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses).
+Her [Attitude](../core-rules/attitude.md) towards the party often changes depending on the outcome of [Stop the Presses](../quests/stop-the-presses.md).
 
 ## Loot
 
-- [Bookshop Chest Key](https://bg3.wiki/wiki/Bookshop_Chest_Key)
+- [Bookshop Chest Key](../items/other/bookshop-chest-key.md)
 
 ## Store
 
 *Corresponds to `LOW_SteepsTrader_BooksAndScrolls`*
 
-- [Scroll of Revivify](https://bg3.wiki/wiki/Scroll_of_Revivify)
-- Various [Books](https://bg3.wiki/wiki/Books) including:
-  - [A History of the Flaming Fist](https://bg3.wiki/wiki/A_History_of_the_Flaming_Fist)
-  - [One Night in Nashkel](https://bg3.wiki/wiki/One_Night_in_Nashkel)
-  - [Scaled Scions of Abeir](https://bg3.wiki/wiki/Scaled_Scions_of_Abeir)
-  - [Yoshimo is Willing](https://bg3.wiki/wiki/Yoshimo_is_Willing)
-- Various [Scrolls](https://bg3.wiki/wiki/Scrolls)
+- [Scroll of Revivify](../items/consumables/scroll-of-revivify.md)
+- Various [Books](../lore/books.md) including:
+  - [A History of the Flaming Fist](../items/books/a-history-of-the-flaming-fist.md)
+  - [One Night in Nashkel](../items/books/one-night-in-nashkel.md)
+  - [Scaled Scions of Abeir](../items/books/scaled-scions-of-abeir.md)
+  - [Yoshimo is Willing](../items/books/yoshimo-is-willing.md)
+- Various [Scrolls](../items/consumables/scrolls.md)
 
 ## Related literature
 
-- [Dinner at Candlekeep?](https://bg3.wiki/wiki/Dinner_at_Candlekeep%3F)
-- [Donation Record](https://bg3.wiki/wiki/Donation_Record)
-- [Letter from Morgan](https://bg3.wiki/wiki/Letter_from_Morgan)
-- [Manuscript](https://bg3.wiki/wiki/Manuscript)
-- [The Bibliophile Recommends](https://bg3.wiki/wiki/The_Bibliophile_Recommends)
-- [To Baldur's Gate Book Club, with apologies](https://bg3.wiki/wiki/To_Baldur%27s_Gate_Book_Club,_with_apologies)
+- [Dinner at Candlekeep?](../items/books/dinner-at-candlekeep.md)
+- [Donation Record](../items/books/donation-record.md)
+- [Letter from Morgan](../items/books/letter-from-morgan.md)
+- [Manuscript](../items/books/manuscript.md)
+- [The Bibliophile Recommends](../items/books/the-bibliophile-recommends.md)
+- [To Baldur's Gate Book Club, with apologies](../items/books/to-baldurs-gate-book-club-with-apologies.md)
 
 ## Notes
 
-- Nansi Gretta is an exceptionally easy trader to steal from because she is alone in an isolated room. Her stash of scrolls are potentially valuable, and can include [Globe of Invulnerability](https://bg3.wiki/wiki/Scroll_of_Globe_of_Invulnerability) or [Otiluke's Freezing Sphere](https://bg3.wiki/wiki/Scroll_of_Otiluke%27s_Freezing_Sphere).
+- Nansi Gretta is an exceptionally easy trader to steal from because she is alone in an isolated room. Her stash of scrolls are potentially valuable, and can include [Globe of Invulnerability](../items/consumables/scroll-of-globe-of-invulnerability.md) or [Otiluke's Freezing Sphere](../items/consumables/scroll-of-otilukes-freezing-sphere.md).

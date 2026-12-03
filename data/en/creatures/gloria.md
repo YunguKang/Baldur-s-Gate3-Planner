@@ -36,15 +36,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -206,7 +206,7 @@ Female
 
 `BG_Commoner`
 
-**Gloria** is a [human](https://bg3.wiki/wiki/Human) commoner. She is at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Gloria** is a [human](../races/human.md) commoner. She is at the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ You should consider a career in law enforcement - or show business. „
 
@@ -214,4 +214,4 @@ Female
 
 ## Involvement
 
-Gloria is visiting the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington). She is a member of the audience near the stage where [Dribbles](https://bg3.wiki/wiki/Dribbles) is doing a comedy routine.
+Gloria is visiting the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md). She is a member of the audience near the stage where [Dribbles](dribbles.md) is doing a comedy routine.

@@ -40,15 +40,15 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-Orc](https://bg3.wiki/wiki/Half-Orc) or [Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf) or [Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Half-Orc](../races/half-orc.md) or [Gold Dwarf](../races/dwarf.md) or [Tiefling](../races/tiefling.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -102,11 +102,11 @@ Medium
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Master: All In**](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In)When attacking with a melee weapon you are [proficient](https://bg3.wiki/wiki/Proficient) with and are wielding in both hands, [attack rolls](https://bg3.wiki/wiki/Attack_rolls) take a -5 penalty, but their damage increases by 10.
-- [**Great Weapon Master: Bonus Attack**](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack)Upon landing a [crit](https://bg3.wiki/wiki/Critical_hit) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Master: All In**](../features/passive/great-weapon-master-all-in.md)When attacking with a melee weapon you are [proficient](../core-rules/proficiency.md) with and are wielding in both hands, [attack rolls](../core-rules/attacks.md) take a -5 penalty, but their damage increases by 10.
+- [**Great Weapon Master: Bonus Attack**](../features/passive/great-weapon-master-bonus-attack.md)Upon landing a [crit](../core-rules/critical-hit.md) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](../core-rules/resources.md).
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -156,11 +156,11 @@ Medium
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Master: All In**](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In)When attacking with a melee weapon you are [proficient](https://bg3.wiki/wiki/Proficient) with and are wielding in both hands, [attack rolls](https://bg3.wiki/wiki/Attack_rolls) take a -5 penalty, but their damage increases by 10.
-- [**Great Weapon Master: Bonus Attack**](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack)Upon landing a [crit](https://bg3.wiki/wiki/Critical_hit) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Master: All In**](../features/passive/great-weapon-master-all-in.md)When attacking with a melee weapon you are [proficient](../core-rules/proficiency.md) with and are wielding in both hands, [attack rolls](../core-rules/attacks.md) take a -5 penalty, but their damage increases by 10.
+- [**Great Weapon Master: Bonus Attack**](../features/passive/great-weapon-master-bonus-attack.md)Upon landing a [crit](../core-rules/critical-hit.md) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](../core-rules/resources.md).
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -210,11 +210,11 @@ Medium
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Master: All In**](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In)When attacking with a melee weapon you are [proficient](https://bg3.wiki/wiki/Proficient) with and are wielding in both hands, [attack rolls](https://bg3.wiki/wiki/Attack_rolls) take a -5 penalty, but their damage increases by 10.
-- [**Great Weapon Master: Bonus Attack**](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack)Upon landing a [crit](https://bg3.wiki/wiki/Critical_hit) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Master: All In**](../features/passive/great-weapon-master-all-in.md)When attacking with a melee weapon you are [proficient](../core-rules/proficiency.md) with and are wielding in both hands, [attack rolls](../core-rules/attacks.md) take a -5 penalty, but their damage increases by 10.
+- [**Great Weapon Master: Bonus Attack**](../features/passive/great-weapon-master-bonus-attack.md)Upon landing a [crit](../core-rules/critical-hit.md) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](../core-rules/resources.md).
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -282,7 +282,7 @@ Medium
 
 `BG_Guard`
 
-**Watcher Guardians** are summonable allies during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain), using their great weapon mastery to protect the city against the [Absolutist forces'](https://bg3.wiki/wiki/Absolute) incursion.[1]
+**Watcher Guardians** are summonable allies during [Confront the Elder Brain](../quests/confront-the-elder-brain.md), using their great weapon mastery to protect the city against the [Absolutist forces'](../unsorted/absolute.md) incursion.[1]
 
 > “ The City Watch will join you! „
 
@@ -292,17 +292,17 @@ Medium
 
 ### Act Three
 
-During the initial battle for [High Hall](https://bg3.wiki/wiki/High_Hall), a large force of infiltrated [Absolutist cultists](https://bg3.wiki/wiki/Absolute) coming from the [Upper City Sewers](https://bg3.wiki/wiki/Upper_City_Sewers) destroyed and routed the [City Watch](https://bg3.wiki/wiki/City_Watch) away from the keep, forcing what's left of the Watch to flee.[2] Faced with severe casualties, what remains of the disposable City Watch forces available to retake High Hall are in the form of a small squad of Watcher Guardians under [Constable Valeria's](https://bg3.wiki/wiki/Valeria) orders, and an incohesive [group of panicked Watchmen](https://bg3.wiki/wiki/Watchman_Gyordi)[3] attempting to escape the High Hall's courtyard.[4]
+During the initial battle for [High Hall](../locations/high-hall.md), a large force of infiltrated [Absolutist cultists](../unsorted/absolute.md) coming from the [Upper City Sewers](https://bg3.wiki/wiki/Upper_City_Sewers) destroyed and routed the [City Watch](https://bg3.wiki/wiki/City_Watch) away from the keep, forcing what's left of the Watch to flee.[2] Faced with severe casualties, what remains of the disposable City Watch forces available to retake High Hall are in the form of a small squad of Watcher Guardians under [Constable Valeria's](valeria.md) orders, and an incohesive [group of panicked Watchmen](https://bg3.wiki/wiki/Watchman_Gyordi)[3] attempting to escape the High Hall's courtyard.[4]
 
-These Watcher Guardians can be summoned with the [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) variant, [The Watch](https://bg3.wiki/wiki/The_Watch_(class_action)) if Valeria has been saved and is an ally present for the final battle. Summons a male [half-orc](https://bg3.wiki/wiki/Half-orc), a female [tiefling](https://bg3.wiki/wiki/Tiefling), and a female [gold dwarf](https://bg3.wiki/wiki/Gold_dwarf) to fight at the party's side.
+These Watcher Guardians can be summoned with the [Gather Your Allies](../features/actions/gather-your-allies-class-action.md) variant, [The Watch](../features/actions/the-watch-class-action.md) if Valeria has been saved and is an ally present for the final battle. Summons a male [half-orc](../races/half-orc.md), a female [tiefling](../races/tiefling.md), and a female [gold dwarf](../races/dwarf.md) to fight at the party's side.
 
 ## Combat
 
-Watcher Guardians are potent melee [fighters](https://bg3.wiki/wiki/Fighter) capable of taking a generous amount of heat thanks to their high [Armour Class](https://bg3.wiki/wiki/Armour_Class) and HP pool, as well as dishing significant damage thanks to their [Great Weapon Master: All In](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In) passive.
+Watcher Guardians are potent melee [fighters](../classes/fighter.md) capable of taking a generous amount of heat thanks to their high [Armour Class](../core-rules/armour-class.md) and HP pool, as well as dishing significant damage thanks to their [Great Weapon Master: All In](../features/passive/great-weapon-master-all-in.md) passive.
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greatsword](https://bg3.wiki/wiki/Greatsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatsword](../equipment/weapons/greatsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -310,13 +310,13 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Greatsword](https://bg3.wiki/wiki/Greatsword)
-- [Helmet](https://bg3.wiki/wiki/Helmet)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
+- [Greatsword](../equipment/weapons/greatsword.md)
+- [Helmet](../equipment/headwear/helmet.md)
+- [Plate Armour](../equipment/armour/plate-armour.md)
 
 ## Notes and references
 
 1. ↑ Some members of this archetype may have slightly different passives, movement speed, weight, and size due to being members of different races.
-2. ↑ There are several other Watcher Guardian dead bodies strewn throughout the courtyard of [High Hall](https://bg3.wiki/wiki/High_Hall), some of them being dyed in inconsistent schemes of blue and yellow, and blue and red hues.
-3. ↑ The summonable Watcher Guardians have identical stats to these named Watchmen seen running away from the courtyard, those being [Gyordi](https://bg3.wiki/wiki/Gyordi), [Ebber](https://bg3.wiki/wiki/Ebber), [Fry](https://bg3.wiki/wiki/Fry), and [Goodge](https://bg3.wiki/wiki/Goodge). However, these named Watchmen' armour resemble that of the [Breastplate +1](https://bg3.wiki/wiki/Breastplate_%2B1) dyed in blue, brown, and black colours, rather than the armour specifically designed for [The Watch](https://bg3.wiki/wiki/City_Watch) that the Watcher Guardians and the Dead Watchmen wear.
-4. ↑ [Lewis Morell's](https://bg3.wiki/wiki/Lewis_Morell) [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) dialogue.
+2. ↑ There are several other Watcher Guardian dead bodies strewn throughout the courtyard of [High Hall](../locations/high-hall.md), some of them being dyed in inconsistent schemes of blue and yellow, and blue and red hues.
+3. ↑ The summonable Watcher Guardians have identical stats to these named Watchmen seen running away from the courtyard, those being [Gyordi](gyordi.md), [Ebber](ebber.md), [Fry](fry.md), and [Goodge](goodge.md). However, these named Watchmen' armour resemble that of the [Breastplate +1](../equipment/armour/breastplate-plus-1.md) dyed in blue, brown, and black colours, rather than the armour specifically designed for [The Watch](https://bg3.wiki/wiki/City_Watch) that the Watcher Guardians and the Dead Watchmen wear.
+4. ↑ [Lewis Morell's](lewis-morell.md) [Speak with Dead](../spells/level-3/speak-with-dead.md) dialogue.

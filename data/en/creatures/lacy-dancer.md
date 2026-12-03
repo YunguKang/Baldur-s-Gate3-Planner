@@ -37,25 +37,25 @@ Female
 
 ### Faction
 
-[Zhentarim](https://bg3.wiki/wiki/Zhentarim)
+[Zhentarim](../lore/zhentarim.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
-[Wood elf](https://bg3.wiki/wiki/Wood_elf)
+[Wood elf](../races/elf.md)
 
 - Balanced
 - Explorer
@@ -113,9 +113,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -169,9 +169,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -225,9 +225,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -243,7 +243,7 @@ Female
 
 `LOW_Guildhall_Swarm_Melee_Elf`
 
-**Lacy Dancer** is an [elven](https://bg3.wiki/wiki/Elf) member of the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) who can be found in the [Guildhall](https://bg3.wiki/wiki/Guildhall), during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Lacy Dancer** is an [elven](../races/elf.md) member of the [Zhentarim](../lore/zhentarim.md) who can be found in the [Guildhall](../locations/guildhall.md), during [Act Three](../quests/acts/act-three.md).
 
 > “ The Guild and the Network have been circling like stray dogs for years. 'Bout time we lay down together. „
 
@@ -251,13 +251,13 @@ Female
 
 ## Involvement
 
-Lacy can be found in the [Guildhall](https://bg3.wiki/wiki/Guildhall). When [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow), [Boss Friol](https://bg3.wiki/wiki/Friol), or [Trinoda](https://bg3.wiki/wiki/Trinoda) attempts to take over the Guildhall, Lacy joins the fight alongside her Zhentarim allies against the Guild. Siding against the Zhentarim ends in Lacy's demise, or in her disappearance if she is knocked out.
+Lacy can be found in the [Guildhall](../locations/guildhall.md). When [Roah Moonglow](roah-moonglow.md), [Boss Friol](friol.md), or [Trinoda](trinoda.md) attempts to take over the Guildhall, Lacy joins the fight alongside her Zhentarim allies against the Guild. Siding against the Zhentarim ends in Lacy's demise, or in her disappearance if she is knocked out.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Shortsword](https://bg3.wiki/wiki/Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Shortsword](../equipment/weapons/shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -265,10 +265,10 @@ Make a melee attack with your equipped weapon.
 
 ## Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Shortsword](https://bg3.wiki/wiki/Shortsword)
-- [Up at the Sky](https://bg3.wiki/wiki/Up_at_the_Sky)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Shortsword](../equipment/weapons/shortsword.md)
+- [Up at the Sky](../items/books/up-at-the-sky.md)
 
 ## Related quests
 
-- [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke)
+- [Aid the Underduke](../quests/aid-the-underduke.md)

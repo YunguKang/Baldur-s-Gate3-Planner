@@ -37,25 +37,25 @@ Female
 
 ### Faction
 
-[Cult of Bhaal](https://bg3.wiki/wiki/Bhaal)
+[Cult of Bhaal](bhaal.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Night Blade](https://bg3.wiki/wiki/Night_Blade)
+[Night Blade](night-blade.md)
 
 - Balanced
 - Explorer
@@ -113,12 +113,12 @@ Female
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -172,12 +172,12 @@ Female
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -231,12 +231,12 @@ Female
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -252,7 +252,7 @@ Female
 
 `Human_Cultist_Bhaal_NightBlade`
 
-**Cilarea** is a member of the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal), found in the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern) in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Cilarea** is a member of the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal), found in the [Abandoned Cistern](../locations/abandoned-cistern.md) in the [Lower City Sewers](../locations/lower-city-sewers.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Bhaal below... it's the false Chosen. One who would die by our hand is unworthy indeed. „
 
@@ -260,19 +260,19 @@ Female
 
 ## Involvement
 
-Cilarea guards the Sluice Gate in [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern) with [Barnz](https://bg3.wiki/wiki/Barnz) and [Kevo Phogge](https://bg3.wiki/wiki/Kevo_Phogge). Getting close to her triggers a fight.
+Cilarea guards the Sluice Gate in [Abandoned Cistern](../locations/abandoned-cistern.md) with [Barnz](barnz.md) and [Kevo Phogge](kevo-phogge.md). Getting close to her triggers a fight.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Off-Hand Attack (Melee)](https://bg3.wiki/wiki/Off-Hand_Attack_(Melee)) (Bonus Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Off-Hand Attack (Melee)](../features/actions/off-hand-attack-melee.md) (Bonus Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your off-hand weapon.
 
@@ -280,8 +280,8 @@ Make a melee attack with your off-hand weapon.
 
 ### Notable loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger) - 3x
-- [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb)
+- [Dagger](../equipment/weapons/dagger.md) - 3x
+- [Smokepowder Bomb](../items/consumables/smokepowder-bomb.md)
 
 ## Idle banter
 
@@ -295,7 +295,7 @@ Make a melee attack with your off-hand weapon.
 [1]
 
 -
-  - **Barnz**: The [Stone Lord](https://bg3.wiki/wiki/Stone_Lord) has proven an effective instrument. A surprise, that he was not drawn to worship [Lord Bhaal](https://bg3.wiki/wiki/Bhaal).
+  - **Barnz**: The [Stone Lord](https://bg3.wiki/wiki/Stone_Lord) has proven an effective instrument. A surprise, that he was not drawn to worship [Lord Bhaal](bhaal.md).
 -
   - **Cilarea**: He is a berserker. His life has been spent worshipping our Lord whether he wills it or not.
 
@@ -304,12 +304,12 @@ Make a melee attack with your off-hand weapon.
 -
   - **Barnz**: The Faceless grows weary of her current form - did you see her this morning?
 -
-  - **Cilarea**: Slashing at her own face in the mirror. [Doppelgangers](https://bg3.wiki/wiki/Doppelganger) are not meant to wear the same skin for too long - especially one so offensive to our Lord as *that* one.
+  - **Cilarea**: Slashing at her own face in the mirror. [Doppelgangers](../races/doppelganger.md) are not meant to wear the same skin for too long - especially one so offensive to our Lord as *that* one.
 
 [1]
 
 -
-  - **Barnz**: How many of her Faceless has [Lady Orin](https://bg3.wiki/wiki/Orin) sent out to walk among us?
+  - **Barnz**: How many of her Faceless has [Lady Orin](orin.md) sent out to walk among us?
 -
   - **Cilarea**: That is not for us to know, brother. Any of devoted we speak to might be one of them - or the Lady Orin herself.
 

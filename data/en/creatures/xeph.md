@@ -37,25 +37,25 @@ Female
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Hometown
 
-[Elturel](https://bg3.wiki/wiki/Elturel) (former)
+[Elturel](../lore/elturel.md) (former)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
@@ -113,9 +113,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -165,9 +165,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -217,9 +217,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -239,7 +239,7 @@ Female
 
 `DEN_Refugee`
 
-**Xeph** is one of the tiefling refugees seeking shelter at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Xeph** is one of the tiefling refugees seeking shelter at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md).
 
 > “ We could help each other - fight the goblins together. Instead these fools are trying to chase us away! „
 
@@ -249,17 +249,17 @@ Female
 
 ### Act One
 
-Xeph is part of the tiefling mob attempting to interrupt the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)) at the entrance to the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool).
+Xeph is part of the tiefling mob attempting to interrupt the [Rite of Thorns](../lore/rite-of-thorns-ritual.md) at the entrance to the [Sacred Pool](../locations/sacred-pool.md).
 
 ### Act Two
 
-If Xeph survives through Act One, her murdered corpse is in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) at X: -9 Y: 54 among the tiefling refugees who did not make it to the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn).
+If Xeph survives through Act One, her murdered corpse is in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) at X: -9 Y: 54 among the tiefling refugees who did not make it to the [Last Light Inn](../locations/last-light-inn.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike) (Action)
+[Unarmed Strike](../features/actions/unarmed-strike.md) (Action)
 
 Hit a target with your bare fists.
 
@@ -267,5 +267,5 @@ Hit a target with your bare fists.
 
 ## Related quests
 
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
+- [Save the Refugees](../quests/save-the-refugees.md)

@@ -45,7 +45,7 @@ The Moonmaiden<br>Our Lady of Silver
 
 > “ Selûne guides us through the night. She is the moon, the stars her tears. Her sister tries to douse her light, But she protects us from our fears. „
 
-— [A is for Azuth, and other Gods XI](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_XI)
+— [A is for Azuth, and other Gods XI](../items/books/a-is-for-azuth-and-other-gods-xi.md)
 
 ## Overview
 
@@ -53,83 +53,83 @@ The Lady of Silver presides over the moon, stars, and navigation. Her power over
 
 ## Blessings
 
-- [Blessing of Selûne](https://bg3.wiki/wiki/Blessing_of_Sel%C3%BBne)
+- [Blessing of Selûne](../conditions/blessing-of-selune.md)
 
 ## Related locations
 
 - [Blighted Village](../meta/blighted-village.md)
-- [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple)
+- [Defiled Temple](../locations/defiled-temple.md)
 - [Last Light Inn](../locations/last-light-inn.md)
 - [Last Light Inn - Cellar](../locations/last-light-inn.md)
 - [Moonrise Towers](../locations/moonrise-towers.md)
 - [Owlbear Nest](../locations/owlbear-nest.md)
-- [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town)
+- [Reithwin Town](../locations/reithwin-town.md)
 - [Selûnite Outpost](../locations/selunite-outpost.md)
 - [Shattered Sanctum](../locations/shattered-sanctum.md)
 - [Stormshore Tabernacle](../locations/stormshore-tabernacle.md)
 
 ## Related characters
 
-- [Arnell Hallowleaf](https://bg3.wiki/wiki/Arnell_Hallowleaf)
+- [Arnell Hallowleaf](arnell-hallowleaf.md)
 - [Dame Aylin](aylin.md)
-- [Emmeline Hallowleaf](https://bg3.wiki/wiki/Emmeline_Hallowleaf)
+- [Emmeline Hallowleaf](emmeline-hallowleaf.md)
 - [Isobel](isobel.md)
-- [Morfred](https://bg3.wiki/wiki/Infernal_Mason)
+- [Morfred](infernal-mason.md)
 - [Shadowheart](shadowheart.md)
 
 ## Related items
 
 - [Amulet of Selûne's Chosen](../equipment/amulets/amulet-of-selunes-chosen.md)
-- [Crescent Moon Earring](https://bg3.wiki/wiki/Crescent_Moon_Earring)
-- [Diamond](https://bg3.wiki/wiki/Diamond)
-- [Idol of Selûne](https://bg3.wiki/wiki/Idol_of_Sel%C3%BBne)
+- [Crescent Moon Earring](../items/other/crescent-moon-earring.md)
+- [Diamond](../items/other/diamond.md)
+- [Idol of Selûne](../items/other/idol-of-selune.md)
 - [Moon Devotion Robe](../equipment/armour/moon-devotion-robe.md)
 - [Moondrop Pendant](../equipment/amulets/moondrop-pendant.md)
 - [Moonlight Glaive](../equipment/weapons/moonlight-glaive.md)
 - [Selûnite Amulet](../equipment/amulets/selunite-amulet.md)
-- [Selûnite Key](https://bg3.wiki/wiki/Sel%C3%BBnite_Key)
-- [Selûnite Necklace](https://bg3.wiki/wiki/Sel%C3%BBnite_Necklace)
+- [Selûnite Key](../items/other/selunite-key.md)
+- [Selûnite Necklace](../items/other/selunite-necklace.md)
 - [Selûnite Robe](../equipment/armour/selunite-robe.md)
 - [Selûne's Spear of Night](../equipment/weapons/selunes-spear-of-night.md)
-- [Silver Glass](https://bg3.wiki/wiki/Silver_Glass)
+- [Silver Glass](../items/other/silver-glass.md)
 - [Staff of the Moonmaiden](../equipment/weapons/staff-of-the-moonmaiden.md)
 
 ## Related objects
 
-- [Moonstone](https://bg3.wiki/wiki/Moonstone)
+- [Moonstone](../world/moonstone.md)
 
 ## Related literature
 
-- [A is for Azuth, and other Gods XI](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_XI)
-- [An Open Heresy](https://bg3.wiki/wiki/An_Open_Heresy)
-- [Ancient Selûnite Journal](https://bg3.wiki/wiki/Ancient_Sel%C3%BBnite_Journal)
-- [Damaged Journal](https://bg3.wiki/wiki/Damaged_Journal)
-- [Dwarf's Poem](https://bg3.wiki/wiki/Dwarf's_Poem)
-- [Crimes of the Moonmaiden](https://bg3.wiki/wiki/Crimes_of_the_Moonmaiden)
-- [Faded Logbook (Selûnite, 124)](https://bg3.wiki/wiki/Faded_Logbook_(Sel%C3%BBnite,_124))
-- [Faded Logbook (Selûnite, 182)](https://bg3.wiki/wiki/Faded_Logbook_(Sel%C3%BBnite,_182))
-- [Household Prayer](https://bg3.wiki/wiki/Household_Prayer)
-- [In Search of the Nightsong](https://bg3.wiki/wiki/In_Search_of_the_Nightsong)
-- [Innkeeper's Journal](https://bg3.wiki/wiki/Innkeeper's_Journal)
-- [Investigation Notes](https://bg3.wiki/wiki/Investigation_Notes)
-- [Isobel's Diary](https://bg3.wiki/wiki/Isobel's_Diary)
-- [Letter to Ketheric](https://bg3.wiki/wiki/Letter_to_Ketheric)
-- [Logbook of Sendings](https://bg3.wiki/wiki/Logbook_of_Sendings)
-- [Lunar Dark Lies](https://bg3.wiki/wiki/Lunar_Dark_Lies)
-- [Magical Histories, Volume 1: The Origins of Mystra](https://bg3.wiki/wiki/Magical_Histories,_Volume_1:_The_Origins_of_Mystra)
-- [Note (Infernal Mason)](https://bg3.wiki/wiki/Note_(Infernal_Mason))
-- [Selûne's Devotee](https://bg3.wiki/wiki/Sel%C3%BBne's_Devotee)
-- [Selûnite Journal](https://bg3.wiki/wiki/Sel%C3%BBnite_Journal)
-- [Selûnite Prayer Book](https://bg3.wiki/wiki/Sel%C3%BBnite_Prayer_Book)
-- [Selûnite Prayer Sheet](https://bg3.wiki/wiki/Sel%C3%BBnite_Prayer_Sheet)
-- [Selûnite Rite](https://bg3.wiki/wiki/Sel%C3%BBnite_Rite)
-- [Tattered Notes](https://bg3.wiki/wiki/Tattered_Notes)
-- [The Approachable East, Vol. 3](https://bg3.wiki/wiki/The_Approachable_East,_Vol._3)
-- [The Genesis of Selûne and Shar](https://bg3.wiki/wiki/The_Genesis_of_Sel%C3%BBne_and_Shar)
-- [The War between Selûne and Shar](https://bg3.wiki/wiki/The_War_between_Sel%C3%BBne_and_Shar)
-- [Traveller's Guide to the Sword Coast Vol. IV: The Risen Road](https://bg3.wiki/wiki/Traveller's_Guide_to_the_Sword_Coast_Vol._IV:_The_Risen_Road)
-- [Yearning for the Moon](https://bg3.wiki/wiki/Yearning_for_the_Moon)
+- [A is for Azuth, and other Gods XI](../items/books/a-is-for-azuth-and-other-gods-xi.md)
+- [An Open Heresy](../items/books/an-open-heresy.md)
+- [Ancient Selûnite Journal](../items/books/ancient-selunite-journal.md)
+- [Damaged Journal](../items/books/damaged-journal.md)
+- [Dwarf's Poem](../items/books/dwarfs-poem.md)
+- [Crimes of the Moonmaiden](../items/books/crimes-of-the-moonmaiden.md)
+- [Faded Logbook (Selûnite, 124)](../items/books/faded-logbook-selunite-124.md)
+- [Faded Logbook (Selûnite, 182)](../items/books/faded-logbook-selunite-182.md)
+- [Household Prayer](../items/books/household-prayer.md)
+- [In Search of the Nightsong](../items/books/in-search-of-the-nightsong.md)
+- [Innkeeper's Journal](../items/books/innkeepers-journal.md)
+- [Investigation Notes](../items/books/investigation-notes.md)
+- [Isobel's Diary](../items/books/isobels-diary.md)
+- [Letter to Ketheric](../items/books/letter-to-ketheric.md)
+- [Logbook of Sendings](../items/books/logbook-of-sendings.md)
+- [Lunar Dark Lies](../items/books/lunar-dark-lies.md)
+- [Magical Histories, Volume 1: The Origins of Mystra](../items/books/magical-histories-volume-1-the-origins-of-mystra.md)
+- [Note (Infernal Mason)](../items/books/note-infernal-mason.md)
+- [Selûne's Devotee](../items/books/selunes-devotee.md)
+- [Selûnite Journal](../items/books/selunite-journal.md)
+- [Selûnite Prayer Book](../items/books/selunite-prayer-book.md)
+- [Selûnite Prayer Sheet](../items/books/selunite-prayer-sheet.md)
+- [Selûnite Rite](../items/books/selunite-rite.md)
+- [Tattered Notes](../items/books/tattered-notes.md)
+- [The Approachable East, Vol. 3](../items/books/the-approachable-east-vol-3.md)
+- [The Genesis of Selûne and Shar](../items/books/the-genesis-of-selune-and-shar.md)
+- [The War between Selûne and Shar](../items/books/the-war-between-selune-and-shar.md)
+- [Traveller's Guide to the Sword Coast Vol. IV: The Risen Road](../items/books/travellers-guide-to-the-sword-coast-vol-iv-the-risen-road.md)
+- [Yearning for the Moon](../items/books/yearning-for-the-moon.md)
 
 ## Related quests
 
-- [Investigate the Selûnite Resistance](https://bg3.wiki/wiki/Investigate_the_Sel%C3%BBnite_Resistance)
+- [Investigate the Selûnite Resistance](../quests/investigate-the-selunite-resistance.md)

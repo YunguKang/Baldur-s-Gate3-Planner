@@ -40,7 +40,7 @@ Female
 
 ### Hometown
 
-[Elturel](https://bg3.wiki/wiki/Elturel)
+[Elturel](../lore/elturel.md)
 
 ### Occupation
 
@@ -50,15 +50,15 @@ Fisher
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -108,11 +108,11 @@ Fisher
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -158,11 +158,11 @@ Fisher
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -208,11 +208,11 @@ Fisher
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -232,13 +232,13 @@ Fisher
 
 `WLD_CRA_Corpse_Fisher`
 
-**Ellie**, named in-game as **Dead Fisher**, was a fisher who died on the [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Ellie**, named in-game as **Dead Fisher**, was a fisher who died on the [Ravaged Beach](../locations/ravaged-beach.md) in [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Ellie's corpse is south of the Overgrown Ruins X: 276 Y: 298. The party can commune with her corpse using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead), which reveals that [intellect devourers](https://bg3.wiki/wiki/Intellect_Devourer) likely killed her after the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) crash.
+Ellie's corpse is south of the Overgrown Ruins X: 276 Y: 298. The party can commune with her corpse using [Speak with Dead](../spells/level-3/speak-with-dead.md), which reveals that [intellect devourers](intellect-devourer.md) likely killed her after the [Nautiloid](../locations/nautiloid.md) crash.
 
 ## Speak with Dead
 
@@ -246,8 +246,8 @@ Ellie's corpse is south of the Overgrown Ruins X: 276 Y: 298. The party can comm
 
 - Who are you?
   -
-    - **Dead Fisher**: Ellie... fisherwoman... [Elturel](https://bg3.wiki/wiki/Elturel)...
-    - Elturel? Are we close to [the city](https://bg3.wiki/wiki/Baldur%27s_Gate)?
+    - **Dead Fisher**: Ellie... fisherwoman... [Elturel](../lore/elturel.md)...
+    - Elturel? Are we close to [the city](../locations/baldurs-gate.md)?
       -
         - **Dead Fisher**: No... upriver... too far...
 

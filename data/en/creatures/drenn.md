@@ -35,25 +35,25 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Tracker](https://bg3.wiki/wiki/Goblin_Tracker)
+[Goblin Tracker](goblin-tracker.md)
 
 - Balanced
 - Explorer
@@ -112,8 +112,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -167,8 +167,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -222,9 +222,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -278,9 +278,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -304,7 +304,7 @@ Female
 
 `GOB_Goblin_Generic`
 
-**Drenn** is a [goblin](https://bg3.wiki/wiki/Goblin) who can be met at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Drenn** is a [goblin](../races/goblin.md) who can be met at [Moonrise Towers](../locations/moonrise-towers.md) in [Act Two](../quests/acts/act-two.md).
 
 > “ You creaking old bag of shit! „
 
@@ -314,9 +314,9 @@ Female
 
 ### Act Two
 
-Drenn can be found at Moonrise Towers undergoing a trial by [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) for her failures, if [Minthara](https://bg3.wiki/wiki/Minthara) or [Fezzerk](https://bg3.wiki/wiki/Fezzerk) do not survive [Act One](https://bg3.wiki/wiki/Act_One). In this case Drenn is accompanied by [Darra](https://bg3.wiki/wiki/Darra) and [Racha](https://bg3.wiki/wiki/Racha).
+Drenn can be found at Moonrise Towers undergoing a trial by [Ketheric Thorm](ketheric-thorm.md) for her failures, if [Minthara](minthara.md) or [Fezzerk](fezzerk.md) do not survive [Act One](../quests/acts/act-one.md). In this case Drenn is accompanied by [Darra](darra.md) and [Racha](racha.md).
 
-When the party approach the throne room in Moonrise Towers, a cutscene is triggered with Ketheric and [Z'rell](https://bg3.wiki/wiki/Z%27rell). Drenn claims that she and other subjects of the trial obeyed all orders. She offers explanations if Minthara or Fezzerk are not present.
+When the party approach the throne room in Moonrise Towers, a cutscene is triggered with Ketheric and [Z'rell](zrell.md). Drenn claims that she and other subjects of the trial obeyed all orders. She offers explanations if Minthara or Fezzerk are not present.
 
 Z'rell and Ketheric provide their opposing opinion and ask the player character to evaluate the goblins' loyalty to the Absolute. Regardless of their response, Ketheric orders the goblins to be killed. Outraged, Drenn insults Ketheric, snatches a halberd from a guard, and hurls it into Ketheric's chest.
 
@@ -328,11 +328,11 @@ It is not possible for the party to speak with any of the goblins outside of the
 
 ### Attacks and actions
 
-[Nimble Escape](https://bg3.wiki/wiki/Nimble_Escape) (Bonus Action)
+[Nimble Escape](../features/actions/nimble-escape.md) (Bonus Action)
 
-Retreat safely: moving won't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+Retreat safely: moving won't provoke [Opportunity Attacks](../features/passive/opportunity-attack.md).
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Goblin Bow](../equipment/weapons/goblin-bow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -340,12 +340,12 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow)
+- [Goblin Bow](../equipment/weapons/goblin-bow.md)
 
 ## Related literature
 
-- [Note to Self](https://bg3.wiki/wiki/Note_to_Self)
+- [Note to Self](../items/books/note-to-self.md)
 
 ## Notes
 
-- While the trial suggests the subjected goblins were receiving orders and reporting back to Minthara, they seem to belong to the few goblins not fully entangled in the cult of the Absolute. After Drenn attacks Ketheric, Z'rell takes it as a personal mistake and says that "she is an unbeliever and outside her control". Also, in [Note to Self](https://bg3.wiki/wiki/Note_to_Self) carried by [Racha](https://bg3.wiki/wiki/Racha), Drenn is referred to as a "faker".
+- While the trial suggests the subjected goblins were receiving orders and reporting back to Minthara, they seem to belong to the few goblins not fully entangled in the cult of the Absolute. After Drenn attacks Ketheric, Z'rell takes it as a personal mistake and says that "she is an unbeliever and outside her control". Also, in [Note to Self](../items/books/note-to-self.md) carried by [Racha](racha.md), Drenn is referred to as a "faker".

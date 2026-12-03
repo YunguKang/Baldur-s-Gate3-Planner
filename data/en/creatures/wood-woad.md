@@ -89,14 +89,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Regeneration**](https://bg3.wiki/wiki/Regeneration_(condition))• The Wood Woad regains 10 [Hit Points](../core-rules/hit-points.md) if it walks through a vine surface, unless it recently took [Fire](../core-rules/damage-types/fire.md) damage.
+- [**Regeneration**](../conditions/regeneration-condition.md)• The Wood Woad regains 10 [Hit Points](../core-rules/hit-points.md) if it walks through a vine surface, unless it recently took [Fire](../core-rules/damage-types/fire.md) damage.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Magic Club**](https://bg3.wiki/wiki/Magic_Club)In the Wood Woad's hand, a common [club](../equipment/weapons/club.md) becomes magical and deals 3d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md)[DRS](../core-rules/damage-mechanics.md) damage extra.
+- [**Magic Club**](../features/passive/magic-club.md)In the Wood Woad's hand, a common [club](../equipment/weapons/club.md) becomes magical and deals 3d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md)[DRS](../core-rules/damage-mechanics.md) damage extra.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Regeneration**](https://bg3.wiki/wiki/Regeneration)The wood woad regains 10 hit points if it walks through a vine surface, unless it recently took [Fire](../core-rules/damage-types/fire.md) damage.
+- [**Regeneration**](../features/passive/regeneration.md)The wood woad regains 10 hit points if it walks through a vine surface, unless it recently took [Fire](../core-rules/damage-types/fire.md) damage.
 
 ## Explorer Difficulty Stats
 
@@ -142,14 +142,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Regeneration**](https://bg3.wiki/wiki/Regeneration_(condition))• The Wood Woad regains 10 [Hit Points](../core-rules/hit-points.md) if it walks through a vine surface, unless it recently took [Fire](../core-rules/damage-types/fire.md) damage.
+- [**Regeneration**](../conditions/regeneration-condition.md)• The Wood Woad regains 10 [Hit Points](../core-rules/hit-points.md) if it walks through a vine surface, unless it recently took [Fire](../core-rules/damage-types/fire.md) damage.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Magic Club**](https://bg3.wiki/wiki/Magic_Club)In the Wood Woad's hand, a common [club](../equipment/weapons/club.md) becomes magical and deals 3d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md)[DRS](../core-rules/damage-mechanics.md) damage extra.
+- [**Magic Club**](../features/passive/magic-club.md)In the Wood Woad's hand, a common [club](../equipment/weapons/club.md) becomes magical and deals 3d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md)[DRS](../core-rules/damage-mechanics.md) damage extra.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Regeneration**](https://bg3.wiki/wiki/Regeneration)The wood woad regains 10 hit points if it walks through a vine surface, unless it recently took [Fire](../core-rules/damage-types/fire.md) damage.
+- [**Regeneration**](../features/passive/regeneration.md)The wood woad regains 10 hit points if it walks through a vine surface, unless it recently took [Fire](../core-rules/damage-types/fire.md) damage.
 
 ## Tactician Difficulty Stats
 
@@ -195,14 +195,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Regeneration**](https://bg3.wiki/wiki/Regeneration_(condition))• The Wood Woad regains 10 [Hit Points](../core-rules/hit-points.md) if it walks through a vine surface, unless it recently took [Fire](../core-rules/damage-types/fire.md) damage.
+- [**Regeneration**](../conditions/regeneration-condition.md)• The Wood Woad regains 10 [Hit Points](../core-rules/hit-points.md) if it walks through a vine surface, unless it recently took [Fire](../core-rules/damage-types/fire.md) damage.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Magic Club**](https://bg3.wiki/wiki/Magic_Club)In the Wood Woad's hand, a common [club](../equipment/weapons/club.md) becomes magical and deals 3d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md)[DRS](../core-rules/damage-mechanics.md) damage extra.
+- [**Magic Club**](../features/passive/magic-club.md)In the Wood Woad's hand, a common [club](../equipment/weapons/club.md) becomes magical and deals 3d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md)[DRS](../core-rules/damage-mechanics.md) damage extra.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Regeneration**](https://bg3.wiki/wiki/Regeneration)The wood woad regains 10 hit points if it walks through a vine surface, unless it recently took [Fire](../core-rules/damage-types/fire.md) damage.
+- [**Regeneration**](../features/passive/regeneration.md)The wood woad regains 10 hit points if it walks through a vine surface, unless it recently took [Fire](../core-rules/damage-types/fire.md) damage.
 
 ## Technical
 
@@ -228,7 +228,7 @@ wiki_categories:
 
 ### Act One
 
-Two Wood woads are in the [Sunlit Wetlands](../locations/sunlit-wetlands.md) in [Act One](../quests/acts/act-one.md). They guard the secluded island of the [Decrepit Sanctuary](https://bg3.wiki/wiki/Decrepit_Sanctuary) with [Ancient Mud Mephits](https://bg3.wiki/wiki/Ancient_Mud_Mephit).
+Two Wood woads are in the [Sunlit Wetlands](../locations/sunlit-wetlands.md) in [Act One](../quests/acts/act-one.md). They guard the secluded island of the [Decrepit Sanctuary](https://bg3.wiki/wiki/Decrepit_Sanctuary) with [Ancient Mud Mephits](ancient-mud-mephit.md).
 
 ## Combat
 
@@ -242,7 +242,7 @@ Hit an enemy with all your might to deal damage and possibly [Daze](../condition
 - Range: Normal weapon range
 - Recharge: [Short rest](../core-rules/resting.md)
 
-[Entangle](https://bg3.wiki/wiki/Entangle_(Wood_Woad)) (Action)
+[Entangle](../spells/level-1/entangle-wood-woad.md) (Action)
 
 Create a vine surface, slowing down creatures, possibly [Entangling](../conditions/entangled.md) them.
 
@@ -261,14 +261,14 @@ Make a melee attack with your equipped weapon.
 - [Twisting Branch](../equipment/weapons/twisting-branch.md)
 - [Weavemoss](../items/other/weavemoss.md)
 - [Wood Bark](../items/other/wood-bark.md)
-- [Wood Woad Shield](https://bg3.wiki/wiki/Wood_Woad_Shield)
+- [Wood Woad Shield](../equipment/shields/wood-woad-shield.md)
 
 ### Tactics
 
-Fire damage is needed to prevent wood woads from regenerating every turn. However, fire can spread to nearby party members via [Entangle](https://bg3.wiki/wiki/Entangle_(Wood_Woad)). It is recommended to include members who are resistant to fire damage such as [Karlach](karlach.md) or by applying [Elixir of Fire Resistance](../items/consumables/elixir-of-fire-resistance.md).
+Fire damage is needed to prevent wood woads from regenerating every turn. However, fire can spread to nearby party members via [Entangle](../spells/level-1/entangle-wood-woad.md). It is recommended to include members who are resistant to fire damage such as [Karlach](karlach.md) or by applying [Elixir of Fire Resistance](../items/consumables/elixir-of-fire-resistance.md).
 
 ## Notes
 
-- Wood woads can be summoned by [Fallen Lover](https://bg3.wiki/wiki/Fallen_Lover), a unique ability of [Conjure Woodland Being](../spells/level-4/conjure-woodland-being.md).
+- Wood woads can be summoned by [Fallen Lover](../features/actions/fallen-lover.md), a unique ability of [Conjure Woodland Being](../spells/level-4/conjure-woodland-being.md).
 - Wood woads have two near identical versions of Entangle (`Target_Entangle_WoodWoad` and `Target_Entangle_WoodWoad_Hardcore`) which differ only in the radius of the area of effect. Conjured wood woads have both versions added to the hotbar.
 - Wood woads have a darkvision range of 18 m (60 ft) instead of the normal 12 m (40 ft) shown in the [Darkvision](../features/passive/darkvision.md) passive.

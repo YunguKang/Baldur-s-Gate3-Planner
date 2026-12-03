@@ -89,10 +89,10 @@ wiki_categories:
 
 ## Features
 
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Hellish Rebuke**](https://bg3.wiki/wiki/Hellish_Rebuke_(passive_feature))React to your next attacker with flames that deal 2d10 [Fire](../core-rules/damage-types/fire.md).
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Hellish Rebuke**](../features/passive/hellish-rebuke-passive-feature.md)React to your next attacker with flames that deal 2d10 [Fire](../core-rules/damage-types/fire.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
 ## Explorer Difficulty Stats
 
@@ -134,10 +134,10 @@ wiki_categories:
 
 ## Features
 
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Hellish Rebuke**](https://bg3.wiki/wiki/Hellish_Rebuke_(passive_feature))React to your next attacker with flames that deal 2d10 [Fire](../core-rules/damage-types/fire.md).
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Hellish Rebuke**](../features/passive/hellish-rebuke-passive-feature.md)React to your next attacker with flames that deal 2d10 [Fire](../core-rules/damage-types/fire.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
 **Fire Myrmidons** are a type of [Elemental](../races/elemental.md) creature that can be transformed into via [Combat Wild Shape](../features/actions/combat-wild-shape.md), or summoned with the spell [Conjure Elemental](../spells/level-5/conjure-elemental.md).
 
@@ -161,20 +161,20 @@ Lash out with a blazing strike and possibly [Burn](../conditions/burning.md) you
 
 - Melee: 1.5 m (5 ft)
 
-[Myrmidon's Immolation](https://bg3.wiki/wiki/Myrmidon's_Immolation) (Action)
+[Myrmidon's Immolation](../features/actions/myrmidons-immolation.md) (Action)
 
 Ignite with incandescent, primordial flames that [Hasten](../conditions/hastened-condition.md) you.
 
 - Range: Self
 
-[Cinderous Swipe](https://bg3.wiki/wiki/Cinderous_Swipe) (Action) – [Scimitar of Cinder](../equipment/weapons/scimitar-of-cinder.md)
+[Cinderous Swipe](../features/actions/cinderous-swipe.md) (Action) – [Scimitar of Cinder](../equipment/weapons/scimitar-of-cinder.md)
 
 Create a blooming cone of fire as you swipe at a foe.
 
 - [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Cone
 
-[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)
+[Elemental Warp](../features/actions/elemental-warp.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 

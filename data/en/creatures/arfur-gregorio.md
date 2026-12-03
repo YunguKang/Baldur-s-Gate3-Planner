@@ -36,7 +36,7 @@ Male
 
 ### Hometown
 
-[Arfur's Mansion](https://bg3.wiki/wiki/Arfur%27s_Mansion), [Rivington](https://bg3.wiki/wiki/Rivington)
+[Arfur's Mansion](../locations/arfurs-mansion.md), [Rivington](../locations/rivington.md)
 
 ### Occupation
 
@@ -46,15 +46,15 @@ Toymaker
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 
@@ -106,7 +106,7 @@ Toymaker
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -130,44 +130,44 @@ Toymaker
 
 `BG_Commoner_Wealthy`
 
-**Arfur Gregorio** is a human in *Baldur's Gate 3*. He is a toymaker living in [Rivington](https://bg3.wiki/wiki/Rivington), in his house [Arfur's Mansion](https://bg3.wiki/wiki/Arfur%27s_Mansion). He has a mildly flamboyant personality and questionable business partners.
+**Arfur Gregorio** is a human in *Baldur's Gate 3*. He is a toymaker living in [Rivington](../locations/rivington.md), in his house [Arfur's Mansion](../locations/arfurs-mansion.md). He has a mildly flamboyant personality and questionable business partners.
 
 > “ I still haven't lived down my last experience with the drow twins and I fear they won't have forgotten my little mishap. „
 
-— Arfur Gregorio on [Nym](https://bg3.wiki/wiki/Nym_Orlith) and [Sorn](https://bg3.wiki/wiki/Sorn_Orlith)
+— Arfur Gregorio on [Nym](nym-orlith.md) and [Sorn](sorn-orlith.md)
 
 ## Involvement
 
 ### Act Three
 
-> Main article: [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys)
+> Main article: [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md)
 
-Arfur is first located outside his mansion in [Rivington](https://bg3.wiki/wiki/Rivington) at X: 13 Y: -92; the dandy incensed that refugee squatters have taken up residence. He has hired [Guild](https://bg3.wiki/wiki/The_Guild) thugs led by [Zenovia Dawg](https://bg3.wiki/wiki/Zenovia_Dawg) to evict them. The party can solve the quarrel with words or violence.
+Arfur is first located outside his mansion in [Rivington](../locations/rivington.md) at X: 13 Y: -92; the dandy incensed that refugee squatters have taken up residence. He has hired [Guild](../lore/the-guild.md) thugs led by [Zenovia Dawg](zenovia-dawg.md) to evict them. The party can solve the quarrel with words or violence.
 
 Persuading Arfur to allow the refugee squatters to stay in his home earns the following inspiration:
 
-- [Finders Keepers](https://bg3.wiki/wiki/Urchin#Finders_Keepers) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
-- [Needs of the Many](https://bg3.wiki/wiki/Acolyte#Needs_of_the_Many) ([Acolyte](https://bg3.wiki/wiki/Acolyte) background)
-- [Securing Hospitality](https://bg3.wiki/wiki/Folk_Hero#Securing_Hospitality) ([Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background)
+- [Finders Keepers](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background)
+- [Needs of the Many](../backgrounds/acolyte.md) ([Acolyte](../backgrounds/acolyte.md) background)
+- [Securing Hospitality](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background)
 
 Ending the dispute with any outcome earns the inspiration:
 
-- [Exerting Judgement](https://bg3.wiki/wiki/Noble#Exerting_Judgement) ([Noble](https://bg3.wiki/wiki/Noble) background)
+- [Exerting Judgement](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background)
 
-Through additional [ability checks](https://bg3.wiki/wiki/Ability_check) it is revealed that Arfur wants his house back to protect the secret in the basement. This starts the quest [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys).
+Through additional [ability checks](../core-rules/abilities.md) it is revealed that Arfur wants his house back to protect the secret in the basement. This starts the quest [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md).
 
-His basement contains proof, in the [Blackmail Letter](https://bg3.wiki/wiki/Blackmail_Letter), that he has been blackmailed to stuff toys with [Smokepowder](https://bg3.wiki/wiki/Smokepowder) and donate them to the refugees. Following the encounter outside his mansion, he retreats to [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) at X: 23 Y: 74, where the party can further interrogate him to revealing his extortioners. He points to [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) as their headquarters and provides the party with an [Archducal Coronation - Admission Pass](https://bg3.wiki/wiki/Archducal_Coronation_-_Admission_Pass).
+His basement contains proof, in the [Blackmail Letter](../items/books/blackmail-letter.md), that he has been blackmailed to stuff toys with [Smokepowder](../disambiguation/smokepowder.md) and donate them to the refugees. Following the encounter outside his mansion, he retreats to [Sharess' Caress](../locations/sharess-caress.md) at X: 23 Y: 74, where the party can further interrogate him to revealing his extortioners. He points to [Felogyr's Fireworks](../locations/felogyrs-fireworks.md) as their headquarters and provides the party with an [Archducal Coronation - Admission Pass](../items/books/archducal-coronation-admission-pass.md).
 
 Should a party member manage to explore the basement before speaking with him and discover the Blackmail Letter, he can be confronted about the matter (after Zenovia has been dealt with) without having to wait to speak with him at Sharess' Caress.
 
 The party can leave him alone at this point, further extort him for his gold, convince him to turn himself in, or kill him outright in the name of justice.
 
-Interaction with Arfur after the [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys) quest has been progressed may grant one or more of the following inspirations:
+Interaction with Arfur after the [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md) quest has been progressed may grant one or more of the following inspirations:
 
-- [Child Safety](https://bg3.wiki/wiki/Urchin#Child_Safety) ([Urchin](https://bg3.wiki/wiki/Urchin) background) - for accusing Arfur of rigging the toys, regardless of demanding anything else from him
-- [Innocence Lost](https://bg3.wiki/wiki/Folk_Hero#Innocence_Lost) ([Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background) - for accusing Arfur of rigging the toys, regardless of demanding anything else from him
-- [Price of Freedom](https://bg3.wiki/wiki/Criminal#Price_of_Freedom) ([Criminal](https://bg3.wiki/wiki/Criminal) background) - for accusing Arfur and extorting money from him
-- [Stuffed Bears in the Closet](https://bg3.wiki/wiki/Charlatan#Stuffed_Bears_in_the_Closet) ([Charlatan](https://bg3.wiki/wiki/Charlatan) background) - for accusing and blackmailing Arfur
+- [Child Safety](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background) - for accusing Arfur of rigging the toys, regardless of demanding anything else from him
+- [Innocence Lost](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background) - for accusing Arfur of rigging the toys, regardless of demanding anything else from him
+- [Price of Freedom](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background) - for accusing Arfur and extorting money from him
+- [Stuffed Bears in the Closet](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background) - for accusing and blackmailing Arfur
 
 If Arfur leaves for the prison, he dies there. His corpse is in the cell at the end of Wyrm's Rock Prison.
 
@@ -175,7 +175,7 @@ If Arfur leaves for the prison, he dies there. His corpse is in the cell at the 
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger +1](https://bg3.wiki/wiki/Dagger_%2B1)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger +1](../equipment/weapons/dagger-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -183,8 +183,8 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Archducal Coronation - Admission Pass](https://bg3.wiki/wiki/Archducal_Coronation_-_Admission_Pass)
-- [Dagger +1](https://bg3.wiki/wiki/Dagger_%2B1)
+- [Archducal Coronation - Admission Pass](../items/books/archducal-coronation-admission-pass.md)
+- [Dagger +1](../equipment/weapons/dagger-plus-1.md)
 
 ## Speak with Dead
 
@@ -229,15 +229,15 @@ Make a melee attack with your equipped weapon.
 
 ## Related literature
 
-- [Arfur's Private Musings](https://bg3.wiki/wiki/Arfur%27s_Private_Musings)
-- [Letter to Mamzell Amira (draft)](https://bg3.wiki/wiki/Letter_to_Mamzell_Amira_(draft))
-- [Prison Log](https://bg3.wiki/wiki/Prison_Log)
-- [Scribbled Note (Lower City)](https://bg3.wiki/wiki/Scribbled_Note_(Lower_City))
-- [Teddybears Ready for Collection](https://bg3.wiki/wiki/Teddybears_Ready_for_Collection)
+- [Arfur's Private Musings](../items/books/arfurs-private-musings.md)
+- [Letter to Mamzell Amira (draft)](../items/books/letter-to-mamzell-amira-draft.md)
+- [Prison Log](../items/books/prison-log.md)
+- [Scribbled Note (Lower City)](../items/books/scribbled-note-lower-city.md)
+- [Teddybears Ready for Collection](../items/books/teddybears-ready-for-collection.md)
 
 ## Related quests
 
-- [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys)
+- [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md)
 
 ## Notes and references
 

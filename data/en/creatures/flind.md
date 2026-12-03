@@ -102,13 +102,13 @@ Gnoll Flind
 
 ## Conditions
 
-- [**Aura of Bloodthirst**](https://bg3.wiki/wiki/Aura_of_Bloodthirst)Nearby creatures with the [Rampage](https://bg3.wiki/wiki/Rampage) trait can make a bite attack as a bonus action.
+- [**Aura of Bloodthirst**](../conditions/aura-of-bloodthirst.md)Nearby creatures with the [Rampage](../features/passive/rampage.md) trait can make a bite attack as a bonus action.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
@@ -163,13 +163,13 @@ Gnoll Flind
 
 ## Conditions
 
-- [**Aura of Bloodthirst**](https://bg3.wiki/wiki/Aura_of_Bloodthirst)Nearby creatures with the [Rampage](https://bg3.wiki/wiki/Rampage) trait can make a bite attack as a bonus action.
+- [**Aura of Bloodthirst**](../conditions/aura-of-bloodthirst.md)Nearby creatures with the [Rampage](../features/passive/rampage.md) trait can make a bite attack as a bonus action.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
@@ -224,13 +224,13 @@ Gnoll Flind
 
 ## Conditions
 
-- [**Aura of Bloodthirst**](https://bg3.wiki/wiki/Aura_of_Bloodthirst)Nearby creatures with the [Rampage](https://bg3.wiki/wiki/Rampage) trait can make a bite attack as a bonus action.
+- [**Aura of Bloodthirst**](../conditions/aura-of-bloodthirst.md)Nearby creatures with the [Rampage](../features/passive/rampage.md) trait can make a bite attack as a bonus action.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
@@ -275,7 +275,7 @@ Gnoll Flind
 
 ### Act One
 
-Flind is the warlord of a vicious band of gnolls gathered outside of [The Risen Road Cave](../locations/the-risen-road.md). The gnolls trapped [Rugan](rugan.md) and [Olly](https://bg3.wiki/wiki/Olly), who are transporting goods for [Zarys](zarys.md).[3]
+Flind is the warlord of a vicious band of gnolls gathered outside of [The Risen Road Cave](../locations/the-risen-road.md). The gnolls trapped [Rugan](rugan.md) and [Olly](olly.md), who are transporting goods for [Zarys](zarys.md).[3]
 
 On her first turn in combat, if she moves near any party member, Flind mentally links with them, revealing that she is infected with a [Mind Flayer Tadpole](mind-flayer-tadpole.md). The first Wisdom check made in dialogue with her can be bypassed through [Illithid Persuasion](../features/illithid-powers/illithid-persuasion.md) if it has not already been used.
 
@@ -330,26 +330,26 @@ A failed check triggers combat.
 
 ### Attacks and actions
 
-[Bloodfest](https://bg3.wiki/wiki/Bloodfest) (Bonus Action)
+[Bloodfest](../features/actions/bloodfest.md) (Bonus Action)
 
 Gorge on a corpse of the fallen to regain hit points.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Flail of Madness](https://bg3.wiki/wiki/Flail_of_Madness) (Action) – [Chaos Flail](../equipment/weapons/chaos-flail.md)
+[Flail of Madness](../features/actions/flail-of-madness.md) (Action) – [Chaos Flail](../equipment/weapons/chaos-flail.md)
 
 Strike a creature with the Flail of Dread Skulls and possibly drive it Mad.
 
 - Melee: 1.5 m (5 ft)
 
-[Flail of Pain](https://bg3.wiki/wiki/Flail_of_Pain) (Action) – [Chaos Flail](../equipment/weapons/chaos-flail.md)
+[Flail of Pain](../features/actions/flail-of-pain.md) (Action) – [Chaos Flail](../equipment/weapons/chaos-flail.md)
 
 Strike a creature with the Flail of Dread Skulls to inflict as much pain as possible.
 
 - Melee: 1.5 m (5 ft)
 
-[Flail of Paralysis](https://bg3.wiki/wiki/Flail_of_Paralysis) (Action) – [Chaos Flail](../equipment/weapons/chaos-flail.md)
+[Flail of Paralysis](../features/actions/flail-of-paralysis.md) (Action) – [Chaos Flail](../equipment/weapons/chaos-flail.md)
 
 Strike a creature with the Flail of Dread Skulls and possibly Paralyse it.
 
@@ -368,22 +368,22 @@ Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Seething Fury](https://bg3.wiki/wiki/Seething_Fury) (Bonus Action)
+[Seething Fury](../features/actions/seething-fury.md) (Bonus Action)
 
 Let the rage build within you. Once it overflows, you'll be able to attack multiple times per turn.
 
 - Range: Self
 - Recharge: Per combat
 
-The following can only be used when she is [Frenzied](https://bg3.wiki/wiki/Frenzied_Fury_(condition)) through her [Seething Fury](https://bg3.wiki/wiki/Seething_Fury) ability:
+The following can only be used when she is [Frenzied](../conditions/frenzied-fury-condition.md) through her [Seething Fury](../features/actions/seething-fury.md) ability:
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Flind)) (Action) – [Chaos Flail](../equipment/weapons/chaos-flail.md)
+[Multiattack](../features/actions/multiattack-flind.md) (Action) – [Chaos Flail](../equipment/weapons/chaos-flail.md)
 
-Aim one [Flail of Madness](https://bg3.wiki/wiki/Flail_of_Madness), one [Flail of Pain](https://bg3.wiki/wiki/Flail_of_Pain), and one [Flail of Paralysis](https://bg3.wiki/wiki/Flail_of_Paralysis) at a target.
+Aim one [Flail of Madness](../features/actions/flail-of-madness.md), one [Flail of Pain](../features/actions/flail-of-pain.md), and one [Flail of Paralysis](../features/actions/flail-of-paralysis.md) at a target.
 
 - Melee: 1.5 m (5 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Ranged)) (Action) – [Goblin Bow](../equipment/weapons/goblin-bow.md)
+[Multiattack](../features/actions/multiattack-ranged.md) (Action) – [Goblin Bow](../equipment/weapons/goblin-bow.md)
 
 Aim three attacks at a target.
 
@@ -392,16 +392,16 @@ Aim three attacks at a target.
 
 ### Allies
 
-- [Gnoll Fang of Yeenoghu](https://bg3.wiki/wiki/Gnoll_Fang_of_Yeenoghu)
-- [Gnoll Flesh Gnawer](https://bg3.wiki/wiki/Gnoll_Flesh_Gnawer)
-- [Gnoll Hunter](https://bg3.wiki/wiki/Gnoll_Hunter) - 3x
-- [Hyena](https://bg3.wiki/wiki/Hyena_(creature)) - 2x
+- [Gnoll Fang of Yeenoghu](gnoll-fang-of-yeenoghu.md)
+- [Gnoll Flesh Gnawer](gnoll-flesh-gnawer.md)
+- [Gnoll Hunter](gnoll-hunter.md) - 3x
+- [Hyena](hyena-creature.md) - 2x
 
 ### Tactics
 
 Flind is a dangerous enemy who can be encountered early when exploring aimlessly. She has a respectable [AC](../core-rules/armour-class.md), a high amount of [hit points](../core-rules/hit-points.md), and powerful attacks, which altogether make her a deadly foe. Her unique flail attacks vary between dealing massive amounts of damage, paralysing, or turning a party member hostile for a time. The biggest threat is her frenzied state, which allows her to use all three of her unique flail attacks in one multiattack, possibly killing an opponent in a single round.
 
-Flind's high initiative almost always allows her to act first in combat. She immediately seeks out the first party member she sees to initiate a conversation, which presents an opportunity to use [Illithid Powers](../features/illithid-powers/illithid-powers.md) to turn her against her pack. It is possible to command her to kill [Rugan](rugan.md) and [Olly](https://bg3.wiki/wiki/Olly) and then force her to turn against her pack afterwards. Turning her against her pack is recommended, as fighting Flind and her pack at the same time can be very difficult. It can be helpful to have the character interacting with Flind have a high Wisdom score while also receiving the benefits of [Mark of the Shifter](https://bg3.wiki/wiki/Mark_of_the_Shifter), [Owl's Wisdom](https://bg3.wiki/wiki/Owl's_Wisdom) and [Guidance](../spells/level-0/guidance.md) to increase their odds of success. Once she is convinced to betray her pack, the party should focus on the [Gnoll Hunters](https://bg3.wiki/wiki/Gnoll_Hunter) as they often target the party instead of Flind. Their frenzied multiattack arrow shots can be devastating, so it is best to kill them as quickly as possible with AoE attacks like [Cloud of Daggers](../spells/level-2/cloud-of-daggers.md) or [Alchemist's Fire](../items/consumables/alchemists-fire.md) before they can frenzy.
+Flind's high initiative almost always allows her to act first in combat. She immediately seeks out the first party member she sees to initiate a conversation, which presents an opportunity to use [Illithid Powers](../features/illithid-powers/illithid-powers.md) to turn her against her pack. It is possible to command her to kill [Rugan](rugan.md) and [Olly](olly.md) and then force her to turn against her pack afterwards. Turning her against her pack is recommended, as fighting Flind and her pack at the same time can be very difficult. It can be helpful to have the character interacting with Flind have a high Wisdom score while also receiving the benefits of [Mark of the Shifter](../conditions/mark-of-the-shifter.md), [Owl's Wisdom](../spells/level-2/owls-wisdom.md) and [Guidance](../spells/level-0/guidance.md) to increase their odds of success. Once she is convinced to betray her pack, the party should focus on the [Gnoll Hunters](gnoll-hunter.md) as they often target the party instead of Flind. Their frenzied multiattack arrow shots can be devastating, so it is best to kill them as quickly as possible with AoE attacks like [Cloud of Daggers](../spells/level-2/cloud-of-daggers.md) or [Alchemist's Fire](../items/consumables/alchemists-fire.md) before they can frenzy.
 
 The best way to engage Flind is to sneak up behind her and sneak attack the hunters in front of her to initiate combat. It is important to have Flind be able to initiate conversation on her first turn to ensure the party interacts with her as described above.
 
@@ -419,8 +419,8 @@ When alone, direct combat with Flind is avoidable by passing the two Wisdom chec
 3. ↑ If the party approaches close enough to spawn the caravan survivors and then take a long rest before engaging them, Flind's pack kills them off-screen and occupies the cave, preventing the mental link dialogue from triggering.
 4. ↑ 4.0 4.1 4.2 4.3 Dialogue file: [Act1/Plains/PLA_ConflictedFlind_Flind](https://dialog.moxifer.com/dialog/Act1/Plains/PLA_ConflictedFlind_Flind.html)
 5. ↑ This causes her to turn on the other gnolls.
-6. ↑ This results in three punchline options, each with a DC 18 [Performance](../core-rules/skills/performance.md) [Check](../core-rules/abilities.md). On success, she and the gnolls turn hostile, but are [Mirth-Wracked](https://bg3.wiki/wiki/Mirth-Wracked) for two turns.
+6. ↑ This results in three punchline options, each with a DC 18 [Performance](../core-rules/skills/performance.md) [Check](../core-rules/abilities.md). On success, she and the gnolls turn hostile, but are [Mirth-Wracked](../conditions/mirth-wracked.md) for two turns.
 
 ## Related literature
 
-- [Recruiting Gnolls](https://bg3.wiki/wiki/Recruiting_Gnolls)
+- [Recruiting Gnolls](../items/books/recruiting-gnolls.md)

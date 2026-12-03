@@ -37,25 +37,25 @@ Male
 
 ### Occupation
 
-Owner of the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers)
+Owner of the [Sword Coast Couriers](../locations/sword-coast-couriers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Dwarf#Gold_Dwarves)
+[Gold Dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -109,9 +109,9 @@ Owner of the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -161,9 +161,9 @@ Owner of the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -213,9 +213,9 @@ Owner of the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -239,7 +239,7 @@ Owner of the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers)
 
 `BG_Commoner`
 
-**Danzo Arkwright** is the owner of [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) postal service in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Danzo Arkwright** is the owner of [Sword Coast Couriers](../locations/sword-coast-couriers.md) postal service in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Welcome to Sword Coast Couriers - to Send and to Serve. Delivery not guaranteed. „
 
@@ -249,19 +249,19 @@ Owner of the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers)
 
 ### Act Three
 
-> Main article: [Find the Missing Letters](https://bg3.wiki/wiki/Find_the_Missing_Letters)
+> Main article: [Find the Missing Letters](../quests/find-the-missing-letters.md)
 
-Danzo is behind the counter in the main room of [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) at X: 13 Y: 10. If spoken to, he expresses concern because the "rampaging fanatics on the road" make his work more difficult. He reveals that several messenger pigeons were killed, forcing him to hunt down the letters they were carrying. The player character can offer to search for the missing letters. This starts [Find the Missing Letters](https://bg3.wiki/wiki/Find_the_Missing_Letters).
+Danzo is behind the counter in the main room of [Sword Coast Couriers](../locations/sword-coast-couriers.md) at X: 13 Y: 10. If spoken to, he expresses concern because the "rampaging fanatics on the road" make his work more difficult. He reveals that several messenger pigeons were killed, forcing him to hunt down the letters they were carrying. The player character can offer to search for the missing letters. This starts [Find the Missing Letters](../quests/find-the-missing-letters.md).
 
-[A letter](https://bg3.wiki/wiki/Postmaster_Shipment_Enquiry) on the roof of [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) reveals Danzo's dealings with the [Zhentarim](https://bg3.wiki/wiki/Zhentarim), specifically [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow). The player character can attempt to blackmail Danzo in exchange for more gold upon completing [Find the Missing Letters](https://bg3.wiki/wiki/Find_the_Missing_Letters).
+[A letter](../items/books/postmaster-shipment-enquiry.md) on the roof of [Open Hand Temple](../locations/open-hand-temple.md) reveals Danzo's dealings with the [Zhentarim](../lore/zhentarim.md), specifically [Roah Moonglow](roah-moonglow.md). The player character can attempt to blackmail Danzo in exchange for more gold upon completing [Find the Missing Letters](../quests/find-the-missing-letters.md).
 
 ## Related literature
 
-- [Life of Beaky](https://bg3.wiki/wiki/Life_of_Beaky)
-- [Personal Note (Gomwick)](https://bg3.wiki/wiki/Personal_Note_(Gomwick))
-- [Post-House Pigeon Poster](https://bg3.wiki/wiki/Post-House_Pigeon_Poster)
-- [Postmaster Shipment Enquiry](https://bg3.wiki/wiki/Postmaster_Shipment_Enquiry)
+- [Life of Beaky](../items/books/life-of-beaky.md)
+- [Personal Note (Gomwick)](../items/books/personal-note-gomwick.md)
+- [Post-House Pigeon Poster](../items/books/post-house-pigeon-poster.md)
+- [Postmaster Shipment Enquiry](../items/books/postmaster-shipment-enquiry.md)
 
 ## Related quests
 
-- [Find the Missing Letters](https://bg3.wiki/wiki/Find_the_Missing_Letters)
+- [Find the Missing Letters](../quests/find-the-missing-letters.md)

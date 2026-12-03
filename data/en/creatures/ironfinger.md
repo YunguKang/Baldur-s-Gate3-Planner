@@ -42,15 +42,15 @@ Female
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 - Balanced
 - Tactician
@@ -103,11 +103,11 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -161,11 +161,11 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -207,7 +207,7 @@ Mind Flayer Colony
 
 ## Involvement
 
-Ironfinger is being rallied by [Kressa Bonedaughter](https://bg3.wiki/wiki/Kressa_Bonedaughter) along with her fellow cultists [Hairy Henry](https://bg3.wiki/wiki/Hairy_Henry) and [Maghtew Budj](https://bg3.wiki/wiki/Maghtew_Budj). On approaching them, Kressa casts [Myrkul's Gift](https://bg3.wiki/wiki/Myrkul%27s_Gift), which gives her and the other cultists 10 temporary hitpoints. Ironfinger attacks along with the other followers in the barracks if combat is initiated through dialogue with Kressa or if attacked.
+Ironfinger is being rallied by [Kressa Bonedaughter](kressa-bonedaughter.md) along with her fellow cultists [Hairy Henry](hairy-henry.md) and [Maghtew Budj](maghtew-budj.md). On approaching them, Kressa casts [Myrkul's Gift](../conditions/myrkuls-gift.md), which gives her and the other cultists 10 temporary hitpoints. Ironfinger attacks along with the other followers in the barracks if combat is initiated through dialogue with Kressa or if attacked.
 
 If left alone, she moves to her room in the north-western part of the barracks and begins practicing on a training dummy. She asks *"The end is coming — do you feel it?"* when spoken to. Her notes indicate she lives in fear of her leader Kressa, who has become obsessed with tadpole experimentation, and suspects Kressa might one day infect her with one as she sleeps. The two used to practice necromancy on ants back when they were younger.
 
@@ -215,42 +215,42 @@ If left alone, she moves to her room in the north-western part of the barracks a
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Flail of Myrkul](https://bg3.wiki/wiki/Flail_of_Myrkul)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Flail of Myrkul](../equipment/weapons/flail-of-myrkul.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) (Action + Level 1 Spell Slot)
+[Ray of Sickness](../spells/level-1/ray-of-sickness.md) (Action + Level 1 Spell Slot)
 
-Possibly [Poisons](https://bg3.wiki/wiki/Poisoned) the target.
+Possibly [Poisons](../conditions/poisoned.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Shield](https://bg3.wiki/wiki/Shield_(spell)) (Reaction + Level 1 Spell Slot)
+[Shield](../spells/level-1/shield-spell.md) (Reaction + Level 1 Spell Slot)
 
-When you are about to be hit by an enemy, use your [Reaction](https://bg3.wiki/wiki/Reaction) to increase your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 5. You also take no damage from [Magic Missile](https://bg3.wiki/wiki/Magic_Missile). These effects last until the start of your next turn.
+When you are about to be hit by an enemy, use your [Reaction](../core-rules/resources.md) to increase your [Armour Class](../core-rules/armour-class.md) by 5. You also take no damage from [Magic Missile](../spells/level-1/magic-missile.md). These effects last until the start of your next turn.
 
 - Range: Self
 
 ### Allies
 
-- [Hairy Henry](https://bg3.wiki/wiki/Hairy_Henry)
-- [Kressa Bonedaughter](https://bg3.wiki/wiki/Kressa_Bonedaughter)
-- [Maghtew Budj](https://bg3.wiki/wiki/Maghtew_Budj)
+- [Hairy Henry](hairy-henry.md)
+- [Kressa Bonedaughter](kressa-bonedaughter.md)
+- [Maghtew Budj](maghtew-budj.md)
 
 ### Loot
 
-- [Flail of Myrkul](https://bg3.wiki/wiki/Flail_of_Myrkul)
+- [Flail of Myrkul](../equipment/weapons/flail-of-myrkul.md)
 
 ## Related items
 
-- [Closed Mind](https://bg3.wiki/wiki/Closed_Mind)
-- [Letter from Ironfinger](https://bg3.wiki/wiki/Letter_from_Ironfinger)
+- [Closed Mind](../items/other/closed-mind.md)
+- [Letter from Ironfinger](../items/books/letter-from-ironfinger.md)

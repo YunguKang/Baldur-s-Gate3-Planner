@@ -37,25 +37,25 @@ Male
 
 ### Family
 
-[Oliver](https://bg3.wiki/wiki/Oliver)
+[Oliver](oliver.md)
 
 ### Hometown
 
-[Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands)
+[Shadow-Cursed Lands](../locations/shadow-cursed-lands.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -105,8 +105,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Explorer Difficulty Stats
 
@@ -152,8 +152,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Tactician Difficulty Stats
 
@@ -199,8 +199,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Technical
 
@@ -216,26 +216,26 @@ Male
 
 `Tiefling_Child`
 
-**Thaniel** is an unaging nature-spirit, appearing as a [tiefling](https://bg3.wiki/wiki/Tiefling) child, who embodies the spirit of the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands).
+**Thaniel** is an unaging nature-spirit, appearing as a [tiefling](../races/tiefling.md) child, who embodies the spirit of the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
 
 > “ Soon this will be a place of sunlight and greenery again, with birdsong honouring your triumph. „
 
-— Thaniel, after [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) is defeated
+— Thaniel, after [Ketheric Thorm](ketheric-thorm.md) is defeated
 
 ## Involvement
 
 ### Act Two
 
-> Main article: [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse)
+> Main article: [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md)
 
-If [Halsin](https://bg3.wiki/wiki/Halsin) joins the camp in [Act One](https://bg3.wiki/wiki/Act_One), he ultimately tells the party about how the spirit of the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) take the shape of a Tiefling boy -- Thaniel.
+If [Halsin](halsin.md) joins the camp in [Act One](../quests/acts/act-one.md), he ultimately tells the party about how the spirit of the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) take the shape of a Tiefling boy -- Thaniel.
 
 Halsin reveals that Thaniel was his friend as a child: as Halsin grew into an adult, Thaniel stayed the same, and Halsin realised he had to become a protector instead of merely a friend.
 
-As a result of the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse), Thaniel has been separated into two beings: an injured form of himself, who is unresponsive and asleep when first rescued by Halsin, and another who goes by the name of [Oliver](https://bg3.wiki/wiki/Oliver). Thaniel has been in contact with [Art Cullagh](https://bg3.wiki/wiki/Art_Cullagh) over the time that Art has been trapped in the Shadow Curse, and Art can be heard singing about Thaniel until [Wake up Art Cullagh](https://bg3.wiki/wiki/Wake_up_Art_Cullagh) is completed. Art, much like Halsin, worries about Thaniel once he is awoken.
+As a result of the [Shadow Curse](../lore/shadow-curse.md), Thaniel has been separated into two beings: an injured form of himself, who is unresponsive and asleep when first rescued by Halsin, and another who goes by the name of [Oliver](oliver.md). Thaniel has been in contact with [Art Cullagh](art-cullagh.md) over the time that Art has been trapped in the Shadow Curse, and Art can be heard singing about Thaniel until [Wake up Art Cullagh](../quests/wake-art-cullagh.md) is completed. Art, much like Halsin, worries about Thaniel once he is awoken.
 
-Through the events of [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse), Halsin works with the party to rescue Thaniel, upon which he stays in the party's [Campsite](https://bg3.wiki/wiki/Campsite) for the remainder of Act Two. Rescuing Thaniel is a prerequisite for recruiting Halsin as a [Companion](https://bg3.wiki/wiki/Companion).
+Through the events of [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md), Halsin works with the party to rescue Thaniel, upon which he stays in the party's [Campsite](../locations/campsite.md) for the remainder of Act Two. Rescuing Thaniel is a prerequisite for recruiting Halsin as a [Companion](../characters/companions.md).
 
 ## Related quests
 
-- [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse)
+- [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md)

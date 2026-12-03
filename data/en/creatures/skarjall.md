@@ -40,27 +40,27 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Duergar](https://bg3.wiki/wiki/Duergar)
+[Duergar](../races/dwarf.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Battle Master](https://bg3.wiki/wiki/Battle_Master)
+[Battle Master](../classes/subclasses/battle-master.md)
 
 - Balanced
 - Explorer
@@ -114,12 +114,12 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
 
@@ -169,12 +169,12 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -224,12 +224,12 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -253,7 +253,7 @@ Male
 
 `UND_Duergar_Generic`
 
-**Herdmaster Skarjall** is a duergar at [Grymforge](https://bg3.wiki/wiki/Grymforge) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Herdmaster Skarjall** is a duergar at [Grymforge](../locations/grymforge.md) in [Act One](../quests/acts/act-one.md).
 
 > “ You gonna cane 'em or what? Time those rothé got to work. „
 
@@ -263,51 +263,51 @@ Male
 
 ### Act One
 
-Skarjall is abusing two [Deep Rothé](https://bg3.wiki/wiki/Deep_Roth%C3%A9) alongside [Grundril](https://bg3.wiki/wiki/Grundril) and [Morgya](https://bg3.wiki/wiki/Morgya) at X: -668 Y: 442. After trying to coerce the party into helping them [Get Past the Rubble](https://bg3.wiki/wiki/Get_Past_the_Rubble), he reveals a piece of [Adamantine Slag](https://bg3.wiki/wiki/Adamantine_Slag), indicating that an [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)) is nearby. The party can fight the duergar or help them clear the rubble. If spoken to via [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), the two deep rothé that Skarjall is whipping can be convinced to rebel against the duergar.
+Skarjall is abusing two [Deep Rothé](deep-rothe.md) alongside [Grundril](grundril.md) and [Morgya](morgya.md) at X: -668 Y: 442. After trying to coerce the party into helping them [Get Past the Rubble](../quests/get-past-the-rubble.md), he reveals a piece of [Adamantine Slag](../items/other/adamantine-slag.md), indicating that an [Adamantine Forge](../locations/adamantine-forge-location.md) is nearby. The party can fight the duergar or help them clear the rubble. If spoken to via [Speak with Animals](../spells/level-1/speak-with-animals.md), the two deep rothé that Skarjall is whipping can be convinced to rebel against the duergar.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Whipping Cane](https://bg3.wiki/wiki/Whipping_Cane)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Whipping Cane](../equipment/weapons/whipping-cane.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (Action + Superiority Die) – [Whipping Cane](https://bg3.wiki/wiki/Whipping_Cane)
+[Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md) (Action + Superiority Die) – [Whipping Cane](../equipment/weapons/whipping-cane.md)
 
-Possibly [Frighten](https://bg3.wiki/wiki/Frightened) your target. They'll have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and be unable to move.
+Possibly [Frighten](../conditions/frightened.md) your target. They'll have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md) and be unable to move.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Pushing Attack (Melee)](https://bg3.wiki/wiki/Pushing_Attack_(Melee)) (Action + Superiority Die) – [Whipping Cane](https://bg3.wiki/wiki/Whipping_Cane)
+[Pushing Attack (Melee)](../features/actions/pushing-attack-melee.md) (Action + Superiority Die) – [Whipping Cane](../equipment/weapons/whipping-cane.md)
 
-Spend a superiority die to deal an additional 1d8 [Physical](https://bg3.wiki/wiki/Physical) damage and possibly push the target back 4.5 m (15 ft).
+Spend a superiority die to deal an additional 1d8 [Physical](../core-rules/damage.md) damage and possibly push the target back 4.5 m (15 ft).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 - Pushes: 5 m (17 ft)
 
 ### Allies
 
-- [Grundril](https://bg3.wiki/wiki/Grundril)
-- [Morgya](https://bg3.wiki/wiki/Morgya)
+- [Grundril](grundril.md)
+- [Morgya](morgya.md)
 
 ### Loot
 
-- [Adamantine Slag](https://bg3.wiki/wiki/Adamantine_Slag)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
-- [Whipping Cane](https://bg3.wiki/wiki/Whipping_Cane)
+- [Adamantine Slag](../items/other/adamantine-slag.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
+- [Whipping Cane](../equipment/weapons/whipping-cane.md)
 
 ## Related quests
 
-- [Get Past the Rubble](https://bg3.wiki/wiki/Get_Past_the_Rubble)
+- [Get Past the Rubble](../quests/get-past-the-rubble.md)
 
 ## Speak with Dead
 
-Skarjall can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Skarjall can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 
@@ -330,7 +330,7 @@ Skarjall can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Spea
   -
     - **Herdmaster Skarjall**: Dunspeirrin... Orsraun Mountains...
 
-- Did True Soul [Nere](https://bg3.wiki/wiki/Nere) send you after the forge?
+- Did True Soul [Nere](nere.md) send you after the forge?
   -
     - **Herdmaster Skarjall**: No... clan expedition... treasure...
 

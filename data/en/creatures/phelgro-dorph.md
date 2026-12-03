@@ -35,21 +35,21 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -103,7 +103,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -149,7 +149,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -195,7 +195,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -219,7 +219,7 @@ Male
 
 `None`
 
-**Phelgro Dorph** is a [halfling](https://bg3.wiki/wiki/Halfling) civilian. He is attempting to comfort [Fevrokis](https://bg3.wiki/wiki/Fevrokis) after he found the bodies of his dead parents in the Brampton district of the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Phelgro Dorph** is a [halfling](../races/halfling.md) civilian. He is attempting to comfort [Fevrokis](fevrokis.md) after he found the bodies of his dead parents in the Brampton district of the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Poor kid found his parents like this. It's a tragedy, yeah, but it's not like we can look after him. „
 
@@ -229,13 +229,13 @@ Male
 
 ### Act Three
 
-Phelgro Dorph can be encountered beneath an arch near [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) with Fevrokis and [Hari Nodles](https://bg3.wiki/wiki/Hari_Nodles). They are trying to console the tiefling child, who is standing next to his parents' corpses. Hari wants to assume responsibility and help Fevrokis while Phelgro is afraid of the repercussions.
+Phelgro Dorph can be encountered beneath an arch near [Felogyr's Fireworks](../locations/felogyrs-fireworks.md) with Fevrokis and [Hari Nodles](hari-nodles.md). They are trying to console the tiefling child, who is standing next to his parents' corpses. Hari wants to assume responsibility and help Fevrokis while Phelgro is afraid of the repercussions.
 
-Hari considers temporarily adopting Fevrokis until they can find permanent accommodation. Phelgro suggests bringing him to the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist), but Hari believes that the Fists will hold them responsible for the death of Fevrokis' parents. Instead, Hari suggests bringing the child to the [Guild](https://bg3.wiki/wiki/Guild), but Phelgro believes the Guild is too busy with city matters to help them.
+Hari considers temporarily adopting Fevrokis until they can find permanent accommodation. Phelgro suggests bringing him to the [Flaming Fist](../lore/flaming-fist.md), but Hari believes that the Fists will hold them responsible for the death of Fevrokis' parents. Instead, Hari suggests bringing the child to the [Guild](../lore/the-guild.md), but Phelgro believes the Guild is too busy with city matters to help them.
 
 With no other options, Hari attempts to soothe Fevrokis by offering to find someone to "help" his parents and then get him something to eat.
 
-Phelgro Dorph's [attitude](https://bg3.wiki/wiki/Attitude) towards the party may change depending on the outcome of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses).
+Phelgro Dorph's [attitude](../core-rules/attitude.md) towards the party may change depending on the outcome of [Stop the Presses](../quests/stop-the-presses.md).
 
 ## Idle banter
 

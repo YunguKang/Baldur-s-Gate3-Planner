@@ -41,29 +41,29 @@ Male
 
 ### Faction
 
-[Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand)
+[Clan Ironhand](../lore/clan-ironhand.md)
 
 ### Family
 
-[Lunkbug](https://bg3.wiki/wiki/Lunkbug) (husband)
+[Lunkbug](lunkbug.md) (husband)
 
 ### Hometown
 
-[Underdark](https://bg3.wiki/wiki/Underdark)
+[Underdark](../locations/underdark.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -121,11 +121,11 @@ Male
 
 ## Features
 
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
 
@@ -175,11 +175,11 @@ Male
 
 ## Features
 
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -229,11 +229,11 @@ Male
 
 ## Features
 
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -253,7 +253,7 @@ Male
 
 `UND_Duergar_GnomeSlave`
 
-**Beldron** is an enslaved [Ironhand](https://bg3.wiki/wiki/Clan_Ironhand) deep gnome in the [Grymforge](https://bg3.wiki/wiki/Grymforge) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Beldron** is an enslaved [Ironhand](../lore/clan-ironhand.md) deep gnome in the [Grymforge](../locations/grymforge.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Enough dallying. We need to get back to Baldur's Gate. „
 
@@ -263,9 +263,9 @@ Male
 
 ### Act One
 
-Beldron is trapped within the rubble along with [Nere](https://bg3.wiki/wiki/Nere) and released upon the destruction of the rubble. If the party kill Nere or tell him to spare the gnome slaves after releasing him, he is reunited with his husband [Lunkbug](https://bg3.wiki/wiki/Lunkbug) and the rest of the gnomes.
+Beldron is trapped within the rubble along with [Nere](nere.md) and released upon the destruction of the rubble. If the party kill Nere or tell him to spare the gnome slaves after releasing him, he is reunited with his husband [Lunkbug](lunkbug.md) and the rest of the gnomes.
 
-Speaking to him reveals that the Ironhands' leader, [Wulbren Bongle](https://bg3.wiki/wiki/Wulbren_Bongle) is being held at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) for questioning because he "knows things". The party can press him for more details (unless they already know about the Runepowder):
+Speaking to him reveals that the Ironhands' leader, [Wulbren Bongle](wulbren-bongle.md) is being held at [Moonrise Towers](../locations/moonrise-towers.md) for questioning because he "knows things". The party can press him for more details (unless they already know about the Runepowder):
 
 [1]
 
@@ -274,21 +274,21 @@ Speaking to him reveals that the Ironhands' leader, [Wulbren Bongle](https://bg3
 - [BERSERKER] [INTIMIDATION] EXPLAIN. **QUICKLY.** (DC 15)
 - [BARBARIAN] [INTIMIDATION] Start explaining, or I start breaking bones. (DC 15)
 
-He and the other gnomes can later be found at the [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) with [Thulla](https://bg3.wiki/wiki/Thulla).
+He and the other gnomes can later be found at the [Ebonlake Grotto](../locations/ebonlake-grotto.md) with [Thulla](thulla.md).
 
 ## Related literature
 
-- [Slaver's Inventory](https://bg3.wiki/wiki/Slaver%27s_Inventory)
+- [Slaver's Inventory](../items/books/slavers-inventory.md)
 
 ## Related quests
 
-- [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere%27s_Head)
-- [Free True Soul Nere](https://bg3.wiki/wiki/Free_True_Soul_Nere)
-- [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes)
+- [Deliver Nere's Head](../quests/deliver-neres-head.md)
+- [Free True Soul Nere](../quests/free-true-soul-nere.md)
+- [Save the Grymforge Gnomes](../quests/save-the-grymforge-gnomes.md)
 
 ## Speak with Dead
 
-Beldron can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Beldron can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [2]
 
@@ -302,7 +302,7 @@ Beldron can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with
 
 - Did you have any valuables?
   -
-    - **Beldron**: Explosives... [Philomeen](https://bg3.wiki/wiki/Philomeen)...
+    - **Beldron**: Explosives... [Philomeen](philomeen.md)...
 
 - What were you doing in the ruins?
   -

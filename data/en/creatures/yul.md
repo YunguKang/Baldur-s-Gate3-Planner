@@ -40,7 +40,7 @@ Male
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Family
 
@@ -54,19 +54,19 @@ Miller
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -116,13 +116,13 @@ Miller
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -168,13 +168,13 @@ Miller
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -220,13 +220,13 @@ Miller
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -246,19 +246,19 @@ Miller
 
 `DEN_Refugee`
 
-**Yul** can be found dead along the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Yul** can be found dead along the [Mountain Pass](../locations/mountain-pass.md) in [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Yul's corpse is west of [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) along the Mountain Pass at X: -140 Y: 559. Using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) can reveal that he and [Zorru](https://bg3.wiki/wiki/Zorru) were scouting for a path to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) when they were ambushed by a [githyanki](https://bg3.wiki/wiki/Githyanki) patrol. Zorru fled, leaving Yul to fend for himself. If Lae'zel speaks to Zorru at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Find the Githyanki Crèche](https://bg3.wiki/wiki/Find_the_Githyanki_Cr%C3%A8che), Zorru reveals that a githyanki jammed its blade through Yul's belly, straight to the other side.
+Yul's corpse is west of [Waukeen's Rest](../locations/waukeens-rest.md) along the Mountain Pass at X: -140 Y: 559. Using [Speak with Dead](../spells/level-3/speak-with-dead.md) can reveal that he and [Zorru](zorru.md) were scouting for a path to [Baldur's Gate](../locations/baldurs-gate.md) when they were ambushed by a [githyanki](../races/githyanki.md) patrol. Zorru fled, leaving Yul to fend for himself. If Lae'zel speaks to Zorru at the [Emerald Grove](../locations/emerald-grove.md) in [Find the Githyanki Crèche](../quests/find-the-githyanki-creche.md), Zorru reveals that a githyanki jammed its blade through Yul's belly, straight to the other side.
 
-A [dead tiefling](https://bg3.wiki/wiki/Dead_Tiefling) is also in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village). The ogres, who killed and ate her, claim that she came from the east, calling for Yul.
+A [dead tiefling](dead-tiefling.md) is also in the [Blighted Village](../meta/blighted-village.md). The ogres, who killed and ate her, claim that she came from the east, calling for Yul.
 
 ## Speak with Dead
 
-Yul can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Yul can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 
@@ -267,11 +267,11 @@ Yul can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_wit
     - **Yul**: Yul... son of Gara...
     - Yul? Then you are Zorru's friend?
       -
-        - **Yul**: Fellow scout... [druids' grove](https://bg3.wiki/wiki/Emerald_Grove)...
+        - **Yul**: Fellow scout... [druids' grove](../locations/emerald-grove.md)...
         - Were you and Zorru scouting alone?
           -
             - **Yul**: Yes... Zorru fled... left me to fight...
-    - Where can I find the [gith crèche](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)?
+    - Where can I find the [gith crèche](../locations/creche-yllek.md)?
       -
         - **Narrator**: *The corpse remains silent. It does not know.*
 
@@ -289,11 +289,11 @@ Yul can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_wit
     - **Yul**: Seeking path... Baldur's Gate...
     - Did you find the way to Baldur's Gate?
       -
-        - **Yul**: [Risen road](https://bg3.wiki/wiki/Risen_Road)... cross wooden bridge...
+        - **Yul**: [Risen road](../locations/the-risen-road.md)... cross wooden bridge...
 
 - What was your profession?
   -
-    - **Yul**: Miller... in [Elturel](https://bg3.wiki/wiki/Elturel)... before its fall...
+    - **Yul**: Miller... in [Elturel](../lore/elturel.md)... before its fall...
 
 ## Notes and references
 

@@ -35,25 +35,25 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Tracker](https://bg3.wiki/wiki/Goblin_Tracker)
+[Goblin Tracker](goblin-tracker.md)
 
 - Balanced
 - Explorer
@@ -112,8 +112,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -167,8 +167,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -222,9 +222,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -278,9 +278,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -304,7 +304,7 @@ Female
 
 `GOB_Goblin_Generic`
 
-**Tracker Azak** is a goblin stationed at the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Tracker Azak** is a goblin stationed at the [Goblin Camp](../locations/goblin-camp.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Leave me alone - ain't got time for chatter. „
 
@@ -314,19 +314,19 @@ Female
 
 ### Act One
 
-Tracker Azak is positioned in the main hall of the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) toward the northeast.
+Tracker Azak is positioned in the main hall of the [Shattered Sanctum](../locations/shattered-sanctum.md) toward the northeast.
 
-During the quest [Raid the Emerald Grove](https://bg3.wiki/wiki/Raid_the_Emerald_Grove), Azak is one of the goblins packed inside a [Transport Barrel](https://bg3.wiki/wiki/Transport_Barrel) to be thrown to the ramparts of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) by an [Ogre Brute](https://bg3.wiki/wiki/Ogre_Brute).
+During the quest [Raid the Emerald Grove](../quests/raid-the-emerald-grove.md), Azak is one of the goblins packed inside a [Transport Barrel](../items/other/transport-barrel.md) to be thrown to the ramparts of the [Emerald Grove](../locations/emerald-grove.md) by an [Ogre Brute](ogre-brute.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Nimble Escape](https://bg3.wiki/wiki/Nimble_Escape) (Bonus Action)
+[Nimble Escape](../features/actions/nimble-escape.md) (Bonus Action)
 
-Retreat safely: moving won't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+Retreat safely: moving won't provoke [Opportunity Attacks](../features/passive/opportunity-attack.md).
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Goblin Bow](../equipment/weapons/goblin-bow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -334,16 +334,16 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow)
+- [Goblin Bow](../equipment/weapons/goblin-bow.md)
 
 ## Idle banter
 
-Azak occasionally chats with [Booyahg Shekt](https://bg3.wiki/wiki/Shekt):
+Azak occasionally chats with [Booyahg Shekt](shekt.md):
 
 [1]
 
 -
-  - **Booyahg Shekt**: You ever been to the [Underdark](https://bg3.wiki/wiki/Underdark)?
+  - **Booyahg Shekt**: You ever been to the [Underdark](../locations/underdark.md)?
 -
   - **Tracker Azak**: I was born in the Underdark, mate. An' I've got the lash-marks to show fer it.
 -
@@ -351,7 +351,7 @@ Azak occasionally chats with [Booyahg Shekt](https://bg3.wiki/wiki/Shekt):
 -
   - **Tracker Azak**: Yeah. An' the one thing I learned down there...
 -
-  - **Tracker Azak**: ...don't matter if you're a slave or a king. [Drow'll](https://bg3.wiki/wiki/Drow) pluck out yer eyes if you look at 'em wrong.
+  - **Tracker Azak**: ...don't matter if you're a slave or a king. [Drow'll](../races/drow.md) pluck out yer eyes if you look at 'em wrong.
 
 ## Notes and references
 

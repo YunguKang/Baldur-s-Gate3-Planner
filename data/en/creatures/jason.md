@@ -41,15 +41,15 @@ Newspapers street seller
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -95,7 +95,7 @@ Newspapers street seller
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -137,7 +137,7 @@ Newspapers street seller
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -179,7 +179,7 @@ Newspapers street seller
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -203,7 +203,7 @@ Newspapers street seller
 
 `BG_Commoner_Poor`
 
-**News Hawker Jason** is a [human](https://bg3.wiki/wiki/Human) child who sells [newspapers](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette) in the [Lower City](https://bg3.wiki/wiki/Lower_City) square of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) X: -31 Y: -52.
+**News Hawker Jason** is a [human](../races/human.md) child who sells [newspapers](../items/other/baldurs-mouth-gazette.md) in the [Lower City](../locations/lower-city.md) square of [Baldur's Gate](../locations/baldurs-gate.md) X: -31 Y: -52.
 
 > “ COME GET YER COPY OF THE BALDUR'S MOUTH GAZETTE! WHEN THE MOUTH SPEAKS, THE CITY SHAKES! „
 
@@ -213,4 +213,4 @@ Newspapers street seller
 
 ### Act Three
 
-The square is located in front of [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) and [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary). The party can talk to him and purchase a copy of the *Baldur's Mouth Gazette* for a fee. If the party had a negative article published about them, they can intimidate him for a free copy.
+The square is located in front of [Sorcerous Sundries](../locations/sorcerous-sundries.md) and [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md). The party can talk to him and purchase a copy of the *Baldur's Mouth Gazette* for a fee. If the party had a negative article published about them, they can intimidate him for a free copy.

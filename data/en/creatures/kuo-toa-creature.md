@@ -20,7 +20,7 @@ wiki_categories:
 
 # Kuo-Toa (creature)
 
-> This page is for the Kuo-Toa creature. For the race, see [kuo-toa](https://bg3.wiki/wiki/Kuo-toa).
+> This page is for the Kuo-Toa creature. For the race, see [kuo-toa](../races/kuo-toa.md).
 
 ## Kuo-Toa
 
@@ -38,15 +38,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Kuo-toa](https://bg3.wiki/wiki/Kuo-toa)
+[Kuo-toa](../races/kuo-toa.md)
 
 - Balanced
 - Explorer
@@ -93,14 +93,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(condition))Chance to apply [Bleeding](https://bg3.wiki/wiki/Bleeding) to targets.
+- [**BOOOAL's Faithful**](../conditions/boooals-faithful-condition.md)Chance to apply [Bleeding](../conditions/bleeding.md) to targets.
 
 ## Features
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(passive_feature))Chance to apply Bleeding to targets.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**BOOOAL's Faithful**](../features/passive/boooals-faithful-passive-feature.md)Chance to apply Bleeding to targets.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -142,14 +142,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(condition))Chance to apply [Bleeding](https://bg3.wiki/wiki/Bleeding) to targets.
+- [**BOOOAL's Faithful**](../conditions/boooals-faithful-condition.md)Chance to apply [Bleeding](../conditions/bleeding.md) to targets.
 
 ## Features
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(passive_feature))Chance to apply Bleeding to targets.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**BOOOAL's Faithful**](../features/passive/boooals-faithful-passive-feature.md)Chance to apply Bleeding to targets.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -191,14 +191,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(condition))Chance to apply [Bleeding](https://bg3.wiki/wiki/Bleeding) to targets.
+- [**BOOOAL's Faithful**](../conditions/boooals-faithful-condition.md)Chance to apply [Bleeding](../conditions/bleeding.md) to targets.
 
 ## Features
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(passive_feature))Chance to apply Bleeding to targets.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**BOOOAL's Faithful**](../features/passive/boooals-faithful-passive-feature.md)Chance to apply Bleeding to targets.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Honour Difficulty Stats
 
@@ -240,15 +240,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(condition))Chance to apply [Bleeding](https://bg3.wiki/wiki/Bleeding) to targets.
+- [**BOOOAL's Faithful**](../conditions/boooals-faithful-condition.md)Chance to apply [Bleeding](../conditions/bleeding.md) to targets.
 
 ## Features
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(passive_feature))Chance to apply Bleeding to targets.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**BOOOAL's Faithful**](../features/passive/boooals-faithful-passive-feature.md)Chance to apply Bleeding to targets.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -306,33 +306,33 @@ wiki_categories:
 
 `Kuotoa`
 
-**Kuo-Toa** are a fish-like [humanoid](https://bg3.wiki/wiki/Humanoid) creature in [The Festering Cove](https://bg3.wiki/wiki/The_Festering_Cove) of the [Underdark](https://bg3.wiki/wiki/Underdark) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Kuo-Toa** are a fish-like [humanoid](../races/humanoid.md) creature in [The Festering Cove](../locations/the-festering-cove.md) of the [Underdark](../locations/underdark.md) during [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
-Four Kuo-Toa can be seen worshipping [BOOOAL](https://bg3.wiki/wiki/BOOOAL) along with a number of [Kuo-toa Hunters](https://bg3.wiki/wiki/Kuo-Toa_Hunter). Should the party fight BOOOOAL, all of the kuo-toa in the area will also attack the party.
+Four Kuo-Toa can be seen worshipping [BOOOAL](boooal.md) along with a number of [Kuo-toa Hunters](kuo-toa-hunter.md). Should the party fight BOOOOAL, all of the kuo-toa in the area will also attack the party.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [BOOOAL's Arms](https://bg3.wiki/wiki/BOOOAL%27s_Arms)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [BOOOAL's Arms](../equipment/weapons/boooals-arms.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action) – [BOOOAL's Arms](https://bg3.wiki/wiki/BOOOAL%27s_Arms)
+[Piercing Strike](../features/actions/piercing-strike.md) (Action) – [BOOOAL's Arms](../equipment/weapons/boooals-arms.md)
 
-Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds).
+Stab an enemy and possibly inflict [Gaping Wounds](../conditions/gaping-wounds.md).
 
-[Undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs) can't receive Gaping Wounds.
+[Undead](../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs) can't receive Gaping Wounds.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Loot
 
-- [BOOOAL's Arms](https://bg3.wiki/wiki/BOOOAL%27s_Arms)
-- [Fossilised Shell](https://bg3.wiki/wiki/Fossilised_Shell)
+- [BOOOAL's Arms](../equipment/weapons/boooals-arms.md)
+- [Fossilised Shell](../equipment/shields/fossilised-shell.md)

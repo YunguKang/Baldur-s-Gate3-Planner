@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -206,7 +206,7 @@ Male
 
 `BG_Commoner_Wealthy`
 
-**Cleet** is a [human](https://bg3.wiki/wiki/Human) commoner. He is at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Cleet** is a [human](../races/human.md) commoner. He is at the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ You - you started that fight. I saw it with my own two eyes! You're a *monster.* „
 
@@ -214,4 +214,4 @@ Male
 
 ## Involvement
 
-Cleet is visiting the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington). He is a member of the audience near the stage where [Dribbles](https://bg3.wiki/wiki/Dribbles) is doing a comedy routine.
+Cleet is visiting the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md). He is a member of the audience near the stage where [Dribbles](dribbles.md) is doing a comedy routine.

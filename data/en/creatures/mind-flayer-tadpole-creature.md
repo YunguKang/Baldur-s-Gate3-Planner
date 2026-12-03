@@ -34,11 +34,11 @@ wiki_categories:
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 - Balanced
 - Explorer
@@ -80,7 +80,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -118,7 +118,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -156,28 +156,28 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Mind Flayer Tadpoles** are an [aberration](https://bg3.wiki/wiki/List_of_Creature_Types#Aberration) creature found in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). When encountered as a corpse, the creature's name is displayed as "Dead Mind Flayer Tadpole" instead.
+**Mind Flayer Tadpoles** are an [aberration](../lists/list-of-creature-types.md) creature found in [Baldur's Gate 3](../meta/baldurs-gate-3.md). When encountered as a corpse, the creature's name is displayed as "Dead Mind Flayer Tadpole" instead.
 
 ## Appearance
 
-Faceless, limbless, slimy creatures that live and grow in pools of caustic brine, these tadpoles infect other living beings to transform them into [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)), a process known as ceremorphosis. They slither behind their host's eye, burrowing into their brain.
+Faceless, limbless, slimy creatures that live and grow in pools of caustic brine, these tadpoles infect other living beings to transform them into [Mind Flayers](mind-flayer-creature.md), a process known as ceremorphosis. They slither behind their host's eye, burrowing into their brain.
 
-When encountered in cutscenes, these creatures appear much larger than the [Mind Flayer Tadpoles](https://bg3.wiki/wiki/Mind_Flayer_Tadpole) burrowed behind each True Soul's eye, despite being the same entities in-game.
+When encountered in cutscenes, these creatures appear much larger than the [Mind Flayer Tadpoles](mind-flayer-tadpole.md) burrowed behind each True Soul's eye, despite being the same entities in-game.
 
 ## Involvement
 
 ### Act One
 
-A mind flayer tadpole escapes the first [True Soul](https://bg3.wiki/wiki/True_Soul) corpse that is examined. The party can harvest the tadpole from the corpse. If refusing, the hostless tadpole has a chance to escape. If turn-based mode is entered as the parasite flees, it is possible to kill the tadpole before it disappears.
+A mind flayer tadpole escapes the first [True Soul](../unsorted/absolute.md) corpse that is examined. The party can harvest the tadpole from the corpse. If refusing, the hostless tadpole has a chance to escape. If turn-based mode is entered as the parasite flees, it is possible to kill the tadpole before it disappears.
 
-This can happen while looting True Soul [Edowin](https://bg3.wiki/wiki/Edowin) in the [Forest](https://bg3.wiki/wiki/Forest) west of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove), [Flind](https://bg3.wiki/wiki/Flind) along the [Risen Road](https://bg3.wiki/wiki/Risen_Road), or [Nere](https://bg3.wiki/wiki/Nere) in the [Grymforge](https://bg3.wiki/wiki/Grymforge).
+This can happen while looting True Soul [Edowin](edowin.md) in the [Forest](../locations/forest.md) west of the [Emerald Grove](../locations/emerald-grove.md), [Flind](flind.md) along the [Risen Road](../locations/the-risen-road.md), or [Nere](nere.md) in the [Grymforge](../locations/grymforge.md).
 
 ### Act Two
 
-At [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), the party can encounter several tadpoles. Both living and dead tadpoles are released from the [Zhentarim Shipping Crate](https://bg3.wiki/wiki/Zhentarim_Shipping_Crate) on the docks, if it is destroyed. Unless destroyed in turn-based mode, the living tadpoles scurry away rapidly and disappear in a puff of smoke.
+At [Moonrise Towers](../locations/moonrise-towers.md), the party can encounter several tadpoles. Both living and dead tadpoles are released from the [Zhentarim Shipping Crate](../items/consumables/zhentarim-shipping-crate.md) on the docks, if it is destroyed. Unless destroyed in turn-based mode, the living tadpoles scurry away rapidly and disappear in a puff of smoke.
 
-Just around the rim of the towers, [Steelclaw](https://bg3.wiki/wiki/Steelclaw) is playing with a dead tadpole that she still regards as living prey.
+Just around the rim of the towers, [Steelclaw](steelclaw.md) is playing with a dead tadpole that she still regards as living prey.
 
 If a tadpole corpse is dropped on the ground in sight of any Absolute cultists in Moonrise Towers, they instantly become hostile.

@@ -37,15 +37,15 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -103,9 +103,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -155,9 +155,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -207,9 +207,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -233,7 +233,7 @@ Male
 
 `BG_Commoner`
 
-**Baz Hopbank** is in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Baz Hopbank** is in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ One blow! One blow and she drops like she's dead! Maybe she is. „
 
@@ -243,14 +243,14 @@ Male
 
 ### Act Three
 
-Baz Hopbank is near the [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth) building at X: 113 Y: -47. Baz and [Scribe Goosequill](https://bg3.wiki/wiki/Goosequill) are defending [Gulster Boyes](https://bg3.wiki/wiki/Gulster_Boyes), who was knocked unconscious by a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher). [Gummidge](https://bg3.wiki/wiki/Gummidge) claims that Gulster is a thief and her name was on a list, but both Bez and Gulster insist on her innocence.[1]
+Baz Hopbank is near the [Baldur's Mouth](../locations/baldurs-mouth.md) building at X: 113 Y: -47. Baz and [Scribe Goosequill](goosequill.md) are defending [Gulster Boyes](gulster-boyes.md), who was knocked unconscious by a [Steel Watcher](../races/steel-watcher.md). [Gummidge](gummidge.md) claims that Gulster is a thief and her name was on a list, but both Bez and Gulster insist on her innocence.[1]
 
 ## Idle banter
 
 [2]
 
 -
-  - **Baz Hopbank**: Whoa, that metal monster don't look so big now. *(If the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) is destroyed)*
+  - **Baz Hopbank**: Whoa, that metal monster don't look so big now. *(If the [Steel Watch Foundry](../locations/steel-watch-foundry.md) is destroyed)*
 -
   - **Scribe Goosequill**: The Watchers are history! Think for yourself and show some mercy.
 -
@@ -281,7 +281,7 @@ Baz Hopbank is near the [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth)
 -
   - **Scribe Goosequill**: That's my friend's niece! Let her go!
 -
-  - **Fist Gummidge**: Back off. She goes into the clink unless Lord [Gortash](https://bg3.wiki/wiki/Enver_Gortash) tells us otherwise.
+  - **Fist Gummidge**: Back off. She goes into the clink unless Lord [Gortash](enver-gortash.md) tells us otherwise.
 
 ## Notes and references
 

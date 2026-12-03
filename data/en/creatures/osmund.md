@@ -35,29 +35,29 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Protector](https://bg3.wiki/wiki/Flaming_Fist_Protector)
+[Flaming Fist Protector](flaming-fist-protector.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -115,9 +115,9 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Explorer Difficulty Stats
 
@@ -171,9 +171,9 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Tactician Difficulty Stats
 
@@ -227,9 +227,9 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Technical
 
@@ -253,7 +253,7 @@ Female
 
 `BG_Guard`
 
-**Fist Osmund** is a [human](https://bg3.wiki/wiki/Human) [fighter](https://bg3.wiki/wiki/Fighter) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). She is in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist Osmund** is a [human](../races/human.md) [fighter](../classes/fighter.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). She is in [Rivington](../locations/rivington.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ There's no reason for me stick my neck out against armies of cultists when we can send mountains of steel instead. „
 
@@ -261,34 +261,34 @@ Female
 
 ## Involvement
 
-Osmund is stationed together with [Fist Lionel](https://bg3.wiki/wiki/Lionel_(Rivington)) at the northern gate of Rivington. Both Fists are under orders to prevent anyone from walking past the barred gate – behind it the gruesome results of a recent battle between the Flaming Fist and [Absolutists](https://bg3.wiki/wiki/Absolute) can be seen.
+Osmund is stationed together with [Fist Lionel](lionel-rivington.md) at the northern gate of Rivington. Both Fists are under orders to prevent anyone from walking past the barred gate – behind it the gruesome results of a recent battle between the Flaming Fist and [Absolutists](../unsorted/absolute.md) can be seen.
 
-Unlike Lionel, Fist Osmund is rather eager to chat with the party. If a party member speaks with her, Osmund freely reveals details about the attack: prior to the party's arrival in Rivington, a band of cultists nearly destroyed the gate into Rivington, which was narrowly prevented by the [Steel Watch](https://bg3.wiki/wiki/Steel_Watcher). Osmund talks with pride about the automatons, which were victorious in the battle, and attributes the city's safety to [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash).
+Unlike Lionel, Fist Osmund is rather eager to chat with the party. If a party member speaks with her, Osmund freely reveals details about the attack: prior to the party's arrival in Rivington, a band of cultists nearly destroyed the gate into Rivington, which was narrowly prevented by the [Steel Watch](../races/steel-watcher.md). Osmund talks with pride about the automatons, which were victorious in the battle, and attributes the city's safety to [Enver Gortash](enver-gortash.md).
 
-Although [Cleric](https://bg3.wiki/wiki/Cleric) characters can attempt to reason with her using class-based options, she remains fixed in her views on the issue.
+Although [Cleric](../classes/cleric.md) characters can attempt to reason with her using class-based options, she remains fixed in her views on the issue.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Spear](https://bg3.wiki/wiki/Spear)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Spear](../equipment/weapons/spear.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Trip Attack (Melee)](https://bg3.wiki/wiki/Trip_Attack_(Melee)) (Action + Superiority Die) – [Spear](https://bg3.wiki/wiki/Spear)
+[Trip Attack (Melee)](../features/actions/trip-attack-melee.md) (Action + Superiority Die) – [Spear](../equipment/weapons/spear.md)
 
-A powerful attack that possibly knocks the target [Prone](https://bg3.wiki/wiki/Prone).
+A powerful attack that possibly knocks the target [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 - Recharge: Per turn
 
 ### Loot
 
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Flaming Fist Helmet](https://bg3.wiki/wiki/Flaming_Fist_Helmet)
-- [Javelin](https://bg3.wiki/wiki/Javelin) - 2x
-- [Metal Shield](https://bg3.wiki/wiki/Metal_Shield)
-- [Spear](https://bg3.wiki/wiki/Spear)
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Flaming Fist Helmet](../equipment/headwear/flaming-fist-helmet.md)
+- [Javelin](../equipment/weapons/javelin.md) - 2x
+- [Metal Shield](../equipment/shields/metal-shield.md)
+- [Spear](../equipment/weapons/spear.md)

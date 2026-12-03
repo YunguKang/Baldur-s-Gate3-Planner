@@ -32,19 +32,19 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Archetype
 
-[Zealous Assistant](https://bg3.wiki/wiki/Zealous_Assistant)
+[Zealous Assistant](zealous-assistant.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,7 +148,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -198,8 +198,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
 ## Technical
 
@@ -223,34 +223,34 @@ Female
 
 `None`
 
-**Sister Julia** is an [Undead Nurse](https://bg3.wiki/wiki/Undead_Nurse) in [Reithwin](https://bg3.wiki/wiki/Reithwin) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Sister Julia** is an [Undead Nurse](https://bg3.wiki/wiki/Undead_Nurse) in [Reithwin](https://bg3.wiki/wiki/Reithwin) during [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
 ### Act Two
 
-Julia's corpse is on the upper level of the operating theatre in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing), where [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm) performs a live surgery on a struggling [Distressed Patient](https://bg3.wiki/wiki/Distressed_Patient). Thorm may revive Julia to fight as his ally through [Lovely Assistant](https://bg3.wiki/wiki/Lovely_Assistant).
+Julia's corpse is on the upper level of the operating theatre in the [House of Healing](../locations/house-of-healing.md), where [Malus Thorm](malus-thorm.md) performs a live surgery on a struggling [Distressed Patient](distressed-patient.md). Thorm may revive Julia to fight as his ally through [Lovely Assistant](../spells/level-5/lovely-assistant.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Bonesaw](https://bg3.wiki/wiki/Bonesaw)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Bonesaw](../equipment/weapons/bonesaw.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Mind Screech](https://bg3.wiki/wiki/Mind_Screech) (Action)
+[Mind Screech](../features/actions/mind-screech.md) (Action)
 
-Wrench at a foe's soul and inflict [Confusion](https://bg3.wiki/wiki/Confused).
+Wrench at a foe's soul and inflict [Confusion](../conditions/confused.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Cone
 - Pushes: 3 m (10 ft)
 - Recharge: Per turn
 
-[Obliging Assistant](https://bg3.wiki/wiki/Obliging_Assistant) (Action)
+[Obliging Assistant](../spells/level-4/obliging-assistant.md) (Action)
 
 Heal The Surgeon.
 
@@ -259,4 +259,4 @@ Heal The Surgeon.
 
 ### Loot
 
-- [Bonesaw](https://bg3.wiki/wiki/Bonesaw)
+- [Bonesaw](../equipment/weapons/bonesaw.md)

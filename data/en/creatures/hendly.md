@@ -41,19 +41,19 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Sharran Sentry](https://bg3.wiki/wiki/Sharran_Sentry)
+[Sharran Sentry](sharran-sentry.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -111,9 +111,9 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
 
 ## Explorer Difficulty Stats
 
@@ -167,9 +167,9 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
 
 ## Tactician Difficulty Stats
 
@@ -223,9 +223,9 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
 
 ## Technical
 
@@ -249,19 +249,19 @@ Medium
 
 `LOW_Grotto_Sharran`
 
-**Hendly** is a [Sharran Sentry](https://bg3.wiki/wiki/Sharran_Sentry) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Hendly** is a [Sharran Sentry](sharran-sentry.md) in [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Involvement
 
-Hendley guards the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) at X: -375 Y: -1663.
+Hendley guards the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md) at X: -375 Y: -1663.
 
-If Shadowheart remains loyal to [Shar](https://bg3.wiki/wiki/Shar) in [Act Two](https://bg3.wiki/wiki/Act_Two), she has an option to expose [Viconia DeVir's](https://bg3.wiki/wiki/Viconia_DeVir) disobedience to their goddess. The followers of Shar inside the cloister then turn on Viconia, except for Hendly, who – together with [Baxta](https://bg3.wiki/wiki/Baxta), [Fredrichk](https://bg3.wiki/wiki/Fredrichk), [Hyrald](https://bg3.wiki/wiki/Hyrald), [Lamona](https://bg3.wiki/wiki/Lamona) and [Imwise](https://bg3.wiki/wiki/Imwise) – remain loyal to her.
+If Shadowheart remains loyal to [Shar](shar.md) in [Act Two](../quests/acts/act-two.md), she has an option to expose [Viconia DeVir's](viconia-devir.md) disobedience to their goddess. The followers of Shar inside the cloister then turn on Viconia, except for Hendly, who – together with [Baxta](baxta.md), [Fredrichk](fredrichk.md), [Hyrald](hyrald.md), [Lamona](lamona.md) and [Imwise](imwise.md) – remain loyal to her.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Scimitar (Sharran)](https://bg3.wiki/wiki/Scimitar_(Sharran))
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Scimitar (Sharran)](../equipment/weapons/scimitar-sharran.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -269,6 +269,6 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Iron-Banded Shield](https://bg3.wiki/wiki/Iron-Banded_Shield)
-- [Ring Mail Armour](https://bg3.wiki/wiki/Ring_Mail_Armour)
-- [Scimitar (Sharran)](https://bg3.wiki/wiki/Scimitar_(Sharran))
+- [Iron-Banded Shield](../equipment/shields/iron-banded-shield.md)
+- [Ring Mail Armour](../equipment/armour/ring-mail-armour.md)
+- [Scimitar (Sharran)](../equipment/weapons/scimitar-sharran.md)

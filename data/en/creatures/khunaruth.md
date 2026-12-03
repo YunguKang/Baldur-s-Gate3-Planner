@@ -34,25 +34,25 @@ Male
 
 ### Faction
 
-[Githyanki (faction)](https://bg3.wiki/wiki/Githyanki_(faction))
+[Githyanki (faction)](../lore/githyanki-faction.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Archetype
 
-[Warrior (githyanki)](https://bg3.wiki/wiki/Warrior_(githyanki))
+[Warrior (githyanki)](warrior-githyanki.md)
 
 - Balanced
 - Explorer
@@ -110,9 +110,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -166,9 +166,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -222,11 +222,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 
 ## Technical
 
@@ -250,7 +250,7 @@ Male
 
 `CRE_Supplies_Gith_NPC`
 
-**Warrior Khunaruth** is a githyanki in Crèche Y’llek in [Act One](https://bg3.wiki/wiki/Act_One).
+**Warrior Khunaruth** is a githyanki in Crèche Y’llek in [Act One](../quests/acts/act-one.md).
 
 > “ Halt. One step further and I end your primitive existence. „
 
@@ -260,7 +260,7 @@ Male
 
 ### Act One
 
-Khunaruth guards the entrance to the Crèche from Rosymorn Monastery Basement together with [Gish Far'aag](https://bg3.wiki/wiki/Far%27aag) and [Raider Ra'gur](https://bg3.wiki/wiki/Ra%27gur). They are accompanied by [Ardent Lin'a'an](https://bg3.wiki/wiki/Lin%27a%27an), a member of [Inquisitor W'wargaz's](https://bg3.wiki/wiki/W%27wargaz) retinue, who was sent to the Crèche to locate and retrieve the ultimate mystical weapon against *ghaik*. As the party enter the Crèche, they might hear Khunaruth arguing with Lin’a’an about the Inquisition’s presence, and activities within the Crèche and its surroundings, Khunaruth scolding the warrior for negligence they notice almost everywhere and for lack of efforts to find the weapon.
+Khunaruth guards the entrance to the Crèche from Rosymorn Monastery Basement together with [Gish Far'aag](faraag.md) and [Raider Ra'gur](ragur.md). They are accompanied by [Ardent Lin'a'an](linaan.md), a member of [Inquisitor W'wargaz's](wwargaz.md) retinue, who was sent to the Crèche to locate and retrieve the ultimate mystical weapon against *ghaik*. As the party enter the Crèche, they might hear Khunaruth arguing with Lin’a’an about the Inquisition’s presence, and activities within the Crèche and its surroundings, Khunaruth scolding the warrior for negligence they notice almost everywhere and for lack of efforts to find the weapon.
 
 Khunaruth himself has little to say to the party. However, if for some reason Far'aag is dead by the time the party approach the entrance for the first time, he halts them and leads the questioning in her stead, with mostly the same options and possible outcomes.
 
@@ -270,35 +270,35 @@ He becomes hostile to the party if they fail to explain their attempt to infiltr
 
 ### Attacks and actions
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die) – [Githyanki Greatsword](https://bg3.wiki/wiki/Githyanki_Greatsword)
+[Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md) (Action + Superiority Die) – [Githyanki Greatsword](../equipment/weapons/githyanki-greatsword.md)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Githyanki Psionics: Jump](https://bg3.wiki/wiki/Githyanki_Psionics:_Jump) (Action)
+[Githyanki Psionics: Jump](../spells/level-1/githyanki-psionics-jump.md) (Action)
 
-Triple a creature's [Jumping](https://bg3.wiki/wiki/Jump) distance.
+Triple a creature's [Jumping](../features/actions/jump.md) distance.
 
 - Melee: 1.5 m (5 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Githyanki Greatsword](https://bg3.wiki/wiki/Githyanki_Greatsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Githyanki Greatsword](../equipment/weapons/githyanki-greatsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Second Wind](https://bg3.wiki/wiki/Second_Wind) (Bonus Action)
+[Second Wind](../features/actions/second-wind.md) (Bonus Action)
 
-Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](../core-rules/hit-points.md).
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Loot
 
-- [Githyanki Greatsword](https://bg3.wiki/wiki/Githyanki_Greatsword)
-- [Githyanki Half Plate](https://bg3.wiki/wiki/Githyanki_Half_Plate)
-- [Key (Crèche Main Entrance)](https://bg3.wiki/wiki/Key_(Cr%C3%A8che_Main_Entrance))
+- [Githyanki Greatsword](../equipment/weapons/githyanki-greatsword.md)
+- [Githyanki Half Plate](../equipment/armour/githyanki-half-plate.md)
+- [Key (Crèche Main Entrance)](../items/other/key-creche-main-entrance.md)

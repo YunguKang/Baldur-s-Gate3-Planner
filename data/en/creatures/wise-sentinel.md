@@ -35,23 +35,23 @@ Medium
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar)
+[Dark Justiciar](../races/dark-justiciar.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 ### Subclass
 
-[Trickery Domain](https://bg3.wiki/wiki/Trickery_Domain)
+[Trickery Domain](../classes/subclasses/trickery-domain.md)
 
 ### Deity
 
-[Shar](https://bg3.wiki/wiki/Shar)
+[Shar](shar.md)
 
 - Balanced
 - Explorer
@@ -105,12 +105,12 @@ Medium
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Living Shadow**](https://bg3.wiki/wiki/Living_Shadow)While Lightly or Heavily Obscured, this character has [Resistance](https://bg3.wiki/wiki/Damage_Types) to all damage except [Force](https://bg3.wiki/wiki/Force), [Psychic](https://bg3.wiki/wiki/Psychic) or [Radiant](https://bg3.wiki/wiki/Radiant).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Paragon of Wisdom**](https://bg3.wiki/wiki/Paragon_of_Wisdom)[Advantage](https://bg3.wiki/wiki/Advantage) on all Wisdom [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and spell [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls).
-- [**Shar's Sight**](https://bg3.wiki/wiki/Shar%27s_Sight)The Justiciar can't be [Blinded](https://bg3.wiki/wiki/Blinded_(condition)).
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Living Shadow**](../features/passive/living-shadow.md)While Lightly or Heavily Obscured, this character has [Resistance](../core-rules/damage.md) to all damage except [Force](../core-rules/damage-types/force.md), [Psychic](../core-rules/damage-types/psychic.md) or [Radiant](../core-rules/damage-types/radiant.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Paragon of Wisdom**](../features/passive/paragon-of-wisdom.md)[Advantage](../core-rules/advantage.md) on all Wisdom [Saving Throws](../core-rules/saving-throws.md) and spell [Attack Rolls](../core-rules/attacks.md).
+- [**Shar's Sight**](../features/passive/shars-sight.md)The Justiciar can't be [Blinded](../conditions/blinded.md).
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -160,12 +160,12 @@ Medium
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Living Shadow**](https://bg3.wiki/wiki/Living_Shadow)While Lightly or Heavily Obscured, this character has [Resistance](https://bg3.wiki/wiki/Damage_Types) to all damage except [Force](https://bg3.wiki/wiki/Force), [Psychic](https://bg3.wiki/wiki/Psychic) or [Radiant](https://bg3.wiki/wiki/Radiant).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Paragon of Wisdom**](https://bg3.wiki/wiki/Paragon_of_Wisdom)[Advantage](https://bg3.wiki/wiki/Advantage) on all Wisdom [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and spell [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls).
-- [**Shar's Sight**](https://bg3.wiki/wiki/Shar%27s_Sight)The Justiciar can't be [Blinded](https://bg3.wiki/wiki/Blinded_(condition)).
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Living Shadow**](../features/passive/living-shadow.md)While Lightly or Heavily Obscured, this character has [Resistance](../core-rules/damage.md) to all damage except [Force](../core-rules/damage-types/force.md), [Psychic](../core-rules/damage-types/psychic.md) or [Radiant](../core-rules/damage-types/radiant.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Paragon of Wisdom**](../features/passive/paragon-of-wisdom.md)[Advantage](../core-rules/advantage.md) on all Wisdom [Saving Throws](../core-rules/saving-throws.md) and spell [Attack Rolls](../core-rules/attacks.md).
+- [**Shar's Sight**](../features/passive/shars-sight.md)The Justiciar can't be [Blinded](../conditions/blinded.md).
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -215,12 +215,12 @@ Medium
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Living Shadow**](https://bg3.wiki/wiki/Living_Shadow)While Lightly or Heavily Obscured, this character has [Resistance](https://bg3.wiki/wiki/Damage_Types) to all damage except [Force](https://bg3.wiki/wiki/Force), [Psychic](https://bg3.wiki/wiki/Psychic) or [Radiant](https://bg3.wiki/wiki/Radiant).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Paragon of Wisdom**](https://bg3.wiki/wiki/Paragon_of_Wisdom)[Advantage](https://bg3.wiki/wiki/Advantage) on all Wisdom [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) and spell [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls).
-- [**Shar's Sight**](https://bg3.wiki/wiki/Shar%27s_Sight)The Justiciar can't be [Blinded](https://bg3.wiki/wiki/Blinded_(condition)).
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Living Shadow**](../features/passive/living-shadow.md)While Lightly or Heavily Obscured, this character has [Resistance](../core-rules/damage.md) to all damage except [Force](../core-rules/damage-types/force.md), [Psychic](../core-rules/damage-types/psychic.md) or [Radiant](../core-rules/damage-types/radiant.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Paragon of Wisdom**](../features/passive/paragon-of-wisdom.md)[Advantage](../core-rules/advantage.md) on all Wisdom [Saving Throws](../core-rules/saving-throws.md) and spell [Attack Rolls](../core-rules/attacks.md).
+- [**Shar's Sight**](../features/passive/shars-sight.md)The Justiciar can't be [Blinded](../conditions/blinded.md).
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Technical
 
@@ -244,59 +244,59 @@ Medium
 
 `SHA_Justiciar_Ranger`
 
-The **Wise Sentinel** is a unique type of [Undead](https://bg3.wiki/wiki/Undead) guarding the secret shrine to [Shar](https://bg3.wiki/wiki/Shar) underneath the statue of [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) in [Reithwin Town's](https://bg3.wiki/wiki/Reithwin_Town) square. Its abilities mirror that of a [Cleric](https://bg3.wiki/wiki/Cleric), and fitting of its role it has very high [Wisdom](https://bg3.wiki/wiki/Wisdom).
+The **Wise Sentinel** is a unique type of [Undead](../races/undead.md) guarding the secret shrine to [Shar](shar.md) underneath the statue of [Ketheric Thorm](ketheric-thorm.md) in [Reithwin Town's](../locations/reithwin-town.md) square. Its abilities mirror that of a [Cleric](../classes/cleric.md), and fitting of its role it has very high [Wisdom](../core-rules/abilities/wisdom.md).
 
 ## Involvement
 
 ### Act Two
 
-If the party members fail to pass any of the three [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) tests for [Charisma](https://bg3.wiki/wiki/Charisma), [Intelligence](https://bg3.wiki/wiki/Intelligence) and [Wisdom](https://bg3.wiki/wiki/Wisdom), damage the statues, or take the [Ritual Dagger of Shar](https://bg3.wiki/wiki/Ritual_Dagger_of_Shar), then the undead Wise Sentinel is summoned. It immediately attacks the party together with the also summoned [Charismatic Sentinel](https://bg3.wiki/wiki/Charismatic_Sentinel) and [Intelligent Sentinel](https://bg3.wiki/wiki/Intelligent_Sentinel).
+If the party members fail to pass any of the three [Saving Throw](../core-rules/saving-throws.md) tests for [Charisma](../core-rules/abilities/charisma.md), [Intelligence](../core-rules/abilities/intelligence.md) and [Wisdom](../core-rules/abilities/wisdom.md), damage the statues, or take the [Ritual Dagger of Shar](../equipment/weapons/ritual-dagger-of-shar.md), then the undead Wise Sentinel is summoned. It immediately attacks the party together with the also summoned [Charismatic Sentinel](charismatic-sentinel.md) and [Intelligent Sentinel](intelligent-sentinel.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Mace](https://bg3.wiki/wiki/Mace)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Mace](../equipment/weapons/mace.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Inflict Wounds](https://bg3.wiki/wiki/Inflict_Wounds) (Action + Level 1 Spell Slot)
+[Inflict Wounds](../spells/level-1/inflict-wounds.md) (Action + Level 1 Spell Slot)
 
-Putrefy a creature with [Necrotic](https://bg3.wiki/wiki/Necrotic) energy filling your hands.
+Putrefy a creature with [Necrotic](../core-rules/damage-types/necrotic.md) energy filling your hands.
 
 - Melee: 1.5 m (5 ft)
 
-[Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) (Action)
+[Sacred Flame](../spells/level-0/sacred-flame.md) (Action)
 
 Engulf a target in a flame-like radiance.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Spirit Guardians: Necrotic](https://bg3.wiki/wiki/Spirit_Guardians_(Necrotic)) (Action + Level 3 Spell Slot)
+[Spirit Guardians: Necrotic](../spells/level-3/spirit-guardians-necrotic.md) (Action + Level 3 Spell Slot)
 
 Call forth spirits to protect the area around you.
 
-Nearby enemies take 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage per turn, and their [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is halved. Lasts for 10 turns.
+Nearby enemies take 3d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage per turn, and their [Movement Speed](../core-rules/resources.md) is halved. Lasts for 10 turns.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 3 m (10 ft) Radius
 
-[Shadow Step](https://bg3.wiki/wiki/Shadow_Step) (Bonus Action)
+[Shadow Step](../features/actions/shadow-step.md) (Bonus Action)
 
 Teleport from shadow to shadow.
 
-Afterwards, you have [Advantage](https://bg3.wiki/wiki/Advantage) on your next melee [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Afterwards, you have [Advantage](../core-rules/advantage.md) on your next melee [Attack Roll](../core-rules/attacks.md).
 
 - Range: 18 m (60 ft)
 
-On Tactician difficulty and above, Wise Sentinel receives 2 [Channel Divinity Charges](https://bg3.wiki/wiki/Channel_Divinity_Charge) allowing it to use:
+On Tactician difficulty and above, Wise Sentinel receives 2 [Channel Divinity Charges](../features/other/channel-divinity-charge.md) allowing it to use:
 
-[Cloak of Shadows](https://bg3.wiki/wiki/Cloak_of_Shadows) (Action)
+[Cloak of Shadows](../features/actions/cloak-of-shadows.md) (Action)
 
-Wrap yourself in shadows to become [Invisible](https://bg3.wiki/wiki/Cloak_of_Shadows_(condition)) if you are [obscured](https://bg3.wiki/wiki/Obscurity).
+Wrap yourself in shadows to become [Invisible](../conditions/cloak-of-shadows-condition.md) if you are [obscured](../core-rules/obscurity.md).
 
 - Range: Self

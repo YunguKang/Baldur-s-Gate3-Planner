@@ -35,15 +35,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -85,7 +85,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -123,7 +123,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -161,7 +161,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -185,7 +185,7 @@ Male
 
 `BG_Commoner`
 
-**Montgomery** is a [human](https://bg3.wiki/wiki/Human) civilian visiting the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Montgomery** is a [human](../races/human.md) civilian visiting the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Did you see that bloody ghoul at the entrance? Sniffing us, of all things! What kind of circus is this? „
 
@@ -195,6 +195,6 @@ Male
 
 ### Act Three
 
-Montomgery is just outside the entrance to the circus. He wants to see [Akabi](https://bg3.wiki/wiki/Akabi) but is repulsed by the circus using [Benji](https://bg3.wiki/wiki/Benji), a ghoul, as its bouncer. It refuses to let him in, claiming that Montgomery *"stinks of cheese"* between his *"piggy toes"*.
+Montomgery is just outside the entrance to the circus. He wants to see [Akabi](akabi.md) but is repulsed by the circus using [Benji](benji.md), a ghoul, as its bouncer. It refuses to let him in, claiming that Montgomery *"stinks of cheese"* between his *"piggy toes"*.
 
-Eventually Montgomery is allowed entrance to the circus and proceeds to watch [Glingo](https://bg3.wiki/wiki/Glingo), who is juggling.
+Eventually Montgomery is allowed entrance to the circus and proceeds to watch [Glingo](glingo.md), who is juggling.

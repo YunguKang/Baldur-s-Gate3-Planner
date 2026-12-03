@@ -20,7 +20,7 @@ wiki_categories:
 
 # Gretta
 
-> Not to be confused with [Nansi Gretta](https://bg3.wiki/wiki/Nansi_Gretta)
+> Not to be confused with [Nansi Gretta](nansi-gretta.md)
 
 ## Fist Gretta
 
@@ -38,21 +38,21 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -60,7 +60,7 @@ Female
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -114,11 +114,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -168,11 +168,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -222,11 +222,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -250,7 +250,7 @@ Female
 
 `HAV_Survivor`
 
-**Gretta** is a [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) under the command of [Counsellor Florrick](https://bg3.wiki/wiki/Florrick) to rescue [Duke Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Gretta** is a [Flaming Fist](../lore/flaming-fist.md) under the command of [Counsellor Florrick](florrick.md) to rescue [Duke Ravengard](ulder-ravengard.md) during [Act Two](../quests/acts/act-two.md).
 
 > “ That parasite of yours could prove useful. Until it kills you. „
 
@@ -262,23 +262,23 @@ Female
 
 #### Last Light Inn
 
-Initially on a mission led by [Florrick](https://bg3.wiki/wiki/Florrick) to rescue [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard), Gretta and the rest of the Fists were waylaid by the dangers of the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) and found refuge with the [Harpers](https://bg3.wiki/wiki/Harpers) at [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). Gretta is within [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), in the same room as several other Fists, and [Art Cullagh](https://bg3.wiki/wiki/Art_Cullagh).
+Initially on a mission led by [Florrick](florrick.md) to rescue [Ulder Ravengard](ulder-ravengard.md), Gretta and the rest of the Fists were waylaid by the dangers of the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) and found refuge with the [Harpers](../lore/harpers.md) at [Last Light Inn](../locations/last-light-inn.md). Gretta is within [Last Light Inn](../locations/last-light-inn.md), in the same room as several other Fists, and [Art Cullagh](art-cullagh.md).
 
-If Florrick is not rescued from [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) in [Act One](https://bg3.wiki/wiki/Act_One), Gretta never appears in the game.
+If Florrick is not rescued from [Waukeen's Rest](../locations/waukeens-rest.md) in [Act One](../quests/acts/act-one.md), Gretta never appears in the game.
 
 #### Resolve the Abduction
 
-When [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) attacks the inn and attempts to kidnap [Isobel](https://bg3.wiki/wiki/Isobel) during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), Gretta is incapacitated by a [Winged Horror](https://bg3.wiki/wiki/Winged_Horror) before the party can react, and becomes [Impaled](https://bg3.wiki/wiki/Impaled) for the remainder of the battle. If Isobel is not saved, Gretta and everyone in Last Light Inn turn into a [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)), save for [Jaheira](https://bg3.wiki/wiki/Jaheira).
+When [Marcus](marcus-falgor.md) attacks the inn and attempts to kidnap [Isobel](isobel.md) during [Resolve the Abduction](../quests/resolve-the-abduction.md), Gretta is incapacitated by a [Winged Horror](winged-horror.md) before the party can react, and becomes [Impaled](../conditions/impaled.md) for the remainder of the battle. If Isobel is not saved, Gretta and everyone in Last Light Inn turn into a [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md), save for [Jaheira](jaheira.md).
 
 #### Assault Moonrise Towers
 
-If Isobel is saved at the Last Light Inn and the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), Gretta is among the Fists left by Florrick to follow Jaheira to the [Assault on the fortress](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers). However, Gretta is killed during the initial fight against [Absolute](https://bg3.wiki/wiki/Absolute) forces before the party arrive. Her corpse is on the bridge leading to Moonrise, implying she was amongst the first to fall in battle.
+If Isobel is saved at the Last Light Inn and the [Nightsong](aylin.md) is freed from her cage and heads for [Moonrise Towers](../locations/moonrise-towers.md), Gretta is among the Fists left by Florrick to follow Jaheira to the [Assault on the fortress](../quests/infiltrate-moonrise-towers.md). However, Gretta is killed during the initial fight against [Absolute](../unsorted/absolute.md) forces before the party arrive. Her corpse is on the bridge leading to Moonrise, implying she was amongst the first to fall in battle.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -288,17 +288,17 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
-- [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing) (if unused)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
+- [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
+- [Potion of Healing](../items/consumables/potion-of-healing.md) (if unused)
+- [Scale Mail](../equipment/armour/scale-mail.md)
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Rescue the Grand Duke](../quests/rescue-the-grand-duke.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
 
 ## Notes and references
 
-1. ↑ Gretta has four level 1 [spell slots](https://bg3.wiki/wiki/Spell_Slot) and two level 2 spell slots, despite having no spells to cast.
-2. ↑ As of [Patch 7](https://bg3.wiki/wiki/Patch_7), despite having [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), Gretta is not able to attack twice during her turns.
+1. ↑ Gretta has four level 1 [spell slots](../spells/spells.md) and two level 2 spell slots, despite having no spells to cast.
+2. ↑ As of [Patch 7](../meta/patch-notes.md), despite having [Extra Attack](../features/passive/extra-attack.md), Gretta is not able to attack twice during her turns.

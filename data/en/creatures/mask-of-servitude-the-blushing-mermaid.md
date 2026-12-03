@@ -20,7 +20,7 @@ wiki_categories:
 
 # Mask of Servitude (The Blushing Mermaid)
 
-> Not to be confused with [Mask of Servitude (Overgrown Tunnel)](https://bg3.wiki/wiki/Mask_of_Servitude_(Overgrown_Tunnel))
+> Not to be confused with [Mask of Servitude (Overgrown Tunnel)](mask-of-servitude-overgrown-tunnel.md)
 
 ## Mask of Servitude
 
@@ -40,23 +40,23 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold dwarf](https://bg3.wiki/wiki/Gold_dwarf)
+[Gold dwarf](../races/dwarf.md)
 
 ### Class
 
-[Bard](https://bg3.wiki/wiki/Bard)
+[Bard](../classes/bard.md)
 
 - Balanced
 
@@ -112,15 +112,15 @@ Female
 
 ## Conditions
 
-- [**Ephemeral Whispers**](https://bg3.wiki/wiki/Ephemeral_Whispers)• Tempted by Ethel's whispers.<br>• This creature must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the start of their turn or be inflicted with [Hag's Pawn](https://bg3.wiki/wiki/Hag%27s_Pawn).
+- [**Ephemeral Whispers**](../conditions/ephemeral-whispers.md)• Tempted by Ethel's whispers.<br>• This creature must succeed a [DC](../core-rules/dice-rolls.md) 13 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) at the start of their turn or be inflicted with [Hag's Pawn](../conditions/hags-pawn.md).
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Improved Bardic Inspiration**](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature))Increases the bonus of [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Part of the Flock**](https://bg3.wiki/wiki/Part_of_the_Flock)Auntie Ethel welcomes you, dearie.
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Improved Bardic Inspiration**](../features/passive/improved-bardic-inspiration-passive-feature.md)Increases the bonus of [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Part of the Flock**](../features/passive/part-of-the-flock.md)Auntie Ethel welcomes you, dearie.
 
 ## Technical
 
@@ -144,7 +144,7 @@ Female
 
 `None`
 
-**Mask of Servitude** is a [dwarven](https://bg3.wiki/wiki/Dwarf) member of [Auntie Ethel's](https://bg3.wiki/wiki/Auntie_Ethel) flock. She is in the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid) alongside [Mask of Vengeance](https://bg3.wiki/wiki/Mask_of_Vengeance_(The_Blushing_Mermaid)), [Mask of Terror](https://bg3.wiki/wiki/Mask_of_Terror_(The_Blushing_Mermaid)), and the real [Captain Grisly](https://bg3.wiki/wiki/Quenora_Grisly).
+**Mask of Servitude** is a [dwarven](../races/dwarf.md) member of [Auntie Ethel's](auntie-ethel.md) flock. She is in the [Blushing Mermaid](../locations/the-blushing-mermaid.md) alongside [Mask of Vengeance](mask-of-vengeance-the-blushing-mermaid.md), [Mask of Terror](mask-of-terror-the-blushing-mermaid.md), and the real [Captain Grisly](quenora-grisly.md).
 
 > “ Come back, Auntie. „
 
@@ -154,9 +154,9 @@ Female
 
 ### Act Three
 
-Like Auntie Ethel's other victims wearing masks, the Mask of Servitude wanders around the basement area. If the party did not discover Ethel was impersonating Grisly, or antagonised Ethel upstairs, then they all are hostile. However, if the party agreed to Ethel's deal as part of [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies) then they are not hostile and can even be spoken to. Mask of Servitude claims that she used to be ugly until "Auntie made her beautiful".
+Like Auntie Ethel's other victims wearing masks, the Mask of Servitude wanders around the basement area. If the party did not discover Ethel was impersonating Grisly, or antagonised Ethel upstairs, then they all are hostile. However, if the party agreed to Ethel's deal as part of [Gather Your Allies](../quests/gather-your-allies-quest.md) then they are not hostile and can even be spoken to. Mask of Servitude claims that she used to be ugly until "Auntie made her beautiful".
 
-If the party confront Auntie Ethel in the basement's next-door room, then she and other the other members of the flock are teleported into the battle as long as they have not previously been killed or knocked out. They are hostile by virtue of the [Whispering Mask](https://bg3.wiki/wiki/Whispering_Mask), placing them under the [Charming](https://bg3.wiki/wiki/Charmed) effect of [Part of the Flock](https://bg3.wiki/wiki/Part_of_the_Flock).
+If the party confront Auntie Ethel in the basement's next-door room, then she and other the other members of the flock are teleported into the battle as long as they have not previously been killed or knocked out. They are hostile by virtue of the [Whispering Mask](../equipment/headwear/whispering-mask.md), placing them under the [Charming](../conditions/charmed.md) effect of [Part of the Flock](../features/passive/part-of-the-flock.md).
 
 If the party encounters the Mask of Servitude after Ethel is dead, she is no longer hostile, but her sanity is broken.
 
@@ -164,19 +164,19 @@ If the party encounters the Mask of Servitude after Ethel is dead, she is no lon
 
 ### Attacks and actions
 
-[Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)) (Bonus Action + Bardic Inspiration)
+[Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md) (Bonus Action + Bardic Inspiration)
 
-Inspire an ally to go beyond their capabilities with your performance. They can add a +1d6 bonus to their next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
-
-- Range: 18 m (60 ft)
-
-[Boon of Servitude](https://bg3.wiki/wiki/Boon_of_Servitude) (Action)
-
-Bask in Ethel's boons. You regain 2d4+Spellcasting Modifier [Hit Points](https://bg3.wiki/wiki/Hit_points) each turn, and your [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 2.
+Inspire an ally to go beyond their capabilities with your performance. They can add a +1d6 bonus to their next [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), or [Saving Throw](../core-rules/saving-throws.md).
 
 - Range: 18 m (60 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
+[Boon of Servitude](../spells/level-1/boon-of-servitude.md) (Action)
+
+Bask in Ethel's boons. You regain 2d4+Spellcasting Modifier [Hit Points](../core-rules/hit-points.md) each turn, and your [Armour Class](../core-rules/armour-class.md) increased by 2.
+
+- Range: 18 m (60 ft)
+
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -184,17 +184,17 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
-- [Hand Drum](https://bg3.wiki/wiki/Hand_Drum)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [You Deserve To Feel Beautiful](https://bg3.wiki/wiki/You_Deserve_To_Feel_Beautiful)
+- [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
+- [Hand Drum](../items/other/hand-drum.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [You Deserve To Feel Beautiful](../items/books/you-deserve-to-feel-beautiful.md)
 
 ## Related quests
 
-- [Avenge the Hag Survivors](https://bg3.wiki/wiki/Avenge_the_Hag_Survivors)
-- [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors)
-- [Save Vanra](https://bg3.wiki/wiki/Save_Vanra)
+- [Avenge the Hag Survivors](../quests/avenge-the-hag-survivors.md)
+- [Help the Hag Survivors](../quests/help-the-hag-survivors.md)
+- [Save Vanra](../quests/save-vanra.md)
 
 ## Notes
 
-- Despite being labeled a [gold dwarf](https://bg3.wiki/wiki/Gold_Dwarf) in-game, Mask of Servitude does not possess the [Dwarven Resilience](https://bg3.wiki/wiki/Dwarven_Resilience) passive.
+- Despite being labeled a [gold dwarf](../races/dwarf.md) in-game, Mask of Servitude does not possess the [Dwarven Resilience](../features/passive/dwarven-resilience.md) passive.

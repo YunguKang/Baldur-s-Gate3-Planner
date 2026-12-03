@@ -42,7 +42,7 @@ Male
 
 ### Faction
 
-[Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance)
+[Society of Brilliance](../lore/society-of-brilliance.md)
 
 ## Stats
 
@@ -129,7 +129,7 @@ Male
 - [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
-- [**Eldritch Spear**](https://bg3.wiki/wiki/Eldritch_Spear)The range of your [Eldritch Blast](../spells/level-0/eldritch-blast.md) increases by half.
+- [**Eldritch Spear**](../features/passive/eldritch-spear.md)The range of your [Eldritch Blast](../spells/level-0/eldritch-blast.md) increases by half.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -191,7 +191,7 @@ Male
 - [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
-- [**Eldritch Spear**](https://bg3.wiki/wiki/Eldritch_Spear)The range of your [Eldritch Blast](../spells/level-0/eldritch-blast.md) increases by half.
+- [**Eldritch Spear**](../features/passive/eldritch-spear.md)The range of your [Eldritch Blast](../spells/level-0/eldritch-blast.md) increases by half.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
@@ -253,7 +253,7 @@ Male
 - [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
-- [**Eldritch Spear**](https://bg3.wiki/wiki/Eldritch_Spear)The range of your [Eldritch Blast](../spells/level-0/eldritch-blast.md) increases by half.
+- [**Eldritch Spear**](../features/passive/eldritch-spear.md)The range of your [Eldritch Blast](../spells/level-0/eldritch-blast.md) increases by half.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -270,7 +270,7 @@ Male
 
 `LOW_TheLodge_Warlock`
 
-**Delverdenn** is a [shield dwarven](../races/dwarf.md) [Warlock](../classes/warlock.md) and member of the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance).
+**Delverdenn** is a [shield dwarven](../races/dwarf.md) [Warlock](../classes/warlock.md) and member of the [Society of Brilliance](../lore/society-of-brilliance.md).
 
 > “ So much Underdark strife comes from vying for scarce minerals. I seek to invent new, easier ways to find such ores. From plenty comes peace! „
 
@@ -313,7 +313,7 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 ### Notable loot
 
 - [Robe](../equipment/armour/robe.md)
-- [Silver Ingot](https://bg3.wiki/wiki/Silver_Ingot)
+- [Silver Ingot](../items/other/silver-ingot.md)
 - [Warhammer](../equipment/weapons/warhammer.md)
 
 ## Bugs

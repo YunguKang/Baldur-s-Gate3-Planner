@@ -36,21 +36,21 @@ Male
 
 ### Family
 
-[Gaheid Slickjaw](https://bg3.wiki/wiki/Gaheid_Slickjaw) *(husband)*
+[Gaheid Slickjaw](gaheid-slickjaw.md) *(husband)*
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -104,7 +104,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -154,7 +154,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -204,7 +204,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -220,15 +220,15 @@ Male
 
 `Human_Commoner`
 
-**Hunkers Boolean** is a human close to the well opposite of the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Hunkers Boolean** is a human close to the well opposite of the [Open Hand Temple](../locations/open-hand-temple.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Ever wanted to meet the most cowardly dragonborn in the Realms? I fell for the blockhead. „
 
-— Hunkers Boolean, on his partner [Gaheid Slickjaw](https://bg3.wiki/wiki/Gaheid_Slickjaw)
+— Hunkers Boolean, on his partner [Gaheid Slickjaw](gaheid-slickjaw.md)
 
 ## Involvement
 
-Hunkers Boolean is near the well opposite of the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) in [Rivington](https://bg3.wiki/wiki/Rivington). He is trying to convince his partner [Gaheid Slickjaw](https://bg3.wiki/wiki/Gaheid_Slickjaw) to sneak into [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Hunkers Boolean is near the well opposite of the [Open Hand Temple](../locations/open-hand-temple.md) in [Rivington](../locations/rivington.md). He is trying to convince his partner [Gaheid Slickjaw](gaheid-slickjaw.md) to sneak into [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Idle banter
 
@@ -239,7 +239,7 @@ Hunkers Boolean is near the well opposite of the [Open Hand Temple](https://bg3.
 -
   - **Hunkers Boolean**: You promised you'd get us inside the city. Said you'd do whatever it takes!
 -
-  - **Gaheid Slickjaw**: That was before I saw the [giant metal monsters](https://bg3.wiki/wiki/Steel_Watcher) guarding the checkpoint.
+  - **Gaheid Slickjaw**: That was before I saw the [giant metal monsters](../races/steel-watcher.md) guarding the checkpoint.
 -
   - **Hunkers Boolean**: What's the worst that can happen if we get caught sneaking in? A few days in a jail cell? At least we'd have a bed!
 -

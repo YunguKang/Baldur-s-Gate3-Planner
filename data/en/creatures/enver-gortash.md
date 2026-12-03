@@ -27,7 +27,7 @@ wiki_categories:
 
 # Enver Gortash
 
-| Overview | [Combat](https://bg3.wiki/wiki/Enver_Gortash/Combat) |
+| Overview | [Combat](enver-gortash-combat.md) |
 |---|---|
 
 ## Lord Enver Gortash
@@ -73,7 +73,7 @@ Male
 
 ### Deity
 
-[Bane](https://bg3.wiki/wiki/Bane)
+[Bane](../disambiguation/bane.md)
 
 ## Technical
 
@@ -97,7 +97,7 @@ Male
 
 `Gold_Pocket_Wealthy`
 
-Lord **Enver Gortash**,[1][2] often just referred to as **Gortash**, is the Chosen of [Bane](https://bg3.wiki/wiki/Bane_(deity)), and one of the leaders of the enigmatic [Cult of the Absolute](../unsorted/absolute.md). He serves as one of the main antagonists in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
+Lord **Enver Gortash**,[1][2] often just referred to as **Gortash**, is the Chosen of [Bane](bane-deity.md), and one of the leaders of the enigmatic [Cult of the Absolute](../unsorted/absolute.md). He serves as one of the main antagonists in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 Despite his humble beginnings, Gortash quickly rose through the ranks of society in [Baldur's Gate](../locations/baldurs-gate.md) with unbridled ambition and great cunning. Now, an influential figure and poised to become the Archduke of the city, he seeks to consolidate his power and become the ruler of the city and beyond, through whatever means are necessary.
 
@@ -109,7 +109,7 @@ Despite his humble beginnings, Gortash quickly rose through the ranks of society
 
 ### Background
 
-Hinted at first through notes, he is properly introduced at the end of Act Two as one of the conspirators of the cult along with [Ketheric Thorm](ketheric-thorm.md) and [Orin the Red](orin.md). Born from nothing and rising through the ranks of the city through hubris and sheer ambition, Gortash has positioned himself as a force to be reckoned with in Baldur's Gate. In the pockets of the nobility, with influence over the city's [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist) and aided by his [Steel Watch](../races/steel-watcher.md), Gortash now has the whole city in the palm of his hand.
+Hinted at first through notes, he is properly introduced at the end of Act Two as one of the conspirators of the cult along with [Ketheric Thorm](ketheric-thorm.md) and [Orin the Red](orin.md). Born from nothing and rising through the ranks of the city through hubris and sheer ambition, Gortash has positioned himself as a force to be reckoned with in Baldur's Gate. In the pockets of the nobility, with influence over the city's [Flaming Fists](../lore/flaming-fist.md) and aided by his [Steel Watch](../races/steel-watcher.md), Gortash now has the whole city in the palm of his hand.
 
 ### Gameplay
 
@@ -130,29 +130,29 @@ A man with a quick and easy smile, Gortash has short, dark hair, mussed in a cho
 
 Gortash is cunning and self-assured, arguably to a fault. He was noticed as intelligent from an early age. Highly ambitious and Machiavellian in nature, he uses whatever methods he deems necessary to achieve his goals, regardless of the impact his actions have on others. Described as needy and troublesome by his less-than-loving parents,[3] he grew up to be politically shrewd and ruthless in his business relations, leading him to a meteoric rise through Baldurian society.
 
-Despite his goals for domination, he is pragmatic and willing to engage in diplomacy when needed. Much like his patron god [Bane](https://bg3.wiki/wiki/Bane_(deity)), Gortash will work with others when it serves his interests, and is genuine, if not outright giving, with his alliances.[4]
+Despite his goals for domination, he is pragmatic and willing to engage in diplomacy when needed. Much like his patron god [Bane](bane-deity.md), Gortash will work with others when it serves his interests, and is genuine, if not outright giving, with his alliances.[4]
 
 ## History
 
 ### Early life
 
-Enver Gortash was born to [Dravo](dravo-flymm.md) and [Sally Flymm](sally-flymm.md), the proprietors of [Flymm's Cobblers](https://bg3.wiki/wiki/Flymm's_Cobblers) in Baldur's Gate. The Flymms were mired in debt, and sold their son into slavery to pay them off.[5][6][7] His parents describe him as a clever child, often found tinkering. They also described him as dreadful and wicked.[8]
+Enver Gortash was born to [Dravo](dravo-flymm.md) and [Sally Flymm](sally-flymm.md), the proprietors of [Flymm's Cobblers](../locations/flymms-cobblers.md) in Baldur's Gate. The Flymms were mired in debt, and sold their son into slavery to pay them off.[5][6][7] His parents describe him as a clever child, often found tinkering. They also described him as dreadful and wicked.[8]
 
-Mistaken by the Flymms as a warlock, Gortash was in reality sold to [Raphael](https://bg3.wiki/wiki/Raphael). Gortash became a pageboy in Raphael's and [Nubaldin's](https://bg3.wiki/wiki/Nubaldin) service.[9][10] He was physically abused and left on poor terms.[11]
+Mistaken by the Flymms as a warlock, Gortash was in reality sold to [Raphael](raphael.md). Gortash became a pageboy in Raphael's and [Nubaldin's](nubaldin.md) service.[9][10] He was physically abused and left on poor terms.[11]
 
 ### Rise to power
 
-Before acquiring the title of 'Lord', Enver Gortash started out operating as a black market weapons dealer,[12] before expanding his operation into other businesses. At some point, Enver Gortash hired a young [Karlach](karlach.md) as his bodyguard. He betrayed her later, striking a deal with [Zariel](zariel.md) to sell Karlach as a test subject for an implanted [Infernal Engine](https://bg3.wiki/wiki/The_Hellion's_Heart).[13] It is unknown what Gortash received in return. Rumours say that he had [Helsik](helsik.md) open a transplanar portal to Hell during this period.[14]
+Before acquiring the title of 'Lord', Enver Gortash started out operating as a black market weapons dealer,[12] before expanding his operation into other businesses. At some point, Enver Gortash hired a young [Karlach](karlach.md) as his bodyguard. He betrayed her later, striking a deal with [Zariel](zariel.md) to sell Karlach as a test subject for an implanted [Infernal Engine](../quests/the-hellions-heart.md).[13] It is unknown what Gortash received in return. Rumours say that he had [Helsik](helsik.md) open a transplanar portal to Hell during this period.[14]
 
-Enver Gortash was able to supplant the [Knights of the Shield](https://bg3.wiki/wiki/Knights_of_the_Shield) as the leading black market dealer in Baldur's Gate,[15] but not without trouble.[16] His initial attempts to sway their client base by offering a more generous cut saw little success. Through generous bribes, Gortash began uncovering the nature of this resistance.[17] He was also able to supplant the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) position in the Chionthar Valley.[18]
+Enver Gortash was able to supplant the [Knights of the Shield](../lore/knights-of-the-shield.md) as the leading black market dealer in Baldur's Gate,[15] but not without trouble.[16] His initial attempts to sway their client base by offering a more generous cut saw little success. Through generous bribes, Gortash began uncovering the nature of this resistance.[17] He was also able to supplant the [Zhentarim](../lore/zhentarim.md) position in the Chionthar Valley.[18]
 
-In time, he became known as a "Military Advisor" to Baldur's Gate Elite.[19] In his younger days, he had an affair with Lady Wisteria Jannath[20] likely the mother of [Lady Fireliia Jannath](https://bg3.wiki/wiki/Fireliia_Jannath).
+In time, he became known as a "Military Advisor" to Baldur's Gate Elite.[19] In his younger days, he had an affair with Lady Wisteria Jannath[20] likely the mother of [Lady Fireliia Jannath](fireliia-jannath.md).
 
 ### Chosen of Bane
 
-At some point, Gortash became the Chosen of [Bane](https://bg3.wiki/wiki/Bane_(deity)), and began taking more ambitious endeavors, further expanding his power and influence within the political structures of Baldur's Gate. After meeting the [Dark Urge](the-dark-urge-origin.md), the then leader of the cult of [Bhaal](bhaal.md) in [Baldur's Gate](../locations/baldurs-gate.md), they conspired together until they had a close and ambiguous relationship.
+At some point, Gortash became the Chosen of [Bane](bane-deity.md), and began taking more ambitious endeavors, further expanding his power and influence within the political structures of Baldur's Gate. After meeting the [Dark Urge](the-dark-urge-origin.md), the then leader of the cult of [Bhaal](bhaal.md) in [Baldur's Gate](../locations/baldurs-gate.md), they conspired together until they had a close and ambiguous relationship.
 
-Around this time, Gortash formed an alliance with [Ketheric Thorm](ketheric-thorm.md), Chosen of [Myrkul](https://bg3.wiki/wiki/Myrkul), and the Dark Urge, the then Chosen of Bhaal. The Dark Urge was eventually deposed by his second in command [Orin the Red](orin.md) and Gortash approved her joining the alliance in place of her predecessor.
+Around this time, Gortash formed an alliance with [Ketheric Thorm](ketheric-thorm.md), Chosen of [Myrkul](myrkul.md), and the Dark Urge, the then Chosen of Bhaal. The Dark Urge was eventually deposed by his second in command [Orin the Red](orin.md) and Gortash approved her joining the alliance in place of her predecessor.
 
 Pursuing both power and the aims of their patron deities, Gortash and his allies formulated a plot to enslave an [Elder Brain](the-netherbrain.md) underneath Baldur's Gate by using an ancient Netherese artifact, the [Crown of Karsus](../items/other/crown-of-karsus.md), an item so powerful, it had granted its namesake a brief moment of Godhood. Gortash reveals the details of this plot during [Act Two](../quests/acts/act-two.md), and further explains it in [Act Three](../quests/acts/act-three.md).
 
@@ -166,7 +166,7 @@ Though Gortash is not present in the first act of the game, his involvement in t
 
 ### Act Two
 
-Enver Gortash first appears alongside Ketheric Thorm and Orin the Red in the [Mind Flayer Colony](../locations/mind-flayer-colony.md) beneath [Moonrise Towers](../locations/moonrise-towers.md). An argument breaks out between him and Ketheric and is stopped from becoming a fight due to Orin's intervention. After Orin plants an [Illithid](../races/mind-flayer.md) tadpole in [Ulder Ravengard](ulder-ravengard.md), Gortash, Ketheric and Orin each use their [Netherstones](https://bg3.wiki/wiki/Gortash's_Netherstone) and order the [Netherbrain](the-netherbrain.md) to march the Absolute's armies on [Baldur's Gate](../locations/baldurs-gate.md).
+Enver Gortash first appears alongside Ketheric Thorm and Orin the Red in the [Mind Flayer Colony](../locations/mind-flayer-colony.md) beneath [Moonrise Towers](../locations/moonrise-towers.md). An argument breaks out between him and Ketheric and is stopped from becoming a fight due to Orin's intervention. After Orin plants an [Illithid](../races/mind-flayer.md) tadpole in [Ulder Ravengard](ulder-ravengard.md), Gortash, Ketheric and Orin each use their [Netherstones](../items/other/gortashs-netherstone.md) and order the [Netherbrain](the-netherbrain.md) to march the Absolute's armies on [Baldur's Gate](../locations/baldurs-gate.md).
 
 ### Act Three
 
@@ -178,9 +178,9 @@ Upon entering [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md), Gorta
 
 — [Karlach](karlach.md), on Gortash's danger to the city after his installation as Archduke
 
-Gortash can explain the Chosen of the [Dead Three's](https://bg3.wiki/wiki/Dead_Three) plot to the party, detailing everyone's role. Each individual had their own part to play in their plan, which would occur sequentially. The Chosen of [Bhaal](bhaal.md), [Orin](orin.md), would carry out a series of murders within Baldur's Gate, thinning out any forces not already under Gortash's control. The Chosen of [Myrkul](https://bg3.wiki/wiki/Myrkul), [Ketheric Thorm](ketheric-thorm.md), would raise an army consisting of cultists of the [Absolute](../unsorted/absolute.md), monstrous humanoids such as [goblins](../races/goblin.md), [ogres](../races/ogre.md), [bugbears](../races/bugbear.md), and [undead](../races/undead.md), marching from [Moonrise Towers](../locations/moonrise-towers.md). Finally, the Chosen of [Bane](https://bg3.wiki/wiki/Bane_(deity)), Enver Gortash himself, would use his Steel Watch, commanding it in a rigged battle against the Absolute and winning in a way that indebts the city to him without damaging it beyond repair (and preventing him from ruling in prosperity).
+Gortash can explain the Chosen of the [Dead Three's](../lore/deities/dead-three.md) plot to the party, detailing everyone's role. Each individual had their own part to play in their plan, which would occur sequentially. The Chosen of [Bhaal](bhaal.md), [Orin](orin.md), would carry out a series of murders within Baldur's Gate, thinning out any forces not already under Gortash's control. The Chosen of [Myrkul](myrkul.md), [Ketheric Thorm](ketheric-thorm.md), would raise an army consisting of cultists of the [Absolute](../unsorted/absolute.md), monstrous humanoids such as [goblins](../races/goblin.md), [ogres](../races/ogre.md), [bugbears](../races/bugbear.md), and [undead](../races/undead.md), marching from [Moonrise Towers](../locations/moonrise-towers.md). Finally, the Chosen of [Bane](bane-deity.md), Enver Gortash himself, would use his Steel Watch, commanding it in a rigged battle against the Absolute and winning in a way that indebts the city to him without damaging it beyond repair (and preventing him from ruling in prosperity).
 
-As parting words, Gortash warns the party not to return without [Orin's Netherstone](https://bg3.wiki/wiki/Orin's_Netherstone).
+As parting words, Gortash warns the party not to return without [Orin's Netherstone](../items/other/orins-netherstone.md).
 
 If the [Dark Urge](the-dark-urge-origin.md) is chosen as [Origin](../character-creation/origins.md), Gortash gives a much warmer welcome and greets his "favourite assassin".[21] He reveals that the original Chosen of Bhaal was not Orin, who he barely tolerates, but in fact the Dark Urge themselves, who he likes. Gortash continues, saying he and the Urge initiated the plot to steal the [Crown of Karsus](../items/other/crown-of-karsus.md) and use it to manipulate the Netherbrain, a plot that was going well until the Urge vanished and Orin proclaimed she would henceforth be speaking for the temple of Bhaal.
 
@@ -195,11 +195,11 @@ After returning with Orin's stone, several possible outcomes can occur:
 
 - If the party either destroys the [Steel Watch Foundry](../locations/steel-watch-foundry.md) or travels to the [Iron Throne](../locations/iron-throne.md) despite his warning them not to, Gortash sees this as a betrayal, and laments there is no hope of them becoming partners now. He then starts combat.[22]
 - If the party upholds the deal, killing Orin, and bringing back her Netherstone, Gortash demands the party give both their Netherstones to him. If the party relents and hands them over, Gortash sees them as weak-willed and turns on them. Otherwise, after twice refusing, Gortash reveals he was testing them. The party's refusal proves they too are shrewd and headstrong, and a worthy ally. Gortash's intentions may be discovered through successfully reading his mind or passing an [Insight](../core-rules/skills/insight.md) check.
-- If Gortash is killed during the Inauguration, the Iron Throne becomes unavailable, completing [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians) is not possible anymore, and the [Steel Watch Foundry](../locations/steel-watch-foundry.md) can no longer be entered.
+- If Gortash is killed during the Inauguration, the Iron Throne becomes unavailable, completing [Save the Gondians](../quests/save-the-gondians.md) is not possible anymore, and the [Steel Watch Foundry](../locations/steel-watch-foundry.md) can no longer be entered.
 
-If Gortash remains allied with the party until the end, he meets them at the [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool), when it is time to confront the [Netherbrain](the-netherbrain.md). As the party fails to dominate the brain, Gortash, already scared by the situation, pushes the party aside, trying alone to wield all three Netherstones. Too powerful to be controlled by only one of the Chosen Three, the Netherbrain inevitably kills him.
+If Gortash remains allied with the party until the end, he meets them at the [Morphic Pool](../locations/morphic-pool.md), when it is time to confront the [Netherbrain](the-netherbrain.md). As the party fails to dominate the brain, Gortash, already scared by the situation, pushes the party aside, trying alone to wield all three Netherstones. Too powerful to be controlled by only one of the Chosen Three, the Netherbrain inevitably kills him.
 
-Alternatively, Gortash can be fought at any point after meeting him in order to [obtain his Netherstone](https://bg3.wiki/wiki/Get_Gortash's_Netherstone). If killed before reaching Orin, the party gains [Gortash's Hand](https://bg3.wiki/wiki/Gortash's_Hand).
+Alternatively, Gortash can be fought at any point after meeting him in order to [obtain his Netherstone](../quests/get-gortashs-netherstone.md). If killed before reaching Orin, the party gains [Gortash's Hand](../items/other/gortashs-hand.md).
 
 Finally, killing Gortash grants the following inspiration:
 
@@ -212,12 +212,12 @@ Finally, killing Gortash grants the following inspiration:
 - Gortash is introduced at the end of Act Two, but cannot be interacted with until Act Three.
 - During Act Three, the party has several opportunities to directly interact with Enver Gortash. While Enver Gortash is a neutral or allied entity, the party has several opportunities to start conversations with him. If provoked in certain conversations or deliberately attacked by the party, Gortash still becomes hostile.
 - Enver Gortash is encountered in-person by the party at Wyrm's Crossing, during his inauguration as Grand Duke of Baldur's Gate. Despite previous hostilities, Gortash will be very open to cooperation with the party, even to the point of (possibly) offering them a place in his tyrannical rule.
-- Gortash can be killed at Wyrm's Crossing, allowing the party to collect [Gortash's Netherstone](https://bg3.wiki/wiki/Gortash's_Netherstone).
+- Gortash can be killed at Wyrm's Crossing, allowing the party to collect [Gortash's Netherstone](../items/other/gortashs-netherstone.md).
   - However, if the party allies with Gortash, killing him is not necessary to continue. He accompanies them to the Netherbrain, attempting to command it once more. This, however, fails; he alone cannot effectively use all three stones to command the Netherbrain, and it uses its psionic might, killing Gortash instantly with a simple command: "Die."
 
 ## Speak with Dead
 
-If [Speak with Dead](../spells/level-3/speak-with-dead.md) is used on Gortash, he does not respond. Instead, [Bane](https://bg3.wiki/wiki/Bane_(deity)) himself answers in his stead.
+If [Speak with Dead](../spells/level-3/speak-with-dead.md) is used on Gortash, he does not respond. Instead, [Bane](bane-deity.md) himself answers in his stead.
 
 [23]
 
@@ -276,7 +276,7 @@ If [Speak with Dead](../spells/level-3/speak-with-dead.md) is used on Gortash, h
 
 ## Combat
 
-> Main article: [Enver Gortash/Combat](https://bg3.wiki/wiki/Enver_Gortash/Combat)
+> Main article: [Enver Gortash/Combat](enver-gortash-combat.md)
 
 Gortash serves as one of the main antagonists of Act 3 of the game alongside Orin. His defeat, or cooperation if so chosen, is required before facing the final threat of the game: the Netherbrain.
 
@@ -285,15 +285,15 @@ Gortash serves as one of the main antagonists of Act 3 of the game alongside Ori
 - [Cloth of Authority](../equipment/armour/cloth-of-authority.md)
 - [Dagger](../equipment/weapons/dagger.md)
 - [Fabricated Arbalest](../equipment/weapons/fabricated-arbalest.md)
-- [Gortash's Hand](https://bg3.wiki/wiki/Gortash's_Hand)[24]
-- [Gortash's Key](https://bg3.wiki/wiki/Gortash's_Key)
-- [Netherstone-Studded Gauntlet](https://bg3.wiki/wiki/Netherstone-Studded_Gauntlet) – separates on pick-up into:
-  - [Gauntlet of the Tyrant](https://bg3.wiki/wiki/Gauntlet_of_the_Tyrant)
-  - [Gortash's Netherstone](https://bg3.wiki/wiki/Gortash's_Netherstone)
-- [Note from Helsik](https://bg3.wiki/wiki/Note_from_Helsik)
+- [Gortash's Hand](../items/other/gortashs-hand.md)[24]
+- [Gortash's Key](../items/other/gortashs-key.md)
+- [Netherstone-Studded Gauntlet](../equipment/handwear/netherstone-studded-gauntlet.md) – separates on pick-up into:
+  - [Gauntlet of the Tyrant](../equipment/handwear/gauntlet-of-the-tyrant.md)
+  - [Gortash's Netherstone](../items/other/gortashs-netherstone.md)
+- [Note from Helsik](../items/books/note-from-helsik.md)
 - [Phase Optimizer](https://bg3.wiki/wiki/Phase_Optimizer)
-- [Reflectoguard](https://bg3.wiki/wiki/Reflectoguard)
-- [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb)
+- [Reflectoguard](../items/consumables/reflectoguard.md)
+- [Smokepowder Bomb](../items/consumables/smokepowder-bomb.md)
 - [Tyrannical Jackboots](../equipment/footwear/tyrannical-jackboots.md)
 
 ## Achievements
@@ -302,95 +302,95 @@ Gortash serves as one of the main antagonists of Act 3 of the game alongside Ori
 
 ## Related literature
 
-- [A List of Essential Personnel](https://bg3.wiki/wiki/A_List_of_Essential_Personnel)
-- [A Negotiation](https://bg3.wiki/wiki/A_Negotiation)
-- [A Plea for Freedom](https://bg3.wiki/wiki/A_Plea_for_Freedom)
-- [A Plea to Gortash](https://bg3.wiki/wiki/A_Plea_to_Gortash)
-- [Accelerated Grand Design](https://bg3.wiki/wiki/Accelerated_Grand_Design)
-- [Aquatic Labour](https://bg3.wiki/wiki/Aquatic_Labour)
-- [An Archduke's Leadership: Decorum](https://bg3.wiki/wiki/An_Archduke's_Leadership:_Decorum)
-- [An Archduke's Leadership: Discipline](https://bg3.wiki/wiki/An_Archduke's_Leadership:_Discipline)
-- [An Archduke's Leadership: Protection](https://bg3.wiki/wiki/An_Archduke's_Leadership:_Protection)
-- [An Archduke's Leadership: Public Works](https://bg3.wiki/wiki/An_Archduke's_Leadership:_Public_Works)
-- [An Archduke's Leadership: Surveillance](https://bg3.wiki/wiki/An_Archduke's_Leadership:_Surveillance)
-- [An Archduke's Leadership: Verification](https://bg3.wiki/wiki/An_Archduke's_Leadership:_Verification)
-- [An Offer](https://bg3.wiki/wiki/An_Offer)
-- [Balthazar's Notes](https://bg3.wiki/wiki/Balthazar's_Notes)
-- [Banite Request Form](https://bg3.wiki/wiki/Banite_Request_Form)
-- [Baldur's Gate Temple Of Bhaal](https://bg3.wiki/wiki/Baldur's_Gate_Temple_Of_Bhaal)
-- [Curfew (Confidential Orders)](https://bg3.wiki/wiki/Curfew_(Confidential_Orders))
-- [Devil's Fee Observer's Report](https://bg3.wiki/wiki/Devil's_Fee_Observer's_Report)
-- [Enver... Is your blood sweet?](https://bg3.wiki/wiki/Enver..._Is_your_blood_sweet%3F)
-- [Evading the Elder Brain](https://bg3.wiki/wiki/Evading_the_Elder_Brain)
-- [File Under Diabolist](https://bg3.wiki/wiki/File_Under_Diabolist)
-- [Gondian Automaton Conversion](https://bg3.wiki/wiki/Gondian_Automaton_Conversion)
-- [Gortash Black List](https://bg3.wiki/wiki/Gortash_Black_List)
-- [Gortash Coronation Poster](https://bg3.wiki/wiki/Gortash_Coronation_Poster)
-- [How to Build a Watcher](https://bg3.wiki/wiki/How_to_Build_a_Watcher)
-- [Incomplete Journal](https://bg3.wiki/wiki/Incomplete_Journal)
-- [Inroads by Arms Dealer Gortash](https://bg3.wiki/wiki/Inroads_by_Arms_Dealer_Gortash)
-- [Iron Throne - Windup and Shutdown](https://bg3.wiki/wiki/Iron_Throne_-_Windup_and_Shutdown)
-- [Journal of Enver Gortash](https://bg3.wiki/wiki/Journal_of_Enver_Gortash)
-- [Kudos on the Murder of Gortash!](https://bg3.wiki/wiki/Kudos_on_the_Murder_of_Gortash!)
-- [Kudos on the Murder of Gortash! (no tribunal)](https://bg3.wiki/wiki/Kudos_on_the_Murder_of_Gortash!_(no_tribunal))
-- [Memoir Notes with Recent Addenda](https://bg3.wiki/wiki/Memoir_Notes_with_Recent_Addenda)
-- [Missive from Gortash](https://bg3.wiki/wiki/Missive_from_Gortash)
-- [Missive to Prinski](https://bg3.wiki/wiki/Missive_to_Prinski)
-- [My Good Friend Ettvard](https://bg3.wiki/wiki/My_Good_Friend_Ettvard)
-- [My Gratitude](https://bg3.wiki/wiki/My_Gratitude)
-- [Newly Condemned Criminals](https://bg3.wiki/wiki/Newly_Condemned_Criminals)
-- [Next Steps](https://bg3.wiki/wiki/Next_Steps)
-- [Note from Director Gortash](https://bg3.wiki/wiki/Note_from_Director_Gortash)
-- [Note from Gortash (Moonrise Towers)](https://bg3.wiki/wiki/Note_from_Gortash_(Moonrise_Towers))
-- [Note from Gortash (Morphic Pool)](https://bg3.wiki/wiki/Note_from_Gortash_(Morphic_Pool))
-- [Note from Helsik](https://bg3.wiki/wiki/Note_from_Helsik)
-- [Orders to Black Gauntlet Rives](https://bg3.wiki/wiki/Orders_to_Black_Gauntlet_Rives)
-- [Our Protector: Lord Gortash](https://bg3.wiki/wiki/Our_Protector:_Lord_Gortash)
-- [Patriars Journal](https://bg3.wiki/wiki/Patriars_Journal)
-- [Perfumed Days, Passionate Nights](https://bg3.wiki/wiki/Perfumed_Days,_Passionate_Nights)
-- [Prayer for Forgiveness](https://bg3.wiki/wiki/Prayer_for_Forgiveness)
-- [Political Influence Plan](https://bg3.wiki/wiki/Political_Influence_Plan)
-- [Populism and Propaganda](https://bg3.wiki/wiki/Populism_and_Propaganda)
-- [Prison Log](https://bg3.wiki/wiki/Prison_Log)
-- [Receipt for Painting](https://bg3.wiki/wiki/Receipt_for_Painting)
-- [Redhammer's Journal](https://bg3.wiki/wiki/Redhammer's_Journal)
-- [Regarding Portrait Production](https://bg3.wiki/wiki/Regarding_Portrait_Production)
-- [Regarding the Gondian Gnomes](https://bg3.wiki/wiki/Regarding_the_Gondian_Gnomes)
-- [Report on Activities of Enver Gortash](https://bg3.wiki/wiki/Report_on_Activities_of_Enver_Gortash)
-- [Report for Raphael](https://bg3.wiki/wiki/Report_for_Raphael)
-- [Rives' Failures as a Banite](https://bg3.wiki/wiki/Rives'_Failures_as_a_Banite)
-- [Schematic Compendium](https://bg3.wiki/wiki/Schematic_Compendium)
-- [Scorched Book](https://bg3.wiki/wiki/Scorched_Book)
-- [Scrapbook of Letters](https://bg3.wiki/wiki/Scrapbook_of_Letters)
-- [Scribbled Scrap](https://bg3.wiki/wiki/Scribbled_Scrap)
-- [Security First!](https://bg3.wiki/wiki/Security_First!)
-- [Soot-Stained Letter](https://bg3.wiki/wiki/Soot-Stained_Letter)
-- [Special Operation - Infernal Arms](https://bg3.wiki/wiki/Special_Operation_-_Infernal_Arms)
-- [Stained Journal Fragment](https://bg3.wiki/wiki/Stained_Journal_Fragment)
-- [Stolen Chickens](https://bg3.wiki/wiki/Stolen_Chickens)
-- [Studies of the Elder Brains](https://bg3.wiki/wiki/Studies_of_the_Elder_Brains)
-- [Suspended Ceremorphosis](https://bg3.wiki/wiki/Suspended_Ceremorphosis)
-- [Test Mission with Gortash](https://bg3.wiki/wiki/Test_Mission_with_Gortash)
-- [The Astral Prism Heist](https://bg3.wiki/wiki/The_Astral_Prism_Heist)
-- [The Dukes of Baldur's Gate](https://bg3.wiki/wiki/The_Dukes_of_Baldur's_Gate)
-- [The Grand Design](https://bg3.wiki/wiki/The_Grand_Design)
-- [The Time of the Patriars is Over!](https://bg3.wiki/wiki/The_Time_of_the_Patriars_is_Over!)
-- [The True Life of 'Lord' Gortash](https://bg3.wiki/wiki/The_True_Life_of_'Lord'_Gortash)
-- [The Watch and the Steel Watch](https://bg3.wiki/wiki/The_Watch_and_the_Steel_Watch)
-- [The Ultimate State](https://bg3.wiki/wiki/The_Ultimate_State)
-- [Vulnerable Patriars](https://bg3.wiki/wiki/Vulnerable_Patriars)
-- [Warning Poster](https://bg3.wiki/wiki/Warning_Poster)
-- [Wyrm's Rock Security Audit](https://bg3.wiki/wiki/Wyrm's_Rock_Security_Audit)
-- [Your Kind of Curiosity](https://bg3.wiki/wiki/Your_Kind_of_Curiosity)
+- [A List of Essential Personnel](../items/books/a-list-of-essential-personnel.md)
+- [A Negotiation](../items/books/a-negotiation.md)
+- [A Plea for Freedom](../items/books/a-plea-for-freedom.md)
+- [A Plea to Gortash](../items/books/a-plea-to-gortash.md)
+- [Accelerated Grand Design](../items/books/accelerated-grand-design.md)
+- [Aquatic Labour](../items/books/aquatic-labour.md)
+- [An Archduke's Leadership: Decorum](../items/books/an-archdukes-leadership-decorum.md)
+- [An Archduke's Leadership: Discipline](../items/books/an-archdukes-leadership-discipline.md)
+- [An Archduke's Leadership: Protection](../items/books/an-archdukes-leadership-protection.md)
+- [An Archduke's Leadership: Public Works](../items/books/an-archdukes-leadership-public-works.md)
+- [An Archduke's Leadership: Surveillance](../items/books/an-archdukes-leadership-surveillance.md)
+- [An Archduke's Leadership: Verification](../items/books/an-archdukes-leadership-verification.md)
+- [An Offer](../items/books/an-offer.md)
+- [Balthazar's Notes](../items/books/balthazars-notes.md)
+- [Banite Request Form](../items/books/banite-request-form.md)
+- [Baldur's Gate Temple Of Bhaal](../items/books/baldurs-gate-temple-of-bhaal.md)
+- [Curfew (Confidential Orders)](../items/books/curfew-confidential-orders.md)
+- [Devil's Fee Observer's Report](../items/books/devils-fee-observers-report.md)
+- [Enver... Is your blood sweet?](../items/books/enver-is-your-blood-sweet.md)
+- [Evading the Elder Brain](../items/books/evading-the-elder-brain.md)
+- [File Under Diabolist](../items/books/file-under-diabolist.md)
+- [Gondian Automaton Conversion](../items/books/gondian-automaton-conversion.md)
+- [Gortash Black List](../items/books/gortash-black-list.md)
+- [Gortash Coronation Poster](../items/books/gortash-coronation-poster.md)
+- [How to Build a Watcher](../items/books/how-to-build-a-watcher.md)
+- [Incomplete Journal](../items/books/incomplete-journal.md)
+- [Inroads by Arms Dealer Gortash](../items/books/inroads-by-arms-dealer-gortash.md)
+- [Iron Throne - Windup and Shutdown](../items/books/iron-throne-windup-and-shutdown.md)
+- [Journal of Enver Gortash](../items/books/journal-of-enver-gortash.md)
+- [Kudos on the Murder of Gortash!](../items/books/kudos-on-the-murder-of-gortash.md)
+- [Kudos on the Murder of Gortash! (no tribunal)](../items/books/kudos-on-the-murder-of-gortash-no-tribunal.md)
+- [Memoir Notes with Recent Addenda](../items/books/memoir-notes-with-recent-addenda.md)
+- [Missive from Gortash](../items/books/missive-from-gortash.md)
+- [Missive to Prinski](../items/books/missive-to-prinski.md)
+- [My Good Friend Ettvard](../items/books/my-good-friend-ettvard.md)
+- [My Gratitude](../items/books/my-gratitude.md)
+- [Newly Condemned Criminals](../items/books/newly-condemned-criminals.md)
+- [Next Steps](../items/books/next-steps.md)
+- [Note from Director Gortash](../items/books/note-from-director-gortash.md)
+- [Note from Gortash (Moonrise Towers)](../items/books/note-from-gortash-moonrise-towers.md)
+- [Note from Gortash (Morphic Pool)](../items/books/note-from-gortash-morphic-pool.md)
+- [Note from Helsik](../items/books/note-from-helsik.md)
+- [Orders to Black Gauntlet Rives](../items/books/orders-to-black-gauntlet-rives.md)
+- [Our Protector: Lord Gortash](../items/books/our-protector-lord-gortash.md)
+- [Patriars Journal](../items/books/patriars-journal.md)
+- [Perfumed Days, Passionate Nights](../items/books/perfumed-days-passionate-nights.md)
+- [Prayer for Forgiveness](../items/books/prayer-for-forgiveness.md)
+- [Political Influence Plan](../items/books/political-influence-plan.md)
+- [Populism and Propaganda](../items/books/populism-and-propaganda.md)
+- [Prison Log](../items/books/prison-log.md)
+- [Receipt for Painting](../items/books/receipt-for-painting.md)
+- [Redhammer's Journal](../items/books/redhammers-journal.md)
+- [Regarding Portrait Production](../items/books/regarding-portrait-production.md)
+- [Regarding the Gondian Gnomes](../items/books/regarding-the-gondian-gnomes.md)
+- [Report on Activities of Enver Gortash](../items/books/report-on-activities-of-enver-gortash.md)
+- [Report for Raphael](../items/books/report-for-raphael.md)
+- [Rives' Failures as a Banite](../items/books/rives-failures-as-a-banite.md)
+- [Schematic Compendium](../items/books/schematic-compendium.md)
+- [Scorched Book](../items/books/scorched-book.md)
+- [Scrapbook of Letters](../items/books/scrapbook-of-letters.md)
+- [Scribbled Scrap](../items/books/scribbled-scrap.md)
+- [Security First!](../items/books/security-first.md)
+- [Soot-Stained Letter](../items/books/soot-stained-letter.md)
+- [Special Operation - Infernal Arms](../items/books/special-operation-infernal-arms.md)
+- [Stained Journal Fragment](../items/books/stained-journal-fragment.md)
+- [Stolen Chickens](../items/books/stolen-chickens.md)
+- [Studies of the Elder Brains](../items/books/studies-of-the-elder-brains.md)
+- [Suspended Ceremorphosis](../items/books/suspended-ceremorphosis.md)
+- [Test Mission with Gortash](../items/books/test-mission-with-gortash.md)
+- [The Astral Prism Heist](../items/books/the-astral-prism-heist.md)
+- [The Dukes of Baldur's Gate](../items/books/the-dukes-of-baldurs-gate.md)
+- [The Grand Design](../items/books/the-grand-design.md)
+- [The Time of the Patriars is Over!](../items/books/the-time-of-the-patriars-is-over.md)
+- [The True Life of 'Lord' Gortash](../items/books/the-true-life-of-lord-gortash.md)
+- [The Watch and the Steel Watch](../items/books/the-watch-and-the-steel-watch.md)
+- [The Ultimate State](../items/books/the-ultimate-state.md)
+- [Vulnerable Patriars](../items/books/vulnerable-patriars.md)
+- [Warning Poster](../items/books/warning-poster.md)
+- [Wyrm's Rock Security Audit](../items/books/wyrms-rock-security-audit.md)
+- [Your Kind of Curiosity](../items/books/your-kind-of-curiosity.md)
 
 ## Related Quests
 
 - [Confront the Elder Brain](../quests/confront-the-elder-brain.md)
-- [Get Gortash's Netherstone](https://bg3.wiki/wiki/Get_Gortash's_Netherstone)
-  - [Consider Gortash's Bargain](https://bg3.wiki/wiki/Consider_Gortash's_Bargain)
-  - [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch)
-- [Our Fiery Friend](https://bg3.wiki/wiki/Our_Fiery_Friend)
-- [The Grand Duke](https://bg3.wiki/wiki/The_Grand_Duke)
+- [Get Gortash's Netherstone](../quests/get-gortashs-netherstone.md)
+  - [Consider Gortash's Bargain](../quests/consider-gortashs-bargain.md)
+  - [Disable the Steel Watch](../quests/disable-the-steel-watch.md)
+- [Our Fiery Friend](../quests/our-fiery-friend.md)
+- [The Grand Duke](../quests/the-grand-duke.md)
 
 ## Notes and references
 
@@ -400,21 +400,21 @@ Gortash serves as one of the main antagonists of Act 3 of the game alongside Ori
 4. ↑ [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md), lines spoken by Gortash when confronted by Karlach.<br>*"That thing in your chest made you more powerful than you could ever have dreamed of. I conspired to give you a gift, and you're furious about it."*
 5. ↑ [Speak with Dead](../spells/level-3/speak-with-dead.md) with Gortash's parents
 6. ↑ Connecting with Sally Flymm's tadpole
-7. ↑ Dialogue with [Nubaldin](https://bg3.wiki/wiki/Nubaldin) in the House of Hope
+7. ↑ Dialogue with [Nubaldin](nubaldin.md) in the House of Hope
 8. ↑ [Speak with Dead](../spells/level-3/speak-with-dead.md) dialogue with Gortash's parents
 9. ↑ Mentioned as a note in datamined dialogue.
-10. ↑ [Nubaldin's](https://bg3.wiki/wiki/Nubaldin) dialogue synopsis: *"[he] ordered Gortash around during his time of being enslaved"*
-11. ↑ [Note from Helsik](https://bg3.wiki/wiki/Note_from_Helsik)
-12. ↑ [Inroads by Arms Dealer Gortash](https://bg3.wiki/wiki/Inroads_by_Arms_Dealer_Gortash)
+10. ↑ [Nubaldin's](nubaldin.md) dialogue synopsis: *"[he] ordered Gortash around during his time of being enslaved"*
+11. ↑ [Note from Helsik](../items/books/note-from-helsik.md)
+12. ↑ [Inroads by Arms Dealer Gortash](../items/books/inroads-by-arms-dealer-gortash.md)
 13. ↑ Dialogue with [Karlach](karlach.md).
-14. ↑ [File Under Diabolist](https://bg3.wiki/wiki/File_Under_Diabolist)
-15. ↑ [Inroads by Arms Dealer Gortash](https://bg3.wiki/wiki/Inroads_by_Arms_Dealer_Gortash)
-16. ↑ [Knights of the Shield Report](https://bg3.wiki/wiki/Knights_of_the_Shield_Report) - "the Black Hand of Loyalty"
-17. ↑ [The Stelmane Connection](https://bg3.wiki/wiki/The_Stelmane_Connection) - "the Black Hand of Loyalty"
-18. ↑ [Inroads by Arms Dealer Gortash](https://bg3.wiki/wiki/Inroads_by_Arms_Dealer_Gortash)
+14. ↑ [File Under Diabolist](../items/books/file-under-diabolist.md)
+15. ↑ [Inroads by Arms Dealer Gortash](../items/books/inroads-by-arms-dealer-gortash.md)
+16. ↑ [Knights of the Shield Report](../items/books/knights-of-the-shield-report.md) - "the Black Hand of Loyalty"
+17. ↑ [The Stelmane Connection](../items/books/the-stelmane-connection.md) - "the Black Hand of Loyalty"
+18. ↑ [Inroads by Arms Dealer Gortash](../items/books/inroads-by-arms-dealer-gortash.md)
 19. ↑ Dialogue with [Wyll](wyll.md).
-20. ↑ [Perfumed Days, Passionate Nights](https://bg3.wiki/wiki/Perfumed_Days,_Passionate_Nights)
+20. ↑ [Perfumed Days, Passionate Nights](../items/books/perfumed-days-passionate-nights.md)
 21. ↑ If the [Urge](the-dark-urge-origin.md) is [disguised](../conditions/disguise-self-condition.md) when they meet here, Gortash proceeds with his normal dialogue instead.
-22. ↑ If [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch) is completed before the [Iron Throne](../locations/iron-throne.md) infiltration, Iron Throne-related quests close and cannot be pursued. If Gortash is otherwise made hostile before the Iron Throne and the [Steel Watch Foundry](../locations/steel-watch-foundry.md), the quests remain intact.[*verify*]
+22. ↑ If [Disable the Steel Watch](../quests/disable-the-steel-watch.md) is completed before the [Iron Throne](../locations/iron-throne.md) infiltration, Iron Throne-related quests close and cannot be pursued. If Gortash is otherwise made hostile before the Iron Throne and the [Steel Watch Foundry](../locations/steel-watch-foundry.md), the quests remain intact.[*verify*]
 23. ↑ Dialogue file: [Act3/Wyrm/WYR_KillDirectorGortash_Gortash_Dead](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_KillDirectorGortash_Gortash_Dead.html)
 24. ↑ Gortash's Hand is available only if he is defeated before Orin.

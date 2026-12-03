@@ -137,7 +137,7 @@ They are cousins to [Alioramus](../races/alioramus.md) and party members can tra
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Dilophosaurus)) (Action)
+[Bite](../features/actions/bite-dilophosaurus.md) (Action)
 
 Bite a target.
 
@@ -152,7 +152,7 @@ The target's Armour Class decreases by 1 per turn, to a maximum penalty of -5. W
 - [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Pounce](https://bg3.wiki/wiki/Pounce_(Dilophosaurus)) (Bonus Action + Movement Speed)
+[Pounce](../features/actions/pounce-dilophosaurus.md) (Bonus Action + Movement Speed)
 
 Leap at a target to bite it and potentially knock it [Prone](../conditions/prone.md).
 
@@ -161,4 +161,4 @@ Leap at a target to bite it and potentially knock it [Prone](../conditions/prone
 
 ## Known Dilophosaurus creatures
 
-- [Crimson](https://bg3.wiki/wiki/Crimson)
+- [Crimson](crimson.md)

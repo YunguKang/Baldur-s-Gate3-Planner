@@ -109,15 +109,15 @@ False deity
 
 ## Conditions
 
-- [**Avatar of BOOOAL**](https://bg3.wiki/wiki/Avatar_of_BOOOAL)Regains 3d6 [Hit Points](../core-rules/hit-points.md) when it kills a creature and can attack three times.
-- [**Bloodlust**](https://bg3.wiki/wiki/Bloodlust_(condition))Can attack three times, healing 3d8 [Hit Points](../core-rules/hit-points.md) if it lands a killing blow.
+- [**Avatar of BOOOAL**](../conditions/avatar-of-boooal.md)Regains 3d6 [Hit Points](../core-rules/hit-points.md) when it kills a creature and can attack three times.
+- [**Bloodlust**](../conditions/bloodlust-condition.md)Can attack three times, healing 3d8 [Hit Points](../core-rules/hit-points.md) if it lands a killing blow.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Multiattack: Bloodlust**](https://bg3.wiki/wiki/Multiattack:_Bloodlust)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) while under the effects of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)).
+- [**Multiattack: Bloodlust**](../features/passive/multiattack-bloodlust.md)Can [Multiattack](../features/actions/multiattack-redcap.md) while under the effects of [Bloodlust](../conditions/bloodlust-condition.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Steeped in Slaughter**](https://bg3.wiki/wiki/Steeped_in_Slaughter)[Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) made against [Bleeding](../conditions/bleeding.md) foes.
+- [**Steeped in Slaughter**](../features/passive/steeped-in-slaughter.md)[Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) made against [Bleeding](../conditions/bleeding.md) foes.
 
 ## Explorer Difficulty Stats
 
@@ -171,15 +171,15 @@ False deity
 
 ## Conditions
 
-- [**Avatar of BOOOAL**](https://bg3.wiki/wiki/Avatar_of_BOOOAL)Regains 3d6 [Hit Points](../core-rules/hit-points.md) when it kills a creature and can attack three times.
-- [**Bloodlust**](https://bg3.wiki/wiki/Bloodlust_(condition))Can attack three times, healing 3d8 [Hit Points](../core-rules/hit-points.md) if it lands a killing blow.
+- [**Avatar of BOOOAL**](../conditions/avatar-of-boooal.md)Regains 3d6 [Hit Points](../core-rules/hit-points.md) when it kills a creature and can attack three times.
+- [**Bloodlust**](../conditions/bloodlust-condition.md)Can attack three times, healing 3d8 [Hit Points](../core-rules/hit-points.md) if it lands a killing blow.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Multiattack: Bloodlust**](https://bg3.wiki/wiki/Multiattack:_Bloodlust)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) while under the effects of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)).
+- [**Multiattack: Bloodlust**](../features/passive/multiattack-bloodlust.md)Can [Multiattack](../features/actions/multiattack-redcap.md) while under the effects of [Bloodlust](../conditions/bloodlust-condition.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Steeped in Slaughter**](https://bg3.wiki/wiki/Steeped_in_Slaughter)[Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) made against [Bleeding](../conditions/bleeding.md) foes.
+- [**Steeped in Slaughter**](../features/passive/steeped-in-slaughter.md)[Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) made against [Bleeding](../conditions/bleeding.md) foes.
 
 ## Tactician Difficulty Stats
 
@@ -233,15 +233,15 @@ False deity
 
 ## Conditions
 
-- [**Avatar of BOOOAL**](https://bg3.wiki/wiki/Avatar_of_BOOOAL)Regains 3d6 [Hit Points](../core-rules/hit-points.md) when it kills a creature and can attack three times.
-- [**Bloodlust**](https://bg3.wiki/wiki/Bloodlust_(condition))Can attack three times, healing 3d8 [Hit Points](../core-rules/hit-points.md) if it lands a killing blow.
+- [**Avatar of BOOOAL**](../conditions/avatar-of-boooal.md)Regains 3d6 [Hit Points](../core-rules/hit-points.md) when it kills a creature and can attack three times.
+- [**Bloodlust**](../conditions/bloodlust-condition.md)Can attack three times, healing 3d8 [Hit Points](../core-rules/hit-points.md) if it lands a killing blow.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Multiattack: Bloodlust**](https://bg3.wiki/wiki/Multiattack:_Bloodlust)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) while under the effects of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)).
+- [**Multiattack: Bloodlust**](../features/passive/multiattack-bloodlust.md)Can [Multiattack](../features/actions/multiattack-redcap.md) while under the effects of [Bloodlust](../conditions/bloodlust-condition.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Steeped in Slaughter**](https://bg3.wiki/wiki/Steeped_in_Slaughter)[Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) made against [Bleeding](../conditions/bleeding.md) foes.
+- [**Steeped in Slaughter**](../features/passive/steeped-in-slaughter.md)[Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) made against [Bleeding](../conditions/bleeding.md) foes.
 
 ## Technical
 
@@ -371,7 +371,7 @@ Afterwards, depending on the player character's conversation choices and / or ab
 
 - **The player character becomes BOOOAL's Chosen**: When BOOOAL, in an attempt to steady his standing, calls them his Chosen. In this case, BOOOAL grants them the [Sickle of BOOOAL](../equipment/weapons/sickle-of-boooal.md) and teleports away; the Kuo-toa remain non-hostile to the party. If BOOOAL does not have his sickle, he grants [BOOOAL's Benediction](../conditions/boooals-benediction.md) instead.
 
-- **The player character can challenge BOOOAL**: This starts a fight against BOOOAL alone. After the redcap is defeated, Pooldripp immediately begins another conversation, proclaiming the player character their new god. Asking him to build an army leads to the party gaining [Kuo-Toa Acolytes](https://bg3.wiki/wiki/Kuo-Toa_Acolytes) option during the final battle in [Act Three](../quests/acts/act-three.md) as part of [Gather Your Allies](../quests/gather-your-allies-quest.md).
+- **The player character can challenge BOOOAL**: This starts a fight against BOOOAL alone. After the redcap is defeated, Pooldripp immediately begins another conversation, proclaiming the player character their new god. Asking him to build an army leads to the party gaining [Kuo-Toa Acolytes](../features/actions/kuo-toa-acolytes.md) option during the final battle in [Act Three](../quests/acts/act-three.md) as part of [Gather Your Allies](../quests/gather-your-allies-quest.md).
 
 - **The player character can reject BOOOAL's offer**: All other choices lead to a fight with BOOOAL *and* all his zealots. If BOOOAL is killed in this way (either as a single foe or together with Kuo-toa), the [Sickle of BOOOAL](../equipment/weapons/sickle-of-boooal.md) cannot be looted from him.[*verify*]
 
@@ -379,7 +379,7 @@ Afterwards, depending on the player character's conversation choices and / or ab
 
 ### Attacks and actions
 
-[Ironbound Pursuit](https://bg3.wiki/wiki/Ironbound_Pursuit) (Action)
+[Ironbound Pursuit](../features/actions/ironbound-pursuit.md) (Action)
 
 Launch a flying kick that pushes the target back 2 m (7 ft) and knocks it [Prone](../conditions/prone.md).
 
@@ -387,7 +387,7 @@ Launch a flying kick that pushes the target back 2 m (7 ft) and knocks it [Prone
 - Melee: 1.5 m (5 ft)
 - Pushes: 2 m (7 ft)
 
-[Open Wounds](https://bg3.wiki/wiki/Open_Wounds) (Action)
+[Open Wounds](../features/actions/open-wounds.md) (Action)
 
 Rend a creature's flesh and make them [Bleed](../conditions/bleeding.md).
 
@@ -402,7 +402,7 @@ Rend a creature's flesh and make them [Bleed](../conditions/bleeding.md).
 
 - BOOOAL can do a devastating amount of damage in one turn due to the 3 attacks from his [Avatar of BOOOAL](https://bg3.wiki/wiki/Avatar_of_BOOOAL_(condition)).
 - After receiving BOOOAL's blessing by any means, it is possible to kill BOOOAL, as well as most of his followers, and still retain the blessing. As long as at least one Kuo-toa survives, (e.g., being [Knocked Out](../conditions/knocked-out.md) with non-lethal attacks) his blessing remains intact.
-- BOOOAL cannot be Knocked Out. Any melee attack which reduces him to zero hit points kills him immediately, even [non-lethal](https://bg3.wiki/wiki/Non-Lethal_Damage) blows.
+- BOOOAL cannot be Knocked Out. Any melee attack which reduces him to zero hit points kills him immediately, even [non-lethal](../conditions/non-lethal-damage.md) blows.
 - If the [Bard](../classes/bard.md) dialog option is used to initiate combat, the kuo-toa join the fight as neutral entities. In this scenario, it's possible for BOOOAL to attack and kill Pooldrip, making it impossible to get the dialog where the player character is declared their new god. Surviving kuo-toa will still call the player character Mahkloompah when spoken to, but this eliminates the option to recruit the kuo-toa as allies.
 
 1. ↑ 1.0 1.1 1.2 1.3 1.4 Dialogue file: [Act1/Underdark/UND_KuoToaGod_SpeakWithBOOOAL](https://dialog.moxifer.com/dialog/Act1/Underdark/UND_KuoToaGod_SpeakWithBOOOAL.html)

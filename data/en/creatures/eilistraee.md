@@ -41,7 +41,7 @@ The Dark Maiden<br>Lady Silverhair
 
 > “ No wonder Eillistraee smiled and wept with equal fierceness when she defeated her mother. „
 
-— [Eilistraee: Lady Silverhair](https://bg3.wiki/wiki/Eilistraee:_Lady_Silverhair)
+— [Eilistraee: Lady Silverhair](../items/books/eilistraee-lady-silverhair.md)
 
 ## Overview
 
@@ -63,13 +63,13 @@ This deity can be selected by player [Clerics](../classes/cleric.md) except [Lol
 ## Related items
 
 - [Phalar Aluve](../equipment/weapons/phalar-aluve.md)
-- [Ring of Restorative Gravity](https://bg3.wiki/wiki/Ring_of_Restorative_Gravity) (only available in Early Access)
+- [Ring of Restorative Gravity](../equipment/rings/ring-of-restorative-gravity.md) (only available in Early Access)
 - [Ring of Salving](../equipment/rings/ring-of-salving.md)
 
 ## Related literature
 
-- [Eilistraee: Lady Silverhair](https://bg3.wiki/wiki/Eilistraee:_Lady_Silverhair)
-- [The Shattered Seldarine](https://bg3.wiki/wiki/The_Shattered_Seldarine)
+- [Eilistraee: Lady Silverhair](../items/books/eilistraee-lady-silverhair.md)
+- [The Shattered Seldarine](../items/books/the-shattered-seldarine.md)
 
 ## Notes and references
 

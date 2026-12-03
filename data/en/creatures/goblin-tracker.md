@@ -43,15 +43,15 @@ wiki_categories:
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 - Balanced
 - Explorer
@@ -98,8 +98,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -141,7 +141,7 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
 ## Tactician Difficulty Stats
 
@@ -183,9 +183,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -227,9 +227,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -237,31 +237,31 @@ wiki_categories:
 
 `Goblin_Ranger`
 
-**Goblin Trackers** are generic [goblin](https://bg3.wiki/wiki/Goblin) characters found throughout [Act One](https://bg3.wiki/wiki/Act_One) of *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Goblin Trackers** are generic [goblin](../races/goblin.md) characters found throughout [Act One](../quests/acts/act-one.md) of *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Involvement
 
-Hunters and scouts of goblinkind, they favour using ambushes and taking to the [high ground](https://bg3.wiki/wiki/High_Ground_Rules) to make up for their physical weaknesses in close quarters. Overall, they are relatively weak foes even to a low level party.
+Hunters and scouts of goblinkind, they favour using ambushes and taking to the [high ground](../core-rules/high-ground-rules.md) to make up for their physical weaknesses in close quarters. Overall, they are relatively weak foes even to a low level party.
 
-Despite lacking special abilities on their own, they are able to use all types of [Arrows](https://bg3.wiki/wiki/Arrows) if they have any in their inventory.
+Despite lacking special abilities on their own, they are able to use all types of [Arrows](../items/consumables/arrows.md) if they have any in their inventory.
 
 ## Combat
 
 ### Attacks and actions
 
-[Hamstring Shot](https://bg3.wiki/wiki/Hamstring_Shot) (Action) – [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow)
+[Hamstring Shot](../features/actions/hamstring-shot.md) (Action) – [Goblin Bow](../equipment/weapons/goblin-bow.md)
 
-Shoot an enemy in the thigh and possibly reduce their [movement speed](https://bg3.wiki/wiki/Movement_speed) by 50%.
+Shoot an enemy in the thigh and possibly reduce their [movement speed](../core-rules/resources.md) by 50%.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Nimble Escape](https://bg3.wiki/wiki/Nimble_Escape) (Bonus Action)
+[Nimble Escape](../features/actions/nimble-escape.md) (Bonus Action)
 
-Retreat safely: moving won't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+Retreat safely: moving won't provoke [Opportunity Attacks](../features/passive/opportunity-attack.md).
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Goblin Bow](../equipment/weapons/goblin-bow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -269,21 +269,21 @@ Make a ranged attack with your equipped weapon.
 
 ## Known goblin trackers
 
-- [Azak](https://bg3.wiki/wiki/Azak)
-- [Bal](https://bg3.wiki/wiki/Bal)
-- [Drenn](https://bg3.wiki/wiki/Drenn)
-- [Dullwill](https://bg3.wiki/wiki/Dullwill)
-- [Fezk](https://bg3.wiki/wiki/Fezk)
-- [Grikka](https://bg3.wiki/wiki/Grikka)
-- [Kirz](https://bg3.wiki/wiki/Kirz)
-- [Klagga](https://bg3.wiki/wiki/Klagga)
-- [Krolla](https://bg3.wiki/wiki/Krolla)
-- [Nik-Nuk](https://bg3.wiki/wiki/Nik-Nuk)
-- [Puli](https://bg3.wiki/wiki/Puli)
-- [Rindle](https://bg3.wiki/wiki/Rindle)
-- [Slice](https://bg3.wiki/wiki/Slice)
-- [Tak](https://bg3.wiki/wiki/Tak)
-- [Tizg](https://bg3.wiki/wiki/Tizg)
-- [Torrack](https://bg3.wiki/wiki/Torrack)
-- [Tozad](https://bg3.wiki/wiki/Tozad)
-- [Worm](https://bg3.wiki/wiki/Worm)
+- [Azak](azak.md)
+- [Bal](bal.md)
+- [Drenn](drenn.md)
+- [Dullwill](dullwill.md)
+- [Fezk](fezk.md)
+- [Grikka](grikka.md)
+- [Kirz](kirz.md)
+- [Klagga](klagga.md)
+- [Krolla](krolla.md)
+- [Nik-Nuk](nik-nuk.md)
+- [Puli](puli.md)
+- [Rindle](rindle.md)
+- [Slice](slice.md)
+- [Tak](tak.md)
+- [Tizg](tizg.md)
+- [Torrack](torrack.md)
+- [Tozad](tozad.md)
+- [Worm](worm.md)

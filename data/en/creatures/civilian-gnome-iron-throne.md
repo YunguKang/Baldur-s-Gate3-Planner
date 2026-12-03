@@ -20,7 +20,7 @@ wiki_categories:
 
 # Civilian (Gnome, Iron Throne)
 
-> This article is about the gnomish character named Civilian in the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne). For other uses, see [Civilian (disambiguation)](https://bg3.wiki/wiki/Civilian_(disambiguation)).
+> This article is about the gnomish character named Civilian in the [Iron Throne](../locations/iron-throne.md). For other uses, see [Civilian (disambiguation)](https://bg3.wiki/wiki/Civilian_(disambiguation)).
 
 ## Civilian
 
@@ -35,15 +35,15 @@ Female
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -99,14 +99,14 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -130,16 +130,16 @@ Female
 
 `None`
 
-**Civilian** is a dead [rock gnome](https://bg3.wiki/wiki/Rock_gnome) prisoner in the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne).
+**Civilian** is a dead [rock gnome](https://bg3.wiki/wiki/Rock_gnome) prisoner in the [Iron Throne](../locations/iron-throne.md).
 
 ## Involvement
 
-Civilian's corpse is in a locked cell in the western wing of the underwater prison, next to the [Duke Ravengard's](https://bg3.wiki/wiki/Ulder_Ravengard) cell.
+Civilian's corpse is in a locked cell in the western wing of the underwater prison, next to the [Duke Ravengard's](ulder-ravengard.md) cell.
 
-Presumably, she is one of two prisoners (the other one is [Civilian (Human, Iron Throne)](https://bg3.wiki/wiki/Civilian_(Human,_Iron_Throne))) who can be seen through the Scrying screen in the Security Office of the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry#Main_Floor).
+Presumably, she is one of two prisoners (the other one is [Civilian (Human, Iron Throne)](civilian-human-iron-throne.md)) who can be seen through the Scrying screen in the Security Office of the [Steel Watch Foundry](../locations/steel-watch-foundry.md).
 
-As the gnome is already dead, she counts neither for fulfilling the [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians) quest nor for the corresponding [inspiration](https://bg3.wiki/wiki/Inspiration) granted to the characters with the [Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background.
+As the gnome is already dead, she counts neither for fulfilling the [Save the Gondians](../quests/save-the-gondians.md) quest nor for the corresponding [inspiration](../core-rules/inspiration.md) granted to the characters with the [Folk Hero](../backgrounds/folk-hero.md) background.
 
 ## Related quests
 
-- [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians)
+- [Save the Gondians](../quests/save-the-gondians.md)

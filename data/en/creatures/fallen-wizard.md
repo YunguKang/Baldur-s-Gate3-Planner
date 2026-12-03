@@ -33,15 +33,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -91,8 +91,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -138,8 +138,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -185,8 +185,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -202,11 +202,11 @@ wiki_categories:
 
 `Undead_Skeleton_Caster`
 
-A **Fallen Wizard** is an [undead](https://bg3.wiki/wiki/Undead) [skeleton](https://bg3.wiki/wiki/Skeleton) creature only found in [Act Three](https://bg3.wiki/wiki/Act_Three).
+A **Fallen Wizard** is an [undead](../races/undead.md) [skeleton](../races/skeleton.md) creature only found in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
-Fallen Wizards appear after failing any trial in [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway) proposed by [Statues of Balduran](https://bg3.wiki/wiki/Balduran#Statues_in_The_Wyrmway). One or two of them manifest near the party once they make a wrong decision or violate the rules of the trial, accompanied by several [Fallen Fighters](https://bg3.wiki/wiki/Fallen_Fighter), [Fallen Rangers](https://bg3.wiki/wiki/Fallen_Ranger), and a [Fallen Champion](https://bg3.wiki/wiki/Fallen_Champion).
+Fallen Wizards appear after failing any trial in [The Wyrmway](../locations/the-wyrmway.md) proposed by [Statues of Balduran](../characters/balduran.md). One or two of them manifest near the party once they make a wrong decision or violate the rules of the trial, accompanied by several [Fallen Fighters](fallen-fighter.md), [Fallen Rangers](fallen-ranger.md), and a [Fallen Champion](fallen-champion.md).
 
 The same groups of skeletons, including Fallen Wizards, spawn simultaneously in every *unfinished* Chamber of Trials and also in the central hall of the Wyrmway. In the worst-case scenario there are 7 Fallen Wizards to be defeated.
 
@@ -214,38 +214,38 @@ The same groups of skeletons, including Fallen Wizards, spawn simultaneously in 
 
 ### Attacks and actions
 
-[Counterspell](https://bg3.wiki/wiki/Counterspell) (Reaction + Level 3 Spell Slot)
+[Counterspell](../spells/level-3/counterspell.md) (Reaction + Level 3 Spell Slot)
 
 Try to stop a spell being cast.
 
-If it is higher level than the spell slot you used to Counterspell, you must make a [check](https://bg3.wiki/wiki/Ability_Check) using your spellcasting ability*[[See: Bugs](https://bg3.wiki/wiki/Counterspell#Bugs)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
+If it is higher level than the spell slot you used to Counterspell, you must make a [check](../core-rules/abilities.md) using your spellcasting ability*[[See: Bugs](../spells/level-3/counterspell.md)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-[Magic Missile](https://bg3.wiki/wiki/Magic_Missile) (Action + Level 1 Spell Slot)
+[Magic Missile](../spells/level-1/magic-missile.md) (Action + Level 1 Spell Slot)
 
-Shoot 3 magical darts, each dealing 1d4 + 1 [Force](https://bg3.wiki/wiki/Force) damage. They always hit their target.
+Shoot 3 magical darts, each dealing 1d4 + 1 [Force](../core-rules/damage-types/force.md) damage. They always hit their target.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Silence](https://bg3.wiki/wiki/Silence) (Action + Level 2 Spell Slot)
+[Silence](../spells/level-2/silence.md) (Action + Level 2 Spell Slot)
 
-Create a sound-proof sphere. All within are [Silenced](https://bg3.wiki/wiki/Silenced) and [Immune](https://bg3.wiki/wiki/Damage_Types#Immunity) to [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Create a sound-proof sphere. All within are [Silenced](../conditions/silenced.md) and [Immune](../core-rules/damage.md) to [Thunder](../core-rules/damage-types/thunder.md) damage.
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 ## See also
 
-- [Fallen Champion](https://bg3.wiki/wiki/Fallen_Champion)
-- [Fallen Fighter](https://bg3.wiki/wiki/Fallen_Fighter)
-- [Fallen Ranger](https://bg3.wiki/wiki/Fallen_Ranger)
+- [Fallen Champion](fallen-champion.md)
+- [Fallen Fighter](fallen-fighter.md)
+- [Fallen Ranger](fallen-ranger.md)

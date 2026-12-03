@@ -36,15 +36,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Female
 
 `BG_Commoner_Poor`
 
-**Harissa Chopeta** is a human civilian behind the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern), hoping to receive leftovers from [Spatula Farggo](https://bg3.wiki/wiki/Spatula_Farggo) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Harissa Chopeta** is a human civilian behind the [Elfsong Tavern](../locations/elfsong-tavern.md), hoping to receive leftovers from [Spatula Farggo](spatula-farggo.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Sorry. I'm just so hungry. This is the only place I can get anything to eat. „
 
@@ -220,7 +220,7 @@ Female
 
 ### Act Three
 
-Harissa is just outside the kitchen of the Elfsong Tavern alongside [Pickles](https://bg3.wiki/wiki/Pickles), [Slumgullion](https://bg3.wiki/wiki/Slumgullion), and [Tooralooralayo](https://bg3.wiki/wiki/Tooralooralayo). She apologizes to the party for getting in the way.
+Harissa is just outside the kitchen of the Elfsong Tavern alongside [Pickles](pickles.md), [Slumgullion](slumgullion.md), and [Tooralooralayo](tooralooralayo.md). She apologizes to the party for getting in the way.
 
 ## Idle banter
 

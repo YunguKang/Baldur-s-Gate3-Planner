@@ -197,7 +197,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Panicked Sentinel**](https://bg3.wiki/wiki/Panicked_Sentinel)Fires a random Eye Ray at any creature within 6 m (20 ft).
+- [**Panicked Sentinel**](../conditions/panicked-sentinel.md)Fires a random Eye Ray at any creature within 6 m (20 ft).
 
 ## Features
 
@@ -251,13 +251,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Legendary Action: Ocular Nightmare**](https://bg3.wiki/wiki/Legendary_Action:_Ocular_Nightmare_(condition))Casts [Ocular Nightmare](https://bg3.wiki/wiki/Ocular_Nightmare) after it accumulates five [Paranoid Dreams](https://bg3.wiki/wiki/Paranoid_Dreams_(condition)).
-- [**Panicked Sentinel**](https://bg3.wiki/wiki/Panicked_Sentinel)Fires a random Eye Ray at any creature within 6 m (20 ft).
+- [**Legendary Action: Ocular Nightmare**](../conditions/legendary-action-ocular-nightmare-condition.md)Casts [Ocular Nightmare](../features/actions/ocular-nightmare.md) after it accumulates five [Paranoid Dreams](https://bg3.wiki/wiki/Paranoid_Dreams_(condition)).
+- [**Panicked Sentinel**](../conditions/panicked-sentinel.md)Fires a random Eye Ray at any creature within 6 m (20 ft).
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Legendary Action: Ocular Nightmare**](https://bg3.wiki/wiki/Legendary_Action:_Ocular_Nightmare)After accumulating five [Paranoid Dreams](https://bg3.wiki/wiki/Paranoid_Dreams_(condition)), the Spectator will spend a Legendary Action to cast [Ocular Nightmare](https://bg3.wiki/wiki/Ocular_Nightmare).
+- [**Legendary Action: Ocular Nightmare**](../features/passive/legendary-action-ocular-nightmare.md)After accumulating five [Paranoid Dreams](https://bg3.wiki/wiki/Paranoid_Dreams_(condition)), the Spectator will spend a Legendary Action to cast [Ocular Nightmare](../features/actions/ocular-nightmare.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -497,7 +497,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Panicked Sentinel**](https://bg3.wiki/wiki/Panicked_Sentinel)Fires a random Eye Ray at any creature within 6 m (20 ft).
+- [**Panicked Sentinel**](../conditions/panicked-sentinel.md)Fires a random Eye Ray at any creature within 6 m (20 ft).
 
 ## Features
 
@@ -551,8 +551,8 @@ wiki_categories:
 
 ## Conditions
 
-- [**Legendary Action: Ocular Nightmare**](https://bg3.wiki/wiki/Legendary_Action:_Ocular_Nightmare_(condition))Casts [Ocular Nightmare](https://bg3.wiki/wiki/Ocular_Nightmare) after it accumulates five [Paranoid Dreams](https://bg3.wiki/wiki/Paranoid_Dreams_(condition)).
-- [**Panicked Sentinel**](https://bg3.wiki/wiki/Panicked_Sentinel)Fires a random Eye Ray at any creature within 6 m (20 ft).
+- [**Legendary Action: Ocular Nightmare**](../conditions/legendary-action-ocular-nightmare-condition.md)Casts [Ocular Nightmare](../features/actions/ocular-nightmare.md) after it accumulates five [Paranoid Dreams](https://bg3.wiki/wiki/Paranoid_Dreams_(condition)).
+- [**Panicked Sentinel**](../conditions/panicked-sentinel.md)Fires a random Eye Ray at any creature within 6 m (20 ft).
 
 ## Features
 
@@ -619,11 +619,11 @@ wiki_categories:
 
 Spectators are a lesser type of [beholder](../races/beholder.md). They are floating creatures with a single huge eye and four eyestalks from which they can cast damaging or debilitating ray attacks. They come in two varieties, a normal version and a stronger variant with increased stats and HP.
 
-As many as five spectators can be encountered throughout the game: One stalks near the petrified [drow](../races/drow.md) in the [Underdark](../locations/underdark.md), one is trapped inside the [Iron Flask](https://bg3.wiki/wiki/Iron_Flask), two guard [Hope's](hope.md) prison in the [House of Hope](../locations/house-of-hope.md), and one is in the courtyard of the [High Hall](../locations/high-hall.md).
+As many as five spectators can be encountered throughout the game: One stalks near the petrified [drow](../races/drow.md) in the [Underdark](../locations/underdark.md), one is trapped inside the [Iron Flask](../items/consumables/iron-flask.md), two guard [Hope's](hope.md) prison in the [House of Hope](../locations/house-of-hope.md), and one is in the courtyard of the [High Hall](../locations/high-hall.md).
 
 ### Where to find
 
-- [Iron Flask](https://bg3.wiki/wiki/Iron_Flask)
+- [Iron Flask](../items/consumables/iron-flask.md)
 - [High Hall](../locations/high-hall.md)
 - [House of Hope](../locations/house-of-hope.md)
 - [Underdark](../locations/underdark.md)
@@ -634,21 +634,21 @@ As many as five spectators can be encountered throughout the game: One stalks ne
 
 Spectators use a special kind of resource for their actions called **[Eyestalk action](../core-rules/eyestalk-action.md)** and can perform two Eyestalk Actions per turn.
 
-[Bite](https://bg3.wiki/wiki/Bite_(Spectator)) (Action)
+[Bite](../features/actions/bite-spectator.md) (Action)
 
 Bite a target.
 
 - Range: 2 m (7 ft)
 
-[Confusion Ray](https://bg3.wiki/wiki/Confusion_Ray) (Eyestalk action)
+[Confusion Ray](../features/actions/confusion-ray.md) (Eyestalk action)
 
-Shoot an eye ray that [Befuddles](https://bg3.wiki/wiki/Befuddled_(Confusion_Ray)) its target.
+Shoot an eye ray that [Befuddles](../conditions/befuddled-confusion-ray.md) its target.
 
 - [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Fear Ray](https://bg3.wiki/wiki/Fear_Ray) (Eyestalk action)
+[Fear Ray](../features/actions/fear-ray.md) (Eyestalk action)
 
 Shoot an eye ray that [Frightens](../conditions/frightened.md) its target.
 
@@ -656,14 +656,14 @@ Shoot an eye ray that [Frightens](../conditions/frightened.md) its target.
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Paralysing Ray](https://bg3.wiki/wiki/Paralysing_Ray) (Eyestalk action)
+[Paralysing Ray](../features/actions/paralysing-ray.md) (Eyestalk action)
 
 Shoot an eye ray that [Paralyses](../conditions/paralysed.md) its target.
 
 - [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Unpetrification Ray](https://bg3.wiki/wiki/Unpetrification_Ray) (Eyestalk action)
+[Unpetrification Ray](../features/actions/unpetrification-ray.md) (Eyestalk action)
 
 Turn a [Petrified](../conditions/petrified.md) creature back to its organic form.
 
@@ -671,7 +671,7 @@ Turn a [Petrified](../conditions/petrified.md) creature back to its organic form
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Wounding Ray](https://bg3.wiki/wiki/Wounding_Ray_(Spectator)) (Eyestalk action)
+[Wounding Ray](../features/actions/wounding-ray-spectator.md) (Eyestalk action)
 
 Shoot an eye ray that deals immense damage.
 
@@ -687,15 +687,15 @@ Shoot an eye ray that deals immense damage.
 
 ### Honour mode
 
-In [Patch #7](../meta/patch-notes.md), the Spectator gained a [Legendary Action](../unsorted/legendary-actions.md). When struck, the Spectator accumulates stacks of [Paranoid Dreams](https://bg3.wiki/wiki/Paranoid_Dreams). When it reaches 5 stacks, it uses its reaction to cast [Ocular Nightmare](https://bg3.wiki/wiki/Ocular_Nightmare). The Legendary Action can be avoided by removing stacks of Paranoid Dreams, either by waiting for it to cast a ray attack or by intentionally moving close to the Spectator to trigger [Panicked Sentinel](https://bg3.wiki/wiki/Panicked_Sentinel). Any ray attack reduces Paranoid Dreams counter by 1.
+In [Patch #7](../meta/patch-notes.md), the Spectator gained a [Legendary Action](../features/honour-mode/legendary-actions.md). When struck, the Spectator accumulates stacks of [Paranoid Dreams](../conditions/paranoid-dreams.md). When it reaches 5 stacks, it uses its reaction to cast [Ocular Nightmare](../features/actions/ocular-nightmare.md). The Legendary Action can be avoided by removing stacks of Paranoid Dreams, either by waiting for it to cast a ray attack or by intentionally moving close to the Spectator to trigger [Panicked Sentinel](../conditions/panicked-sentinel.md). Any ray attack reduces Paranoid Dreams counter by 1.
 
-[Legendary Action: Ocular Nightmare](https://bg3.wiki/wiki/Legendary_Action:_Ocular_Nightmare)
+[Legendary Action: Ocular Nightmare](../features/passive/legendary-action-ocular-nightmare.md)
 
-After accumulating five [Paranoid Dreams](https://bg3.wiki/wiki/Paranoid_Dreams_(condition)), the Spectator will spend a Legendary Action to cast [Ocular Nightmare](https://bg3.wiki/wiki/Ocular_Nightmare).
+After accumulating five [Paranoid Dreams](https://bg3.wiki/wiki/Paranoid_Dreams_(condition)), the Spectator will spend a Legendary Action to cast [Ocular Nightmare](../features/actions/ocular-nightmare.md).
 
-[Ocular Nightmare](https://bg3.wiki/wiki/Ocular_Nightmare)
+[Ocular Nightmare](../features/actions/ocular-nightmare.md)
 
-Possibly [Wound](https://bg3.wiki/wiki/Wounding_Ray_(Spectator)), [Confuse](https://bg3.wiki/wiki/Confusion_Ray), [Paralyse](https://bg3.wiki/wiki/Paralysing_Ray) and [Frighten](https://bg3.wiki/wiki/Fear_Ray) all foes within 20 m (67 ft) with your flailing Eye Rays.
+Possibly [Wound](../features/actions/wounding-ray-spectator.md), [Confuse](../features/actions/confusion-ray.md), [Paralyse](../features/actions/paralysing-ray.md) and [Frighten](../features/actions/fear-ray.md) all foes within 20 m (67 ft) with your flailing Eye Rays.
 
 - [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - AoE: 20 m (67 ft) Radius
@@ -704,12 +704,12 @@ Possibly [Wound](https://bg3.wiki/wiki/Wounding_Ray_(Spectator)), [Confuse](http
 
 - [Burnished Ring](../equipment/rings/burnished-ring.md) - dropped by one of the Spectators located in *Hope's Prison* in the [House of Hope](../locations/house-of-hope.md).
 - [The Spectator Eyes](../equipment/amulets/the-spectator-eyes.md) - dropped by the Spectator located in the [Underdark](../locations/underdark.md).
-- [Severed Eye](https://bg3.wiki/wiki/Severed_Eye) - dropped by the Spectator located in the [Upper City](https://bg3.wiki/wiki/Upper_City).
+- [Severed Eye](../items/other/severed-eye.md) - dropped by the Spectator located in the [Upper City](../locations/upper-city.md).
 
 ## Notes
 
-- Some combinations, such as [Frightened](../conditions/frightened.md) and [Fog](https://bg3.wiki/wiki/Fog), cause the Spectator to [teleport](../spells/level-2/misty-step.md) even though there is no mention that they are able to do this. There is also no mention of this special movement in the combat log. However, if [Blinded](../conditions/blinded.md) (by, for example, using [Malice](../items/consumables/malice.md)) the Spectator does not teleport.
-- A Spectator contained inside the [Iron Flask](https://bg3.wiki/wiki/Iron_Flask) may be used to acquire the [Silver Sword of the Astral Plane](../equipment/weapons/silver-sword-of-the-astral-plane.md) upon first entering the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) in Act One by use of this [guide](https://bg3.wiki/wiki/Guide:Early_Silver_Sword).
+- Some combinations, such as [Frightened](../conditions/frightened.md) and [Fog](../core-rules/surfaces/fog.md), cause the Spectator to [teleport](../spells/level-2/misty-step.md) even though there is no mention that they are able to do this. There is also no mention of this special movement in the combat log. However, if [Blinded](../conditions/blinded.md) (by, for example, using [Malice](../items/consumables/malice.md)) the Spectator does not teleport.
+- A Spectator contained inside the [Iron Flask](../items/consumables/iron-flask.md) may be used to acquire the [Silver Sword of the Astral Plane](../equipment/weapons/silver-sword-of-the-astral-plane.md) upon first entering the [Mountain Pass](../locations/mountain-pass.md) in Act One by use of this [guide](https://bg3.wiki/wiki/Guide:Early_Silver_Sword).
 
 ## Bugs
 

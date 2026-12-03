@@ -43,27 +43,27 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Archetype
 
-[Sharran Novice](https://bg3.wiki/wiki/Sharran_Novice)
+[Sharran Novice](sharran-novice.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -121,11 +121,11 @@ Male
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
 
 ## Explorer Difficulty Stats
 
@@ -179,11 +179,11 @@ Male
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
 
 ## Tactician Difficulty Stats
 
@@ -237,11 +237,11 @@ Male
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
 
 ## Technical
 
@@ -265,7 +265,7 @@ Male
 
 `LOW_Grotto_Sharran`
 
-**Humboldt** is a [Sharran Novice](https://bg3.wiki/wiki/Sharran_Novice) within the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace).
+**Humboldt** is a [Sharran Novice](sharran-novice.md) within the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md).
 
 > “ This is a place of faith. Do not sully it with pointless chatter. „
 
@@ -279,7 +279,7 @@ Humboldt is in the cloister at X: -395 Y: -1639.
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Mace](https://bg3.wiki/wiki/Mace)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Mace](../equipment/weapons/mace.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -287,12 +287,12 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Mace](https://bg3.wiki/wiki/Mace)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Mace](../equipment/weapons/mace.md)
 
 ## Idle banter
 
-Inside the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) holds a sermon.
+Inside the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md) [Viconia DeVir](viconia-devir.md) holds a sermon.
 
 [1]
 

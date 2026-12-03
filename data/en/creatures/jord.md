@@ -35,37 +35,37 @@ Male
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers), [Jaheira's Family](https://bg3.wiki/wiki/Jaheira%27s_Family)
+[Harpers](../lore/harpers.md), [Jaheira's Family](../lore/jaheiras-family.md)
 
 ### Family
 
-[Jaheira](https://bg3.wiki/wiki/Jaheira) (adoptive mother)<br>[Tate](https://bg3.wiki/wiki/Tate) (adoptive brother)<br>[Jhessem](https://bg3.wiki/wiki/Jhessem) (adoptive sister)<br>[Rion](https://bg3.wiki/wiki/Rion) (adoptive sister)<br>[Fig](https://bg3.wiki/wiki/Fig) (adoptive sister)
+[Jaheira](jaheira.md) (adoptive mother)<br>[Tate](tate.md) (adoptive brother)<br>[Jhessem](jhessem.md) (adoptive sister)<br>[Rion](rion.md) (adoptive sister)<br>[Fig](fig.md) (adoptive sister)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-orc](https://bg3.wiki/wiki/Half-orc)
+[Half-orc](../races/half-orc.md)
 
 ### Class
 
-[Druid](https://bg3.wiki/wiki/Druid)
+[Druid](../classes/druid.md)
 
 ### Subclass
 
-[Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon)
+[Circle of the Moon](../classes/subclasses/circle-of-the-moon.md)
 
 - Balanced
 - Explorer
@@ -127,11 +127,11 @@ Male
 
 ## Features
 
-- [**Improved Wild Strike**](https://bg3.wiki/wiki/Improved_Wild_Strike)You can make 2 additional Attack Rolls after making an Unarmed Strike while in an animal Wild Shape.
-- [**Nature's Ward**](https://bg3.wiki/wiki/Nature%27s_Ward)Can't be [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)) by elementals and fey. Immune to diseases.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Primal Strike**](https://bg3.wiki/wiki/Primal_Strike)While in beast form, your attacks count as magical for the purpose of overcoming [Resistance](https://bg3.wiki/wiki/Resistance) and [Immunity](https://bg3.wiki/wiki/Damage_Types#Damage_Vulnerability,_Resistance_and_Immunity) to non-magical damage.
-- [**Wild Strike**](https://bg3.wiki/wiki/Wild_Strike)You can make an additional Attack Roll after making an Unarmed Strike while in an animal Wild Shape.
+- [**Improved Wild Strike**](../features/passive/improved-wild-strike.md)You can make 2 additional Attack Rolls after making an Unarmed Strike while in an animal Wild Shape.
+- [**Nature's Ward**](../features/passive/natures-ward.md)Can't be [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md) by elementals and fey. Immune to diseases.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Primal Strike**](../features/passive/primal-strike.md)While in beast form, your attacks count as magical for the purpose of overcoming [Resistance](../core-rules/resistances.md) and [Immunity](../core-rules/damage.md) to non-magical damage.
+- [**Wild Strike**](../features/passive/wild-strike.md)You can make an additional Attack Roll after making an Unarmed Strike while in an animal Wild Shape.
 
 ## Explorer Difficulty Stats
 
@@ -189,11 +189,11 @@ Male
 
 ## Features
 
-- [**Improved Wild Strike**](https://bg3.wiki/wiki/Improved_Wild_Strike)You can make 2 additional Attack Rolls after making an Unarmed Strike while in an animal Wild Shape.
-- [**Nature's Ward**](https://bg3.wiki/wiki/Nature%27s_Ward)Can't be [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)) by elementals and fey. Immune to diseases.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Primal Strike**](https://bg3.wiki/wiki/Primal_Strike)While in beast form, your attacks count as magical for the purpose of overcoming [Resistance](https://bg3.wiki/wiki/Resistance) and [Immunity](https://bg3.wiki/wiki/Damage_Types#Damage_Vulnerability,_Resistance_and_Immunity) to non-magical damage.
-- [**Wild Strike**](https://bg3.wiki/wiki/Wild_Strike)You can make an additional Attack Roll after making an Unarmed Strike while in an animal Wild Shape.
+- [**Improved Wild Strike**](../features/passive/improved-wild-strike.md)You can make 2 additional Attack Rolls after making an Unarmed Strike while in an animal Wild Shape.
+- [**Nature's Ward**](../features/passive/natures-ward.md)Can't be [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md) by elementals and fey. Immune to diseases.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Primal Strike**](../features/passive/primal-strike.md)While in beast form, your attacks count as magical for the purpose of overcoming [Resistance](../core-rules/resistances.md) and [Immunity](../core-rules/damage.md) to non-magical damage.
+- [**Wild Strike**](../features/passive/wild-strike.md)You can make an additional Attack Roll after making an Unarmed Strike while in an animal Wild Shape.
 
 ## Tactician Difficulty Stats
 
@@ -251,11 +251,11 @@ Male
 
 ## Features
 
-- [**Improved Wild Strike**](https://bg3.wiki/wiki/Improved_Wild_Strike)You can make 2 additional Attack Rolls after making an Unarmed Strike while in an animal Wild Shape.
-- [**Nature's Ward**](https://bg3.wiki/wiki/Nature%27s_Ward)Can't be [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)) by elementals and fey. Immune to diseases.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Primal Strike**](https://bg3.wiki/wiki/Primal_Strike)While in beast form, your attacks count as magical for the purpose of overcoming [Resistance](https://bg3.wiki/wiki/Resistance) and [Immunity](https://bg3.wiki/wiki/Damage_Types#Damage_Vulnerability,_Resistance_and_Immunity) to non-magical damage.
-- [**Wild Strike**](https://bg3.wiki/wiki/Wild_Strike)You can make an additional Attack Roll after making an Unarmed Strike while in an animal Wild Shape.
+- [**Improved Wild Strike**](../features/passive/improved-wild-strike.md)You can make 2 additional Attack Rolls after making an Unarmed Strike while in an animal Wild Shape.
+- [**Nature's Ward**](../features/passive/natures-ward.md)Can't be [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md) by elementals and fey. Immune to diseases.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Primal Strike**](../features/passive/primal-strike.md)While in beast form, your attacks count as magical for the purpose of overcoming [Resistance](../core-rules/resistances.md) and [Immunity](../core-rules/damage.md) to non-magical damage.
+- [**Wild Strike**](../features/passive/wild-strike.md)You can make an additional Attack Roll after making an Unarmed Strike while in an animal Wild Shape.
 
 ## Technical
 
@@ -279,7 +279,7 @@ Male
 
 `None`
 
-**Jord** is a [half-orc](https://bg3.wiki/wiki/Half-orc) druid in the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Jord** is a [half-orc](../races/half-orc.md) druid in the [Lower City](../locations/lower-city.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ I just let it... **thrive** in its own independence. You know, same way you raised us. „
 
@@ -289,50 +289,50 @@ Male
 
 ### Act Three
 
-Jord is [Jaheira's](https://bg3.wiki/wiki/Jaheira) adoptive son. He lives in what is now [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home) along with Jaheira's other children. Jaheira took Jord in as a ward when he was nine years old after a confrontation with a merchant. In her absence, Jord watched over Jaheira's plants, letting those in her study grow unimpeded.
+Jord is [Jaheira's](jaheira.md) adoptive son. He lives in what is now [Elerrathin's Home](../locations/elerrathins-home.md) along with Jaheira's other children. Jaheira took Jord in as a ward when he was nine years old after a confrontation with a merchant. In her absence, Jord watched over Jaheira's plants, letting those in her study grow unimpeded.
 
 ## Combat
 
 ### Attacks and actions
 
-[Flame Blade](https://bg3.wiki/wiki/Flame_Blade) (Bonus Action + Level 2 Spell Slot)
+[Flame Blade](../spells/level-2/flame-blade.md) (Bonus Action + Level 2 Spell Slot)
 
-Conjure a flaming [Scimitar](https://bg3.wiki/wiki/Flame_Blade_(weapon)) in your hand for 10 turns that deals 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage. It sheds a bright light in a 3 m (10 ft) radius and a dim light in a 6 m (20 ft) radius.
+Conjure a flaming [Scimitar](../equipment/weapons/flame-blade-weapon.md) in your hand for 10 turns that deals 3d6 [Fire](../core-rules/damage-types/fire.md) damage. It sheds a bright light in a 3 m (10 ft) radius and a dim light in a 6 m (20 ft) radius.
 
 The blade can be unequipped and equipped again, but must stay on the spellcaster's person.
 
 - Range: Self
 
-[Hold Person](https://bg3.wiki/wiki/Hold_Person) (Action + Level 2 Spell Slot)
+[Hold Person](../spells/level-2/hold-person.md) (Action + Level 2 Spell Slot)
 
-Hold a humanoid enemy still. They can't move, act, or react. Attacks from within 3 m (10 ft) are always [Critical Hits](https://bg3.wiki/wiki/Critical_Hit).
+Hold a humanoid enemy still. They can't move, act, or react. Attacks from within 3 m (10 ft) are always [Critical Hits](../core-rules/critical-hit.md).
 
-At the end of each turn, the affected creature can make a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to end this condition.
+At the end of each turn, the affected creature can make a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) to end this condition.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Poison Spray](https://bg3.wiki/wiki/Poison_Spray) (Action)
+[Poison Spray](../spells/level-0/poison-spray.md) (Action)
 
-Project a puff of noxious gas, dealing 1d12 [Poison](https://bg3.wiki/wiki/Poison) to a target.
+Project a puff of noxious gas, dealing 1d12 [Poison](../core-rules/damage-types/poison.md) to a target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 
-[Wild Shape: Fire Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Fire_Myrmidon) (Bonus Action + 2 Wild Shape Charge)
+[Wild Shape: Fire Myrmidon](../features/actions/wild-shape-fire-myrmidon.md) (Bonus Action + 2 Wild Shape Charge)
 
 Take the shape of a Fire Myrmidon.
 
-Your fire myrmidon shape has a starting health of 90 [hit points](https://bg3.wiki/wiki/Hit_points) that increases every two druid levels. It can cast [Scorching Strike](https://bg3.wiki/wiki/Scorching_Strike), [Myrmidon's Immolation](https://bg3.wiki/wiki/Myrmidon%27s_Immolation), and [Cinderous Swipe](https://bg3.wiki/wiki/Cinderous_Swipe).
+Your fire myrmidon shape has a starting health of 90 [hit points](../core-rules/hit-points.md) that increases every two druid levels. It can cast [Scorching Strike](../features/actions/scorching-strike.md), [Myrmidon's Immolation](../features/actions/myrmidons-immolation.md), and [Cinderous Swipe](../features/actions/cinderous-swipe.md).
 
 ### Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Scimitar](https://bg3.wiki/wiki/Scimitar) - 2x
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Scimitar](../equipment/weapons/scimitar.md) - 2x
 
 ## Idle banter
 
-Jord will occasionally chat with [Rion](https://bg3.wiki/wiki/Rion):
+Jord will occasionally chat with [Rion](rion.md):
 
 [1]
 
@@ -346,7 +346,7 @@ Jord will occasionally chat with [Rion](https://bg3.wiki/wiki/Rion):
 [1]
 
 -
-  - **Rion**: Throw some [cabbage](https://bg3.wiki/wiki/Cabbage) on your list for the market, Jord.
+  - **Rion**: Throw some [cabbage](../items/consumables/cabbage.md) on your list for the market, Jord.
 -
   - **Jord**: You know I could just grow it myself. Even a lowly apprentice can manage that much.
 -
@@ -354,7 +354,7 @@ Jord will occasionally chat with [Rion](https://bg3.wiki/wiki/Rion):
 -
   - **Jord**: What do you mean, *'weird'*?
 -
-  - **Rion**: Well. [Fig](https://bg3.wiki/wiki/Fig).
+  - **Rion**: Well. [Fig](fig.md).
 -
   - **Jord**: Ah. Fig. Yeah, fair enough.
 
@@ -371,7 +371,7 @@ Jord will occasionally chat with [Rion](https://bg3.wiki/wiki/Rion):
 -
   - **Jord**: That we have space to spare if she needs it. Aye, I passed it on.
 
-Jord will also occassionally chat with [Jhessem](https://bg3.wiki/wiki/Jhessem):
+Jord will also occassionally chat with [Jhessem](jhessem.md):
 
 [2]
 
@@ -419,7 +419,7 @@ Jord will also occassionally chat with [Jhessem](https://bg3.wiki/wiki/Jhessem):
 
 ## Related literature
 
-- [Final Warning (Elerrathin's Home)](https://bg3.wiki/wiki/Final_Warning_(Elerrathin%27s_Home))
+- [Final Warning (Elerrathin's Home)](../items/books/final-warning-elerrathins-home.md)
 
 ## Notes and references
 

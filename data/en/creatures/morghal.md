@@ -39,7 +39,7 @@ Female
 
 ### Faction
 
-[Clan Flameshade](https://bg3.wiki/wiki/Clan_Flameshade)
+[Clan Flameshade](../lore/clan-flameshade.md)
 
 ## Stats
 
@@ -129,7 +129,7 @@ Female
 - [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
@@ -191,7 +191,7 @@ Female
 - [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
@@ -216,7 +216,7 @@ Female
 
 `UND_Duergar_Generic`
 
-**Morghal** and [Stone Guard Orgath](https://bg3.wiki/wiki/Orgarth) guard the entrance to [Grymforge](../locations/grymforge.md) in [Act One](../quests/acts/act-one.md).
+**Morghal** and [Stone Guard Orgath](orgarth.md) guard the entrance to [Grymforge](../locations/grymforge.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Your Twat-Soul chum owes us a load of coin. You want in? Pay the toll. „
 
@@ -226,15 +226,15 @@ Female
 
 ### Act One
 
-Morghal and [Orgarth](https://bg3.wiki/wiki/Orgarth) 'greet' the party when they arrive at Grymforge the first time. She demands money from them as a fee because [Nere](nere.md) has not paid the duergar of Clan Flameshade. The party can refuse to pay without consequence.
+Morghal and [Orgarth](orgarth.md) 'greet' the party when they arrive at Grymforge the first time. She demands money from them as a fee because [Nere](nere.md) has not paid the duergar of Clan Flameshade. The party can refuse to pay without consequence.
 
-Morghal is loyal to [Clan Flameshade](https://bg3.wiki/wiki/Clan_Flameshade). Should the party conspire with [Brithvar](brithvar.md) against Nere, she joins them against the drow and duergar cultists.
+Morghal is loyal to [Clan Flameshade](../lore/clan-flameshade.md). Should the party conspire with [Brithvar](brithvar.md) against Nere, she joins them against the drow and duergar cultists.
 
 ## Combat
 
 ### Attacks and actions
 
-[Glyph of Warding: Lightning](https://bg3.wiki/wiki/Glyph_of_Warding:_Lightning) (Action + Level 3 Spell Slot)
+[Glyph of Warding: Lightning](../spells/level-3/glyph-of-warding-lightning.md) (Action + Level 3 Spell Slot)
 
 The glyph explodes, dealing [Lightning](../core-rules/damage-types/lightning.md) damage to enemies in the vicinity. Creatures who pass the [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md) still take half damage.
 
@@ -277,7 +277,7 @@ Create a sound-proof sphere. All within are [Silenced](../conditions/silenced.md
 
 ### Allies
 
-- [Orgarth](https://bg3.wiki/wiki/Orgarth)
+- [Orgarth](orgarth.md)
 
 ### Loot
 
@@ -287,8 +287,8 @@ Create a sound-proof sphere. All within are [Silenced](../conditions/silenced.md
 
 ## Related quests
 
-- [Blind the Absolute](https://bg3.wiki/wiki/Blind_the_Absolute)
-- [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere's_Head)
+- [Blind the Absolute](../quests/blind-the-absolute.md)
+- [Deliver Nere's Head](../quests/deliver-neres-head.md)
 - [Free True Soul Nere](../quests/free-true-soul-nere.md)
 - [Rescue the Gnomes in Moonrise Towers](https://bg3.wiki/wiki/Rescue_the_Gnomes_in_Moonrise_Towers)
-- [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes)
+- [Save the Grymforge Gnomes](../quests/save-the-grymforge-gnomes.md)

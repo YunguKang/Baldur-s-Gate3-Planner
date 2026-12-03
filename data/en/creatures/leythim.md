@@ -35,7 +35,7 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ### Family
 
@@ -45,23 +45,23 @@ Henrietta Hhune *(ex-fiancé)*
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Guisarmier](https://bg3.wiki/wiki/Flaming_Fist_Guisarmier)
+[Flaming Fist Guisarmier](flaming-fist-guisarmier.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -119,11 +119,11 @@ Henrietta Hhune *(ex-fiancé)*
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Explorer Difficulty Stats
 
@@ -177,11 +177,11 @@ Henrietta Hhune *(ex-fiancé)*
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Tactician Difficulty Stats
 
@@ -235,11 +235,11 @@ Henrietta Hhune *(ex-fiancé)*
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Technical
 
@@ -263,7 +263,7 @@ Henrietta Hhune *(ex-fiancé)*
 
 `BG_Commoner`
 
-**Manip Leythim** is a [human](https://bg3.wiki/wiki/Human) [fighter](https://bg3.wiki/wiki/Fighter) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He can be found in [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Manip Leythim** is a [human](../races/human.md) [fighter](../classes/fighter.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). He can be found in [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Have you got bugs in your head? The Fists don't mess with wealthy patriars, they've got the Watch to back them up. „
 
@@ -273,7 +273,7 @@ Henrietta Hhune *(ex-fiancé)*
 
 ### Act Three
 
-Leythim can be encountered sitting at a table outside the [Singing Lute](https://bg3.wiki/wiki/Singing_Lute), under its wooden balcony. Upon interacting, he notices the party's equipment and asks to spare him a [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing).
+Leythim can be encountered sitting at a table outside the [Singing Lute](../locations/the-singing-lute.md), under its wooden balcony. Upon interacting, he notices the party's equipment and asks to spare him a [Potion of Healing](../items/consumables/potion-of-healing.md).
 
 If the speaking party member chooses to inquire deeper, Leythim explains that he was secretly engaged to Henrietta Hhune, daughter of Hurlbut Hhune, a member of a rich patriar family in the city. However, her father bethrothed her to Derque Rillyn, whom Leythim considers "a major arsehole". Leythim tried to see Henrietta again but was turned away by Hurlbut, who threatened him with violence. Leythim expects to be beaten by thugs sent to attack him, hence the pre-emptive need for a healing potion.
 
@@ -285,28 +285,28 @@ Giving Leythim a healing potion results in approval changes from companions: -1 
 
 ### Attacks and actions
 
-[Sweeping Attack](https://bg3.wiki/wiki/Sweeping_Attack) (Action + Superiority Die) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Sweeping Attack](../features/actions/sweeping-attack.md) (Action + Superiority Die) – [Dagger](../equipment/weapons/dagger.md)
 
 Swing your weapon in a rapid, sweeping arc to attack multiple enemies at once. Roll your superiority die for damage.
 
 - AoE: 2 m (7 ft) Cone
 - Recharge: Per turn
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Javelin](https://bg3.wiki/wiki/Javelin)
+[Throw](../features/actions/throw.md) (Action) – [Javelin](../equipment/weapons/javelin.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Javelin](https://bg3.wiki/wiki/Javelin) - 2x (if unused)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Javelin](../equipment/weapons/javelin.md) - 2x (if unused)
 
 ## Notes and references
 
-- Despite wearing [Leather Armour](https://bg3.wiki/wiki/Leather_Armour) befitting of a [Flaming Fist Archer](https://bg3.wiki/wiki/Flaming_Fist_Archer), Leythim has the stats and class of a [Flaming Fist Guisarmier](https://bg3.wiki/wiki/Flaming_Fist_Guisarmier).
+- Despite wearing [Leather Armour](../equipment/armour/leather-armour.md) befitting of a [Flaming Fist Archer](flaming-fist-archer.md), Leythim has the stats and class of a [Flaming Fist Guisarmier](flaming-fist-guisarmier.md).

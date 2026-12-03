@@ -38,25 +38,25 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -110,9 +110,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -162,9 +162,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -214,9 +214,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -236,7 +236,7 @@ Female
 
 `MOO_Cultist`
 
-**Pilgrim Nalira** is a dwarf in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Pilgrim Nalira** is a dwarf in [Moonrise Towers](../locations/moonrise-towers.md) in [Act Two](../quests/acts/act-two.md).
 
 > “ The Absolute Herself called us here. They cannot stop us from seeing Z'rell now! „
 
@@ -246,7 +246,7 @@ Female
 
 ### Act Two
 
-Nalira is in the main hall of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -163 Y: -176. She is part a group of new [Absolutist](https://bg3.wiki/wiki/Absolute) pilgrims, consisting of her, [Farimorn](https://bg3.wiki/wiki/Farimorn), [Iong](https://bg3.wiki/wiki/Iong), [Sul](https://bg3.wiki/wiki/Sul_(pilgrim)), and [Taima](https://bg3.wiki/wiki/Taima). They are observed by [Belub](https://bg3.wiki/wiki/Belub), who shows contempt for the pilgrims, and remarks on their lack of skills and usefulness. The party can either convince Belub to keep the pilgrims, or tell him to get rid of them.
+Nalira is in the main hall of [Moonrise Towers](../locations/moonrise-towers.md) at X: -163 Y: -176. She is part a group of new [Absolutist](../unsorted/absolute.md) pilgrims, consisting of her, [Farimorn](farimorn.md), [Iong](iong.md), [Sul](sul-pilgrim.md), and [Taima](taima.md). They are observed by [Belub](belub.md), who shows contempt for the pilgrims, and remarks on their lack of skills and usefulness. The party can either convince Belub to keep the pilgrims, or tell him to get rid of them.
 
 [1]
 
@@ -296,4 +296,4 @@ The first two options result in Belub sending them to the war camp west of [Reit
 
 ## Bugs
 
-- If the party go to camp between defeating the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute) members at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and going the rooftop, they may find Talli fighting against [Farimorn](https://bg3.wiki/wiki/Farimorn) and the other pilgrims of the Absolute [Iong](https://bg3.wiki/wiki/Iong), Nalira, [Sul](https://bg3.wiki/wiki/Sul_(pilgrim)), and [Taima](https://bg3.wiki/wiki/Taima). It is not necessary to long rest at camp for this to occur; [Reported by several Steam users](https://steamcommunity.com/app/1086940/discussions/0/3819669231701481446/).
+- If the party go to camp between defeating the [Cult of the Absolute](../unsorted/absolute.md) members at [Moonrise Towers](../locations/moonrise-towers.md) and going the rooftop, they may find Talli fighting against [Farimorn](farimorn.md) and the other pilgrims of the Absolute [Iong](iong.md), Nalira, [Sul](sul-pilgrim.md), and [Taima](taima.md). It is not necessary to long rest at camp for this to occur; [Reported by several Steam users](https://steamcommunity.com/app/1086940/discussions/0/3819669231701481446/).

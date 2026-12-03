@@ -250,7 +250,7 @@ Quil is a singer-songwriter, travelling to Baldur's Gate to publish her manuscri
 
 ### Act One
 
-Quil only appears in place of [Alfira](alfira.md) to progress the Dark Urge Origin's personal quest line, if Alfira is somehow rendered unavailable (e.g., by her being [killed](../conditions/dead.md) or [knocked out](https://bg3.wiki/wiki/Unconscious_(condition))) for the scene before the party long rests after crossing the bridge towards the [Blighted Village](../meta/blighted-village.md) or the stream next to it leading to the [Owlbear Nest](../locations/owlbear-nest.md).
+Quil only appears in place of [Alfira](alfira.md) to progress the Dark Urge Origin's personal quest line, if Alfira is somehow rendered unavailable (e.g., by her being [killed](../conditions/dead.md) or [knocked out](../conditions/unconscious-condition.md)) for the scene before the party long rests after crossing the bridge towards the [Blighted Village](../meta/blighted-village.md) or the stream next to it leading to the [Owlbear Nest](../locations/owlbear-nest.md).
 
 Quil is travelling to [Baldur's Gate](../locations/baldurs-gate.md) to publish a new song she has written. She has recently escaped an encounter with the nearby band of goblins who robbed her of her belongings and pants, and requests to stay at the party's camp for one night. Before the party long rests, they can learn a little about dragonborn culture, her talent for throat-singing, and her desire to roam free, away from the restrictive clan-centric culture of her people. She also discusses love with the player character, and asks if they feel anything for anyone within the camp.
 
@@ -260,11 +260,11 @@ Like Alfira, rejecting Quil's request to spend the night does not change the out
 
 ### Act Three
 
-The bard [Lyrux Goldthroat](https://bg3.wiki/wiki/Lyrux_Goldthroat), found in the Lower City [Guildhall](https://bg3.wiki/wiki/Guildhall), can be asked if she knows any of Quil's songs. Lyrux replies *"Of course I do"*, implying that Quil is a renowned musician, at least among dragonborn. Additionally, a letter addressed to Quil carried by Fist Orvil in the [Bhaalist Crypt](https://bg3.wiki/wiki/Bhaalist_Crypt), asking Quil to meet the Fist outside the [Blushing Mermaid](../locations/the-blushing-mermaid.md). It is unfinished.
+The bard [Lyrux Goldthroat](lyrux-goldthroat.md), found in the Lower City [Guildhall](../locations/guildhall.md), can be asked if she knows any of Quil's songs. Lyrux replies *"Of course I do"*, implying that Quil is a renowned musician, at least among dragonborn. Additionally, a letter addressed to Quil carried by Fist Orvil in the [Bhaalist Crypt](https://bg3.wiki/wiki/Bhaalist_Crypt), asking Quil to meet the Fist outside the [Blushing Mermaid](../locations/the-blushing-mermaid.md). It is unfinished.
 
 ## Related literature
 
-- [Dear Quil](https://bg3.wiki/wiki/Dear_Quil)
+- [Dear Quil](../items/books/dear-quil.md)
 
 ## Related quests
 

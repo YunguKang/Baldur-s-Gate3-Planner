@@ -38,29 +38,29 @@ Female
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -118,9 +118,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -174,9 +174,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -230,9 +230,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -256,7 +256,7 @@ Female
 
 `DEN_Refugee`
 
-**Elegis** is one of the tiefling refugees seeking shelter at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One). She becomes responsible for closing and opening the gate to the grove after [Kanon's](https://bg3.wiki/wiki/Kanon) untimely demise.
+**Elegis** is one of the tiefling refugees seeking shelter at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md). She becomes responsible for closing and opening the gate to the grove after [Kanon's](kanon.md) untimely demise.
 
 > “ Glad you made it inside... doubt we'll be safe here for long though. „
 
@@ -268,13 +268,13 @@ Female
 
 Elegis is responsible for opening and closing the gate after Kanon's untimely death. She is usually near the gate winch and war horn at X: 203 Y: 441.
 
-If the party travels to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) before resolving [Kagha's](https://bg3.wiki/wiki/Kagha) ritual the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)), the tieflings are expelled from the Emerald Grove and Elegis's corpse is among the pile of refugees near the bridge to the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village).
+If the party travels to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) before resolving [Kagha's](kagha.md) ritual the [Rite of Thorns](../lore/rite-of-thorns-ritual.md), the tieflings are expelled from the Emerald Grove and Elegis's corpse is among the pile of refugees near the bridge to the [Blighted Village](../meta/blighted-village.md).
 
-If [Minthara](https://bg3.wiki/wiki/Minthara) and her raiding party are primed to assault the Emerald Grove, Elegis is atop the ramparts, building barricades from the [Emerald Grove's](https://bg3.wiki/wiki/Emerald_Grove) trees. Once the fighting starts, she moves away from the ramparts and joins the rest of the tiefling defenders in [The Hollow](https://bg3.wiki/wiki/The_Hollow).
+If [Minthara](minthara.md) and her raiding party are primed to assault the Emerald Grove, Elegis is atop the ramparts, building barricades from the [Emerald Grove's](../locations/emerald-grove.md) trees. Once the fighting starts, she moves away from the ramparts and joins the rest of the tiefling defenders in [The Hollow](../locations/the-hollow.md).
 
 ### Act Two
 
-If Elegis survives Act One, her murdered body is in the Shadow-Cursed Lands alongside a dead ox, not far from the road to the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass), far away from the other tiefling refugees who died in the cultist ambush. Passing a [Perception](https://bg3.wiki/wiki/Perception) check while inspecting her body reveals that they were gored. This can be also learned by reading her [Refugee's Journal](https://bg3.wiki/wiki/Refugee%27s_Journal).
+If Elegis survives Act One, her murdered body is in the Shadow-Cursed Lands alongside a dead ox, not far from the road to the [Mountain Pass](../locations/mountain-pass.md), far away from the other tiefling refugees who died in the cultist ambush. Passing a [Perception](../core-rules/skills/perception.md) check while inspecting her body reveals that they were gored. This can be also learned by reading her [Refugee's Journal](../items/books/refugees-journal.md).
 
 ## Companion approval
 
@@ -291,13 +291,13 @@ Interaction: Talking to Elegis while she is on watch on the wall in Emerald Grov
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -305,16 +305,16 @@ Make a ranged attack with your equipped weapon.
 
 ## Related quests
 
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Related literature
 
-- [Refugee's Journal](https://bg3.wiki/wiki/Refugee%27s_Journal)
+- [Refugee's Journal](../items/books/refugees-journal.md)
 
 ## Idle banter
 
-Elegis chats nervously with [Asharak](https://bg3.wiki/wiki/Asharak) just before the assault on the Emerald Grove:
+Elegis chats nervously with [Asharak](asharak.md) just before the assault on the Emerald Grove:
 
 [2]
 

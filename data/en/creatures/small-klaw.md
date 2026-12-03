@@ -32,15 +32,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Worg](https://bg3.wiki/wiki/Worg)
+[Worg](worg.md)
 
 - Balanced
 - Explorer
@@ -94,8 +94,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -145,8 +145,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -196,8 +196,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -221,21 +221,21 @@ wiki_categories:
 
 `Monster_Worg`
 
-**Small Klaw** is a named [worg](https://bg3.wiki/wiki/Worg) and one of [Klaws's](https://bg3.wiki/wiki/Klaw) pups[1], at the checkpoint just before the entrance to the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Small Klaw** is a named [worg](worg.md) and one of [Klaws's](klaw.md) pups[1], at the checkpoint just before the entrance to the [Goblin Camp](../locations/goblin-camp.md) during [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Small Klaw guards the checkpoint leading to the Goblin Camp from the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village), alongside [Klaw](https://bg3.wiki/wiki/Klaw).
+Small Klaw guards the checkpoint leading to the Goblin Camp from the [Blighted Village](../meta/blighted-village.md), alongside [Klaw](klaw.md).
 
-If a party member talking to Small Klaw using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), and they have [War Paint](https://bg3.wiki/wiki/War_Paint) on their face, Small Klaw comments on the "good smell", and mentions that they smell like their papa [Klaw](https://bg3.wiki/wiki/Klaw).[2]
+If a party member talking to Small Klaw using [Speak with Animals](../spells/level-1/speak-with-animals.md), and they have [War Paint](../conditions/war-paint.md) on their face, Small Klaw comments on the "good smell", and mentions that they smell like their papa [Klaw](klaw.md).[2]
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Wolf)) (Action)
+[Bite](../features/actions/bite-wolf.md) (Action)
 
 Bite a target.
 
@@ -243,18 +243,18 @@ Bite a target.
 
 ### Loot
 
-- [Worg Fang](https://bg3.wiki/wiki/Worg_Fang)
+- [Worg Fang](../items/other/worg-fang.md)
 
 ### Allies
 
-- [Klaw](https://bg3.wiki/wiki/Klaw)
-- [Sentinel Olak](https://bg3.wiki/wiki/Olak)
-- [Sharp-Eye Snurd](https://bg3.wiki/wiki/Snurd)
-- [Tracker Bal](https://bg3.wiki/wiki/Bal)
-- [Tracker Rindle](https://bg3.wiki/wiki/Rindle)
-- [Warrior Puce](https://bg3.wiki/wiki/Puce)
+- [Klaw](klaw.md)
+- [Sentinel Olak](olak.md)
+- [Sharp-Eye Snurd](snurd.md)
+- [Tracker Bal](bal.md)
+- [Tracker Rindle](rindle.md)
+- [Warrior Puce](puce.md)
 
 ## Notes and references
 
-1. ↑ Small Klaw has [Darkvision](https://bg3.wiki/wiki/Darkvision), but Klaw does not. It is unclear if this is developer oversight or something else.
+1. ↑ Small Klaw has [Darkvision](../features/passive/darkvision.md), but Klaw does not. It is unclear if this is developer oversight or something else.
 2. ↑ Though the player character and Sentinal Olak refer to Klaw as 'she', Small Klaw refers to her as 'papa.' This appears to be an oversight.

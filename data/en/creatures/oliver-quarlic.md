@@ -36,29 +36,29 @@ Male
 
 ### Faction
 
-[The Gur](https://bg3.wiki/wiki/Gur)
+[The Gur](../lore/gur.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Gur Hunter Sharpshooter](https://bg3.wiki/wiki/Gur_Hunter_Sharpshooter)
+[Gur Hunter Sharpshooter](gur-hunter-sharpshooter.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -112,11 +112,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of the Dunes**](https://bg3.wiki/wiki/Scar_of_the_Dunes)This character's [movement speed](https://bg3.wiki/wiki/Movement_speed) is doubled and it cannot be targeted by [attacks of opportunity](https://bg3.wiki/wiki/Opportunity_Attack), if its [hit points](https://bg3.wiki/wiki/Hit_points) are lower than 90%.
-- [**Superior Padding**](https://bg3.wiki/wiki/Superior_Padding_(-1))Takes -1 bludgeoning damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of the Dunes**](../features/passive/scar-of-the-dunes.md)This character's [movement speed](../core-rules/resources.md) is doubled and it cannot be targeted by [attacks of opportunity](../features/passive/opportunity-attack.md), if its [hit points](../core-rules/hit-points.md) are lower than 90%.
+- [**Superior Padding**](../features/passive/superior-padding-1.md)Takes -1 bludgeoning damage.
 
 ## Explorer Difficulty Stats
 
@@ -166,11 +166,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of the Dunes**](https://bg3.wiki/wiki/Scar_of_the_Dunes)This character's [movement speed](https://bg3.wiki/wiki/Movement_speed) is doubled and it cannot be targeted by [attacks of opportunity](https://bg3.wiki/wiki/Opportunity_Attack), if its [hit points](https://bg3.wiki/wiki/Hit_points) are lower than 90%.
-- [**Superior Padding**](https://bg3.wiki/wiki/Superior_Padding_(-1))Takes -1 bludgeoning damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of the Dunes**](../features/passive/scar-of-the-dunes.md)This character's [movement speed](../core-rules/resources.md) is doubled and it cannot be targeted by [attacks of opportunity](../features/passive/opportunity-attack.md), if its [hit points](../core-rules/hit-points.md) are lower than 90%.
+- [**Superior Padding**](../features/passive/superior-padding-1.md)Takes -1 bludgeoning damage.
 
 ## Tactician Difficulty Stats
 
@@ -220,11 +220,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of the Dunes**](https://bg3.wiki/wiki/Scar_of_the_Dunes)This character's [movement speed](https://bg3.wiki/wiki/Movement_speed) is doubled and it cannot be targeted by [attacks of opportunity](https://bg3.wiki/wiki/Opportunity_Attack), if its [hit points](https://bg3.wiki/wiki/Hit_points) are lower than 90%.
-- [**Superior Padding**](https://bg3.wiki/wiki/Superior_Padding_(-1))Takes -1 bludgeoning damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of the Dunes**](../features/passive/scar-of-the-dunes.md)This character's [movement speed](../core-rules/resources.md) is doubled and it cannot be targeted by [attacks of opportunity](../features/passive/opportunity-attack.md), if its [hit points](../core-rules/hit-points.md) are lower than 90%.
+- [**Superior Padding**](../features/passive/superior-padding-1.md)Takes -1 bludgeoning damage.
 
 ## Technical
 
@@ -248,7 +248,7 @@ Male
 
 `Wyr_GurHunter`
 
-**Oliver Quarlic** is one of the [Gur](https://bg3.wiki/wiki/Gur), a [human](https://bg3.wiki/wiki/Human) nomadic tribe. He is in the [Gur Camp](https://bg3.wiki/wiki/Gur_Camp) in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act 3](https://bg3.wiki/wiki/Act_3).
+**Oliver Quarlic** is one of the [Gur](../lore/gur.md), a [human](../races/human.md) nomadic tribe. He is in the [Gur Camp](../locations/gur-camp.md) in [Rivington](../locations/rivington.md) in [Act 3](https://bg3.wiki/wiki/Act_3).
 
 > “ Ulma insists the tribe is not cursed, but I have my doubts. „
 
@@ -258,27 +258,27 @@ Male
 
 ### Act Three
 
-Oliver Quarlic is in the Gur Camp attending a funeral for the fallen from a recent offensive on Cazador's palace. Oliver with his fellow Gur, all members of a group of monster hunters lead by [Ulma](https://bg3.wiki/wiki/Ulma), are looking for their children, who have been kidnapped by [Cazador's](https://bg3.wiki/wiki/Cazador_Szarr) spawn. The nomads are camped in Rivington, and are trying to mount a rescue or seek revenge.
+Oliver Quarlic is in the Gur Camp attending a funeral for the fallen from a recent offensive on Cazador's palace. Oliver with his fellow Gur, all members of a group of monster hunters lead by [Ulma](ulma.md), are looking for their children, who have been kidnapped by [Cazador's](cazador-szarr.md) spawn. The nomads are camped in Rivington, and are trying to mount a rescue or seek revenge.
 
 Ulma asks the party to help defeat Cazador and discover the fate of their abducted children.
 
-Once Cazador is defeated, Oliver along with Ulma and the other Gur move near the waypoint in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon). He attacks the party if the ritual held in the dungeons is completed.
+Once Cazador is defeated, Oliver along with Ulma and the other Gur move near the waypoint in [Cazador's Dungeon](../locations/cazadors-dungeon.md). He attacks the party if the ritual held in the dungeons is completed.
 
-If [Astarion](https://bg3.wiki/wiki/Astarion) was turned in to [Gandrel](https://bg3.wiki/wiki/Gandrel) in [Act One](https://bg3.wiki/wiki/Act_One) and kidnapped, then in [Act Three](https://bg3.wiki/wiki/Act_Three) Oliver and all of his fellow Gur (except Gandrel) are dead.
+If [Astarion](astarion.md) was turned in to [Gandrel](gandrel.md) in [Act One](../quests/acts/act-one.md) and kidnapped, then in [Act Three](../quests/acts/act-three.md) Oliver and all of his fellow Gur (except Gandrel) are dead.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike) (Action + Bonus Action + Level 1 Spell Slot)
+[Ensnaring Strike](../spells/level-1/ensnaring-strike.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-Ensnared creatures cannot move and take 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage at the start of each turn. An ally can use their [Help](https://bg3.wiki/wiki/Help) action to try and tear away the vines.
+Ensnared creatures cannot move and take 1d6 [Piercing](../core-rules/damage-types/piercing.md) damage at the start of each turn. An ally can use their [Help](../features/actions/help.md) action to try and tear away the vines.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow +1](../equipment/weapons/longbow-plus-1.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -286,12 +286,12 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
-- [Studded Leather Armour +1](https://bg3.wiki/wiki/Studded_Leather_Armour_%2B1)
+- [Longbow +1](../equipment/weapons/longbow-plus-1.md)
+- [Studded Leather Armour +1](../equipment/armour/studded-leather-armour-plus-1.md)
 
 ## Idle banter
 
-A group of [Gur](https://bg3.wiki/wiki/Gur) hunters discuss dealing with [Cazador's](https://bg3.wiki/wiki/Cazador) spawns.
+A group of [Gur](../lore/gur.md) hunters discuss dealing with [Cazador's](cazador-szarr.md) spawns.
 
 [1]
 
@@ -325,8 +325,8 @@ A group of [Gur](https://bg3.wiki/wiki/Gur) hunters discuss dealing with [Cazado
 
 ## Related quests
 
-- [Investigate Cazador's Palace](https://bg3.wiki/wiki/Investigate_Cazador%27s_Palace)
-- [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+- [Investigate Cazador's Palace](../quests/investigate-cazadors-palace.md)
+- [The Pale Elf](../quests/the-pale-elf.md)
 
 ## Notes and references
 

@@ -34,21 +34,21 @@ Male
 
 ### Occupation
 
-Waiter in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
+Waiter in the [Elfsong Tavern](../locations/elfsong-tavern.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Waiter in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -144,7 +144,7 @@ Waiter in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -190,7 +190,7 @@ Waiter in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -214,9 +214,9 @@ Waiter in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 `LOW_Elfsong_Waiter`
 
-**Yimuir**, or **Waiter Yimuir**, is a waiter in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).[1]
+**Yimuir**, or **Waiter Yimuir**, is a waiter in the [Elfsong Tavern](../locations/elfsong-tavern.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md).[1]
 
-> “ See [Alan](https://bg3.wiki/wiki/Alan_Alyth) at the bar for drinks. I'm busier than a two-peckered goat. „
+> “ See [Alan](alan-alyth.md) at the bar for drinks. I'm busier than a two-peckered goat. „
 
 — Yimuir
 
@@ -241,7 +241,7 @@ Yimuir is very busy and quite brash. He keeps a running tab of every patron in t
 
 ## Loot
 
-- [Yim's Running Tab](https://bg3.wiki/wiki/Yim%27s_Running_Tab)
+- [Yim's Running Tab](../items/books/yims-running-tab.md)
 
 ## Notes and references
 

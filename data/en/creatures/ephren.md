@@ -36,29 +36,29 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Protector](https://bg3.wiki/wiki/Flaming_Fist_Protector)
+[Flaming Fist Protector](flaming-fist-protector.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -120,7 +120,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -178,7 +178,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -236,7 +236,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -260,23 +260,23 @@ Female
 
 `PLA_Tavern_Paladin`
 
-**Fist Recruit Ephren** is a [human](https://bg3.wiki/wiki/Human) [fighter](https://bg3.wiki/wiki/Fighter) and a recruit of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). She is on the [Risen Road](https://bg3.wiki/wiki/Risen_Road) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Fist Recruit Ephren** is a [human](../races/human.md) [fighter](../classes/fighter.md) and a recruit of the [Flaming Fist](../lore/flaming-fist.md). She is on the [Risen Road](../locations/the-risen-road.md) in [Act One](../quests/acts/act-one.md).
 
 > “ He of the Unsleeping Eyes. Grant me the might to carry this burden. Grant me the faith to face darkness without fear. „
 
-— Ephren, praying to [Helm](https://bg3.wiki/wiki/Deities#Helm)
+— Ephren, praying to [Helm](../lore/deities.md)
 
 ## Involvement
 
 ### Act One
 
-Ephren is at [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) inn, together with several other recruits - [Fist Recruit Aelis](https://bg3.wiki/wiki/Aelis_(Fist_Recruit)), [Fist Recruit Ito](https://bg3.wiki/wiki/Ito), [Fist Recruit Pavel](https://bg3.wiki/wiki/Pavel) and [Fist Recruit Tristan](https://bg3.wiki/wiki/Tristan), as well as [Gauntlet Dain](https://bg3.wiki/wiki/Dain) and [Gauntlet Yeva](https://bg3.wiki/wiki/Yeva). She is kneeling in front of the dead body of [Flaming Fist Jacek](https://bg3.wiki/wiki/Jacek), uttering a prayer[1].
+Ephren is at [Waukeen's Rest](../locations/waukeens-rest.md) inn, together with several other recruits - [Fist Recruit Aelis](aelis-fist-recruit.md), [Fist Recruit Ito](ito.md), [Fist Recruit Pavel](pavel.md) and [Fist Recruit Tristan](tristan.md), as well as [Gauntlet Dain](dain.md) and [Gauntlet Yeva](yeva.md). She is kneeling in front of the dead body of [Flaming Fist Jacek](jacek.md), uttering a prayer[1].
 
-Ephren was part of the squad accompanying [Duke Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) on his way from Elturel and staying at the inn when it was attacked by a horde of [goblins](https://bg3.wiki/wiki/Goblin) and [drow](https://bg3.wiki/wiki/Drow).
+Ephren was part of the squad accompanying [Duke Ulder Ravengard](ulder-ravengard.md) on his way from Elturel and staying at the inn when it was attacked by a horde of [goblins](../races/goblin.md) and [drow](../races/drow.md).
 
-If a party member decides to talk to her, they can ask a few questions on the attack, offer condolences or comment on the situation, depending on their character's class. [Clerics](https://bg3.wiki/wiki/Cleric) of [Helm](https://bg3.wiki/wiki/Helm_(deity)) have also an option to join Ephren's prayer.
+If a party member decides to talk to her, they can ask a few questions on the attack, offer condolences or comment on the situation, depending on their character's class. [Clerics](../classes/cleric.md) of [Helm](helm-deity.md) have also an option to join Ephren's prayer.
 
-However, if the chosen party member is a [Lolth-Sworn Drow](https://bg3.wiki/wiki/Lolth-Sworn_Drow), Ephren considers them an attacker and must be convinced otherwise, or fought. The player character then has several options that might placate the Fist:
+However, if the chosen party member is a [Lolth-Sworn Drow](../races/drow.md), Ephren considers them an attacker and must be convinced otherwise, or fought. The player character then has several options that might placate the Fist:
 
 [2]
 
@@ -287,43 +287,43 @@ However, if the chosen party member is a [Lolth-Sworn Drow](https://bg3.wiki/wik
 - [BERSERKER] [INTIMIDATION] **TRY IT, WEAKLINGS.** (DC 5)
 - [PERSUASION] Be at ease. I didn't come seeking battle. (DC 5)
 
-If successful, Ephren asks the party to speak to Gauntlet (not clear which one) and leave her to her mourning. If the party undertake the task of rescuing all possible survivors (notably, [Counsellor Florrick](https://bg3.wiki/wiki/Florrick)) from the burning building, Ephren does not participate, remaining near Jacek's body, and stays there even after Florrick commands the Fist to search for Duke Ravengard, and all other Fists depart.
+If successful, Ephren asks the party to speak to Gauntlet (not clear which one) and leave her to her mourning. If the party undertake the task of rescuing all possible survivors (notably, [Counsellor Florrick](florrick.md)) from the burning building, Ephren does not participate, remaining near Jacek's body, and stays there even after Florrick commands the Fist to search for Duke Ravengard, and all other Fists depart.
 
 ### Act Three
 
-In [Act Three](https://bg3.wiki/wiki/Act_Three), Ephren is only mentioned by [Roger Highberry](https://bg3.wiki/wiki/Roger_Highberry) (if he survived the encounter with the serial killer at the Wine Festival). Sorting the correspondence, Roger finds a [letter](https://bg3.wiki/wiki/Tear-stained_letter) from Ephren, obviously bringing the word for [Molly the Orphan](https://bg3.wiki/wiki/Molly) about her father's death.
+In [Act Three](../quests/acts/act-three.md), Ephren is only mentioned by [Roger Highberry](roger-highberry.md) (if he survived the encounter with the serial killer at the Wine Festival). Sorting the correspondence, Roger finds a [letter](../items/books/tear-stained-letter.md) from Ephren, obviously bringing the word for [Molly the Orphan](molly.md) about her father's death.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Spear](https://bg3.wiki/wiki/Spear)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Spear](../equipment/weapons/spear.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Trip Attack (Melee)](https://bg3.wiki/wiki/Trip_Attack_(Melee)) (Action + Superiority Die) – [Spear](https://bg3.wiki/wiki/Spear)
+[Trip Attack (Melee)](../features/actions/trip-attack-melee.md) (Action + Superiority Die) – [Spear](../equipment/weapons/spear.md)
 
-A powerful attack that possibly knocks the target [Prone](https://bg3.wiki/wiki/Prone).
+A powerful attack that possibly knocks the target [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 - Recharge: Per turn
 
 ### Loot
 
-- [Basic Poison](https://bg3.wiki/wiki/Basic_Poison)
-- [Bucket of Water](https://bg3.wiki/wiki/Bucket_of_Water)
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Helmet](https://bg3.wiki/wiki/Helmet)
-- [Metal Shield](https://bg3.wiki/wiki/Metal_Shield)
-- [Spear](https://bg3.wiki/wiki/Spear)
+- [Basic Poison](../items/consumables/basic-poison.md)
+- [Bucket of Water](../items/other/bucket-of-water.md)
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Helmet](../equipment/headwear/helmet.md)
+- [Metal Shield](../equipment/shields/metal-shield.md)
+- [Spear](../equipment/weapons/spear.md)
 
 ## Related literature
 
-- [My Thanks, Cora](https://bg3.wiki/wiki/My_Thanks,_Cora)
-- [Tear-stained letter](https://bg3.wiki/wiki/Tear-stained_letter)
+- [My Thanks, Cora](../items/books/my-thanks-cora.md)
+- [Tear-stained letter](../items/books/tear-stained-letter.md)
 
 ## Notes and references
 
@@ -333,4 +333,4 @@ A powerful attack that possibly knocks the target [Prone](https://bg3.wiki/wiki/
 
 ## Bugs
 
-- Ephren is programmed to always remain next to the corpse of [Jacek](https://bg3.wiki/wiki/Jacek) (the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) whom she prays over). If a player character manages to pick up and carry Jacek's corpse, then Ephren follows that character until they drop the corpse or deposit it into a different inventory or container. While attempting to follow the character or creature carrying the corpse, Ephren teleports to said character if they are at a distance that the game deems too far for her to walk. She only teleports if she is loaded into the current area by the presence of another player character or one of their summons. Similarly, any effects put onto Ephren that last until a long rest, but do not rely on concentration (such as [Longstrider](https://bg3.wiki/wiki/Longstrider) or [Aid](https://bg3.wiki/wiki/Aid)) remain on her between long rests. By speaking to her, one can use the trade button at the bottom left of the screen in order to give her enough money and items to turn her into an ally of the character or creature trading with her, allowing her to act as an extra AI-controlled allied combatant. As long as she is loaded into a new area in some way, Ephren can follow the character or creature carrying Jacek's corpse between acts, and even to the end of the game.
+- Ephren is programmed to always remain next to the corpse of [Jacek](jacek.md) (the [Flaming Fist](../lore/flaming-fist.md) whom she prays over). If a player character manages to pick up and carry Jacek's corpse, then Ephren follows that character until they drop the corpse or deposit it into a different inventory or container. While attempting to follow the character or creature carrying the corpse, Ephren teleports to said character if they are at a distance that the game deems too far for her to walk. She only teleports if she is loaded into the current area by the presence of another player character or one of their summons. Similarly, any effects put onto Ephren that last until a long rest, but do not rely on concentration (such as [Longstrider](../spells/level-1/longstrider.md) or [Aid](../spells/level-2/aid.md)) remain on her between long rests. By speaking to her, one can use the trade button at the bottom left of the screen in order to give her enough money and items to turn her into an ally of the character or creature trading with her, allowing her to act as an extra AI-controlled allied combatant. As long as she is loaded into a new area in some way, Ephren can follow the character or creature carrying Jacek's corpse between acts, and even to the end of the game.

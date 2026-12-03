@@ -252,7 +252,7 @@ Male
 
 `FOR_DeathOfATrueSoul_TrueSoul`
 
-**Edowin** is a [True Soul](../unsorted/absolute.md) of the [Absolute](../unsorted/absolute.md). He was searching the Wilderness with [Andrick](https://bg3.wiki/wiki/Andrick) and [Brynna](https://bg3.wiki/wiki/Brynna) for survivors of the Nautiloid Wreck to locate a weapon.
+**Edowin** is a [True Soul](../unsorted/absolute.md) of the [Absolute](../unsorted/absolute.md). He was searching the Wilderness with [Andrick](andrick.md) and [Brynna](brynna.md) for survivors of the Nautiloid Wreck to locate a weapon.
 
 > “ They are a True Soul. Mind them. They will - they - they... „
 
@@ -262,7 +262,7 @@ Male
 
 ### Act One
 
-Edowin is a gold dwarf in the [Forest](https://bg3.wiki/wiki/Forest) at X: 139 Y: 446, near a bridge and stood over by his human subordinates Brynna and Andrick. Edowin is severely wounded and lies unconscious, while the other two are frustrated, unable to help him. When the party approaches, a conversation starts automatically. Throughout it, Edowin's tadpole connects with that of the interacting party member and he speaks to them telepathically. Recognizing the player character as one of the [True Souls](https://bg3.wiki/wiki/True_Souls), he asks them to protect Andrick and Brynna. He orders the two to obey the player character as a True Soul, before dying from his wounds.
+Edowin is a gold dwarf in the [Forest](../locations/forest.md) at X: 139 Y: 446, near a bridge and stood over by his human subordinates Brynna and Andrick. Edowin is severely wounded and lies unconscious, while the other two are frustrated, unable to help him. When the party approaches, a conversation starts automatically. Throughout it, Edowin's tadpole connects with that of the interacting party member and he speaks to them telepathically. Recognizing the player character as one of the [True Souls](https://bg3.wiki/wiki/True_Souls), he asks them to protect Andrick and Brynna. He orders the two to obey the player character as a True Soul, before dying from his wounds.
 
 The conversation then shifts between the player character and the two subordinates, who explain they are cult novices placed under Edowin's command to search for survivors of the [crash site](../locations/ravaged-beach.md). Andrick explains that Edowin was fatally wounded while trying to explore the [Owlbear Nest](../locations/owlbear-nest.md), despite Andrick's warnings. He and Brynna can be ordered by the interacting party member to either continue looking for survivors (in which case they both disappear and are not encountered again), or to avenge Edowin by killing the [Owlbear](owlbear.md). In the latter case, both move to the cave entrance at X: 86 Y: 448 and wait for the party there. If the party used [Illithid Persuasion](../features/illithid-powers/illithid-persuasion.md) to placate the novices, all companions (except [hirelings](../core-rules/hirelings.md)) prompt a dialogue to discuss the tadpoles' power to manipulate people.
 
@@ -270,7 +270,7 @@ If at any point Brynna and / or Andrick find out that the player character is a 
 
 After ending the conversation near the bridge, the voice of the [Dream Guardian](dream-guardian.md) is heard by the player character suggesting that they should search Edowin's corpse.[1] Doing so initiates a cutscene wherein the interacting party member is psionically compelled by Edowin's parasite to extract it (see the subsection below), promising to share all experience absorbed by it from Edowin's mind. In most cases, this results in adding a [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md) to the player character's inventory. If the player character resists with a successful DC 12 [Strength](../core-rules/abilities/strength.md) or [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md), the parasite instead burrows its way out of the corpse and flees down the hill. Killing the tadpole before it escapes grants 10 [XP](../core-rules/experience.md). Edowin's dead tadpole can then be picked up or used as an improvised weapon.
 
-Apart from the tadpole, Edowin's body can be looted for [Camp Supplies](../items/consumables/camp-supplies.md) and the [Shaft of a Broken Spear](https://bg3.wiki/wiki/Shaft_of_a_Broken_Spear). It can be combined with the [Head of a Broken Spear](https://bg3.wiki/wiki/Head_of_a_Broken_Spear) (held by the [Owlbear](owlbear.md)) to recreate the [Vision of the Absolute](../equipment/weapons/vision-of-the-absolute.md) spear which Edowin wielded in life. Doing this grants the inspiration [A New Vision](../backgrounds/guild-artisan.md) to characters with the [Guild Artisan](../backgrounds/guild-artisan.md) background.
+Apart from the tadpole, Edowin's body can be looted for [Camp Supplies](../items/consumables/camp-supplies.md) and the [Shaft of a Broken Spear](../items/other/shaft-of-a-broken-spear.md). It can be combined with the [Head of a Broken Spear](../items/other/head-of-a-broken-spear.md) (held by the [Owlbear](owlbear.md)) to recreate the [Vision of the Absolute](../equipment/weapons/vision-of-the-absolute.md) spear which Edowin wielded in life. Doing this grants the inspiration [A New Vision](../backgrounds/guild-artisan.md) to characters with the [Guild Artisan](../backgrounds/guild-artisan.md) background.
 
 ### Notes
 
@@ -299,7 +299,7 @@ Whatever the outcome, the party members are also rewarded 30 XP.
 ## Loot
 
 - [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
-- [Shaft of a Broken Spear](https://bg3.wiki/wiki/Shaft_of_a_Broken_Spear)
+- [Shaft of a Broken Spear](../items/other/shaft-of-a-broken-spear.md)
 
 ## Speak with Dead
 

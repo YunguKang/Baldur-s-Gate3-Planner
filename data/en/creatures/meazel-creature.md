@@ -26,15 +26,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Meazel](https://bg3.wiki/wiki/Meazel)
+[Meazel](../races/meazel.md)
 
 - Balanced
 - Explorer
@@ -84,8 +84,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -131,8 +131,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -178,8 +178,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -199,40 +199,40 @@ wiki_categories:
 
 `Monster_Meazel`
 
-**Meazels** are [humanoid](https://bg3.wiki/wiki/Humanoid) creatures and a [non-playable race](https://bg3.wiki/wiki/Non-playable_race) found in [Act Two](https://bg3.wiki/wiki/Act_Two). They attack their victims by restraining them with [Garrotte](https://bg3.wiki/wiki/Garrotte_(Meazel)) and teleporting them deep into the [shadow curse](https://bg3.wiki/wiki/Shadow_curse).
+**Meazels** are [humanoid](../races/humanoid.md) creatures and a [non-playable race](https://bg3.wiki/wiki/Non-playable_race) found in [Act Two](../quests/acts/act-two.md). They attack their victims by restraining them with [Garrotte](../features/actions/garrotte-meazel.md) and teleporting them deep into the [shadow curse](../lore/shadow-curse.md).
 
 ## Involvement
 
 ### Act Two
 
-Meazels are encountered in the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) at the rotting potter's house near X: -43 Y: 7. They are poised to [ambush](https://bg3.wiki/wiki/Ambushing_(condition)) the party, but can be discovered with a passive DC 18 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check).
+Meazels are encountered in the [Ruined Battlefield](../locations/ruined-battlefield.md) at the rotting potter's house near X: -43 Y: 7. They are poised to [ambush](https://bg3.wiki/wiki/Ambushing_(condition)) the party, but can be discovered with a passive DC 18 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Meazel)) (Action)
+[Claws](../features/actions/claws-meazel.md) (Action)
 
 Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Garrotte](https://bg3.wiki/wiki/Garrotte_(Meazel)) (Action)
+[Garrotte](../features/actions/garrotte-meazel.md) (Action)
 
-Wrap a shadow rope around a creature's throat to start [Garrotting](https://bg3.wiki/wiki/Garrotted) it.
+Wrap a shadow rope around a creature's throat to start [Garrotting](../conditions/garrotted.md) it.
 
 - Melee: 1.5 m (5 ft)
 
-[Shadow Teleport](https://bg3.wiki/wiki/Shadow_Teleport_(Meazel)) (Bonus Action)
+[Shadow Teleport](../features/actions/shadow-teleport-meazel.md) (Bonus Action)
 
-Teleport to a shadowy location. If you are [Garrotte](https://bg3.wiki/wiki/Garrotte_(Meazel)) a creature, it teleports with you.
+Teleport to a shadowy location. If you are [Garrotte](../features/actions/garrotte-meazel.md) a creature, it teleports with you.
 
 - Range: 30 m (100 ft)
 
 ### Tactician and higher
 
-[Garrotte](https://bg3.wiki/wiki/Garrotte_(Meazel,_tactician)) (Action)
+[Garrotte](../features/actions/garrotte-meazel-tactician.md) (Action)
 
-Wrap a shadow rope around a creature's throat, [Garrotting](https://bg3.wiki/wiki/Garrotted) and [Restraining](https://bg3.wiki/wiki/Garrotted:_Restrained) it.
+Wrap a shadow rope around a creature's throat, [Garrotting](../conditions/garrotted.md) and [Restraining](../conditions/garrotted-restrained.md) it.
 
 - Melee: 1.5 m (5 ft)

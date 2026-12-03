@@ -38,11 +38,11 @@ Medium
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Ghost](https://bg3.wiki/wiki/Ghost)
+[Ghost](../races/ghost.md)
 
 - Balanced
 - Explorer
@@ -84,10 +84,10 @@ Medium
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -125,10 +125,10 @@ Medium
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -166,10 +166,10 @@ Medium
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -193,40 +193,40 @@ Medium
 
 `None`
 
-**Tormented Souls** are [Undead](https://bg3.wiki/wiki/Undead) ghost creatures in *Baldur's Gate 3*. They can be encountered in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate). They reveal themselves after the candelabra that they inhabit is destroyed.
+**Tormented Souls** are [Undead](../races/undead.md) ghost creatures in *Baldur's Gate 3*. They can be encountered in [Lady Jannath's Estate](../locations/lady-jannaths-estate.md). They reveal themselves after the candelabra that they inhabit is destroyed.
 
 ## Involvement
 
 ### Act Three
 
-Tormented souls initially inhabit the golden candelabras in the estate. They have 10 [Hit Points](https://bg3.wiki/wiki/Hit_Points), and the conditions [Burning](https://bg3.wiki/wiki/Burning) and [Haunting Aura](https://bg3.wiki/wiki/Haunting_Aura) and also several immunities.
+Tormented souls initially inhabit the golden candelabras in the estate. They have 10 [Hit Points](../core-rules/hit-points.md), and the conditions [Burning](../conditions/burning.md) and [Haunting Aura](../conditions/haunting-aura.md) and also several immunities.
 
-Being near the candelabra inflicts the condition [Phantasmal Force](https://bg3.wiki/wiki/Phantasmal_Force_(condition)), causing 1d6 Psychic per turn.
+Being near the candelabra inflicts the condition [Phantasmal Force](../conditions/phantasmal-force-condition.md), causing 1d6 Psychic per turn.
 
-Tormented Souls are one of two types of ghosts with the ability to possess objects, the other being the [Vengeful Soul](https://bg3.wiki/wiki/Vengeful_Soul).
+Tormented Souls are one of two types of ghosts with the ability to possess objects, the other being the [Vengeful Soul](vengeful-soul.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Tormented_Soul)) (Action)
+[Multiattack](../features/actions/multiattack-tormented-soul.md) (Action)
 
-Strike out multiple times at an [Unnerved](https://bg3.wiki/wiki/Unnerved) target.
+Strike out multiple times at an [Unnerved](../conditions/unnerved.md) target.
 
 **Tactician difficulty:**
 
-Exploit a befuddled mind, striking out multiple times at a [Confused](https://bg3.wiki/wiki/Confused) target.
+Exploit a befuddled mind, striking out multiple times at a [Confused](../conditions/confused.md) target.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Withering Touch](https://bg3.wiki/wiki/Withering_Touch) (Action)
+[Withering Touch](../spells/level-4/withering-touch.md) (Action)
 
 Touch a nearby creature and pour your fetid magic through its very soul.
 
@@ -234,21 +234,21 @@ Touch a nearby creature and pour your fetid magic through its very soul.
 
 #### Below Tactician difficulty
 
-[Unnerving Screech](https://bg3.wiki/wiki/Unnerving_Screech) (Action)
+[Unnerving Screech](../features/actions/unnerving-screech.md) (Action)
 
-Screech into your target's soul, wounding them and possibly making them [Unnerved](https://bg3.wiki/wiki/Unnerved)
+Screech into your target's soul, wounding them and possibly making them [Unnerved](../conditions/unnerved.md)
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 5 m (17 ft) Radius
 - Pushes: 3 m (10 ft)
 
 #### Tactician and above
 
-[Animus Screech](https://bg3.wiki/wiki/Animus_Screech) (Action)
+[Animus Screech](../features/actions/animus-screech.md) (Action)
 
-Screech into your target's soul, wounding them and possibly inflicting [Confused](https://bg3.wiki/wiki/Confused)
+Screech into your target's soul, wounding them and possibly inflicting [Confused](../conditions/confused.md)
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - Pushes: 3 m (10 ft)

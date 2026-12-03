@@ -93,13 +93,13 @@ Humanoid
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Dark Vengeance**](https://bg3.wiki/wiki/Dark_Vengeance)The Justiciar has advantage against targets standing in darkness.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Dark Vengeance**](../features/passive/dark-vengeance.md)The Justiciar has advantage against targets standing in darkness.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
 
 ## Explorer Difficulty Stats
 
@@ -145,13 +145,13 @@ Humanoid
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Dark Vengeance**](https://bg3.wiki/wiki/Dark_Vengeance)The Justiciar has advantage against targets standing in darkness.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Dark Vengeance**](../features/passive/dark-vengeance.md)The Justiciar has advantage against targets standing in darkness.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
 
 ## Tactician Difficulty Stats
 
@@ -197,13 +197,13 @@ Humanoid
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Dark Vengeance**](https://bg3.wiki/wiki/Dark_Vengeance)The Justiciar has advantage against targets standing in darkness.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Dark Vengeance**](../features/passive/dark-vengeance.md)The Justiciar has advantage against targets standing in darkness.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
 
 ## Technical
 
@@ -211,54 +211,54 @@ Humanoid
 
 `LOW_HouseOfGrief_Justiciar`
 
-**Justiciar Crusader** is a generic title and archetype given to powerful warriors who serve [Shar](https://bg3.wiki/wiki/Shar).
+**Justiciar Crusader** is a generic title and archetype given to powerful warriors who serve [Shar](shar.md).
 
 ## Involvement
 
-Two [Justiciar Crusaders](https://bg3.wiki/wiki/Justiciar_Crusader) are in the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace). Despite the similar name, they have different statistics, passives, and abilities from the [Undead](https://bg3.wiki/wiki/Undead) [Justiciar Crusader](https://bg3.wiki/wiki/Justiciar_Crusader) enemy found in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar).
+Two [Justiciar Crusaders](justiciar-crusader.md) are in the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md). Despite the similar name, they have different statistics, passives, and abilities from the [Undead](../races/undead.md) [Justiciar Crusader](justiciar-crusader.md) enemy found in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md).
 
 ## Combat
 
-Justiciar Crusaders use [Subsume Shadow](https://bg3.wiki/wiki/Subsume_Shadow) to enter [Umbral Form](https://bg3.wiki/wiki/Umbral_Form), empowering their attacks with an extra 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) and making them immune to non-magical damage. This lasts until death. Although the Umbral Form passive grants an extra attack, this does not stack with their existing [Extra Attack](https://bg3.wiki/wiki/Extra_Attack).
+Justiciar Crusaders use [Subsume Shadow](../features/actions/subsume-shadow.md) to enter [Umbral Form](../conditions/umbral-form.md), empowering their attacks with an extra 1d8 [Necrotic](../core-rules/damage-types/necrotic.md) and making them immune to non-magical damage. This lasts until death. Although the Umbral Form passive grants an extra attack, this does not stack with their existing [Extra Attack](../features/passive/extra-attack.md).
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greatsword](https://bg3.wiki/wiki/Greatsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatsword](../equipment/weapons/greatsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Life Drain](https://bg3.wiki/wiki/Life_Drain_(Dark_Justiciar)) (Action)
+[Life Drain](../spells/level-4/life-drain-dark-justiciar.md) (Action)
 
-Deals 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage and reduces maximum hit points by 5. The target dies if their maximum hit points is zero.
+Deals 2d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage and reduces maximum hit points by 5. The target dies if their maximum hit points is zero.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Overwhelming Grief](https://bg3.wiki/wiki/Overwhelming_Grief) (Bonus Action)
+[Overwhelming Grief](../spells/level-4/overwhelming-grief.md) (Bonus Action)
 
-The Justiciar strikes at their foe's brain with pure malice, inflicting [Call of the Dark Lady](https://bg3.wiki/wiki/Call_of_the_Dark_Lady).
+The Justiciar strikes at their foe's brain with pure malice, inflicting [Call of the Dark Lady](../conditions/call-of-the-dark-lady.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 6 m (20 ft)
 - AoE: 3 m (10 ft) Radius
 
-[Subsume Shadow](https://bg3.wiki/wiki/Subsume_Shadow) (Bonus Action)
+[Subsume Shadow](../features/actions/subsume-shadow.md) (Bonus Action)
 
-The Justiciar assumes their [Umbral Form](https://bg3.wiki/wiki/Umbral_Form).
+The Justiciar assumes their [Umbral Form](../conditions/umbral-form.md).
 
 - Range: Self
 - AoE: 14 m (47 ft) Radius
 
 ### Loot
 
-- [Greatsword](https://bg3.wiki/wiki/Greatsword)
-- [Ring Mail Armour](https://bg3.wiki/wiki/Ring_Mail_Armour)
+- [Greatsword](../equipment/weapons/greatsword.md)
+- [Ring Mail Armour](../equipment/armour/ring-mail-armour.md)
 - 400 exp
 
 ## Known Justiciar Crusaders
 
-- [Nightmist](https://bg3.wiki/wiki/Nightmist)
-- [Owltalon](https://bg3.wiki/wiki/Owltalon)
+- [Nightmist](nightmist.md)
+- [Owltalon](owltalon.md)

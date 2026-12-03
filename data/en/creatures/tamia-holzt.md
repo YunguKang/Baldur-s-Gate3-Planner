@@ -43,27 +43,27 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Black Gauntlet of Bane](https://bg3.wiki/wiki/Black_Gauntlet_of_Bane)
+[Black Gauntlet of Bane](black-gauntlet-of-bane.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 ### Deity
 
-[Bane](https://bg3.wiki/wiki/Bane_(deity))
+[Bane](bane-deity.md)
 
 - Balanced
 - Explorer
@@ -121,10 +121,10 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Infernal Weapon**](https://bg3.wiki/wiki/Infernal_Weapon)On a hit, this weapon deals an additional 3 [Poison](https://bg3.wiki/wiki/Poison) damage and can possibly [Poison](https://bg3.wiki/wiki/Poisoned_(condition)) its target.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Infernal Weapon**](../features/passive/infernal-weapon.md)On a hit, this weapon deals an additional 3 [Poison](../core-rules/damage-types/poison.md) damage and can possibly [Poison](../conditions/poisoned.md) its target.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Explorer Difficulty Stats
 
@@ -178,10 +178,10 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Infernal Weapon**](https://bg3.wiki/wiki/Infernal_Weapon)On a hit, this weapon deals an additional 3 [Poison](https://bg3.wiki/wiki/Poison) damage and can possibly [Poison](https://bg3.wiki/wiki/Poisoned_(condition)) its target.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Infernal Weapon**](../features/passive/infernal-weapon.md)On a hit, this weapon deals an additional 3 [Poison](../core-rules/damage-types/poison.md) damage and can possibly [Poison](../conditions/poisoned.md) its target.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Tactician Difficulty Stats
 
@@ -235,10 +235,10 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Infernal Weapon**](https://bg3.wiki/wiki/Infernal_Weapon)On a hit, this weapon deals an additional 3 [Poison](https://bg3.wiki/wiki/Poison) damage and can possibly [Poison](https://bg3.wiki/wiki/Poisoned_(condition)) its target.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Infernal Weapon**](../features/passive/infernal-weapon.md)On a hit, this weapon deals an additional 3 [Poison](../core-rules/damage-types/poison.md) damage and can possibly [Poison](../conditions/poisoned.md) its target.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Technical
 
@@ -262,7 +262,7 @@ Female
 
 `None`
 
-**Tamia Holzt** is a [Black Gauntlet of Bane](https://bg3.wiki/wiki/Black_Gauntlet_of_Bane) on the main floor of the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) at X: -292 Y: -147.
+**Tamia Holzt** is a [Black Gauntlet of Bane](black-gauntlet-of-bane.md) on the main floor of the [Steel Watch Foundry](../locations/steel-watch-foundry.md) at X: -292 Y: -147.
 
 > “ I must keep my eyes on the [Gondians](https://bg3.wiki/wiki/Gondians) - even a broken horse can still kick. „
 
@@ -272,99 +272,99 @@ Female
 
 ### Act Three
 
-Tamia Holzt guards the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) and watches over the Gondians who are forced to work there to produce the [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher) for [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash).
+Tamia Holzt guards the [Steel Watch Foundry](../locations/steel-watch-foundry.md) and watches over the Gondians who are forced to work there to produce the [Steel Watchers](../races/steel-watcher.md) for [Enver Gortash](enver-gortash.md).
 
-When first encountered, the party can witness her coercing a Gondian by starting [Prinski's Motivation Sequence](https://bg3.wiki/wiki/Motivator) which would detonate the [Kill Collars](https://bg3.wiki/wiki/Kill_Collar) worn by each Gondian if completed.
+When first encountered, the party can witness her coercing a Gondian by starting [Prinski's Motivation Sequence](../items/other/motivator.md) which would detonate the [Kill Collars](../equipment/amulets/kill-collar.md) worn by each Gondian if completed.
 
-In the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern), the party can meet [Blarson Throaks](https://bg3.wiki/wiki/Blarson_Throaks) and his wife [Clovia](https://bg3.wiki/wiki/Clovia_Throaks) discussing how their son [Gasper](https://bg3.wiki/wiki/Gasper_Throaks) just got a new job working as a guard at the Steel Watch foundry, due to the help of Tamia Holzt. As the discussion continues, Clovia reveals that Tamia has become her new lover and she is leaving her husband.
+In the [Elfsong Tavern](../locations/elfsong-tavern.md), the party can meet [Blarson Throaks](blarson-throaks.md) and his wife [Clovia](clovia-throaks.md) discussing how their son [Gasper](gasper-throaks.md) just got a new job working as a guard at the Steel Watch foundry, due to the help of Tamia Holzt. As the discussion continues, Clovia reveals that Tamia has become her new lover and she is leaving her husband.
 
 ## Combat
 
-When engaged in combat, Holzt prioritizes casting [Planar Ally: Deva (Banite)](https://bg3.wiki/wiki/Planar_Ally:_Deva_(Banite)) and activating her [Motivator](https://bg3.wiki/wiki/Motivator) which must be quickly disarmed or every Gondian dies.
+When engaged in combat, Holzt prioritizes casting [Planar Ally: Deva (Banite)](../spells/level-6/planar-ally-deva-banite.md) and activating her [Motivator](../items/other/motivator.md) which must be quickly disarmed or every Gondian dies.
 
 ### Attacks and actions
 
-[Aura of Terror](https://bg3.wiki/wiki/Aura_of_Terror) (Action)
+[Aura of Terror](../features/actions/aura-of-terror.md) (Action)
 
-Give enemies [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attacks](https://bg3.wiki/wiki/Attack) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in your oppressive presence.
+Give enemies [disadvantage](../core-rules/advantage.md) on [Attacks](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in your oppressive presence.
 
-Creatures that can't be [Frightened](https://bg3.wiki/wiki/Frightened_(condition)) are immune to this aura.
+Creatures that can't be [Frightened](../conditions/frightened.md) are immune to this aura.
 
 - Range: Self
 - AoE: 3 m (10 ft) Radius
 - Recharge: Per combat
 
-[Blight](https://bg3.wiki/wiki/Blight) (Action + Level 4 Spell Slot)
+[Blight](../spells/level-4/blight.md) (Action + Level 4 Spell Slot)
 
-Deals 8d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against it.
+Deals 8d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](../core-rules/advantage.md) on the [Saving Throw](../core-rules/saving-throws.md) against it.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Dominate Person](https://bg3.wiki/wiki/Dominate_Person) (Action + Level 5 Spell Slot)
+[Dominate Person](../spells/level-5/dominate-person.md) (Action + Level 5 Spell Slot)
 
-[Dominate](https://bg3.wiki/wiki/Dominated) a nearby humanoid. Allies are unaffected.
+[Dominate](../conditions/dominated.md) a nearby humanoid. Allies are unaffected.
 
-Every time the creature takes damage, it may repeat the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against your domination.
+Every time the creature takes damage, it may repeat the [Saving Throw](../core-rules/saving-throws.md) against your domination.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Inflict Wounds](https://bg3.wiki/wiki/Inflict_Wounds) (Action + Level 1 Spell Slot)
+[Inflict Wounds](../spells/level-1/inflict-wounds.md) (Action + Level 1 Spell Slot)
 
-Putrefy a creature with [Necrotic](https://bg3.wiki/wiki/Necrotic) energy filling your hands.
+Putrefy a creature with [Necrotic](../core-rules/damage-types/necrotic.md) energy filling your hands.
 
 - Melee: 1.5 m (5 ft)
 
-[Initiate Collar Detonation](https://bg3.wiki/wiki/Initiate_Collar_Detonation) (Action)
+[Initiate Collar Detonation](../features/actions/initiate-collar-detonation.md) (Action)
 
 After the countdown is over, all Gondians will suffer a terrible fate.
 
 - Range: 9 m (30 ft)
 - Recharge: Per combat
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Infernal Mace](https://bg3.wiki/wiki/Infernal_Mace)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Infernal Mace](../equipment/weapons/infernal-mace.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Phantasmal Killer](https://bg3.wiki/wiki/Phantasmal_Killer) (Action + Level 4 Spell Slot)
+[Phantasmal Killer](../spells/level-4/phantasmal-killer.md) (Action + Level 4 Spell Slot)
 
-Haunt a creature with illusions of its greatest fears. It takes 4d10 [Psychic](https://bg3.wiki/wiki/Psychic) damage per turn, cannot move, has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Checks) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls).
+Haunt a creature with illusions of its greatest fears. It takes 4d10 [Psychic](../core-rules/damage-types/psychic.md) damage per turn, cannot move, has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Planar Ally: Deva](https://bg3.wiki/wiki/Planar_Ally:_Deva_(Banite)) (Action + Level 6 Spell Slot)
+[Planar Ally: Deva](../spells/level-6/planar-ally-deva-banite.md) (Action + Level 6 Spell Slot)
 
-Conjure a Banite deva to fight alongside you. It can cast [Wrathful Smite](https://bg3.wiki/wiki/Wrathful_Smite), [Revivify](https://bg3.wiki/wiki/Revivify) and [Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash).
+Conjure a Banite deva to fight alongside you. It can cast [Wrathful Smite](../spells/level-1/wrathful-smite.md), [Revivify](../spells/level-3/revivify.md) and [Concussive Smash](../features/actions/concussive-smash.md).
 
 - Range: 18 m (60 ft)
 - Recharge: Per combat
 
-[Spirit Guardians: Necrotic](https://bg3.wiki/wiki/Spirit_Guardians_(Necrotic)) (Action + Level 3 Spell Slot)
+[Spirit Guardians: Necrotic](../spells/level-3/spirit-guardians-necrotic.md) (Action + Level 3 Spell Slot)
 
 Call forth spirits to protect the area around you.
 
-Nearby enemies take 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage per turn, and their [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is halved. Lasts for 10 turns.
+Nearby enemies take 3d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage per turn, and their [Movement Speed](../core-rules/resources.md) is halved. Lasts for 10 turns.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 3 m (10 ft) Radius
 
 ### Loot
 
-- [Helmet](https://bg3.wiki/wiki/Helmet)
-- [Infernal Mace](https://bg3.wiki/wiki/Infernal_Mace)
-- [Kill Switch Protocol](https://bg3.wiki/wiki/Kill_Switch_Protocol)
-- [Motivator](https://bg3.wiki/wiki/Motivator)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
-- [Security Office Key](https://bg3.wiki/wiki/Security_Office_Key)
+- [Helmet](../equipment/headwear/helmet.md)
+- [Infernal Mace](../equipment/weapons/infernal-mace.md)
+- [Kill Switch Protocol](../items/books/kill-switch-protocol.md)
+- [Motivator](../items/other/motivator.md)
+- [Plate Armour](../equipment/armour/plate-armour.md)
+- [Security Office Key](../items/other/security-office-key.md)
 
 ## Idle banter
 
-Tamia Holzt occasionaly converses with [Lowa](https://bg3.wiki/wiki/Lowa):
+Tamia Holzt occasionaly converses with [Lowa](lowa.md):
 
 [1]
 
@@ -401,10 +401,10 @@ Tamia Holzt occasionaly converses with [Lowa](https://bg3.wiki/wiki/Lowa):
 
 ## Related literature
 
-- [Congratulations, Son!](https://bg3.wiki/wiki/Congratulations,_Son!)
-- [Guard Rotation](https://bg3.wiki/wiki/Guard_Rotation)
-- [Submersible Memorandum](https://bg3.wiki/wiki/Submersible_Memorandum)
-- [Tamia Domina](https://bg3.wiki/wiki/Tamia_Domina)
+- [Congratulations, Son!](../items/books/congratulations-son.md)
+- [Guard Rotation](../items/books/guard-rotation.md)
+- [Submersible Memorandum](../items/books/submersible-memorandum.md)
+- [Tamia Domina](../items/books/tamia-domina.md)
 
 ## Notes and references
 

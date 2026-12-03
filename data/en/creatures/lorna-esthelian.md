@@ -39,15 +39,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -105,9 +105,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -157,9 +157,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -209,9 +209,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -227,7 +227,7 @@ Female
 
 `HalfElf_Commoner`
 
-**Lorna Esthelian** is a character in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) that can be found in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Lorna Esthelian** is a character in the [Lower City Sewers](../locations/lower-city-sewers.md) that can be found in [Act Three](../quests/acts/act-three.md).
 
 > “ You haven't seen him, have you? Pale, skinny - extremely piercing eyes. „
 
@@ -235,4 +235,4 @@ Female
 
 ## Involvement
 
-Lorna has been lured by a vampire to this area expecting to attend an 'underground party'. They met the night before in [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid). A party member can engage her in conversation, wherein she describes her date. Passing a DC 10 [Insight](https://bg3.wiki/wiki/Insight) [Check](https://bg3.wiki/wiki/Ability_check) check reveals the date to be a vampire. If [Astarion](https://bg3.wiki/wiki/Astarion) is the one talking to her, she says that her date looks a bit like him. Either way, the interacting party member can inform her of her date's likely nature. No matter which dialogue choices are made, in the end she decides to *"give this party a miss"* and departs.
+Lorna has been lured by a vampire to this area expecting to attend an 'underground party'. They met the night before in [The Blushing Mermaid](../locations/the-blushing-mermaid.md). A party member can engage her in conversation, wherein she describes her date. Passing a DC 10 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) check reveals the date to be a vampire. If [Astarion](astarion.md) is the one talking to her, she says that her date looks a bit like him. Either way, the interacting party member can inform her of her date's likely nature. No matter which dialogue choices are made, in the end she decides to *"give this party a miss"* and departs.

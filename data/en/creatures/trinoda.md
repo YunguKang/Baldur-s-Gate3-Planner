@@ -41,15 +41,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
@@ -57,7 +57,7 @@ Female
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -111,12 +111,12 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Stealthy**](https://bg3.wiki/wiki/Stealthy)+1 to [Stealth](https://bg3.wiki/wiki/Stealth).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Stealthy**](../features/passive/stealthy.md)+1 to [Stealth](../core-rules/skills/stealth.md).
 
 ## Explorer Difficulty Stats
 
@@ -166,12 +166,12 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Stealthy**](https://bg3.wiki/wiki/Stealthy)+1 to [Stealth](https://bg3.wiki/wiki/Stealth).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Stealthy**](../features/passive/stealthy.md)+1 to [Stealth](../core-rules/skills/stealth.md).
 
 ## Tactician Difficulty Stats
 
@@ -221,12 +221,12 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Stealthy**](https://bg3.wiki/wiki/Stealthy)+1 to [Stealth](https://bg3.wiki/wiki/Stealth).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Stealthy**](../features/passive/stealthy.md)+1 to [Stealth](../core-rules/skills/stealth.md).
 
 ## Technical
 
@@ -242,15 +242,15 @@ Female
 
 `Elf_Ranger`
 
-**Trinoda** is a [high elf](https://bg3.wiki/wiki/High_elf) [ranger](https://bg3.wiki/wiki/Ranger) backup leader of the [Zhentarim](https://bg3.wiki/wiki/Zhentarim). She may try to take over the [Guildhall](https://bg3.wiki/wiki/Guildhall) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Trinoda** is a [high elf](https://bg3.wiki/wiki/High_elf) [ranger](../classes/ranger.md) backup leader of the [Zhentarim](../lore/zhentarim.md). She may try to take over the [Guildhall](../locations/guildhall.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ This is Zhentarim territory now, just as soon as we've purged it of Guild rats. Nothing personal. „
 
-— Trinoda, in case the party sides with the [Guild](https://bg3.wiki/wiki/Guild)
+— Trinoda, in case the party sides with the [Guild](../lore/the-guild.md)
 
 ## Involvement
 
-Trinoda tries to take over Guildhall with other Zhentarim members if [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow) was killed in [Act One](https://bg3.wiki/wiki/Act_One) or [Two](https://bg3.wiki/wiki/Act_Two), and [Boss Friol](https://bg3.wiki/wiki/Friol) is killed in the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern) before she can escape.
+Trinoda tries to take over Guildhall with other Zhentarim members if [Roah Moonglow](roah-moonglow.md) was killed in [Act One](../quests/acts/act-one.md) or [Two](../quests/acts/act-two.md), and [Boss Friol](friol.md) is killed in the [Abandoned Cistern](../locations/abandoned-cistern.md) before she can escape.
 
 Unlike Roah and Friol, Trinoda always is hostile and does not offer the party the opportunity to join the Zhentarim in the upcoming fight.
 
@@ -258,33 +258,33 @@ Unlike Roah and Friol, Trinoda always is hostile and does not offer the party th
 
 ### Attacks and actions
 
-[Cunning Action: Dash](https://bg3.wiki/wiki/Cunning_Action:_Dash) (Bonus Action)
+[Cunning Action: Dash](../features/actions/cunning-action-dash.md) (Bonus Action)
 
-Cover more distance this turn: double your [movement speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [movement speed](../core-rules/resources.md).
 
 - Range: Self
 - Recharge: Per turn
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow +1](../equipment/weapons/longbow-plus-1.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Sneak Attack (Ranged)](https://bg3.wiki/wiki/Sneak_Attack_(Ranged)) (Action) – [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
+[Sneak Attack (Ranged)](../features/actions/sneak-attack-ranged.md) (Action) – [Longbow +1](../equipment/weapons/longbow-plus-1.md)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
 ## Loot
 
-- [Leather Armour +1](https://bg3.wiki/wiki/Leather_Armour_%2B1)
-- [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
+- [Leather Armour +1](../equipment/armour/leather-armour-plus-1.md)
+- [Longbow +1](../equipment/weapons/longbow-plus-1.md)
 
 ## Related quests
 
-- [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke)
+- [Aid the Underduke](../quests/aid-the-underduke.md)

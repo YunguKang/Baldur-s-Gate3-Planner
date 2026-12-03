@@ -36,21 +36,21 @@ Male
 
 ### Faction
 
-[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+[Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 - Balanced
 - Tactician
@@ -91,7 +91,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -133,7 +133,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -149,7 +149,7 @@ Male
 
 `Githyanki_Child`
 
-**Kyr'das** is a member of a new githyanki generation hatched and raised in the Crèche Y’llek during [Act One](https://bg3.wiki/wiki/Act_One).
+**Kyr'das** is a member of a new githyanki generation hatched and raised in the Crèche Y’llek during [Act One](../quests/acts/act-one.md).
 
 > “ I hope we start training with weapons soon. Reading is so boring. „
 
@@ -159,6 +159,6 @@ Male
 
 ### Act One
 
-Kyr'das and several other githyanki youths and children are in the Crèche [Classroom](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Classroom), watching their teacher, [Sa'varsh Kethk](https://bg3.wiki/wiki/Kethk), mock and kick [Youth Varrl](https://bg3.wiki/wiki/Varrl) into fighting back.
+Kyr'das and several other githyanki youths and children are in the Crèche [Classroom](../locations/creche-yllek.md), watching their teacher, [Sa'varsh Kethk](kethk.md), mock and kick [Youth Varrl](varrl.md) into fighting back.
 
 If Varrl dies, Kyr'das gloats at his execution, claiming that they are much braver than Varrl.

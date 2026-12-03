@@ -43,21 +43,21 @@ Female
 
 ### Faction
 
-[Anti-Hag Support Group](https://bg3.wiki/wiki/Anti-Hag_Support_Group)
+[Anti-Hag Support Group](../lore/anti-hag-support-group.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -123,10 +123,10 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Part of the Flock**](https://bg3.wiki/wiki/Part_of_the_Flock)Auntie Ethel welcomes you, dearie.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Part of the Flock**](../features/passive/part-of-the-flock.md)Auntie Ethel welcomes you, dearie.
 
 ## Explorer Difficulty Stats
 
@@ -184,10 +184,10 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Part of the Flock**](https://bg3.wiki/wiki/Part_of_the_Flock)Auntie Ethel welcomes you, dearie.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Part of the Flock**](../features/passive/part-of-the-flock.md)Auntie Ethel welcomes you, dearie.
 
 ## Tactician Difficulty Stats
 
@@ -245,10 +245,10 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Part of the Flock**](https://bg3.wiki/wiki/Part_of_the_Flock)Auntie Ethel welcomes you, dearie.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Part of the Flock**](../features/passive/part-of-the-flock.md)Auntie Ethel welcomes you, dearie.
 
 ## Technical
 
@@ -272,39 +272,39 @@ Female
 
 `None`
 
-The **Mask of Regret** is a [lightfoot halfling](https://bg3.wiki/wiki/Lightfoot_halfling) member of [Auntie Ethel's](https://bg3.wiki/wiki/Auntie_Ethel) flock. She is in the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel) inside the [Riverside Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse) / [Gnarled Teahouse](https://bg3.wiki/wiki/Gnarled_Teahouse) in [Act One](https://bg3.wiki/wiki/Act_One).
+The **Mask of Regret** is a [lightfoot halfling](https://bg3.wiki/wiki/Lightfoot_halfling) member of [Auntie Ethel's](auntie-ethel.md) flock. She is in the [Overgrown Tunnel](../locations/overgrown-tunnel.md) inside the [Riverside Teahouse](../locations/sunlit-wetlands.md) / [Gnarled Teahouse](https://bg3.wiki/wiki/Gnarled_Teahouse) in [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
-Like the other Masks, the Mask of Regret is initially hostile by virtue of wearing a [Whispering Mask](https://bg3.wiki/wiki/Whispering_Mask), placing her under the [charming](https://bg3.wiki/wiki/Charmed) effect of [Uncanny Dodge](https://bg3.wiki/wiki/Uncanny_Dodge).
+Like the other Masks, the Mask of Regret is initially hostile by virtue of wearing a [Whispering Mask](../equipment/headwear/whispering-mask.md), placing her under the [charming](../conditions/charmed.md) effect of [Uncanny Dodge](../features/passive/uncanny-dodge.md).
 
 ### Act One
 
-If her [Whispering Mask](https://bg3.wiki/wiki/Whispering_Mask) is removed as long as the hag is alive, her mind collapses and she dies. Her mask cannot be pickpocketed off of her in the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel); she must be knocked unconscious for it to be looted.
+If her [Whispering Mask](../equipment/headwear/whispering-mask.md) is removed as long as the hag is alive, her mind collapses and she dies. Her mask cannot be pickpocketed off of her in the [Overgrown Tunnel](../locations/overgrown-tunnel.md); she must be knocked unconscious for it to be looted.
 
-If the halfling is encountered after Ethel was killed (taking Ethel's deal and letting her go does not work; taking Ethel's deal and then killing her does), she is no longer hostile and regains her sanity. She explains that she initially sought out Ethel's aid to cure her mother's dementia. Party members with the [Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background then gain the [Unmasking the Truth](https://bg3.wiki/wiki/Folk_Hero#Unmasking_the_Truth) inspiration.
+If the halfling is encountered after Ethel was killed (taking Ethel's deal and letting her go does not work; taking Ethel's deal and then killing her does), she is no longer hostile and regains her sanity. She explains that she initially sought out Ethel's aid to cure her mother's dementia. Party members with the [Folk Hero](../backgrounds/folk-hero.md) background then gain the [Unmasking the Truth](../backgrounds/folk-hero.md) inspiration.
 
-She alludes to the existence of a hag coven and vows to travel to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) to shore up support for other hag victims.
+She alludes to the existence of a hag coven and vows to travel to [Baldur's Gate](../locations/baldurs-gate.md) to shore up support for other hag victims.
 
 ### Act Three
 
-The Mask of Regret, now named **Hydrangea Wubb**, can be encountered at [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) in the [Lower City](https://bg3.wiki/wiki/Lower_City) as part of the quest [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors).
+The Mask of Regret, now named **Hydrangea Wubb**, can be encountered at [Old Garlow's Place](../locations/old-garlows-place.md) in the [Lower City](../locations/lower-city.md) as part of the quest [Help the Hag Survivors](../quests/help-the-hag-survivors.md).
 
 ## Combat
 
 ### Attacks and actions
 
-Mask of Regret must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 17 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the start of each of her turns or become affected by [Hag's Pawn](https://bg3.wiki/wiki/Hag%27s_Pawn). If she succeeds the throw, she passes her turn without harming the party.
+Mask of Regret must succeed a [DC](../core-rules/dice-rolls.md) 17 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) at the start of each of her turns or become affected by [Hag's Pawn](../conditions/hags-pawn.md). If she succeeds the throw, she passes her turn without harming the party.
 
-[Curse of Regret](https://bg3.wiki/wiki/Curse_of_Regret) (Action)
+[Curse of Regret](../spells/level-1/curse-of-regret.md) (Action)
 
-Curse a creature with regret. It takes 4~10 [Psychic](https://bg3.wiki/wiki/Psychic) damage every turn, and becomes [vulnerable](https://bg3.wiki/wiki/Vulnerable) to Psychic damage.
+Curse a creature with regret. It takes 4~10 [Psychic](../core-rules/damage-types/psychic.md) damage every turn, and becomes [vulnerable](../core-rules/resistances.md) to Psychic damage.
 
-- [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CHA](../core-rules/abilities/charisma.md) [Save](../core-rules/saving-throws.md)
 - Range: 16 m (53 ft)
 - AoE: 3 m (10 ft) Radius
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Club](https://bg3.wiki/wiki/Club)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Club](../equipment/weapons/club.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -312,24 +312,24 @@ Make a melee attack with your equipped weapon.
 
 ### Act One Allies
 
-- [Mask of Servitude](https://bg3.wiki/wiki/Mask_of_Servitude_(Overgrown_Tunnel))
-- [Mask of Terror](https://bg3.wiki/wiki/Mask_of_Terror_(Overgrown_Tunnel))
-- [Mask of Vengeance](https://bg3.wiki/wiki/Mask_of_Vengeance_(Overgrown_Tunnel))
+- [Mask of Servitude](mask-of-servitude-overgrown-tunnel.md)
+- [Mask of Terror](mask-of-terror-overgrown-tunnel.md)
+- [Mask of Vengeance](mask-of-vengeance-overgrown-tunnel.md)
 
 ### Loot
 
-- [Club](https://bg3.wiki/wiki/Club)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Whispering Mask](https://bg3.wiki/wiki/Whispering_Mask)
-- [Wooden Shield](https://bg3.wiki/wiki/Wooden_Shield)
+- [Club](../equipment/weapons/club.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Whispering Mask](../equipment/headwear/whispering-mask.md)
+- [Wooden Shield](../equipment/shields/wooden-shield.md)
 
 ## Related literature
 
-- [Letter from Ethel](https://bg3.wiki/wiki/Letter_from_Ethel)
-- [Letter to Ethel](https://bg3.wiki/wiki/Letter_to_Ethel)
-- [Sign Me Up](https://bg3.wiki/wiki/Sign_Me_Up)
+- [Letter from Ethel](../items/books/letter-from-ethel.md)
+- [Letter to Ethel](../items/books/letter-to-ethel.md)
+- [Sign Me Up](../items/books/sign-me-up.md)
 
 ## Related quests
 
-- [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors)
-- [Save Mayrina](https://bg3.wiki/wiki/Save_Mayrina)
+- [Help the Hag Survivors](../quests/help-the-hag-survivors.md)
+- [Save Mayrina](../quests/save-mayrina.md)

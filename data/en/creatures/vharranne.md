@@ -32,19 +32,19 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -98,11 +98,11 @@ Female
 
 ## Features
 
-- [**Colossus Slayer**](https://bg3.wiki/wiki/Colossus_Slayer)Once per turn, your weapon attack deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage if the target is below its hit point maximum.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Colossus Slayer**](../features/passive/colossus-slayer.md)Once per turn, your weapon attack deals an extra 1d8 [Physical](../core-rules/damage.md)[DRS](../core-rules/damage-mechanics.md) damage if the target is below its hit point maximum.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -152,11 +152,11 @@ Female
 
 ## Features
 
-- [**Colossus Slayer**](https://bg3.wiki/wiki/Colossus_Slayer)Once per turn, your weapon attack deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage if the target is below its hit point maximum.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Colossus Slayer**](../features/passive/colossus-slayer.md)Once per turn, your weapon attack deals an extra 1d8 [Physical](../core-rules/damage.md)[DRS](../core-rules/damage-mechanics.md) damage if the target is below its hit point maximum.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -206,11 +206,11 @@ Female
 
 ## Features
 
-- [**Colossus Slayer**](https://bg3.wiki/wiki/Colossus_Slayer)Once per turn, your weapon attack deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage if the target is below its hit point maximum.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Colossus Slayer**](../features/passive/colossus-slayer.md)Once per turn, your weapon attack deals an extra 1d8 [Physical](../core-rules/damage.md)[DRS](../core-rules/damage-mechanics.md) damage if the target is below its hit point maximum.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -234,25 +234,25 @@ Female
 
 `BG_Bandit`
 
-**Bully Gal Vharranne** is a [Human](https://bg3.wiki/wiki/Human) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). She is near the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks), as part of [Churg Elvek's](https://bg3.wiki/wiki/Churg_Elvek) mob, ready to bring [Volo](https://bg3.wiki/wiki/Volo) to "justice".
+**Bully Gal Vharranne** is a [Human](../races/human.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md). She is near the [Grey Harbour Docks](../locations/grey-harbour-docks.md), as part of [Churg Elvek's](churg-elvek.md) mob, ready to bring [Volo](volo.md) to "justice".
 
 ## Involvement
 
 ### Act Three
 
-When approaching the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry), the party can come across Churg Elvek and his mob, as well as Volo who is tied up to some [Smokepowder Barrels](https://bg3.wiki/wiki/Smokepowder_Barrel). Upon approaching, a cutscene plays out where Churg accusses Volo of harmful lies, conspiracies and fear mongering. The party can opt to intervene or simply draw their weapons after which Churg and his mob attack.
+When approaching the [Steel Watch Foundry](../locations/steel-watch-foundry.md), the party can come across Churg Elvek and his mob, as well as Volo who is tied up to some [Smokepowder Barrels](../items/consumables/smokepowder-barrel.md). Upon approaching, a cutscene plays out where Churg accusses Volo of harmful lies, conspiracies and fear mongering. The party can opt to intervene or simply draw their weapons after which Churg and his mob attack.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -260,16 +260,16 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Longbow](https://bg3.wiki/wiki/Longbow)
-- [Torch](https://bg3.wiki/wiki/Torch)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Longbow](../equipment/weapons/longbow.md)
+- [Torch](../equipment/weapons/torch.md)
 
 ### Allies
 
-- [Antinia the Goon](https://bg3.wiki/wiki/Antinia)
-- [Churg Elvek](https://bg3.wiki/wiki/Churg_Elvek)
-- [Dart Dirtwood](https://bg3.wiki/wiki/Dart_Dirtwood)
-- [Imprudence](https://bg3.wiki/wiki/Imprudence)
-- [Nobster](https://bg3.wiki/wiki/Nobster)
-- [Ruffian Ormo](https://bg3.wiki/wiki/Ormo)
+- [Antinia the Goon](antinia.md)
+- [Churg Elvek](churg-elvek.md)
+- [Dart Dirtwood](dart-dirtwood.md)
+- [Imprudence](imprudence.md)
+- [Nobster](nobster.md)
+- [Ruffian Ormo](ormo.md)

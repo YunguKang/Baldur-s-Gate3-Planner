@@ -20,7 +20,7 @@ wiki_categories:
 
 # Lionel (Rivington)
 
-> Not to be confused with [Lionel (Graveyard)](https://bg3.wiki/wiki/Lionel_(Graveyard))
+> Not to be confused with [Lionel (Graveyard)](lionel-graveyard.md)
 
 ## Fist Lionel
 
@@ -37,29 +37,29 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Archer](https://bg3.wiki/wiki/Flaming_Fist_Archer)
+[Flaming Fist Archer](flaming-fist-archer.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -117,10 +117,10 @@ Male
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -174,10 +174,10 @@ Male
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -231,10 +231,10 @@ Male
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -258,7 +258,7 @@ Male
 
 `BG_Guard`
 
-**Fist Lionel** is a [human](https://bg3.wiki/wiki/Human) [ranger](https://bg3.wiki/wiki/Ranger) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He is in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist Lionel** is a [human](../races/human.md) [ranger](../classes/ranger.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). He is in [Rivington](../locations/rivington.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ No passage this way, I'm afraid. Turn back - it's for your own good. „
 
@@ -266,26 +266,26 @@ Male
 
 ## Involvement
 
-Lionel is stationed together with [Fist Osmund](https://bg3.wiki/wiki/Osmund) at the northern gate of Rivington. Both Fists are under orders to prevent anyone from walking past the barred gate – behind it the gruesome results of the army of the [Absolute's](https://bg3.wiki/wiki/Absolute) recent attack can be seen. Lionel walks back and forth on the top of the fortified gate and is not very keen on participating in conversations, suggesting the party head back the way they came.
+Lionel is stationed together with [Fist Osmund](osmund.md) at the northern gate of Rivington. Both Fists are under orders to prevent anyone from walking past the barred gate – behind it the gruesome results of the army of the [Absolute's](../unsorted/absolute.md) recent attack can be seen. Lionel walks back and forth on the top of the fortified gate and is not very keen on participating in conversations, suggesting the party head back the way they came.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) (Action + Bonus Action + Level 1 Spell Slot)
+[Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Volley](https://bg3.wiki/wiki/Volley) (Action)
+[Volley](../features/actions/volley.md) (Action)
 
 Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
@@ -294,6 +294,6 @@ Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
 ### Loot
 
-- [Arrow of Fire](https://bg3.wiki/wiki/Arrow_of_Fire) - 2x (Tactician only)
-- [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Arrow of Fire](../items/consumables/arrow-of-fire.md) - 2x (Tactician only)
+- [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)

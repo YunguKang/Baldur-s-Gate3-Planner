@@ -34,25 +34,25 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Tracker](https://bg3.wiki/wiki/Goblin_Tracker)
+[Goblin Tracker](goblin-tracker.md)
 
 - Balanced
 - Explorer
@@ -107,12 +107,12 @@ Female
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -162,12 +162,12 @@ Female
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -217,13 +217,13 @@ Female
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -273,13 +273,13 @@ Female
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -303,7 +303,7 @@ Female
 
 `GOB_Goblin_Generic`
 
-**Tracker Puli** is a goblin stationed in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Tracker Puli** is a goblin stationed in the [Goblin Camp](../locations/goblin-camp.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Hey...hey! You ain't roundin' me up for no raid. No way. I'm DRINKIN'! „
 
@@ -313,17 +313,17 @@ Female
 
 ### Act One
 
-Tracker Puli is in the main outdoor area of the Goblin Camp. The party can encourage Puli to continue drinking or to sober up. [Drow](https://bg3.wiki/wiki/Drow) have the unique option to question any disobedience.
+Tracker Puli is in the main outdoor area of the Goblin Camp. The party can encourage Puli to continue drinking or to sober up. [Drow](../races/drow.md) have the unique option to question any disobedience.
 
 ## Combat
 
 ### Attacks and actions
 
-[Nimble Escape](https://bg3.wiki/wiki/Nimble_Escape) (Bonus Action)
+[Nimble Escape](../features/actions/nimble-escape.md) (Bonus Action)
 
-Retreat safely: moving won't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+Retreat safely: moving won't provoke [Opportunity Attacks](../features/passive/opportunity-attack.md).
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Goblin Bow](../equipment/weapons/goblin-bow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -331,5 +331,5 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow)
-- [Grease Bottle](https://bg3.wiki/wiki/Grease_Bottle) (if unused)
+- [Goblin Bow](../equipment/weapons/goblin-bow.md)
+- [Grease Bottle](../items/consumables/grease-bottle.md) (if unused)

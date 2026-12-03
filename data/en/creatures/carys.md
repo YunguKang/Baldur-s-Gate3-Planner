@@ -20,7 +20,7 @@ wiki_categories:
 
 # Carys
 
-> Not to be confused with [Cerys](https://bg3.wiki/wiki/Cerys)
+> Not to be confused with [Cerys](cerys.md)
 
 ## Carys
 
@@ -39,15 +39,15 @@ Female
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -105,10 +105,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -158,10 +158,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -211,10 +211,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -238,7 +238,7 @@ Female
 
 `BG_Commoner`
 
-**Carys** is a patron at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Carys** is a patron at the [Elfsong Tavern](../locations/elfsong-tavern.md) in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Don't get me wrong, I like a wee gossip as much as the rest, but Caitlin does get a bit carried away with the tall tales. „
 
@@ -248,7 +248,7 @@ Female
 
 ### Act Three
 
-Carys can be encountered at the Elfsong Tavern in the [Lower City](https://bg3.wiki/wiki/Lower_City). She warns the party not to believe anything from gossiper [Caitlin](https://bg3.wiki/wiki/Caitlin), saying she is an "awful liar".
+Carys can be encountered at the Elfsong Tavern in the [Lower City](../locations/lower-city.md). She warns the party not to believe anything from gossiper [Caitlin](caitlin.md), saying she is an "awful liar".
 
 ## Idle banter
 
@@ -259,9 +259,9 @@ Carys can be encountered at the Elfsong Tavern in the [Lower City](https://bg3.w
 -
   - **Carys**: Afraid not - both the gossip *and* the Gazette have been drier than the Anauroch recently.
 -
-  - **Caitlin**: It's a shame, [Ettvard](https://bg3.wiki/wiki/Ettvard_Needle) used to do *such* a good job running the Gazette.
+  - **Caitlin**: It's a shame, [Ettvard](ettvard-needle.md) used to do *such* a good job running the Gazette.
 -
-  - **Carys**: But these days it's hard to tell if I'm reading the Baldur's Mouth or [Gortash's](https://bg3.wiki/wiki/Enver_Gortash) diary!
+  - **Carys**: But these days it's hard to tell if I'm reading the Baldur's Mouth or [Gortash's](enver-gortash.md) diary!
 -
   - **Caitlin**: Oh, come now, Carys, the broadsheet isn't *that* bad.
 -
@@ -274,7 +274,7 @@ Carys can be encountered at the Elfsong Tavern in the [Lower City](https://bg3.w
 -
   - **Carys**: Hah! Not of late - unless you want more lordly boot-licking - *straight from the Baldur's Mouth!*
 -
-  - **Caitlin**: What about [Estra's](https://bg3.wiki/wiki/Estra_Stir) column? She always has something juicy in the Gazette.
+  - **Caitlin**: What about [Estra's](estra-stir.md) column? She always has something juicy in the Gazette.
 -
   - **Carys**: Even Estra's column has been lacking sauce of late... It's a real shame. It's not what it used to be, the Baldur's Mouth. Not at all.
 

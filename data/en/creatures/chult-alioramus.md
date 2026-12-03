@@ -36,7 +36,7 @@ Beast
 
 ### Race
 
-[Alioramus](https://bg3.wiki/wiki/Alioramus)
+[Alioramus](../races/alioramus.md)
 
 - Balanced
 - Tactician
@@ -81,7 +81,7 @@ Beast
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -123,8 +123,8 @@ Beast
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 
 ## Technical
 
@@ -196,26 +196,26 @@ Beast
 
 `Alioramus`
 
-**Chult Alioramus** is a type of [Beast](https://bg3.wiki/wiki/Beast) creature found in the [Jungle](https://bg3.wiki/wiki/Jungle) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. They can move quickly and make leaping attacks.
+**Chult Alioramus** is a type of [Beast](beast.md) creature found in the [Jungle](../locations/jungle.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They can move quickly and make leaping attacks.
 
 ## Combat
 
 ### Attacks and actions
 
-If the [Chult Alioramus Colossa](https://bg3.wiki/wiki/Chult_Alioramus_Colossa) is nearby, it can give the alioramus the condition [Mating Frenzy](https://bg3.wiki/wiki/Mating_Frenzy), which grants [Resistance](https://bg3.wiki/wiki/Resistance) to all damage types except [Psychic](https://bg3.wiki/wiki/Psychic), an additional 5 [Piercing](https://bg3.wiki/wiki/Piercing) damage, and prevents the target from being [Charmed](https://bg3.wiki/wiki/Charmed) or [Frightened](https://bg3.wiki/wiki/Frightened).
+If the [Chult Alioramus Colossa](chult-alioramus-colossa.md) is nearby, it can give the alioramus the condition [Mating Frenzy](../conditions/mating-frenzy.md), which grants [Resistance](../core-rules/resistances.md) to all damage types except [Psychic](../core-rules/damage-types/psychic.md), an additional 5 [Piercing](../core-rules/damage-types/piercing.md) damage, and prevents the target from being [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md).
 
-[Bite](https://bg3.wiki/wiki/Bite_(Alioramus)) (Action)
+[Bite](../features/actions/bite-alioramus.md) (Action)
 
 Bite a target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Pounce](https://bg3.wiki/wiki/Pounce_(Alioramus)) (Bonus Action + Movement Speed)
+[Pounce](../features/actions/pounce-alioramus.md) (Bonus Action + Movement Speed)
 
-Leap at a target to bite it and possibly knock nearby enemies [Prone](https://bg3.wiki/wiki/Prone).
+Leap at a target to bite it and possibly knock nearby enemies [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 10 m (33 ft)
 - AoE: 3 m (10 ft) Radius
 - Recharge: Per turn

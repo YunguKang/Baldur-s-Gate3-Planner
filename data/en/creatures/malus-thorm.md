@@ -23,7 +23,7 @@ wiki_categories:
 
 # Malus Thorm
 
-| Overview | [Combat](https://bg3.wiki/wiki/Malus_Thorm/Combat) |
+| Overview | [Combat](malus-thorm-combat.md) |
 |---|---|
 
 ## Malus Thorm
@@ -47,7 +47,7 @@ Male
 
 ### Hometown
 
-[Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town)
+[Reithwin Town](../locations/reithwin-town.md)
 
 ## Stats
 
@@ -85,7 +85,7 @@ Male
 
 `TWN_Surgeon_Treasure`
 
-**Malus** is the undead master surgeon of the [House of Healing](https://bg3.wiki/wiki/House_of_Healing), twisted follower of [Shar](shar.md), and member of the Thorm family.
+**Malus** is the undead master surgeon of the [House of Healing](../locations/house-of-healing.md), twisted follower of [Shar](shar.md), and member of the Thorm family.
 
 > “ The objective of the scalpel, sisters, is to soothe, for a scalpel, indeed, is an extension of Shar. „
 
@@ -103,7 +103,7 @@ Interacting with Malus Thorm as well as Ketheric Thorm's other family members, g
 
 ### Act Two
 
-Arriving at the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) and gaining entry to the surgery theatre, Malus can be found educating his undead nurses on a poor 'patient'. He possesses the [Battered Lute](https://bg3.wiki/wiki/Battered_Lute), which is required to complete the quest [Wake up Art Cullagh](../quests/wake-art-cullagh.md). He is cordial at first, seeing the talking party member as a new student and preaching his view of absence being the way to understanding Shar. After mutilating the 'patient', he urges his nurses to do the same to the party. Rather than attacking, the encounter can be completed with a series of [ability checks](../core-rules/abilities.md) instead:
+Arriving at the [House of Healing](../locations/house-of-healing.md) and gaining entry to the surgery theatre, Malus can be found educating his undead nurses on a poor 'patient'. He possesses the [Battered Lute](../items/other/battered-lute.md), which is required to complete the quest [Wake up Art Cullagh](../quests/wake-art-cullagh.md). He is cordial at first, seeing the talking party member as a new student and preaching his view of absence being the way to understanding Shar. After mutilating the 'patient', he urges his nurses to do the same to the party. Rather than attacking, the encounter can be completed with a series of [ability checks](../core-rules/abilities.md) instead:
 
 [5]
 
@@ -140,7 +140,7 @@ If one of the above (non-Shadowheart) Religion checks was successful and the ass
 - [MONK] [PERSUASION] There is no greater joy than watching a master at work. You are their teacher - who better to volunteer? (DC 21)
 - [PERSUASION] The sisters require a willing volunteer, a master of the art. (DC 21)
 
-If the party read the book *[Surgery and Physiology: A Sharran's Primer](https://bg3.wiki/wiki/Surgery_and_Physiology:_A_Sharran's_Primer)* in the room behind Malus, two new options which result in the nurses killing Malus appear and replace all other options leading to that result:
+If the party read the book *[Surgery and Physiology: A Sharran's Primer](../items/books/surgery-and-physiology-a-sharrans-primer.md)* in the room behind Malus, two new options which result in the nurses killing Malus appear and replace all other options leading to that result:
 
 [5]
 
@@ -171,31 +171,31 @@ If a party member is carrying the [Sentient Amulet](../disambiguation/sentient-a
 
 ## Combat
 
-> Main article: [Malus Thorm/Combat](https://bg3.wiki/wiki/Malus_Thorm/Combat)
+> Main article: [Malus Thorm/Combat](malus-thorm-combat.md)
 
 ### Loot
 
-- [Battered Lute](https://bg3.wiki/wiki/Battered_Lute)
+- [Battered Lute](../items/other/battered-lute.md)
 - [Surgeon's Subjugation Amulet](../equipment/amulets/surgeons-subjugation-amulet.md)
 
 ## Related literature
 
-- [URGENT: Request for Supplies](https://bg3.wiki/wiki/URGENT:_Request_for_Supplies), [Sister Lidwin](anna-lidwin.md) advises a Baldur's Gate surgeon of Malus's descent into madness under Shar
+- [URGENT: Request for Supplies](../items/books/urgent-request-for-supplies.md), [Sister Lidwin](anna-lidwin.md) advises a Baldur's Gate surgeon of Malus's descent into madness under Shar
 
 ### Written by Malus Thorm
 
-- [Blood Bank Log](https://bg3.wiki/wiki/Blood_Bank_Log)
-- [Notice (Malus Thorm)](https://bg3.wiki/wiki/Notice_(Malus_Thorm))
-- [Reithwin Necrology](https://bg3.wiki/wiki/Reithwin_Necrology)
-- [Surgeon's Memorandum](https://bg3.wiki/wiki/Surgeon's_Memorandum)
-- [Surgeon's Research Notes](https://bg3.wiki/wiki/Surgeon's_Research_Notes)
-- [Surgery and Physiology: A Sharran's Primer](https://bg3.wiki/wiki/Surgery_and_Physiology:_A_Sharran's_Primer)
-- [Tissue and Organ Register](https://bg3.wiki/wiki/Tissue_and_Organ_Register)
+- [Blood Bank Log](../items/books/blood-bank-log.md)
+- [Notice (Malus Thorm)](../items/books/notice-malus-thorm.md)
+- [Reithwin Necrology](../items/books/reithwin-necrology.md)
+- [Surgeon's Memorandum](../items/books/surgeons-memorandum.md)
+- [Surgeon's Research Notes](../items/books/surgeons-research-notes.md)
+- [Surgery and Physiology: A Sharran's Primer](../items/books/surgery-and-physiology-a-sharrans-primer.md)
+- [Tissue and Organ Register](../items/books/tissue-and-organ-register.md)
 
 ## Notes and references
 
-1. ↑ A [Tissue and Organ Register](https://bg3.wiki/wiki/Tissue_and_Organ_Register) written by Malus Thorm found in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) refers to Ketheric as nephew, thus it can be safely inferred that Malus is indeed his uncle.
-2. ↑ Aside from his appearance, [Reithwin Necrology](https://bg3.wiki/wiki/Reithwin_Necrology) indicates that Malus Thorm used to be an elf before the [Shadow Curse](../lore/shadow-curse.md), since it was signed by him about 500 years ago. Isobel is of high elven ancestry, so high elf might be the correct subrace.
-3. ↑ [Patients' Registry](https://bg3.wiki/wiki/Patients'_Registry)
-4. ↑ [URGENT: Request for Supplies](https://bg3.wiki/wiki/URGENT:_Request_for_Supplies) by Sister [Anna Lidwin](anna-lidwin.md)
+1. ↑ A [Tissue and Organ Register](../items/books/tissue-and-organ-register.md) written by Malus Thorm found in the [House of Healing](../locations/house-of-healing.md) refers to Ketheric as nephew, thus it can be safely inferred that Malus is indeed his uncle.
+2. ↑ Aside from his appearance, [Reithwin Necrology](../items/books/reithwin-necrology.md) indicates that Malus Thorm used to be an elf before the [Shadow Curse](../lore/shadow-curse.md), since it was signed by him about 500 years ago. Isobel is of high elven ancestry, so high elf might be the correct subrace.
+3. ↑ [Patients' Registry](../items/books/patients-registry.md)
+4. ↑ [URGENT: Request for Supplies](../items/books/urgent-request-for-supplies.md) by Sister [Anna Lidwin](anna-lidwin.md)
 5. ↑ 5.0 5.1 5.2 5.3 5.4 5.5 Dialogue file: [Act2/Town/TWN_Hospital_Surgeon](https://dialog.moxifer.com/dialog/Act2/Town/TWN_Hospital_Surgeon.html)

@@ -36,7 +36,7 @@ Fred
 
 ### Faction
 
-[Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+[Circus of the Last Days](../locations/circus-of-the-last-days.md)
 
 ## Stats
 
@@ -46,11 +46,11 @@ Small
 
 ### Type
 
-[Fey](https://bg3.wiki/wiki/Fey)
+[Fey](fey.md)
 
 ### Race
 
-[Redcap](https://bg3.wiki/wiki/Redcap)
+[Redcap](../races/redcap.md)
 
 - Balanced
 - Explorer
@@ -108,10 +108,10 @@ Small
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Steeped in Slaughter**](https://bg3.wiki/wiki/Steeped_in_Slaughter)[Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) made against [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)) foes.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Bloodlust**](https://bg3.wiki/wiki/Multiattack:_Bloodlust)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) while under the effects of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Steeped in Slaughter**](../features/passive/steeped-in-slaughter.md)[Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) made against [Bleeding](../conditions/bleeding.md) foes.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Bloodlust**](../features/passive/multiattack-bloodlust.md)Can [Multiattack](../features/actions/multiattack-redcap.md) while under the effects of [Bloodlust](../conditions/bloodlust-condition.md).
 
 ## Explorer Difficulty Stats
 
@@ -165,10 +165,10 @@ Small
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Steeped in Slaughter**](https://bg3.wiki/wiki/Steeped_in_Slaughter)[Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) made against [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)) foes.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Bloodlust**](https://bg3.wiki/wiki/Multiattack:_Bloodlust)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) while under the effects of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Steeped in Slaughter**](../features/passive/steeped-in-slaughter.md)[Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) made against [Bleeding](../conditions/bleeding.md) foes.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Bloodlust**](../features/passive/multiattack-bloodlust.md)Can [Multiattack](../features/actions/multiattack-redcap.md) while under the effects of [Bloodlust](../conditions/bloodlust-condition.md).
 
 ## Tactician Difficulty Stats
 
@@ -222,10 +222,10 @@ Small
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Steeped in Slaughter**](https://bg3.wiki/wiki/Steeped_in_Slaughter)[Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) made against [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)) foes.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Bloodlust**](https://bg3.wiki/wiki/Multiattack:_Bloodlust)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) while under the effects of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Steeped in Slaughter**](../features/passive/steeped-in-slaughter.md)[Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) made against [Bleeding](../conditions/bleeding.md) foes.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Bloodlust**](../features/passive/multiattack-bloodlust.md)Can [Multiattack](../features/actions/multiattack-redcap.md) while under the effects of [Bloodlust](../conditions/bloodlust-condition.md).
 
 ## Technical
 
@@ -249,7 +249,7 @@ Small
 
 `WYR_Circus_RedcapCleaner`
 
-**Fred** is a [Redcap](https://bg3.wiki/wiki/Redcap) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Fred** is a [Redcap](../races/redcap.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ BAH! Scummy ballbag - move! I GOTS TO CLEAN. „
 
@@ -257,29 +257,29 @@ Small
 
 ## Involvement
 
-Fred is employed as a janitor for the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Fred is employed as a janitor for the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Ironbound Pursuit](https://bg3.wiki/wiki/Ironbound_Pursuit) (Action)
+[Ironbound Pursuit](../features/actions/ironbound-pursuit.md) (Action)
 
-Launch a flying kick that pushes the target back 2 m (7 ft) and knocks it [Prone](https://bg3.wiki/wiki/Prone).
+Launch a flying kick that pushes the target back 2 m (7 ft) and knocks it [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - Pushes: 2 m (7 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Sickle](https://bg3.wiki/wiki/Sickle)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Sickle](../equipment/weapons/sickle.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-Only usable while under the effect of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)):
+Only usable while under the effect of [Bloodlust](../conditions/bloodlust-condition.md):
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) (Action)
+[Multiattack](../features/actions/multiattack-redcap.md) (Action)
 
 Aim multiple attacks at a target
 

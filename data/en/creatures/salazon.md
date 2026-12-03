@@ -35,25 +35,25 @@ Male
 
 ### Faction
 
-[Zhentarim](https://bg3.wiki/wiki/Zhentarim)
+[Zhentarim](../lore/zhentarim.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -107,7 +107,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -157,7 +157,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -207,7 +207,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -231,7 +231,7 @@ Male
 
 `PLA_ZhentHideout_Guard`
 
-**Salazon** is a [human](https://bg3.wiki/wiki/Human) who guards a [Zhentarim](https://bg3.wiki/wiki/Zhentarim) hideout in [Act One](https://bg3.wiki/wiki/Act_One).
+**Salazon** is a [human](../races/human.md) who guards a [Zhentarim](../lore/zhentarim.md) hideout in [Act One](../quests/acts/act-one.md).
 
 > “ Gah, Helm's orbs. Thought you were Flaming Fist. Down you go, then. They'll be on us soon, so if you're looking to trade you'd best be quick. „
 
@@ -241,9 +241,9 @@ Male
 
 ### Act One
 
-> Main article: [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment)
+> Main article: [Find the Missing Shipment](../quests/find-the-missing-shipment.md)
 
-Salazon guards the entrance to the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) at [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest). See [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment) for details about the encounter with him.
+Salazon guards the entrance to the [Zhentarim Basement](../locations/zhentarim-basement.md) at [Waukeen's Rest](../locations/waukeens-rest.md). See [Find the Missing Shipment](../quests/find-the-missing-shipment.md) for details about the encounter with him.
 
 ## Companion approval
 
@@ -260,67 +260,67 @@ The following responses grant companion approval:
 
 ### Attacks and actions
 
-[Colour Spray](https://bg3.wiki/wiki/Colour_Spray) (Action + Level 1 Spell Slot)
+[Colour Spray](../spells/level-1/colour-spray.md) (Action + Level 1 Spell Slot)
 
-[Blind](https://bg3.wiki/wiki/Blinded) creatures up to a combined **33 Hit Points**.
+[Blind](../conditions/blinded.md) creatures up to a combined **33 Hit Points**.
 
 - Range: Self
 - AoE: 5 m (17 ft) Cone
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Off-Hand Attack (Melee)](https://bg3.wiki/wiki/Off-Hand_Attack_(Melee)) (Bonus Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Off-Hand Attack (Melee)](../features/actions/off-hand-attack-melee.md) (Bonus Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your off-hand weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Poison Spray](https://bg3.wiki/wiki/Poison_Spray) (Action)
+[Poison Spray](../spells/level-0/poison-spray.md) (Action)
 
-Project a puff of noxious gas, dealing 1d12 [Poison](https://bg3.wiki/wiki/Poison) to a target.
+Project a puff of noxious gas, dealing 1d12 [Poison](../core-rules/damage-types/poison.md) to a target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 
-[Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) (Action)
+[Shocking Grasp](../spells/level-0/shocking-grasp.md) (Action)
 
-The target cannot use [Reactions](https://bg3.wiki/wiki/Reaction). This spell has [Advantage](https://bg3.wiki/wiki/Advantage) on creatures with metal [Armour](https://bg3.wiki/wiki/Armour).
+The target cannot use [Reactions](../core-rules/resources.md). This spell has [Advantage](../core-rules/advantage.md) on creatures with metal [Armour](../equipment/armour/armour.md).
 
 - Melee: 1.5 m (5 ft)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire)
+[Throw](../features/actions/throw.md) (Action) – [Alchemist's Fire](../items/consumables/alchemists-fire.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
-[Thunderwave](https://bg3.wiki/wiki/Thunderwave) (Action + Level 1 Spell Slot)
+[Thunderwave](../spells/level-1/thunderwave.md) (Action + Level 1 Spell Slot)
 
-Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](../core-rules/damage-types/thunder.md) damage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - AoE: 5 m (17 ft) Cube
 - Pushes: 8 m (27 ft)
 
 ### Loot
 
-- [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire) (if unused)
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Engraved Key (Salazon)](https://bg3.wiki/wiki/Engraved_Key_(Salazon))
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Alchemist's Fire](../items/consumables/alchemists-fire.md) (if unused)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Engraved Key (Salazon)](../items/other/engraved-key-salazon.md)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)

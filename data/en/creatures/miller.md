@@ -38,33 +38,33 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Archetype
 
-[Flaming Fist Guisarmier](https://bg3.wiki/wiki/Flaming_Fist_Guisarmier)
+[Flaming Fist Guisarmier](flaming-fist-guisarmier.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -126,13 +126,13 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Explorer Difficulty Stats
 
@@ -190,13 +190,13 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Tactician Difficulty Stats
 
@@ -254,13 +254,13 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Technical
 
@@ -284,7 +284,7 @@ Male
 
 `BG_Guard`
 
-**Fist Miller** is a [dwarven](https://bg3.wiki/wiki/Dwarf) [fighter](https://bg3.wiki/wiki/Fighter) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He can be found in [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist Miller** is a [dwarven](../races/dwarf.md) [fighter](../classes/fighter.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). He can be found in [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Keep crime reports short - do *not* waste our time with frivolous issues. „
 
@@ -294,11 +294,11 @@ Male
 
 ### Act Three
 
-Miller is guarding the door to the office at the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks). If spoken to, he suggests the player character not to engage in any funny business so that the amount of complaints on misdoings was smaller. Also, Miller has a unique greeting for the [Half-Orc](https://bg3.wiki/wiki/Half-Orc) characters.
+Miller is guarding the door to the office at the [Basilisk Gate Barracks](../locations/basilisk-gate-barracks.md). If spoken to, he suggests the player character not to engage in any funny business so that the amount of complaints on misdoings was smaller. Also, Miller has a unique greeting for the [Half-Orc](../races/half-orc.md) characters.
 
 ### Companion approval
 
-If [Counsellor Florrick](https://bg3.wiki/wiki/Florrick) is executed, the dialogue with Miller is more substantial[1] and might bring some approval/disapproval points from various companions:
+If [Counsellor Florrick](florrick.md) is executed, the dialogue with Miller is more substantial[1] and might bring some approval/disapproval points from various companions:
 
 [2]
 
@@ -312,13 +312,13 @@ If [Counsellor Florrick](https://bg3.wiki/wiki/Florrick) is executed, the dialog
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Halberd](https://bg3.wiki/wiki/Halberd)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Halberd](../equipment/weapons/halberd.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sweeping Attack](https://bg3.wiki/wiki/Sweeping_Attack) (Action + Superiority Die) – [Halberd](https://bg3.wiki/wiki/Halberd)
+[Sweeping Attack](../features/actions/sweeping-attack.md) (Action + Superiority Die) – [Halberd](../equipment/weapons/halberd.md)
 
 Swing your weapon in a rapid, sweeping arc to attack multiple enemies at once. Roll your superiority die for damage.
 
@@ -327,11 +327,11 @@ Swing your weapon in a rapid, sweeping arc to attack multiple enemies at once. R
 
 ### Loot
 
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Halberd](https://bg3.wiki/wiki/Halberd)
-- [Heapside Armoury Key](https://bg3.wiki/wiki/Heapside_Armoury_Key)
-- [Helmet](https://bg3.wiki/wiki/Helmet)
-- [Javelin](https://bg3.wiki/wiki/Javelin) - 2x (if unused)
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Halberd](../equipment/weapons/halberd.md)
+- [Heapside Armoury Key](../items/other/heapside-armoury-key.md)
+- [Helmet](../equipment/headwear/helmet.md)
+- [Javelin](../equipment/weapons/javelin.md) - 2x (if unused)
 
 ## Notes and references
 

@@ -38,19 +38,19 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Paladin](https://bg3.wiki/wiki/Paladin)
+[Paladin](../classes/paladin.md)
 
 - Balanced
 - Explorer
@@ -113,15 +113,15 @@ Female
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Charger**](https://bg3.wiki/wiki/Charger)Let your speed intensify your onslaught. You can [Shove](https://bg3.wiki/wiki/Charger:_Shove) or deal additional [Weapon Damage](https://bg3.wiki/wiki/Charger:_Weapon_Attack) when you attack.
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Charger**](../features/passive/charger.md)Let your speed intensify your onslaught. You can [Shove](../features/actions/charger-shove.md) or deal additional [Weapon Damage](../features/actions/charger-weapon-attack.md) when you attack.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -180,15 +180,15 @@ Female
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Charger**](https://bg3.wiki/wiki/Charger)Let your speed intensify your onslaught. You can [Shove](https://bg3.wiki/wiki/Charger:_Shove) or deal additional [Weapon Damage](https://bg3.wiki/wiki/Charger:_Weapon_Attack) when you attack.
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Charger**](../features/passive/charger.md)Let your speed intensify your onslaught. You can [Shove](../features/actions/charger-shove.md) or deal additional [Weapon Damage](../features/actions/charger-weapon-attack.md) when you attack.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -247,15 +247,15 @@ Female
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Charger**](https://bg3.wiki/wiki/Charger)Let your speed intensify your onslaught. You can [Shove](https://bg3.wiki/wiki/Charger:_Shove) or deal additional [Weapon Damage](https://bg3.wiki/wiki/Charger:_Weapon_Attack) when you attack.
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Charger**](../features/passive/charger.md)Let your speed intensify your onslaught. You can [Shove](../features/actions/charger-shove.md) or deal additional [Weapon Damage](../features/actions/charger-weapon-attack.md) when you attack.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -279,7 +279,7 @@ Female
 
 `LOW_CountingHouse_Guard`
 
-**Cashguard Basher Karol** is a human member of the Cashguard of the [Counting House](https://bg3.wiki/wiki/Counting_House), in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Cashguard Basher Karol** is a human member of the Cashguard of the [Counting House](../locations/the-counting-house.md), in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ You need to get wise, young one. Pretty alone doesn't last. „
 
@@ -289,50 +289,50 @@ Female
 
 ### Act Three
 
-Karol is on the first floor, guarding the door to [Rakath Glitterbeard's](https://bg3.wiki/wiki/Rakath_Glitterbeard) office alongside [Cashguard Artillerist Faona](https://bg3.wiki/wiki/Faona). Faona assumes that Karol is a member of the [Guild](https://bg3.wiki/wiki/Guild). Karol tries to deny this.
+Karol is on the first floor, guarding the door to [Rakath Glitterbeard's](rakath-glitterbeard.md) office alongside [Cashguard Artillerist Faona](faona.md). Faona assumes that Karol is a member of the [Guild](../lore/the-guild.md). Karol tries to deny this.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Maul](https://bg3.wiki/wiki/Maul)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Maul](../equipment/weapons/maul.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Lay on Hands: Greater Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Greater_Healing) (Action + 2 Lay on Hands Charge)
+[Lay on Hands: Greater Healing](../features/actions/lay-on-hands-greater-healing.md) (Action + 2 Lay on Hands Charge)
 
 Imbue your hands with divine power to heal an ally.
 
 - Melee: 1.5 m (5 ft)
 
-[Blinding Smite](https://bg3.wiki/wiki/Blinding_Smite) (Action + Bonus Action + Level 3 Spell Slot)
+[Blinding Smite](../spells/level-3/blinding-smite.md) (Action + Bonus Action + Level 3 Spell Slot)
 
-Evoke a heavenly flare and possibly [Blind](https://bg3.wiki/wiki/Blinded_(Blinding_Smite)) your target
+Evoke a heavenly flare and possibly [Blind](../conditions/blinded-blinding-smite.md) your target
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Divine Smite](https://bg3.wiki/wiki/Divine_Smite) (Action + Level 1 Spell Slot)
+[Divine Smite](../features/actions/divine-smite.md) (Action + Level 1 Spell Slot)
 
-Your weapon deals an additional 2d8 [Radiant](https://bg3.wiki/wiki/Radiant)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage, increased by 1d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage when attacking [Fiends](https://bg3.wiki/wiki/Fiends) or [Undead](https://bg3.wiki/wiki/Undead).
+Your weapon deals an additional 2d8 [Radiant](../core-rules/damage-types/radiant.md)[DRS](../core-rules/damage-mechanics.md) damage, increased by 1d8 [Radiant](../core-rules/damage-types/radiant.md) damage when attacking [Fiends](../races/fiend.md) or [Undead](../races/undead.md).
 
 - Range: Normal weapon range
 
 ### Loot
 
-- [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
-- [Helmet](https://bg3.wiki/wiki/Helmet)
-- [Maul](https://bg3.wiki/wiki/Maul)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
-- [Torch](https://bg3.wiki/wiki/Torch)
+- [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
+- [Helmet](../equipment/headwear/helmet.md)
+- [Maul](../equipment/weapons/maul.md)
+- [Plate Armour](../equipment/armour/plate-armour.md)
+- [Torch](../equipment/weapons/torch.md)
 
 ## Idle banter
 

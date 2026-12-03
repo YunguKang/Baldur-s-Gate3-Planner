@@ -38,25 +38,25 @@ Female
 
 ### Family
 
-[Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras) (husband)
+[Oskar Fevras](oskar-fevras.md) (husband)
 
 ### Hometown
 
-[Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Lady Jannath's Estate](../locations/lady-jannaths-estate.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 
@@ -108,7 +108,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -132,43 +132,43 @@ Female
 
 `LOW_LadyJannath`
 
-**Lady Fireliia Jannath** is a [Human](https://bg3.wiki/wiki/Human) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Lady Fireliia Jannath** is a [Human](../races/human.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Oskar, if you're still in there - listen to my voice! This is not you, please let me help you! „
 
-— Fireliia Jannath, pleading to a possessed [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras)
+— Fireliia Jannath, pleading to a possessed [Oskar Fevras](oskar-fevras.md)
 
 ## Involvement
 
 ### Act Three
 
-Lady Jannath is the fiancé of [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras). She can be encountered at [her estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). If the party rescued Oskar Fevras during [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist) in [Act One](https://bg3.wiki/wiki/Act_One), he is possessed by a ghost in her bedroom, taunting Lady Jannath and claiming that he only married her for her gold. Three [Poltergeists](https://bg3.wiki/wiki/Poltergeist) then appear and engage the party in combat. Once they are dealt with, Oskar falls unconscious and Jannath recognizes the party as Oskar's saviors from paintings he has made of them. She begs for help and explains that he has not been acting like himself since the wedding; she suspects that it has something to do with his atelier since that is the place where he spent most of his time.
+Lady Jannath is the fiancé of [Oskar Fevras](oskar-fevras.md). She can be encountered at [her estate](../locations/lady-jannaths-estate.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md). If the party rescued Oskar Fevras during [Free the Artist](../quests/free-the-artist.md) in [Act One](../quests/acts/act-one.md), he is possessed by a ghost in her bedroom, taunting Lady Jannath and claiming that he only married her for her gold. Three [Poltergeists](poltergeist.md) then appear and engage the party in combat. Once they are dealt with, Oskar falls unconscious and Jannath recognizes the party as Oskar's saviors from paintings he has made of them. She begs for help and explains that he has not been acting like himself since the wedding; she suspects that it has something to do with his atelier since that is the place where he spent most of his time.
 
-If the player character agrees to help her they can discover and burn the possessed portrait in the atelier with the [Torch of Revocation](https://bg3.wiki/wiki/Torch_of_Revocation). Once they do so, the [Echo of a Lost Love](https://bg3.wiki/wiki/Echo_of_a_Lost_Love) is freed from it and she runs downstairs to terrorize Jannath and Oskar, leaving Lady Jannath unconscious. The party must deal with the ghost either through dialogue checks, fighting, or letting it take Oskar. If Oskar survives the incident, Lady Jannath is profusely thankful and encourages the party to go upstairs so that Oskar can paint them a [Personal Portrait](https://bg3.wiki/wiki/Personal_Portrait) in his atelier.
+If the player character agrees to help her they can discover and burn the possessed portrait in the atelier with the [Torch of Revocation](../equipment/weapons/torch-of-revocation.md). Once they do so, the [Echo of a Lost Love](echo-of-a-lost-love.md) is freed from it and she runs downstairs to terrorize Jannath and Oskar, leaving Lady Jannath unconscious. The party must deal with the ghost either through dialogue checks, fighting, or letting it take Oskar. If Oskar survives the incident, Lady Jannath is profusely thankful and encourages the party to go upstairs so that Oskar can paint them a [Personal Portrait](../items/other/personal-portrait.md) in his atelier.
 
-If Oskar died during Act One or was never freed from the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) during [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist), Lady Jannath instead hosts an art gallery and her mansion is not haunted by any ghosts.
+If Oskar died during Act One or was never freed from the [Zhentarim](../lore/zhentarim.md) during [Free the Artist](../quests/free-the-artist.md), Lady Jannath instead hosts an art gallery and her mansion is not haunted by any ghosts.
 
 ## Related literature
 
-- [Address Book](https://bg3.wiki/wiki/Address_Book)
-- [Art Show Schedule](https://bg3.wiki/wiki/Art_Show_Schedule)
-- [Fancy Letter](https://bg3.wiki/wiki/Fancy_Letter)
-- [For the Eyes Of Lady Jannath ONLY](https://bg3.wiki/wiki/For_the_Eyes_Of_Lady_Jannath_ONLY)
-- [Lady Jannath's Journal](https://bg3.wiki/wiki/Lady_Jannath%27s_Journal)
-- [Letter from Lady Jannath](https://bg3.wiki/wiki/Letter_from_Lady_Jannath)
-- [Letter from Mother](https://bg3.wiki/wiki/Letter_from_Mother)
-- [Regards Missing Painters](https://bg3.wiki/wiki/Regards_Missing_Painters)
-- [Simple Letter](https://bg3.wiki/wiki/Simple_Letter)
-- [The Book of Suitors](https://bg3.wiki/wiki/The_Book_of_Suitors)
-- [Tin Mine Report](https://bg3.wiki/wiki/Tin_Mine_Report)
-- [To Oskar Fevras](https://bg3.wiki/wiki/To_Oskar_Fevras)
-- [Your New Ring](https://bg3.wiki/wiki/Your_New_Ring)
+- [Address Book](../items/books/address-book.md)
+- [Art Show Schedule](../items/books/art-show-schedule.md)
+- [Fancy Letter](../items/books/fancy-letter.md)
+- [For the Eyes Of Lady Jannath ONLY](../items/books/for-the-eyes-of-lady-jannath-only.md)
+- [Lady Jannath's Journal](../items/books/lady-jannaths-journal.md)
+- [Letter from Lady Jannath](../items/books/letter-from-lady-jannath.md)
+- [Letter from Mother](../items/books/letter-from-mother.md)
+- [Regards Missing Painters](../items/books/regards-missing-painters.md)
+- [Simple Letter](../items/books/simple-letter.md)
+- [The Book of Suitors](../items/books/the-book-of-suitors.md)
+- [Tin Mine Report](../items/books/tin-mine-report.md)
+- [To Oskar Fevras](../items/books/to-oskar-fevras.md)
+- [Your New Ring](../items/books/your-new-ring.md)
 
 ## Loot
 
-- [High Security Vault nº2 Key](https://bg3.wiki/wiki/High_Security_Vault_n%C2%BA2_Key)
-- [Till Death Do Us Part](https://bg3.wiki/wiki/Till_Death_Do_Us_Part)
+- [High Security Vault nº2 Key](../items/other/high-security-vault-no2-key.md)
+- [Till Death Do Us Part](../equipment/rings/till-death-do-us-part.md)
 
 ## Related quests
 
-- [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist)
+- [Free the Artist](../quests/free-the-artist.md)

@@ -42,19 +42,19 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 ### Subclass
 
-[Conjuration School](https://bg3.wiki/wiki/Conjuration_School)
+[Conjuration School](../classes/subclasses/conjuration-school.md)
 
 - Balanced
 - Tactician
@@ -107,15 +107,15 @@ Medium
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Focused Conjuration**](https://bg3.wiki/wiki/Focused_Conjuration)Damage taken while you are [Concentrating](https://bg3.wiki/wiki/Concentration) on a Conjuration spell will not break your [Concentration](https://bg3.wiki/wiki/Concentration).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Spell Sniper**](https://bg3.wiki/wiki/Spell_Sniper)The number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking with a [Spell](https://bg3.wiki/wiki/Spells) is reduced by 1. This effect can stack.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Focused Conjuration**](../features/passive/focused-conjuration.md)Damage taken while you are [Concentrating](../core-rules/concentration.md) on a Conjuration spell will not break your [Concentration](../core-rules/concentration.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Spell Sniper**](../features/passive/spell-sniper.md)The number you need to roll a [Critical Hit](../core-rules/critical-hit.md) while attacking with a [Spell](../spells/spells.md) is reduced by 1. This effect can stack.
 
 ## Tactician Difficulty Stats
 
@@ -165,15 +165,15 @@ Medium
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Focused Conjuration**](https://bg3.wiki/wiki/Focused_Conjuration)Damage taken while you are [Concentrating](https://bg3.wiki/wiki/Concentration) on a Conjuration spell will not break your [Concentration](https://bg3.wiki/wiki/Concentration).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Spell Sniper**](https://bg3.wiki/wiki/Spell_Sniper)The number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking with a [Spell](https://bg3.wiki/wiki/Spells) is reduced by 1. This effect can stack.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Focused Conjuration**](../features/passive/focused-conjuration.md)Damage taken while you are [Concentrating](../core-rules/concentration.md) on a Conjuration spell will not break your [Concentration](../core-rules/concentration.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Spell Sniper**](../features/passive/spell-sniper.md)The number you need to roll a [Critical Hit](../core-rules/critical-hit.md) while attacking with a [Spell](../spells/spells.md) is reduced by 1. This effect can stack.
 
 ## Technical
 
@@ -181,56 +181,56 @@ Medium
 
 `Human_Cultist_Bhaal_Invoker`
 
-**Invoker of Bhaal** are human members of the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal) and are found throughout the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) and other areas of [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Invoker of Bhaal** are human members of the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal) and are found throughout the [Bhaal Temple](../locations/bhaal-temple.md) and other areas of [Act Three](../quests/acts/act-three.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Benign Transposition: Teleport](https://bg3.wiki/wiki/Benign_Transposition:_Teleport) (Action)
+[Benign Transposition: Teleport](../features/actions/benign-transposition-teleport.md) (Action)
 
 Teleport to a nearby, unoccupied space, or swap places with an ally.
 
 - Range: 9 m (30 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Murderous Cloud of Daggers](https://bg3.wiki/wiki/Murderous_Cloud_of_Daggers) (Action + Level 2 Spell Slot)
+[Murderous Cloud of Daggers](../spells/level-2/murderous-cloud-of-daggers.md) (Action + Level 2 Spell Slot)
 
 Conjure a cloud of spinning daggers that attack anyone inside.
 
 - Range: 18 m (60 ft)
 
-[Ice Knife](https://bg3.wiki/wiki/Ice_Knife) (Action + Level 1 Spell Slot)
+[Ice Knife](../spells/level-1/ice-knife.md) (Action + Level 1 Spell Slot)
 
-Throw a shard of ice that deals 1d10 [Piercing](https://bg3.wiki/wiki/Piercing) damage. It explodes and deals 2d6 [Cold](https://bg3.wiki/wiki/Cold) damage to anyone nearby. It leaves an [Ice](https://bg3.wiki/wiki/Ice) surface. On miss, the shard of ice still explodes.
+Throw a shard of ice that deals 1d10 [Piercing](../core-rules/damage-types/piercing.md) damage. It explodes and deals 2d6 [Cold](../core-rules/damage-types/cold.md) damage to anyone nearby. It leaves an [Ice](../core-rules/surfaces/ice.md) surface. On miss, the shard of ice still explodes.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
-[Slow](https://bg3.wiki/wiki/Slow) (Action + Level 3 Spell Slot)
+[Slow](../spells/level-3/slow.md) (Action + Level 3 Spell Slot)
 
 Alter time around up to 6 enemies to Slow them. They won't get far, they can't do much, and they're easier to hit.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ## Known invokers of Bhaal
 
-- [Invoker of Bhaal Ellice](https://bg3.wiki/wiki/Ellice)
-- [Invoker of Bhaal Grice](https://bg3.wiki/wiki/Grice)
-- [Invoker of Bhaal Grimlark](https://bg3.wiki/wiki/Grimlark)
-- [Invoker of Bhaal Hivune](https://bg3.wiki/wiki/Hivune)
-- [Invoker of Bhaal Horriss](https://bg3.wiki/wiki/Horriss)
-- [Invoker of Bhaal Notar Esojav](https://bg3.wiki/wiki/Notar_Esojac)
+- [Invoker of Bhaal Ellice](ellice.md)
+- [Invoker of Bhaal Grice](grice.md)
+- [Invoker of Bhaal Grimlark](grimlark.md)
+- [Invoker of Bhaal Hivune](hivune.md)
+- [Invoker of Bhaal Horriss](horriss.md)
+- [Invoker of Bhaal Notar Esojav](notar-esojac.md)
 
 ## Notes
 

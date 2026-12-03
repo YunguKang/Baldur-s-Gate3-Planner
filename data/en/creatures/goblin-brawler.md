@@ -41,15 +41,15 @@ wiki_categories:
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 - Balanced
 - Explorer
@@ -96,8 +96,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -139,7 +139,7 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
 ## Tactician Difficulty Stats
 
@@ -181,9 +181,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -225,9 +225,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -235,37 +235,37 @@ wiki_categories:
 
 `Goblin_Melee`
 
-**Goblin Brawlers** are generic [goblin](https://bg3.wiki/wiki/Goblin) [NPCs](https://bg3.wiki/wiki/Non-player_characters) and enemies found throughout [Act One](https://bg3.wiki/wiki/Act_One) of *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. They are the grunts of the ranks, little more than cannon fodder used to block enemies or support more capable allies. Devoid of notable skills or tactics, they are one of the weakest goblins to be encountered.
+**Goblin Brawlers** are generic [goblin](../races/goblin.md) [NPCs](../core-rules/non-player-characters.md) and enemies found throughout [Act One](../quests/acts/act-one.md) of *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They are the grunts of the ranks, little more than cannon fodder used to block enemies or support more capable allies. Devoid of notable skills or tactics, they are one of the weakest goblins to be encountered.
 
 ## Combat
 
 ### Attacks and actions
 
-[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action)
+[Flourish](../features/actions/flourish.md) (Bonus Action)
 
-Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance).
+Feint an attack to possibly throw your opponent [Off Balance](../conditions/off-balance.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action)
+[Lacerate](../features/actions/lacerate.md) (Action)
 
-Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding).
+Slash at your target's vital points to make it [Bleed](../conditions/bleeding.md).
 
-[Undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs) can't bleed.
+[Undead](../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs) can't bleed.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -273,18 +273,18 @@ Throws a sharp stone at a foe.
 
 ## Known goblin brawlers
 
-- [Birka](https://bg3.wiki/wiki/Birka)
-- [Brek](https://bg3.wiki/wiki/Brek)
-- [Darra](https://bg3.wiki/wiki/Darra)
-- [Glomp](https://bg3.wiki/wiki/Glomp)
-- [Grat](https://bg3.wiki/wiki/Grat)
-- [Gurd](https://bg3.wiki/wiki/Gurd)
-- [Orik](https://bg3.wiki/wiki/Orik)
-- [Racha](https://bg3.wiki/wiki/Racha)
-- [Rancer](https://bg3.wiki/wiki/Rancer)
-- [Rot](https://bg3.wiki/wiki/Rot)
-- [Sazza](https://bg3.wiki/wiki/Sazza)
-- [Tiny](https://bg3.wiki/wiki/Tiny_(Goblin))
-- [Vez](https://bg3.wiki/wiki/Vez)
-- [Weneg](https://bg3.wiki/wiki/Weneg)
-- [Wim](https://bg3.wiki/wiki/Wim)
+- [Birka](birka.md)
+- [Brek](brek.md)
+- [Darra](darra.md)
+- [Glomp](glomp.md)
+- [Grat](grat.md)
+- [Gurd](gurd.md)
+- [Orik](orik.md)
+- [Racha](racha.md)
+- [Rancer](rancer.md)
+- [Rot](rot.md)
+- [Sazza](sazza.md)
+- [Tiny](tiny-goblin.md)
+- [Vez](vez.md)
+- [Weneg](weneg.md)
+- [Wim](wim.md)

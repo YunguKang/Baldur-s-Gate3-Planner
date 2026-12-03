@@ -22,7 +22,7 @@ wiki_categories:
 
 # Gish
 
-> See also: [Veteran Gish](https://bg3.wiki/wiki/Veteran_Gish)
+> See also: [Veteran Gish](veteran-gish.md)
 
 ## Gish
 
@@ -33,23 +33,23 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+[Eldritch Knight](../classes/subclasses/eldritch-knight.md)
 
 - Balanced
 - Explorer
@@ -95,8 +95,8 @@ wiki_categories:
 
 ## Features
 
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](https://bg3.wiki/wiki/Spells), can make a [bonus](https://bg3.wiki/wiki/Bonus_action) weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -138,8 +138,8 @@ wiki_categories:
 
 ## Features
 
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](https://bg3.wiki/wiki/Spells), can make a [bonus](https://bg3.wiki/wiki/Bonus_action) weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -181,11 +181,11 @@ wiki_categories:
 
 ## Features
 
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](https://bg3.wiki/wiki/Spells), can make a [bonus](https://bg3.wiki/wiki/Bonus_action) weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
-- [**War Caster: Concentration**](https://bg3.wiki/wiki/War_Caster:_Concentration)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) to maintain [Concentration](https://bg3.wiki/wiki/Concentration) on a spell.
-- [**War Caster: Opportunity Spell**](https://bg3.wiki/wiki/War_Caster:_Opportunity_Spell)You can also use a [reaction](https://bg3.wiki/wiki/Reaction) to cast [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) at a target moving out of melee range.
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**War Caster: Concentration**](../features/passive/war-caster-concentration.md)You have [Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) to maintain [Concentration](../core-rules/concentration.md) on a spell.
+- [**War Caster: Opportunity Spell**](../features/passive/war-caster-opportunity-spell.md)You can also use a [reaction](../core-rules/resources.md) to cast [Shocking Grasp](../spells/level-0/shocking-grasp.md) at a target moving out of melee range.
 
 ## Technical
 
@@ -193,7 +193,7 @@ wiki_categories:
 
 `Githyanki_Gish`
 
-**Githyanki gish** are an archetype of [githyanki](https://bg3.wiki/wiki/Githyanki) character encountered throughout *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Githyanki gish** are an archetype of [githyanki](../races/githyanki.md) character encountered throughout *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Involvement
 
@@ -205,46 +205,46 @@ Regular gish troops are located in many places of githyanki influence.
 
 ### Attacks and actions
 
-[Blindness](https://bg3.wiki/wiki/Blindness) (Action + Level 3 Spell Slot)
+[Blindness](../spells/level-2/blindness.md) (Action + Level 3 Spell Slot)
 
-[Blind](https://bg3.wiki/wiki/Blindness_(condition)) a creature. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage) and the foe attacks with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+[Blind](../conditions/blindness-condition.md) a creature. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md) and the foe attacks with [Disadvantage](../core-rules/advantage.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Burning Hands](https://bg3.wiki/wiki/Burning_Hands) (Action + Level 1 Spell Slot)
+[Burning Hands](../spells/level-1/burning-hands.md) (Action + Level 1 Spell Slot)
 
-Each flammable target is hit with 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Each flammable target is hit with 3d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 5 m (17 ft) Cone
 
-[Hold Person](https://bg3.wiki/wiki/Hold_Person) (Action + Level 2 Spell Slot)
+[Hold Person](../spells/level-2/hold-person.md) (Action + Level 2 Spell Slot)
 
-Hold a humanoid enemy still. They can't move, act, or react. Attacks from within 3 m (10 ft) are always [Critical Hits](https://bg3.wiki/wiki/Critical_Hit).
+Hold a humanoid enemy still. They can't move, act, or react. Attacks from within 3 m (10 ft) are always [Critical Hits](../core-rules/critical-hit.md).
 
-At the end of each turn, the affected creature can make a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to end this condition.
+At the end of each turn, the affected creature can make a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) to end this condition.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
-[Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) (Action)
+[Shocking Grasp](../spells/level-0/shocking-grasp.md) (Action)
 
-The target cannot use [Reactions](https://bg3.wiki/wiki/Reaction). This spell has [Advantage](https://bg3.wiki/wiki/Advantage) on creatures with metal [Armour](https://bg3.wiki/wiki/Armour).
+The target cannot use [Reactions](../core-rules/resources.md). This spell has [Advantage](../core-rules/advantage.md) on creatures with metal [Armour](../equipment/armour/armour.md).
 
 - Melee: 1.5 m (5 ft)
 
@@ -252,14 +252,14 @@ The target cannot use [Reactions](https://bg3.wiki/wiki/Reaction). This spell ha
 
 ### Mountain Pass
 
-- [Gish For'reth](https://bg3.wiki/wiki/For%27reth)
+- [Gish For'reth](forreth.md)
 
 ### Crèche Y'llek
 
-- [A'jak'nir Jeera](https://bg3.wiki/wiki/Jeera)[1]
-- [Far'aag](https://bg3.wiki/wiki/Far%27aag)
-- [Umr'a'ac](https://bg3.wiki/wiki/Umr%27a%27ac)
-- [Yy'rul](https://bg3.wiki/wiki/Yy%27rul)
+- [A'jak'nir Jeera](jeera.md)[1]
+- [Far'aag](faraag.md)
+- [Umr'a'ac](umraac.md)
+- [Yy'rul](yyrul.md)
 
 ## Notes and references
 

@@ -38,33 +38,33 @@ Female
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Family
 
-[Doni](https://bg3.wiki/wiki/Doni) (ward)
+[Doni](doni.md) (ward)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -118,9 +118,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -170,9 +170,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -222,9 +222,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -248,7 +248,7 @@ Female
 
 `DEN_Refugee`
 
-**Rikka** is one of the tiefling refugees seeking shelter at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One). She is one of the guards on the gate's ramparts, and is [Doni's](https://bg3.wiki/wiki/Doni) guardian.
+**Rikka** is one of the tiefling refugees seeking shelter at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md). She is one of the guards on the gate's ramparts, and is [Doni's](doni.md) guardian.
 
 > “ How do you drow do that - find pleasure in killing? I got a goblin myself, yesterday. Shot her through the throat. „
 
@@ -258,21 +258,21 @@ Female
 
 ### Act One
 
-Rikka is one of the guards atop the entrance to the Emerald Grove. After the initial [goblin](https://bg3.wiki/wiki/Goblin) attack on the Grove, Rikka moves near [Kanon's](https://bg3.wiki/wiki/Kanon) corpse after [Arka](https://bg3.wiki/wiki/Arka) leaves. She and [Kaldani](https://bg3.wiki/wiki/Kaldani) pray to [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) for Kanon, where Rikka reveals that Kanon must have been just as homesick as she was. If a party member interacts with Rikka after the prayer, she informs them she felt horrified after shooting a goblin through the throat, bearing witness to the goblin suffering a slow arduous death instead of the painless one she expected.
+Rikka is one of the guards atop the entrance to the Emerald Grove. After the initial [goblin](../races/goblin.md) attack on the Grove, Rikka moves near [Kanon's](kanon.md) corpse after [Arka](arka.md) leaves. She and [Kaldani](kaldani.md) pray to [Selûne](selune.md) for Kanon, where Rikka reveals that Kanon must have been just as homesick as she was. If a party member interacts with Rikka after the prayer, she informs them she felt horrified after shooting a goblin through the throat, bearing witness to the goblin suffering a slow arduous death instead of the painless one she expected.
 
-If Rikka survives the goblin assault, she shares instructions with everyone on how to stay safe during the trip to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+If Rikka survives the goblin assault, she shares instructions with everyone on how to stay safe during the trip to [Baldur's Gate](../locations/baldurs-gate.md).
 
-If the party travel to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) before resolving [Kagha's](https://bg3.wiki/wiki/Kagha) ritual the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)), the [tieflings](https://bg3.wiki/wiki/Tiefling_refugees) are expelled from the Emerald Grove and Rikka's corpse is among the pile of refugees near the bridge to the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village).
+If the party travel to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) before resolving [Kagha's](kagha.md) ritual the [Rite of Thorns](../lore/rite-of-thorns-ritual.md), the [tieflings](../lore/tiefling-refugees.md) are expelled from the Emerald Grove and Rikka's corpse is among the pile of refugees near the bridge to the [Blighted Village](../meta/blighted-village.md).
 
 #### Finding Doni
 
-If [Minthara](https://bg3.wiki/wiki/Minthara) and her raiding party are primed to assault the Emerald Grove, Rikka searches [The Hollow](https://bg3.wiki/wiki/The_Hollow) for [Doni](https://bg3.wiki/wiki/Doni), who mysteriously disappeared before she could bring him to the [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout). This starts [Find Doni](https://bg3.wiki/wiki/Find_Doni). Doni is at the door to the [Inner Sanctum](https://bg3.wiki/wiki/Inner_Sanctum). Telling him to find safety at the hideout results in Rikka thanking the party before joining the rest of the defending tieflings. Rikka converses with him as though it is a back-and-forth, despite him being nonverbal.[1]
+If [Minthara](minthara.md) and her raiding party are primed to assault the Emerald Grove, Rikka searches [The Hollow](../locations/the-hollow.md) for [Doni](doni.md), who mysteriously disappeared before she could bring him to the [Tiefling Hideout](../locations/tiefling-hideout.md). This starts [Find Doni](../quests/find-doni.md). Doni is at the door to the [Inner Sanctum](../locations/inner-sanctum.md). Telling him to find safety at the hideout results in Rikka thanking the party before joining the rest of the defending tieflings. Rikka converses with him as though it is a back-and-forth, despite him being nonverbal.[1]
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -280,14 +280,14 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Longbow](https://bg3.wiki/wiki/Longbow)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Longbow](../equipment/weapons/longbow.md)
 
 ## Related quests
 
-- [Find Doni](https://bg3.wiki/wiki/Find_Doni)
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Find Doni](../quests/find-doni.md)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Idle banter
 
@@ -296,7 +296,7 @@ Make a ranged attack with your equipped weapon.
 [2]
 
 -
-  - **Rikka**: Why does this keep happening? He was joking about [Okta's](https://bg3.wiki/wiki/Okta) soup just a moment ago...
+  - **Rikka**: Why does this keep happening? He was joking about [Okta's](okta.md) soup just a moment ago...
 -
   - **Kaldani**: Come on, Rikka.
 -
@@ -306,7 +306,7 @@ Make a ranged attack with your equipped weapon.
 -
   - **Rikka**: Yeah... yeah, that would be good.
 -
-  - **Rikka**: O [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne), Our Lady of Silver. Please, may he rest by Your side.
+  - **Rikka**: O [Selûne](selune.md), Our Lady of Silver. Please, may he rest by Your side.
 -
   - **Rikka**: He... he never hurt anyone. He always knew what to say... when I was homesick. He never let it show, but he was homesick, too. He didn't deserve this.
 

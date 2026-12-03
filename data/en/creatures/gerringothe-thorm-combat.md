@@ -21,7 +21,7 @@ wiki_categories:
 
 # Gerringothe Thorm/Combat
 
-| [Overview](https://bg3.wiki/wiki/Gerringothe_Thorm) | Combat |
+| [Overview](gerringothe-thorm.md) | Combat |
 |---|---|
 
 ## Gerringothe Thorm
@@ -35,15 +35,15 @@ Accursed Keeper of Coins
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Undead](https://bg3.wiki/wiki/Undead), former [Elf](https://bg3.wiki/wiki/Elf)
+[Undead](../races/undead.md), former [Elf](../races/elf.md)
 
 - Balanced
 - Tactician
@@ -93,23 +93,23 @@ Accursed Keeper of Coins
 
 ## Conditions
 
-- [**Coin Cuirass**](https://bg3.wiki/wiki/Coin_Cuirass)Increase overall health by 100
-- [**Coin Cuisse**](https://bg3.wiki/wiki/Coin_Cuisse_(L))Increase overall health by 100
-- [**Coin Cuisse**](https://bg3.wiki/wiki/Coin_Cuisse_(R))Increase overall health by 100
-- [**Coin Helmet**](https://bg3.wiki/wiki/Coin_Helmet)Increase overall health by 100
-- [**Coin Vambrace (L)**](https://bg3.wiki/wiki/Coin_Vambrace_(L))Increase overall health by 100 and gain [Left Coin Whip](https://bg3.wiki/wiki/Left_Coin_Whip)
-- [**Coin Vambrace (R)**](https://bg3.wiki/wiki/Coin_Vambrace_(R))Increase overall health by 100 and gain [Right Coin Whip](https://bg3.wiki/wiki/Right_Coin_Whip)
+- [**Coin Cuirass**](../conditions/coin-cuirass.md)Increase overall health by 100
+- [**Coin Cuisse**](../conditions/coin-cuisse-l.md)Increase overall health by 100
+- [**Coin Cuisse**](../conditions/coin-cuisse-r.md)Increase overall health by 100
+- [**Coin Helmet**](../conditions/coin-helmet.md)Increase overall health by 100
+- [**Coin Vambrace (L)**](../conditions/coin-vambrace-l.md)Increase overall health by 100 and gain [Left Coin Whip](../features/actions/left-coin-whip.md)
+- [**Coin Vambrace (R)**](../conditions/coin-vambrace-r.md)Increase overall health by 100 and gain [Right Coin Whip](../features/actions/right-coin-whip.md)
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Coin Armour**](https://bg3.wiki/wiki/Coin_Armour)Armoured in enchanted coins, this creature is a clinking emblem of golden greed. Could there be a method of removing the armour without destroying the coins?
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fast Hands**](https://bg3.wiki/wiki/Fast_Hands)Gain an extra [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Immune to Control Undead**](https://bg3.wiki/wiki/Immune_to_Control_Undead)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Coin Armour**](../features/passive/coin-armour.md)Armoured in enchanted coins, this creature is a clinking emblem of golden greed. Could there be a method of removing the armour without destroying the coins?
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
+- [**Immune to Control Undead**](../features/passive/immune-to-control-undead.md)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Tactician Difficulty Stats
 
@@ -155,24 +155,24 @@ Accursed Keeper of Coins
 
 ## Conditions
 
-- [**Coin Cuirass**](https://bg3.wiki/wiki/Coin_Cuirass)Increase overall health by 100
-- [**Coin Cuisse**](https://bg3.wiki/wiki/Coin_Cuisse_(L))Increase overall health by 100
-- [**Coin Cuisse**](https://bg3.wiki/wiki/Coin_Cuisse_(R))Increase overall health by 100
-- [**Coin Helmet**](https://bg3.wiki/wiki/Coin_Helmet)Increase overall health by 100
-- [**Coin Vambrace (L)**](https://bg3.wiki/wiki/Coin_Vambrace_(L))Increase overall health by 100 and gain [Left Coin Whip](https://bg3.wiki/wiki/Left_Coin_Whip)
-- [**Coin Vambrace (R)**](https://bg3.wiki/wiki/Coin_Vambrace_(R))Increase overall health by 100 and gain [Right Coin Whip](https://bg3.wiki/wiki/Right_Coin_Whip)
-- [**Legendary Resistance: Incapacitation**](https://bg3.wiki/wiki/Legendary_Resistance:_Incapacitation)+10 to next [saving throw](https://bg3.wiki/wiki/Saving_throw) against any incapacitating condition. Can be used thrice.
+- [**Coin Cuirass**](../conditions/coin-cuirass.md)Increase overall health by 100
+- [**Coin Cuisse**](../conditions/coin-cuisse-l.md)Increase overall health by 100
+- [**Coin Cuisse**](../conditions/coin-cuisse-r.md)Increase overall health by 100
+- [**Coin Helmet**](../conditions/coin-helmet.md)Increase overall health by 100
+- [**Coin Vambrace (L)**](../conditions/coin-vambrace-l.md)Increase overall health by 100 and gain [Left Coin Whip](../features/actions/left-coin-whip.md)
+- [**Coin Vambrace (R)**](../conditions/coin-vambrace-r.md)Increase overall health by 100 and gain [Right Coin Whip](../features/actions/right-coin-whip.md)
+- [**Legendary Resistance: Incapacitation**](../conditions/legendary-resistance-incapacitation.md)+10 to next [saving throw](../core-rules/saving-throws.md) against any incapacitating condition. Can be used thrice.
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Coin Armour**](https://bg3.wiki/wiki/Coin_Armour)Armoured in enchanted coins, this creature is a clinking emblem of golden greed. Could there be a method of removing the armour without destroying the coins?
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fast Hands**](https://bg3.wiki/wiki/Fast_Hands)Gain an extra [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Immune to Control Undead**](https://bg3.wiki/wiki/Immune_to_Control_Undead)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Coin Armour**](../features/passive/coin-armour.md)Armoured in enchanted coins, this creature is a clinking emblem of golden greed. Could there be a method of removing the armour without destroying the coins?
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
+- [**Immune to Control Undead**](../features/passive/immune-to-control-undead.md)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Honour Difficulty Stats
 
@@ -218,26 +218,26 @@ Accursed Keeper of Coins
 
 ## Conditions
 
-- [**Coin Cuirass**](https://bg3.wiki/wiki/Coin_Cuirass)Increase overall health by 100
-- [**Coin Cuisse**](https://bg3.wiki/wiki/Coin_Cuisse_(L))Increase overall health by 100
-- [**Coin Cuisse**](https://bg3.wiki/wiki/Coin_Cuisse_(R))Increase overall health by 100
-- [**Coin Helmet**](https://bg3.wiki/wiki/Coin_Helmet)Increase overall health by 100
-- [**Coin Vambrace (L)**](https://bg3.wiki/wiki/Coin_Vambrace_(L))Increase overall health by 100 and gain [Left Coin Whip](https://bg3.wiki/wiki/Left_Coin_Whip)
-- [**Coin Vambrace (R)**](https://bg3.wiki/wiki/Coin_Vambrace_(R))Increase overall health by 100 and gain [Right Coin Whip](https://bg3.wiki/wiki/Right_Coin_Whip)
-- [**Legendary Resistance: Incapacitation**](https://bg3.wiki/wiki/Legendary_Resistance:_Incapacitation)+10 to next [saving throw](https://bg3.wiki/wiki/Saving_throw) against any incapacitating condition. Can be used thrice.
-- [**Legendary Action: Sublimation**](https://bg3.wiki/wiki/Legendary_Action:_Sublimation_(condition))When she loses a piece of armour, Gerringothe Thorm can try to [Sublimate](https://bg3.wiki/wiki/Sublimation) her foes - turning them into gold.
+- [**Coin Cuirass**](../conditions/coin-cuirass.md)Increase overall health by 100
+- [**Coin Cuisse**](../conditions/coin-cuisse-l.md)Increase overall health by 100
+- [**Coin Cuisse**](../conditions/coin-cuisse-r.md)Increase overall health by 100
+- [**Coin Helmet**](../conditions/coin-helmet.md)Increase overall health by 100
+- [**Coin Vambrace (L)**](../conditions/coin-vambrace-l.md)Increase overall health by 100 and gain [Left Coin Whip](../features/actions/left-coin-whip.md)
+- [**Coin Vambrace (R)**](../conditions/coin-vambrace-r.md)Increase overall health by 100 and gain [Right Coin Whip](../features/actions/right-coin-whip.md)
+- [**Legendary Resistance: Incapacitation**](../conditions/legendary-resistance-incapacitation.md)+10 to next [saving throw](../core-rules/saving-throws.md) against any incapacitating condition. Can be used thrice.
+- [**Legendary Action: Sublimation**](../conditions/legendary-action-sublimation-condition.md)When she loses a piece of armour, Gerringothe Thorm can try to [Sublimate](../features/actions/sublimation.md) her foes - turning them into gold.
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Coin Armour**](https://bg3.wiki/wiki/Coin_Armour)Armoured in enchanted coins, this creature is a clinking emblem of golden greed. Could there be a method of removing the armour without destroying the coins?
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fast Hands**](https://bg3.wiki/wiki/Fast_Hands)Gain an extra [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Immune to Control Undead**](https://bg3.wiki/wiki/Immune_to_Control_Undead)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
-- [**Legendary Action: Sublimation**](https://bg3.wiki/wiki/Legendary_Action:_Sublimation)Once per round, if she loses a piece of armour, Gerringothe Thorm can spend a Legendary Action to try and turn her enemies into gold, incapacitating them for 4 turns.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Coin Armour**](../features/passive/coin-armour.md)Armoured in enchanted coins, this creature is a clinking emblem of golden greed. Could there be a method of removing the armour without destroying the coins?
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
+- [**Immune to Control Undead**](../features/passive/immune-to-control-undead.md)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
+- [**Legendary Action: Sublimation**](../features/passive/legendary-action-sublimation.md)Once per round, if she loses a piece of armour, Gerringothe Thorm can spend a Legendary Action to try and turn her enemies into gold, incapacitating them for 4 turns.
 
 ## Technical
 
@@ -253,36 +253,36 @@ Accursed Keeper of Coins
 
 `TollCollector`
 
-This page focuses on Gerringothe's behaviour during her combat encounter. She can be fought in the [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) alongside her [Grim Visages](https://bg3.wiki/wiki/Grim_Visage).
+This page focuses on Gerringothe's behaviour during her combat encounter. She can be fought in the [Reithwin Tollhouse](../locations/reithwin-tollhouse.md) alongside her [Grim Visages](../races/grim-visage.md).
 
 ## Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(action)) (Action)
+[Claws](../features/actions/claws-action.md) (Action)
 
 Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Combustible Coins](https://bg3.wiki/wiki/Combustible_Coins) (Action)
+[Combustible Coins](../features/actions/combustible-coins.md) (Action)
 
 Enchant a pile of coins to explode.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Radius
 - Recharge: Per turn
 
-[Jealous Avarice](https://bg3.wiki/wiki/Jealous_Avarice) (Action)
+[Jealous Avarice](../features/actions/jealous-avarice.md) (Action)
 
 Seizing on greed, the toll collector damages a character based on how much gold they're carrying.
 
 For every 500 gold a character is carrying, damage is repeated multiple times.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 8 m (27 ft)
 - AoE: 4 m (13 ft) Radius
 - Recharge: Per turn
 
-[Left Coin Whip](https://bg3.wiki/wiki/Left_Coin_Whip) (Bonus Action)
+[Left Coin Whip](../features/actions/left-coin-whip.md) (Bonus Action)
 
 Whip a target with jingle-jangling fury.
 
@@ -292,7 +292,7 @@ Removing the Toll Collector's left arm makes using this attack impossible.
 - Pushes: 2 m (7 ft)
 - Recharge: Per turn
 
-[Right Coin Whip](https://bg3.wiki/wiki/Right_Coin_Whip) (Bonus Action)
+[Right Coin Whip](../features/actions/right-coin-whip.md) (Bonus Action)
 
 Whip a target with jingle-jangling fury.
 
@@ -302,7 +302,7 @@ Removing the Toll Collector's right arm makes using this attack impossible.
 - Pushes: 2 m (7 ft)
 - Recharge: Per turn
 
-[Summon coin halberd](https://bg3.wiki/wiki/Summon_coin_halberd) (Bonus Action)
+[Summon coin halberd](../features/actions/summon-coin-halberd.md) (Bonus Action)
 
 Summon a coin halberd from a pile of gold to fight alongside you.
 
@@ -313,50 +313,50 @@ The pile of gold is destroyed.
 
 ### Allies
 
-- [Visage of Cowardice](https://bg3.wiki/wiki/Visage_of_Cowardice)
-- [Visage of Greed](https://bg3.wiki/wiki/Visage_of_Greed)
-- [Visage of Guilt](https://bg3.wiki/wiki/Visage_of_Guilt)
-- [Visage of Heartlessness](https://bg3.wiki/wiki/Visage_of_Heartlessness)
-- [Visage of Obedience](https://bg3.wiki/wiki/Visage_of_Obedience)
-- [Visage of Regret](https://bg3.wiki/wiki/Visage_of_Regret)
+- [Visage of Cowardice](visage-of-cowardice.md)
+- [Visage of Greed](visage-of-greed.md)
+- [Visage of Guilt](visage-of-guilt.md)
+- [Visage of Heartlessness](visage-of-heartlessness.md)
+- [Visage of Obedience](visage-of-obedience.md)
+- [Visage of Regret](visage-of-regret.md)
 
 ## Encounter details
 
-- Gerringothe is surrounded by 6 [Grim Visage](https://bg3.wiki/wiki/Grim_Visage)s scattered throughout the building. For each one killed, she will lose 100 of her [Hit Points](https://bg3.wiki/wiki/Hit_Points) and some of her powerful abilities. The piece of coin armour destroyed follows a fixed sequence each time, irrespective of which Visage is killed[2]:
+- Gerringothe is surrounded by 6 [Grim Visage](../races/grim-visage.md)s scattered throughout the building. For each one killed, she will lose 100 of her [Hit Points](../core-rules/hit-points.md) and some of her powerful abilities. The piece of coin armour destroyed follows a fixed sequence each time, irrespective of which Visage is killed[2]:
 
-1. [Coin Vambrace (L)](https://bg3.wiki/wiki/Coin_Vambrace_(L)), disabling [Left Coin Whip](https://bg3.wiki/wiki/Left_Coin_Whip)
-2. [Coin Vambrace (R)](https://bg3.wiki/wiki/Coin_Vambrace_(R)), disabling [Right Coin Whip](https://bg3.wiki/wiki/Right_Coin_Whip)
-3. [Coin Cuisse](https://bg3.wiki/wiki/Coin_Cuisse_(L))
-4. [Coin Cuisse](https://bg3.wiki/wiki/Coin_Cuisse_(R))
-5. [Coin Cuirass](https://bg3.wiki/wiki/Coin_Cuirass)
-6. [Coin Helmet](https://bg3.wiki/wiki/Coin_Helmet)
+1. [Coin Vambrace (L)](../conditions/coin-vambrace-l.md), disabling [Left Coin Whip](../features/actions/left-coin-whip.md)
+2. [Coin Vambrace (R)](../conditions/coin-vambrace-r.md), disabling [Right Coin Whip](../features/actions/right-coin-whip.md)
+3. [Coin Cuisse](../conditions/coin-cuisse-l.md)
+4. [Coin Cuisse](../conditions/coin-cuisse-r.md)
+5. [Coin Cuirass](../conditions/coin-cuirass.md)
+6. [Coin Helmet](../conditions/coin-helmet.md)
 
-- Removing all her armour grants party members with the [Charlatan](https://bg3.wiki/wiki/Charlatan) background the inspiration [Takes One to Know One](https://bg3.wiki/wiki/Charlatan#Takes_One_to_Know_One).
-- Visages have the passive condition [Shadow Visage](https://bg3.wiki/wiki/Shadow_Visage_(condition)) which prevents them from being damaged until the party begins combat. Once the battle has begun, they will teleport up to the 2nd floor and surround the area where Gerringothe patrols.
+- Removing all her armour grants party members with the [Charlatan](../backgrounds/charlatan.md) background the inspiration [Takes One to Know One](../backgrounds/charlatan.md).
+- Visages have the passive condition [Shadow Visage](../conditions/shadow-visage-condition.md) which prevents them from being damaged until the party begins combat. Once the battle has begun, they will teleport up to the 2nd floor and surround the area where Gerringothe patrols.
 - Visages have an unlisted immunity to falling damage.
-- Her large amount of [Hit Points](https://bg3.wiki/wiki/Hit_Points) makes it difficult to defeat her quickly without also targeting the Visages.
-- Gerringothe's [Jealous Avarice](https://bg3.wiki/wiki/Jealous_Avarice) spell deals more damage based on how much gold the target is carrying.
-- As the fight continues, Gerringothe will begin using [Combustible Coins](https://bg3.wiki/wiki/Combustible_Coins) to force the party to be on a constant move. She can also turn larger piles of gold into [Coin Halberds](https://bg3.wiki/wiki/Coin_Halberd) throughout the battle.
+- Her large amount of [Hit Points](../core-rules/hit-points.md) makes it difficult to defeat her quickly without also targeting the Visages.
+- Gerringothe's [Jealous Avarice](../features/actions/jealous-avarice.md) spell deals more damage based on how much gold the target is carrying.
+- As the fight continues, Gerringothe will begin using [Combustible Coins](../features/actions/combustible-coins.md) to force the party to be on a constant move. She can also turn larger piles of gold into [Coin Halberds](coin-halberd.md) throughout the battle.
 
 ### Tactics
 
 - Instead of focusing on Gerringothe, it is better to target the Grim Visages spread throughout the building.
-  - They are all vulnerable to [Psychic](https://bg3.wiki/wiki/Psychic) damage, making certain weapons and Illithid powers particularly effective at dealing with them. Bard's [Dissonant Whispers](https://bg3.wiki/wiki/Dissonant_Whispers) can notably one shot them, especially when upcast.
-  - The Visages are also vulnerable to effects that target the Undead. A 5th level Cleric with [Destroy Undead](https://bg3.wiki/wiki/Destroy_Undead) can potentially destroy or turn multiple Visages at once if they are grouped up together.
-  - It is important to kill two Grim Visages as soon as possible to remove Gerringothe's ability to use [Left Coin Whip](https://bg3.wiki/wiki/Left_Coin_Whip) and [Right Coin Whip](https://bg3.wiki/wiki/Right_Coin_Whip), since these attacks deal substantial damage.
-  - Defeating all six Visages earns the [Charlatan's](https://bg3.wiki/wiki/Charlatan) Inspiration, [Takes One to Know One](https://bg3.wiki/wiki/Charlatan#Takes_One_to_Know_One).
-- Storing the party's gold at camp will minimize the threat of her [Jealous Avarice](https://bg3.wiki/wiki/Jealous_Avarice) which can otherwise easily one-shot party members if they are carrying a few thousand gold.
-- Picking up the piles of [Gold](https://bg3.wiki/wiki/Gold) spread around the building before battle will limit the effective use of [Combustible Coins](https://bg3.wiki/wiki/Combustible_Coins) and deny Gerringothe opportunities to create halberds.
-- [Combustible Coins](https://bg3.wiki/wiki/Combustible_Coins) that are about to detonate can be easily countered by picking up the coins since they won't explode in the party's inventory.
-- Alternatively, the party can instantly kill her (or at least leave her on the verge of death) by sneaking up behind her and using [Shove](https://bg3.wiki/wiki/Shove), [Arrow of Roaring Thunder](https://bg3.wiki/wiki/Arrow_of_Roaring_Thunder), or [Telekinesis](https://bg3.wiki/wiki/Telekinesis) to hurl her out of a nearby window. Depending on how much damage she took, it may still be necessary to kill at least one Grim Visage. This is a fast and easy way to unlock the **"Penny Pincher"** achievement. If pushed out of the southern window to the ground floor and that door has not been unlocked by the Avatar, she will not be able to get back into the building, allowing the party to deal with the visages first. After this, she will be in her helpless form and easily taken out by an arrow from above.
+  - They are all vulnerable to [Psychic](../core-rules/damage-types/psychic.md) damage, making certain weapons and Illithid powers particularly effective at dealing with them. Bard's [Dissonant Whispers](../spells/level-1/dissonant-whispers.md) can notably one shot them, especially when upcast.
+  - The Visages are also vulnerable to effects that target the Undead. A 5th level Cleric with [Destroy Undead](../features/passive/destroy-undead.md) can potentially destroy or turn multiple Visages at once if they are grouped up together.
+  - It is important to kill two Grim Visages as soon as possible to remove Gerringothe's ability to use [Left Coin Whip](../features/actions/left-coin-whip.md) and [Right Coin Whip](../features/actions/right-coin-whip.md), since these attacks deal substantial damage.
+  - Defeating all six Visages earns the [Charlatan's](../backgrounds/charlatan.md) Inspiration, [Takes One to Know One](../backgrounds/charlatan.md).
+- Storing the party's gold at camp will minimize the threat of her [Jealous Avarice](../features/actions/jealous-avarice.md) which can otherwise easily one-shot party members if they are carrying a few thousand gold.
+- Picking up the piles of [Gold](../items/other/gold.md) spread around the building before battle will limit the effective use of [Combustible Coins](../features/actions/combustible-coins.md) and deny Gerringothe opportunities to create halberds.
+- [Combustible Coins](../features/actions/combustible-coins.md) that are about to detonate can be easily countered by picking up the coins since they won't explode in the party's inventory.
+- Alternatively, the party can instantly kill her (or at least leave her on the verge of death) by sneaking up behind her and using [Shove](../features/actions/shove.md), [Arrow of Roaring Thunder](../items/consumables/arrow-of-roaring-thunder.md), or [Telekinesis](../spells/level-5/telekinesis.md) to hurl her out of a nearby window. Depending on how much damage she took, it may still be necessary to kill at least one Grim Visage. This is a fast and easy way to unlock the **"Penny Pincher"** achievement. If pushed out of the southern window to the ground floor and that door has not been unlocked by the Avatar, she will not be able to get back into the building, allowing the party to deal with the visages first. After this, she will be in her helpless form and easily taken out by an arrow from above.
 
 ### Honour mode
 
-In Honour mode, Gerringothe gains [Legendary Action: Sublimation](https://bg3.wiki/wiki/Legendary_Action:_Sublimation), which allows her to try and [Sublimate](https://bg3.wiki/wiki/Sublimation) one of your party members whenever she loses an armour piece. This can happen either by damaging Gerringothe or killing one of her Grim Visages.
+In Honour mode, Gerringothe gains [Legendary Action: Sublimation](../features/passive/legendary-action-sublimation.md), which allows her to try and [Sublimate](../features/actions/sublimation.md) one of your party members whenever she loses an armour piece. This can happen either by damaging Gerringothe or killing one of her Grim Visages.
 
-This reaction can be avoided by staying more than 4 m (13 ft) away from her or by passing a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). On a failure, your party member will be [Turned to Gold](https://bg3.wiki/wiki/Turned_to_Gold) for 4 turns, effectively taking them out of the fight for a while.
+This reaction can be avoided by staying more than 4 m (13 ft) away from her or by passing a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md). On a failure, your party member will be [Turned to Gold](../conditions/turned-to-gold.md) for 4 turns, effectively taking them out of the fight for a while.
 
 ## Notes and references
 
-1. ↑ 1.0 1.1 Gerringothe gains 100 maximum hit points per instance of [Coin Armour](https://bg3.wiki/wiki/Coin_Armour) affecting her.
+1. ↑ 1.0 1.1 Gerringothe gains 100 maximum hit points per instance of [Coin Armour](../features/passive/coin-armour.md) affecting her.
 2. ↑ Killing multiple Visages at once removes only one of her armour.[*verify*]

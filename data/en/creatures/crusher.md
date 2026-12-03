@@ -111,11 +111,11 @@ Male
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
@@ -171,11 +171,11 @@ Male
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
@@ -231,13 +231,13 @@ Male
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
@@ -292,13 +292,13 @@ Male
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -432,7 +432,7 @@ Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Reckless Warcry](https://bg3.wiki/wiki/Reckless_Warcry) (Bonus Action)
+[Reckless Warcry](../features/actions/reckless-warcry.md) (Bonus Action)
 
 Increase your [Strength](../core-rules/abilities/strength.md) by 3, at the cost of decreasing your [Armour Class](../core-rules/armour-class.md) by 1.
 
@@ -444,7 +444,7 @@ Increase your [Strength](../core-rules/abilities/strength.md) by 3, at the cost 
 
 - [Crusher's Ring](../equipment/rings/crushers-ring.md)
 - [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
-- [Spiked Shield](https://bg3.wiki/wiki/Spiked_Shield)
+- [Spiked Shield](../equipment/shields/spiked-shield.md)
 
 ## Speak with Dead
 

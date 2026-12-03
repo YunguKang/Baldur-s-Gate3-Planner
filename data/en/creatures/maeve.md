@@ -38,21 +38,21 @@ Female
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -60,7 +60,7 @@ Female
 
 ### Archetype
 
-[Iron Consul of Bane](https://bg3.wiki/wiki/Iron_Consul_of_Bane)
+[Iron Consul of Bane](iron-consul-of-bane.md)
 
 - Balanced
 - Explorer
@@ -117,11 +117,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Explorer Difficulty Stats
 
@@ -175,11 +175,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Technical
 
@@ -203,7 +203,7 @@ Female
 
 `BG_Guard`
 
-**Feloguard Maeve** is a [wood half-elf](https://bg3.wiki/wiki/Wood_half-elf) who can be encountered in the [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) workshop in the [Lower City](https://bg3.wiki/wiki/Lower_City) of the [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), in [Act Three](https://bg3.wiki/wiki/Act_Three) of the game, while following through the quest [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys).
+**Feloguard Maeve** is a [wood half-elf](https://bg3.wiki/wiki/Wood_half-elf) who can be encountered in the [Felogyr's Fireworks](../locations/felogyrs-fireworks.md) workshop in the [Lower City](../locations/lower-city.md) of the [Baldur's Gate](../locations/baldurs-gate.md), in [Act Three](../quests/acts/act-three.md) of the game, while following through the quest [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md).
 
 > “ You're not going to find Uncle Felogyr up there - he's literally not alive. „
 
@@ -213,33 +213,33 @@ Female
 
 ### Act Three
 
-Feloguard Maeve can be encountered on the first floor of [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks). She guards the stairs to the second floor of the pyrotechnics shop.
+Feloguard Maeve can be encountered on the first floor of [Felogyr's Fireworks](../locations/felogyrs-fireworks.md). She guards the stairs to the second floor of the pyrotechnics shop.
 
-The term *"feloguard"* is unique, it cannot be found elsewhere in the game. It corresponds with the name of the establishment. However, Maeve herself features stats and most abilities of another type of [Bane](https://bg3.wiki/wiki/Bane_(deity)) followers - an [Iron Consul of Bane](https://bg3.wiki/wiki/Iron_Consul_of_Bane).
+The term *"feloguard"* is unique, it cannot be found elsewhere in the game. It corresponds with the name of the establishment. However, Maeve herself features stats and most abilities of another type of [Bane](bane-deity.md) followers - an [Iron Consul of Bane](iron-consul-of-bane.md).
 
-As the [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys) quest cannot be ultimately resolved in a peaceful way, Maeve joins the fight as soon as she notices any ill commotion, siding with the followers of Bane, who reside on the second floor of the building. She remains at the ground floor and attacks the party along with other Felogyr's employees.
+As the [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md) quest cannot be ultimately resolved in a peaceful way, Maeve joins the fight as soon as she notices any ill commotion, siding with the followers of Bane, who reside on the second floor of the building. She remains at the ground floor and attacks the party along with other Felogyr's employees.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Spear](https://bg3.wiki/wiki/Spear)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Spear](../equipment/weapons/spear.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Voice of Command](https://bg3.wiki/wiki/Voice_of_Command) (Bonus Action)
+[Voice of Command](../features/actions/voice-of-command.md) (Bonus Action)
 
-Command an ally in the Dark Lord's name, letting them channel [Bane's Wrath](https://bg3.wiki/wiki/Bane%27s_Wrath).
+Command an ally in the Dark Lord's name, letting them channel [Bane's Wrath](../spells/level-4/banes-wrath.md).
 
 - Range: 9 m (30 ft)
 
 ### Loot
 
-- [Spear](https://bg3.wiki/wiki/Spear)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
+- [Spear](../equipment/weapons/spear.md)
+- [Plate Armour](../equipment/armour/plate-armour.md)
 
 ## Related quests
 
-- [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys)
+- [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md)

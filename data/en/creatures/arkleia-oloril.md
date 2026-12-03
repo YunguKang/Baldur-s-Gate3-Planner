@@ -34,29 +34,29 @@ Flaming Fist Quartermaster
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -110,7 +110,7 @@ Flaming Fist Quartermaster
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -160,7 +160,7 @@ Flaming Fist Quartermaster
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -210,7 +210,7 @@ Flaming Fist Quartermaster
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -240,7 +240,7 @@ Flaming Fist Quartermaster
 
 `WYR_FlamingFist_Quartermaster_Trade`
 
-**Arkleia Oloril** is the quartermaster of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist).[1] She appears in [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Arkleia Oloril** is the quartermaster of the [Flaming Fist](../lore/flaming-fist.md).[1] She appears in [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ The people used to respect the Fist. Now they call for the Steel Watch. Hmph. „
 
@@ -250,7 +250,7 @@ Flaming Fist Quartermaster
 
 ### Act Three
 
-Arkleia Oloril appears in the Flaming Fist Office, in the off-limits section guarded by a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature)), accompanied by [Manip Cragbender](https://bg3.wiki/wiki/Cragbender).
+Arkleia Oloril appears in the Flaming Fist Office, in the off-limits section guarded by a [Steel Watcher](steel-watcher-creature.md), accompanied by [Manip Cragbender](cragbender.md).
 
 When the party first approach her, Quartermaster Oloril grumpily tells them to clear off. However, she can be convinced to act as a trader, and shows her stock of goods if the interacting party member uses one of following dialogue options:[2]
 
@@ -262,26 +262,26 @@ When the party first approach her, Quartermaster Oloril grumpily tells them to c
 - [DETECT THOUGHTS] *Seek the cause of her sour mood.*
   - Steel Watchers make me uneasy. A good weapon in my palm would put my mind at rest.
 
-If the conversing character uses either [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) or a [Potion of Mind Reading](https://bg3.wiki/wiki/Potion_of_Mind_Reading), they learn Arkleia is in a bad mood, ruefully considering the Steel Watchers that take over various duties of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). If the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) is destroyed, Arkleia then speaks of the automatons with gloating scorn and hopes the people will take their woes to the Fist once again.[4]
+If the conversing character uses either [Detect Thoughts](../spells/level-2/detect-thoughts.md) or a [Potion of Mind Reading](../items/consumables/potion-of-mind-reading.md), they learn Arkleia is in a bad mood, ruefully considering the Steel Watchers that take over various duties of the [Flaming Fist](../lore/flaming-fist.md). If the [Steel Watch Foundry](../locations/steel-watch-foundry.md) is destroyed, Arkleia then speaks of the automatons with gloating scorn and hopes the people will take their woes to the Fist once again.[4]
 
 ## Store
 
 *Corresponds to `WYR_ArmouryQuartermaster` and `WYR_FlamingFist_Quartermaster_Trade`*
 
-- [Arrow of Aberration Slaying](https://bg3.wiki/wiki/Arrow_of_Aberration_Slaying)
-- [Arrow of Dragon Slaying](https://bg3.wiki/wiki/Arrow_of_Dragon_Slaying)
-- [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets)
-- [Arrow of Transposition](https://bg3.wiki/wiki/Arrow_of_Transposition)
+- [Arrow of Aberration Slaying](../items/consumables/arrow-of-aberration-slaying.md)
+- [Arrow of Dragon Slaying](../items/consumables/arrow-of-dragon-slaying.md)
+- [Arrow of Many Targets](../items/consumables/arrow-of-many-targets.md)
+- [Arrow of Transposition](../items/consumables/arrow-of-transposition.md)
 
 ## Companion approval and Inspiration
 
 - Convincing Arkleia to show you her stock: +1 +1 +1 +1 +1 +1 +1 +1 +1 +1
 - Attacking Arkleia: -1 -1 -1 +1 +1 -1 -1
-- Convincing Arkleia Oloril to trade earns the Inspiration event [Nothing's Not for Sale](https://bg3.wiki/wiki/Charlatan#Nothing's_Not_for_Sale) ([Charlatan](https://bg3.wiki/wiki/Charlatan) background).
+- Convincing Arkleia Oloril to trade earns the Inspiration event [Nothing's Not for Sale](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background).
 
 ## Notes and references
 
 1. ↑ Despite belonging to the Flaming Fist, Arkleia Oloril has the stats of a level 1 human commoner and is armed with only a common Shortsword.
-2. ↑ While being human herself, throughout the dialogue (and if her thoughts are read) Arkleia curses both [Gortash](https://bg3.wiki/wiki/Enver_Gortash) and the Steel Watch in Infernal, calling them *"mragreshem"*. This word is otherwise only used within the game by tieflings and, according to various devnotes in dialogue files, can be roughly translated as *"shithead"*. Additionally, if Arkleia is intimidated into offering her wares, she comments on the Steel Watch failing to protect her afterwards.
+2. ↑ While being human herself, throughout the dialogue (and if her thoughts are read) Arkleia curses both [Gortash](enver-gortash.md) and the Steel Watch in Infernal, calling them *"mragreshem"*. This word is otherwise only used within the game by tieflings and, according to various devnotes in dialogue files, can be roughly translated as *"shithead"*. Additionally, if Arkleia is intimidated into offering her wares, she comments on the Steel Watch failing to protect her afterwards.
 3. ↑ Dialogue file: [Act3/Wyrm/WYR_WyrmRock_Quartermaster](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_WyrmRock_Quartermaster.html)
-4. ↑ When the battle against Gortash is initiated, she is the only Flaming Fist in the area who is merely [Temporarily Hostile](https://bg3.wiki/wiki/Temporarily_Hostile). If she is [Knocked Out](https://bg3.wiki/wiki/Knocked_Out_(Temporary)) with [Non-Lethal Attacks](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks) during this battle, she becomes neutral after long resting and can still be traded with.
+4. ↑ When the battle against Gortash is initiated, she is the only Flaming Fist in the area who is merely [Temporarily Hostile](../conditions/temporarily-hostile.md). If she is [Knocked Out](../conditions/knocked-out-temporary.md) with [Non-Lethal Attacks](../features/passive/toggle-non-lethal-attacks.md) during this battle, she becomes neutral after long resting and can still be traded with.

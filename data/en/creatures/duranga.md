@@ -31,33 +31,33 @@ wiki_categories:
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Archetype
 
-[Flaming Fist Healer](https://bg3.wiki/wiki/Flaming_Fist_Healer)
+[Flaming Fist Healer](flaming-fist-healer.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 - Balanced
 - Explorer
@@ -111,10 +111,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Explorer Difficulty Stats
 
@@ -164,10 +164,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Tactician Difficulty Stats
 
@@ -217,10 +217,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Technical
 
@@ -236,69 +236,69 @@ wiki_categories:
 
 `NPC_FlamingFist_Melee_Cleric`
 
-**Fist Healer Duranga** is a [dwarven](https://bg3.wiki/wiki/Dwarf) healer and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). She can be found on the streets of the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist Healer Duranga** is a [dwarven](../races/dwarf.md) healer and a member of the [Flaming Fist](../lore/flaming-fist.md). She can be found on the streets of the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-Fist **Duranga** is patrolling the streets of the Lower City with [Fist Brandella](https://bg3.wiki/wiki/Brandella), [Fist Okralope](https://bg3.wiki/wiki/Okralope) and a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature)). Their route runs forth and back from the [Stormshore Armoury](https://bg3.wiki/wiki/Stormshore_Armoury), across the square in front of the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) and to the crossroads near the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) (approximately from X: -16 Y: -21 to X: -31 Y: -85).
+Fist **Duranga** is patrolling the streets of the Lower City with [Fist Brandella](brandella.md), [Fist Okralope](okralope.md) and a [Steel Watcher](steel-watcher-creature.md). Their route runs forth and back from the [Stormshore Armoury](../locations/stormshore-armoury.md), across the square in front of the [Sorcerous Sundries](../locations/sorcerous-sundries.md) and to the crossroads near the [Devil's Fee](../locations/devils-fee.md) (approximately from X: -16 Y: -21 to X: -31 Y: -85).
 
-Duranga and her fellow Fists do not respond to any attempts to speak with them, regardless of whether the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) is intact or destroyed.
+Duranga and her fellow Fists do not respond to any attempts to speak with them, regardless of whether the [Steel Watch Foundry](../locations/steel-watch-foundry.md) is intact or destroyed.
 
 ## Combat
 
 ### Attacks and actions
 
-[Aid](https://bg3.wiki/wiki/Aid) (Action + Level 4 Spell Slot)
+[Aid](../spells/level-2/aid.md) (Action + Level 4 Spell Slot)
 
-Bolster your allies with toughness and resolve to heal and increase their [Hit Points](https://bg3.wiki/wiki/Hit_Points) maximum.
+Bolster your allies with toughness and resolve to heal and increase their [Hit Points](../core-rules/hit-points.md) maximum.
 
 - Range: Self
 - AoE: 9 m (30 ft) Radius
 
-[Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions) (Action + Level 2 Spell Slot)
+[Calm Emotions](../spells/level-2/calm-emotions.md) (Action + Level 2 Spell Slot)
 
-[Humanoids](https://bg3.wiki/wiki/Humanoids) can't be [Charmed](https://bg3.wiki/wiki/Charmed), [Frightened](https://bg3.wiki/wiki/Frightened), or become enraged.*[[See: Bugs](https://bg3.wiki/wiki/Calm_Emotions#Bugs)]*
+[Humanoids](https://bg3.wiki/wiki/Humanoids) can't be [Charmed](../conditions/charmed.md), [Frightened](../conditions/frightened.md), or become enraged.*[[See: Bugs](../spells/level-2/calm-emotions.md)]*
 
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
-[Command: Grovel](https://bg3.wiki/wiki/Command:_Grovel) (Action + Level 4 Spell Slot)
+[Command: Grovel](../spells/level-1/command-grovel.md) (Action + Level 4 Spell Slot)
 
-Command a creature to fall [Prone](https://bg3.wiki/wiki/Prone) immediately and do nothing else.
+Command a creature to fall [Prone](../conditions/prone.md) immediately and do nothing else.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Crusader's Mantle](https://bg3.wiki/wiki/Crusader%27s_Mantle) (Action + Level 4 Spell Slot)
+[Crusader's Mantle](../spells/level-3/crusaders-mantle.md) (Action + Level 4 Spell Slot)
 
-Radiate a holy power that emboldens you and nearby allies. Their weapon attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+Radiate a holy power that emboldens you and nearby allies. Their weapon attacks deal an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage.
 
 - Range: Self
 - AoE: 9 m (30 ft) Radius
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Warhammer](https://bg3.wiki/wiki/Warhammer)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Warhammer](../equipment/weapons/warhammer.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Mass Cure Wounds](https://bg3.wiki/wiki/Mass_Cure_Wounds) (Action + Level 5 Spell Slot)
+[Mass Cure Wounds](../spells/level-5/mass-cure-wounds.md) (Action + Level 5 Spell Slot)
 
 Unleash a soothing hum of energy that heals you and nearby allies.
 
 - Range: 18 m (60 ft)
 
-[Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) (Action)
+[Sacred Flame](../spells/level-0/sacred-flame.md) (Action)
 
 Engulf a target in a flame-like radiance.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Metal Shield](https://bg3.wiki/wiki/Metal_Shield)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
-- [Warhammer](https://bg3.wiki/wiki/Warhammer)
+- [Metal Shield](../equipment/shields/metal-shield.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
+- [Warhammer](../equipment/weapons/warhammer.md)

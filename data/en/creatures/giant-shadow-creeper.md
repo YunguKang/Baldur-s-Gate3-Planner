@@ -32,11 +32,11 @@ wiki_categories:
 
 ### Type
 
-[Plant](https://bg3.wiki/wiki/Plant)
+[Plant](../races/plant.md)
 
 ### Race
 
-[Plant](https://bg3.wiki/wiki/Plant)
+[Plant](../races/plant.md)
 
 - Balanced
 - Explorer
@@ -82,8 +82,8 @@ wiki_categories:
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
 ## Explorer Difficulty Stats
 
@@ -125,8 +125,8 @@ wiki_categories:
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
 ## Tactician Difficulty Stats
 
@@ -168,8 +168,8 @@ wiki_categories:
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
 ## Technical
 
@@ -185,39 +185,39 @@ wiki_categories:
 
 `ShadowVine_Giant`
 
-A **Giant Shadow Creeper** is a [plant](https://bg3.wiki/wiki/Plant) creature which can be found in [Act Two](https://bg3.wiki/wiki/Act_Two). It is a larger version of the [Shadow Creeper](https://bg3.wiki/wiki/Shadow_Creeper).
+A **Giant Shadow Creeper** is a [plant](../races/plant.md) creature which can be found in [Act Two](../quests/acts/act-two.md). It is a larger version of the [Shadow Creeper](shadow-creeper.md).
 
 ## Involvement
 
-These large sentient vines are always hostile. Two emerge from the ground to attack the party, if [Isobel](https://bg3.wiki/wiki/Isobel) is killed and [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) is condemned to the shadow curse.
+These large sentient vines are always hostile. Two emerge from the ground to attack the party, if [Isobel](isobel.md) is killed and [Last Light Inn](../locations/last-light-inn.md) is condemned to the shadow curse.
 
 ## Combat
 
 ### Attacks and actions
 
-[Cursed Thorns (Giant Shadow Creeper)](https://bg3.wiki/wiki/Cursed_Thorns_(Giant_Shadow_Creeper)) (Bonus Action)
+[Cursed Thorns (Giant Shadow Creeper)](../features/actions/cursed-thorns-giant-shadow-creeper.md) (Bonus Action)
 
 Whip a target.
 
 - Range: 6 m (20 ft)
 
-[Merciless Crush](https://bg3.wiki/wiki/Merciless_Crush) (Action)
+[Merciless Crush](../features/actions/merciless-crush.md) (Action)
 
-Crush a foe and make them [Prone](https://bg3.wiki/wiki/Prone), unless they make a successful Dexterity save, which also halves the damage.
+Crush a foe and make them [Prone](../conditions/prone.md), unless they make a successful Dexterity save, which also halves the damage.
 
 On a successful save, the target still takes half damage.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 6 m (20 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Needlestorm](https://bg3.wiki/wiki/Needlestorm) (Action)
+[Needlestorm](../features/actions/needlestorm.md) (Action)
 
 The Giant Shadow Vine shoots shadow needles from the hole in its bark.
 
 On a successful save, the target still takes half damage.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 14 m (47 ft) Radius
 - Recharge: Per combat

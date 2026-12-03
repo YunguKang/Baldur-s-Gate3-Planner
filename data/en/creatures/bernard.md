@@ -39,25 +39,25 @@ Guardian of the Enchanted Tower
 
 ### Family
 
-[Lenore De Hurst](https://bg3.wiki/wiki/Lenore_De_Hurst) (creator)
+[Lenore De Hurst](../characters/lenore-de-hurst.md) (creator)
 
 ### Hometown
 
-[Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower)
+[Arcane Tower](../locations/arcane-tower.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Construct](https://bg3.wiki/wiki/Construct)
+[Construct](construct.md)
 
 ### Race
 
-[Automaton](https://bg3.wiki/wiki/Automaton)
+[Automaton](../races/automaton.md)
 
 - Balanced
 - Explorer
@@ -120,9 +120,9 @@ Guardian of the Enchanted Tower
 
 ## Features
 
-- [**Multiattack: Static Discharge**](https://bg3.wiki/wiki/Multiattack:_Static_Discharge)[Multiattack](https://bg3.wiki/wiki/Multiattack_(Bernard)) enemies under his [Static Discharge Aura](https://bg3.wiki/wiki/Static_Discharge_Aura_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Overcharge**](https://bg3.wiki/wiki/Overcharge)Chance to [Stun](https://bg3.wiki/wiki/Stunned_(condition)) the wielder, unless it is a [Construct](https://bg3.wiki/wiki/Construct).
+- [**Multiattack: Static Discharge**](../features/passive/multiattack-static-discharge.md)[Multiattack](../features/actions/multiattack-bernard.md) enemies under his [Static Discharge Aura](https://bg3.wiki/wiki/Static_Discharge_Aura_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Overcharge**](../features/passive/overcharge.md)Chance to [Stun](../conditions/stunned.md) the wielder, unless it is a [Construct](construct.md).
 
 ## Explorer Difficulty Stats
 
@@ -180,9 +180,9 @@ Guardian of the Enchanted Tower
 
 ## Features
 
-- [**Multiattack: Static Discharge**](https://bg3.wiki/wiki/Multiattack:_Static_Discharge)[Multiattack](https://bg3.wiki/wiki/Multiattack_(Bernard)) enemies under his [Static Discharge Aura](https://bg3.wiki/wiki/Static_Discharge_Aura_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Overcharge**](https://bg3.wiki/wiki/Overcharge)Chance to [Stun](https://bg3.wiki/wiki/Stunned_(condition)) the wielder, unless it is a [Construct](https://bg3.wiki/wiki/Construct).
+- [**Multiattack: Static Discharge**](../features/passive/multiattack-static-discharge.md)[Multiattack](../features/actions/multiattack-bernard.md) enemies under his [Static Discharge Aura](https://bg3.wiki/wiki/Static_Discharge_Aura_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Overcharge**](../features/passive/overcharge.md)Chance to [Stun](../conditions/stunned.md) the wielder, unless it is a [Construct](construct.md).
 
 ## Tactician Difficulty Stats
 
@@ -240,11 +240,11 @@ Guardian of the Enchanted Tower
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Magical Plate**](https://bg3.wiki/wiki/Magical_Plate_(-1))All incoming damage is reduced by 1
-- [**Multiattack: Static Discharge**](https://bg3.wiki/wiki/Multiattack:_Static_Discharge)[Multiattack](https://bg3.wiki/wiki/Multiattack_(Bernard)) enemies under his [Static Discharge Aura](https://bg3.wiki/wiki/Static_Discharge_Aura_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Overcharge**](https://bg3.wiki/wiki/Overcharge)Chance to [Stun](https://bg3.wiki/wiki/Stunned_(condition)) the wielder, unless it is a [Construct](https://bg3.wiki/wiki/Construct).
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Magical Plate**](../features/passive/magical-plate-1.md)All incoming damage is reduced by 1
+- [**Multiattack: Static Discharge**](../features/passive/multiattack-static-discharge.md)[Multiattack](../features/actions/multiattack-bernard.md) enemies under his [Static Discharge Aura](https://bg3.wiki/wiki/Static_Discharge_Aura_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Overcharge**](../features/passive/overcharge.md)Chance to [Stun](../conditions/stunned.md) the wielder, unless it is a [Construct](construct.md).
 
 ## Honour Difficulty Stats
 
@@ -302,16 +302,16 @@ Guardian of the Enchanted Tower
 
 ## Conditions
 
-- [**Legendary Action: Leaping Static**](https://bg3.wiki/wiki/Legendary_Action:_Leaping_Static_(condition))• Bernard can fire [Leaping Static](https://bg3.wiki/wiki/Leaping_Static) at the first foe that attacks it each round.
+- [**Legendary Action: Leaping Static**](../conditions/legendary-action-leaping-static-condition.md)• Bernard can fire [Leaping Static](../features/actions/leaping-static.md) at the first foe that attacks it each round.
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Legendary Action: Leaping Static**](https://bg3.wiki/wiki/Legendary_Action:_Leaping_Static)Once per round, Bernard can spend a Legendary Action to immediately launch [Leaping Static](https://bg3.wiki/wiki/Leaping_Static) at a foe after being attacked.
-- [**Magical Plate**](https://bg3.wiki/wiki/Magical_Plate_(-1))All incoming damage is reduced by 1
-- [**Multiattack: Static Discharge**](https://bg3.wiki/wiki/Multiattack:_Static_Discharge)[Multiattack](https://bg3.wiki/wiki/Multiattack_(Bernard)) enemies under his [Static Discharge Aura](https://bg3.wiki/wiki/Static_Discharge_Aura_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Overcharge**](https://bg3.wiki/wiki/Overcharge)Chance to [Stun](https://bg3.wiki/wiki/Stunned_(condition)) the wielder, unless it is a [Construct](https://bg3.wiki/wiki/Construct).
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Legendary Action: Leaping Static**](../features/passive/legendary-action-leaping-static.md)Once per round, Bernard can spend a Legendary Action to immediately launch [Leaping Static](../features/actions/leaping-static.md) at a foe after being attacked.
+- [**Magical Plate**](../features/passive/magical-plate-1.md)All incoming damage is reduced by 1
+- [**Multiattack: Static Discharge**](../features/passive/multiattack-static-discharge.md)[Multiattack](../features/actions/multiattack-bernard.md) enemies under his [Static Discharge Aura](https://bg3.wiki/wiki/Static_Discharge_Aura_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Overcharge**](../features/passive/overcharge.md)Chance to [Stun](../conditions/stunned.md) the wielder, unless it is a [Construct](construct.md).
 
 ## Technical
 
@@ -335,19 +335,19 @@ Guardian of the Enchanted Tower
 
 `UND_Tower_AutomatonCorpse`
 
-**Bernard** is the [Construct](https://bg3.wiki/wiki/Construct) guardian of the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) in the [Underdark](https://bg3.wiki/wiki/Underdark). Created by the tower's owner, [Lenore De Hurst](https://bg3.wiki/wiki/Lenore_De_Hurst), Bernard was designed for both protection and companionship.
+**Bernard** is the [Construct](construct.md) guardian of the [Arcane Tower](../locations/arcane-tower.md) in the [Underdark](../locations/underdark.md). Created by the tower's owner, [Lenore De Hurst](../characters/lenore-de-hurst.md), Bernard was designed for both protection and companionship.
 
 > “ New sounds through damp and dark oppression break / Is it the foe, that foul, contemptuous heel? „
 
-— Bernard, quoting from [The Roads to Darkness](https://bg3.wiki/wiki/The_Roads_to_Darkness)
+— Bernard, quoting from [The Roads to Darkness](../items/books/the-roads-to-darkness.md)
 
 ## Involvement
 
 ### Act One
 
-Created by the former resident of the tower, [Lenore De Hurst](https://bg3.wiki/wiki/Lenore_De_Hurst), Bernard guards the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) on the top level and wields the [Light of Creation](https://bg3.wiki/wiki/Light_of_Creation).
+Created by the former resident of the tower, [Lenore De Hurst](../characters/lenore-de-hurst.md), Bernard guards the [Arcane Tower](../locations/arcane-tower.md) on the top level and wields the [Light of Creation](../equipment/weapons/light-of-creation.md).
 
-**Bernard** speaks only in poetry. If a party member has read the book, [The Roads to Darkness](https://bg3.wiki/wiki/The_Roads_to_Darkness) on a desk in the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) third floor / bedroom, they get the option to respond in kind with *"Or art thou friend, a rescue from my lonely wake?"*. Optionally a party member can answer in other ways, only one of which causes Bernard to become hostile: *"There is light in every living thing. / It's crawling t'wards the surface to survive."* Bards have an optional DC 18 [History](https://bg3.wiki/wiki/History) [Check](https://bg3.wiki/wiki/Ability_check) to remember / unlock all verses from the play.
+**Bernard** speaks only in poetry. If a party member has read the book, [The Roads to Darkness](../items/books/the-roads-to-darkness.md) on a desk in the [Arcane Tower](../locations/arcane-tower.md) third floor / bedroom, they get the option to respond in kind with *"Or art thou friend, a rescue from my lonely wake?"*. Optionally a party member can answer in other ways, only one of which causes Bernard to become hostile: *"There is light in every living thing. / It's crawling t'wards the surface to survive."* Bards have an optional DC 18 [History](../core-rules/skills/history.md) [Check](../core-rules/abilities.md) to remember / unlock all verses from the play.
 
 If a party member replies to Bernard with the appropriate line from the play, it acknowledges them as its master. It is then possible to speak additional lines from the play which causes Bernard to take certain actions:
 
@@ -355,34 +355,34 @@ If a party member replies to Bernard with the appropriate line from the play, it
 
 | Line | Action | Required book |
 |---|---|---|
-| *"How can I trust? How will I ever know? / How can I show myself, my darkest me?"* | Bernard gives [Guiding Light](https://bg3.wiki/wiki/Guiding_Light) to the player character. | [Threadbare Book](https://bg3.wiki/wiki/Threadbare_Book) (first floor / greenhouse) |
-| *"These empty sheets are all that's left of you. / The last of all the thoughtless gifts you gave."* | Bernard gives the player character a [Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing). | [Patched Parchment](https://bg3.wiki/wiki/Patched_Parchment) (table next to Bernard, fourth floor) |
-| *"The silence stretches on - I'm all alone. / Please, can I hold your hands, for just a while?"* | Bernard hugs the player character and reassure them. It speaks as if the player character is Lenore. | [Torn-Out Paper](https://bg3.wiki/wiki/Torn-Out_Paper) (third floor / bedroom) |
-| *"Or art thou friend, a rescue from my lonely wake?"* | Bernard acknowledges the player character as their master, and remains passive. | [The Roads to Darkness](https://bg3.wiki/wiki/The_Roads_to_Darkness) (third floor / bedroom) |
-| *"There is a light in every living thing. / It's crawling t'wards the surface to survive."* | Bernard and the nearby [Animated Armours](https://bg3.wiki/wiki/Animated_Armour) become hostile and attack. | [Evil's Ascent](https://bg3.wiki/wiki/Evil%27s_Ascent) (second floor / main entrance, marked as Dusty Book before reading it) |
+| *"How can I trust? How will I ever know? / How can I show myself, my darkest me?"* | Bernard gives [Guiding Light](../equipment/rings/guiding-light.md) to the player character. | [Threadbare Book](../items/books/threadbare-book.md) (first floor / greenhouse) |
+| *"These empty sheets are all that's left of you. / The last of all the thoughtless gifts you gave."* | Bernard gives the player character a [Potion of Greater Healing](../items/consumables/potion-of-greater-healing.md). | [Patched Parchment](../items/books/patched-parchment.md) (table next to Bernard, fourth floor) |
+| *"The silence stretches on - I'm all alone. / Please, can I hold your hands, for just a while?"* | Bernard hugs the player character and reassure them. It speaks as if the player character is Lenore. | [Torn-Out Paper](../items/books/torn-out-paper.md) (third floor / bedroom) |
+| *"Or art thou friend, a rescue from my lonely wake?"* | Bernard acknowledges the player character as their master, and remains passive. | [The Roads to Darkness](../items/books/the-roads-to-darkness.md) (third floor / bedroom) |
+| *"There is a light in every living thing. / It's crawling t'wards the surface to survive."* | Bernard and the nearby [Animated Armours](https://bg3.wiki/wiki/Animated_Armour) become hostile and attack. | [Evil's Ascent](../items/books/evils-ascent.md) (second floor / main entrance, marked as Dusty Book before reading it) |
 
-Choosing any of the first three responses grants the [Heart of the Creator](https://bg3.wiki/wiki/Entertainer#Heart_of_the_Creator) to characters with the [Entertainer](https://bg3.wiki/wiki/Entertainer) background.
+Choosing any of the first three responses grants the [Heart of the Creator](../backgrounds/entertainer.md) to characters with the [Entertainer](../backgrounds/entertainer.md) background.
 
 ### Act Three
 
-An [Automaton Component](https://bg3.wiki/wiki/Automaton_Component), which appears to be Bernard's head, is on a table in the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry). The head cannot be interacted with but the Narrator briefly comments on it. A note next to the head states that a scouting party from [Ketheric Thorm's](https://bg3.wiki/wiki/Ketheric_Thorm) army found it at the [Arcane Tower](https://bg3.wiki/wiki/Arcane_Tower) and delivered it for research.
+An [Automaton Component](../items/other/automaton-component.md), which appears to be Bernard's head, is on a table in the [Steel Watch Foundry](../locations/steel-watch-foundry.md). The head cannot be interacted with but the Narrator briefly comments on it. A note next to the head states that a scouting party from [Ketheric Thorm's](ketheric-thorm.md) army found it at the [Arcane Tower](../locations/arcane-tower.md) and delivered it for research.
 
 ## Combat
 
 ### Attacks and actions
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Bernard)) (Action) – [Light of Creation](https://bg3.wiki/wiki/Light_of_Creation)
+[Multiattack](../features/actions/multiattack-bernard.md) (Action) – [Light of Creation](../equipment/weapons/light-of-creation.md)
 
 Aim multiple attacks at a target.
 
 - Range: 2.5 m (8 ft)
 - Recharge: Per turn
 
-[Static Overdrive](https://bg3.wiki/wiki/Static_Overdrive) (Bonus Action)
+[Static Overdrive](../features/actions/static-overdrive.md) (Bonus Action)
 
 Emanate a static discharge that buffs nearby constructs and hurts all others.
 
-Nearby constructs deal an additional 2d4 [Lightning](https://bg3.wiki/wiki/Lightning) to weapon attacks. All others take 2d8 [Lightning](https://bg3.wiki/wiki/Lightning) per turn and can't take reactions.
+Nearby constructs deal an additional 2d4 [Lightning](../core-rules/damage-types/lightning.md) to weapon attacks. All others take 2d8 [Lightning](../core-rules/damage-types/lightning.md) per turn and can't take reactions.
 
 - Range: Self
 - AoE: 6 m (20 ft) Radius
@@ -390,28 +390,28 @@ Nearby constructs deal an additional 2d4 [Lightning](https://bg3.wiki/wiki/Light
 
 #### Honour Mode
 
-[Legendary Action: Leaping Static](https://bg3.wiki/wiki/Legendary_Action:_Leaping_Static)
+[Legendary Action: Leaping Static](../features/passive/legendary-action-leaping-static.md)
 
-Once per round, Bernard can spend a Legendary Action to immediately launch [Leaping Static](https://bg3.wiki/wiki/Leaping_Static) at a foe after being attacked.
+Once per round, Bernard can spend a Legendary Action to immediately launch [Leaping Static](../features/actions/leaping-static.md) at a foe after being attacked.
 
-[Leaping Static](https://bg3.wiki/wiki/Leaping_Static)
+[Leaping Static](../features/actions/leaping-static.md)
 
-Strike an attacker with lightning, dealing 3d8 [Lightning](https://bg3.wiki/wiki/Lightning). Three more bolts will leap from the target, electrifying as many as three other characters within 6 m (20 ft).
+Strike an attacker with lightning, dealing 3d8 [Lightning](../core-rules/damage-types/lightning.md). Three more bolts will leap from the target, electrifying as many as three other characters within 6 m (20 ft).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
 ### Allies
 
-- 4x [Animated Armour](https://bg3.wiki/wiki/Animated_Armour_(creature)) (on *Explorer* and *Balanced* difficulty)
+- 4x [Animated Armour](animated-armour-creature.md) (on *Explorer* and *Balanced* difficulty)
 
 OR
 
-- 6x [Animated Armour](https://bg3.wiki/wiki/Animated_Armour_(creature)) (on *Tactician* and *Honour* difficulty)
+- 6x [Animated Armour](animated-armour-creature.md) (on *Tactician* and *Honour* difficulty)
 
 ### Notable loot
 
-- [Antique Key](https://bg3.wiki/wiki/Antique_Key)
-- [Guiding Light](https://bg3.wiki/wiki/Guiding_Light), if not given through conversation.
-- [Light of Creation](https://bg3.wiki/wiki/Light_of_Creation)
+- [Antique Key](../items/other/antique-key.md)
+- [Guiding Light](../equipment/rings/guiding-light.md), if not given through conversation.
+- [Light of Creation](../equipment/weapons/light-of-creation.md)

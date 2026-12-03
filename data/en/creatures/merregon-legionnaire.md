@@ -39,15 +39,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 ### Race
 
-[Merregon](https://bg3.wiki/wiki/Merregon)
+[Merregon](../races/merregon.md)
 
 - Balanced
 - Explorer
@@ -105,14 +105,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Infernal Legion**](https://bg3.wiki/wiki/Infernal_Legion_(condition))When within 20 m (67 ft) of another creature wearing a merregon's mask, [Strength](https://bg3.wiki/wiki/Strength) increases by 1 and [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) decrease by 1 per nearby mask.
+- [**Infernal Legion**](../conditions/infernal-legion-condition.md)When within 20 m (67 ft) of another creature wearing a merregon's mask, [Strength](../core-rules/abilities/strength.md) increases by 1 and [Intelligence](../core-rules/abilities/intelligence.md), [Wisdom](../core-rules/abilities/wisdom.md), and [Charisma](../core-rules/abilities/charisma.md) decrease by 1 per nearby mask.
 
 ## Features
 
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -166,14 +166,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Infernal Legion**](https://bg3.wiki/wiki/Infernal_Legion_(condition))When within 20 m (67 ft) of another creature wearing a merregon's mask, [Strength](https://bg3.wiki/wiki/Strength) increases by 1 and [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) decrease by 1 per nearby mask.
+- [**Infernal Legion**](../conditions/infernal-legion-condition.md)When within 20 m (67 ft) of another creature wearing a merregon's mask, [Strength](../core-rules/abilities/strength.md) increases by 1 and [Intelligence](../core-rules/abilities/intelligence.md), [Wisdom](../core-rules/abilities/wisdom.md), and [Charisma](../core-rules/abilities/charisma.md) decrease by 1 per nearby mask.
 
 ## Features
 
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -227,17 +227,17 @@ wiki_categories:
 
 ## Conditions
 
-- [**Infernal Legion**](https://bg3.wiki/wiki/Infernal_Legion_(condition))When within 20 m (67 ft) of another creature wearing a merregon's mask, [Strength](https://bg3.wiki/wiki/Strength) increases by 1 and [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) decrease by 1 per nearby mask.
+- [**Infernal Legion**](../conditions/infernal-legion-condition.md)When within 20 m (67 ft) of another creature wearing a merregon's mask, [Strength](../core-rules/abilities/strength.md) increases by 1 and [Intelligence](../core-rules/abilities/intelligence.md), [Wisdom](../core-rules/abilities/wisdom.md), and [Charisma](../core-rules/abilities/charisma.md) decrease by 1 per nearby mask.
 
 ## Features
 
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sentinel: Opportunity Advantage**](https://bg3.wiki/wiki/Sentinel:_Opportunity_Advantage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
-- [**Sentinel: Snare**](https://bg3.wiki/wiki/Sentinel:_Snare)When you hit a creature with an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), it can no longer move for the rest of its turn.
-- [**Sentinel: Vengeance**](https://bg3.wiki/wiki/Sentinel:_Vengeance)When an enemy within melee range attacks an ally, you can use a [Reaction](https://bg3.wiki/wiki/Reaction) to make a weapon attack against that enemy.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sentinel: Opportunity Advantage**](../features/passive/sentinel-opportunity-advantage.md)You have [Advantage](../core-rules/advantage.md) on [Opportunity Attacks](../features/passive/opportunity-attack.md).
+- [**Sentinel: Snare**](../features/passive/sentinel-snare.md)When you hit a creature with an [Opportunity Attack](../features/passive/opportunity-attack.md), it can no longer move for the rest of its turn.
+- [**Sentinel: Vengeance**](../features/passive/sentinel-vengeance.md)When an enemy within melee range attacks an ally, you can use a [Reaction](../core-rules/resources.md) to make a weapon attack against that enemy.
 
 ## Technical
 
@@ -275,31 +275,31 @@ wiki_categories:
 
 `EQP_Merregon_Halberd`
 
-**Merregon Legionnaire** is a [Merregon](https://bg3.wiki/wiki/Merregon) creature in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Merregon Legionnaire** is a [Merregon](../races/merregon.md) creature in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Overview
 
 ### Act One
 
-One Merregon Legionnaire is in a locked room in [Grymforge](https://bg3.wiki/wiki/Grymforge), accompanied by three [Hellsboar (creature)](https://bg3.wiki/wiki/Hellsboar_(creature)). It attacks on sight. The door can be opened by passing a DC 18 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) or using the [Tarnished Silver Key](https://bg3.wiki/wiki/Tarnished_Silver_Key).
+One Merregon Legionnaire is in a locked room in [Grymforge](../locations/grymforge.md), accompanied by three [Hellsboar (creature)](hellsboar-creature.md). It attacks on sight. The door can be opened by passing a DC 18 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) or using the [Tarnished Silver Key](../items/other/tarnished-silver-key.md).
 
 ### Act Two
 
-Several other Merregon Legionnaires and a [Hoarding Merregon](https://bg3.wiki/wiki/Hoarding_Merregon) are participants in [Yurgir's](https://bg3.wiki/wiki/Yurgir) ambush in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar). If Yurgir is pacified, they move to lounge beside a campfire at X: -664 Y: -760.
+Several other Merregon Legionnaires and a [Hoarding Merregon](hoarding-merregon.md) are participants in [Yurgir's](yurgir.md) ambush in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md). If Yurgir is pacified, they move to lounge beside a campfire at X: -664 Y: -760.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Merregon Halberd](https://bg3.wiki/wiki/Merregon_Halberd)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Merregon Halberd](../equipment/weapons/merregon-halberd.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-When surrounded in melee, it can also use [Arrow of Roaring Thunder](https://bg3.wiki/wiki/Arrow_of_Roaring_Thunder) even though it does not carry any sort of bow.
+When surrounded in melee, it can also use [Arrow of Roaring Thunder](../items/consumables/arrow-of-roaring-thunder.md) even though it does not carry any sort of bow.
 
 ### Loot
 
-- [Devilfoil Mask](https://bg3.wiki/wiki/Devilfoil_Mask)
-- [Merregon Halberd](https://bg3.wiki/wiki/Merregon_Halberd)
+- [Devilfoil Mask](../equipment/headwear/devilfoil-mask.md)
+- [Merregon Halberd](../equipment/weapons/merregon-halberd.md)

@@ -105,7 +105,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Sanctuary**](https://bg3.wiki/wiki/Sanctuary_(condition))Can't be targeted by attacks or spells, ends when attacking another creature.
+- [**Sanctuary**](../conditions/sanctuary-condition.md)Can't be targeted by attacks or spells, ends when attacking another creature.
 
 ## Features
 
@@ -163,7 +163,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Sanctuary**](https://bg3.wiki/wiki/Sanctuary_(condition))Can't be targeted by attacks or spells, ends when attacking another creature.
+- [**Sanctuary**](../conditions/sanctuary-condition.md)Can't be targeted by attacks or spells, ends when attacking another creature.
 
 ## Features
 
@@ -221,7 +221,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Sanctuary**](https://bg3.wiki/wiki/Sanctuary_(condition))Can't be targeted by attacks or spells, ends when attacking another creature.
+- [**Sanctuary**](../conditions/sanctuary-condition.md)Can't be targeted by attacks or spells, ends when attacking another creature.
 
 ## Features
 
@@ -249,7 +249,7 @@ wiki_categories:
 
 `BG_Guard`
 
-**Mortarch Gracie Scyre** is a human [cleric](../classes/cleric.md) in the [Graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)) in [Baldur's Gate 3](../meta/baldurs-gate-3.md). She is a devotee of [Kelemvor](../lore/deities.md) and manages the graveyard.
+**Mortarch Gracie Scyre** is a human [cleric](../classes/cleric.md) in the [Graveyard](../locations/graveyard-lower-city.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md). She is a devotee of [Kelemvor](../lore/deities.md) and manages the graveyard.
 
 > “ Breath it in - the damp. The decay. The smell is sweeter than roses - for death is a gift worth cherishing. „
 
@@ -261,9 +261,9 @@ Gracie patrols the graveyard to prevent anyone from disturbing the dead. If a pa
 
 She also reacts to other things which the party does in the graveyard:
 
-- If a party member teaches [Nina Dortmell](https://bg3.wiki/wiki/Nina_Dortmell) how to revive her deceased brother, she joins the party in combat to defeat [Garret Dortmell](https://bg3.wiki/wiki/Garret_Dortmell) and the other undead. Afterwards she scolds the party and asks them to leave. Alternatively, if a party member convinces Nina to give up on reviving her brother, she praises them. She can also be told about Nina, after which she herself convinces Nina to give up on reviving her brother. She offers Nina to help her through the mourning process each night. Afterwards, she thanks the party for alerting her.
-- If a party member digs up [Bugthimble](https://bg3.wiki/wiki/Bugthimble), she joins the party in combat against her and her fellow Kobolds. Afterwards she thanks the party for their help.
-- If a party member persuades [Ulkov Sully](https://bg3.wiki/wiki/Ulkov_Sully) to make a coffin for [Anita](https://bg3.wiki/wiki/Anita_Fischer) and [Elias Fischer](https://bg3.wiki/wiki/Elias_Fischer), she praises the party for their kindness.
+- If a party member teaches [Nina Dortmell](nina-dortmell.md) how to revive her deceased brother, she joins the party in combat to defeat [Garret Dortmell](garret-dortmell.md) and the other undead. Afterwards she scolds the party and asks them to leave. Alternatively, if a party member convinces Nina to give up on reviving her brother, she praises them. She can also be told about Nina, after which she herself convinces Nina to give up on reviving her brother. She offers Nina to help her through the mourning process each night. Afterwards, she thanks the party for alerting her.
+- If a party member digs up [Bugthimble](bugthimble.md), she joins the party in combat against her and her fellow Kobolds. Afterwards she thanks the party for their help.
+- If a party member persuades [Ulkov Sully](ulkov-sully.md) to make a coffin for [Anita](anita-fischer.md) and [Elias Fischer](elias-fischer.md), she praises the party for their kindness.
 
 ## Combat
 
@@ -275,7 +275,7 @@ Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Spirit Guardians: Radiant](https://bg3.wiki/wiki/Spirit_Guardians_(Radiant)) (Action + Level 4 Spell Slot)
+[Spirit Guardians: Radiant](../spells/level-3/spirit-guardians-radiant.md) (Action + Level 4 Spell Slot)
 
 Call forth spirits to protect the area around you.
 
@@ -285,7 +285,7 @@ Nearby enemies take 3d8 [Radiant](../core-rules/damage-types/radiant.md) damage 
 - Range: Self
 - AoE: 3 m (10 ft) Radius
 
-[Spiritual Weapon: Maul](https://bg3.wiki/wiki/Spiritual_Weapon:_Maul) (Bonus Action + Level 2 Spell Slot)
+[Spiritual Weapon: Maul](../spells/level-2/spiritual-weapon-maul.md) (Bonus Action + Level 2 Spell Slot)
 
 Create a floating, spectral maul.
 
@@ -302,11 +302,11 @@ Pray to [Turn](../conditions/turned.md) all undead that can see you.
 
 ### Loot
 
-- [Ancient Mausoleum Key](https://bg3.wiki/wiki/Ancient_Mausoleum_Key)
+- [Ancient Mausoleum Key](../items/other/ancient-mausoleum-key.md)
 - [Breastplate](../equipment/armour/breastplate.md)
-- [Shield +1](https://bg3.wiki/wiki/Shield_%2B1)
+- [Shield +1](../equipment/shields/shield-plus-1.md)
 - [Warhammer](../equipment/weapons/warhammer.md)
 
 ## Related literature
 
-- [Kelemvor's Mercy](https://bg3.wiki/wiki/Kelemvor's_Mercy)
+- [Kelemvor's Mercy](../items/books/kelemvors-mercy.md)

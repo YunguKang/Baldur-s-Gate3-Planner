@@ -36,21 +36,21 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -95,9 +95,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -135,9 +135,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -153,7 +153,7 @@ Male
 
 `Halfling_Commoner`
 
-**Nonabune** is a [strongheart halfling](https://bg3.wiki/wiki/Halfling#Strongheart_Halfling)[1] walking by the docks east of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) in the [Lower City](https://bg3.wiki/wiki/Lower_City).[2]
+**Nonabune** is a [strongheart halfling](../races/halfling.md)[1] walking by the docks east of [Philgrave's Mansion](../locations/philgraves-mansion.md) in the [Lower City](../locations/lower-city.md).[2]
 
 > “ Someone said those fish monsters exist because of the stuff we dump in the harbour. Maybe we should start dumping more... „
 
@@ -161,13 +161,13 @@ Male
 
 ## Involvement
 
-Nonabune is initially seen walking on the beach next to [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion), his path only a few steps away from where [Old Troutman](https://bg3.wiki/wiki/Old_Troutman) sells fish.
+Nonabune is initially seen walking on the beach next to [Philgrave's Mansion](../locations/philgraves-mansion.md), his path only a few steps away from where [Old Troutman](old-troutman.md) sells fish.
 
-Should the [Sahuagin](https://bg3.wiki/wiki/Sahuagin) attack the docks and Nonabune survive, he has a completely ecstatic and joyful reaction in the wake of what happened. He believes the events that unfolded will make for a great story, and improvises on the spot a name for it: *"When Fish Fight Back*"[3][4].
+Should the [Sahuagin](sahuagin.md) attack the docks and Nonabune survive, he has a completely ecstatic and joyful reaction in the wake of what happened. He believes the events that unfolded will make for a great story, and improvises on the spot a name for it: *"When Fish Fight Back*"[3][4].
 
 ## Notes and references
 
-1. ↑ Nonabune is one of only two [strongheart halflings](https://bg3.wiki/wiki/Halfling#Strongheart_Halfling) in the entirety of the game. • The other strongheart halfling being [Robbin Datherswick](https://bg3.wiki/wiki/Robbin_Datherswick), a customer of [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) and secret [Banite](https://bg3.wiki/wiki/Bane_(deity)).<br>• Despite being a strongheart halfling, Nonabune does not have the Poison Resistance as he should.
+1. ↑ Nonabune is one of only two [strongheart halflings](../races/halfling.md) in the entirety of the game. • The other strongheart halfling being [Robbin Datherswick](robbin-datherswick.md), a customer of [Felogyr's Fireworks](../locations/felogyrs-fireworks.md) and secret [Banite](bane-deity.md).<br>• Despite being a strongheart halfling, Nonabune does not have the Poison Resistance as he should.
 2. ↑ Nonabune has a developer comment in the code that is shared with all nearby NPCs in the docks area, simply describing him as "POTENTIAL SIMPLE CHARACTER".
 3. ↑ *"That. Was. Incredible! And just think what a story it'd make: 'When Fish Fight Back'!"* - Nonabune
 4. ↑ *"I mean, if 'When Fish Fight Back' doesn't tickle your fancy, how about... I don't know. That was the best one, to be honest."* - Nonabune

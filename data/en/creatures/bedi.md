@@ -287,17 +287,17 @@ Male
 
 #### Follow the Convoy
 
-If the party reach the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) through the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass), Bedi is a short jog away from the entry point, on the edge of the [Shadow Curse](../lore/shadow-curse.md) and on the lookout for potential threats. His small group of [Absolutists](../unsorted/absolute.md) is led by fellow half-orc [Kansif](https://bg3.wiki/wiki/Kansif), and he is joined by the goblins [Brawler Vez](https://bg3.wiki/wiki/Vez), [Warrior Gronag](https://bg3.wiki/wiki/Gronag), and [Sharp-Eye Lora](https://bg3.wiki/wiki/Lora_(goblin)).
+If the party reach the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) through the [Mountain Pass](../locations/mountain-pass.md), Bedi is a short jog away from the entry point, on the edge of the [Shadow Curse](../lore/shadow-curse.md) and on the lookout for potential threats. His small group of [Absolutists](../unsorted/absolute.md) is led by fellow half-orc [Kansif](kansif.md), and he is joined by the goblins [Brawler Vez](vez.md), [Warrior Gronag](gronag.md), and [Sharp-Eye Lora](lora-goblin.md).
 
-Speaking with Kansif gives the party the opportunity to initiate [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy) by playing the [Spider's Lyre](https://bg3.wiki/wiki/Spider's_Lyre), which summons [Kar'niss](https://bg3.wiki/wiki/Kar'niss). The party can attack Bedi and the cultists or follow the convoy to [Moonrise Towers](../locations/moonrise-towers.md).
+Speaking with Kansif gives the party the opportunity to initiate [Follow the Convoy](../quests/follow-the-convoy.md) by playing the [Spider's Lyre](../items/other/spiders-lyre.md), which summons [Kar'niss](karniss.md). The party can attack Bedi and the cultists or follow the convoy to [Moonrise Towers](../locations/moonrise-towers.md).
 
 #### Ambush
 
-Following the cultists takes them and the party through the [Ruined Battlefield](../locations/ruined-battlefield.md), where a nearby group of [Harpers](https://bg3.wiki/wiki/Harpers) lay in wait to ambush the convoy in an attempt to acquire Kar'niss' [Moonlantern](../equipment/weapons/moonlantern.md). The Harpers immediately attack the convoy on sight, but momentarily give the party a chance to change sides and attack Kansif and the other cultists, which advances [Seek Protection from the Shadow Curse](https://bg3.wiki/wiki/Seek_Protection_from_the_Shadow_Curse). Otherwise, siding with the [Absolutists](../unsorted/absolute.md) allows the party to [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers), while siding with the Harpers leads to Bedi's death and has [Branthos](https://bg3.wiki/wiki/Branthos) refer the party to [Last Light Inn](../locations/last-light-inn.md).
+Following the cultists takes them and the party through the [Ruined Battlefield](../locations/ruined-battlefield.md), where a nearby group of [Harpers](../lore/harpers.md) lay in wait to ambush the convoy in an attempt to acquire Kar'niss' [Moonlantern](../equipment/weapons/moonlantern.md). The Harpers immediately attack the convoy on sight, but momentarily give the party a chance to change sides and attack Kansif and the other cultists, which advances [Seek Protection from the Shadow Curse](../quests/seek-protection-from-the-shadow-curse.md). Otherwise, siding with the [Absolutists](../unsorted/absolute.md) allows the party to [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md), while siding with the Harpers leads to Bedi's death and has [Branthos](branthos.md) refer the party to [Last Light Inn](../locations/last-light-inn.md).
 
 Alternatively, if the party reach the Shadow-Cursed Lands through [Grymforge](../locations/grymforge.md), the party encounter Bedi and the convoy for the first time mid-transit, with or without a Harper escort. The party can either ambush the convoy and seize the [Moonlantern](../equipment/weapons/moonlantern.md), let them pass, or convince Kar'niss to give them the Moonlantern. If they wait a little longer before attacking, Kar'niss slays Lora for venturing towards where the party and Harpers are hiding.
 
-Convincing the cultists to part with the Moonlantern results in them walking into the [Shadow Curse](../lore/shadow-curse.md), only to be found later in the center of [Reithwin](https://bg3.wiki/wiki/Reithwin) as [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)). They are automatically hostile to the party in this form and can only be fought.
+Convincing the cultists to part with the Moonlantern results in them walking into the [Shadow Curse](../lore/shadow-curse.md), only to be found later in the center of [Reithwin](https://bg3.wiki/wiki/Reithwin) as [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md). They are automatically hostile to the party in this form and can only be fought.
 
 #### Arriving at Moonrise Towers
 
@@ -323,7 +323,7 @@ Make a melee attack with your off-hand weapon.
 
 [Rage: Wolf Heart](../features/actions/rage-wolf-heart.md) (Bonus Action + Rage Charge)
 
-Enter a [Rage](https://bg3.wiki/wiki/Rage:_Wolf_Heart_(condition)) so inciting it spurs on you allies.
+Enter a [Rage](../conditions/rage-wolf-heart-condition.md) so inciting it spurs on you allies.
 
 You can use [Inciting Howl](../features/actions/inciting-howl.md), and your allies have [Advantage](../core-rules/advantage.md) on melee [Attack Rolls](../core-rules/attacks.md) against enemies within 2 m (7 ft) of you.
 
@@ -347,11 +347,11 @@ The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md
 
 ### Allies
 
-- [Brawler Vez](https://bg3.wiki/wiki/Vez)
-- [Kansif](https://bg3.wiki/wiki/Kansif)
-- [Kar'niss](https://bg3.wiki/wiki/Kar'niss)
-- [Sharp-Eye Lora](https://bg3.wiki/wiki/Lora_(goblin))
-- [Warrior Gronag](https://bg3.wiki/wiki/Gronag)
+- [Brawler Vez](vez.md)
+- [Kansif](kansif.md)
+- [Kar'niss](karniss.md)
+- [Sharp-Eye Lora](lora-goblin.md)
+- [Warrior Gronag](gronag.md)
 
 ### Loot
 
@@ -362,13 +362,13 @@ The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md
 
 ## Related quests
 
-- [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy)
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Seek Protection from the Shadow Curse](https://bg3.wiki/wiki/Seek_Protection_from_the_Shadow_Curse)
+- [Follow the Convoy](../quests/follow-the-convoy.md)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Seek Protection from the Shadow Curse](../quests/seek-protection-from-the-shadow-curse.md)
 
 ## Notes and references
 
 1. ↑ Devnotes denote Bedi to be a relatively new recruit that does not guard his tongue well. This is in contrast to Kansif, who is said to be a solemn leader, and a stoic, honourable [half-orc](../races/half-orc.md).<br>Devnotes:<br>*Kansif is the solemn leaderm, the other half orc is a relatively new recruit and doesn't guard his tongue too well.*<br>*Player approaches Kansif (a stoic, honourable male half-orc)*
 2. ↑ *"Stink of dead gods and dust. This ruin is scarcely worthy of our Absolute."*
 3. ↑ *"Her cathedral will stand in the city, True Soul. On the bones of all Baldurians."*
-4. ↑ Dialogue with [Kansif](https://bg3.wiki/wiki/Kansif):<br>*"I wonder what this place looked like in its glory."* - Bedi<br>*"This is its glory."* - Kansif<br>*"Still. I bet Ketheric changed his wall hangings as often as his gods."*<br>*"Careful. The General has excellent hearing, I'm told."*<br>*"...right."*
+4. ↑ Dialogue with [Kansif](kansif.md):<br>*"I wonder what this place looked like in its glory."* - Bedi<br>*"This is its glory."* - Kansif<br>*"Still. I bet Ketheric changed his wall hangings as often as his gods."*<br>*"Careful. The General has excellent hearing, I'm told."*<br>*"...right."*

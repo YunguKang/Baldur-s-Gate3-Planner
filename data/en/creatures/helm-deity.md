@@ -40,7 +40,7 @@ The Watcher<br>God of Guardians
 
 > “ Honour. Duty. She brought me back to Helm - she saved my life. „
 
-— [Helm-Embossed Journal](https://bg3.wiki/wiki/Helm-Embossed_Journal)
+— [Helm-Embossed Journal](../items/books/helm-embossed-journal.md)
 
 ## Overview
 
@@ -50,12 +50,12 @@ This deity can be selected by all player character [Clerics](../classes/cleric.m
 
 ## Blessings
 
-- [Helm's Protection](https://bg3.wiki/wiki/Helm's_Protection)
+- [Helm's Protection](../features/passive/helms-protection.md)
 
 ## Related characters
 
 - [Adrielle](adrielle.md)
-- [Valeria](https://bg3.wiki/wiki/Valeria)
+- [Valeria](valeria.md)
 
 ## Related locations
 
@@ -63,11 +63,11 @@ This deity can be selected by all player character [Clerics](../classes/cleric.m
 
 ## Related items
 
-- [Hellrider's Pride](https://bg3.wiki/wiki/Hellrider's_Pride)
+- [Hellrider's Pride](../equipment/handwear/hellriders-pride.md)
 
 ## Related literature
 
-- [Helm-Embossed Journal](https://bg3.wiki/wiki/Helm-Embossed_Journal)
-- [Lessons of Helm](https://bg3.wiki/wiki/Lessons_of_Helm)
-- [Tear-stained letter](https://bg3.wiki/wiki/Tear-stained_letter)
-- [The Hag's Bane](https://bg3.wiki/wiki/The_Hag's_Bane)
+- [Helm-Embossed Journal](../items/books/helm-embossed-journal.md)
+- [Lessons of Helm](../items/books/lessons-of-helm.md)
+- [Tear-stained letter](../items/books/tear-stained-letter.md)
+- [The Hag's Bane](../items/books/the-hags-bane.md)

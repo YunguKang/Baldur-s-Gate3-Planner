@@ -31,15 +31,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -93,7 +93,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -143,7 +143,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -193,7 +193,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -217,12 +217,12 @@ Male
 
 `None`
 
-**Allymer** is a [human](https://bg3.wiki/wiki/Human) commoner in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Allymer** is a [human](../races/human.md) commoner in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
-Allymer is between [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) and [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). He is actively reading what looks to be the [Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette) and cannot be interacted with.[1]
+Allymer is between [Stormshore Tabernacle](../locations/stormshore-tabernacle.md) and [Elfsong Tavern](../locations/elfsong-tavern.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md). He is actively reading what looks to be the [Baldur's Mouth Gazette](../items/other/baldurs-mouth-gazette.md) and cannot be interacted with.[1]
 
 ## Notes
 
-1. ↑ Together with [Gasselblad](https://bg3.wiki/wiki/Gasselblad) and [Hoogy Slone](https://bg3.wiki/wiki/Hoogy_Slone) these NPCs seem different compared to usual named characters around [Lower City](https://bg3.wiki/wiki/Lower_City) in that their figures can be hovered over but cannot be interacted with.
+1. ↑ Together with [Gasselblad](gasselblad.md) and [Hoogy Slone](hoogy-slone.md) these NPCs seem different compared to usual named characters around [Lower City](../locations/lower-city.md) in that their figures can be hovered over but cannot be interacted with.

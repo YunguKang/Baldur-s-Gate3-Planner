@@ -36,21 +36,21 @@ Female
 
 ### Family
 
-[Fyl Baragezian](https://bg3.wiki/wiki/Fyl_Baragezian) *(husband)*<br>[Charl Baragezian](https://bg3.wiki/wiki/Charl_Baragezian) *(son)*
+[Fyl Baragezian](fyl-baragezian.md) *(husband)*<br>[Charl Baragezian](charl-baragezian.md) *(son)*
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -104,7 +104,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -154,7 +154,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -204,7 +204,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -220,7 +220,7 @@ Female
 
 `Human_Commoner`
 
-**Nonah Baragezian** is a human refugee who appears just after entering [Rivington](https://bg3.wiki/wiki/Rivington).
+**Nonah Baragezian** is a human refugee who appears just after entering [Rivington](../locations/rivington.md).
 
 > “ We told our son that this is a holiday to spare him the truth. We don't have homes to go back to. „
 
@@ -228,7 +228,7 @@ Female
 
 ## Involvement
 
-Nonah Baragezian is a refugee near the [Rivington](https://bg3.wiki/wiki/Rivington) waypoint. She is trying to persuade her recalcitrant son [Charl Baragezian](https://bg3.wiki/wiki/Charl_Baragezian) to continue their journey to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) by promising sweets. Her husband [Fyl Baragezian](https://bg3.wiki/wiki/Fyl_Baragezian) is trying to convince Charl as well.
+Nonah Baragezian is a refugee near the [Rivington](../locations/rivington.md) waypoint. She is trying to persuade her recalcitrant son [Charl Baragezian](charl-baragezian.md) to continue their journey to [Baldur's Gate](../locations/baldurs-gate.md) by promising sweets. Her husband [Fyl Baragezian](fyl-baragezian.md) is trying to convince Charl as well.
 
 ## Idle banter
 

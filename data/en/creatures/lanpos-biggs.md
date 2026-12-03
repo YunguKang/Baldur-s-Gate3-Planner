@@ -39,25 +39,25 @@ Male
 
 ### Faction
 
-[Church of Gond](https://bg3.wiki/wiki/Church_of_Gond)
+[Church of Gond](gond.md)
 
 ### Family
 
-[Manser Biggs](https://bg3.wiki/wiki/Manser_Biggs) *(husband)*<br>[Grindo Biggs](https://bg3.wiki/wiki/Grindo_Biggs) *(son)*<br>[Hastar Biggs](https://bg3.wiki/wiki/Hastar_Biggs) *(son)*
+[Manser Biggs](manser-biggs.md) *(husband)*<br>[Grindo Biggs](grindo-biggs.md) *(son)*<br>[Hastar Biggs](hastar-biggs.md) *(son)*
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -115,14 +115,14 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -172,14 +172,14 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -229,14 +229,14 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -260,21 +260,21 @@ Male
 
 `None`
 
-**Gondian Lanpos Biggs** is a dead member of the [Church of Gond](https://bg3.wiki/wiki/Church_of_Gond) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Gondian Lanpos Biggs** is a dead member of the [Church of Gond](gond.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-Lanpos' corpse can be found in the lab level of the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) at X: -1948 Y: 422. If using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead), he reveals that the banites forced his husband [Manser Biggs](https://bg3.wiki/wiki/Manser_Biggs) to beat him to death, because he discovered their sons [Grindo](https://bg3.wiki/wiki/Grindo_Biggs) and [Hastar](https://bg3.wiki/wiki/Hastar_Biggs) are held captive in the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne).
+Lanpos' corpse can be found in the lab level of the [Steel Watch Foundry](../locations/steel-watch-foundry.md) at X: -1948 Y: 422. If using [Speak with Dead](../spells/level-3/speak-with-dead.md), he reveals that the banites forced his husband [Manser Biggs](manser-biggs.md) to beat him to death, because he discovered their sons [Grindo](grindo-biggs.md) and [Hastar](hastar-biggs.md) are held captive in the [Iron Throne](../locations/iron-throne.md).
 
 ### Loot
 
-- [Parchment (Steel Watch Foundry)](https://bg3.wiki/wiki/Parchment_(Steel_Watch_Foundry))
+- [Parchment (Steel Watch Foundry)](../items/books/parchment-steel-watch-foundry.md)
 
 ## Speak with Dead
 
-Lanpos Biggs can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Lanpos Biggs can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 
@@ -298,15 +298,15 @@ Lanpos Biggs can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak
 
 - How do I disable the Steel Watch?
   -
-    - **Gondian Lanpos Biggs**: [Toobin](https://bg3.wiki/wiki/Zanner_Toobin)... only Toobin knows...
+    - **Gondian Lanpos Biggs**: [Toobin](zanner-toobin.md)... only Toobin knows...
 
 ## Related literature
 
-- [Poem for Lanpos](https://bg3.wiki/wiki/Poem_for_Lanpos)
+- [Poem for Lanpos](../items/books/poem-for-lanpos.md)
 
 ## Related quests
 
-- [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians)
+- [Save the Gondians](../quests/save-the-gondians.md)
 
 ## Notes and references
 

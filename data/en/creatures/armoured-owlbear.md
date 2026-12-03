@@ -36,11 +36,11 @@ Large
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Owlbear](https://bg3.wiki/wiki/Owlbear)
+[Owlbear](owlbear.md)
 
 - Balanced
 - Explorer
@@ -94,15 +94,15 @@ Large
 
 ## Conditions
 
-- [**Dammon's Special Brew**](https://bg3.wiki/wiki/Dammon%27s_Special_Brew)• Dammon's concoction enrages the owlbear.
-- [**Induced Rage**](https://bg3.wiki/wiki/Induced_Rage)• The mix of chemicals has thrown the Owlbear into a fit of rage. It is stronger, jumps further, gains a multiattack, and can rupture the earth.<br>• The Owlbear receives 4d8 [Healing](https://bg3.wiki/wiki/Healing) every turn if below 105 [hit points](https://bg3.wiki/wiki/Hit_points).<br>• The Owlbear has +2 [Strength](https://bg3.wiki/wiki/Strength).
+- [**Dammon's Special Brew**](../conditions/dammons-special-brew.md)• Dammon's concoction enrages the owlbear.
+- [**Induced Rage**](../conditions/induced-rage.md)• The mix of chemicals has thrown the Owlbear into a fit of rage. It is stronger, jumps further, gains a multiattack, and can rupture the earth.<br>• The Owlbear receives 4d8 [Healing](../core-rules/healing.md) every turn if below 105 [hit points](../core-rules/hit-points.md).<br>• The Owlbear has +2 [Strength](../core-rules/abilities/strength.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Magical Plate**](https://bg3.wiki/wiki/Magical_Plate_(-2))All incoming damage is reduced by 2.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Skittish**](https://bg3.wiki/wiki/Skittish)Will flee for 2 turns when badly hurt.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Magical Plate**](../features/passive/magical-plate-2.md)All incoming damage is reduced by 2.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Skittish**](../features/passive/skittish.md)Will flee for 2 turns when badly hurt.
 
 ## Explorer Difficulty Stats
 
@@ -152,15 +152,15 @@ Large
 
 ## Conditions
 
-- [**Dammon's Special Brew**](https://bg3.wiki/wiki/Dammon%27s_Special_Brew)• Dammon's concoction enrages the owlbear.
-- [**Induced Rage**](https://bg3.wiki/wiki/Induced_Rage)• The mix of chemicals has thrown the Owlbear into a fit of rage. It is stronger, jumps further, gains a multiattack, and can rupture the earth.<br>• The Owlbear receives 4d8 [Healing](https://bg3.wiki/wiki/Healing) every turn if below 105 [hit points](https://bg3.wiki/wiki/Hit_points).<br>• The Owlbear has +2 [Strength](https://bg3.wiki/wiki/Strength).
+- [**Dammon's Special Brew**](../conditions/dammons-special-brew.md)• Dammon's concoction enrages the owlbear.
+- [**Induced Rage**](../conditions/induced-rage.md)• The mix of chemicals has thrown the Owlbear into a fit of rage. It is stronger, jumps further, gains a multiattack, and can rupture the earth.<br>• The Owlbear receives 4d8 [Healing](../core-rules/healing.md) every turn if below 105 [hit points](../core-rules/hit-points.md).<br>• The Owlbear has +2 [Strength](../core-rules/abilities/strength.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Magical Plate**](https://bg3.wiki/wiki/Magical_Plate_(-2))All incoming damage is reduced by 2.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Skittish**](https://bg3.wiki/wiki/Skittish)Will flee for 2 turns when badly hurt.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Magical Plate**](../features/passive/magical-plate-2.md)All incoming damage is reduced by 2.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Skittish**](../features/passive/skittish.md)Will flee for 2 turns when badly hurt.
 
 ## Tactician Difficulty Stats
 
@@ -210,15 +210,15 @@ Large
 
 ## Conditions
 
-- [**Dammon's Special Brew**](https://bg3.wiki/wiki/Dammon%27s_Special_Brew)• Dammon's concoction enrages the owlbear.
-- [**Induced Rage**](https://bg3.wiki/wiki/Induced_Rage)• The mix of chemicals has thrown the Owlbear into a fit of rage. It is stronger, jumps further, gains a multiattack, and can rupture the earth.<br>• The Owlbear receives 4d8 [Healing](https://bg3.wiki/wiki/Healing) every turn if below 105 [hit points](https://bg3.wiki/wiki/Hit_points).<br>• The Owlbear has +2 [Strength](https://bg3.wiki/wiki/Strength).
+- [**Dammon's Special Brew**](../conditions/dammons-special-brew.md)• Dammon's concoction enrages the owlbear.
+- [**Induced Rage**](../conditions/induced-rage.md)• The mix of chemicals has thrown the Owlbear into a fit of rage. It is stronger, jumps further, gains a multiattack, and can rupture the earth.<br>• The Owlbear receives 4d8 [Healing](../core-rules/healing.md) every turn if below 105 [hit points](../core-rules/hit-points.md).<br>• The Owlbear has +2 [Strength](../core-rules/abilities/strength.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Magical Plate**](https://bg3.wiki/wiki/Magical_Plate_(-2))All incoming damage is reduced by 2.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Skittish**](https://bg3.wiki/wiki/Skittish)Will flee for 2 turns when badly hurt.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Magical Plate**](../features/passive/magical-plate-2.md)All incoming damage is reduced by 2.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Skittish**](../features/passive/skittish.md)Will flee for 2 turns when badly hurt.
 
 ## Technical
 
@@ -234,48 +234,48 @@ Large
 
 `Owlbear_Armoured`
 
-Through Dammon's special brew, the [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub) is transformed into the **Armoured Owlbear**.
+Through Dammon's special brew, the [Owlbear Cub](owlbear-cub.md) is transformed into the **Armoured Owlbear**.
 
 | “ | Your owlbear cub - all grown up and ready to rage, wearing full armour. | „ |
 |---|---|---|
 
 ## Involvement
 
-The Armoured Owlbear can be summoned via [Gather Your Allies (class action)](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) to fight alongside the party during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain). In order to use this ability, the party must successfully recruit the [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub) and [Dammon](https://bg3.wiki/wiki/Dammon) must survive until the end the of the game.
+The Armoured Owlbear can be summoned via [Gather Your Allies (class action)](../features/actions/gather-your-allies-class-action.md) to fight alongside the party during [Confront the Elder Brain](../quests/confront-the-elder-brain.md). In order to use this ability, the party must successfully recruit the [Owlbear Cub](owlbear-cub.md) and [Dammon](dammon.md) must survive until the end the of the game.
 
 ## Combat
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Owlbear)) (Action)
+[Claws](../features/actions/claws-owlbear.md) (Action)
 
 Lash out with deadly claws and push the target back 1.5 m (5 ft).
 
 - Melee: 1.5 m (5 ft)
 - Pushes: 1.5 m (5 ft)
 
-[Rupture](https://bg3.wiki/wiki/Rupture) (Action)
+[Rupture](../features/actions/rupture.md) (Action)
 
 Rupture the earth, causing debris to tear through nearby objects and creatures.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 4 m (13 ft) Radius
 - Pushes: 3 m (10 ft)
 
-[Crushing Flight](https://bg3.wiki/wiki/Crushing_Flight_(Owlbear_Wild_Shape)) (Bonus Action + Movement Speed)
+[Crushing Flight](../features/actions/crushing-flight-owlbear-wild-shape.md) (Bonus Action + Movement Speed)
 
-Leap at a target to bite it and knock it [Prone](https://bg3.wiki/wiki/Prone).
+Leap at a target to bite it and knock it [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 21 m (70 ft)
 - AoE: 3 m (10 ft) Radius
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Owlbear)) (Action)
+[Multiattack](../features/actions/multiattack-owlbear.md) (Action)
 
-Aim multiple attacks at a target. If the second attack hits, the target is pushed back 1.5 m (5 ft) and knocked [Prone](https://bg3.wiki/wiki/Prone).
+Aim multiple attacks at a target. If the second attack hits, the target is pushed back 1.5 m (5 ft) and knocked [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - Pushes: 1.5 m (5 ft)
 - Recharge: Per turn

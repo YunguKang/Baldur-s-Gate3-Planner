@@ -36,15 +36,15 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Archetype
 
-[Veteran Raider](https://bg3.wiki/wiki/Veteran_Raider)
+[Veteran Raider](veteran-raider.md)
 
 - Balanced
 - Explorer
@@ -106,10 +106,10 @@ Medium
 
 ## Features
 
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Crossbow Expert: Wounding**](https://bg3.wiki/wiki/Crossbow_Expert:_Wounding)Your [Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Crossbow Expert: Wounding**](../features/passive/crossbow-expert-wounding.md)Your [Piercing Shot](../features/actions/piercing-shot.md) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -167,10 +167,10 @@ Medium
 
 ## Features
 
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Crossbow Expert: Wounding**](https://bg3.wiki/wiki/Crossbow_Expert:_Wounding)Your [Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Crossbow Expert: Wounding**](../features/passive/crossbow-expert-wounding.md)Your [Piercing Shot](../features/actions/piercing-shot.md) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -228,10 +228,10 @@ Medium
 
 ## Features
 
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Crossbow Expert: Wounding**](https://bg3.wiki/wiki/Crossbow_Expert:_Wounding)Your [Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Crossbow Expert: Wounding**](../features/passive/crossbow-expert-wounding.md)Your [Piercing Shot](../features/actions/piercing-shot.md) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -255,33 +255,33 @@ Medium
 
 `CRE_Gith_Generic`
 
-**Veteran Raider Ly'iss** is a [githyanki](https://bg3.wiki/wiki/Githyanki) soldier.
+**Veteran Raider Ly'iss** is a [githyanki](../races/githyanki.md) soldier.
 
 ## Involvement
 
 ### Act Two
 
-Ly'iss is in the [Knights of the Shield Hideout](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), guarding [Gate Master Zyrlak](https://bg3.wiki/wiki/Zyrlak). He is hostile to the party unless [Ch'r'rai Har'rak](https://bg3.wiki/wiki/Har%27rak) is successfully intimidated.
+Ly'iss is in the [Knights of the Shield Hideout](../locations/knights-of-the-shield-hideout.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md), guarding [Gate Master Zyrlak](zyrlak.md). He is hostile to the party unless [Ch'r'rai Har'rak](harrak.md) is successfully intimidated.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) (Action + Bonus Action + Level 1 Spell Slot)
+[Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Githyanki Crossbow](https://bg3.wiki/wiki/Githyanki_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Githyanki Crossbow](../equipment/weapons/githyanki-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -289,24 +289,24 @@ Make a ranged attack with your equipped weapon.
 
 ### Allies
 
-- [Ch'r'ai Har'rak](https://bg3.wiki/wiki/Har%27rak)
-- [Gate Master Ri'zel](https://bg3.wiki/wiki/Ri%27zel)
-- [Gate Master Zyrlak](https://bg3.wiki/wiki/Zyrlak)
-- [Veteran Gish Ghush'ins](https://bg3.wiki/wiki/Ghush%27ins)
-- [Veteran Gish Zhendila](https://bg3.wiki/wiki/Zhendila)
+- [Ch'r'ai Har'rak](harrak.md)
+- [Gate Master Ri'zel](rizel.md)
+- [Gate Master Zyrlak](zyrlak.md)
+- [Veteran Gish Ghush'ins](ghushins.md)
+- [Veteran Gish Zhendila](zhendila.md)
 
-Additional [Veteran Warriors](https://bg3.wiki/wiki/Veteran_Warrior) and [Veteran Raiders](https://bg3.wiki/wiki/Veteran_Raider) are summoned each turn as long as the Astral Rifts remain open:
+Additional [Veteran Warriors](veteran-warrior.md) and [Veteran Raiders](veteran-raider.md) are summoned each turn as long as the Astral Rifts remain open:
 
-- [Raider Kharyk](https://bg3.wiki/wiki/Kharyk)
-- [Raider Zeddi'in](https://bg3.wiki/wiki/Zeddi%27in)
-- [Raider Zerentha](https://bg3.wiki/wiki/Zerentha)
-- [Warrior Dor'il](https://bg3.wiki/wiki/Dor%27il)
-- [Warrior Ma'aryk](https://bg3.wiki/wiki/Ma%27aryk)
-- [Warrior Ni'ima](https://bg3.wiki/wiki/Ni%27ima)
+- [Raider Kharyk](kharyk.md)
+- [Raider Zeddi'in](zeddiin.md)
+- [Raider Zerentha](zerentha.md)
+- [Warrior Dor'il](doril.md)
+- [Warrior Ma'aryk](maaryk.md)
+- [Warrior Ni'ima](niima.md)
 
 ### Loot
 
-- [Githyanki Crossbow](https://bg3.wiki/wiki/Githyanki_Crossbow)
-- [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour)
-- [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets) - 2x
-- [Oil of Diminution](https://bg3.wiki/wiki/Oil_of_Diminution)
+- [Githyanki Crossbow](../equipment/weapons/githyanki-crossbow.md)
+- [Studded Leather Armour](../equipment/armour/studded-leather-armour.md)
+- [Arrow of Many Targets](../items/consumables/arrow-of-many-targets.md) - 2x
+- [Oil of Diminution](../items/consumables/oil-of-diminution.md)

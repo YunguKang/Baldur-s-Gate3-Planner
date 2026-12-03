@@ -35,33 +35,33 @@ Female
 
 ### Faction
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Archetype
 
-[Veteran Gish](https://bg3.wiki/wiki/Veteran_Gish)
+[Veteran Gish](veteran-gish.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+[Eldritch Knight](../classes/subclasses/eldritch-knight.md)
 
 - Balanced
 - Explorer
@@ -123,12 +123,12 @@ Female
 
 ## Conditions
 
-- [**Psionic Ward Aura**](https://bg3.wiki/wiki/Psionic_Ward_Aura)The gish and allies within 3 m (10 ft) have a +5 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) and can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)).
+- [**Psionic Ward Aura**](../conditions/psionic-ward-aura.md)The gish and allies within 3 m (10 ft) have a +5 bonus to [Saving Throws](../core-rules/saving-throws.md) and can't be [Frightened](../conditions/technical/frightened-status-group.md).
 
 ## Features
 
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](https://bg3.wiki/wiki/Spells), can make a [bonus](https://bg3.wiki/wiki/Bonus_action) weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -186,12 +186,12 @@ Female
 
 ## Conditions
 
-- [**Psionic Ward Aura**](https://bg3.wiki/wiki/Psionic_Ward_Aura)The gish and allies within 3 m (10 ft) have a +5 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) and can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)).
+- [**Psionic Ward Aura**](../conditions/psionic-ward-aura.md)The gish and allies within 3 m (10 ft) have a +5 bonus to [Saving Throws](../core-rules/saving-throws.md) and can't be [Frightened](../conditions/technical/frightened-status-group.md).
 
 ## Features
 
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](https://bg3.wiki/wiki/Spells), can make a [bonus](https://bg3.wiki/wiki/Bonus_action) weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -249,15 +249,15 @@ Female
 
 ## Conditions
 
-- [**Psionic Ward Aura**](https://bg3.wiki/wiki/Psionic_Ward_Aura)The gish and allies within 3 m (10 ft) have a +5 bonus to [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) and can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group)).
+- [**Psionic Ward Aura**](../conditions/psionic-ward-aura.md)The gish and allies within 3 m (10 ft) have a +5 bonus to [Saving Throws](../core-rules/saving-throws.md) and can't be [Frightened](../conditions/technical/frightened-status-group.md).
 
 ## Features
 
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](https://bg3.wiki/wiki/Spells), can make a [bonus](https://bg3.wiki/wiki/Bonus_action) weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
-- [**War Caster: Concentration**](https://bg3.wiki/wiki/War_Caster:_Concentration)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) to maintain [Concentration](https://bg3.wiki/wiki/Concentration) on a spell.
-- [**War Caster: Opportunity Spell**](https://bg3.wiki/wiki/War_Caster:_Opportunity_Spell)You can also use a [reaction](https://bg3.wiki/wiki/Reaction) to cast [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) at a target moving out of melee range.
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**War Caster: Concentration**](../features/passive/war-caster-concentration.md)You have [Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) to maintain [Concentration](../core-rules/concentration.md) on a spell.
+- [**War Caster: Opportunity Spell**](../features/passive/war-caster-opportunity-spell.md)You can also use a [reaction](../core-rules/resources.md) to cast [Shocking Grasp](../spells/level-0/shocking-grasp.md) at a target moving out of melee range.
 
 ## Technical
 
@@ -281,91 +281,91 @@ Female
 
 `CRE_Gith_Generic`
 
-**Veteran Gish Ghush'ins** is a [githyanki](https://bg3.wiki/wiki/Githyanki) soldier.
+**Veteran Gish Ghush'ins** is a [githyanki](../races/githyanki.md) soldier.
 
 ## Involvement
 
 ### Act Two
 
-Ghush'ins is in the [Knights of the Shield Hideout](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), guarding [Gate Master Ri'zel](https://bg3.wiki/wiki/Ri%27zel). She is hostile to the party unless [Ch'r'rai Har'rak](https://bg3.wiki/wiki/Har%27rak) is successfully intimidated.
+Ghush'ins is in the [Knights of the Shield Hideout](../locations/knights-of-the-shield-hideout.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md), guarding [Gate Master Ri'zel](rizel.md). She is hostile to the party unless [Ch'r'rai Har'rak](harrak.md) is successfully intimidated.
 
 ## Combat
 
 ### Attacks and actions
 
-[Astral Step](https://bg3.wiki/wiki/Astral_Step) (Bonus Action)
+[Astral Step](../features/actions/astral-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Blindness](https://bg3.wiki/wiki/Blindness) (Action + Level 2 Spell Slot)
+[Blindness](../spells/level-2/blindness.md) (Action + Level 2 Spell Slot)
 
-[Blind](https://bg3.wiki/wiki/Blindness_(condition)) a creature. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage) and the foe attacks with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+[Blind](../conditions/blindness-condition.md) a creature. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md) and the foe attacks with [Disadvantage](../core-rules/advantage.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Burning Hands](https://bg3.wiki/wiki/Burning_Hands) (Action + Level 1 Spell Slot)
+[Burning Hands](../spells/level-1/burning-hands.md) (Action + Level 1 Spell Slot)
 
-Each flammable target is hit with 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Each flammable target is hit with 3d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 5 m (17 ft) Cone
 
-[Hold Person](https://bg3.wiki/wiki/Hold_Person) (Action + Level 2 Spell Slot)
+[Hold Person](../spells/level-2/hold-person.md) (Action + Level 2 Spell Slot)
 
-Hold a humanoid enemy still. They can't move, act, or react. Attacks from within 3 m (10 ft) are always [Critical Hits](https://bg3.wiki/wiki/Critical_Hit).
+Hold a humanoid enemy still. They can't move, act, or react. Attacks from within 3 m (10 ft) are always [Critical Hits](../core-rules/critical-hit.md).
 
-At the end of each turn, the affected creature can make a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to end this condition.
+At the end of each turn, the affected creature can make a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) to end this condition.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Githyanki Longsword (+1)](https://bg3.wiki/wiki/Githyanki_Longsword_(%2B1))
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Githyanki Longsword (+1)](../equipment/weapons/githyanki-longsword-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
-[Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) (Action)
+[Shocking Grasp](../spells/level-0/shocking-grasp.md) (Action)
 
-The target cannot use [Reactions](https://bg3.wiki/wiki/Reaction). This spell has [Advantage](https://bg3.wiki/wiki/Advantage) on creatures with metal [Armour](https://bg3.wiki/wiki/Armour).
+The target cannot use [Reactions](../core-rules/resources.md). This spell has [Advantage](../core-rules/advantage.md) on creatures with metal [Armour](../equipment/armour/armour.md).
 
 - Melee: 1.5 m (5 ft)
 
 ### Allies
 
-- [Ch'r'ai Har'rak](https://bg3.wiki/wiki/Har%27rak)
-- [Gate Master Ri'zel](https://bg3.wiki/wiki/Ri%27zel)
-- [Gate Master Zyrlak](https://bg3.wiki/wiki/Zyrlak)
-- [Veteran Gish Zhendila](https://bg3.wiki/wiki/Zhendila)
-- [Veteran Raider Ly'iss](https://bg3.wiki/wiki/Ly%27iss)
+- [Ch'r'ai Har'rak](harrak.md)
+- [Gate Master Ri'zel](rizel.md)
+- [Gate Master Zyrlak](zyrlak.md)
+- [Veteran Gish Zhendila](zhendila.md)
+- [Veteran Raider Ly'iss](lyiss.md)
 
-Additional [Veteran Warriors](https://bg3.wiki/wiki/Veteran_Warrior) and [Veteran Raiders](https://bg3.wiki/wiki/Veteran_Raider) are summoned each turn as long as the Astral Rifts remain open:
+Additional [Veteran Warriors](veteran-warrior.md) and [Veteran Raiders](veteran-raider.md) are summoned each turn as long as the Astral Rifts remain open:
 
-- [Raider Kharyk](https://bg3.wiki/wiki/Kharyk)
-- [Raider Zeddi'in](https://bg3.wiki/wiki/Zeddi%27in)
-- [Raider Zerentha](https://bg3.wiki/wiki/Zerentha)
-- [Warrior Dor'il](https://bg3.wiki/wiki/Dor%27il)
-- [Warrior Ma'aryk](https://bg3.wiki/wiki/Ma%27aryk)
-- [Warrior Ni'ima](https://bg3.wiki/wiki/Ni%27ima)
+- [Raider Kharyk](kharyk.md)
+- [Raider Zeddi'in](zeddiin.md)
+- [Raider Zerentha](zerentha.md)
+- [Warrior Dor'il](doril.md)
+- [Warrior Ma'aryk](maaryk.md)
+- [Warrior Ni'ima](niima.md)
 
 ### Loot
 
-- [Githyanki Longsword (+1)](https://bg3.wiki/wiki/Githyanki_Longsword_(%2B1))
-- [Githyanki Half Plate](https://bg3.wiki/wiki/Githyanki_Half_Plate)
+- [Githyanki Longsword (+1)](../equipment/weapons/githyanki-longsword-plus-1.md)
+- [Githyanki Half Plate](../equipment/armour/githyanki-half-plate.md)

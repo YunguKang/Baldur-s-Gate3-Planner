@@ -13,11 +13,11 @@ wiki_categories:
 
 # Elder Brain
 
-An **Elder Brain** is the final stage of the [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(creature)) life cycle.
+An **Elder Brain** is the final stage of the [Mind Flayer](mind-flayer-creature.md) life cycle.
 
 > “ Iron crumbles, steel breaks, but the power of a thought or an idea can be infinite. „
 
-— [Minthara](https://bg3.wiki/wiki/Minthara), speaking to the player character on wanting to control the [Elder Brain](https://bg3.wiki/wiki/The_Netherbrain)
+— [Minthara](minthara.md), speaking to the player character on wanting to control the [Elder Brain](the-netherbrain.md)
 
 ## About Elder Brains
 
@@ -25,8 +25,8 @@ Elder Brains hold control over Mind Flayers and tadpoled creatures.
 
 ## Notable Elder Brains
 
-- [The Netherbrain](https://bg3.wiki/wiki/The_Netherbrain)
+- [The Netherbrain](the-netherbrain.md)
 
 ## Related literature
 
-- [On Illithids, Volume XXVI](https://bg3.wiki/wiki/On_Illithids,_Volume_XXVI)
+- [On Illithids, Volume XXVI](../items/books/on-illithids-volume-xxvi.md)

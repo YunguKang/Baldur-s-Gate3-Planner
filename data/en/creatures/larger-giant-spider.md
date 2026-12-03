@@ -30,21 +30,21 @@ wiki_categories:
 
 ### Family
 
-[Smaller Giant Spider](https://bg3.wiki/wiki/Smaller_Giant_Spider) (sibling)
+[Smaller Giant Spider](smaller-giant-spider.md) (sibling)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Spider](https://bg3.wiki/wiki/Spider)
+[Spider](../races/spider.md)
 
 - Balanced
 - Explorer
@@ -94,9 +94,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Explorer Difficulty Stats
 
@@ -142,9 +142,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Tactician Difficulty Stats
 
@@ -190,9 +190,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Technical
 
@@ -212,13 +212,13 @@ wiki_categories:
 
 `Monster_Spider`
 
-**Larger Giant Spider** is in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Larger Giant Spider** is in the [Goblin Camp](../locations/goblin-camp.md) in [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Larger Giant Spider and their comrade, [Smaller Giant Spider](https://bg3.wiki/wiki/Smaller_Giant_Spider), are held in the spider pits in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum).[1] The spiders want to eat the party, but can be convinced not to attack or to divert their attacks toward the [goblins](https://bg3.wiki/wiki/Goblin) instead:
+Larger Giant Spider and their comrade, [Smaller Giant Spider](smaller-giant-spider.md), are held in the spider pits in the [Shattered Sanctum](../locations/shattered-sanctum.md).[1] The spiders want to eat the party, but can be convinced not to attack or to divert their attacks toward the [goblins](../races/goblin.md) instead:
 
 #### Without Speak with Animals
 
@@ -234,36 +234,36 @@ Larger Giant Spider and their comrade, [Smaller Giant Spider](https://bg3.wiki/w
 - [PERSUASION] You should eat a goblin instead. They're delicious. (DC 10)
 - [LOLTH-SWORN DROW] [PERSUASION] How dare you. Do you not recognise me? Lolth, Queen of Spiders. (DC 15)
 
-Convincing the spiders to attack the goblins gains companion [approval](https://bg3.wiki/wiki/Approval) +1 +1 +1 and the [A Better Offer](https://bg3.wiki/wiki/Charlatan#A_Better_Offer) inspiration to party members with the [Charlatan](https://bg3.wiki/wiki/Charlatan) background.
+Convincing the spiders to attack the goblins gains companion [approval](../core-rules/approval.md) +1 +1 +1 and the [A Better Offer](../backgrounds/charlatan.md) inspiration to party members with the [Charlatan](../backgrounds/charlatan.md) background.
 
 ## Combat
 
 ### Attacks and actions
 
-[Arachnid Jump](https://bg3.wiki/wiki/Arachnid_Jump) (Bonus Action)
+[Arachnid Jump](../features/actions/arachnid-jump.md) (Bonus Action)
 
-Jump up, down, and across. Your [Strength](https://bg3.wiki/wiki/Strength) affects how far you can jump.
+Jump up, down, and across. Your [Strength](../core-rules/abilities/strength.md) affects how far you can jump.
 
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Urticating Hairs](https://bg3.wiki/wiki/Urticating_Hairs) (Action)
+[Urticating Hairs](../features/actions/urticating-hairs.md) (Action)
 
-Eject barbed bristles at a target and possibly [Blind](https://bg3.wiki/wiki/Blindness_(condition)) it.
+Eject barbed bristles at a target and possibly [Blind](../conditions/blindness-condition.md) it.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Venomous Bite](https://bg3.wiki/wiki/Venomous_Bite_(Wolf_Spider_Companion)) (Action)
+[Venomous Bite](../features/actions/venomous-bite-wolf-spider-companion.md) (Action)
 
-Bite a target to deal 1d8 + Dexterity Modifier [Piercing](https://bg3.wiki/wiki/Piercing) damage and possibly [Poison](https://bg3.wiki/wiki/Poisoned) it.
+Bite a target to deal 1d8 + Dexterity Modifier [Piercing](../core-rules/damage-types/piercing.md) damage and possibly [Poison](../conditions/poisoned.md) it.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
 ### Loot
 
-- [Silk Gland](https://bg3.wiki/wiki/Silk_Gland)
+- [Silk Gland](../items/other/silk-gland.md)
 
 ## Notes and references
 

@@ -44,23 +44,23 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Drow](https://bg3.wiki/wiki/Drow)
+[Drow](../races/drow.md)
 
 ### Subrace
 
-[Lolth-sworn drow](https://bg3.wiki/wiki/Lolth-sworn_drow)
+[Lolth-sworn drow](../races/drow.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -114,10 +114,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -167,10 +167,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -220,10 +220,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -247,7 +247,7 @@ Male
 
 `UND_PetrifiedDrow_Drow_Commander`
 
-**Dhourn** is a petrified drow wizard in the [Underdark](https://bg3.wiki/wiki/Underdark), west of the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost).
+**Dhourn** is a petrified drow wizard in the [Underdark](../locations/underdark.md), west of the [Selûnite Outpost](../locations/selunite-outpost.md).
 
 > “ Dust. On. My. Tongue! „
 
@@ -257,11 +257,11 @@ Male
 
 ### Act One
 
-The battlefield west of the Selûnite Outpost is littered with [Petrified](https://bg3.wiki/wiki/Petrified) drow. Entering the area triggers the appearance of a [Spectator](https://bg3.wiki/wiki/Spectator), who is immediately hostile to the party. The spectator can unpetrify Dhourn and the other drow, who then fight alongside the creature, unless their trance is broken by taking damage.
+The battlefield west of the Selûnite Outpost is littered with [Petrified](../conditions/petrified.md) drow. Entering the area triggers the appearance of a [Spectator](spectator.md), who is immediately hostile to the party. The spectator can unpetrify Dhourn and the other drow, who then fight alongside the creature, unless their trance is broken by taking damage.
 
-Dhourn carries one of the three pieces required to rebuild the [Mourning Frost](https://bg3.wiki/wiki/Mourning_Frost). He also has a [Memory Shard](https://bg3.wiki/wiki/Memory_Shard) containing information on [The Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(quest)).
+Dhourn carries one of the three pieces required to rebuild the [Mourning Frost](../equipment/weapons/mourning-frost.md). He also has a [Memory Shard](../items/other/memory-shard.md) containing information on [The Adamantine Forge](../quests/adamantine-forge-quest.md).
 
-If Dhourn survives the spectator battle, he informs the party that he is searching for the [Grymforge](https://bg3.wiki/wiki/Grymforge), and the spectator was set upon him by [Xargrim](https://bg3.wiki/wiki/Xargrim). If the party kills [Filro](https://bg3.wiki/wiki/Filro) before speaking to Dhourn, they can avoid discussing the Adamantine Forge by informing Dhourn of Filro's death and claiming that Filro had nothing of interest. Dhourn believes the party is uninterested in the Adamantine Forge and the interaction ends peacefully. The same can be done if [Xargrim](https://bg3.wiki/wiki/Xargrim)'s corpse was found in [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto). There is no unique interaction for finding both.
+If Dhourn survives the spectator battle, he informs the party that he is searching for the [Grymforge](../locations/grymforge.md), and the spectator was set upon him by [Xargrim](xargrim.md). If the party kills [Filro](filro.md) before speaking to Dhourn, they can avoid discussing the Adamantine Forge by informing Dhourn of Filro's death and claiming that Filro had nothing of interest. Dhourn believes the party is uninterested in the Adamantine Forge and the interaction ends peacefully. The same can be done if [Xargrim](xargrim.md)'s corpse was found in [Ebonlake Grotto](../locations/ebonlake-grotto.md). There is no unique interaction for finding both.
 
 Otherwise, Dhourn can be convinced to reveal his secrets, kept in the Memory Shard under his possession:
 
@@ -273,98 +273,98 @@ Otherwise, Dhourn can be convinced to reveal his secrets, kept in the Memory Sha
 - [BERSERKER] [INTIMIDATION] HAND IT OVER, **BOY.** OR **ELSE.** (DC 5)
 - [DECEPTION] House Ba'Tol, you said? You'll be welcomed back - all the male heirs died, I believe. (DC 5)
 
-Convincing Dhourn to hand over the Memory Shard as a female drow (or [Disguised](https://bg3.wiki/wiki/Disguise_Self) as one) grants the inspiration [Know Your Place](https://bg3.wiki/wiki/Noble#Know_Your_Place) to party members with the [Noble](https://bg3.wiki/wiki/Noble) background. Retrieving information from Dhourn's memory shard is also necessary to earn the [If I Can't Have It...](https://bg3.wiki/wiki/Sage#If_I_Can't_Have_It...) inspiration for characters with the [Sage](https://bg3.wiki/wiki/Sage) background.
+Convincing Dhourn to hand over the Memory Shard as a female drow (or [Disguised](../spells/level-1/disguise-self.md) as one) grants the inspiration [Know Your Place](../backgrounds/noble.md) to party members with the [Noble](../backgrounds/noble.md) background. Retrieving information from Dhourn's memory shard is also necessary to earn the [If I Can't Have It...](../backgrounds/sage.md) inspiration for characters with the [Sage](../backgrounds/sage.md) background.
 
 Combat remains an option afterwards. Combat can also be avoided if Dhourn does not survive the spectator fight. He disappears with any other surviving unpetrified drow after a long rest, but the petrified drow still remain.
 
 ### History
 
-[Xargrim](https://bg3.wiki/wiki/Xargrim), [Filro](https://bg3.wiki/wiki/Filro) and Dhourn were trying to find the [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)) somewhere within the Underdark. Dhourn was responsible for finding the physical location. However, after discovering information about the forge each explorer wanted the glory for himself, and the three turned on each other.
+[Xargrim](xargrim.md), [Filro](filro.md) and Dhourn were trying to find the [Adamantine Forge](../locations/adamantine-forge-location.md) somewhere within the Underdark. Dhourn was responsible for finding the physical location. However, after discovering information about the forge each explorer wanted the glory for himself, and the three turned on each other.
 
-Dhourn hired a mercenary group and planned an ambush for Xargrim, who in turn planned to ambush Dhourn. The two argued until Xargrim unleashed a [Spectator](https://bg3.wiki/wiki/Spectator) who petrified Dhourn and his mercenaries. Dhourn's party remained in stasis long enough for his Memory Shard to fade.
+Dhourn hired a mercenary group and planned an ambush for Xargrim, who in turn planned to ambush Dhourn. The two argued until Xargrim unleashed a [Spectator](spectator.md) who petrified Dhourn and his mercenaries. Dhourn's party remained in stasis long enough for his Memory Shard to fade.
 
 ## Combat
 
 ### Attacks and actions
 
-[Darkness](https://bg3.wiki/wiki/Darkness) (Action)
+[Darkness](../spells/level-2/darkness.md) (Action)
 
-Create a cloud of magical darkness that [Heavily Obscures](https://bg3.wiki/wiki/Heavily_Obscured) and inflicts [Blind](https://bg3.wiki/wiki/Blinded) to creatures within. Creatures cannot make ranged attacks into or out of it.
+Create a cloud of magical darkness that [Heavily Obscures](../conditions/heavily-obscured.md) and inflicts [Blind](../conditions/blinded.md) to creatures within. Creatures cannot make ranged attacks into or out of it.
 
 - Range: 18 m (60 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Mage Armour](https://bg3.wiki/wiki/Mage_Armour) (Action + Level 1 Spell Slot)
+[Mage Armour](../spells/level-1/mage-armour.md) (Action + Level 1 Spell Slot)
 
-Surround an unarmoured creature in a protective magical force. Its [Armour Class](https://bg3.wiki/wiki/Armour_Class) increases to 13 + its [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart).
+Surround an unarmoured creature in a protective magical force. Its [Armour Class](../core-rules/armour-class.md) increases to 13 + its [Dexterity modifier](../core-rules/abilities/dexterity.md).
 
-This effect does not stack with [Unarmoured Defence](https://bg3.wiki/wiki/Unarmoured_Defence).
+This effect does not stack with [Unarmoured Defence](../disambiguation/unarmoured-defence.md).
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) (Action + Level 2 Spell Slot)
+[Scorching Ray](../spells/level-2/scorching-ray.md) (Action + Level 2 Spell Slot)
 
-Hurl **3** rays of fire. Each ray deals 2d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
-
-- Range: 18 m (60 ft)
-
-[Sleep](https://bg3.wiki/wiki/Sleep) (Action + Level 1 Spell Slot)
-
-Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](https://bg3.wiki/wiki/Hit_Points).
+Hurl **3** rays of fire. Each ray deals 2d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
 - Range: 18 m (60 ft)
 
-[Thunderwave](https://bg3.wiki/wiki/Thunderwave) (Action + Level 1 Spell Slot)
+[Sleep](../spells/level-1/sleep.md) (Action + Level 1 Spell Slot)
 
-Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](../core-rules/hit-points.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- Range: 18 m (60 ft)
+
+[Thunderwave](../spells/level-1/thunderwave.md) (Action + Level 1 Spell Slot)
+
+Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](../core-rules/damage-types/thunder.md) damage.
+
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - AoE: 5 m (17 ft) Cube
 - Pushes: 8 m (27 ft)
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Icy Helve](https://bg3.wiki/wiki/Icy_Helve)
-- [Memory Shard](https://bg3.wiki/wiki/Memory_Shard)
-- [Polished Ring](https://bg3.wiki/wiki/Polished_Ring)
-- [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing)
-- [Silver Necklace](https://bg3.wiki/wiki/Silver_Necklace)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
-- [Supply Pack](https://bg3.wiki/wiki/Supply_Pack)
-- [The Blast Pendant](https://bg3.wiki/wiki/The_Blast_Pendant)
-- [47x Gold](https://bg3.wiki/wiki/Gold)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Icy Helve](../items/other/icy-helve.md)
+- [Memory Shard](../items/other/memory-shard.md)
+- [Polished Ring](../equipment/rings/polished-ring.md)
+- [Potion of Healing](../items/consumables/potion-of-healing.md)
+- [Silver Necklace](../equipment/amulets/silver-necklace.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)
+- [Supply Pack](../items/consumables/supply-pack.md)
+- [The Blast Pendant](../equipment/amulets/the-blast-pendant.md)
+- [47x Gold](../items/other/gold.md)
 
 ### Allies
 
-- [Arcagh](https://bg3.wiki/wiki/Arcagh)
-- [Artimezt](https://bg3.wiki/wiki/Artimezt)
-- [Izwae](https://bg3.wiki/wiki/Izwae)
-- [Moy](https://bg3.wiki/wiki/Moy)
-- [Tecothy](https://bg3.wiki/wiki/Tecothy)
+- [Arcagh](arcagh.md)
+- [Artimezt](artimezt.md)
+- [Izwae](izwae.md)
+- [Moy](moy.md)
+- [Tecothy](tecothy.md)
 
 ### Tactics
 
-The fight with the [Spectator](https://bg3.wiki/wiki/Spectator) and then Dhourn can be skipped by using a [Familiar](https://bg3.wiki/wiki/Find_Familiar). A Familiar exploring the area and attacking the petrified drow does not trigger the Spectator. It can, for example, walk down from the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost) waypoint and kill Dhourn while he is petrified; his body is the closest to the top right of the cragged rock.
+The fight with the [Spectator](spectator.md) and then Dhourn can be skipped by using a [Familiar](../spells/level-1/find-familiar.md). A Familiar exploring the area and attacking the petrified drow does not trigger the Spectator. It can, for example, walk down from the [Selûnite Outpost](../locations/selunite-outpost.md) waypoint and kill Dhourn while he is petrified; his body is the closest to the top right of the cragged rock.
 
-A character can then **sneak** to the body, loot it, and sneak back to Selûnite Outpost, obtaining Dhourn's loot without combat. Classes without familiars can also accomplish this by using the [Cheeky Quasit](https://bg3.wiki/wiki/Find_Familiar:_Cheeky_Quasit) familiar from the [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary%27s_Cellar). Looting Dhourn causes any Paladin grouped with the party to break their oath.
+A character can then **sneak** to the body, loot it, and sneak back to Selûnite Outpost, obtaining Dhourn's loot without combat. Classes without familiars can also accomplish this by using the [Cheeky Quasit](../spells/level-1/find-familiar-cheeky-quasit.md) familiar from the [Apothecary's Cellar](../locations/apothecarys-cellar.md). Looting Dhourn causes any Paladin grouped with the party to break their oath.
 
 ## Speak with Dead
 
-Dhourn's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Dhourn's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [2]
 
@@ -402,7 +402,7 @@ Dhourn's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wi
 
 ## Related quests
 
-- [The Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(quest))
+- [The Adamantine Forge](../quests/adamantine-forge-quest.md)
 
 ## Notes and references
 

@@ -41,33 +41,33 @@ Female
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)<br>[The Guild](https://bg3.wiki/wiki/The_Guild)
+[Harpers](../lore/harpers.md)<br>[The Guild](../lore/the-guild.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
-[High Elf](https://bg3.wiki/wiki/High_Elf)
+[High Elf](../races/elf.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 ### Subclass
 
-[Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker)
+[Gloom Stalker](../classes/subclasses/gloom-stalker.md)
 
 - Balanced
 - Explorer
@@ -125,13 +125,13 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dread Ambusher**](https://bg3.wiki/wiki/Dread_Ambusher)+3 Initiative. On the first turn of combat, make an extra weapon attack that deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Ranger Knight**](https://bg3.wiki/wiki/Ranger_Knight)Gain Proficiency with [History](https://bg3.wiki/wiki/History) and [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Wasteland Wanderer: Cold**](https://bg3.wiki/wiki/Wasteland_Wanderer:_Cold)Gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dread Ambusher**](../features/passive/dread-ambusher.md)+3 Initiative. On the first turn of combat, make an extra weapon attack that deals an extra 1d8 [Physical](../core-rules/damage.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Ranger Knight**](../features/passive/ranger-knight.md)Gain Proficiency with [History](../core-rules/skills/history.md) and [Heavy Armour](../equipment/armour/armour.md).
+- [**Wasteland Wanderer: Cold**](../features/passive/wasteland-wanderer-cold.md)Gain [Resistance](../core-rules/resistances.md) to [Cold](../core-rules/damage-types/cold.md) damage.
 
 ## Explorer Difficulty Stats
 
@@ -185,13 +185,13 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dread Ambusher**](https://bg3.wiki/wiki/Dread_Ambusher)+3 Initiative. On the first turn of combat, make an extra weapon attack that deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Ranger Knight**](https://bg3.wiki/wiki/Ranger_Knight)Gain Proficiency with [History](https://bg3.wiki/wiki/History) and [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Wasteland Wanderer: Cold**](https://bg3.wiki/wiki/Wasteland_Wanderer:_Cold)Gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dread Ambusher**](../features/passive/dread-ambusher.md)+3 Initiative. On the first turn of combat, make an extra weapon attack that deals an extra 1d8 [Physical](../core-rules/damage.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Ranger Knight**](../features/passive/ranger-knight.md)Gain Proficiency with [History](../core-rules/skills/history.md) and [Heavy Armour](../equipment/armour/armour.md).
+- [**Wasteland Wanderer: Cold**](../features/passive/wasteland-wanderer-cold.md)Gain [Resistance](../core-rules/resistances.md) to [Cold](../core-rules/damage-types/cold.md) damage.
 
 ## Tactician Difficulty Stats
 
@@ -245,13 +245,13 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dread Ambusher**](https://bg3.wiki/wiki/Dread_Ambusher)+3 Initiative. On the first turn of combat, make an extra weapon attack that deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Ranger Knight**](https://bg3.wiki/wiki/Ranger_Knight)Gain Proficiency with [History](https://bg3.wiki/wiki/History) and [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Wasteland Wanderer: Cold**](https://bg3.wiki/wiki/Wasteland_Wanderer:_Cold)Gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dread Ambusher**](../features/passive/dread-ambusher.md)+3 Initiative. On the first turn of combat, make an extra weapon attack that deals an extra 1d8 [Physical](../core-rules/damage.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Ranger Knight**](../features/passive/ranger-knight.md)Gain Proficiency with [History](../core-rules/skills/history.md) and [Heavy Armour](../equipment/armour/armour.md).
+- [**Wasteland Wanderer: Cold**](../features/passive/wasteland-wanderer-cold.md)Gain [Resistance](../core-rules/resistances.md) to [Cold](../core-rules/damage-types/cold.md) damage.
 
 ## Technical
 
@@ -275,11 +275,11 @@ Female
 
 `BG_Bandit`
 
-**Archer Velicia** is an undercover [Harper](https://bg3.wiki/wiki/Harper) posing as a member of [The Guild](https://bg3.wiki/wiki/The_Guild), who can be encountered on the shore west of [Rivington](https://bg3.wiki/wiki/Rivington) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Archer Velicia** is an undercover [Harper](https://bg3.wiki/wiki/Harper) posing as a member of [The Guild](../lore/the-guild.md), who can be encountered on the shore west of [Rivington](../locations/rivington.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
-Velicia is with a group from the Guild, arguing with the [Stone Lord's](https://bg3.wiki/wiki/Minsc) thugs on a beach in Rivington. This beach is accessed by following the path west of [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) to an area with a ship which sailed from [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -212 Y: 87.
+Velicia is with a group from the Guild, arguing with the [Stone Lord's](minsc.md) thugs on a beach in Rivington. This beach is accessed by following the path west of [South Span Checkpoint](../locations/south-span-checkpoint.md) to an area with a ship which sailed from [Moonrise Towers](../locations/moonrise-towers.md) at X: -212 Y: 87.
 
 If the Guild is assisted, Velicia helps them to unload goods from the ship.
 
@@ -287,7 +287,7 @@ If the Guild is assisted, Velicia helps them to unload goods from the ship.
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -295,18 +295,18 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Longbow](https://bg3.wiki/wiki/Longbow)
-- [Half Plate Armour](https://bg3.wiki/wiki/Half_Plate_Armour)
+- [Longbow](../equipment/weapons/longbow.md)
+- [Half Plate Armour](../equipment/armour/half-plate-armour.md)
 
 ### Allies
 
-- [Bug Bludgeon](https://bg3.wiki/wiki/Bug_Bludgeon)
-- [Farlin](https://bg3.wiki/wiki/Farlin)
-- [Charming Latham](https://bg3.wiki/wiki/Charming_Latham)
+- [Bug Bludgeon](bug-bludgeon.md)
+- [Farlin](farlin.md)
+- [Charming Latham](charming-latham.md)
 
 ## Speak with Dead
 
-If Velicia is killed, even though she has no voice acted lines while alive, she can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead). Velicia explains that the Stone Lord and the Guild were fighting over territory, control and smuggling valuables. She further reveals that she was a [Harper](https://bg3.wiki/wiki/Harper), who infiltrated the Guild to observe their movements.
+If Velicia is killed, even though she has no voice acted lines while alive, she can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md). Velicia explains that the Stone Lord and the Guild were fighting over territory, control and smuggling valuables. She further reveals that she was a [Harper](https://bg3.wiki/wiki/Harper), who infiltrated the Guild to observe their movements.
 
 [1]
 

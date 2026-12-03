@@ -39,33 +39,33 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Archetype
 
-[Flaming Fist Archer](https://bg3.wiki/wiki/Flaming_Fist_Archer)
+[Flaming Fist Archer](flaming-fist-archer.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -99,12 +99,12 @@ Female
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -134,12 +134,12 @@ Female
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -169,12 +169,12 @@ Female
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -194,7 +194,7 @@ Female
 
 `EQP_HeavyCrossbow_Leather`
 
-**Fist Gneiss** is a [dwarven](https://bg3.wiki/wiki/Dwarf) ranger and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). She can be found in the streets of Lower City in Act Three.
+**Fist Gneiss** is a [dwarven](../races/dwarf.md) ranger and a member of the [Flaming Fist](../lore/flaming-fist.md). She can be found in the streets of Lower City in Act Three.
 
 > “ You trying to bribe me? If so, where's the bribe? „
 
@@ -204,28 +204,28 @@ Female
 
 ### Act Three
 
-Gneiss is patrolling the streets of [Lower City](https://bg3.wiki/wiki/Lower_City) with [Fist Pantella](https://bg3.wiki/wiki/Pantella) and a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature)). They can be found at X: -228 Y: -79, arguing with [Kolobeg](https://bg3.wiki/wiki/Kolobeg), [Felgi Diggums](https://bg3.wiki/wiki/Felgi_Diggums) and [Earno Diggums](https://bg3.wiki/wiki/Earno_Diggums) about restricted access to the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks). However, the patrol does not stop neither the party nor any other citizen and refugees from walking around them back and forth. More so, the "blocked" alley is far not the only way to reach the harbour area.
+Gneiss is patrolling the streets of [Lower City](../locations/lower-city.md) with [Fist Pantella](pantella.md) and a [Steel Watcher](steel-watcher-creature.md). They can be found at X: -228 Y: -79, arguing with [Kolobeg](kolobeg.md), [Felgi Diggums](felgi-diggums.md) and [Earno Diggums](earno-diggums.md) about restricted access to the [Grey Harbour Docks](../locations/grey-harbour-docks.md). However, the patrol does not stop neither the party nor any other citizen and refugees from walking around them back and forth. More so, the "blocked" alley is far not the only way to reach the harbour area.
 
-After the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) is destroyed, Gneiss remains at the same place, warily proposing to look into the building wreckage once the flames douse.
+After the [Steel Watch Foundry](../locations/steel-watch-foundry.md) is destroyed, Gneiss remains at the same place, warily proposing to look into the building wreckage once the flames douse.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) (Action + Bonus Action + Level 1 Spell Slot) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md) (Action + Bonus Action + Level 1 Spell Slot) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Volley](https://bg3.wiki/wiki/Volley) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Volley](../features/actions/volley.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
@@ -234,8 +234,8 @@ Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
 ### Loot
 
-- [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Idle banter
 
@@ -257,7 +257,7 @@ Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 -
   - **Kolobeg**: We've got a job to do. These goods need to get delivered.
 -
-  - **Fist Pantella**: And I have a duty to the city and to [Lord Gortash](https://bg3.wiki/wiki/Enver_Gortash). So halt right there.
+  - **Fist Pantella**: And I have a duty to the city and to [Lord Gortash](enver-gortash.md). So halt right there.
 -
   - **Felgi Diggums**: Why this sudden restriction on visiting the docks, though?
 -
@@ -272,14 +272,14 @@ Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 -
   - **Felgi Diggums**: Talk straight. Are you really just looking for a bribe?
 -
-  - **Fist Gneiss**: Are you looking to get stomped flat by a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher)?
+  - **Fist Gneiss**: Are you looking to get stomped flat by a [Steel Watcher](../races/steel-watcher.md)?
 
 ### If the Steel Watch Foundry is destroyed
 
 [2]
 
 -
-  - **Kolobeg**: The [foundry's](https://bg3.wiki/wiki/Steel_Watch_Foundry) a wreck! There's nothing left to guard! Can we deliver our goods to the docks now?
+  - **Kolobeg**: The [foundry's](../locations/steel-watch-foundry.md) a wreck! There's nothing left to guard! Can we deliver our goods to the docks now?
 -
   - **Fist Pantella**: Not just yet, citizen. The whole place is a crime scene.
 -
@@ -320,7 +320,7 @@ Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 -
   - **Fist Gneiss**: Urgent, is it? Why, you could be trying to sneak Gortash's assassins out in your cargo. I'd better search your goods.
 -
-  - **Kolobeg**: You're joking, right? You couldn't fit a [kobold](https://bg3.wiki/wiki/Kobold) in our cargo!
+  - **Kolobeg**: You're joking, right? You couldn't fit a [kobold](../races/kobold.md) in our cargo!
 
 ## Notes and references
 

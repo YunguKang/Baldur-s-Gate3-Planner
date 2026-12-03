@@ -36,7 +36,7 @@ Female
 
 ### Hometown
 
-[Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands)
+[Shadow-Cursed Lands](../locations/shadow-cursed-lands.md)
 
 ## Stats
 
@@ -46,11 +46,11 @@ Female
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Cat](https://bg3.wiki/wiki/Cat)
+[Cat](../races/cat.md)
 
 - Balanced
 - Explorer
@@ -104,9 +104,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -156,9 +156,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -208,9 +208,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -226,7 +226,7 @@ Female
 
 `Cat`
 
-**Steelclaw** is a cat in [Act Two](https://bg3.wiki/wiki/Act_Two) of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Steelclaw** is a cat in [Act Two](../quests/acts/act-two.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ These are the stalking grounds of Steelclaw, furless one - tread lightly. „
 
@@ -236,11 +236,11 @@ Female
 
 ### Act Two
 
-Steelclaw can be encountered outside the southeast wall of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). If spoken with, she identifies as a dedicated predator of the [Mind Flayer Tadpoles](https://bg3.wiki/wiki/Mind_Flayer_Tadpole) infesting Moonrise, and resents any intrusion onto her hunting grounds.[1] If the dead tadpole she is toying with is picked up, she flees into the nearby cat hole.
+Steelclaw can be encountered outside the southeast wall of [Moonrise Towers](../locations/moonrise-towers.md). If spoken with, she identifies as a dedicated predator of the [Mind Flayer Tadpoles](mind-flayer-tadpole.md) infesting Moonrise, and resents any intrusion onto her hunting grounds.[1] If the dead tadpole she is toying with is picked up, she flees into the nearby cat hole.
 
-The party can speak with Steelclaw using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals). Doing so grants the inspiration [Mutual Respect](https://bg3.wiki/wiki/Outlander#Mutual_Respect) for party members with the [Outlander](https://bg3.wiki/wiki/Outlander) background. Meeting [His Majesty](https://bg3.wiki/wiki/His_Majesty) in [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) as well also grants the [Alley Cats](https://bg3.wiki/wiki/Urchin#Alley_Cats) inspiration to party members with the [Urchin](https://bg3.wiki/wiki/Urchin) background (regardless of the order).
+The party can speak with Steelclaw using [Speak with Animals](../spells/level-1/speak-with-animals.md). Doing so grants the inspiration [Mutual Respect](../backgrounds/outlander.md) for party members with the [Outlander](../backgrounds/outlander.md) background. Meeting [His Majesty](his-majesty.md) in [Last Light Inn](../locations/last-light-inn.md) as well also grants the [Alley Cats](../backgrounds/urchin.md) inspiration to party members with the [Urchin](../backgrounds/urchin.md) background (regardless of the order).
 
-Steelclaw previously met the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) while they were at Moonrise Towers. If the Dark Urge tries to remember Steelclaw, they go into a daze and kill her. If they use [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) to speak to her, she reveals that the Dark Urge grew angry at and kicked Steelclaw for making noise while all others in the tower acknowledged their status with silence.
+Steelclaw previously met the [Dark Urge](the-dark-urge-origin.md) while they were at Moonrise Towers. If the Dark Urge tries to remember Steelclaw, they go into a daze and kill her. If they use [Speak with Animals](../spells/level-1/speak-with-animals.md) to speak to her, she reveals that the Dark Urge grew angry at and kicked Steelclaw for making noise while all others in the tower acknowledged their status with silence.
 
 Without Speak with Animals, the party can try to befriend her but she ignores the party:
 
@@ -250,5 +250,5 @@ Without Speak with Animals, the party can try to befriend her but she ignores th
 
 ## Notes and references
 
-1. ↑ Steelclaw's hunting prowess is confirmed in ambient dialogue by the nearby hungry [Winged Horrors](https://bg3.wiki/wiki/Winged_Horror): • *"Caat? Take flesh from*caaat*?"*<br>• *"NO! Not again - my flesh still stings from her claws!"*<br>• *"A great hunter. To be*feeaared*."*
+1. ↑ Steelclaw's hunting prowess is confirmed in ambient dialogue by the nearby hungry [Winged Horrors](winged-horror.md): • *"Caat? Take flesh from*caaat*?"*<br>• *"NO! Not again - my flesh still stings from her claws!"*<br>• *"A great hunter. To be*feeaared*."*
 2. ↑ Dialogue file: [Act2/MoonriseTowers/MOO_CatBusiness](https://dialog.moxifer.com/dialog/Act2/MoonriseTowers/MOO_CatBusiness.html)

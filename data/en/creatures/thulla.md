@@ -41,21 +41,21 @@ Female
 
 ### Faction
 
-[Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand)
+[Clan Ironhand](../lore/clan-ironhand.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -112,15 +112,15 @@ Female
 
 ## Conditions
 
-- [**Duergar Poison**](https://bg3.wiki/wiki/Duergar_Poison)A rare poison has sickened the victim.
+- [**Duergar Poison**](../conditions/duergar-poison.md)A rare poison has sickened the victim.
 
 ## Features
 
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -170,15 +170,15 @@ Female
 
 ## Conditions
 
-- [**Duergar Poison**](https://bg3.wiki/wiki/Duergar_Poison)A rare poison has sickened the victim.
+- [**Duergar Poison**](../conditions/duergar-poison.md)A rare poison has sickened the victim.
 
 ## Features
 
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -216,7 +216,7 @@ Female
 
 `Gnome_Deep_Commoner`
 
-**Thulla** is an [Ironhand](https://bg3.wiki/wiki/Clan_Ironhand) gnome in [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Thulla** is an [Ironhand](../lore/clan-ironhand.md) gnome in [Ebonlake Grotto](../locations/ebonlake-grotto.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Mum, will you put the kettle on? I want to chat. Just us. „
 
@@ -226,19 +226,19 @@ Female
 
 ### Act One
 
-> Main articles: [Cure the Poisoned Gnome](https://bg3.wiki/wiki/Cure_the_Poisoned_Gnome) and [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots)
+> Main articles: [Cure the Poisoned Gnome](../quests/cure-the-poisoned-gnome.md) and [Find the Missing Boots](../quests/find-the-missing-boots.md)
 
-Thulla lies next to [Spaw](https://bg3.wiki/wiki/Spaw) in the [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) at X: 87 Y: -95 where she is slowly dying from the effects of a [Duergar Poison](https://bg3.wiki/wiki/Duergar_Poison). She was afflicted with this from a wound while escaping the duergar slavers from the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village). Speaking with her starts [Cure the Poisoned Gnome](https://bg3.wiki/wiki/Cure_the_Poisoned_Gnome). While this sidequest is themed around curing her with the [Duergar Antidote](https://bg3.wiki/wiki/Duergar_Antidote), anything that [removes the poisoned status group](https://bg3.wiki/wiki/Poisoned_(status_group)#Removal) will work.
+Thulla lies next to [Spaw](spaw.md) in the [Ebonlake Grotto](../locations/ebonlake-grotto.md) at X: 87 Y: -95 where she is slowly dying from the effects of a [Duergar Poison](../conditions/duergar-poison.md). She was afflicted with this from a wound while escaping the duergar slavers from the [Decrepit Village](../locations/decrepit-village.md). Speaking with her starts [Cure the Poisoned Gnome](../quests/cure-the-poisoned-gnome.md). While this sidequest is themed around curing her with the [Duergar Antidote](../items/consumables/duergar-antidote.md), anything that [removes the poisoned status group](../conditions/technical/poisoned-status-group.md) will work.
 
-Thulla wears [Boots of Speed](https://bg3.wiki/wiki/Boots_of_Speed) which she stole from [Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn) before escaping [Grymforge](https://bg3.wiki/wiki/Grymforge), presumably by leaping from a balcony near the dormitory at X: -610 Y: 465. The boots are needed to advance [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots). Thulla offers the boots to the party if they successfully cure her of the poison and agree to help her fellow gnomes.
+Thulla wears [Boots of Speed](../equipment/footwear/boots-of-speed.md) which she stole from [Thrinn](elenna-thrinn.md) before escaping [Grymforge](../locations/grymforge.md), presumably by leaping from a balcony near the dormitory at X: -610 Y: 465. The boots are needed to advance [Find the Missing Boots](../quests/find-the-missing-boots.md). Thulla offers the boots to the party if they successfully cure her of the poison and agree to help her fellow gnomes.
 
-Thulla may also be mercy killed if the interacting party member passes a DC 15 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) to end her suffering. Killing Thulla in this way awards the party with 10 XP, but draws attention from the myconoids, demanding this action be explained (through another ability check).
+Thulla may also be mercy killed if the interacting party member passes a DC 15 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) to end her suffering. Killing Thulla in this way awards the party with 10 XP, but draws attention from the myconoids, demanding this action be explained (through another ability check).
 
-Alternatively, it is possible to obtain the boots without curing her by stealing them following an Investigation roll or looting her corpse when she dies. Doing so grants the inspiration [Swiftly Stolen](https://bg3.wiki/wiki/Criminal#Swiftly_Stolen) to party members with the [Criminal](https://bg3.wiki/wiki/Criminal) background.[1]
+Alternatively, it is possible to obtain the boots without curing her by stealing them following an Investigation roll or looting her corpse when she dies. Doing so grants the inspiration [Swiftly Stolen](../backgrounds/criminal.md) to party members with the [Criminal](../backgrounds/criminal.md) background.[1]
 
-Agreeing to help the other gnomes initiates [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes).
+Agreeing to help the other gnomes initiates [Save the Grymforge Gnomes](../quests/save-the-grymforge-gnomes.md).
 
-If Thulla is left to succumb to her poison over the course of the [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere%27s_Head) quest, she can be encountered later as a spore servant wandering around near [Spaw](https://bg3.wiki/wiki/Spaw). If other deep gnomes are rescued from enslavement and travel to the [Myconid](https://bg3.wiki/wiki/Myconid) colony, they lament her death and transformation.
+If Thulla is left to succumb to her poison over the course of the [Deliver Nere's Head](../quests/deliver-neres-head.md) quest, she can be encountered later as a spore servant wandering around near [Spaw](spaw.md). If other deep gnomes are rescued from enslavement and travel to the [Myconid](../races/myconid.md) colony, they lament her death and transformation.
 
 ## Thulla (Act Three)
 
@@ -282,7 +282,7 @@ explosives and occasionally discusses resistance plans with the party.
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -290,17 +290,17 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Boots of Speed](https://bg3.wiki/wiki/Boots_of_Speed)
+- [Boots of Speed](../equipment/footwear/boots-of-speed.md)
 
 ## Related literature
 
-- [Slaver's Inventory](https://bg3.wiki/wiki/Slaver%27s_Inventory)
+- [Slaver's Inventory](../items/books/slavers-inventory.md)
 
 ## Related quests
 
-- [Cure the Poisoned Gnome](https://bg3.wiki/wiki/Cure_the_Poisoned_Gnome)
-- [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots)
-- [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes)
+- [Cure the Poisoned Gnome](../quests/cure-the-poisoned-gnome.md)
+- [Find the Missing Boots](../quests/find-the-missing-boots.md)
+- [Save the Grymforge Gnomes](../quests/save-the-grymforge-gnomes.md)
 
 ## Notes and References
 

@@ -23,7 +23,7 @@ wiki_categories:
 
 # Arnell Hallowleaf
 
-| Overview | [Transcript](https://bg3.wiki/wiki/Arnell_Hallowleaf/Transcript) |
+| Overview | [Transcript](../meta/arnell-hallowleaf-transcript.md) |
 |---|---|
 
 ## Arnell Hallowleaf
@@ -42,25 +42,25 @@ Male
 
 ### Role
 
-[Camp follower](https://bg3.wiki/wiki/Camp_follower)
+[Camp follower](../characters/camp-followers.md)
 
 ### Family
 
-[Emmeline Hallowleaf](https://bg3.wiki/wiki/Emmeline_Hallowleaf) (wife)<br>[Shadowheart](https://bg3.wiki/wiki/Shadowheart) (daughter)
+[Emmeline Hallowleaf](emmeline-hallowleaf.md) (wife)<br>[Shadowheart](shadowheart.md) (daughter)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
@@ -122,9 +122,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -178,9 +178,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -234,9 +234,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -252,7 +252,7 @@ Male
 
 `LOW_ShadowheartFather`
 
-**Arnell Hallowleaf** is a high elven [Werewolf](https://bg3.wiki/wiki/Werewolf)[1], [Selûnite](https://bg3.wiki/wiki/Sel%C3%BBne), and father of [Shadowheart](https://bg3.wiki/wiki/Shadowheart). He can potentially become a [Camp Follower](https://bg3.wiki/wiki/Camp_followers).
+**Arnell Hallowleaf** is a high elven [Werewolf](../races/werewolf.md)[1], [Selûnite](selune.md), and father of [Shadowheart](shadowheart.md). He can potentially become a [Camp Follower](../characters/camp-followers.md).
 
 > “ You are just lost, Jenevelle. Selûne will show you the way home, in time - „
 
@@ -260,15 +260,15 @@ Male
 
 ## History
 
-Arnell Hallowleaf is a [lycanthrope](https://forgottenrealms.fandom.com/wiki/lycanthrope), but through [Selûne's](https://bg3.wiki/wiki/Sel%C3%BBne) blessings, learned to control his transformation. According to him, it was a "toss of the coin" to determine if Shadowheart inherited the curse – which she did not.
+Arnell Hallowleaf is a [lycanthrope](https://forgottenrealms.fandom.com/wiki/lycanthrope), but through [Selûne's](selune.md) blessings, learned to control his transformation. According to him, it was a "toss of the coin" to determine if Shadowheart inherited the curse – which she did not.
 
-Arnell and his wife, [Emmeline Hallowleaf](https://bg3.wiki/wiki/Emmeline_Hallowleaf), raised [Shadowheart](https://bg3.wiki/wiki/Shadowheart), originally known as Jenevelle Hallowleaf, in a [Selûnite](https://bg3.wiki/wiki/Sel%C3%BBne) household in the forests outside [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).[2] As a child, Jenevelle undertook a Selûnite coming-of-age ritual in which she was left alone in the woods and trusted to use Selûne's guidance to return to her family. However, the villagers discovered a Sharran spy near the village, and learned that his accomplices sought to abduct Jenevelle. Arnell took on his wolf form to quickly traverse the woods to find Jenevelle, but she did not known about his curse, and panicked at the sight of the wolf, allowing enough time for the Sharrans to find and abduct both of them, as well as Emmeline.
+Arnell and his wife, [Emmeline Hallowleaf](emmeline-hallowleaf.md), raised [Shadowheart](shadowheart.md), originally known as Jenevelle Hallowleaf, in a [Selûnite](selune.md) household in the forests outside [Baldur's Gate](../locations/baldurs-gate.md).[2] As a child, Jenevelle undertook a Selûnite coming-of-age ritual in which she was left alone in the woods and trusted to use Selûne's guidance to return to her family. However, the villagers discovered a Sharran spy near the village, and learned that his accomplices sought to abduct Jenevelle. Arnell took on his wolf form to quickly traverse the woods to find Jenevelle, but she did not known about his curse, and panicked at the sight of the wolf, allowing enough time for the Sharrans to find and abduct both of them, as well as Emmeline.
 
-After their capture, Arnell and Emmeline were kept in the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) for about 40 years as Shadowheart grew up there. During this time, Shadowheart was indoctrinated and made to 'practice' Sharran techniques, such as trickery, interrogation, and torture, on her parents.
+After their capture, Arnell and Emmeline were kept in the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md) for about 40 years as Shadowheart grew up there. During this time, Shadowheart was indoctrinated and made to 'practice' Sharran techniques, such as trickery, interrogation, and torture, on her parents.
 
 ## Involvement
 
-Arnell and Emmeline are in the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace). As part of Shadowheart's personal quest, [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness). Shadowheart is forced to make the choice of letting them die and freeing herself of her incurable wound, or freeing them and having to live with the wound the for rest of her life. Both Arnell and Emmeline urge Shadowheart to let them die and free herself, but the player character can persuade Shadowheart to free them through a DC 20 [Religion](https://bg3.wiki/wiki/Religion) or [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check).
+Arnell and Emmeline are in the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md). As part of Shadowheart's personal quest, [Daughter of Darkness](../quests/daughter-of-darkness.md). Shadowheart is forced to make the choice of letting them die and freeing herself of her incurable wound, or freeing them and having to live with the wound the for rest of her life. Both Arnell and Emmeline urge Shadowheart to let them die and free herself, but the player character can persuade Shadowheart to free them through a DC 20 [Religion](../core-rules/skills/religion.md) or [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md).
 
 If Arnell and Emmeline are freed, they become camp followers and reveal information about themselves and Shadowheart's past. Arnell is more talkative than Emmeline, as Emmeline is a human with a natural lifespan much shorter than Arnell's, and her memory is fading with age.
 
@@ -276,13 +276,13 @@ Attacking him or Emmeline at any point turns Shadowheart against the party.
 
 ## Related literature
 
-- [Letter from Arnell Hallowleaf](https://bg3.wiki/wiki/Letter_from_Arnell_Hallowleaf)
+- [Letter from Arnell Hallowleaf](../items/books/letter-from-arnell-hallowleaf.md)
 
 ## Related quests
 
-- [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness)
+- [Daughter of Darkness](../quests/daughter-of-darkness.md)
 
 ## Notes and references
 
 1. ↑ Arnell only appears in wolf form during early flashbacks. If Shadowheart saves the Nightsong, a conversation with Aylin later can uncover a hidden memory with Shadowheart in which Arnell is assaulted as he tries to rescue his young daughter from her Sharran abductors.
-2. ↑ Multiple things point to Shadowheart having grown in Moonhaven, the former name for the now ruined [Blighted Village](https://bg3.wiki/wiki/Blighted_Village), such as her reaction when picking up the [Old Schoolbook](https://bg3.wiki/wiki/Old_Schoolbook) or her scene at the [Selûnite](https://bg3.wiki/wiki/Sel%C3%BBne) statue behind the mill. However, this is difficult to confirm as different sources in-game indicate that the village was destroyed over a hundred years ago by [Ketheric Thorm's](https://bg3.wiki/wiki/Ketheric_Thorm) dark justiciar army, and Shadowheart is estimated to be roughly fifty years old. Also, conflicting timelines regarding the village and its destruction do not line up, thus, it is possible that the intent during development was that she and her family had indeed lived in Moonhaven, but that these inconsistencies were never properly fixed for release.
+2. ↑ Multiple things point to Shadowheart having grown in Moonhaven, the former name for the now ruined [Blighted Village](../meta/blighted-village.md), such as her reaction when picking up the [Old Schoolbook](../items/books/old-schoolbook.md) or her scene at the [Selûnite](selune.md) statue behind the mill. However, this is difficult to confirm as different sources in-game indicate that the village was destroyed over a hundred years ago by [Ketheric Thorm's](ketheric-thorm.md) dark justiciar army, and Shadowheart is estimated to be roughly fifty years old. Also, conflicting timelines regarding the village and its destruction do not line up, thus, it is possible that the intent during development was that she and her family had indeed lived in Moonhaven, but that these inconsistencies were never properly fixed for release.

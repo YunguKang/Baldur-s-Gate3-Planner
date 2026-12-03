@@ -32,29 +32,29 @@ Male
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Hometown
 
-[Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Undercity Ruins](../locations/undercity-ruins.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Paladin](https://bg3.wiki/wiki/Paladin)
+[Paladin](../classes/paladin.md)
 
 - Balanced
 - Explorer
@@ -117,10 +117,10 @@ Male
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Duelling**](https://bg3.wiki/wiki/Duelling)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Duelling**](../features/passive/duelling.md)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -179,10 +179,10 @@ Male
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Duelling**](https://bg3.wiki/wiki/Duelling)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Duelling**](../features/passive/duelling.md)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -241,10 +241,10 @@ Male
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Duelling**](https://bg3.wiki/wiki/Duelling)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Duelling**](../features/passive/duelling.md)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -264,49 +264,49 @@ Male
 
 `LOW_VoicelessPenitent`
 
-**Voiceless Penitent Bareki** is a trader in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)* during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Voiceless Penitent Bareki** is a trader in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)* during [Act Three](../quests/acts/act-three.md).
 
 ## Overview
 
 ### Background
 
-Bareki was once part of a group of thieves, alongside [Aelis Siryasius](https://bg3.wiki/wiki/Aelis_Siryasius) and [Sarin](https://bg3.wiki/wiki/Sarin), who broke into [Enver Gortash's](https://bg3.wiki/wiki/Enver_Gortash) office. In doing so, they discovered the secret plot of [The Absolute](https://bg3.wiki/wiki/The_Absolute) and were hunted by [Absolute Cultists](https://bg3.wiki/wiki/Cult_of_the_Absolute) until they fled into the sewers. Sarin believed that Aelis and Bareki would get them all caught by recklessly spending the treasure they stole from Gortash, so she decided to hide it - inadvertently fueling their paranoia and causing them to fear that she had been taken over by the Absolute. As a result, Bareki decapitated her and Aelis burned her until only her skeleton remained.
+Bareki was once part of a group of thieves, alongside [Aelis Siryasius](aelis-siryasius.md) and [Sarin](sarin.md), who broke into [Enver Gortash's](enver-gortash.md) office. In doing so, they discovered the secret plot of [The Absolute](../unsorted/absolute.md) and were hunted by [Absolute Cultists](../unsorted/absolute.md) until they fled into the sewers. Sarin believed that Aelis and Bareki would get them all caught by recklessly spending the treasure they stole from Gortash, so she decided to hide it - inadvertently fueling their paranoia and causing them to fear that she had been taken over by the Absolute. As a result, Bareki decapitated her and Aelis burned her until only her skeleton remained.
 
 ## Involvement
 
 ### Act Three
 
-Bareki is near the [Ancient Rune Circle](https://bg3.wiki/wiki/Ancient_Rune_Circle) in the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins) at X: -156 Y: 940 within the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers). As his full title implies, Bareki is completely mute and does not have any dialogue during his interactions. Party members lose approval with him if they are spotted stealing [Sarin's Skull](https://bg3.wiki/wiki/Sarin%27s_Skull) from the pouch behind him.
+Bareki is near the [Ancient Rune Circle](https://bg3.wiki/wiki/Ancient_Rune_Circle) in the [Undercity Ruins](../locations/undercity-ruins.md) at X: -156 Y: 940 within the [Lower City Sewers](../locations/lower-city-sewers.md). As his full title implies, Bareki is completely mute and does not have any dialogue during his interactions. Party members lose approval with him if they are spotted stealing [Sarin's Skull](../items/other/sarins-skull.md) from the pouch behind him.
 
 ## Notable items sold
 
 *Corresponds to `LOW_VoicelessPenitent`*
 
-- [Armour of Moonbasking](https://bg3.wiki/wiki/Armour_of_Moonbasking)
-- [Bonespike Helmet](https://bg3.wiki/wiki/Bonespike_Helmet)
-- [Cloud Giant Finger](https://bg3.wiki/wiki/Cloud_Giant_Finger)
-- [Divine Bone Shard](https://bg3.wiki/wiki/Divine_Bone_Shard)
-- [Frosted Ear](https://bg3.wiki/wiki/Frosted_Ear)
+- [Armour of Moonbasking](../equipment/armour/armour-of-moonbasking.md)
+- [Bonespike Helmet](../equipment/headwear/bonespike-helmet.md)
+- [Cloud Giant Finger](../items/other/cloud-giant-finger.md)
+- [Divine Bone Shard](../items/other/divine-bone-shard.md)
+- [Frosted Ear](../items/other/frosted-ear.md)
 
 ## Combat
 
 ### Attacks and actions
 
-[Aura of Penance](https://bg3.wiki/wiki/Aura_of_Penance)
+[Aura of Penance](../features/actions/aura-of-penance.md)
 
-You and other nearby creatures are [Silenced](https://bg3.wiki/wiki/Silenced).
+You and other nearby creatures are [Silenced](../conditions/silenced.md).
 
 - Range: Self
 - AoE: 6 m (20 ft) Radius
 - Recharge: Per combat
 
-[Divine Smite](https://bg3.wiki/wiki/Divine_Smite) (Action + Level 1 Spell Slot)
+[Divine Smite](../features/actions/divine-smite.md) (Action + Level 1 Spell Slot)
 
-Your weapon deals an additional 2d8 [Radiant](https://bg3.wiki/wiki/Radiant)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage, increased by 1d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage when attacking [Fiends](https://bg3.wiki/wiki/Fiends) or [Undead](https://bg3.wiki/wiki/Undead).
+Your weapon deals an additional 2d8 [Radiant](../core-rules/damage-types/radiant.md)[DRS](../core-rules/damage-mechanics.md) damage, increased by 1d8 [Radiant](../core-rules/damage-types/radiant.md) damage when attacking [Fiends](../races/fiend.md) or [Undead](../races/undead.md).
 
 - Range: Normal weapon range
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Mace](https://bg3.wiki/wiki/Mace)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Mace](../equipment/weapons/mace.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -314,12 +314,12 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Mace](https://bg3.wiki/wiki/Mace)
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Mace](../equipment/weapons/mace.md)
 
 ## Related literature
 
-- [Incomplete Journal](https://bg3.wiki/wiki/Incomplete_Journal)
-- [Passage of Penitence](https://bg3.wiki/wiki/Passage_of_Penitence)
-- [Scorched Book](https://bg3.wiki/wiki/Scorched_Book)
-- [Stained Journal Fragment](https://bg3.wiki/wiki/Stained_Journal_Fragment)
+- [Incomplete Journal](../items/books/incomplete-journal.md)
+- [Passage of Penitence](../items/books/passage-of-penitence.md)
+- [Scorched Book](../items/books/scorched-book.md)
+- [Stained Journal Fragment](../items/books/stained-journal-fragment.md)

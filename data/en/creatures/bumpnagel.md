@@ -37,25 +37,25 @@ Male
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Faction
 
-[Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand)
+[Clan Ironhand](../lore/clan-ironhand.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -63,7 +63,7 @@ Male
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -121,11 +121,11 @@ Male
 
 ## Features
 
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
 
@@ -179,11 +179,11 @@ Male
 
 ## Features
 
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -237,11 +237,11 @@ Male
 
 ## Features
 
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -265,7 +265,7 @@ Male
 
 `WYR_Ironhand_Merchant`
 
-**Bumpnagel** is a [deep gnome](https://bg3.wiki/wiki/Deep_gnome) trader and member of [Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand).
+**Bumpnagel** is a [deep gnome](https://bg3.wiki/wiki/Deep_gnome) trader and member of [Clan Ironhand](../lore/clan-ironhand.md).
 
 > “ You'll be getting a mouthful of sparks at this rate. Unless you've got any decent metal on you, I'm not interested. „
 
@@ -273,47 +273,47 @@ Male
 
 ## Involvement
 
-Bumpnagel is in [Angleiron's Cellar](https://bg3.wiki/wiki/Angleiron%27s_Cellar) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+Bumpnagel is in [Angleiron's Cellar](../locations/rivington-general.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Items for sale
 
 *Corresponds to `WYR_Ironhand_Merchant`*
 
-- [Arrow of Arcane Interference](https://bg3.wiki/wiki/Arrow_of_Arcane_Interference)
-- [Arrow of Humanoid Slaying](https://bg3.wiki/wiki/Arrow_of_Humanoid_Slaying)
-- [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets)
-- [Arrow of Salving](https://bg3.wiki/wiki/Arrow_of_Salving)
-- [Arrow of Transposition](https://bg3.wiki/wiki/Arrow_of_Transposition)
-- [Flashblinder](https://bg3.wiki/wiki/Flashblinder)
-- [Martial Exertion Gloves](https://bg3.wiki/wiki/Martial_Exertion_Gloves)
-- [Nimblefinger Gloves](https://bg3.wiki/wiki/Nimblefinger_Gloves)
-- [Smokepowder Arrow](https://bg3.wiki/wiki/Smokepowder_Arrow)
-- [Thunderpalm Strikers](https://bg3.wiki/wiki/Thunderpalm_Strikers)
+- [Arrow of Arcane Interference](../items/consumables/arrow-of-arcane-interference.md)
+- [Arrow of Humanoid Slaying](../items/consumables/arrow-of-humanoid-slaying.md)
+- [Arrow of Many Targets](../items/consumables/arrow-of-many-targets.md)
+- [Arrow of Salving](../items/consumables/arrow-of-salving.md)
+- [Arrow of Transposition](../items/consumables/arrow-of-transposition.md)
+- [Flashblinder](../items/consumables/flashblinder.md)
+- [Martial Exertion Gloves](../equipment/handwear/martial-exertion-gloves.md)
+- [Nimblefinger Gloves](../equipment/handwear/nimblefinger-gloves.md)
+- [Smokepowder Arrow](../items/consumables/smokepowder-arrow.md)
+- [Thunderpalm Strikers](../equipment/handwear/thunderpalm-strikers.md)
 
 ## Combat
 
 ### Attacks and actions
 
-[Barkskin](https://bg3.wiki/wiki/Barkskin) (Action + Level 2 Spell Slot)
+[Barkskin](../spells/level-2/barkskin.md) (Action + Level 2 Spell Slot)
 
-Touch a willing creature to toughen its skin and increase its [Armour Class](https://bg3.wiki/wiki/Armour_Class) up to 16.
+Touch a willing creature to toughen its skin and increase its [Armour Class](../core-rules/armour-class.md) up to 16.
 
 - Melee: 1.5 m (5 ft)
 
-[Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) (Action + Bonus Action + Level 1 Spell Slot)
+[Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Longsword](../equipment/weapons/longsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -321,5 +321,5 @@ Make a ranged attack with your equipped weapon.
 
 ## Related quests
 
-- [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands)
-- [Deal with the Gnomes](https://bg3.wiki/wiki/Deal_with_the_Gnomes)
+- [Avenge the Ironhands](../quests/avenge-the-ironhands.md)
+- [Deal with the Gnomes](../quests/deal-with-the-gnomes.md)

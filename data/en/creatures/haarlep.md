@@ -48,7 +48,7 @@ wiki_categories:
 
 ### Hometown
 
-[House of Hope](https://bg3.wiki/wiki/House_of_Hope), [Nine Hells](https://bg3.wiki/wiki/Nine_Hells)
+[House of Hope](../locations/house-of-hope.md), [Nine Hells](../locations/nine-hells.md)
 
 ### Occupation
 
@@ -58,11 +58,11 @@ Courtesan
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 ### Race
 
@@ -120,9 +120,9 @@ Courtesan
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Ethereal Escape**](https://bg3.wiki/wiki/Ethereal_Escape)When damaged, the Incubus escapes to the Ethereal Plane. He returns to the battlefield at the start of his next turn.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Ethereal Escape**](../features/passive/ethereal-escape.md)When damaged, the Incubus escapes to the Ethereal Plane. He returns to the battlefield at the start of his next turn.
 
 ## Explorer Difficulty Stats
 
@@ -172,9 +172,9 @@ Courtesan
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Ethereal Escape**](https://bg3.wiki/wiki/Ethereal_Escape)When damaged, the Incubus escapes to the Ethereal Plane. He returns to the battlefield at the start of his next turn.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Ethereal Escape**](../features/passive/ethereal-escape.md)When damaged, the Incubus escapes to the Ethereal Plane. He returns to the battlefield at the start of his next turn.
 
 ## Tactician Difficulty Stats
 
@@ -224,9 +224,9 @@ Courtesan
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Ethereal Escape**](https://bg3.wiki/wiki/Ethereal_Escape)When damaged, the Incubus escapes to the Ethereal Plane. He returns to the battlefield at the start of his next turn.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Ethereal Escape**](../features/passive/ethereal-escape.md)When damaged, the Incubus escapes to the Ethereal Plane. He returns to the battlefield at the start of his next turn.
 
 ## Technical
 
@@ -311,7 +311,7 @@ Courtesan
 
 `Incubus`
 
-**Haarlep**[1] is an Incubus in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope). Employed by [Raphael](https://bg3.wiki/wiki/Raphael) to satisfy his desires, they[2] are in Raphael's personal chambers. Haarlep can be engaged with, in which case they will provide valuable information in exchange for a fiendish sexual encounter. Alternatively, they can be fought, skipping the sexual encounter but losing access to the information.
+**Haarlep**[1] is an Incubus in the [House of Hope](../locations/house-of-hope.md). Employed by [Raphael](raphael.md) to satisfy his desires, they[2] are in Raphael's personal chambers. Haarlep can be engaged with, in which case they will provide valuable information in exchange for a fiendish sexual encounter. Alternatively, they can be fought, skipping the sexual encounter but losing access to the information.
 
 > “ I'm a perfect copy. He only ever wants to sleep with himself. What's better than the devil you know, eh? „
 
@@ -321,7 +321,7 @@ Courtesan
 
 ### Background
 
-Haarlep was sent by [Mephistopheles](https://bg3.wiki/wiki/Mephistopheles) to distract his naughty son Raphael. They serve as the devil's main sexual partner, indulging him in his fantasies.
+Haarlep was sent by [Mephistopheles](mephistopheles.md) to distract his naughty son Raphael. They serve as the devil's main sexual partner, indulging him in his fantasies.
 
 ## Involvement
 
@@ -331,71 +331,71 @@ Haarlep is on Raphael's bed in the House of Hope's boudoir. When approached, the
 
 Intrigued, Haarlep offers valuable information on one condition: one of the party members must "play" with them. If the invitation is accepted, Haarlep commands them to undress and lay on the bed. Before continuing, Haarlep asks whether the talking party member prefers their male or female form (responding that it does not matter causes them to move to the feminine form).
 
-With the party member on the bed, Haarlep then initiates sex with them. The party member can either surrender to Haarlep or resist via a DC 18 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Check](https://bg3.wiki/wiki/Ability_check) or DC 18 [Performance](https://bg3.wiki/wiki/Performance) [Check](https://bg3.wiki/wiki/Ability_check). Even if successful, Haarlep's charm is too much and the party member must choose: surrender or fight. If they choose to fight, Haarlep is disappointed and combat begins. If the party member surrenders, Haarlep continues to have their way with them and attempts to consume their soul.
+With the party member on the bed, Haarlep then initiates sex with them. The party member can either surrender to Haarlep or resist via a DC 18 [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md) or DC 18 [Performance](../core-rules/skills/performance.md) [Check](../core-rules/abilities.md). Even if successful, Haarlep's charm is too much and the party member must choose: surrender or fight. If they choose to fight, Haarlep is disappointed and combat begins. If the party member surrenders, Haarlep continues to have their way with them and attempts to consume their soul.
 
-The party member is now presented with a final choice. They can surrender their body, but not their mind, in which case Haarlep continues. Haarlep then invites them to surrender their body one last time: if rejected, a fight ensues. If accepted, Haarlep finishes and assumes the party member's form, adding their likeness to Haarlep's shapeshifting repertoire. As thanks, Haarlep provides [Key From Raphael's Safe](https://bg3.wiki/wiki/Key_From_Raphael%27s_Safe), letting them know that Raphael's secret safe is behind the painting of himself. Haarlep then departs, informing the party member that from then on, they will periodically be able to feel it when Haarlep sleeps with others using their likeness.
+The party member is now presented with a final choice. They can surrender their body, but not their mind, in which case Haarlep continues. Haarlep then invites them to surrender their body one last time: if rejected, a fight ensues. If accepted, Haarlep finishes and assumes the party member's form, adding their likeness to Haarlep's shapeshifting repertoire. As thanks, Haarlep provides [Key From Raphael's Safe](../items/other/key-from-raphaels-safe.md), letting them know that Raphael's secret safe is behind the painting of himself. Haarlep then departs, informing the party member that from then on, they will periodically be able to feel it when Haarlep sleeps with others using their likeness.
 
-Alternatively, the party member may surrender their body and soul, in which case Haarlep consumes their soul, resulting in a [game over](https://bg3.wiki/wiki/Game_Over_screens) if the participant is the main character or a permanent [death](https://bg3.wiki/wiki/Dead_(condition)) if they are a [companion](https://bg3.wiki/wiki/Companion).
+Alternatively, the party member may surrender their body and soul, in which case Haarlep consumes their soul, resulting in a [game over](../core-rules/game-over-screens.md) if the participant is the main character or a permanent [death](../conditions/dead.md) if they are a [companion](../characters/companions.md).
 
-Finally, the party member may resist via a successful DC 25 [Constitution](https://bg3.wiki/wiki/Constitution) [Check](https://bg3.wiki/wiki/Ability_check), in which case they throw Haarlep off them and begin a fight.
+Finally, the party member may resist via a successful DC 25 [Constitution](../core-rules/abilities/constitution.md) [Check](../core-rules/abilities.md), in which case they throw Haarlep off them and begin a fight.
 
-If Haarlep is killed, they can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead), where they reveal that the safe containing the information the party seek is in a safe behind Raphael's "vanity", which is the painting on the leftside of Raphael's bed. The Key From Raphael's Safe can be looted from Haarlep's body to open the safe.
+If Haarlep is killed, they can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md), where they reveal that the safe containing the information the party seek is in a safe behind Raphael's "vanity", which is the painting on the leftside of Raphael's bed. The Key From Raphael's Safe can be looted from Haarlep's body to open the safe.
 
-Sleeping with Haarlep does not have any negative repercussions on any current romance. However, it locks the party out of gaining the [Helldusk Gloves](https://bg3.wiki/wiki/Helldusk_Gloves), and potentially gains the party a humorous line at the end of the House of Hope; if the party member asks Haarlep if Raphael is any good in bed, a verbal riposte is available when Raphael asks if the party have any last words.
+Sleeping with Haarlep does not have any negative repercussions on any current romance. However, it locks the party out of gaining the [Helldusk Gloves](../equipment/handwear/helldusk-gloves.md), and potentially gains the party a humorous line at the end of the House of Hope; if the party member asks Haarlep if Raphael is any good in bed, a verbal riposte is available when Raphael asks if the party have any last words.
 
 ## Combat
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(action)) (Action)
+[Claws](../features/actions/claws-action.md) (Action)
 
 Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Draining Kiss (Haarlep)](https://bg3.wiki/wiki/Draining_Kiss_(Haarlep)) (Action)
+[Draining Kiss (Haarlep)](../features/actions/draining-kiss-haarlep.md) (Action)
 
-Lay a deadly kiss upon a foe [Charmed](https://bg3.wiki/wiki/Charmed) by your [Incubus Charm](https://bg3.wiki/wiki/Incubus_Charm).
+Lay a deadly kiss upon a foe [Charmed](../conditions/charmed.md) by your [Incubus Charm](../features/actions/incubus-charm.md).
 
-On a failed save, the target receives [Sumptuously Drained](https://bg3.wiki/wiki/Sumptuously_Drained). On a successful save, it receives [Drained](https://bg3.wiki/wiki/Drained).
+On a failed save, the target receives [Sumptuously Drained](../conditions/sumptuously-drained.md). On a successful save, it receives [Drained](../conditions/drained.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Incubus Charm](https://bg3.wiki/wiki/Incubus_Charm) (Action)
+[Incubus Charm](../features/actions/incubus-charm.md) (Action)
 
-Magically [Charm](https://bg3.wiki/wiki/Incubus_Charmed) a humanoid.
+Magically [Charm](../conditions/incubus-charmed.md) a humanoid.
 
-An afflicted target can repeat the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) each time they take damage.
+An afflicted target can repeat the [Saving Throw](../core-rules/saving-throws.md) each time they take damage.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Encounter details
 
-Haarlep can be fought by rejecting their invitation to play outright or resisting their advances. If not surprised, silenced or otherwise disabled before being killed, Haarlep summons six [Vengeful Imps](https://bg3.wiki/wiki/Vengeful_Imp_(creature)) to assist in the fight. If not summoned by Haarlep, the imps appear when the button to the secret safe is pushed.
+Haarlep can be fought by rejecting their invitation to play outright or resisting their advances. If not surprised, silenced or otherwise disabled before being killed, Haarlep summons six [Vengeful Imps](vengeful-imp-creature.md) to assist in the fight. If not summoned by Haarlep, the imps appear when the button to the secret safe is pushed.
 
 If battle was initiated by resisting Haarlep after having begun the sexual encounter, the party member who took off their clothes begins the fight without any of their weapons or equipment, having only their underwear equipped.
 
-The fight itself is not too daunting, though it can become annoying due to Haarlep's passive ability. When attacked, Haarlep can cast [Ethereal Escape](https://bg3.wiki/wiki/Ethereal_Escape) as a reaction, allowing them to prevent further damage until the start of their next turn. It can be helpful to inflict a condition on them that prevents reactions (such as dazed, paralysis, or knocking them prone), although [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) is ineffective. Alternatively, baiting out an [Attack of Opportunity](https://bg3.wiki/wiki/Attack_of_Opportunity) consumes their reaction. Offensively, they use [Claws](https://bg3.wiki/wiki/Claws_(action)).
+The fight itself is not too daunting, though it can become annoying due to Haarlep's passive ability. When attacked, Haarlep can cast [Ethereal Escape](../features/passive/ethereal-escape.md) as a reaction, allowing them to prevent further damage until the start of their next turn. It can be helpful to inflict a condition on them that prevents reactions (such as dazed, paralysis, or knocking them prone), although [Shocking Grasp](../spells/level-0/shocking-grasp.md) is ineffective. Alternatively, baiting out an [Attack of Opportunity](../features/passive/opportunity-attack.md) consumes their reaction. Offensively, they use [Claws](../features/actions/claws-action.md).
 
-The imps themselves are not too troublesome as they have low health, however, they continuously cast [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) which can push characters off the boudoir's balcony via [Repelling Blast](https://bg3.wiki/wiki/Repelling_Blast). It is best to deal with them quickly via area-of-effect spells and focus on Haarlep later.
+The imps themselves are not too troublesome as they have low health, however, they continuously cast [Eldritch Blast](../spells/level-0/eldritch-blast.md) which can push characters off the boudoir's balcony via [Repelling Blast](../features/passive/repelling-blast.md). It is best to deal with them quickly via area-of-effect spells and focus on Haarlep later.
 
 Characters outside of combat are not revealed if approaching Haarlep under the Ethereal Escape effect, as their line of sight cone is disabled.
 
 ### Allies
 
-- [Vengeful Imp](https://bg3.wiki/wiki/Vengeful_Imp_(creature)) - 6x
+- [Vengeful Imp](vengeful-imp-creature.md) - 6x
 
 ### Loot
 
-- [Helldusk Gloves](https://bg3.wiki/wiki/Helldusk_Gloves)
-- [Key From Raphael's Safe](https://bg3.wiki/wiki/Key_From_Raphael%27s_Safe)
-- [Underwear/Incubus](https://bg3.wiki/wiki/Underwear/Incubus)
+- [Helldusk Gloves](../equipment/handwear/helldusk-gloves.md)
+- [Key From Raphael's Safe](../items/other/key-from-raphaels-safe.md)
+- [Underwear/Incubus](../items/other/underwear-incubus.md)
 
 ## Related literature
 
-- [Letter from Haarlep](https://bg3.wiki/wiki/Letter_from_Haarlep)
+- [Letter from Haarlep](../items/books/letter-from-haarlep.md)
 
 ## Companion approval
 
@@ -408,7 +408,7 @@ Characters outside of combat are not revealed if approaching Haarlep under the E
 
 ## Speak with Dead
 
-Haarlep's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Haarlep's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [3]
 
@@ -448,12 +448,12 @@ Haarlep's corpse can be communed with using [Speak with Dead](https://bg3.wiki/w
 
 > “ This is an incubus. It will steal your soul. You may need it later. „
 
-— [Minthara](https://bg3.wiki/wiki/Minthara)[4]
+— [Minthara](minthara.md)[4]
 
 ## See also
 
-- [Mephistopheles](https://bg3.wiki/wiki/Mephistopheles)
-- [Raphael](https://bg3.wiki/wiki/Raphael)
+- [Mephistopheles](mephistopheles.md)
+- [Raphael](raphael.md)
 
 ## Notes and references
 

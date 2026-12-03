@@ -35,19 +35,19 @@ wiki_categories:
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Class
 
-[Warlock](https://bg3.wiki/wiki/Warlock)
+[Warlock](../classes/warlock.md)
 
 - Balanced
 - Explorer
@@ -94,8 +94,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -137,8 +137,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -180,9 +180,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -224,9 +224,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -234,35 +234,35 @@ wiki_categories:
 
 `Goblin_Warlock`
 
-**Goblin Warlocks** are generic warlock goblin [NPCs](https://bg3.wiki/wiki/NPC) found throughout [Act One](https://bg3.wiki/wiki/Act_One).
+**Goblin Warlocks** are generic warlock goblin [NPCs](../core-rules/non-player-characters.md) found throughout [Act One](../quests/acts/act-one.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Armour of Agathys](https://bg3.wiki/wiki/Armour_of_Agathys) (Action + Level 1 Spell Slot)
+[Armour of Agathys](../spells/level-1/armour-of-agathys.md) (Action + Level 1 Spell Slot)
 
-Gain 5 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) and deal 5 [Cold](https://bg3.wiki/wiki/Cold) damage to any creature that hits you with a melee attack.
+Gain 5 [temporary hit points](../core-rules/hit-points.md) and deal 5 [Cold](../core-rules/damage-types/cold.md) damage to any creature that hits you with a melee attack.
 
 - Range: Self
 
-[Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) (Action)
+[Eldritch Blast](../spells/level-0/eldritch-blast.md) (Action)
 
-Conjure a beam of crackling energy. Deals 1d10 [Force](https://bg3.wiki/wiki/Force) damage to a target.
+Conjure a beam of crackling energy. Deals 1d10 [Force](../core-rules/damage-types/force.md) damage to a target.
 
 - Range: 18 m (60 ft)
 - Pushes: 4.5 m (15 ft)
 
-[Hex (Dexterity)](https://bg3.wiki/wiki/Hex_(Dexterity)) (Bonus Action + Level 1 Spell Slot)
+[Hex (Dexterity)](../spells/level-1/hex-dexterity.md) (Bonus Action + Level 1 Spell Slot)
 
-Deal an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage when you attack the target and impart [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Checks](https://bg3.wiki/wiki/Ability_Check).
+Deal an additional 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) damage when you attack the target and impart [Disadvantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) [Checks](../core-rules/abilities.md).
 
 - Range: 18 m (60 ft)
 
 ## Known goblin warlocks
 
-- [Bolt](https://bg3.wiki/wiki/Bolt)
-- [Greez](https://bg3.wiki/wiki/Greez)
-- [Gurk](https://bg3.wiki/wiki/Gurk)
-- [Krug](https://bg3.wiki/wiki/Krug)
-- [Tud](https://bg3.wiki/wiki/Tud)
+- [Bolt](bolt.md)
+- [Greez](greez.md)
+- [Gurk](gurk.md)
+- [Krug](krug.md)
+- [Tud](tud.md)

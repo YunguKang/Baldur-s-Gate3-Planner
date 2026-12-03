@@ -35,21 +35,21 @@ Male
 
 ### Occupation
 
-Apprentice at the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers)
+Apprentice at the [Sword Coast Couriers](../locations/sword-coast-couriers.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -107,10 +107,10 @@ Apprentice at the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couri
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -160,10 +160,10 @@ Apprentice at the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couri
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -213,10 +213,10 @@ Apprentice at the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couri
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -236,9 +236,9 @@ Apprentice at the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couri
 
 `BG_Child`
 
-**Oyster Boy Dringo** works at the kennel outside [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Oyster Boy Dringo** works at the kennel outside [Sword Coast Couriers](../locations/sword-coast-couriers.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
-> “ [Scratch](https://bg3.wiki/wiki/Scratch)! It's good to see you boy. „
+> “ [Scratch](scratch.md)! It's good to see you boy. „
 
 — Dringo
 
@@ -246,12 +246,12 @@ Apprentice at the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couri
 
 ### Act Three
 
-Dringo is an apprentice to [Angry Mar'hyah](https://bg3.wiki/wiki/Mar%27hyah), who often verbally abuses him. He remains in his position because his dad thinks she will 'toughen him up'. He also heavily implies that she has used 'the rod' to discipline both him and the dogs.
+Dringo is an apprentice to [Angry Mar'hyah](marhyah.md), who often verbally abuses him. He remains in his position because his dad thinks she will 'toughen him up'. He also heavily implies that she has used 'the rod' to discipline both him and the dogs.
 
-If the party summon [Scratch](https://bg3.wiki/wiki/Scratch) to the kennel, Dringo is overjoyed to see him again. Should the party leave Scratch with Mar'hyah, Dringo promises to take good care of him. However, if the interacting party member successfully passes a DC 18 [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check) or DC 18 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) to convince Mar'hyah to allow Scratch to stay with them, Dringo mentions that she has a history of abusing all dogs, not only Scratch.
+If the party summon [Scratch](scratch.md) to the kennel, Dringo is overjoyed to see him again. Should the party leave Scratch with Mar'hyah, Dringo promises to take good care of him. However, if the interacting party member successfully passes a DC 18 [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md) or DC 18 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) to convince Mar'hyah to allow Scratch to stay with them, Dringo mentions that she has a history of abusing all dogs, not only Scratch.
 
-The interacting party member can tell Dringo that they only care about Scratch, or they can attempt to pass a DC 18 [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check) or DC 20 [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check) against Mar'hyah. Failing the checks causes her to fire Dringo, forcing him to permanently leave the kennel, at which point Dringo will disappear and never return. Succeeding the check results in her leaving the kennel while Dringo releases all the dogs from their cages. He vows to care for them better than she ever did.
+The interacting party member can tell Dringo that they only care about Scratch, or they can attempt to pass a DC 18 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md) or DC 20 [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md) against Mar'hyah. Failing the checks causes her to fire Dringo, forcing him to permanently leave the kennel, at which point Dringo will disappear and never return. Succeeding the check results in her leaving the kennel while Dringo releases all the dogs from their cages. He vows to care for them better than she ever did.
 
 ### Loot
 
-- [Key (Dringo)](https://bg3.wiki/wiki/Key_(Dringo))
+- [Key (Dringo)](../items/other/key-dringo.md)

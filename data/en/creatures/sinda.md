@@ -35,25 +35,25 @@ Female
 
 ### Hometown
 
-[House of Healing](https://bg3.wiki/wiki/House_of_Healing), [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town)
+[House of Healing](../locations/house-of-healing.md), [Reithwin Town](../locations/reithwin-town.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Archetype
 
-[Zealous Assistant](https://bg3.wiki/wiki/Zealous_Assistant)
+[Zealous Assistant](zealous-assistant.md)
 
 - Balanced
 - Explorer
@@ -107,7 +107,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -157,7 +157,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -207,8 +207,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
 ## Technical
 
@@ -232,7 +232,7 @@ Female
 
 `None`
 
-**Sister Sinda** is an [Undead Nurse](https://bg3.wiki/wiki/Undead_Nurse) who works at the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Sister Sinda** is an [Undead Nurse](https://bg3.wiki/wiki/Undead_Nurse) who works at the [House of Healing](../locations/house-of-healing.md) during [Act Two](../quests/acts/act-two.md).
 
 > “ Here to see the doctor? Are we poorly? Are we *desperately* poorly? Not so well. But well enough to wait. Join the line, and you will be seen. „
 
@@ -267,52 +267,52 @@ The party can convince her that their malady is important enough to be tended to
   - [THE HEXBLADE] [DECEPTION] I cut myself on an otherworldly weapon - I think the wound's infected. (DC 14)
 - [ASTARION] My dear lady - look at my complexion. I am at death's door. *(automatic pass)*
 
-If passing the check, Sinda directs the party to the Doctor, [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm). Otherwise, she insists that the party "wait in line", preventing them from entering past her into the lobby. The party can get around this by entering the building from any of the side entrances, or by taking the door immediately to the right of Sister Sinda, which exits outside to a short pathway leading to the children's ward. The children's ward can be entered either by breaking down the barricaded doors on the south side, or using the large vine ramps up to the roof to reach the north side. Alternatively, she can be killed, or [controlled](https://bg3.wiki/wiki/Control_Undead) by an [Oathbreaker Paladin](https://bg3.wiki/wiki/Paladin#Becoming_an_Oathbreaker); the latter gives the party access to her powerful [Mind Screech](https://bg3.wiki/wiki/Mind_Screech) ability while the effect is active.
+If passing the check, Sinda directs the party to the Doctor, [Malus Thorm](malus-thorm.md). Otherwise, she insists that the party "wait in line", preventing them from entering past her into the lobby. The party can get around this by entering the building from any of the side entrances, or by taking the door immediately to the right of Sister Sinda, which exits outside to a short pathway leading to the children's ward. The children's ward can be entered either by breaking down the barricaded doors on the south side, or using the large vine ramps up to the roof to reach the north side. Alternatively, she can be killed, or [controlled](../features/actions/control-undead.md) by an [Oathbreaker Paladin](../classes/paladin.md); the latter gives the party access to her powerful [Mind Screech](../features/actions/mind-screech.md) ability while the effect is active.
 
-If the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) is chosen as [origin](https://bg3.wiki/wiki/Origin), a unique interaction becomes available. They can insist that there is something wrong with themselves, and allow Sister Sinda to inspect. She, in fact, notices the damage to the Dark Urge's mind, and allows the party to proceed to Malus Thorm without a [Skill Check](https://bg3.wiki/wiki/Skill_Check). This is also one of the events which confirms a key event in the history of the Dark Urge: the amnesia it suffers is a result of actual cranial trauma, separate from the [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(creature)) tadpole.
+If the [Dark Urge](the-dark-urge-origin.md) is chosen as [origin](../character-creation/origins.md), a unique interaction becomes available. They can insist that there is something wrong with themselves, and allow Sister Sinda to inspect. She, in fact, notices the damage to the Dark Urge's mind, and allows the party to proceed to Malus Thorm without a [Skill Check](https://bg3.wiki/wiki/Skill_Check). This is also one of the events which confirms a key event in the history of the Dark Urge: the amnesia it suffers is a result of actual cranial trauma, separate from the [Mind Flayer](mind-flayer-creature.md) tadpole.
 
-If [Astarion](https://bg3.wiki/wiki/Astarion) initiates the conversation with Sister Sinda, his pale skin convinces her that there is something wrong with him, and she urges him to see the doctor immediately, without the need to pass any checks.
+If [Astarion](astarion.md) initiates the conversation with Sister Sinda, his pale skin convinces her that there is something wrong with him, and she urges him to see the doctor immediately, without the need to pass any checks.
 
-If the party defeat [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm) without engaging Sinda, returning to her reveals a new dialogue line: *"The doctor is absent today. Come back another time."*
+If the party defeat [Malus Thorm](malus-thorm.md) without engaging Sinda, returning to her reveals a new dialogue line: *"The doctor is absent today. Come back another time."*
 
 ## Combat
 
 ### Attacks and actions
 
-[Mind Screech](https://bg3.wiki/wiki/Mind_Screech) (Action)
+[Mind Screech](../features/actions/mind-screech.md) (Action)
 
-Wrench at a foe's soul and inflict [Confusion](https://bg3.wiki/wiki/Confused).
+Wrench at a foe's soul and inflict [Confusion](../conditions/confused.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Cone
 - Pushes: 3 m (10 ft)
 - Recharge: Per turn
 
-[Obliging Assistant](https://bg3.wiki/wiki/Obliging_Assistant) (Action)
+[Obliging Assistant](../spells/level-4/obliging-assistant.md) (Action)
 
 Heal The Surgeon.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Karabasan's Gift](https://bg3.wiki/wiki/Karabasan%27s_Gift)
+[Throw](../features/actions/throw.md) (Action) – [Karabasan's Gift](../items/consumables/karabasans-gift.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Karabasan's Gift](https://bg3.wiki/wiki/Karabasan%27s_Gift) (if unused)
-- [Key (Sinda)](https://bg3.wiki/wiki/Key_(Sinda))
+- [Karabasan's Gift](../items/consumables/karabasans-gift.md) (if unused)
+- [Key (Sinda)](../items/other/key-sinda.md)
 
 ## Related literature
 
-- [Staff Betting Pool](https://bg3.wiki/wiki/Staff_Betting_Pool)
+- [Staff Betting Pool](../items/books/staff-betting-pool.md)
 
 ## Notes and references
 

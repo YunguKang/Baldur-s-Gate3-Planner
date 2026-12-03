@@ -45,23 +45,23 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Archetype
 
-[Sharran Novice](https://bg3.wiki/wiki/Sharran_Novice)
+[Sharran Novice](sharran-novice.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -119,11 +119,11 @@ Female
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
 
 ## Explorer Difficulty Stats
 
@@ -177,11 +177,11 @@ Female
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
 
 ## Tactician Difficulty Stats
 
@@ -235,11 +235,11 @@ Female
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
 
 ## Technical
 
@@ -263,7 +263,7 @@ Female
 
 `LOW_Grotto_Sharran`
 
-**Bluenail** is a [Sharran Novice](https://bg3.wiki/wiki/Sharran_Novice) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Bluenail** is a [Sharran Novice](sharran-novice.md) in [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ I turned to Lady Shar after I lost my family. She gave me a new one. A better one. „
 
@@ -271,15 +271,15 @@ Female
 
 ## Involvement
 
-Bluenail is in the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) at X: -407 Y: -1658. Her real name is Dymbert,[1] though within the cloister she is called Bluenail.
+Bluenail is in the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md) at X: -407 Y: -1658. Her real name is Dymbert,[1] though within the cloister she is called Bluenail.
 
-If Shadowheart remains loyal to [Shar](https://bg3.wiki/wiki/Shar) in [Act Two](https://bg3.wiki/wiki/Act_Two) and a fight starts with Viconia, Bluenail joins the party's side.
+If Shadowheart remains loyal to [Shar](shar.md) in [Act Two](../quests/acts/act-two.md) and a fight starts with Viconia, Bluenail joins the party's side.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Mace](https://bg3.wiki/wiki/Mace)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Mace](../equipment/weapons/mace.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -287,10 +287,10 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Dear Mam](https://bg3.wiki/wiki/Dear_Mam)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Mace](https://bg3.wiki/wiki/Mace)
+- [Dear Mam](../items/books/dear-mam.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Mace](../equipment/weapons/mace.md)
 
 ## Notes and references
 
-1. ↑ [Dear Mam](https://bg3.wiki/wiki/Dear_Mam) - An unsent letter to her mother describing her experience as a Sharran novice.
+1. ↑ [Dear Mam](../items/books/dear-mam.md) - An unsent letter to her mother describing her experience as a Sharran novice.

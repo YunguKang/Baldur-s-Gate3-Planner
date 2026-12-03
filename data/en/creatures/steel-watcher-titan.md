@@ -18,7 +18,7 @@ wiki_categories:
 
 # Steel Watcher Titan
 
-| Overview | [Combat](https://bg3.wiki/wiki/Steel_Watcher_Titan/Combat) |
+| Overview | [Combat](steel-watcher-titan-combat.md) |
 |---|---|
 
 ## Steel Watcher Titan
@@ -40,11 +40,11 @@ Steel Watcher Titan
 
 ### Type
 
-[Construct](https://bg3.wiki/wiki/Construct)
+[Construct](construct.md)
 
 ### Race
 
-[Steel watcher](https://bg3.wiki/wiki/Steel_watcher)
+[Steel watcher](../races/steel-watcher.md)
 
 ## Technical
 
@@ -74,32 +74,32 @@ Steel Watcher Titan
 
 `LOW_SteelwatcherTitan_Extra`
 
-**Steel Watcher Titan** is a powerful [Construct](https://bg3.wiki/wiki/Construct) in the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Steel Watcher Titan** is a powerful [Construct](construct.md) in the [Steel Watch Foundry](../locations/steel-watch-foundry.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-The Titan is the ultimate [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher), created by [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) and his [Gondian](https://bg3.wiki/wiki/Gondian) workers to guard the Control Centre of the Steel Watch Foundry. Upon approaching the center of the room, the Steel Watcher Titan rises out of the floor and immediately engages the party in combat to protect the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry). Defeating the Titan allows the party to access the **Neural Switchboard** behind it which can blow up the entire factory.
+The Titan is the ultimate [Steel Watcher](../races/steel-watcher.md), created by [Enver Gortash](enver-gortash.md) and his [Gondian](https://bg3.wiki/wiki/Gondian) workers to guard the Control Centre of the Steel Watch Foundry. Upon approaching the center of the room, the Steel Watcher Titan rises out of the floor and immediately engages the party in combat to protect the [Steel Watch Foundry](../locations/steel-watch-foundry.md). Defeating the Titan allows the party to access the **Neural Switchboard** behind it which can blow up the entire factory.
 
-On *Honour mode* the Steel Watcher Titan is renamed the **Hellfire Steel Watcher Titan** and has the same red appearance as the regular [Hellfire Watchers](https://bg3.wiki/wiki/Hellfire_Watcher). Its abilities also become more powerful.
+On *Honour mode* the Steel Watcher Titan is renamed the **Hellfire Steel Watcher Titan** and has the same red appearance as the regular [Hellfire Watchers](hellfire-watcher.md). Its abilities also become more powerful.
 
 ## Combat
 
-> Main article: [Steel Watcher Titan/Combat](https://bg3.wiki/wiki/Steel_Watcher_Titan/Combat)
+> Main article: [Steel Watcher Titan/Combat](steel-watcher-titan-combat.md)
 
 ## Loot
 
-- [Enriched Infernal Iron](https://bg3.wiki/wiki/Enriched_Infernal_Iron)
-- [Gontr Mael](https://bg3.wiki/wiki/Gontr_Mael)
+- [Enriched Infernal Iron](../items/other/enriched-infernal-iron.md)
+- [Gontr Mael](../equipment/weapons/gontr-mael.md)
 
 ## Related literature
 
-- [Control Centre Guards](https://bg3.wiki/wiki/Control_Centre_Guards)
-- [To Bendobrus](https://bg3.wiki/wiki/To_Bendobrus)
+- [Control Centre Guards](../items/books/control-centre-guards.md)
+- [To Bendobrus](../items/books/to-bendobrus.md)
 
 ## Related quests
 
-- [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands)
-- [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch)
-- [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians)
+- [Avenge the Ironhands](../quests/avenge-the-ironhands.md)
+- [Disable the Steel Watch](../quests/disable-the-steel-watch.md)
+- [Save the Gondians](../quests/save-the-gondians.md)

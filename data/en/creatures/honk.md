@@ -36,7 +36,7 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -46,15 +46,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-orc](https://bg3.wiki/wiki/Half-orc)
+[Half-orc](../races/half-orc.md)
 
 - Balanced
 - Explorer
@@ -108,7 +108,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -158,7 +158,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -208,7 +208,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -228,7 +228,7 @@ Male
 
 `Supplies_Vendor_Barkeep_Poor`
 
-**Tender Honk** is a situational character in the [Lower City](https://bg3.wiki/wiki/Lower_City) of the [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), a tender in [The Singing Lute](https://bg3.wiki/wiki/The_Singing_Lute) restaurant.
+**Tender Honk** is a situational character in the [Lower City](../locations/lower-city.md) of the [Baldur's Gate](../locations/baldurs-gate.md), a tender in [The Singing Lute](../locations/the-singing-lute.md) restaurant.
 
 > “ *Jablooda.* „
 
@@ -236,9 +236,9 @@ Male
 
 ## Involvement
 
-Honk appears within the game only if the Singing Lute's owner, [Tender Henk](https://bg3.wiki/wiki/Henk), dies before the player character goes on a date with [Karlach](https://bg3.wiki/wiki/Karlach). Otherwise, his presence is indicated only by the note carried in Henk's pockets. If this note is to be believed, Honk does not approve of Henk practicing music before the store closes.
+Honk appears within the game only if the Singing Lute's owner, [Tender Henk](henk.md), dies before the player character goes on a date with [Karlach](karlach.md). Otherwise, his presence is indicated only by the note carried in Henk's pockets. If this note is to be believed, Honk does not approve of Henk practicing music before the store closes.
 
-If Henk dies, Tender Honk is the waiter catering to Karlach and her partner during their date at The Singing Lute in [Act Three](https://bg3.wiki/wiki/Act_Three). He does the same actions as Henk does during the date with one exception; instead of saying, *"Jableeda"*, as Henk does when Karlach addresses him about the order, he says *"Jablooda"*.
+If Henk dies, Tender Honk is the waiter catering to Karlach and her partner during their date at The Singing Lute in [Act Three](../quests/acts/act-three.md). He does the same actions as Henk does during the date with one exception; instead of saying, *"Jableeda"*, as Henk does when Karlach addresses him about the order, he says *"Jablooda"*.
 
 Unlike Tender Henk, Honk does not act as a trader within the game.
 
@@ -248,4 +248,4 @@ Various kinds of wine and beverages. *Corresponds to `Supplies_Vendor_Barkeep_Po
 
 ## Related literature
 
-- [READ HENK](https://bg3.wiki/wiki/READ_HENK)
+- [READ HENK](../items/books/read-henk.md)

@@ -31,11 +31,11 @@ Medium
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Ghast](https://bg3.wiki/wiki/Ghast)
+[Ghast](../races/ghast.md)
 
 - Balanced
 - Explorer
@@ -85,12 +85,12 @@ Medium
 
 ## Conditions
 
-- [**Sacred Defiance Aura**](https://bg3.wiki/wiki/Sacred_Defiance_Aura)This creature and nearby undead have [Advantage](https://bg3.wiki/wiki/Advantage) against [Turn Undead](https://bg3.wiki/wiki/Turn_Undead).
+- [**Sacred Defiance Aura**](../conditions/sacred-defiance-aura.md)This creature and nearby undead have [Advantage](../core-rules/advantage.md) against [Turn Undead](../features/actions/turn-undead.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -136,12 +136,12 @@ Medium
 
 ## Conditions
 
-- [**Sacred Defiance Aura**](https://bg3.wiki/wiki/Sacred_Defiance_Aura)This creature and nearby undead have [Advantage](https://bg3.wiki/wiki/Advantage) against [Turn Undead](https://bg3.wiki/wiki/Turn_Undead).
+- [**Sacred Defiance Aura**](../conditions/sacred-defiance-aura.md)This creature and nearby undead have [Advantage](../core-rules/advantage.md) against [Turn Undead](../features/actions/turn-undead.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -187,12 +187,12 @@ Medium
 
 ## Conditions
 
-- [**Sacred Defiance Aura**](https://bg3.wiki/wiki/Sacred_Defiance_Aura)This creature and nearby undead have [Advantage](https://bg3.wiki/wiki/Advantage) against [Turn Undead](https://bg3.wiki/wiki/Turn_Undead).
+- [**Sacred Defiance Aura**](../conditions/sacred-defiance-aura.md)This creature and nearby undead have [Advantage](../core-rules/advantage.md) against [Turn Undead](../features/actions/turn-undead.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -208,28 +208,28 @@ Medium
 
 `None`
 
-**Fallen Gur Hunters** are an [undead](https://bg3.wiki/wiki/Undead) [ghast](https://bg3.wiki/wiki/Ghast) creature in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Fallen Gur Hunters** are an [undead](../races/undead.md) [ghast](../races/ghast.md) creature in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 ## Involvement
 
 ### Act Three
 
-Fall Gur Hunters are only encountered in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon).
+Fall Gur Hunters are only encountered in [Cazador's Dungeon](../locations/cazadors-dungeon.md).
 
 ## Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Fallen_Gur_Hunter)) (Action)
+[Claws](../features/actions/claws-fallen-gur-hunter.md) (Action)
 
-Lash out with deadly claws and possibly [Paralyse](https://bg3.wiki/wiki/Paralysed) the target.
+Lash out with deadly claws and possibly [Paralyse](../conditions/paralysed.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Stench](https://bg3.wiki/wiki/Stench) (Bonus Action)
+[Stench](../features/actions/stench.md) (Bonus Action)
 
-Emit the stench of tomb mould and abattoirs to [Nauseate](https://bg3.wiki/wiki/Ghastly_Fume) nearby foes.
+Emit the stench of tomb mould and abattoirs to [Nauseate](../conditions/ghastly-fume.md) nearby foes.
 
-Nausea can be cleared if targets become [Wet](https://bg3.wiki/wiki/Wet).
+Nausea can be cleared if targets become [Wet](../conditions/wet.md).
 
 - Range: Self
 - AoE: 2 m (7 ft) Radius
@@ -238,4 +238,4 @@ Nausea can be cleared if targets become [Wet](https://bg3.wiki/wiki/Wet).
 ## Notes
 
 - Fallen Gur Hunters are almost identical to normal Ghasts except for higher STR and hit points.
-- They were once members of the [Gur](https://bg3.wiki/wiki/Gur) who tried and failed to free their children from Cazador.
+- They were once members of the [Gur](../lore/gur.md) who tried and failed to free their children from Cazador.

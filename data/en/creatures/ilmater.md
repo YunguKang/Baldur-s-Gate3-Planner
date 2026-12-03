@@ -41,7 +41,7 @@ Ilmater is the [god](../lore/deities.md) of endurance and suffering. He is assoc
 
 > “ Above all else - the weary soul knows itself better than you can. Do not condescend, do not assume, do not impose. Simply avail yourself as a tool to the weary - let them know you can be used however they might need. „
 
-— [On the Weary, Vol. 1, Father Lorgan](https://bg3.wiki/wiki/On_the_Weary,_Vol._1,_Father_Lorgan)
+— [On the Weary, Vol. 1, Father Lorgan](../items/books/on-the-weary-vol-1-father-lorgan.md)
 
 ## Overview
 
@@ -49,61 +49,61 @@ The Crying God[1] protects the oppressed and persecuted. His clergy the Church o
 
 This deity can be selected by player character [Clerics](../classes/cleric.md).
 
-In [Act Three](../quests/acts/act-three.md), the party can visit a temple of Ilmater in [Rivington](../locations/rivington.md). The [Open Hand Temple](../locations/open-hand-temple.md) has recently lost its first cleric [Father Lorgan](https://bg3.wiki/wiki/Lorgan). He was murdered by a cruel killer who escaped undetected. The party can solve this murder case during [Solve the Open Hand Temple Murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders).
+In [Act Three](../quests/acts/act-three.md), the party can visit a temple of Ilmater in [Rivington](../locations/rivington.md). The [Open Hand Temple](../locations/open-hand-temple.md) has recently lost its first cleric [Father Lorgan](lorgan.md). He was murdered by a cruel killer who escaped undetected. The party can solve this murder case during [Solve the Open Hand Temple Murders](../quests/solve-the-open-hand-temple-murders.md).
 
 ## Related Items
 
-- [Arrow of Ilmater](https://bg3.wiki/wiki/Arrow_of_Ilmater)[2]
+- [Arrow of Ilmater](../items/consumables/arrow-of-ilmater.md)[2]
 - [Sentient Amulet (Rare)](../equipment/amulets/sentient-amulet-rare.md)
 - [Sentient Amulet (Very Rare)](../equipment/amulets/sentient-amulet-very-rare.md)
 
 ## Related Literature
 
-- ['Miracles' of the Outer City](https://bg3.wiki/wiki/'Miracles'_of_the_Outer_City)
-- [A is for Azuth, and other Gods VI](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_VI)
-- [A New Blasphemy: Bloodletting and Sanguine Arcana](https://bg3.wiki/wiki/A_New_Blasphemy:_Bloodletting_and_Sanguine_Arcana)
-- [An End to Suffering](https://bg3.wiki/wiki/An_End_to_Suffering)
-- [Colfax's Compendium of Consecrated Creatures](https://bg3.wiki/wiki/Colfax's_Compendium_of_Consecrated_Creatures)
-- [Confessions, Vol. 1, Father Lorgan](https://bg3.wiki/wiki/Confessions,_Vol._1,_Father_Lorgan)
-- [Credo of the Rack-Stricken Lord](https://bg3.wiki/wiki/Credo_of_the_Rack-Stricken_Lord)
-- [Divine Rapture of Ilmater](https://bg3.wiki/wiki/Divine_Rapture_of_Ilmater)
-- [Ilmatari Combat Manual](https://bg3.wiki/wiki/Ilmatari_Combat_Manual)
-- [Lo! A Most Joyous Sensation!](https://bg3.wiki/wiki/Lo!_A_Most_Joyous_Sensation!)
-- [Meditations, Vol. 1, Father Lorgan](https://bg3.wiki/wiki/Meditations,_Vol._1,_Father_Lorgan)
-- [Memoirs, Vol 1, Sister Clarwen](https://bg3.wiki/wiki/Memoirs,_Vol_1,_Sister_Clarwen)
-- [On the Matter of Soups and Starvation](https://bg3.wiki/wiki/On_the_Matter_of_Soups_and_Starvation)
-- [On the Weary, Vol. 1, Father Lorgan](https://bg3.wiki/wiki/On_the_Weary,_Vol._1,_Father_Lorgan)
-- [Order of Ilmatari Service](https://bg3.wiki/wiki/Order_of_Ilmatari_Service)
-- [Plea of Rest](https://bg3.wiki/wiki/Plea_of_Rest)
-- [Prayers of Repent](https://bg3.wiki/wiki/Prayers_of_Repent)
-- [Register of Temple Deadspeakers](https://bg3.wiki/wiki/Register_of_Temple_Deadspeakers)
-- [Rites for the Passing](https://bg3.wiki/wiki/Rites_for_the_Passing)
-- [Sarevok Anchev: A Study in Suffering](https://bg3.wiki/wiki/Sarevok_Anchev:_A_Study_in_Suffering)
-- [SOUPS OF THE REALMS BY BROTHER DONNICK](https://bg3.wiki/wiki/SOUPS_OF_THE_REALMS_BY_BROTHER_DONNICK)
-- [Teachings of Ilmater](https://bg3.wiki/wiki/Teachings_of_Ilmater)
-- [The Most Holy Sermons of Lashbearer Catrine](https://bg3.wiki/wiki/The_Most_Holy_Sermons_of_Lashbearer_Catrine)
-- [The Suffering Masses](https://bg3.wiki/wiki/The_Suffering_Masses)
-- [The Triad for Children](https://bg3.wiki/wiki/The_Triad_for_Children)
-- [The Would-Be Saint](https://bg3.wiki/wiki/The_Would-Be_Saint)
+- ['Miracles' of the Outer City](../items/books/miracles-of-the-outer-city.md)
+- [A is for Azuth, and other Gods VI](../items/books/a-is-for-azuth-and-other-gods-vi.md)
+- [A New Blasphemy: Bloodletting and Sanguine Arcana](../items/books/a-new-blasphemy-bloodletting-and-sanguine-arcana.md)
+- [An End to Suffering](../items/books/an-end-to-suffering.md)
+- [Colfax's Compendium of Consecrated Creatures](../items/books/colfaxs-compendium-of-consecrated-creatures.md)
+- [Confessions, Vol. 1, Father Lorgan](../items/books/confessions-vol-1-father-lorgan.md)
+- [Credo of the Rack-Stricken Lord](../items/books/credo-of-the-rack-stricken-lord.md)
+- [Divine Rapture of Ilmater](../items/books/divine-rapture-of-ilmater.md)
+- [Ilmatari Combat Manual](../items/books/ilmatari-combat-manual.md)
+- [Lo! A Most Joyous Sensation!](../items/books/lo-a-most-joyous-sensation.md)
+- [Meditations, Vol. 1, Father Lorgan](../items/books/meditations-vol-1-father-lorgan.md)
+- [Memoirs, Vol 1, Sister Clarwen](../items/books/memoirs-vol-1-sister-clarwen.md)
+- [On the Matter of Soups and Starvation](../items/books/on-the-matter-of-soups-and-starvation.md)
+- [On the Weary, Vol. 1, Father Lorgan](../items/books/on-the-weary-vol-1-father-lorgan.md)
+- [Order of Ilmatari Service](../items/books/order-of-ilmatari-service.md)
+- [Plea of Rest](../items/books/plea-of-rest.md)
+- [Prayers of Repent](../items/books/prayers-of-repent.md)
+- [Register of Temple Deadspeakers](../items/books/register-of-temple-deadspeakers.md)
+- [Rites for the Passing](../items/books/rites-for-the-passing.md)
+- [Sarevok Anchev: A Study in Suffering](../items/books/sarevok-anchev-a-study-in-suffering.md)
+- [SOUPS OF THE REALMS BY BROTHER DONNICK](../items/books/soups-of-the-realms-by-brother-donnick.md)
+- [Teachings of Ilmater](../items/books/teachings-of-ilmater.md)
+- [The Most Holy Sermons of Lashbearer Catrine](../items/books/the-most-holy-sermons-of-lashbearer-catrine.md)
+- [The Suffering Masses](../items/books/the-suffering-masses.md)
+- [The Triad for Children](../items/books/the-triad-for-children.md)
+- [The Would-Be Saint](../items/books/the-would-be-saint.md)
 
 ## Related Characters
 
 - [Brother Bill](bill.md)
 - [Brother Clements](clements.md)
-- [Brother Donnick](https://bg3.wiki/wiki/Donnick)
-- [Novice Bramble](https://bg3.wiki/wiki/Bramble)
-- [Father Lorgan](https://bg3.wiki/wiki/Lorgan)
+- [Brother Donnick](donnick.md)
+- [Novice Bramble](bramble.md)
+- [Father Lorgan](lorgan.md)
 - [Shirra Clarwen](shirra-clarwen.md)
-- [Sister Hegira](https://bg3.wiki/wiki/Hegira)
-- [Sister Rose the Penitent](https://bg3.wiki/wiki/Rose)
+- [Sister Hegira](hegira.md)
+- [Sister Rose the Penitent](rose.md)
 - [Sister Yannis](yannis.md)
 
 ## Related Creatures
 
-- [Flinster Sunseeker](https://bg3.wiki/wiki/Flinster_Sunseeker)
-- [Raloric Windbane](https://bg3.wiki/wiki/Raloric_Windbane)
+- [Flinster Sunseeker](flinster-sunseeker.md)
+- [Raloric Windbane](raloric-windbane.md)
 - [Shirra Clarwen](shirra-clarwen.md)
-- [Suttida Attana](https://bg3.wiki/wiki/Suttida_Attana)
+- [Suttida Attana](suttida-attana.md)
 
 ## Related Locations
 
@@ -115,8 +115,8 @@ In [Act Three](../quests/acts/act-three.md), the party can visit a temple of Ilm
 
 - [Help the Cursed Monk](../quests/help-the-spirit-of-the-amulet.md)
 - [Help the Spirit of the Amulet](../quests/help-the-spirit-of-the-amulet.md)
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
-- [Solve the Open Hand Temple Murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders)
+- [Investigate the Murders](../quests/investigate-the-murders.md)
+- [Solve the Open Hand Temple Murders](../quests/solve-the-open-hand-temple-murders.md)
 
 ## Quotes
 

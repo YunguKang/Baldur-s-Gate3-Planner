@@ -35,25 +35,25 @@ Female
 
 ### Family
 
-[Ma Festina](https://bg3.wiki/wiki/Ma_Festina) (parent)
+[Ma Festina](ma-festina.md) (parent)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -103,7 +103,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -149,7 +149,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -195,7 +195,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -219,7 +219,7 @@ Female
 
 `None`
 
-**Zerillo** is one of the children at the square in front of [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Zerillo** is one of the children at the square in front of [Sorcerous Sundries](../locations/sorcerous-sundries.md) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ I'm going to grow up to be a great wizard and wade through my enemies with spells of fire and blood! Mostly fire. „
 
@@ -229,9 +229,9 @@ Female
 
 ### Act Three
 
-Zerillo watches the magic show performed by [Astoundo the Greater](https://bg3.wiki/wiki/Astoundo_the_Greater), [Astoundo the Lesser](https://bg3.wiki/wiki/Astoundo_the_Lesser), and [Salamander](https://bg3.wiki/wiki/Salamander) together with her mother, [Ma Festina](https://bg3.wiki/wiki/Ma_Festina), along with [Duddy Dudderken](https://bg3.wiki/wiki/Duddy_Dudderken), [Ermlaut](https://bg3.wiki/wiki/Ermlaut), and other citizens, refugees and bypassers. If a party member interacts with her, she shares her dream of becoming a [wizard](https://bg3.wiki/wiki/Wizard).
+Zerillo watches the magic show performed by [Astoundo the Greater](astoundo-the-greater.md), [Astoundo the Lesser](astoundo-the-lesser.md), and [Salamander](salamander.md) together with her mother, [Ma Festina](ma-festina.md), along with [Duddy Dudderken](duddy-dudderken.md), [Ermlaut](ermlaut.md), and other citizens, refugees and bypassers. If a party member interacts with her, she shares her dream of becoming a [wizard](../classes/wizard.md).
 
-Zerillo's reactions to the party vary depending on the resolution of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses) quest.
+Zerillo's reactions to the party vary depending on the resolution of [Stop the Presses](../quests/stop-the-presses.md) quest.
 
 ## Idle banter
 

@@ -26,15 +26,15 @@ wiki_categories:
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 ### Race
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 - Balanced
 - Explorer
@@ -84,12 +84,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Poison Resistance Aura**](https://bg3.wiki/wiki/Poison_Resistance_Aura)• The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+- [**Poison Resistance Aura**](../conditions/poison-resistance-aura.md)• The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md) damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dreamlike Aura: Poison**](https://bg3.wiki/wiki/Dreamlike_Aura:_Poison)Staying close to this creature grants [Resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dreamlike Aura: Poison**](../features/passive/dreamlike-aura-poison.md)Staying close to this creature grants [Resistance](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md) damage.
 
 ## Explorer Difficulty Stats
 
@@ -135,12 +135,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Poison Resistance Aura**](https://bg3.wiki/wiki/Poison_Resistance_Aura)• The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+- [**Poison Resistance Aura**](../conditions/poison-resistance-aura.md)• The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md) damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dreamlike Aura: Poison**](https://bg3.wiki/wiki/Dreamlike_Aura:_Poison)Staying close to this creature grants [Resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dreamlike Aura: Poison**](../features/passive/dreamlike-aura-poison.md)Staying close to this creature grants [Resistance](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md) damage.
 
 ## Tactician Difficulty Stats
 
@@ -186,14 +186,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Poison Resistance Aura**](https://bg3.wiki/wiki/Poison_Resistance_Aura)• The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+- [**Poison Resistance Aura**](../conditions/poison-resistance-aura.md)• The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md) damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dreamlike Aura: Poison**](https://bg3.wiki/wiki/Dreamlike_Aura:_Poison)Staying close to this creature grants [Resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dreamlike Aura: Poison**](../features/passive/dreamlike-aura-poison.md)Staying close to this creature grants [Resistance](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md) damage.
 
-**Poison Hallucinations** are [fiend](https://bg3.wiki/wiki/Fiend) creatures summoned by [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm) if fought in [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Poison Hallucinations** are [fiend](../races/fiend.md) creatures summoned by [Thisobald Thorm](thisobald-thorm.md) if fought in [The Waning Moon](../locations/the-waning-moon.md) during [Act Two](../quests/acts/act-two.md).
 
 ## Combat
 
@@ -201,7 +201,7 @@ Thisobald may summon one of five elemental hallucinations after performing an el
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Imp)) (Action)
+[Claws](../features/actions/claws-imp.md) (Action)
 
 Lash out with deadly claws.
 

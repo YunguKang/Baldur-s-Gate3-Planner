@@ -30,33 +30,33 @@ Female
 
 ### Faction
 
-[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+[Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Archetype
 
-[Gish](https://bg3.wiki/wiki/Gish)
+[Gish](gish.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+[Eldritch Knight](../classes/subclasses/eldritch-knight.md)
 
 - Balanced
 - Explorer
@@ -110,8 +110,8 @@ Female
 
 ## Features
 
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](https://bg3.wiki/wiki/Spells), can make a [bonus](https://bg3.wiki/wiki/Bonus_action) weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -161,8 +161,8 @@ Female
 
 ## Features
 
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](https://bg3.wiki/wiki/Spells), can make a [bonus](https://bg3.wiki/wiki/Bonus_action) weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -212,11 +212,11 @@ Female
 
 ## Features
 
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](https://bg3.wiki/wiki/Spells), can make a [bonus](https://bg3.wiki/wiki/Bonus_action) weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
-- [**War Caster: Concentration**](https://bg3.wiki/wiki/War_Caster:_Concentration)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) to maintain [Concentration](https://bg3.wiki/wiki/Concentration) on a spell.
-- [**War Caster: Opportunity Spell**](https://bg3.wiki/wiki/War_Caster:_Opportunity_Spell)You can also use a [reaction](https://bg3.wiki/wiki/Reaction) to cast [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) at a target moving out of melee range.
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**War Caster: Concentration**](../features/passive/war-caster-concentration.md)You have [Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) to maintain [Concentration](../core-rules/concentration.md) on a spell.
+- [**War Caster: Opportunity Spell**](../features/passive/war-caster-opportunity-spell.md)You can also use a [reaction](../core-rules/resources.md) to cast [Shocking Grasp](../spells/level-0/shocking-grasp.md) at a target moving out of melee range.
 
 ## Technical
 
@@ -240,11 +240,11 @@ Female
 
 `CRE_Supplies_Fancy`
 
-**Gish Yy'rul** is a [githyanki](https://bg3.wiki/wiki/Githyanki) [*gish*](https://bg3.wiki/wiki/Gish) in [Act One](https://bg3.wiki/wiki/Act_One). She is a member of githyanki commune residing in Crèche Y’llek before arrival of [Inquisitor W’wargaz’s](https://bg3.wiki/wiki/Inquisitor_W%27wargaz).
+**Gish Yy'rul** is a [githyanki](../races/githyanki.md) [*gish*](gish.md) in [Act One](../quests/acts/act-one.md). She is a member of githyanki commune residing in Crèche Y’llek before arrival of [Inquisitor W’wargaz’s](https://bg3.wiki/wiki/Inquisitor_W'wargaz).
 
 ## Interactions
 
-She is a leader of a squad which is sent by [Kith'rak Therezzyn](https://bg3.wiki/wiki/Therezzyn) to search for the ‘weapon’ wanted by [Inquisitor W'wargaz](https://bg3.wiki/wiki/W%27wargaz), upon party approaching the [Captain’s Quarters](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Captain's_Quarters).
+She is a leader of a squad which is sent by [Kith'rak Therezzyn](therezzyn.md) to search for the ‘weapon’ wanted by [Inquisitor W'wargaz](wwargaz.md), upon party approaching the [Captain’s Quarters](../locations/creche-yllek.md).
 
 Yy'rul is one of the characters in the Crèche who cannot be spoken with. As soon as the cutscene ends, she leads her squad down the corridor towards the Trade Post and disappears.
 
@@ -252,63 +252,63 @@ Yy'rul is one of the characters in the Crèche who cannot be spoken with. As soo
 
 ### Attacks and actions
 
-[Bestow Curse: Attack Disadvantage](https://bg3.wiki/wiki/Bestow_Curse:_Attack_Disadvantage) (Action + Level 3 Spell Slot)
+[Bestow Curse: Attack Disadvantage](../spells/level-3/bestow-curse-attack-disadvantage.md) (Action + Level 3 Spell Slot)
 
-Curse a creature with your touch. It has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against you.
+Curse a creature with your touch. It has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against you.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Blindness](https://bg3.wiki/wiki/Blindness) (Action + Level 2 Spell Slot)
+[Blindness](../spells/level-2/blindness.md) (Action + Level 2 Spell Slot)
 
-[Blind](https://bg3.wiki/wiki/Blindness_(condition)) a creature. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage) and the foe attacks with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+[Blind](../conditions/blindness-condition.md) a creature. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md) and the foe attacks with [Disadvantage](../core-rules/advantage.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Burning Hands](https://bg3.wiki/wiki/Burning_Hands) (Action + Level 1 Spell Slot)
+[Burning Hands](../spells/level-1/burning-hands.md) (Action + Level 1 Spell Slot)
 
-Each flammable target is hit with 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Each flammable target is hit with 3d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 5 m (17 ft) Cone
 
-[Hold Person](https://bg3.wiki/wiki/Hold_Person) (Action + Level 2 Spell Slot)
+[Hold Person](../spells/level-2/hold-person.md) (Action + Level 2 Spell Slot)
 
-Hold a humanoid enemy still. They can't move, act, or react. Attacks from within 3 m (10 ft) are always [Critical Hits](https://bg3.wiki/wiki/Critical_Hit).
+Hold a humanoid enemy still. They can't move, act, or react. Attacks from within 3 m (10 ft) are always [Critical Hits](../core-rules/critical-hit.md).
 
-At the end of each turn, the affected creature can make a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to end this condition.
+At the end of each turn, the affected creature can make a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) to end this condition.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Githyanki Longsword](https://bg3.wiki/wiki/Githyanki_Longsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Githyanki Longsword](../equipment/weapons/githyanki-longsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
-[Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) (Action)
+[Shocking Grasp](../spells/level-0/shocking-grasp.md) (Action)
 
-The target cannot use [Reactions](https://bg3.wiki/wiki/Reaction). This spell has [Advantage](https://bg3.wiki/wiki/Advantage) on creatures with metal [Armour](https://bg3.wiki/wiki/Armour).
+The target cannot use [Reactions](../core-rules/resources.md). This spell has [Advantage](../core-rules/advantage.md) on creatures with metal [Armour](../equipment/armour/armour.md).
 
 - Melee: 1.5 m (5 ft)
 
 ### Loot
 
-- [Githyanki Half Plate](https://bg3.wiki/wiki/Githyanki_Half_Plate)
-- [Githyanki Longsword](https://bg3.wiki/wiki/Githyanki_Longsword)
+- [Githyanki Half Plate](../equipment/armour/githyanki-half-plate.md)
+- [Githyanki Longsword](../equipment/weapons/githyanki-longsword.md)

@@ -35,25 +35,25 @@ Female
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Druid](https://bg3.wiki/wiki/Druid)[1]
+[Druid](../classes/druid.md)[1]
 
 - Balanced
 - Explorer
@@ -115,7 +115,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -173,7 +173,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -231,7 +231,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -255,7 +255,7 @@ Female
 
 `Gold_Pocket_Random`
 
-**Harper Chenti** is one of the [Harpers](https://bg3.wiki/wiki/Harpers) reinforcing the barricade leading into the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) during [Act Two](https://bg3.wiki/wiki/Act_Two).[2][3]
+**Harper Chenti** is one of the [Harpers](../lore/harpers.md) reinforcing the barricade leading into the [Last Light Inn](../locations/last-light-inn.md) during [Act Two](../quests/acts/act-two.md).[2][3]
 
 > “ Can't chat - need to reinforce the barricade. „
 
@@ -269,67 +269,67 @@ Female
 
 Chenti is at the Last Light Inn, where she makes trips back and forth within the main plaza, bringing planks to the sanctuary's entrance in order to reinforce the barricade.
 
-If the party is vouched for by [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) but then exposes him as a [True Soul](https://bg3.wiki/wiki/True_Soul), Chenti will be [Stunned](https://bg3.wiki/wiki/Stunned) and join the fight against his summoned [Crawling Claws](https://bg3.wiki/wiki/Crawling_Claw_(creature)).
+If the party is vouched for by [Marcus](marcus-falgor.md) but then exposes him as a [True Soul](../unsorted/absolute.md), Chenti will be [Stunned](../conditions/stunned.md) and join the fight against his summoned [Crawling Claws](crawling-claw-creature.md).
 
 #### Resolve the Abduction
 
-When Marcus attacks the inn and attempts to kidnap [Isobel](https://bg3.wiki/wiki/Isobel) during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), Chenti tends to fail the save and be [Impaled](https://bg3.wiki/wiki/Impaled) for the remainder of battle. If the party fail to protect Isobel, she and everyone in Last Light Inn turns into a [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)), save for [Jaheira](https://bg3.wiki/wiki/Jaheira).
+When Marcus attacks the inn and attempts to kidnap [Isobel](isobel.md) during [Resolve the Abduction](../quests/resolve-the-abduction.md), Chenti tends to fail the save and be [Impaled](../conditions/impaled.md) for the remainder of battle. If the party fail to protect Isobel, she and everyone in Last Light Inn turns into a [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md), save for [Jaheira](jaheira.md).
 
 #### Assault Moonrise Towers
 
-If the party successfully prevent Marcus from capturing Isobel at the Last Light Inn, and the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for Moonrise, Chenti follows Jaheira to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). However, Chenti is killed during the fight against [Absolute](https://bg3.wiki/wiki/Absolute) forces before the party can arrive. Her corpse is the very first body on the bridge leading to Moonrise Towers, implying she was the first Harper to fall in battle.
+If the party successfully prevent Marcus from capturing Isobel at the Last Light Inn, and the [Nightsong](aylin.md) is freed from her cage and heads for Moonrise, Chenti follows Jaheira to [Moonrise Towers](../locations/moonrise-towers.md). However, Chenti is killed during the fight against [Absolute](../unsorted/absolute.md) forces before the party can arrive. Her corpse is the very first body on the bridge leading to Moonrise Towers, implying she was the first Harper to fall in battle.
 
 ## Combat
 
 ### Attacks and actions
 
-[Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) (Action + Level 1 Spell Slot)
+[Cure Wounds](../spells/level-1/cure-wounds.md) (Action + Level 1 Spell Slot)
 
 Heal a creature you can touch.
 
 - Melee: 1.5 m (5 ft)
 
-[Healing Word](https://bg3.wiki/wiki/Healing_Word) (Bonus Action + Level 1 Spell Slot)
+[Healing Word](../spells/level-1/healing-word.md) (Bonus Action + Level 1 Spell Slot)
 
 Heal a creature you can see.
 
 - Range: 18 m (60 ft)
 
-[Heat Metal](https://bg3.wiki/wiki/Heat_Metal) (Action + Level 2 Spell Slot)
+[Heat Metal](../spells/level-2/heat-metal.md) (Action + Level 2 Spell Slot)
 
-Cause a metal weapon or armour to glow red-hot and force the wearer to let go or receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+Cause a metal weapon or armour to glow red-hot and force the wearer to let go or receive [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md).
 
-If the creature is only wearing metal armour, it always receives Disadvantage.<br>If the creature is still touching the metal, you can use a bonus action on subsequent turns to deal another 2d8 [Fire](https://bg3.wiki/wiki/Fire) and force the creature to let go or receive Disadvantage.
+If the creature is only wearing metal armour, it always receives Disadvantage.<br>If the creature is still touching the metal, you can use a bonus action on subsequent turns to deal another 2d8 [Fire](../core-rules/damage-types/fire.md) and force the creature to let go or receive Disadvantage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Shillelagh](https://bg3.wiki/wiki/Shillelagh) (Bonus Action)
+[Shillelagh](../spells/level-0/shillelagh.md) (Bonus Action)
 
 Quarterstaff or Club Required.
 
-Your [staff](https://bg3.wiki/wiki/Quarterstaves) or [club](https://bg3.wiki/wiki/Clubs) becomes magical: it deals 1d8 + [Spellcasting modifier](https://bg3.wiki/wiki/Spellcasting_modifier) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, and uses your [Spellcasting Ability](https://bg3.wiki/wiki/Spellcasting_modifier) for [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+Your [staff](../equipment/other/quarterstaves.md) or [club](../equipment/other/clubs.md) becomes magical: it deals 1d8 + [Spellcasting modifier](../spells/spells.md) [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage, and uses your [Spellcasting Ability](../spells/spells.md) for [Attack Rolls](../core-rules/attacks.md).
 
 - Range: Self
 
 ### Loot
 
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
 
 ## Notes and references
 
-1. ↑ Despite her archetype in the code being that of a "mage", Chenti functions as a [druid](https://bg3.wiki/wiki/Druid) mechanically. Although having two [Wild Shape](https://bg3.wiki/wiki/Wild_Shape) charges, Chenti does not have the ability to actually wild shape into an animal.
+1. ↑ Despite her archetype in the code being that of a "mage", Chenti functions as a [druid](../classes/druid.md) mechanically. Although having two [Wild Shape](../features/actions/wild-shape.md) charges, Chenti does not have the ability to actually wild shape into an animal.
 2. ↑ Chenti is a bit younger and cheekier than the rest of the Harpers at Last Light. Devnotes: *Random Harper. This Harper is a bit younger and cheekier than the rest.*
-3. ↑ During [Patch 5](https://bg3.wiki/wiki/Patch_Notes), Chenti was the recipient of a notorious bug where her face would be stretched and distorted, rendering in a low-poly state when engaged in dialogue.
+3. ↑ During [Patch 5](../meta/patch-notes.md), Chenti was the recipient of a notorious bug where her face would be stretched and distorted, rendering in a low-poly state when engaged in dialogue.

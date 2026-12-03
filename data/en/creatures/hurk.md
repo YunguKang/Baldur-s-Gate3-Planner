@@ -39,29 +39,29 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Duergar](https://bg3.wiki/wiki/Duergar)
+[Duergar](../races/dwarf.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -119,12 +119,12 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
 
@@ -178,12 +178,12 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -237,12 +237,12 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -266,7 +266,7 @@ Male
 
 `UND_KC_Trader_Weapons`
 
-**Hurk** is a duergar ranger who is a part of [Corsair Greymon's](https://bg3.wiki/wiki/Greymon) crew in the [Underdark](https://bg3.wiki/wiki/Underdark) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Hurk** is a duergar ranger who is a part of [Corsair Greymon's](greymon.md) crew in the [Underdark](../locations/underdark.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Been a long day for all of us, so don't try nothin' funny. „
 
@@ -276,13 +276,13 @@ Male
 
 ### Act One
 
-After boarding the boat from the [Underdark](https://bg3.wiki/wiki/Underdark) beach, a boat captained by Corsair Greymon sails up alongside the party's boat. Greymon comes aboard, and the player character must pass a check to convince him to let the party through to [Grymforge](https://bg3.wiki/wiki/Grymforge). If they fail the check, or choose violence, Greymon attacks and Hurk joins the battle on his side.
+After boarding the boat from the [Underdark](../locations/underdark.md) beach, a boat captained by Corsair Greymon sails up alongside the party's boat. Greymon comes aboard, and the player character must pass a check to convince him to let the party through to [Grymforge](../locations/grymforge.md). If they fail the check, or choose violence, Greymon attacks and Hurk joins the battle on his side.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -290,19 +290,19 @@ Make a ranged attack with your equipped weapon.
 
 ### Allies
 
-- [Argram](https://bg3.wiki/wiki/Argram)
-- [Bonna](https://bg3.wiki/wiki/Bonna)
-- [Greymon](https://bg3.wiki/wiki/Greymon)
-- [Jerris](https://bg3.wiki/wiki/Jerris)
-- [Kettel](https://bg3.wiki/wiki/Kettel)
+- [Argram](argram.md)
+- [Bonna](bonna.md)
+- [Greymon](greymon.md)
+- [Jerris](jerris.md)
+- [Kettel](kettel.md)
 
 ### Loot
 
-- [Arrow of Fire](https://bg3.wiki/wiki/Arrow_of_Fire) (if unused)
-- [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Leather Helmet](https://bg3.wiki/wiki/Leather_Helmet)
+- [Arrow of Fire](../items/consumables/arrow-of-fire.md) (if unused)
+- [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Leather Helmet](../equipment/headwear/leather-helmet.md)
 
 ### Notes
 
-Hurk has the `UND_KC_Trader_Weapons` treasure table of a trader which is the same as for [Greymon](https://bg3.wiki/wiki/Greymon). However he cannot be traded with because the only possible interaction with him is fighting against him.
+Hurk has the `UND_KC_Trader_Weapons` treasure table of a trader which is the same as for [Greymon](greymon.md). However he cannot be traded with because the only possible interaction with him is fighting against him.

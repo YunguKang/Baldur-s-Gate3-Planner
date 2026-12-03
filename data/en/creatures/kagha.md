@@ -46,7 +46,7 @@ Female
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ### Hometown
 
@@ -287,7 +287,7 @@ Female
 
 `DEN_DruidLeader`
 
-**Kagha** is a wood elven druid in the [Emerald Grove](../locations/emerald-grove.md) during [Act One](../quests/acts/act-one.md). She was Halsin's Second Druid, but has named herself First Druid in his absence. She started the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)) to seal the Grove off, no matter the consequences.
+**Kagha** is a wood elven druid in the [Emerald Grove](../locations/emerald-grove.md) during [Act One](../quests/acts/act-one.md). She was Halsin's Second Druid, but has named herself First Druid in his absence. She started the [Rite of Thorns](../lore/rite-of-thorns-ritual.md) to seal the Grove off, no matter the consequences.
 
 > “ A viper bares her fangs defending her brood. Is it not her nature to strike at invaders? „
 
@@ -309,13 +309,13 @@ Kagha justifies her violent actions as those of a watchful broodmother. As such,
 
 #### Saving Arabella
 
-Upon entering the Inner Sanctum for the first time, the party finds Kagha reprimanding a tiefling child named [Arabella](arabella.md) for attempting to steal the [Idol of Silvanus](https://bg3.wiki/wiki/Idol_of_Silvanus). A party member and another druid, [Rath](rath.md), can intervene to [save her](https://bg3.wiki/wiki/Save_Arabella). If the party member fails to persuade Kagha or decides to not intervene, Arabella attempts to run, and Kagha's snake [Teela](https://bg3.wiki/wiki/Teela) bites her, killing her instantly.[1]
+Upon entering the Inner Sanctum for the first time, the party finds Kagha reprimanding a tiefling child named [Arabella](arabella.md) for attempting to steal the [Idol of Silvanus](../items/other/idol-of-silvanus.md). A party member and another druid, [Rath](rath.md), can intervene to [save her](../quests/save-arabella.md). If the party member fails to persuade Kagha or decides to not intervene, Arabella attempts to run, and Kagha's snake [Teela](teela.md) bites her, killing her instantly.[1]
 
 #### Investigate Kagha
 
 The party can investigate and eventually confront Kagha. This must be done *before* [Halsin](halsin.md) is rescued from the [Goblin Camp](../locations/goblin-camp.md). Otherwise, the quest is cancelled early.
 
-Kagha's personal chest is hidden in a corner of the sanctum. Lockpicking it reveals a letter which advances [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha) and guides the party to a covert location in the Swamp, where they can learn Kagha is secretly planning to offer control of the Grove to the [Shadow Druids](https://bg3.wiki/wiki/Shadow_Druids) of Cloakwood.
+Kagha's personal chest is hidden in a corner of the sanctum. Lockpicking it reveals a letter which advances [Investigate Kagha](../quests/investigate-kagha.md) and guides the party to a covert location in the Swamp, where they can learn Kagha is secretly planning to offer control of the Grove to the [Shadow Druids](../lore/shadow-druids.md) of Cloakwood.
 
 If the party returns and confronts Kagha about her plan, the Shadow Druids led by [Olodan](olodan.md) reveal themselves and order Kagha to attack the party and everyone else in the Sanctum. Telling Kagha they will not stay in her way is considered an [oathbreaking action](../classes/paladin.md) for [Paladins of any Oath subclass](../classes/paladin.md).
 
@@ -323,7 +323,7 @@ The party can persuade Kagha to see her wrongs and instead side with the Grove's
 
 If Kagha survives, she shows remorse for her actions, thanks the party and allows the tieflings to remain in the Grove for as long as they need. If the player character is a druid, she bestows them the title of Faithwarden and gifts them [Pale Oak](../equipment/weapons/pale-oak.md). If this happens, characters with the [Noble](../backgrounds/noble.md) background are also rewarded with the [Entitled](../backgrounds/noble.md) inspiration.
 
-If the Shadow Druids are killed before confronting Kagha, she does not abandon her plans but remains neutral (non-hostile) and does not order the tieflings to be killed. The druids and tieflings in the grove then behave as if Kagha was defeated. Any remaining druids stop their ritual and sit dejectedly; [Amek](https://bg3.wiki/wiki/Amek), [Xeph](https://bg3.wiki/wiki/Xeph) and [Rechel](https://bg3.wiki/wiki/Rechel) then come down into the grove to gawk as normal.
+If the Shadow Druids are killed before confronting Kagha, she does not abandon her plans but remains neutral (non-hostile) and does not order the tieflings to be killed. The druids and tieflings in the grove then behave as if Kagha was defeated. Any remaining druids stop their ritual and sit dejectedly; [Amek](amek.md), [Xeph](xeph.md) and [Rechel](rechel.md) then come down into the grove to gawk as normal.
 
 #### Kagha's fate
 
@@ -333,14 +333,14 @@ If the party does not kill Kagha themselves, her fate depends largely on whether
   - *Arabella lives, her parents live*
     - Halsin allows Kagha to remain in the Grove, however she is demoted to novice. If the party returns to the area later in Act One, she stands on the path overlooking the grove -- near where Zevlor and Aradin fought when the party first arrived.)
   - *Arabella died, her parents live*
-    - Halsin leaves her fate in [Locke](https://bg3.wiki/wiki/Locke) and [Komira's](https://bg3.wiki/wiki/Komira) hands. They attempt to poison Kagha at the [party](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration), which kills her unless the party intervene.
+    - Halsin leaves her fate in [Locke](locke.md) and [Komira's](komira.md) hands. They attempt to poison Kagha at the [party](../locations/tiefling-refugee-celebration.md), which kills her unless the party intervene.
     - If the party can convince Locke and Komira to spare Kagha, the poison can be cured (e.g., with Lesser Restoration). Kagha thanks the party profusely and vows to improve herself.
 - *Kagha did not repent*
   - *Arabella died, her parents live*
-    - Halsin leaves her fate in [Locke](https://bg3.wiki/wiki/Locke) and [Komira's](https://bg3.wiki/wiki/Komira) hands. They attempt to poison Kagha at the party, which kills her unless a party member intervenes.
+    - Halsin leaves her fate in [Locke](locke.md) and [Komira's](komira.md) hands. They attempt to poison Kagha at the party, which kills her unless a party member intervenes.
     - If the player character convinces Locke and Komira to spare Kagha, the poison can be cured (e.g., with Lesser Restoration). Kagha then thanks the player character profusely and vows to improve herself.[2]
   - *Arabella and her Parents died*
-    - Kagha is exiled from the Emerald Grove, and all Groves of [Silvanus](https://bg3.wiki/wiki/Silvanus).
+    - Kagha is exiled from the Emerald Grove, and all Groves of [Silvanus](silvanus.md).
   - *Convinced to let Arabella go earlier*
     - Kagha is demoted to the most junior rank of druid
 
@@ -416,11 +416,11 @@ When your beast form drops to 0 [hit points](../core-rules/hit-points.md), you r
 
 ### Allies
 
-- [Loic](https://bg3.wiki/wiki/Loic)
-- [Marcoryl](https://bg3.wiki/wiki/Marcoryl)
+- [Loic](loic.md)
+- [Marcoryl](marcoryl.md)
 - [Olodan](olodan.md)
-- [Pinta](https://bg3.wiki/wiki/Pinta)
-- [Wren](https://bg3.wiki/wiki/Wren)
+- [Pinta](pinta.md)
+- [Wren](wren.md)
 
 ### Loot
 
@@ -431,13 +431,13 @@ When your beast form drops to 0 [hit points](../core-rules/hit-points.md), you r
 
 ## Related literature
 
-- [Letter from Kagha](https://bg3.wiki/wiki/Letter_from_Kagha)
-- [Letter to Kagha](https://bg3.wiki/wiki/Letter_to_Kagha)
+- [Letter from Kagha](../items/books/letter-from-kagha.md)
+- [Letter to Kagha](../items/books/letter-to-kagha.md)
 
 ## Related quests
 
-- [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha)
-- [Save Arabella](https://bg3.wiki/wiki/Save_Arabella)
+- [Investigate Kagha](../quests/investigate-kagha.md)
+- [Save Arabella](../quests/save-arabella.md)
 
 ## Speak with Dead
 
@@ -481,8 +481,8 @@ Kagha's corpse can be communed with using [Speak with Dead](../spells/level-3/sp
 
 [5]
 
-1. ↑ "*Ssifisv*," the command she gives [Teela](https://bg3.wiki/wiki/Teela), is a [Draconic](https://forgottenrealms.fandom.com/wiki/Draconic_language) command to step down.
-2. ↑ Curing the poison is not actually necessary. Kagha can be left paralyzed on the beach and will be back in the grove overlooking the pool come morning. In fact, she also survives the night if the party simply ignores her, Lorke, and Komira at the [Tiefling celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration) (however this leads to a bug where, if she is spoken to in the Grove, the camp cutscenes triggers there).
-3. ↑ Kagha prioritizes maintaining [Moonbeam](../spells/level-2/moonbeam.md) above all other actions. This can often lead her to walk into her own Moonbeam. It can also cause the deaths of nearby NPCs with low HP such as [Loic](https://bg3.wiki/wiki/Loic) or [Silver](https://bg3.wiki/wiki/Silver).
+1. ↑ "*Ssifisv*," the command she gives [Teela](teela.md), is a [Draconic](https://forgottenrealms.fandom.com/wiki/Draconic_language) command to step down.
+2. ↑ Curing the poison is not actually necessary. Kagha can be left paralyzed on the beach and will be back in the grove overlooking the pool come morning. In fact, she also survives the night if the party simply ignores her, Lorke, and Komira at the [Tiefling celebration](../locations/tiefling-refugee-celebration.md) (however this leads to a bug where, if she is spoken to in the Grove, the camp cutscenes triggers there).
+3. ↑ Kagha prioritizes maintaining [Moonbeam](../spells/level-2/moonbeam.md) above all other actions. This can often lead her to walk into her own Moonbeam. It can also cause the deaths of nearby NPCs with low HP such as [Loic](loic.md) or [Silver](silver.md).
 4. ↑ Dialogue file: [Act1/DEN/DEN_SpeakWithDead/DEN_DruidLeader_Dead](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_SpeakWithDead/DEN_DruidLeader_Dead.html)
 5. ↑ Dev notes and certain quest flags suggest her name was "Sagha" at some point during development.

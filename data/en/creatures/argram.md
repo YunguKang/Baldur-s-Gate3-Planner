@@ -39,29 +39,29 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Duergar](https://bg3.wiki/wiki/Duergar)
+[Duergar](../races/dwarf.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -119,11 +119,11 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
 
@@ -177,11 +177,11 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -235,11 +235,11 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -263,7 +263,7 @@ Male
 
 `UND_Duergar_Generic`
 
-**Alchemist Argram** is a duergar alchemist and is part of [Corsair Greymon's](https://bg3.wiki/wiki/Greymon) crew in the [Underdark](https://bg3.wiki/wiki/Underdark) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Alchemist Argram** is a duergar alchemist and is part of [Corsair Greymon's](greymon.md) crew in the [Underdark](../locations/underdark.md) during [Act One](../quests/acts/act-one.md).
 
 > “ You tryin' to tip us over? Stop moving, idiot. „
 
@@ -273,32 +273,32 @@ Male
 
 ### Act One
 
-After boarding the boat from the [Underdark](https://bg3.wiki/wiki/Underdark) beach, a boat captained by Corsair Greymon sails up alongside the party's boat. Greymon comes aboard, and the player character must pass a check to convince him to let the party through to [Grymforge](https://bg3.wiki/wiki/Grymforge). If they fail the check, or choose violence, Greymon attacks and Argram joins the battle on his side.
+After boarding the boat from the [Underdark](../locations/underdark.md) beach, a boat captained by Corsair Greymon sails up alongside the party's boat. Greymon comes aboard, and the player character must pass a check to convince him to let the party through to [Grymforge](../locations/grymforge.md). If they fail the check, or choose violence, Greymon attacks and Argram joins the battle on his side.
 
 ## Combat
 
 ### Attacks and actions
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
 - Range: 18 m (60 ft)
 
-[Invisibility](https://bg3.wiki/wiki/Invisibility_(duergar)) (Action)
+[Invisibility](../spells/level-0/invisibility-duergar.md) (Action)
 
 Become Invisible.
 
 - Range: Self
 - Recharge: Per combat
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [War Pick](https://bg3.wiki/wiki/War_Pick)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [War Pick](../equipment/weapons/war-pick.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
@@ -306,17 +306,17 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 ### Allies
 
-- [Bonna](https://bg3.wiki/wiki/Bonna)
-- [Greymon](https://bg3.wiki/wiki/Greymon)
-- [Hurk](https://bg3.wiki/wiki/Hurk)
-- [Jerris](https://bg3.wiki/wiki/Jerris)
-- [Kettel](https://bg3.wiki/wiki/Kettel)
+- [Bonna](bonna.md)
+- [Greymon](greymon.md)
+- [Hurk](hurk.md)
+- [Jerris](jerris.md)
+- [Kettel](kettel.md)
 
 ### Loot
 
-- [Acid Vial](https://bg3.wiki/wiki/Acid_Vial) (if unused)
-- [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire) (if unused)
-- [Grease Bottle](https://bg3.wiki/wiki/Grease_Bottle) (if unused)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb) (if unused)
-- [War Pick](https://bg3.wiki/wiki/War_Pick)
+- [Acid Vial](../items/consumables/acid-vial.md) (if unused)
+- [Alchemist's Fire](../items/consumables/alchemists-fire.md) (if unused)
+- [Grease Bottle](../items/consumables/grease-bottle.md) (if unused)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Smokepowder Bomb](../items/consumables/smokepowder-bomb.md) (if unused)
+- [War Pick](../equipment/weapons/war-pick.md)

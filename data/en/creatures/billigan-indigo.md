@@ -34,21 +34,21 @@ Male
 
 ### Family
 
-[Sammia Indigo](https://bg3.wiki/wiki/Sammia_Indigo) *(wife)*<br>[Dannbo Indigo](https://bg3.wiki/wiki/Dannbo_Indigo) *(son)*
+[Sammia Indigo](sammia-indigo.md) *(wife)*<br>[Dannbo Indigo](dannbo-indigo.md) *(son)*
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -90,7 +90,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -128,7 +128,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -166,7 +166,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -186,7 +186,7 @@ Male
 
 `BG_Commoner_Poor`
 
-**Billigan Indigo** is a [Human](https://bg3.wiki/wiki/Human) refugee. He is waiting to enter [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) with his family through the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Billigan Indigo** is a [Human](../races/human.md) refugee. He is waiting to enter [Baldur's Gate](../locations/baldurs-gate.md) with his family through the [South Span Checkpoint](../locations/south-span-checkpoint.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Get in line. We were here first. „
 
@@ -196,4 +196,4 @@ Male
 
 ### Act Three
 
-Billigan is with his wife [Sammia Indigo](https://bg3.wiki/wiki/Sammia_Indigo), and his son [Dannbo Indigo](https://bg3.wiki/wiki/Dannbo_Indigo) waiting to enter the city behind [Noira Crysst](https://bg3.wiki/wiki/Noira_Crysst) and [Horus Crysst](https://bg3.wiki/wiki/Horus_Crysst). However, the line is not moving, as the [Fist](https://bg3.wiki/wiki/Flaming_Fist) seem to have shut down entry to refugees. Billigan calls the situation "hopeless" when spoken to.
+Billigan is with his wife [Sammia Indigo](sammia-indigo.md), and his son [Dannbo Indigo](dannbo-indigo.md) waiting to enter the city behind [Noira Crysst](noira-crysst.md) and [Horus Crysst](horus-crysst.md). However, the line is not moving, as the [Fist](../lore/flaming-fist.md) seem to have shut down entry to refugees. Billigan calls the situation "hopeless" when spoken to.

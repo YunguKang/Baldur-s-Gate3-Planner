@@ -257,7 +257,7 @@ Male
 
 `GOB_PainPriest`
 
-**Abdirak** is a human servant of the Maiden of Pain, [Loviatar](../lore/deities.md). He is at the [Bloodied Shrine](https://bg3.wiki/wiki/Bloodied_Shrine) in the [Goblin Camp](../locations/goblin-camp.md) during [Act One](../quests/acts/act-one.md).
+**Abdirak** is a human servant of the Maiden of Pain, [Loviatar](../lore/deities.md). He is at the [Bloodied Shrine](../locations/bloodied-shrine.md) in the [Goblin Camp](../locations/goblin-camp.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Let the sting of pain wash away your pain! „
 
@@ -280,9 +280,9 @@ If the interacting party member wishes to fail the Constitution rolls, they can 
 
 If the participant removes their armour first, they are granted [Ardent Apostle](../conditions/ardent-apostle.md) – a temporary condition which grants a +4 bonus to Performance and Intimidation checks.[2] This condition ends when Abdirak is done with the player character, regardless of the result.
 
-If a party member reads [On Receiving Her Grace](https://bg3.wiki/wiki/On_Receiving_Her_Grace), found on the nearby table, this unlocks the dialogue option, *"I saw your book. Let me try some of those techniques"*. This allows the party to choose which tool – mace, knife, or axe – Abdirak uses, and change the damage type inflicted to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), or [Slashing](../core-rules/damage-types/slashing.md) respectively. This can be used to reduce the damage taken. For example, selecting the axe option and casting [Blade Ward](../spells/level-0/blade-ward.md) or equipping the [Amulet of the Unworthy](../equipment/amulets/amulet-of-the-unworthy.md) to gain Slashing resistance. If all three ritual weapons are taken away, he casts [Bone Chill](../spells/level-0/bone-chill.md) instead.
+If a party member reads [On Receiving Her Grace](../items/books/on-receiving-her-grace.md), found on the nearby table, this unlocks the dialogue option, *"I saw your book. Let me try some of those techniques"*. This allows the party to choose which tool – mace, knife, or axe – Abdirak uses, and change the damage type inflicted to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), or [Slashing](../core-rules/damage-types/slashing.md) respectively. This can be used to reduce the damage taken. For example, selecting the axe option and casting [Blade Ward](../spells/level-0/blade-ward.md) or equipping the [Amulet of the Unworthy](../equipment/amulets/amulet-of-the-unworthy.md) to gain Slashing resistance. If all three ritual weapons are taken away, he casts [Bone Chill](../spells/level-0/bone-chill.md) instead.
 
-Afterwards, if present [Torturer Spike](https://bg3.wiki/wiki/Spike) bullies [Lookout Grush](https://bg3.wiki/wiki/Grush) into going up to the wall. Abdirak chooses a dagger, but gives up after two swings when Grush does not follow the ritual.
+Afterwards, if present [Torturer Spike](spike.md) bullies [Lookout Grush](grush.md) into going up to the wall. Abdirak chooses a dagger, but gives up after two swings when Grush does not follow the ritual.
 
 Abdirak moves to leave the sanctum the first time he is loaded in after the party kill the goblin leaders or successfully defeat [Minthara](minthara.md) at the [Emerald Grove](../locations/emerald-grove.md). He is not brought into combat if the party members fight the goblins near him, instead opting to walk away. During the fight he moves in front of a burrow contemplating that he is too big to fit to escape. He carries the [Ritual Dagger](../equipment/weapons/ritual-dagger.md) and [Ritual Axe](../equipment/weapons/ritual-axe.md) on his person from the Bloodied Shrine. After leaving the Shattered Sanctum Abdirak, unlike most other fleeing characters, does not despawn for a very long time. It is possible to follow him all the way out of the goblin camp, through the bridge, until only a bit south from [Blighted Village](../meta/blighted-village.md) where dirt road turns to stone, where he finally vanishes.
 
@@ -346,7 +346,7 @@ Agree to undergo penance.[4]
 
 ## Combat
 
-Abdirak can heal himself even though he is [Silenced](../conditions/silenced.md) or [Bone Chilled](https://bg3.wiki/wiki/Bone_Chilled).
+Abdirak can heal himself even though he is [Silenced](../conditions/silenced.md) or [Bone Chilled](../conditions/bone-chilled.md).
 
 ### Attacks and actions
 
@@ -377,16 +377,16 @@ Make a melee attack with your equipped weapon.
 ### Loot
 
 - [Loviatar's Scourge](../equipment/weapons/loviatars-scourge.md)
-- [Scroll of Hold Person](https://bg3.wiki/wiki/Scroll_of_Hold_Person)
+- [Scroll of Hold Person](../items/consumables/scroll-of-hold-person.md)
 
 ## Related literature
 
-- [On Receiving Her Grace](https://bg3.wiki/wiki/On_Receiving_Her_Grace), on the nearby table
-- [The Screed of the Willing](https://bg3.wiki/wiki/The_Screed_of_the_Willing)
+- [On Receiving Her Grace](../items/books/on-receiving-her-grace.md), on the nearby table
+- [The Screed of the Willing](../items/books/the-screed-of-the-willing.md)
 
 ## Notes and References
 
 1. ↑ The three parts of Abdirak's penance are independent in terms of succeeding/failing the goal. The `GOB_PainPriest_Event_BadReaction` tag, which denies the buff, is applied either on the successful Constitution rolls or on failed others, regardless of the chosen order, but is not checked until this part of interacting with the priest is done.
 2. ↑ Precisely the body armour slot must be empty, shedding the rest is not necessary.
 3. ↑ 3.0 3.1 3.2 3.3 3.4 Dialogue file: [Act1/Goblin/GOB_PainPriest_Penance](https://dialog.moxifer.com/dialog/Act1/Goblin/GOB_PainPriest_Penance.html)
-4. ↑ This first dialogue option must be selected, not the one which references his [book.](https://bg3.wiki/wiki/On_Receiving_Her_Grace)
+4. ↑ This first dialogue option must be selected, not the one which references his [book.](../items/books/on-receiving-her-grace.md)

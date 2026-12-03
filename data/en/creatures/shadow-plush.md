@@ -38,11 +38,11 @@ wiki_categories:
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Shadow](https://bg3.wiki/wiki/Shadow)
+[Shadow](../races/shadow.md)
 
 - Balanced
 - Explorer
@@ -84,10 +84,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -125,10 +125,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -166,10 +166,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Technical
 
@@ -193,25 +193,25 @@ wiki_categories:
 
 `None`
 
-**Shadow Plush** is a [summoned](https://bg3.wiki/wiki/Summon) [Shadow](https://bg3.wiki/wiki/Shadow) creature.
+**Shadow Plush** is a [summoned](../disambiguation/summon.md) [Shadow](../races/shadow.md) creature.
 
 ## Involvement
 
 ### Act Two
 
-Shadow Plush is summoned by [Oliver](https://bg3.wiki/wiki/Oliver) with the action [Fluffy Memory](https://bg3.wiki/wiki/Fluffy_Memory). It resembles a tiny, shadowy [Owlbear](https://bg3.wiki/wiki/Owlbear).
+Shadow Plush is summoned by [Oliver](oliver.md) with the action [Fluffy Memory](../features/actions/fluffy-memory.md). It resembles a tiny, shadowy [Owlbear](owlbear.md).
 
 ## Attacks and actions
 
-[Crushing Flight](https://bg3.wiki/wiki/Crushing_Flight) (Bonus Action + Movement Speed)
+[Crushing Flight](../features/actions/crushing-flight.md) (Bonus Action + Movement Speed)
 
-Leap at a target, possibly knocking it [Prone](https://bg3.wiki/wiki/Prone).
+Leap at a target, possibly knocking it [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 21 m (70 ft)
 - Recharge: Per turn
 
-[Shadowy Claws](https://bg3.wiki/wiki/Shadowy_Claws) (Action)
+[Shadowy Claws](../features/actions/shadowy-claws.md) (Action)
 
 Lash out with deadly claws and push the target back 1.5 m (5 ft).
 
@@ -220,7 +220,7 @@ Lash out with deadly claws and push the target back 1.5 m (5 ft).
 
 ## Related quests
 
-- [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse)
+- [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md)
 
 ## Notes
 

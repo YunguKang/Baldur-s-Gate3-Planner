@@ -32,7 +32,7 @@ wiki_categories:
 
 ### Hometown
 
-[Rivington](https://bg3.wiki/wiki/Rivington), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Rivington](../locations/rivington.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -46,11 +46,11 @@ Messenger pigeon
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Bird](https://bg3.wiki/wiki/Bird)
+[Bird](../races/bird.md)
 
 - Balanced
 - Explorer
@@ -208,7 +208,7 @@ Messenger pigeon
 
 `BlueJay`
 
-**Commander Lightfeather** works as a carrier pigeon at [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Commander Lightfeather** works as a carrier pigeon at [Sword Coast Couriers](../locations/sword-coast-couriers.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Name and rank? Quickly now - there's a war on. „
 
@@ -218,12 +218,12 @@ Messenger pigeon
 
 ### Act Three
 
-Commander Lightfeather is on the upper floor of Sword Coast Couriers. If he is spoken with using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), Lightfeather informs the interacting player character that several carrier pigeons went missing while flying over the rooftop west of the Post House. Lightfeather also warns them of the 'sign of the featherless wings', possibly referring to the symbol of [Ilmater](https://bg3.wiki/wiki/Deities#Ilmater) on the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple).
+Commander Lightfeather is on the upper floor of Sword Coast Couriers. If he is spoken with using [Speak with Animals](../spells/level-1/speak-with-animals.md), Lightfeather informs the interacting player character that several carrier pigeons went missing while flying over the rooftop west of the Post House. Lightfeather also warns them of the 'sign of the featherless wings', possibly referring to the symbol of [Ilmater](../lore/deities.md) on the [Open Hand Temple](../locations/open-hand-temple.md).
 
 Speaking with Lightfeather and learning his name awards the following inspiration:
 
-- [Enlisted Avian](https://bg3.wiki/wiki/Outlander#Enlisted_Avian) ([Outlander](https://bg3.wiki/wiki/Outlander) background)
-- [Reporting for Duty](https://bg3.wiki/wiki/Soldier#Reporting_for_Duty) ([Soldier](https://bg3.wiki/wiki/Soldier) background) - only if the interacting character specifically uses the line *"Er, Lieutenant [name]..."* (not necessary the Soldier character)
+- [Enlisted Avian](../backgrounds/outlander.md) ([Outlander](../backgrounds/outlander.md) background)
+- [Reporting for Duty](../backgrounds/soldier.md) ([Soldier](../backgrounds/soldier.md) background) - only if the interacting character specifically uses the line *"Er, Lieutenant [name]..."* (not necessary the Soldier character)
 
 If no source of Speak with Animals is available, the party can still try and get some information from interacting with Commander Lightfeather without it:
 
@@ -240,15 +240,15 @@ If no source of Speak with Animals is available, the party can still try and get
       -
         - **Narrator**: *The bird stares, eyes filled with fury. Perhaps your open hands are a symbol the bird has learned to hate.*
 
-The party can find the remains of the missing pigeons on the roof of the building, evidently killed and devoured by [Tara](https://bg3.wiki/wiki/Tara). Succeeding several passive ability checks give them a lead to search the culprit around the temple.
+The party can find the remains of the missing pigeons on the roof of the building, evidently killed and devoured by [Tara](tara.md). Succeeding several passive ability checks give them a lead to search the culprit around the temple.
 
 ## Related quests
 
-- [Find the Missing Letters](https://bg3.wiki/wiki/Find_the_Missing_Letters)
+- [Find the Missing Letters](../quests/find-the-missing-letters.md)
 
 ## Notes
 
-- Commander Lightfeather and all other pigeons use the [Blue Jay](https://bg3.wiki/wiki/Blue_Jay) portrait in-game.
+- Commander Lightfeather and all other pigeons use the [Blue Jay](blue-jay.md) portrait in-game.
 
 ## References
 

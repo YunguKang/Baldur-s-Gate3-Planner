@@ -35,21 +35,21 @@ Male
 
 ### Faction
 
-[The Gur](https://bg3.wiki/wiki/Gur)
+[The Gur](../lore/gur.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -106,9 +106,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of Dark Thirst**](https://bg3.wiki/wiki/Scar_of_Dark_Thirst)This character's [attacks](https://bg3.wiki/wiki/Attacks) may apply Bleeding if its HP are less than 90%.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of Dark Thirst**](../features/passive/scar-of-dark-thirst.md)This character's [attacks](../core-rules/attacks.md) may apply Bleeding if its HP are less than 90%.
 
 ## Explorer Difficulty Stats
 
@@ -162,9 +162,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of Dark Thirst**](https://bg3.wiki/wiki/Scar_of_Dark_Thirst)This character's [attacks](https://bg3.wiki/wiki/Attacks) may apply Bleeding if its HP are less than 90%.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of Dark Thirst**](../features/passive/scar-of-dark-thirst.md)This character's [attacks](../core-rules/attacks.md) may apply Bleeding if its HP are less than 90%.
 
 ## Technical
 
@@ -188,7 +188,7 @@ Male
 
 `Wyr_GurHunter`
 
-**Godfrey Mordels** is one of the [Gur](https://bg3.wiki/wiki/Gur), the [human](https://bg3.wiki/wiki/Human) nomadic tribe. He is in the [Gur Camp](https://bg3.wiki/wiki/Gur_Camp) in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act 3](https://bg3.wiki/wiki/Act_3).
+**Godfrey Mordels** is one of the [Gur](../lore/gur.md), the [human](../races/human.md) nomadic tribe. He is in the [Gur Camp](../locations/gur-camp.md) in [Rivington](../locations/rivington.md) in [Act 3](https://bg3.wiki/wiki/Act_3).
 
 > “ My people do not die in our beds. It is not our way. „
 
@@ -198,19 +198,19 @@ Male
 
 ### Act Three
 
-Godfrey Mordels is in the Gur Camp attending a funeral for the fallen from a recent offence on Cazador's palace. Godfrey with his fellow Gur, all members of a group of monster hunters lead by [Ulma](https://bg3.wiki/wiki/Ulma), are looking for their children, who have been kidnapped by [Cazador's](https://bg3.wiki/wiki/Cazador) spawns. The nomads have camped in Rivington, and are trying to mount a rescue or seek revenge.
+Godfrey Mordels is in the Gur Camp attending a funeral for the fallen from a recent offence on Cazador's palace. Godfrey with his fellow Gur, all members of a group of monster hunters lead by [Ulma](ulma.md), are looking for their children, who have been kidnapped by [Cazador's](cazador-szarr.md) spawns. The nomads have camped in Rivington, and are trying to mount a rescue or seek revenge.
 
 Ulma asks the party to help defeat Cazador and discover the fate of their abducted children.
 
-Once Cazador is defeated, Godfrey along with Ulma and the other Gur move near the waypoint in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon). He attacks the party if the ritual held in the dungeons is completed.
+Once Cazador is defeated, Godfrey along with Ulma and the other Gur move near the waypoint in [Cazador's Dungeon](../locations/cazadors-dungeon.md). He attacks the party if the ritual held in the dungeons is completed.
 
-If [Astarion](https://bg3.wiki/wiki/Astarion) was turned in to [Gandrel](https://bg3.wiki/wiki/Gandrel) in [Act One](https://bg3.wiki/wiki/Act_One) and kidnapped, then in [Act Three](https://bg3.wiki/wiki/Act_Three) Godfrey and all of his fellow Gur (except Gandrel) are dead.
+If [Astarion](astarion.md) was turned in to [Gandrel](gandrel.md) in [Act One](../quests/acts/act-one.md) and kidnapped, then in [Act Three](../quests/acts/act-three.md) Godfrey and all of his fellow Gur (except Gandrel) are dead.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Scimitar](https://bg3.wiki/wiki/Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Scimitar](../equipment/weapons/scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -218,10 +218,10 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Scimitar](https://bg3.wiki/wiki/Scimitar) - 2x
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Scimitar](../equipment/weapons/scimitar.md) - 2x
 
 ## Related quests
 
-- [Investigate Cazador's Palace](https://bg3.wiki/wiki/Investigate_Cazador%27s_Palace)
-- [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+- [Investigate Cazador's Palace](../quests/investigate-cazadors-palace.md)
+- [The Pale Elf](../quests/the-pale-elf.md)

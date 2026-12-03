@@ -35,25 +35,25 @@ Male
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ### Family
 
-[Gherva Minedale](https://bg3.wiki/wiki/Gherva_Minedale) (sister)
+[Gherva Minedale](gherva-minedale.md) (sister)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
@@ -111,9 +111,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -163,9 +163,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -215,9 +215,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -241,7 +241,7 @@ Male
 
 `BG_Commoner`
 
-**Stug Minedale** is a [dwarven](https://bg3.wiki/wiki/Dwarf) patron at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Stug Minedale** is a [dwarven](../races/dwarf.md) patron at the [Elfsong Tavern](../locations/elfsong-tavern.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ But I already took the money for it from Uktar, so I got to follow through - it's like an oath or something. „
 
@@ -251,6 +251,6 @@ Male
 
 ### Act Three
 
-Stug can be encountered in the Elfsong Tavern in the [Lower City](https://bg3.wiki/wiki/Lower_City) arguing with his sister [Gherva Minedale](https://bg3.wiki/wiki/Gherva_Minedale) about Stug leaving the [Guild](https://bg3.wiki/wiki/Guild) to join her order of [Helm](https://bg3.wiki/wiki/Helm_(deity)) called the Vigilant Knights. He is finishing a job for [Uktar](https://bg3.wiki/wiki/Uktar), pressuring the [Guild’s](https://bg3.wiki/wiki/Guild) debtors to pay what they owe, which might involve breaking their knees.
+Stug can be encountered in the Elfsong Tavern in the [Lower City](../locations/lower-city.md) arguing with his sister [Gherva Minedale](gherva-minedale.md) about Stug leaving the [Guild](../lore/the-guild.md) to join her order of [Helm](helm-deity.md) called the Vigilant Knights. He is finishing a job for [Uktar](uktar.md), pressuring the [Guild’s](../lore/the-guild.md) debtors to pay what they owe, which might involve breaking their knees.
 
 The party can advise him to either finish the job or abandon it. In the latter case Stug says he will return the payment to Uktar and hopes he will only have to break one of his knees. Regardless of the choice, he decides to remain at the Elfsong Tavern with his sister, claiming he is not yet ready to face up what he must do.

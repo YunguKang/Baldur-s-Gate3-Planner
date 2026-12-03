@@ -30,21 +30,21 @@ wiki_categories:
 
 ### Faction
 
-[Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+[Circus of the Last Days](../locations/circus-of-the-last-days.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Bugbear](https://bg3.wiki/wiki/Bugbear)
+[Bugbear](../races/bugbear.md)
 
 - Balanced
 - Tactician
@@ -101,10 +101,10 @@ wiki_categories:
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Savage Attacker**](https://bg3.wiki/wiki/Savage_Attacker)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
 
 ## Tactician Difficulty Stats
 
@@ -158,10 +158,10 @@ wiki_categories:
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Savage Attacker**](https://bg3.wiki/wiki/Savage_Attacker)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
 
 ## Technical
 
@@ -185,7 +185,7 @@ wiki_categories:
 
 `ST_MusicInstrument_Common`
 
-**Fyodor** is a [bugbear](https://bg3.wiki/wiki/Bugbear) who works at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) as a bouncer in [Rivington](https://bg3.wiki/wiki/Rivington), during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fyodor** is a [bugbear](../races/bugbear.md) who works at the [Circus of the Last Days](../locations/circus-of-the-last-days.md) as a bouncer in [Rivington](../locations/rivington.md), during [Act Three](../quests/acts/act-three.md).
 
 > “ No. „
 
@@ -195,30 +195,30 @@ wiki_categories:
 
 If the party tries to trespass behind the clown tent to the staff-only area, Fyodor staunchly refuses them entry.
 
-He joins combat against [Dribbles](https://bg3.wiki/wiki/Dribbles) as a neutral combatant, and compliments the party if he is spoken with after the fight.
+He joins combat against [Dribbles](dribbles.md) as a neutral combatant, and compliments the party if he is spoken with after the fight.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Scimitar](https://bg3.wiki/wiki/Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Scimitar](../equipment/weapons/scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Javelin](https://bg3.wiki/wiki/Javelin)
+[Throw](../features/actions/throw.md) (Action) – [Javelin](../equipment/weapons/javelin.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Scimitar](https://bg3.wiki/wiki/Scimitar)
-- [Fables of Faerûn I: The Dimwitted Drow](https://bg3.wiki/wiki/Fables_of_Faer%C3%BBn_I:_The_Dimwitted_Drow)
-- [Scroll of Enlarge](https://bg3.wiki/wiki/Scroll_of_Enlarge)
+- [Scimitar](../equipment/weapons/scimitar.md)
+- [Fables of Faerûn I: The Dimwitted Drow](../items/books/fables-of-faerun-i-the-dimwitted-drow.md)
+- [Scroll of Enlarge](../items/consumables/scroll-of-enlarge.md)

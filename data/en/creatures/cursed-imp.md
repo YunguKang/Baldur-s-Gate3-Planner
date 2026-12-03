@@ -38,11 +38,11 @@ Small
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 ### Race
 
-[Imp](https://bg3.wiki/wiki/Imp)
+[Imp](../races/imp.md)
 
 - Balanced
 - Explorer
@@ -100,15 +100,15 @@ Small
 
 ## Conditions
 
-- [**Caustic Retort**](https://bg3.wiki/wiki/Caustic_Retort)• Whenever you take damage, reflect it back at your attacker threefold as [Acid](https://bg3.wiki/wiki/Acid) damage.
+- [**Caustic Retort**](../conditions/caustic-retort.md)• Whenever you take damage, reflect it back at your attacker threefold as [Acid](../core-rules/damage-types/acid.md) damage.
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Mortal Reminder**](https://bg3.wiki/wiki/Mortal_Reminder)When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) against a creature,*[[See: Bugs](https://bg3.wiki/wiki/Mortal_Reminder#Bugs)]* that creature and any nearby enemies must succeed a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Frightened](https://bg3.wiki/wiki/Frightened) until the end of their next turn.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Mortal Reminder**](../features/passive/mortal-reminder.md)When you land a [Critical Hit](../core-rules/critical-hit.md) against a creature,*[[See: Bugs](../features/passive/mortal-reminder.md)]* that creature and any nearby enemies must succeed a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) or become [Frightened](../conditions/frightened.md) until the end of their next turn.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -162,15 +162,15 @@ Small
 
 ## Conditions
 
-- [**Caustic Retort**](https://bg3.wiki/wiki/Caustic_Retort)• Whenever you take damage, reflect it back at your attacker threefold as [Acid](https://bg3.wiki/wiki/Acid) damage.
+- [**Caustic Retort**](../conditions/caustic-retort.md)• Whenever you take damage, reflect it back at your attacker threefold as [Acid](../core-rules/damage-types/acid.md) damage.
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Mortal Reminder**](https://bg3.wiki/wiki/Mortal_Reminder)When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) against a creature,*[[See: Bugs](https://bg3.wiki/wiki/Mortal_Reminder#Bugs)]* that creature and any nearby enemies must succeed a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Frightened](https://bg3.wiki/wiki/Frightened) until the end of their next turn.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Mortal Reminder**](../features/passive/mortal-reminder.md)When you land a [Critical Hit](../core-rules/critical-hit.md) against a creature,*[[See: Bugs](../features/passive/mortal-reminder.md)]* that creature and any nearby enemies must succeed a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) or become [Frightened](../conditions/frightened.md) until the end of their next turn.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -224,15 +224,15 @@ Small
 
 ## Conditions
 
-- [**Caustic Retort**](https://bg3.wiki/wiki/Caustic_Retort)• Whenever you take damage, reflect it back at your attacker threefold as [Acid](https://bg3.wiki/wiki/Acid) damage.
+- [**Caustic Retort**](../conditions/caustic-retort.md)• Whenever you take damage, reflect it back at your attacker threefold as [Acid](../core-rules/damage-types/acid.md) damage.
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Mortal Reminder**](https://bg3.wiki/wiki/Mortal_Reminder)When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) against a creature,*[[See: Bugs](https://bg3.wiki/wiki/Mortal_Reminder#Bugs)]* that creature and any nearby enemies must succeed a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Frightened](https://bg3.wiki/wiki/Frightened) until the end of their next turn.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Mortal Reminder**](../features/passive/mortal-reminder.md)When you land a [Critical Hit](../core-rules/critical-hit.md) against a creature,*[[See: Bugs](../features/passive/mortal-reminder.md)]* that creature and any nearby enemies must succeed a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) or become [Frightened](../conditions/frightened.md) until the end of their next turn.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -256,49 +256,49 @@ Small
 
 `None`
 
-**Cursed Imp** is a unique, high-level variant of imp in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Cursed Imp** is a unique, high-level variant of imp in the [Lower City](../locations/lower-city.md).
 
 ## Involvement
 
-The Imp is on [Lustrous Lass,](https://bg3.wiki/wiki/Lustrous_Lass) the quarantined ship on the docks of the [The Counting House](https://bg3.wiki/wiki/The_Counting_House), and is suggested to be related to the [Sea Plague](https://bg3.wiki/wiki/Sea_Plague) which resulted in the ship being quarantined.
+The Imp is on [Lustrous Lass,](../locations/lustrous-lass.md) the quarantined ship on the docks of the [The Counting House](../locations/the-counting-house.md), and is suggested to be related to the [Sea Plague](../conditions/sea-plague.md) which resulted in the ship being quarantined.
 
 ## Combat
 
 ### Attacks and actions
 
-[Caustic Claws](https://bg3.wiki/wiki/Caustic_Claws) (Action)
+[Caustic Claws](../features/actions/caustic-claws.md) (Action)
 
 Lash out with acid fingernails.
 
 - Melee: 1.5 m (5 ft)
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) (Action + Level 1 Spell Slot)
+[Ray of Sickness](../spells/level-1/ray-of-sickness.md) (Action + Level 1 Spell Slot)
 
-Possibly [Poisons](https://bg3.wiki/wiki/Poisoned) the target.
+Possibly [Poisons](../conditions/poisoned.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Sting](https://bg3.wiki/wiki/Sting_(Cursed_Imp)) (Bonus Action)
+[Sting](../features/actions/sting-cursed-imp.md) (Bonus Action)
 
 Bite a target.
 
-Deals 1d4 + Dexterity Modifier [Piercing](https://bg3.wiki/wiki/Piercing) damage and possibly deals an additional 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage.
+Deals 1d4 + Dexterity Modifier [Piercing](../core-rules/damage-types/piercing.md) damage and possibly deals an additional 1d4 [Poison](../core-rules/damage-types/poison.md) damage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
 ## Notes
 
-- The imp is an unassuming but extremely dangerous foe, as its passive ability [Caustic Retort](https://bg3.wiki/wiki/Caustic_Retort) deals massive retaliatory damage upon any attackers.
-- Even though it is named Cursed Imp, [Remove Curse](https://bg3.wiki/wiki/Remove_Curse) does not affect it.
+- The imp is an unassuming but extremely dangerous foe, as its passive ability [Caustic Retort](../conditions/caustic-retort.md) deals massive retaliatory damage upon any attackers.
+- Even though it is named Cursed Imp, [Remove Curse](../spells/level-3/remove-curse.md) does not affect it.
 - However, given its small stature, the imp can be easily shoved or thrown out of the ship into the water, where it will die immediately — presumably through drowning, as imps can usually recover from being shoved into chasms.
-- Killing the imp cleanses the ship of its plague clouds, as well as curing any characters infected with [Sea Plague](https://bg3.wiki/wiki/Sea_Plague).
+- Killing the imp cleanses the ship of its plague clouds, as well as curing any characters infected with [Sea Plague](../conditions/sea-plague.md).
 - It has no special drops.
-- It always upcasts [Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) at level 6, so it does 7d8 damage.
+- It always upcasts [Ray of Sickness](../spells/level-1/ray-of-sickness.md) at level 6, so it does 7d8 damage.

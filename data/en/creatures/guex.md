@@ -38,29 +38,29 @@ Male
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -118,9 +118,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -174,9 +174,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -230,9 +230,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -256,7 +256,7 @@ Male
 
 `Humanoid_Melee`
 
-**Guex** is one of the tiefling refugees seeking shelter at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One). He is usually on the training grounds, where he is practising his combat skills.
+**Guex** is one of the tiefling refugees seeking shelter at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md). He is usually on the training grounds, where he is practising his combat skills.
 
 > “ Step, parry, strike - damn it! It's just not landing. „
 
@@ -266,7 +266,7 @@ Male
 
 ### Act One
 
-Guex is in the training area of [The Hollow](https://bg3.wiki/wiki/The_Hollow) within the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove). If the player character interacts with him, he reveals his frustration with not being able to properly hit a dummy.
+Guex is in the training area of [The Hollow](../locations/the-hollow.md) within the [Emerald Grove](../locations/emerald-grove.md). If the player character interacts with him, he reveals his frustration with not being able to properly hit a dummy.
 
 The player character can offer him ineffectual advice or train him by passing any of the following skill checks:
 
@@ -296,15 +296,15 @@ The following options automatically frustrate him and fail to improve his traini
 
 - Try hitting the target.
 
-If the [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) roll fails, Guex and everyone nearby become hostile and initiate combat with the party.
+If the [Detect Thoughts](../spells/level-2/detect-thoughts.md) roll fails, Guex and everyone nearby become hostile and initiate combat with the party.
 
-If the [Athletics](https://bg3.wiki/wiki/Athletics) or [Insight](https://bg3.wiki/wiki/Insight) rolls fail, Guex grows angry with the player character and can then be observed and heard to be more frustrated and worse at hitting the dummy.
+If the [Athletics](../core-rules/skills/athletics.md) or [Insight](../core-rules/skills/insight.md) rolls fail, Guex grows angry with the player character and can then be observed and heard to be more frustrated and worse at hitting the dummy.
 
-If successful, the player character is rewarded with a [Battleaxe](https://bg3.wiki/wiki/Battleaxe) and 10 [Experience](https://bg3.wiki/wiki/Experience). Guex can also be observed and heard to be much happier and effective at hitting the dummy. Successfully helping him train earns the [To Arms!](https://bg3.wiki/wiki/Soldier#To_Arms!) inspiration for party members with the [Soldier](https://bg3.wiki/wiki/Soldier) background.
+If successful, the player character is rewarded with a [Battleaxe](../equipment/weapons/battleaxe.md) and 10 [Experience](../core-rules/experience.md). Guex can also be observed and heard to be much happier and effective at hitting the dummy. Successfully helping him train earns the [To Arms!](../backgrounds/soldier.md) inspiration for party members with the [Soldier](../backgrounds/soldier.md) background.
 
-If the party travels to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) before resolving [Kagha's](https://bg3.wiki/wiki/Kagha) ritual the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)), then the [tieflings](https://bg3.wiki/wiki/Tiefling) are expelled from the Emerald Grove and Guex's corpse is among the pile of refugees near the bridge to the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village).
+If the party travels to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) before resolving [Kagha's](kagha.md) ritual the [Rite of Thorns](../lore/rite-of-thorns-ritual.md), then the [tieflings](../races/tiefling.md) are expelled from the Emerald Grove and Guex's corpse is among the pile of refugees near the bridge to the [Blighted Village](../meta/blighted-village.md).
 
-In the event that [Minthara](https://bg3.wiki/wiki/Minthara) and her raiding party are primed to assault the Emerald Grove, Guex moves to the grove's ramparts alongside [Pandirna](https://bg3.wiki/wiki/Pandirna), busy filling up empty barrels with [oil](https://bg3.wiki/wiki/Oil). If the raid is stopped or if the [goblins](https://bg3.wiki/wiki/Goblins)' leaders are defeated, Guex takes part in the festivities at the party's [Camp](https://bg3.wiki/wiki/Camp), occasionally chatting with [Ikaron](https://bg3.wiki/wiki/Ikaron) in an attempt to get him to drink and lighten up.[2]
+In the event that [Minthara](minthara.md) and her raiding party are primed to assault the Emerald Grove, Guex moves to the grove's ramparts alongside [Pandirna](pandirna.md), busy filling up empty barrels with [oil](../core-rules/surfaces/oil.md). If the raid is stopped or if the [goblins](../races/goblin.md)' leaders are defeated, Guex takes part in the festivities at the party's [Camp](../locations/campsite.md), occasionally chatting with [Ikaron](ikaron.md) in an attempt to get him to drink and lighten up.[2]
 
 ## Companion approval
 
@@ -324,7 +324,7 @@ In the event that [Minthara](https://bg3.wiki/wiki/Minthara) and her raiding par
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Shortsword](https://bg3.wiki/wiki/Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Shortsword](../equipment/weapons/shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -332,18 +332,18 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
-- [Shortsword](https://bg3.wiki/wiki/Shortsword)
-- [Storage Key (Emerald Grove)](https://bg3.wiki/wiki/Storage_Key_(Emerald_Grove))
+- [Scale Mail](../equipment/armour/scale-mail.md)
+- [Shortsword](../equipment/weapons/shortsword.md)
+- [Storage Key (Emerald Grove)](../items/other/storage-key-emerald-grove.md)
 
 ## Related quests
 
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Idle banter
 
-Before the assault on the Emerald Grove, Guex will be rallied by [Asharak](https://bg3.wiki/wiki/Asharak):
+Before the assault on the Emerald Grove, Guex will be rallied by [Asharak](asharak.md):
 
 [3]
 
@@ -376,7 +376,7 @@ Before the assault on the Emerald Grove, Guex will be rallied by [Asharak](https
 -
   - **Asharak**: Good. Reckon we can brave a few nights without lamp-light if it means burning these buggers.
 
-He can also be seen filling barrels and talking with [Pandirna](https://bg3.wiki/wiki/Pandirna):
+He can also be seen filling barrels and talking with [Pandirna](pandirna.md):
 
 [4]
 
@@ -415,7 +415,7 @@ He can also be seen filling barrels and talking with [Pandirna](https://bg3.wiki
 -
   - **Guex**: All right...
 
-Guex occasionally chats with [Kivak](https://bg3.wiki/wiki/Kivak) during the camp celebration if he survives the assault on the Emerald Grove:
+Guex occasionally chats with [Kivak](kivak.md) during the camp celebration if he survives the assault on the Emerald Grove:
 
 [5]
 
@@ -510,7 +510,7 @@ If a party member talks to Ikaron and convinces him to drink, their banter will 
 ## Notes and references
 
 1. ↑ 1.0 1.1 1.2 Dialogue file: [Act1/DEN/DEN_IrritatedTiefling](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_IrritatedTiefling.html)
-2. ↑ *Guex' fate in the event that the tiefling refugees leave for Baldur's Gate is uncertain as his body never appears in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands).
+2. ↑ *Guex' fate in the event that the tiefling refugees leave for Baldur's Gate is uncertain as his body never appears in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
 3. ↑ 3.0 3.1 3.2 Dialogue file: [Act1/DEN/DEN_AttackOnDen_AD_TrainerAtOilBarrels](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_AttackOnDen_AD_TrainerAtOilBarrels.html)
 4. ↑ 4.0 4.1 4.2 Dialogue file: [Act1/DEN/DEN_AttackOnDen_AD_FillingOilBarrel](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_AttackOnDen_AD_FillingOilBarrel.html)
 5. ↑ 5.0 5.1 5.2 Dialogue file: [Camp/NPCs/ADs/CAMP_GoblinHuntCelebration_AD_Irritated_Backup06](https://dialog.moxifer.com/dialog/Camp/NPCs/ADs/CAMP_GoblinHuntCelebration_AD_Irritated_Backup06.html)

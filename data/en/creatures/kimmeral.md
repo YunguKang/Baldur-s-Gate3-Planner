@@ -37,21 +37,21 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
@@ -59,11 +59,11 @@ Male
 
 ### Archetype
 
-[Acolyte of the Absolute](https://bg3.wiki/wiki/Acolyte_of_the_Absolute)
+[Acolyte of the Absolute](acolyte-of-the-absolute.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 - Balanced
 - Explorer
@@ -125,9 +125,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -185,9 +185,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -245,9 +245,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -271,9 +271,9 @@ Male
 
 `MOO_Cultist`
 
-**Acolyte Kimmeral** is resting in the barracks west of the ground floor in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Acolyte Kimmeral** is resting in the barracks west of the ground floor in [Moonrise Towers](../locations/moonrise-towers.md) in [Act Two](../quests/acts/act-two.md).
 
-> “ Don't mind Mig and her ['meat sounds'](https://bg3.wiki/wiki/Cracked_wall). It's just her brain slopping around in her skull. „
+> “ Don't mind Mig and her ['meat sounds'](../meta/cracked-wall.md). It's just her brain slopping around in her skull. „
 
 — Kimmeral
 
@@ -283,47 +283,47 @@ Male
 
 #### Moonrise Towers
 
-Kimmeral is in the barracks of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), which is situated west of the hall and throne room. He is resting there with [Iogar](https://bg3.wiki/wiki/Iogar) and an [ogre](https://bg3.wiki/wiki/Ogre) named [Mig](https://bg3.wiki/wiki/Mig). Kimmeral warns the party about Mig and tells them the sounds the ogre alludes to are imaginary.
+Kimmeral is in the barracks of [Moonrise Towers](../locations/moonrise-towers.md), which is situated west of the hall and throne room. He is resting there with [Iogar](iogar.md) and an [ogre](../races/ogre.md) named [Mig](mig.md). Kimmeral warns the party about Mig and tells them the sounds the ogre alludes to are imaginary.
 
 #### Defending Moonrise Towers
 
-If the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed and the [Harpers](https://bg3.wiki/wiki/Harpers) launch their assault on Moonrise Towers, Kimmeral is part of the remaining forces defending Moonrise Towers. Kimmeral then moves to the rafters above the ground floor's main hall, where he can harass the party and their allies.
+If the [Nightsong](aylin.md) is freed and the [Harpers](../lore/harpers.md) launch their assault on Moonrise Towers, Kimmeral is part of the remaining forces defending Moonrise Towers. Kimmeral then moves to the rafters above the ground floor's main hall, where he can harass the party and their allies.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bless](https://bg3.wiki/wiki/Bless) (Action + Level 1 Spell Slot)
+[Bless](../spells/level-1/bless.md) (Action + Level 1 Spell Slot)
 
-Bless up to 3 creatures. They gain a **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Bless up to 3 creatures. They gain a **+1d4** bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 - Range: 9 m (30 ft)
 
-[Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) (Action + Level 1 Spell Slot)
+[Cure Wounds](../spells/level-1/cure-wounds.md) (Action + Level 1 Spell Slot)
 
 Heal a creature you can touch.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) (Action)
+[Sacred Flame](../spells/level-0/sacred-flame.md) (Action)
 
 Engulf a target in a flame-like radiance.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Arrow of Ice](https://bg3.wiki/wiki/Arrow_of_Ice) (if unused)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
-- [Moonrise Guard's Key](https://bg3.wiki/wiki/Moonrise_Guard%27s_Key)
+- [Arrow of Ice](../items/consumables/arrow-of-ice.md) (if unused)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Light Crossbow](../equipment/weapons/light-crossbow.md)
+- [Moonrise Guard's Key](../items/other/moonrise-guards-key.md)
 
 ## Idle banter
 

@@ -44,15 +44,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Shadow](https://bg3.wiki/wiki/Shadow)
+[Shadow](../races/shadow.md)
 
 - Balanced
 - Explorer
@@ -102,15 +102,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shrouded Sentence**](https://bg3.wiki/wiki/Shrouded_Sentence)Obscuring paintings, preventing judgment being passed.
+- [**Shrouded Sentence**](../conditions/shrouded-sentence.md)Obscuring paintings, preventing judgment being passed.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](https://bg3.wiki/wiki/Obscurity), becomes [invisible](https://bg3.wiki/wiki/Invisible_(condition)).
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadowblend**](../features/passive/shadowblend.md)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -156,15 +156,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shrouded Sentence**](https://bg3.wiki/wiki/Shrouded_Sentence)Obscuring paintings, preventing judgment being passed.
+- [**Shrouded Sentence**](../conditions/shrouded-sentence.md)Obscuring paintings, preventing judgment being passed.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](https://bg3.wiki/wiki/Obscurity), becomes [invisible](https://bg3.wiki/wiki/Invisible_(condition)).
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadowblend**](../features/passive/shadowblend.md)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -210,15 +210,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shrouded Sentence**](https://bg3.wiki/wiki/Shrouded_Sentence)Obscuring paintings, preventing judgment being passed.
+- [**Shrouded Sentence**](../conditions/shrouded-sentence.md)Obscuring paintings, preventing judgment being passed.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](https://bg3.wiki/wiki/Obscurity), becomes [invisible](https://bg3.wiki/wiki/Invisible_(condition)).
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadowblend**](../features/passive/shadowblend.md)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Technical
 
@@ -234,33 +234,33 @@ wiki_categories:
 
 `WYR_PaintingShadow`
 
-**The Judge** is a named [Shadow](https://bg3.wiki/wiki/Shadow) creature in [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**The Judge** is a named [Shadow](../races/shadow.md) creature in [The Wyrmway](../locations/the-wyrmway.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ A true champion knows justice and eliminates those who stand in its way. „
 
-— [Narrator](https://bg3.wiki/wiki/Narrator), hinting that the party must remove the obstacle to justice.
+— [Narrator](../characters/credits-cast.md), hinting that the party must remove the obstacle to justice.
 
 ## Involvement
 
-The Judge is in the [Chamber of Justice](https://bg3.wiki/wiki/Wyrmway#Chamber_of_Justice) and prevents the party from passing judgement by covering paintings in shadow. In order to finish the trial, the judge must be dealt with. It is immune to all forms of damage, so alternative methods must be used.
+The Judge is in the [Chamber of Justice](../quests/wyrmway.md) and prevents the party from passing judgement by covering paintings in shadow. In order to finish the trial, the judge must be dealt with. It is immune to all forms of damage, so alternative methods must be used.
 
 ### Removing the judge
 
 A known list of spells which remove the judge when cast upon it.
 
-- [Banishment](https://bg3.wiki/wiki/Banishment)
-- [Control Undead](https://bg3.wiki/wiki/Control_Undead)
-- [Exhort the Risen](https://bg3.wiki/wiki/Exhort_the_Risen)
-- [Polymorph](https://bg3.wiki/wiki/Polymorph)
-- [Power Word Kill](https://bg3.wiki/wiki/Power_Word_Kill) ([The Dark Urge exclusive](https://bg3.wiki/wiki/The_Dark_Urge))
-- [Remove Curse](https://bg3.wiki/wiki/Remove_Curse)
-- [Turn Undead](https://bg3.wiki/wiki/Turn_Undead)
+- [Banishment](../spells/level-4/banishment.md)
+- [Control Undead](../features/actions/control-undead.md)
+- [Exhort the Risen](../spells/level-1/exhort-the-risen.md)
+- [Polymorph](../spells/level-4/polymorph.md)
+- [Power Word Kill](../spells/level-9/power-word-kill.md) ([The Dark Urge exclusive](the-dark-urge-origin.md))
+- [Remove Curse](../spells/level-3/remove-curse.md)
+- [Turn Undead](../features/actions/turn-undead.md)
 - Methods that Control Undead
-  - [Darkness](https://bg3.wiki/wiki/Darkness) *(drive the judge out with blindness field avoidance behavior)*
-  - [Displace](https://bg3.wiki/wiki/Displace) *(teleport the judge anywhere outside the circle)*
-  - [Hunger of Hadar](https://bg3.wiki/wiki/Hunger_of_Hadar), [Moonbeam](https://bg3.wiki/wiki/Moonbeam), and [Spirit Guardians](https://bg3.wiki/wiki/Spirit_Guardians) *(push the judge out with the damage field avoidance behavior)*
+  - [Darkness](../spells/level-2/darkness.md) *(drive the judge out with blindness field avoidance behavior)*
+  - [Displace](../features/illithid-powers/displace.md) *(teleport the judge anywhere outside the circle)*
+  - [Hunger of Hadar](../spells/level-3/hunger-of-hadar.md), [Moonbeam](../spells/level-2/moonbeam.md), and [Spirit Guardians](../spells/level-3/spirit-guardians.md) *(push the judge out with the damage field avoidance behavior)*
 
 ## Related quests
 
-- [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers)
-- [Wyrmway](https://bg3.wiki/wiki/Wyrmway)
+- [The Blade of Frontiers](../quests/the-blade-of-frontiers.md)
+- [Wyrmway](../quests/wyrmway.md)

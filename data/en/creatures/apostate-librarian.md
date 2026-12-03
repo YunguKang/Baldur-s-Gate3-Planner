@@ -28,15 +28,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -86,7 +86,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -132,7 +132,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -178,7 +178,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -198,62 +198,62 @@ wiki_categories:
 
 `EQP_Staff`
 
-**Apostate Librarians** are reanimated skeletons that serve [Balthazar](https://bg3.wiki/wiki/Balthazar) in the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Apostate Librarians** are reanimated skeletons that serve [Balthazar](balthazar.md) in the [Shadowfell](../locations/shadowfell.md) during [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
 ### Act Two
 
-If Balthazar was not defeated earlier, the party encounters him as they enter the Shadowfell via the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar). Once they reach the [Nightsong](https://bg3.wiki/wiki/Aylin), it is revealed that the Nightsong is a person named Aylin. If the player character refuses to let Balthazar take her away, he raises a number of Apostate [Defenders](https://bg3.wiki/wiki/Apostate_Defender), [Destroyers](https://bg3.wiki/wiki/Apostate_Destroyer), Librarians and [Sentinels](https://bg3.wiki/wiki/Apostate_Sentinel) from the various piles of bones surrounding the Nightsong and then attacks the party.
+If Balthazar was not defeated earlier, the party encounters him as they enter the Shadowfell via the [Gauntlet of Shar](../locations/gauntlet-of-shar.md). Once they reach the [Nightsong](aylin.md), it is revealed that the Nightsong is a person named Aylin. If the player character refuses to let Balthazar take her away, he raises a number of Apostate [Defenders](apostate-defender.md), [Destroyers](apostate-destroyer.md), Librarians and [Sentinels](apostate-sentinel.md) from the various piles of bones surrounding the Nightsong and then attacks the party.
 
 ## Combat
 
 ### Attacks and actions
 
-[Blindness](https://bg3.wiki/wiki/Blindness) (Action + Level 2 Spell Slot)
+[Blindness](../spells/level-2/blindness.md) (Action + Level 2 Spell Slot)
 
-[Blind](https://bg3.wiki/wiki/Blindness_(condition)) a creature. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage) and the foe attacks with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+[Blind](../conditions/blindness-condition.md) a creature. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md) and the foe attacks with [Disadvantage](../core-rules/advantage.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
-
-- Range: 18 m (60 ft)
-
-[Sleep](https://bg3.wiki/wiki/Sleep) (Action + Level 1 Spell Slot)
-
-Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](https://bg3.wiki/wiki/Hit_Points).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
-[Topple](https://bg3.wiki/wiki/Topple) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Sleep](../spells/level-1/sleep.md) (Action + Level 1 Spell Slot)
 
-Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone).
+Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](../core-rules/hit-points.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- Range: 18 m (60 ft)
+
+[Topple](../features/actions/topple.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
+
+Swipe at a creature to knock it [Prone](../conditions/prone.md).
+
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Loot
 
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
-Apostate Librarians also carry items from the [Generic Skeleton Drop Table](https://bg3.wiki/wiki/Generic_Skeleton_Drop_Table):
+Apostate Librarians also carry items from the [Generic Skeleton Drop Table](../items/tables/generic-skeleton-drop-table.md):
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Bone](https://bg3.wiki/wiki/Bone) | [Bone](https://bg3.wiki/wiki/Bone) | 1 | 3/8 |
-| [Bottle](https://bg3.wiki/wiki/Bottle) | [Bottle](https://bg3.wiki/wiki/Bottle) | 1 | 1/8 |
-| [Candle](https://bg3.wiki/wiki/Candle) | [Candle](https://bg3.wiki/wiki/Candle) | 1 | 1/8 |
-| [Dagger](https://bg3.wiki/wiki/Dagger) | [Dagger](https://bg3.wiki/wiki/Dagger) | 1 | 1/8 |
-| [Gold](https://bg3.wiki/wiki/Gold) | [Gold](https://bg3.wiki/wiki/Gold) | 1 - 4 | 1/8 |
+| [Bone](../items/other/bone.md) | [Bone](../items/other/bone.md) | 1 | 3/8 |
+| [Bottle](../items/other/bottle.md) | [Bottle](../items/other/bottle.md) | 1 | 1/8 |
+| [Candle](../items/other/candle.md) | [Candle](../items/other/candle.md) | 1 | 1/8 |
+| [Dagger](../equipment/weapons/dagger.md) | [Dagger](../equipment/weapons/dagger.md) | 1 | 1/8 |
+| [Gold](../items/other/gold.md) | [Gold](../items/other/gold.md) | 1 - 4 | 1/8 |
 | (Nothing) | (Nothing) |  | 1/8 |

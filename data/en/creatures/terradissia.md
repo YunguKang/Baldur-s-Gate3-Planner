@@ -36,21 +36,21 @@ Female
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -58,7 +58,7 @@ Female
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -112,9 +112,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -164,9 +164,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -216,9 +216,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -242,7 +242,7 @@ Female
 
 `Gold_Pocket_Random`
 
-**Harper Terradissia** is a [Harper](https://bg3.wiki/wiki/Harper) guarding the entrance to the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) in [Act Two](https://bg3.wiki/wiki/Act_Two). She is positioned atop the guard tower by the entry bridge.
+**Harper Terradissia** is a [Harper](https://bg3.wiki/wiki/Harper) guarding the entrance to the [Last Light Inn](../locations/last-light-inn.md) in [Act Two](../quests/acts/act-two.md). She is positioned atop the guard tower by the entry bridge.
 
 > “ From up here, you can almost pretend Isobel's light is the sun. „
 
@@ -254,48 +254,48 @@ Female
 
 #### Last Light Inn
 
-Terradissia guards the entrance to Last Light Inn atop a guard tower above [Darragh](https://bg3.wiki/wiki/Darragh) and [Elifer](https://bg3.wiki/wiki/Elifer).
+Terradissia guards the entrance to Last Light Inn atop a guard tower above [Darragh](darragh.md) and [Elifer](elifer.md).
 
-If [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) rescues the party but is exposed as a [True Soul](https://bg3.wiki/wiki/True_Soul), Terradissia is [Stunned](https://bg3.wiki/wiki/Stunned) and joins the fight against his summoned [Crawling Claws](https://bg3.wiki/wiki/Crawling_Claw_(creature)).
+If [Marcus](marcus-falgor.md) rescues the party but is exposed as a [True Soul](../unsorted/absolute.md), Terradissia is [Stunned](../conditions/stunned.md) and joins the fight against his summoned [Crawling Claws](crawling-claw-creature.md).
 
 #### Resolve the Abduction
 
-When Marcus attacks the inn and attempts to kidnap [Isobel](https://bg3.wiki/wiki/Isobel) during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), Terradissia frequently is amongst the Harpers who avoid being [Impaled](https://bg3.wiki/wiki/Impaled); she then either runs up to fight the [Winged Horrors](https://bg3.wiki/wiki/Winged_Horror), or stays out of combat range. If Isobel is not saved, Terradissia and everyone save for [Jaheira](https://bg3.wiki/wiki/Jaheira) in Last Light Inn turns into [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)).
+When Marcus attacks the inn and attempts to kidnap [Isobel](isobel.md) during [Resolve the Abduction](../quests/resolve-the-abduction.md), Terradissia frequently is amongst the Harpers who avoid being [Impaled](../conditions/impaled.md); she then either runs up to fight the [Winged Horrors](winged-horror.md), or stays out of combat range. If Isobel is not saved, Terradissia and everyone save for [Jaheira](jaheira.md) in Last Light Inn turns into [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md).
 
 #### Assault Moonrise Towers
 
-If Isobel is saved at the Last Light Inn and the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), Terradissia follows Jaheira to the assault on Moonrise. However, Terradissia is killed during the fight against [Absolute](https://bg3.wiki/wiki/Absolute) forces before the party arrive. Her corpse is in the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), surrounded by a [Death Shepherd](https://bg3.wiki/wiki/Death_Shepherd) and a horde of [Necromites](https://bg3.wiki/wiki/Necromite).
+If Isobel is saved at the Last Light Inn and the [Nightsong](aylin.md) is freed from her cage and heads for [Moonrise Towers](../locations/moonrise-towers.md), Terradissia follows Jaheira to the assault on Moonrise. However, Terradissia is killed during the fight against [Absolute](../unsorted/absolute.md) forces before the party arrive. Her corpse is in the [Moonrise Towers Prison](../locations/moonrise-towers-prison.md), surrounded by a [Death Shepherd](death-shepherd.md) and a horde of [Necromites](necromite.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Acid Splash](https://bg3.wiki/wiki/Acid_Splash) (Action)
+[Acid Splash](../spells/level-0/acid-splash.md) (Action)
 
 Throw a bubble of acid that damages each creature it hits.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Magic Missile](https://bg3.wiki/wiki/Magic_Missile) (Action + Level 1 Spell Slot)
+[Magic Missile](../spells/level-1/magic-missile.md) (Action + Level 1 Spell Slot)
 
-Shoot 3 magical darts, each dealing 1d4 + 1 [Force](https://bg3.wiki/wiki/Force) damage. They always hit their target.
+Shoot 3 magical darts, each dealing 1d4 + 1 [Force](../core-rules/damage-types/force.md) damage. They always hit their target.
 
 - Range: 18 m (60 ft)
 
-[Poison Spray](https://bg3.wiki/wiki/Poison_Spray) (Action)
+[Poison Spray](../spells/level-0/poison-spray.md) (Action)
 
-Project a puff of noxious gas, dealing 1d12 [Poison](https://bg3.wiki/wiki/Poison) to a target.
+Project a puff of noxious gas, dealing 1d12 [Poison](../core-rules/damage-types/poison.md) to a target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 
 ### Loot
 
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Simple Robe](../equipment/armour/simple-robe.md)
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)

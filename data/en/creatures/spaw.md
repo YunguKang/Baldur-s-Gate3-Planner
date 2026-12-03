@@ -39,21 +39,21 @@ Leader of the Myconid colony
 
 ### Hometown
 
-[Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto)
+[Ebonlake Grotto](../locations/ebonlake-grotto.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Plant](https://bg3.wiki/wiki/Plant)
+[Plant](../races/plant.md)
 
 ### Race
 
-[Myconid](https://bg3.wiki/wiki/Myconid)
+[Myconid](../races/myconid.md)
 
 - Balanced
 - Explorer
@@ -107,11 +107,11 @@ Leader of the Myconid colony
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Spores**](https://bg3.wiki/wiki/Multiattack:_Spores)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Spaw)) against a target that's [Befuddled](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores)) or under the influence of either [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition)) or [Haste Spores](https://bg3.wiki/wiki/Haste_Spores_(condition)).
-- [**Muscular**](https://bg3.wiki/wiki/Muscular)Has advantage on ability checks and saving throws using Athletics.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sun Sickness**](https://bg3.wiki/wiki/Sun_Sickness)While in sunlight, has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Checks), [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls), and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Spores**](../features/passive/multiattack-spores.md)Can [Multiattack](../features/actions/multiattack-spaw.md) against a target that's [Befuddled](../conditions/befuddled-timmask-spores.md) or under the influence of either [Noxious Fumes](../conditions/noxious-fumes-bibberbang-condition.md) or [Haste Spores](../conditions/haste-spores-condition.md).
+- [**Muscular**](../features/passive/muscular.md)Has advantage on ability checks and saving throws using Athletics.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sun Sickness**](../features/passive/sun-sickness.md)While in sunlight, has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md), [Attack Rolls](../core-rules/attacks.md), and [Saving Throws](../core-rules/saving-throws.md).
 
 ## Explorer Difficulty Stats
 
@@ -161,11 +161,11 @@ Leader of the Myconid colony
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Spores**](https://bg3.wiki/wiki/Multiattack:_Spores)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Spaw)) against a target that's [Befuddled](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores)) or under the influence of either [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition)) or [Haste Spores](https://bg3.wiki/wiki/Haste_Spores_(condition)).
-- [**Muscular**](https://bg3.wiki/wiki/Muscular)Has advantage on ability checks and saving throws using Athletics.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sun Sickness**](https://bg3.wiki/wiki/Sun_Sickness)While in sunlight, has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Checks), [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls), and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Spores**](../features/passive/multiattack-spores.md)Can [Multiattack](../features/actions/multiattack-spaw.md) against a target that's [Befuddled](../conditions/befuddled-timmask-spores.md) or under the influence of either [Noxious Fumes](../conditions/noxious-fumes-bibberbang-condition.md) or [Haste Spores](../conditions/haste-spores-condition.md).
+- [**Muscular**](../features/passive/muscular.md)Has advantage on ability checks and saving throws using Athletics.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sun Sickness**](../features/passive/sun-sickness.md)While in sunlight, has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md), [Attack Rolls](../core-rules/attacks.md), and [Saving Throws](../core-rules/saving-throws.md).
 
 ## Tactician Difficulty Stats
 
@@ -215,11 +215,11 @@ Leader of the Myconid colony
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Spores**](https://bg3.wiki/wiki/Multiattack:_Spores)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Spaw)) against a target that's [Befuddled](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores)) or under the influence of either [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition)) or [Haste Spores](https://bg3.wiki/wiki/Haste_Spores_(condition)).
-- [**Muscular**](https://bg3.wiki/wiki/Muscular)Has advantage on ability checks and saving throws using Athletics.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sun Sickness**](https://bg3.wiki/wiki/Sun_Sickness)While in sunlight, has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Checks), [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls), and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Spores**](../features/passive/multiattack-spores.md)Can [Multiattack](../features/actions/multiattack-spaw.md) against a target that's [Befuddled](../conditions/befuddled-timmask-spores.md) or under the influence of either [Noxious Fumes](../conditions/noxious-fumes-bibberbang-condition.md) or [Haste Spores](../conditions/haste-spores-condition.md).
+- [**Muscular**](../features/passive/muscular.md)Has advantage on ability checks and saving throws using Athletics.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sun Sickness**](../features/passive/sun-sickness.md)While in sunlight, has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md), [Attack Rolls](../core-rules/attacks.md), and [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical
 
@@ -239,7 +239,7 @@ Leader of the Myconid colony
 
 `UND_Myconid_SovereignCorpse`
 
-**Sovereign Spaw** is a [myconid](https://bg3.wiki/wiki/Myconid) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. It is the Sovereign of the Myconid colony in [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto).
+**Sovereign Spaw** is a [myconid](../races/myconid.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. It is the Sovereign of the Myconid colony in [Ebonlake Grotto](../locations/ebonlake-grotto.md).
 
 > “ ((*flesh-talker. I show you a memory. watch and listen*)) „
 
@@ -247,7 +247,7 @@ Leader of the Myconid colony
 
 ## Overview
 
-Sovereign Spaw's colony was attacked by [duergar](https://bg3.wiki/wiki/Duergar) slavers who were trying to recapture [Thulla](https://bg3.wiki/wiki/Thulla), a runaway [deep gnome](https://bg3.wiki/wiki/Deep_gnome) slave the Myconids were giving safe harbour to. They were able to repel the deep dwarves, but sought help to finish off the invaders.
+Sovereign Spaw's colony was attacked by [duergar](../races/dwarf.md) slavers who were trying to recapture [Thulla](thulla.md), a runaway [deep gnome](https://bg3.wiki/wiki/Deep_gnome) slave the Myconids were giving safe harbour to. They were able to repel the deep dwarves, but sought help to finish off the invaders.
 
 ## Involvement
 
@@ -280,7 +280,7 @@ To enter the Ebonlake Grotto peacefully, the party must convince Spaw:
 - [OATHBREAKER] I have no 'purpose'. I simply *am*. That is enough.
 - *Tell the truth of the parasite. You only seek safe passage in your search for treatment.*
 
-If a [Duergar](https://bg3.wiki/wiki/Duergar) is in the party, conversation options change and it becomes harder to convince them of the party's non-aggressive intent:
+If a [Duergar](../races/dwarf.md) is in the party, conversation options change and it becomes harder to convince them of the party's non-aggressive intent:
 
 [3]
 
@@ -292,19 +292,19 @@ If a [Duergar](https://bg3.wiki/wiki/Duergar) is in the party, conversation opti
 
 When they come face-to-fungi in the Ebonlake Grotto, Spaw asks the party to slay the duergar who threaten its colony.
 
-If the party slay the duergar, or a [Bard](https://bg3.wiki/wiki/Bard) convinces Spaw to believe they are already dead (DC 20 [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check)) Spaw grants them a title among his subjects, which awards the inspiration [Entitled](https://bg3.wiki/wiki/Noble#Entitled) to party members with the [Noble](https://bg3.wiki/wiki/Noble) background (if it was not earned earlier in the playthrough).
+If the party slay the duergar, or a [Bard](../classes/bard.md) convinces Spaw to believe they are already dead (DC 20 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md)) Spaw grants them a title among his subjects, which awards the inspiration [Entitled](../backgrounds/noble.md) to party members with the [Noble](../backgrounds/noble.md) background (if it was not earned earlier in the playthrough).
 
-Afterwards, the myconid Sovereign goes further and requests [Nere's](https://bg3.wiki/wiki/Nere) head, ending the [Absolute's](https://bg3.wiki/wiki/Absolute) push through the [Underdark](https://bg3.wiki/wiki/Underdark). If the party complete this quest, Spaw transforms the dead drow's head into a [Blooming Drow Head](https://bg3.wiki/wiki/Blooming_Drow_Head) and the colony celebrates with a dance.
+Afterwards, the myconid Sovereign goes further and requests [Nere's](nere.md) head, ending the [Absolute's](../unsorted/absolute.md) push through the [Underdark](../locations/underdark.md). If the party complete this quest, Spaw transforms the dead drow's head into a [Blooming Drow Head](../items/other/blooming-drow-head.md) and the colony celebrates with a dance.
 
 ### Glut
 
-The party can turn on Spaw as part of [Avenge Glut's Circle](https://bg3.wiki/wiki/Avenge_Glut%27s_Circle). Attempting to coup Spaw turns the entire colony hostile against [Soverein Glut](https://bg3.wiki/wiki/Glut) and the party, but this battle can be ended prematurely by focusing on Spaw alone. Once Spaw is dead, the rest of the colony turns neutral again as they immediately accept Glut as a new sovereign. This grants the [New Management](https://bg3.wiki/wiki/Haunted_One#New_Management) inspiration to party members with the [Haunted One](https://bg3.wiki/wiki/Haunted_One) background. The mere fact of first supporting Glut in his plans for a coup and then picking a whichever side earns another inspirational event: [Warmonger](https://bg3.wiki/wiki/Charlatan#Warmonger) ([Charlatan](https://bg3.wiki/wiki/Charlatan) background).[4]
+The party can turn on Spaw as part of [Avenge Glut's Circle](../quests/avenge-gluts-circle.md). Attempting to coup Spaw turns the entire colony hostile against [Soverein Glut](glut.md) and the party, but this battle can be ended prematurely by focusing on Spaw alone. Once Spaw is dead, the rest of the colony turns neutral again as they immediately accept Glut as a new sovereign. This grants the [New Management](../backgrounds/haunted-one.md) inspiration to party members with the [Haunted One](../backgrounds/haunted-one.md) background. The mere fact of first supporting Glut in his plans for a coup and then picking a whichever side earns another inspirational event: [Warmonger](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background).[4]
 
 ## Combat
 
 ### Attacks and actions
 
-[Animating Spores](https://bg3.wiki/wiki/Animating_Spores) (Action)
+[Animating Spores](../features/actions/animating-spores.md) (Action)
 
 Release spores at a corpse to animate it as a spore servant under your command.
 
@@ -313,13 +313,13 @@ Release spores at a corpse to animate it as a spore servant under your command.
 
 - The tooltip of Spaw's animating spores mentions that it can only be used on one target at a time; however, Spaw can use it each turn as long as there are valid targets.
 
-[Fist](https://bg3.wiki/wiki/Fist_(Spaw)) (Action)
+[Fist](../features/actions/fist-spaw.md) (Action)
 
 Lash out with a fungal hand.
 
 - Melee: 1.5 m (5 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Spaw)) (Action)
+[Multiattack](../features/actions/multiattack-spaw.md) (Action)
 
 Aim multiple attacks at a target.
 
@@ -327,13 +327,13 @@ Aim multiple attacks at a target.
 
 ### Loot
 
-- [The Sovereign's Key](https://bg3.wiki/wiki/The_Sovereign%27s_Key)
+- [The Sovereign's Key](../items/other/the-sovereigns-key.md)
 
 ## Related quests
 
-- [Avenge Glut's Circle](https://bg3.wiki/wiki/Avenge_Glut%27s_Circle)
-- [Defeat the Duergar Intruders](https://bg3.wiki/wiki/Defeat_the_Duergar_Intruders)
-- [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere%27s_Head)
+- [Avenge Glut's Circle](../quests/avenge-gluts-circle.md)
+- [Defeat the Duergar Intruders](../quests/defeat-the-duergar-intruders.md)
+- [Deliver Nere's Head](../quests/deliver-neres-head.md)
 
 ## Notes and references
 

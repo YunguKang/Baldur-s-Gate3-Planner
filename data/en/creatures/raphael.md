@@ -27,7 +27,7 @@ wiki_categories:
 
 # Raphael
 
-| Overview | [Combat](https://bg3.wiki/wiki/Raphael/Combat) |
+| Overview | [Combat](raphael-combat.md) |
 |---|---|
 
 ## Raphael
@@ -52,25 +52,25 @@ Male
 
 ### Family
 
-[Mephistopheles](https://bg3.wiki/wiki/Mephistopheles) (father)
+[Mephistopheles](mephistopheles.md) (father)
 
 ### Hometown
 
-[House of Hope](https://bg3.wiki/wiki/House_of_Hope), [Nine Hells](https://bg3.wiki/wiki/Nine_Hells)
+[House of Hope](../locations/house-of-hope.md), [Nine Hells](../locations/nine-hells.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 ### Race
 
-[Cambion](https://bg3.wiki/wiki/Cambion) / [Devil](https://forgottenrealms.fandom.com/wiki/Devil)
+[Cambion](../races/cambion.md) / [Devil](https://forgottenrealms.fandom.com/wiki/Devil)
 
 ## Technical
 
@@ -174,7 +174,7 @@ Male
 
 Raphael delights in enticing mortals with offers, especially to those whose circumstances leave them with few options.
 
-Back home in the hells, Raphael resides in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope), a lavish and seemingly welcoming place where he brings potential clients.
+Back home in the hells, Raphael resides in the [House of Hope](../locations/house-of-hope.md), a lavish and seemingly welcoming place where he brings potential clients.
 
 ## Description
 
@@ -192,19 +192,19 @@ Raphael enjoys poetry and his own theatricality, as well as tormenting and toyin
 
 ## History
 
-Raphael is heir to the archdevil [Mephistopheles](https://bg3.wiki/wiki/Mephistopheles), a status granting him power and rank above that of other devils. He is proprietor to the [House of Hope](https://bg3.wiki/wiki/House_of_Hope), a falsely welcoming home used to lure in those he wishes to bind into his service with infernal contracts.
+Raphael is heir to the archdevil [Mephistopheles](mephistopheles.md), a status granting him power and rank above that of other devils. He is proprietor to the [House of Hope](../locations/house-of-hope.md), a falsely welcoming home used to lure in those he wishes to bind into his service with infernal contracts.
 
-The nature of Raphael's contracts are such that the contractee will inevitably owe him a debt. These individuals eventually become [Eternal Debtors](https://bg3.wiki/wiki/Eternal_Debtor).
+The nature of Raphael's contracts are such that the contractee will inevitably owe him a debt. These individuals eventually become [Eternal Debtors](eternal-debtor.md).
 
-One such contractee was the architect of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), who bargained to end [Ketheric Thorm's](https://bg3.wiki/wiki/Ketheric_Thorm) [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar) army in exchange for their soul.[5] Raphael contracted [Yurgir](https://bg3.wiki/wiki/Yurgir) and his legion of [Merregons](https://bg3.wiki/wiki/Merregon), who destroyed all but one of the Justiciars, who himself made a deal with Raphael to guarantee his survival in the form of many rats. As designed, Yurgir did not technically complete his end of the bargain, and remained trapped in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) and under contract of Raphael.
+One such contractee was the architect of [Moonrise Towers](../locations/moonrise-towers.md), who bargained to end [Ketheric Thorm's](ketheric-thorm.md) [Dark Justiciar](../races/dark-justiciar.md) army in exchange for their soul.[5] Raphael contracted [Yurgir](yurgir.md) and his legion of [Merregons](../races/merregon.md), who destroyed all but one of the Justiciars, who himself made a deal with Raphael to guarantee his survival in the form of many rats. As designed, Yurgir did not technically complete his end of the bargain, and remained trapped in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md) and under contract of Raphael.
 
 ### The Crown of Karsus
 
-Raphael bore witness to the fall of Netheril through [Karsus' Folly](https://bg3.wiki/wiki/Netheril#Karsus'_Folly); a magocracy destroyed by Karsus' inability to control the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus). However, Raphael saw also Karsus' ambition for creating a "better world" and ever since, coveted the crown for use in uniting the Nine Hells under his rule as Archdevil Supreme.[6]
+Raphael bore witness to the fall of Netheril through [Karsus' Folly](../lore/netheril.md); a magocracy destroyed by Karsus' inability to control the [Crown of Karsus](../items/other/crown-of-karsus.md). However, Raphael saw also Karsus' ambition for creating a "better world" and ever since, coveted the crown for use in uniting the Nine Hells under his rule as Archdevil Supreme.[6]
 
-Before he could retrieve the crown, however, his father Mephistopheles archived it to one of his vaults. He continued to monitor the crown, observing later how the Dead Three managed to steal it from its vault, and then use it to control an [Elder Brain](https://bg3.wiki/wiki/Elder_Brain) and subsequently its tadpoled servants.
+Before he could retrieve the crown, however, his father Mephistopheles archived it to one of his vaults. He continued to monitor the crown, observing later how the Dead Three managed to steal it from its vault, and then use it to control an [Elder Brain](elder-brain.md) and subsequently its tadpoled servants.
 
-At some point, likely after the fall of Netheril, Raphael's father sent him an incubus, [Haarlep](https://bg3.wiki/wiki/Haarlep), to distract him from an unknown task (possibly his designs on the crown, though this task is not expanded upon anywhere). This was met mostly with success, thanks to Raphael's arrogance and narcissism.[4]
+At some point, likely after the fall of Netheril, Raphael's father sent him an incubus, [Haarlep](haarlep.md), to distract him from an unknown task (possibly his designs on the crown, though this task is not expanded upon anywhere). This was met mostly with success, thanks to Raphael's arrogance and narcissism.[4]
 
 Raphael finally saw his chance to obtain the crown when a group of adventurers who had been implanted with tadpoles under the Dead Three's plan, managed to retain their autonomy. He met with them soon after their escape from a Nautiloid ship, and began to set in motion an exchange for the crown through an infernal contract.
 
@@ -212,55 +212,55 @@ Raphael finally saw his chance to obtain the crown when a group of adventurers w
 
 ### Act One
 
-Raphael introduces himself to the party during Act One,[7] not long after the fall of the [Nautiloid](https://bg3.wiki/wiki/Nautiloid). He appears disguised as a human with an enigmatic personality, and the party can act diplomatically or hostile about his presence.
+Raphael introduces himself to the party during Act One,[7] not long after the fall of the [Nautiloid](../locations/nautiloid.md). He appears disguised as a human with an enigmatic personality, and the party can act diplomatically or hostile about his presence.
 
-He teleports the party to the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) where he reveals himself as a [cambion](https://bg3.wiki/wiki/Cambion). The fiend then offers them to lavishly partake on the supper he prepared and speaks in riddles, as he is fully aware of the party's [condition](https://bg3.wiki/wiki/Illithid_powers).
+He teleports the party to the [House of Hope](../locations/house-of-hope.md) where he reveals himself as a [cambion](../races/cambion.md). The fiend then offers them to lavishly partake on the supper he prepared and speaks in riddles, as he is fully aware of the party's [condition](../features/illithid-powers/illithid-powers.md).
 
 Raphael offers a deal: to remove the tadpole in exchange for the player character's soul. He warns them that when their luck and time runs out, he will appear one last time.
 
-While in the Wilderness, one of Raphael's agents, [Korrilla](https://bg3.wiki/wiki/Korrilla_Hearthflame), keeps an eye on the party. If the player character is captured by [Gut](https://bg3.wiki/wiki/Gut), Korrilla kills her instantly. She then frees the player character and reveals that Raphael sent her. Korrilla tells the player character to watch their back, as Raphael will not always be around to save them.
+While in the Wilderness, one of Raphael's agents, [Korrilla](korrilla-hearthflame.md), keeps an eye on the party. If the player character is captured by [Gut](gut.md), Korrilla kills her instantly. She then frees the player character and reveals that Raphael sent her. Korrilla tells the player character to watch their back, as Raphael will not always be around to save them.
 
-Regardless of having interacted with Korrilla before, she can briefly be found at the [Campsite](https://bg3.wiki/wiki/Campsite), during the 'Celebrate at Camp' stage of the quest [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees). Shortly after the party starts, Korrilla appears to teleport into the northern part of the camp and can briefly be found sneaking around, towards where [Gale](https://bg3.wiki/wiki/Gale) is camped, before disappearing.
+Regardless of having interacted with Korrilla before, she can briefly be found at the [Campsite](../locations/campsite.md), during the 'Celebrate at Camp' stage of the quest [Save the Refugees](../quests/save-the-refugees.md). Shortly after the party starts, Korrilla appears to teleport into the northern part of the camp and can briefly be found sneaking around, towards where [Gale](gale.md) is camped, before disappearing.
 
-If the character gets too close, she disappears, and the player character makes a remark about a "bizarre" smell of sulphur. If they get close enough without being detected, it is possible to [pickpocket](https://bg3.wiki/wiki/Stealing#Picking_Pockets) her for some common items and a small amount of gold, or trigger two lines of dialogue before she disappears.
+If the character gets too close, she disappears, and the player character makes a remark about a "bizarre" smell of sulphur. If they get close enough without being detected, it is possible to [pickpocket](../core-rules/stealing.md) her for some common items and a small amount of gold, or trigger two lines of dialogue before she disappears.
 
 #### Encounter Location
 
-The first encounter with Raphael is triggered the first time the party visit any of the following locations[8] after completing one of the sub-quests of [Find a Cure](https://bg3.wiki/wiki/Find_a_Cure)[9], returning [Halsin](https://bg3.wiki/wiki/Halsin) to the grove, accepting Halsin's request to kill the goblin leaders, or recruiting [Lae'zel](https://bg3.wiki/wiki/Lae%27zel)[10] at the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) or along [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail).[11]
+The first encounter with Raphael is triggered the first time the party visit any of the following locations[8] after completing one of the sub-quests of [Find a Cure](../quests/find-a-cure.md)[9], returning [Halsin](halsin.md) to the grove, accepting Halsin's request to kill the goblin leaders, or recruiting [Lae'zel](laezel.md)[10] at the [Mountain Pass](../locations/mountain-pass.md) or along [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md).[11]
 
 - The Harper outpost southwest of the druids' grove at X: 155 Y: 365
-- The path leading from the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) to the [Secluded Cove](https://bg3.wiki/wiki/Secluded_Cove) and [Alfira](https://bg3.wiki/wiki/Alfira) at X: 270 Y: 524
-- The broken bridge between the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) and [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) at X: -7 Y: 476
-- The upper rafters of the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) at X: 313 Y: -26
-  - Accessible directly from the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) by collapsing the corridor wall at X: -105 Y: 478
-- The [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost) in the Underdark at X: 154 Y: -243
+- The path leading from the [Sacred Pool](../locations/sacred-pool.md) to the [Secluded Cove](../locations/secluded-cove.md) and [Alfira](alfira.md) at X: 270 Y: 524
+- The broken bridge between the [Blighted Village](../meta/blighted-village.md) and [Waukeen's Rest](../locations/waukeens-rest.md) at X: -7 Y: 476
+- The upper rafters of the [Shattered Sanctum](../locations/shattered-sanctum.md) at X: 313 Y: -26
+  - Accessible directly from the [Goblin Camp](../locations/goblin-camp.md) by collapsing the corridor wall at X: -105 Y: 478
+- The [Selûnite Outpost](../locations/selunite-outpost.md) in the Underdark at X: 154 Y: -243
 - Camp while traveling to Rosymorn Monastery[12]
 
 ### Act Two
 
-During Act Two, Raphael can first be found at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), playing lanceboard with [Mol](https://bg3.wiki/wiki/Mol), if she survived. If [Astarion](https://bg3.wiki/wiki/Astarion) is in the party, Raphael offers him a deal for information about his scars. Sometimes, regardless of Astarion's presence, Raphael may disappear before the party has a chance to talk to him, claiming to have "urgent business with another client" and saying that he will be around as needed for his "favorite client", leaving it ambiguous as to whether he is indicating the player or Astarion. Regardless, Mol can be spoken to after Raphael disappears, and will tell the party she is considering making a deal with him.
+During Act Two, Raphael can first be found at the [Last Light Inn](../locations/last-light-inn.md), playing lanceboard with [Mol](mol.md), if she survived. If [Astarion](astarion.md) is in the party, Raphael offers him a deal for information about his scars. Sometimes, regardless of Astarion's presence, Raphael may disappear before the party has a chance to talk to him, claiming to have "urgent business with another client" and saying that he will be around as needed for his "favorite client", leaving it ambiguous as to whether he is indicating the player or Astarion. Regardless, Mol can be spoken to after Raphael disappears, and will tell the party she is considering making a deal with him.
 
-Korrilla too can be briefly spotted and spoken to outside the Reithwin Masons' Guild in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands), still keeping an eye on the party.
+Korrilla too can be briefly spotted and spoken to outside the Reithwin Masons' Guild in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md), still keeping an eye on the party.
 
-Raphael later is outside the [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum), practising a monologue. After approaching him, he immediately strikes up a conversation with the party. He warns them of a creature within the Mausoleum, and asks for it to be killed. Killing the creature also acts as payment for Astarion's deal. This starts [Kill Raphael's Old Enemy](https://bg3.wiki/wiki/Kill_Raphael%27s_Old_Enemy).
+Raphael later is outside the [Grand Mausoleum](../locations/grand-mausoleum.md), practising a monologue. After approaching him, he immediately strikes up a conversation with the party. He warns them of a creature within the Mausoleum, and asks for it to be killed. Killing the creature also acts as payment for Astarion's deal. This starts [Kill Raphael's Old Enemy](../quests/kill-raphaels-old-enemy.md).
 
-Finding the creature inside the Mausoleum, the party discover that Raphael's enemy is [Yurgir](https://bg3.wiki/wiki/Yurgir), an orthon who is trapped in a contract with Raphael. If his contract is successfully broken, Raphael appears to take Yurgir back to the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) to discuss a new contract.
+Finding the creature inside the Mausoleum, the party discover that Raphael's enemy is [Yurgir](yurgir.md), an orthon who is trapped in a contract with Raphael. If his contract is successfully broken, Raphael appears to take Yurgir back to the [House of Hope](../locations/house-of-hope.md) to discuss a new contract.
 
 If he is killed, Yurgir returns back to the House of Hope. If Astarion made a deal, Raphael appears at camp to fulfil his side of the bargain.
 
 ### Act Three
 
-After reaching [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in Act Three, Korrilla is at the bar of [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress). Talking with her lets her try to convince the party to take Raphael's deal. Upstairs in the [Devil's Den](https://bg3.wiki/wiki/Devil%27s_Den), Raphael is speaking to [Voss](https://bg3.wiki/wiki/Voss), who wishes to make a deal with him in exchange for the [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer). He is uninterested in anything Voss has to offer, but instead offers it to the party in exchange for the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus). Raphael wants to unite the hells using the crown, and rule over them. This starts [Deal with the Devil](https://bg3.wiki/wiki/Deal_with_the_Devil).
+After reaching [Wyrm's Crossing](../locations/wyrms-crossing.md) in Act Three, Korrilla is at the bar of [Sharess' Caress](../locations/sharess-caress.md). Talking with her lets her try to convince the party to take Raphael's deal. Upstairs in the [Devil's Den](../locations/devils-den.md), Raphael is speaking to [Voss](voss.md), who wishes to make a deal with him in exchange for the [Orphic Hammer](../equipment/weapons/orphic-hammer.md). He is uninterested in anything Voss has to offer, but instead offers it to the party in exchange for the [Crown of Karsus](../items/other/crown-of-karsus.md). Raphael wants to unite the hells using the crown, and rule over them. This starts [Deal with the Devil](../quests/deal-with-the-devil.md).
 
-The player character can take this deal, or attempt to steal the Hammer from Raphael's [House of Hope](https://bg3.wiki/wiki/House_of_Hope). It is also possible to just visit (or loot everything but the hammer from) Raphael's house.
+The player character can take this deal, or attempt to steal the Hammer from Raphael's [House of Hope](../locations/house-of-hope.md). It is also possible to just visit (or loot everything but the hammer from) Raphael's house.
 
-In the House of Hope, it is revealed that Raphael keeps Korrilla's sister, [Hope](https://bg3.wiki/wiki/Hope), captive, and that he prefers to have sex with an incubus who looks like a younger version of himself, [Haarlep](https://bg3.wiki/wiki/Haarlep).
+In the House of Hope, it is revealed that Raphael keeps Korrilla's sister, [Hope](hope.md), captive, and that he prefers to have sex with an incubus who looks like a younger version of himself, [Haarlep](haarlep.md).
 
 If the party takes his deal, Raphael has a short cutscene at the end of the story, where he reveals his ambitions to take his rule further than just the hells.
 
 If the party instead steals the hammer, Raphael confronts them when they try to leave, and must be defeated.
 
-After Raphael is defeated, the party can interact with a Crystal Ball in the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) to see that he is dangling, bloody and beaten, above the giant mouth of [Mephistopheles](https://bg3.wiki/wiki/Mephistopheles) and about to be devoured.
+After Raphael is defeated, the party can interact with a Crystal Ball in the [Devil's Fee](../locations/devils-fee.md) to see that he is dangling, bloody and beaten, above the giant mouth of [Mephistopheles](mephistopheles.md) and about to be devoured.
 
 ## Companion approval
 
@@ -279,53 +279,53 @@ If the party member who triggers Raphael's appearance is sufficiently distant fr
 
 ## Combat
 
-> Main article: [Raphael/Combat](https://bg3.wiki/wiki/Raphael/Combat)
+> Main article: [Raphael/Combat](raphael-combat.md)
 
 ## Loot
 
-- [Helldusk Armour](https://bg3.wiki/wiki/Helldusk_Armour)
-- [Raphael's Diary - Chapter 1](https://bg3.wiki/wiki/Raphael%27s_Diary_-_Chapter_1)
-- [Raphael's Diary - Chapter 2](https://bg3.wiki/wiki/Raphael%27s_Diary_-_Chapter_2)
-- [Raphael's Diary - Chapter 3](https://bg3.wiki/wiki/Raphael%27s_Diary_-_Chapter_3)
+- [Helldusk Armour](../equipment/armour/helldusk-armour.md)
+- [Raphael's Diary - Chapter 1](../items/books/raphaels-diary-chapter-1.md)
+- [Raphael's Diary - Chapter 2](../items/books/raphaels-diary-chapter-2.md)
+- [Raphael's Diary - Chapter 3](../items/books/raphaels-diary-chapter-3.md)
 
 ## Related literature
 
-- [A Fall of Netheril](https://bg3.wiki/wiki/A_Fall_of_Netheril)
-- [A List of Essential Personnel](https://bg3.wiki/wiki/A_List_of_Essential_Personnel)
-- [About Creation of Orphic Hammer](https://bg3.wiki/wiki/About_Creation_of_Orphic_Hammer)
-- [Contract: Mol](https://bg3.wiki/wiki/Contract:_Mol)
-- [Devil Don't Rhyme - A Verse Epic](https://bg3.wiki/wiki/Devil_Don%27t_Rhyme_-_A_Verse_Epic)
-- [Inscribed Githyanki Slate (Devil)](https://bg3.wiki/wiki/Inscribed_Githyanki_Slate_(Devil))
-- [Letter to Voss](https://bg3.wiki/wiki/Letter_to_Voss)
-- [List of Debtors](https://bg3.wiki/wiki/List_of_Debtors)
-- [One Becomes Many](https://bg3.wiki/wiki/One_Becomes_Many)
-- [Orders for Archivist](https://bg3.wiki/wiki/Orders_for_Archivist)
-- [Raphael's Diary - Chapter 1](https://bg3.wiki/wiki/Raphael%27s_Diary_-_Chapter_1)
-- [Raphael's Diary - Chapter 2](https://bg3.wiki/wiki/Raphael%27s_Diary_-_Chapter_2)
-- [Raphael's Diary - Chapter 3](https://bg3.wiki/wiki/Raphael%27s_Diary_-_Chapter_3)
-- [Raphael's Notes](https://bg3.wiki/wiki/Raphael%27s_Notes)
-- [Report for Raphael](https://bg3.wiki/wiki/Report_for_Raphael)
-- [Security Breach](https://bg3.wiki/wiki/Security_Breach)
-- [Soul-Sworn Contract](https://bg3.wiki/wiki/Soul-Sworn_Contract)
-- [Supplication Scrapbook](https://bg3.wiki/wiki/Supplication_Scrapbook)
-- [Taming Hope: Part One](https://bg3.wiki/wiki/Taming_Hope:_Part_One)
-- [Taming Hope: Part Two](https://bg3.wiki/wiki/Taming_Hope:_Part_Two)
-- [Taming Hope: Part Three](https://bg3.wiki/wiki/Taming_Hope:_Part_Three)
-- [The Nautiloid Adventurers](https://bg3.wiki/wiki/The_Nautiloid_Adventurers)
-- [The Power of the Crown](https://bg3.wiki/wiki/The_Power_of_the_Crown)
-- [White Bishop - Orders](https://bg3.wiki/wiki/White_Bishop_-_Orders)
-- [White Knight - Orders](https://bg3.wiki/wiki/White_Knight_-_Orders)
-- [White Pawn - Orders](https://bg3.wiki/wiki/White_Pawn_-_Orders)
+- [A Fall of Netheril](../items/books/a-fall-of-netheril.md)
+- [A List of Essential Personnel](../items/books/a-list-of-essential-personnel.md)
+- [About Creation of Orphic Hammer](../items/books/about-creation-of-orphic-hammer.md)
+- [Contract: Mol](../items/books/contract-mol.md)
+- [Devil Don't Rhyme - A Verse Epic](../items/books/devil-dont-rhyme-a-verse-epic.md)
+- [Inscribed Githyanki Slate (Devil)](../items/other/inscribed-githyanki-slate-devil.md)
+- [Letter to Voss](../items/books/letter-to-voss.md)
+- [List of Debtors](../lists/list-of-debtors.md)
+- [One Becomes Many](../items/books/one-becomes-many.md)
+- [Orders for Archivist](../items/books/orders-for-archivist.md)
+- [Raphael's Diary - Chapter 1](../items/books/raphaels-diary-chapter-1.md)
+- [Raphael's Diary - Chapter 2](../items/books/raphaels-diary-chapter-2.md)
+- [Raphael's Diary - Chapter 3](../items/books/raphaels-diary-chapter-3.md)
+- [Raphael's Notes](../items/books/raphaels-notes.md)
+- [Report for Raphael](../items/books/report-for-raphael.md)
+- [Security Breach](../items/books/security-breach.md)
+- [Soul-Sworn Contract](../world/soul-sworn-contract.md)
+- [Supplication Scrapbook](../items/books/supplication-scrapbook.md)
+- [Taming Hope: Part One](../items/books/taming-hope-part-one.md)
+- [Taming Hope: Part Two](../items/books/taming-hope-part-two.md)
+- [Taming Hope: Part Three](../items/books/taming-hope-part-three.md)
+- [The Nautiloid Adventurers](../items/books/the-nautiloid-adventurers.md)
+- [The Power of the Crown](../items/books/the-power-of-the-crown.md)
+- [White Bishop - Orders](../items/books/white-bishop-orders.md)
+- [White Knight - Orders](../items/books/white-knight-orders.md)
+- [White Pawn - Orders](../items/books/white-pawn-orders.md)
 
 ## Related quests
 
-- [Break Yurgir's Contract](https://bg3.wiki/wiki/Break_Yurgir%27s_Contract)
-- [Deal with the Devil](https://bg3.wiki/wiki/Deal_with_the_Devil)
-  - [Escape the Deal](https://bg3.wiki/wiki/Escape_the_Deal)
-  - [Fulfill the Deal](https://bg3.wiki/wiki/Fulfill_the_Deal)
-- [Kill Raphael's Old Enemy](https://bg3.wiki/wiki/Kill_Raphael%27s_Old_Enemy)
-- [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior)
-- [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+- [Break Yurgir's Contract](../quests/break-yurgirs-contract.md)
+- [Deal with the Devil](../quests/deal-with-the-devil.md)
+  - [Escape the Deal](../quests/escape-the-deal.md)
+  - [Fulfill the Deal](../quests/fulfill-the-deal.md)
+- [Kill Raphael's Old Enemy](../quests/kill-raphaels-old-enemy.md)
+- [The Githyanki Warrior](../quests/the-githyanki-warrior.md)
+- [The Pale Elf](../quests/the-pale-elf.md)
 
 ## OST
 
@@ -333,21 +333,21 @@ According to his [BAFTA acceptance speech](https://www.youtube.com/watch?v=I5tOT
 
 ## See also
 
-- [Haarlep](https://bg3.wiki/wiki/Haarlep)
-- [Korrilla](https://bg3.wiki/wiki/Korrilla_Hearthflame)
-- [House of Hope](https://bg3.wiki/wiki/House_of_Hope)
+- [Haarlep](haarlep.md)
+- [Korrilla](korrilla-hearthflame.md)
+- [House of Hope](../locations/house-of-hope.md)
 
 ## Notes and references
 
 1. ↑ Raphael's appearance has mostly remained the same throughout the lifespan of the game with the exception of his hair color. During the Early Access and the Release of the game, Raphael had dark, brown hair. In Patch 3, this was changed to black. Sometime in a later update, however, his hair was reverted back to its previous state.
-2. ↑ In [Act Three](https://bg3.wiki/wiki/Act_Three), the party can speak with Raphael on the upper floor of [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress), where [Voss](https://bg3.wiki/wiki/Voss) is pleading with him for the means to free [Orpheus](https://bg3.wiki/wiki/Orpheus). If the player character chooses the conversation line, *"What makes you think you'd succeed in using the Crown where [Karsus](https://bg3.wiki/wiki/Netheril) couldn't?"*, Raphael indignantly replies, *"I AM NO MORTAL. And I do not fail."*
-3. ↑ In a conversation with Raphael and the player character at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress), when discussing the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus), certain dialogue choices result in Raphael revealing, *"The archdevil Mephistopheles snatched up the Crown and squirreled it away in one of his vaults. He's naught more than a frigid archivist. So much power and potential kept inert. He made a miracle into a museum piece. I raged - but only for a decade or so - then I waited, ever watching, for more than a thousand years, for a mistake, a mishap, a misadventure. And these*Chosen*who have caused you so much trouble accidentally did me a favor. They brought the Crown back into play."*
-4. ↑ 4.0 4.1 [Haarlep's](https://bg3.wiki/wiki/Haarlep) dialogue using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead)
-5. ↑ *[Mason's Log](https://bg3.wiki/wiki/Mason%27s_Log)* by [Morfred](https://bg3.wiki/wiki/Infernal_Mason)
-6. ↑ Raphael in the [Devil's Den](https://bg3.wiki/wiki/Devil%27s_Den)
-7. ↑ When Raphael is met for the first time, before being transported to the House of Hope, it is possible to set the stage for early acquisition of his legendary and highly desirable [Helldusk Armour](https://bg3.wiki/wiki/Helldusk_Armour) early on for use in rest of the game. [This guide](https://bg3.wiki/wiki/Guide:Early_Acquisition_of_Helldusk_Armour) explains how.
+2. ↑ In [Act Three](../quests/acts/act-three.md), the party can speak with Raphael on the upper floor of [Sharess' Caress](../locations/sharess-caress.md), where [Voss](voss.md) is pleading with him for the means to free [Orpheus](orpheus.md). If the player character chooses the conversation line, *"What makes you think you'd succeed in using the Crown where [Karsus](../lore/netheril.md) couldn't?"*, Raphael indignantly replies, *"I AM NO MORTAL. And I do not fail."*
+3. ↑ In a conversation with Raphael and the player character at [Sharess' Caress](../locations/sharess-caress.md), when discussing the [Crown of Karsus](../items/other/crown-of-karsus.md), certain dialogue choices result in Raphael revealing, *"The archdevil Mephistopheles snatched up the Crown and squirreled it away in one of his vaults. He's naught more than a frigid archivist. So much power and potential kept inert. He made a miracle into a museum piece. I raged - but only for a decade or so - then I waited, ever watching, for more than a thousand years, for a mistake, a mishap, a misadventure. And these*Chosen*who have caused you so much trouble accidentally did me a favor. They brought the Crown back into play."*
+4. ↑ 4.0 4.1 [Haarlep's](haarlep.md) dialogue using [Speak with Dead](../spells/level-3/speak-with-dead.md)
+5. ↑ *[Mason's Log](../items/books/masons-log.md)* by [Morfred](infernal-mason.md)
+6. ↑ Raphael in the [Devil's Den](../locations/devils-den.md)
+7. ↑ When Raphael is met for the first time, before being transported to the House of Hope, it is possible to set the stage for early acquisition of his legendary and highly desirable [Helldusk Armour](../equipment/armour/helldusk-armour.md) early on for use in rest of the game. [This guide](https://bg3.wiki/wiki/Guide:Early_Acquisition_of_Helldusk_Armour) explains how.
 8. ↑ Reports that Raphael can also appear along the Risen Road near Karlach or at the bridge leading into the Blighted Village from the east could not be replicated, and do not appear to be reflected in game files.
-9. ↑ Specifically seeking help from [Nettie](https://bg3.wiki/wiki/Nettie), [Ethel](https://bg3.wiki/wiki/Auntie_Ethel), [Gut](https://bg3.wiki/wiki/Gut), or [Omeluum](https://bg3.wiki/wiki/Omeluum).
+9. ↑ Specifically seeking help from [Nettie](nettie.md), [Ethel](auntie-ethel.md), [Gut](gut.md), or [Omeluum](omeluum.md).
 10. ↑ If Lae'zel is otherwise recruited, the relevant flag "PLA_GithChokepoint_State_MonitorIntroRequirementMet" is not set.
 11. ↑ There is an additional flag marked as a potential trigger "GLO_Halsin_Quest_ToldAboutMoonrise" but it is marked as removed for being redundant. Presumably with "GLO_Halsin_Quest_AskedKilledLeaders".
 12. ↑ Which flags, if any, need to be set to trigger this encounter are unknown.

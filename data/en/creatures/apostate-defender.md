@@ -28,15 +28,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -86,7 +86,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -132,7 +132,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -178,7 +178,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -198,37 +198,37 @@ wiki_categories:
 
 `SHA_Justiciar_Scimitar_Shar`
 
-**Apostate Defenders** are reanimated skeletons that serve [Balthazar](https://bg3.wiki/wiki/Balthazar) in the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Apostate Defenders** are reanimated skeletons that serve [Balthazar](balthazar.md) in the [Shadowfell](../locations/shadowfell.md) during [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
 ### Act Two
 
-If Balthazar was not defeated earlier, the party encounters him as they enter the Shadowfell via the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar). Once they reach the [Nightsong](https://bg3.wiki/wiki/Aylin), it is revealed that the Nightsong is a person named Aylin. If the player character refuses to let Balthazar take her away, he raises a number of Apostate Defenders, [Destroyers](https://bg3.wiki/wiki/Apostate_Destroyer), [Librarians](https://bg3.wiki/wiki/Apostate_Librarian) and [Sentinels](https://bg3.wiki/wiki/Apostate_Sentinel) from the various piles of bones surrounding the Nightsong and then attacks the party.
+If Balthazar was not defeated earlier, the party encounters him as they enter the Shadowfell via the [Gauntlet of Shar](../locations/gauntlet-of-shar.md). Once they reach the [Nightsong](aylin.md), it is revealed that the Nightsong is a person named Aylin. If the player character refuses to let Balthazar take her away, he raises a number of Apostate Defenders, [Destroyers](apostate-destroyer.md), [Librarians](apostate-librarian.md) and [Sentinels](apostate-sentinel.md) from the various piles of bones surrounding the Nightsong and then attacks the party.
 
 ## Combat
 
 ### Attacks and actions
 
-[Flourish](https://bg3.wiki/wiki/Flourish) (Bonus Action) – [Scimitar](https://bg3.wiki/wiki/Scimitar)
+[Flourish](../features/actions/flourish.md) (Bonus Action) – [Scimitar](../equipment/weapons/scimitar.md)
 
-Feint an attack to possibly throw your opponent [Off Balance](https://bg3.wiki/wiki/Off_Balance).
+Feint an attack to possibly throw your opponent [Off Balance](../conditions/off-balance.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Lacerate](https://bg3.wiki/wiki/Lacerate) (Action) – [Scimitar](https://bg3.wiki/wiki/Scimitar)
+[Lacerate](../features/actions/lacerate.md) (Action) – [Scimitar](../equipment/weapons/scimitar.md)
 
-Slash at your target's vital points to make it [Bleed](https://bg3.wiki/wiki/Bleeding).
+Slash at your target's vital points to make it [Bleed](../conditions/bleeding.md).
 
-[Undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs) can't bleed.
+[Undead](../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs) can't bleed.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Scimitar](https://bg3.wiki/wiki/Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Scimitar](../equipment/weapons/scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -236,5 +236,5 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Scimitar](https://bg3.wiki/wiki/Scimitar)
-- [Ring Mail Armour](https://bg3.wiki/wiki/Ring_Mail_Armour)
+- [Scimitar](../equipment/weapons/scimitar.md)
+- [Ring Mail Armour](../equipment/armour/ring-mail-armour.md)

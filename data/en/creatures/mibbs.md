@@ -38,7 +38,7 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
@@ -56,7 +56,7 @@ Male
 
 ### Archetype
 
-[Flaming Fist Archer](https://bg3.wiki/wiki/Flaming_Fist_Archer)
+[Flaming Fist Archer](flaming-fist-archer.md)
 
 ### Class
 
@@ -193,7 +193,7 @@ Male
 
 `FlamingFist_Human_Ranger`
 
-**Fist 'Deadeye' Mibbs** is a [human](../races/human.md) [ranger](../classes/ranger.md) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He can be found in [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
+**Fist 'Deadeye' Mibbs** is a [human](../races/human.md) [ranger](../classes/ranger.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). He can be found in [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Leave! Before you have nothing left to go back to. „
 
@@ -201,13 +201,13 @@ Male
 
 ## Involvement
 
-Mibbs is standing watch on the far end of the bridge at the [Upper City Gate Checkpoint](https://bg3.wiki/wiki/Upper_City_Gate_Checkpoint). He watches over the queue of residents trying to make their way into the [Upper City](https://bg3.wiki/wiki/Upper_City) together with [Fist Healer Darbonna](darbonna.md) and [Fist Granitdatter](https://bg3.wiki/wiki/Granitdatter). However, Darbonna actually has received the orders to not let anyone "unauthorized" into the Upper City. Unbeknownst to everyone around him but Darbonna, Mibbs is infected with a [Mind Flayer Tadpole](mind-flayer-tadpole.md).
+Mibbs is standing watch on the far end of the bridge at the [Upper City Gate Checkpoint](../locations/upper-city-gate-checkpoint.md). He watches over the queue of residents trying to make their way into the [Upper City](../locations/upper-city.md) together with [Fist Healer Darbonna](darbonna.md) and [Fist Granitdatter](granitdatter.md). However, Darbonna actually has received the orders to not let anyone "unauthorized" into the Upper City. Unbeknownst to everyone around him but Darbonna, Mibbs is infected with a [Mind Flayer Tadpole](mind-flayer-tadpole.md).
 
 Should the party make it to the end of the bridge and enact dialogue with Darbonna[1], Mibbs joins the conversation, stopping Darbonna and welcoming the party into the Upper City[2], while [The Emperor](the-emperor.md) chimes in (as it repeatedly does while crossing the bridge), warning that the party are being fooled, and urging them to turn back at once.
 
 Passing a DC 15 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) reveals that Mibbs' behaviour is not his own, and he is being controlled (presumably by the [Netherbrain](the-netherbrain.md)).
 
-If the party return to the city after acquiring all [Netherstones](https://bg3.wiki/wiki/Netherstone), three infected refugees near the queue transform into [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)) and attack the bypassers. Mibbs is [Surprised](../conditions/surprised.md), but fights alongside the party. Once the Mind Flayers are dead, he and all the Fists around run away to warn their superiors, before completely vanishing from the game once far enough.
+If the party return to the city after acquiring all [Netherstones](https://bg3.wiki/wiki/Netherstone), three infected refugees near the queue transform into [Mind Flayers](mind-flayer-creature.md) and attack the bypassers. Mibbs is [Surprised](../conditions/surprised.md), but fights alongside the party. Once the Mind Flayers are dead, he and all the Fists around run away to warn their superiors, before completely vanishing from the game once far enough.
 
 ## Combat
 
@@ -241,6 +241,6 @@ Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
 ## Notes and references
 
-1. ↑ Going on the bridge results in the [Netherbrain](the-netherbrain.md) attempting to take over the party's mind, causing them to receive [Mindbroken](https://bg3.wiki/wiki/Mindbroken) or [Stunned](../conditions/stunned.md) conditions, and potentially causes a game over screen. These conditions are applied to every member of the party, even if only one of them tries to get to the end of the bridge separately
+1. ↑ Going on the bridge results in the [Netherbrain](the-netherbrain.md) attempting to take over the party's mind, causing them to receive [Mindbroken](../conditions/mindbroken.md) or [Stunned](../conditions/stunned.md) conditions, and potentially causes a game over screen. These conditions are applied to every member of the party, even if only one of them tries to get to the end of the bridge separately
 2. ↑ The implications behind Mibbs' and Darbonna's actions is that they are being possibly mind-controlled by the Netherbrain. The latter is trying to lure the party into the Upper City, so it can overwhelm the Emperor's defences and force the party's transformation
 3. ↑ Mibbs has four level 1 [spell slots](../spells/spells.md), and three level 2 spell slots, despite having no spell to cast

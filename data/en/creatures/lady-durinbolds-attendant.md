@@ -41,23 +41,23 @@ A Patriar's Attendant
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
-[Wood elf](https://bg3.wiki/wiki/Wood_elf)
+[Wood elf](../races/elf.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -111,13 +111,13 @@ A Patriar's Attendant
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Multiattack Defence**](https://bg3.wiki/wiki/Multiattack_Defence)When an enemy attacks you, they have a -4 penalty to additional [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against you until the start of their next turn.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Padding**](https://bg3.wiki/wiki/Superior_Padding_(-1))Takes -1 bludgeoning damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Multiattack Defence**](../features/passive/multiattack-defence.md)When an enemy attacks you, they have a -4 penalty to additional [Attack Rolls](../core-rules/attacks.md) against you until the start of their next turn.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Padding**](../features/passive/superior-padding-1.md)Takes -1 bludgeoning damage.
 
 ## Explorer Difficulty Stats
 
@@ -167,13 +167,13 @@ A Patriar's Attendant
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Multiattack Defence**](https://bg3.wiki/wiki/Multiattack_Defence)When an enemy attacks you, they have a -4 penalty to additional [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against you until the start of their next turn.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Padding**](https://bg3.wiki/wiki/Superior_Padding_(-1))Takes -1 bludgeoning damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Multiattack Defence**](../features/passive/multiattack-defence.md)When an enemy attacks you, they have a -4 penalty to additional [Attack Rolls](../core-rules/attacks.md) against you until the start of their next turn.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Padding**](../features/passive/superior-padding-1.md)Takes -1 bludgeoning damage.
 
 ## Tactician Difficulty Stats
 
@@ -223,13 +223,13 @@ A Patriar's Attendant
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Multiattack Defence**](https://bg3.wiki/wiki/Multiattack_Defence)When an enemy attacks you, they have a -4 penalty to additional [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against you until the start of their next turn.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Padding**](https://bg3.wiki/wiki/Superior_Padding_(-1))Takes -1 bludgeoning damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Multiattack Defence**](../features/passive/multiattack-defence.md)When an enemy attacks you, they have a -4 penalty to additional [Attack Rolls](../core-rules/attacks.md) against you until the start of their next turn.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Padding**](../features/passive/superior-padding-1.md)Takes -1 bludgeoning damage.
 
 ## Technical
 
@@ -253,7 +253,7 @@ A Patriar's Attendant
 
 `BGO_Supplies_Crate`
 
-**Lady Durinbold's Attendant** is a [wood elven](https://bg3.wiki/wiki/Wood_elf) [ranger](https://bg3.wiki/wiki/Ranger) who accompanies her mistress to the ceremony of ordaining [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) as an Archduke of Baldur's Gate in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Lady Durinbold's Attendant** is a [wood elven](../races/elf.md) [ranger](../classes/ranger.md) who accompanies her mistress to the ceremony of ordaining [Enver Gortash](enver-gortash.md) as an Archduke of Baldur's Gate in [Act Three](../quests/acts/act-three.md).
 
 > “ Lady Alia says 'jump', and I jump. That's the way of things. „
 
@@ -263,11 +263,11 @@ A Patriar's Attendant
 
 ### Act Three
 
-Lady Durinbold's Attendant can be encountered at the mess hall, at the first floor of the Wyrm's Rock Fortress. She came with her mistress, [Lady Alia Durinbold](https://bg3.wiki/wiki/Alia_Durinbold), and while waiting for her lady to descend from Audience Hall, spends time chatting with retinue members of other patriars.
+Lady Durinbold's Attendant can be encountered at the mess hall, at the first floor of the Wyrm's Rock Fortress. She came with her mistress, [Lady Alia Durinbold](alia-durinbold.md), and while waiting for her lady to descend from Audience Hall, spends time chatting with retinue members of other patriars.
 
-First time spoken with, she is discussing the [Steel Watch](https://bg3.wiki/wiki/Steel_Watcher) with [Lord Shattershield's Attendant](https://bg3.wiki/wiki/Lord_Shattershield%27s_Attendant) and [Lord Amber's Bodyguard](https://bg3.wiki/wiki/Lord_Amber%27s_Bodyguard), and asks the party's opinion on these automatons. She scolds Lord Amber's Bodyguard for his doubt in the Steel Watchers' abilities, saying that the constructs, unlike him, do the work better and without complaints.
+First time spoken with, she is discussing the [Steel Watch](../races/steel-watcher.md) with [Lord Shattershield's Attendant](lord-shattershields-attendant.md) and [Lord Amber's Bodyguard](lord-ambers-bodyguard.md), and asks the party's opinion on these automatons. She scolds Lord Amber's Bodyguard for his doubt in the Steel Watchers' abilities, saying that the constructs, unlike him, do the work better and without complaints.
 
-If talked with afterwards, she expresses utter obedience and loyalty to her mistress' demands. She repeats her lady's opinion that the Steel Watch and the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) together are able to stop any army, even that of the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute).
+If talked with afterwards, she expresses utter obedience and loyalty to her mistress' demands. She repeats her lady's opinion that the Steel Watch and the [Flaming Fist](../lore/flaming-fist.md) together are able to stop any army, even that of the [Cult of the Absolute](../unsorted/absolute.md).
 
 If the party confronts Gortash, Lady Durinbold's Attendant can be found slaughtered in the Audience Hall, along with all other invited guests and their retinue.
 
@@ -275,7 +275,7 @@ If the party confronts Gortash, Lady Durinbold's Attendant can be found slaughte
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Scimitar +1](https://bg3.wiki/wiki/Scimitar_%2B1)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Scimitar +1](../equipment/weapons/scimitar-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -283,5 +283,5 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Scimitar +1](https://bg3.wiki/wiki/Scimitar_%2B1) -2x
-- [Studded Leather Armour +1](https://bg3.wiki/wiki/Studded_Leather_Armour_%2B1)
+- [Scimitar +1](../equipment/weapons/scimitar-plus-1.md) -2x
+- [Studded Leather Armour +1](../equipment/armour/studded-leather-armour-plus-1.md)

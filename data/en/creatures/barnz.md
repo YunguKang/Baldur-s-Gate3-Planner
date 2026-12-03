@@ -38,25 +38,25 @@ Male
 
 ### Faction
 
-[Cult of Bhaal](https://bg3.wiki/wiki/Bhaal)
+[Cult of Bhaal](bhaal.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Reaper of Bhaal](https://bg3.wiki/wiki/Reaper_of_Bhaal)
+[Reaper of Bhaal](reaper-of-bhaal.md)
 
 - Balanced
 - Explorer
@@ -114,15 +114,15 @@ Male
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Sanctuary**](https://bg3.wiki/wiki/Sanctuary_(condition))Can't be targeted by attacks or spells, ends when attacking another creature.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Sanctuary**](../conditions/sanctuary-condition.md)Can't be targeted by attacks or spells, ends when attacking another creature.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Prey Upon the Weak**](https://bg3.wiki/wiki/Prey_Upon_the_Weak)Targets at or below half their HP receive +1d4 piercing damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
 
 ## Explorer Difficulty Stats
 
@@ -176,15 +176,15 @@ Male
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Sanctuary**](https://bg3.wiki/wiki/Sanctuary_(condition))Can't be targeted by attacks or spells, ends when attacking another creature.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Sanctuary**](../conditions/sanctuary-condition.md)Can't be targeted by attacks or spells, ends when attacking another creature.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Prey Upon the Weak**](https://bg3.wiki/wiki/Prey_Upon_the_Weak)Targets at or below half their HP receive +1d4 piercing damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
 
 ## Tactician Difficulty Stats
 
@@ -238,16 +238,16 @@ Male
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Sanctuary**](https://bg3.wiki/wiki/Sanctuary_(condition))Can't be targeted by attacks or spells, ends when attacking another creature.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Sanctuary**](../conditions/sanctuary-condition.md)Can't be targeted by attacks or spells, ends when attacking another creature.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Prey Upon the Weak**](https://bg3.wiki/wiki/Prey_Upon_the_Weak)Targets at or below half their HP receive +1d4 piercing damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
 
 ## Technical
 
@@ -263,32 +263,32 @@ Male
 
 `Human_Cultist_Bhaal_Reaper`
 
-**Barnz** is a member of the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal), and is found in the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern) in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Barnz** is a member of the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal), and is found in the [Abandoned Cistern](../locations/abandoned-cistern.md) in the [Lower City Sewers](../locations/lower-city-sewers.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
-Barnz guards the Sluice Gate in [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern) with [Cilarea](https://bg3.wiki/wiki/Cilarea) and [Kevo Phogge](https://bg3.wiki/wiki/Kevo_Phogge). Getting close to him triggers a fight.
+Barnz guards the Sluice Gate in [Abandoned Cistern](../locations/abandoned-cistern.md) with [Cilarea](cilarea.md) and [Kevo Phogge](kevo-phogge.md). Getting close to him triggers a fight.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Murderous Cut](https://bg3.wiki/wiki/Murderous_Cut)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Murderous Cut](../equipment/weapons/murderous-cut.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Shroud Self](https://bg3.wiki/wiki/Shroud_Self) (Bonus Action)
+[Shroud Self](../features/actions/shroud-self.md) (Bonus Action)
 
-Wrap yourself in shadows to become [Invisible](https://bg3.wiki/wiki/Invisible)
+Wrap yourself in shadows to become [Invisible](../conditions/invisible.md)
 
 - Range: Self
 
 ## Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger) - 3x
-- [Murderous Cut](https://bg3.wiki/wiki/Murderous_Cut)
+- [Dagger](../equipment/weapons/dagger.md) - 3x
+- [Murderous Cut](../equipment/weapons/murderous-cut.md)
 
 ## Idle banter
 
@@ -302,7 +302,7 @@ Wrap yourself in shadows to become [Invisible](https://bg3.wiki/wiki/Invisible)
 [1]
 
 -
-  - **Barnz**: The [Stone Lord](https://bg3.wiki/wiki/Stone_Lord) has proven an effective instrument. A surprise, that he was not drawn to worship [Lord Bhaal](https://bg3.wiki/wiki/Bhaal).
+  - **Barnz**: The [Stone Lord](https://bg3.wiki/wiki/Stone_Lord) has proven an effective instrument. A surprise, that he was not drawn to worship [Lord Bhaal](bhaal.md).
 -
   - **Cilarea**: He is a berserker. His life has been spent worshipping our Lord whether he wills it or not.
 
@@ -311,12 +311,12 @@ Wrap yourself in shadows to become [Invisible](https://bg3.wiki/wiki/Invisible)
 -
   - **Barnz**: The Faceless grows weary of her current form - did you see her this morning?
 -
-  - **Cilarea**: Slashing at her own face in the mirror. [Doppelgangers](https://bg3.wiki/wiki/Doppelganger) are not meant to wear the same skin for too long - especially one so offensive to our Lord as *that* one.
+  - **Cilarea**: Slashing at her own face in the mirror. [Doppelgangers](../races/doppelganger.md) are not meant to wear the same skin for too long - especially one so offensive to our Lord as *that* one.
 
 [1]
 
 -
-  - **Barnz**: How many of her Faceless has [Lady Orin](https://bg3.wiki/wiki/Orin) sent out to walk among us?
+  - **Barnz**: How many of her Faceless has [Lady Orin](orin.md) sent out to walk among us?
 -
   - **Cilarea**: That is not for us to know, brother. Any of devoted we speak to might be one of them - or the Lady Orin herself.
 

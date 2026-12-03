@@ -130,7 +130,7 @@ Female
 
 ## Conditions
 
-- [**Infernal Binding**](https://bg3.wiki/wiki/Infernal_Binding_(Hope))Immune to all damage while imprisoned in the House of Hope. Immune to [Banished](../conditions/banished.md).
+- [**Infernal Binding**](../conditions/infernal-binding-hope.md)Immune to all damage while imprisoned in the House of Hope. Immune to [Banished](../conditions/banished.md).
 
 ## Features
 
@@ -138,7 +138,7 @@ Female
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Disciple of Life**](../features/passive/disciple-of-life.md)When casting a healing spell, the target regains additional [hit points](../core-rules/hit-points.md) equal to 2 + the spell's level.
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
-- [**Last Hope**](https://bg3.wiki/wiki/Last_Hope)Always begins combat under the effects of [Death Ward](https://bg3.wiki/wiki/Death_Ward_(condition)).
+- [**Last Hope**](../features/passive/last-hope.md)Always begins combat under the effects of [Death Ward](../conditions/death-ward-condition.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -193,8 +193,8 @@ Female
 
 ## Conditions
 
-- [**Infernal Binding**](https://bg3.wiki/wiki/Infernal_Binding_(Hope))Immune to all damage while imprisoned in the House of Hope. Immune to [Banished](../conditions/banished.md).
-- [**Difficulty: Explorer**](https://bg3.wiki/wiki/Difficulty:_Explorer_(allied_NPC))+50% hp, cannot be moved by any external force.
+- [**Infernal Binding**](../conditions/infernal-binding-hope.md)Immune to all damage while imprisoned in the House of Hope. Immune to [Banished](../conditions/banished.md).
+- [**Difficulty: Explorer**](../conditions/difficulty-explorer-allied-npc.md)+50% hp, cannot be moved by any external force.
 
 ## Features
 
@@ -202,7 +202,7 @@ Female
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Disciple of Life**](../features/passive/disciple-of-life.md)When casting a healing spell, the target regains additional [hit points](../core-rules/hit-points.md) equal to 2 + the spell's level.
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
-- [**Last Hope**](https://bg3.wiki/wiki/Last_Hope)Always begins combat under the effects of [Death Ward](https://bg3.wiki/wiki/Death_Ward_(condition)).
+- [**Last Hope**](../features/passive/last-hope.md)Always begins combat under the effects of [Death Ward](../conditions/death-ward-condition.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -241,17 +241,17 @@ Hope is also the sister of [Korrilla](korrilla-hearthflame.md) and still remembe
 
 ## Involvement
 
-Upon the party's arrival in the [House of Hope](../locations/house-of-hope.md), Hope uses a projection to greet them, offering to help them enter undetected as long as she is freed from her prison later. She tells the party she can be saved with the [Orphic Hammer](../equipment/weapons/orphic-hammer.md). The hammer is already given to the party earlier by [Raphael](https://bg3.wiki/wiki/Raphael) if they agree to his deal; otherwise, it's found in the Archive, from where it can be stolen.
+Upon the party's arrival in the [House of Hope](../locations/house-of-hope.md), Hope uses a projection to greet them, offering to help them enter undetected as long as she is freed from her prison later. She tells the party she can be saved with the [Orphic Hammer](../equipment/weapons/orphic-hammer.md). The hammer is already given to the party earlier by [Raphael](raphael.md) if they agree to his deal; otherwise, it's found in the Archive, from where it can be stolen.
 
-If the party agrees to free Hope, she summons [Debtor's Attires](https://bg3.wiki/wiki/Debtor's_Attire) for all of them to prevent the House's residents from turning hostile. This starts the quest [Save Hope](https://bg3.wiki/wiki/Save_Hope).
+If the party agrees to free Hope, she summons [Debtor's Attires](../items/other/debtors-attire.md) for all of them to prevent the House's residents from turning hostile. This starts the quest [Save Hope](../quests/save-hope.md).
 
-Hope's projection appears several more times while the party explores the House. She attempts to give the party advice and – if they pass various dialogue checks – the party can learn more from her. Hope appears outside the Chamber of Egress (to simply tell the party they are on the wrong side of the building), and outside the Archive to warn them about the [Archivist](https://bg3.wiki/wiki/Archivist). If they pass the dialogue check here, Hope informs them that they can deceive the Archivist by claiming to be Verillius Receptor, a High Inquisitor of [Zariel](zariel.md).
+Hope's projection appears several more times while the party explores the House. She attempts to give the party advice and – if they pass various dialogue checks – the party can learn more from her. Hope appears outside the Chamber of Egress (to simply tell the party they are on the wrong side of the building), and outside the Archive to warn them about the [Archivist](archivist.md). If they pass the dialogue check here, Hope informs them that they can deceive the Archivist by claiming to be Verillius Receptor, a High Inquisitor of [Zariel](zariel.md).
 
 Eventually the party can find Hope in the prison, guarded by five [Vengeful Imps](vengeful-imp-creature.md) and two [Spectators](spectator.md). A party member must use [Unshackling Strike](../features/actions/unshackling-strike.md) with the Orphic Hammer to break the two red crystals keeping her trapped. Upon being saved, Hope joins the party as an [Attached Follower](https://bg3.wiki/wiki/Attached_Follower), and party members with the [Folk Hero](../backgrounds/folk-hero.md) background gain the inspiration [Freeing the Preyed](../backgrounds/folk-hero.md).
 
-As the party and Hope return to the portal to the [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee), they come face to face with Raphael, who is especially angered by Hope's impending escape, and attacks the party. If the party then defeats Raphael and Hope survives, she rewards the player character with the [Gloves of Soul Catching](https://bg3.wiki/wiki/Gloves_of_Soul_Catching).
+As the party and Hope return to the portal to the [Devil's Fee](../locations/devils-fee.md), they come face to face with Raphael, who is especially angered by Hope's impending escape, and attacks the party. If the party then defeats Raphael and Hope survives, she rewards the player character with the [Gloves of Soul Catching](../equipment/handwear/gloves-of-soul-catching.md).
 
-If Hope is saved, she sends the party [a letter](https://bg3.wiki/wiki/Letter_from_Hope) during the [Epilogue](https://bg3.wiki/wiki/Epilogue), revealing that she has converted the House of Hope into a refuge for the Hells' unwilling residents.
+If Hope is saved, she sends the party [a letter](../items/books/letter-from-hope.md) during the [Epilogue](../quests/acts/epilogue.md), revealing that she has converted the House of Hope into a refuge for the Hells' unwilling residents.
 
 ## Combat
 
@@ -308,7 +308,7 @@ Heal a creature you can see.
 
 Surround an unarmoured creature in a protective magical force. Its [Armour Class](../core-rules/armour-class.md) increases to 13 + its [Dexterity modifier](../core-rules/abilities/dexterity.md).
 
-This effect does not stack with [Unarmoured Defence](https://bg3.wiki/wiki/Unarmoured_Defence).
+This effect does not stack with [Unarmoured Defence](../disambiguation/unarmoured-defence.md).
 
 - Melee: 1.5 m (5 ft)
 
@@ -362,23 +362,23 @@ Hope banishes one of the unwelcome guests from her house forever.
 - [Light Crossbow](../equipment/weapons/light-crossbow.md)
 - [Plate Armour](../equipment/armour/plate-armour.md)
 - [Quarterstaff +2](../equipment/weapons/quarterstaff-plus-2.md)
-- [Shield](https://bg3.wiki/wiki/Shield_(item))[2]
+- [Shield](../equipment/shields/shield-item.md)[2]
 
 ## Related quests
 
-- [Deal with the Devil](https://bg3.wiki/wiki/Deal_with_the_Devil)
-  - [Escape the Deal](https://bg3.wiki/wiki/Escape_the_Deal)
-- [Free Orpheus](https://bg3.wiki/wiki/Free_Orpheus)
-- [Save Hope](https://bg3.wiki/wiki/Save_Hope)
+- [Deal with the Devil](../quests/deal-with-the-devil.md)
+  - [Escape the Deal](../quests/escape-the-deal.md)
+- [Free Orpheus](../quests/free-orpheus.md)
+- [Save Hope](../quests/save-hope.md)
 
 ## Related literature
 
-- [Letter from Hope](https://bg3.wiki/wiki/Letter_from_Hope)
-- [Taming Hope: Part One](https://bg3.wiki/wiki/Taming_Hope:_Part_One)
-- [Taming Hope: Part Two](https://bg3.wiki/wiki/Taming_Hope:_Part_Two)
-- [Taming Hope: Part Three](https://bg3.wiki/wiki/Taming_Hope:_Part_Three)
+- [Letter from Hope](../items/books/letter-from-hope.md)
+- [Taming Hope: Part One](../items/books/taming-hope-part-one.md)
+- [Taming Hope: Part Two](../items/books/taming-hope-part-two.md)
+- [Taming Hope: Part Three](../items/books/taming-hope-part-three.md)
 
 ## Notes and references
 
 1. ↑ Hope's dialogue synopsis.
-2. ↑ Between Patches 4 and 6, Hope wore [Half Plate Armour](../equipment/armour/half-plate-armour.md) and wielded [Shield (Hope)](https://bg3.wiki/wiki/Shield_(Hope)), which would both drop upon her death. These were replaced with Full Plate and a regular shield in Patch 6.
+2. ↑ Between Patches 4 and 6, Hope wore [Half Plate Armour](../equipment/armour/half-plate-armour.md) and wielded [Shield (Hope)](../equipment/shields/shield-hope.md), which would both drop upon her death. These were replaced with Full Plate and a regular shield in Patch 6.

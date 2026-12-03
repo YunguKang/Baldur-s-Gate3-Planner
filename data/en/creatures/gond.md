@@ -35,7 +35,7 @@ Nebelun the Meddler<br>Wonderbringer<br>Lord of All Smiths
 
 > “ The High House of Wonders! Temple to Gond, the Gearsmith and the Wonderbringer, the House is at the same time an elaborate collection of workshops, laboratories, and magicomanufactories - for what better way to worship the Lord of All Smiths than by making mechanisms in his name? „
 
-— [The House of Wonders](https://bg3.wiki/wiki/The_House_of_Wonders)
+— [The House of Wonders](../items/books/the-house-of-wonders.md)
 
 ## Overview
 
@@ -51,59 +51,59 @@ Gond's followers are known as **The Church of Gond**. Gond is mostly worshipped 
 
 ## Blessings
 
-- [Gondian Steel Watcher](https://bg3.wiki/wiki/Gondian_Steel_Watcher)
+- [Gondian Steel Watcher](../features/actions/gondian-steel-watcher.md)
 
 ## Related characters
 
-- [Bala Ofran](https://bg3.wiki/wiki/Bala_Ofran)
-- [Caralee Grollo](https://bg3.wiki/wiki/Caralee_Grollo)
-- [Ceres Olsin](https://bg3.wiki/wiki/Ceres_Olsin)
-- [Clore Falson](https://bg3.wiki/wiki/Clore_Falson)
-- [Deedle Ofran](https://bg3.wiki/wiki/Deedle_Ofran)
-- [Droo Falbo](https://bg3.wiki/wiki/Droo_Falbo)
-- [Caralee Grollo](https://bg3.wiki/wiki/Caralee_Grollo)
-- [Grindo Biggs](https://bg3.wiki/wiki/Grindo_Biggs)
-- [Featherweight Falson](https://bg3.wiki/wiki/Featherweight_Falson)
-- [Flansy Thornwhist](https://bg3.wiki/wiki/Flansy_Thornwhist)
-- [Frell Olsin](https://bg3.wiki/wiki/Frell_Olsin)
-- [Genshu Ofran](https://bg3.wiki/wiki/Genshu_Ofran)
-- [Hastar Biggs](https://bg3.wiki/wiki/Hastar_Biggs)
-- [Lanpos Biggs](https://bg3.wiki/wiki/Lanpos_Biggs) (deceased)
-- [Lilly Tilly](https://bg3.wiki/wiki/Lilly_Tilly)
-- [Lowa](https://bg3.wiki/wiki/Lowa)
-- [Lu La Forza](https://bg3.wiki/wiki/Lu_La_Forza) (deceased)
-- [Manser Biggs](https://bg3.wiki/wiki/Manser_Biggs)
-- [Marlono Rhandle](https://bg3.wiki/wiki/Marlono_Rhandle)
-- [Menalda](https://bg3.wiki/wiki/Menalda)
-- [Obelia Toobin](https://bg3.wiki/wiki/Obelia_Toobin)
-- [Ogro Nettles](https://bg3.wiki/wiki/Ogro_Nettles)
-- [Phoenix Lubbins](https://bg3.wiki/wiki/Phoenix_Lubbins)
-- [Pippin Bow](https://bg3.wiki/wiki/Pippin_Bow)
-- [Santoria](https://bg3.wiki/wiki/Santoria)
-- [Thindo Vintervur](https://bg3.wiki/wiki/Thindo_Vintervur)
-- [Zanner Toobin](https://bg3.wiki/wiki/Zanner_Toobin)
-- [Zumbo Pumbo](https://bg3.wiki/wiki/Zumbo_Pumbo)
+- [Bala Ofran](bala-ofran.md)
+- [Caralee Grollo](caralee-grollo.md)
+- [Ceres Olsin](ceres-olsin.md)
+- [Clore Falson](clore-falson.md)
+- [Deedle Ofran](deedle-ofran.md)
+- [Droo Falbo](droo-falbo.md)
+- [Caralee Grollo](caralee-grollo.md)
+- [Grindo Biggs](grindo-biggs.md)
+- [Featherweight Falson](featherweight-falson.md)
+- [Flansy Thornwhist](flansy-thornwhist.md)
+- [Frell Olsin](frell-olsin.md)
+- [Genshu Ofran](genshu-ofran.md)
+- [Hastar Biggs](hastar-biggs.md)
+- [Lanpos Biggs](lanpos-biggs.md) (deceased)
+- [Lilly Tilly](lilly-tilly.md)
+- [Lowa](lowa.md)
+- [Lu La Forza](lu-la-forza.md) (deceased)
+- [Manser Biggs](manser-biggs.md)
+- [Marlono Rhandle](marlono-rhandle.md)
+- [Menalda](menalda.md)
+- [Obelia Toobin](obelia-toobin.md)
+- [Ogro Nettles](ogro-nettles.md)
+- [Phoenix Lubbins](phoenix-lubbins.md)
+- [Pippin Bow](pippin-bow.md)
+- [Santoria](santoria.md)
+- [Thindo Vintervur](thindo-vintervur.md)
+- [Zanner Toobin](zanner-toobin.md)
+- [Zumbo Pumbo](zumbo-pumbo.md)
 
 ## Related literature
 
-- [A Tenday's Prayers to Gond](https://bg3.wiki/wiki/A_Tenday's_Prayers_to_Gond)
-- [Abandoned Journal (Lower City)](https://bg3.wiki/wiki/Abandoned_Journal_(Lower_City))
-- [Brainchant](https://bg3.wiki/wiki/Brainchant)
-- [Efficacious Brain Removal](https://bg3.wiki/wiki/Efficacious_Brain_Removal)
-- [Gond and Gripping Life By The Tongs](https://bg3.wiki/wiki/Gond_and_Gripping_Life_By_The_Tongs)
-- [Gondian Automaton Conversion](https://bg3.wiki/wiki/Gondian_Automaton_Conversion)
-- [Gondian Autoprinter Manual](https://bg3.wiki/wiki/Gondian_Autoprinter_Manual)
-- [Gondian Research Report](https://bg3.wiki/wiki/Gondian_Research_Report)
-- [How to Build a Watcher](https://bg3.wiki/wiki/How_to_Build_a_Watcher)
-- [Immiscibility of Fluids](https://bg3.wiki/wiki/Immiscibility_of_Fluids)
-- [Ironhand Gnomes: Our Grievances](https://bg3.wiki/wiki/Ironhand_Gnomes:_Our_Grievances)
-- [Regarding the Gondian Gnomes](https://bg3.wiki/wiki/Regarding_the_Gondian_Gnomes)
-- [Schematic Compendium](https://bg3.wiki/wiki/Schematic_Compendium)
-- [Submersible Maintenance](https://bg3.wiki/wiki/Submersible_Maintenance)
-- [The House of Wonders](https://bg3.wiki/wiki/The_House_of_Wonders)
-- [The Many Faces of Gond](https://bg3.wiki/wiki/The_Many_Faces_of_Gond)
-- [To Bendobrus](https://bg3.wiki/wiki/To_Bendobrus)
-- [Watcher Crossbow Blueprint](https://bg3.wiki/wiki/Watcher_Crossbow_Blueprint)
+- [A Tenday's Prayers to Gond](../items/books/a-tendays-prayers-to-gond.md)
+- [Abandoned Journal (Lower City)](../items/books/abandoned-journal-lower-city.md)
+- [Brainchant](../items/books/brainchant.md)
+- [Efficacious Brain Removal](../items/books/efficacious-brain-removal.md)
+- [Gond and Gripping Life By The Tongs](../items/books/gond-and-gripping-life-by-the-tongs.md)
+- [Gondian Automaton Conversion](../items/books/gondian-automaton-conversion.md)
+- [Gondian Autoprinter Manual](../items/books/gondian-autoprinter-manual.md)
+- [Gondian Research Report](../items/books/gondian-research-report.md)
+- [How to Build a Watcher](../items/books/how-to-build-a-watcher.md)
+- [Immiscibility of Fluids](../items/books/immiscibility-of-fluids.md)
+- [Ironhand Gnomes: Our Grievances](../items/books/ironhand-gnomes-our-grievances.md)
+- [Regarding the Gondian Gnomes](../items/books/regarding-the-gondian-gnomes.md)
+- [Schematic Compendium](../items/books/schematic-compendium.md)
+- [Submersible Maintenance](../items/books/submersible-maintenance.md)
+- [The House of Wonders](../items/books/the-house-of-wonders.md)
+- [The Many Faces of Gond](../items/books/the-many-faces-of-gond.md)
+- [To Bendobrus](../items/books/to-bendobrus.md)
+- [Watcher Crossbow Blueprint](../items/books/watcher-crossbow-blueprint.md)
 
 ## Related locations
 
@@ -111,12 +111,12 @@ Gond's followers are known as **The Church of Gond**. Gond is mostly worshipped 
 
 ## Related items
 
-- [Bronze Ingot](https://bg3.wiki/wiki/Bronze_Ingot)
-- [Gold Ingot](https://bg3.wiki/wiki/Gold_Ingot)
+- [Bronze Ingot](../items/other/bronze-ingot.md)
+- [Gold Ingot](../items/other/gold-ingot.md)
 - [Hellfire Engine Crossbow](../equipment/weapons/hellfire-engine-crossbow.md)
-- [Mithral Ingot](https://bg3.wiki/wiki/Mithral_Ingot)
-- [Silver Ingot](https://bg3.wiki/wiki/Silver_Ingot)
+- [Mithral Ingot](../items/other/mithral-ingot.md)
+- [Silver Ingot](../items/other/silver-ingot.md)
 
 ## Related quests
 
-- [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians)
+- [Save the Gondians](../quests/save-the-gondians.md)

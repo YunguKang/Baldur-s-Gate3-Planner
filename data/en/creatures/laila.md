@@ -36,15 +36,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,7 +148,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -198,7 +198,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -222,7 +222,7 @@ Female
 
 `None`
 
-**Laila** is in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Laila** is in [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Look, Sharess' Caress isn't just about wetting your whistle. There's dancing, dinner, drinks... „
 
@@ -232,7 +232,7 @@ Female
 
 ### Act Three
 
-Laila and her friends [Embry](https://bg3.wiki/wiki/Embry) and [Hakeem](https://bg3.wiki/wiki/Hakeem) are arguing near the entrance of [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress). She and Embry wanted to make surprise for Hakeem's birthday and took him to the pleasure house.
+Laila and her friends [Embry](embry.md) and [Hakeem](hakeem.md) are arguing near the entrance of [Sharess' Caress](../locations/sharess-caress.md). She and Embry wanted to make surprise for Hakeem's birthday and took him to the pleasure house.
 
 However, Hakeem is not pleased with their arrangement and tries to avoid visiting the brothel.
 
@@ -254,7 +254,7 @@ However, Hakeem is not pleased with their arrangement and tries to avoid visitin
 [1]
 
 -
-  - **Laila**: Look, [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) isn't *just* about wetting your whistle. There's dancing, dinner, drinks...
+  - **Laila**: Look, [Sharess' Caress](../locations/sharess-caress.md) isn't *just* about wetting your whistle. There's dancing, dinner, drinks...
 -
   - **Embry**: Exactly! 'Pleasure' isn't just physical - it's a state of mind.
 -
@@ -262,14 +262,14 @@ However, Hakeem is not pleased with their arrangement and tries to avoid visitin
 -
   - **Embry**: It will when you've met the drow - they're *twins*.
 -
-  - **Hakeem**: [All-Father](https://bg3.wiki/wiki/Moradin) give me strength...
+  - **Hakeem**: [All-Father](../lore/deities.md) give me strength...
 
 [1]
 
 -
   - **Embry**: Mate, it's your birthday - you deserve to cut loose!
 -
-  - **Laila**: [The Librarian](https://bg3.wiki/wiki/Ffion_Goldgrind) does this thing with her whip where you're on all fours, and -
+  - **Laila**: [The Librarian](ffion-goldgrind.md) does this thing with her whip where you're on all fours, and -
 -
   - **Hakeem**: Lalalalalala! I can't hear you!
 -

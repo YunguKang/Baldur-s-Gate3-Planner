@@ -20,7 +20,7 @@ wiki_categories:
 
 # Malik (iron consul)
 
-> Not to be confused with [Malik (zealot)](https://bg3.wiki/wiki/Malik_(zealot))
+> Not to be confused with [Malik (zealot)](malik-zealot.md)
 
 ## Iron Consul Malik the Cruel
 
@@ -43,19 +43,19 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-orc](https://bg3.wiki/wiki/Half-orc)
+[Half-orc](../races/half-orc.md)
 
 ### Archetype
 
-[Iron Consul of Bane](https://bg3.wiki/wiki/Iron_Consul_of_Bane)
+[Iron Consul of Bane](iron-consul-of-bane.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -113,9 +113,9 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Explorer Difficulty Stats
 
@@ -169,9 +169,9 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Tactician Difficulty Stats
 
@@ -225,10 +225,10 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
 
 ## Technical
 
@@ -252,39 +252,39 @@ Medium
 
 `None`
 
-**Iron Consul Malik the Cruel** is a cultist of [Bane](https://bg3.wiki/wiki/Bane_(deity)).
+**Iron Consul Malik the Cruel** is a cultist of [Bane](bane-deity.md).
 
 ## Involvement
 
 ### Act Three
 
-Malik can be encountered on the main floor of the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) at X: -295 Y: -150.
+Malik can be encountered on the main floor of the [Steel Watch Foundry](../locations/steel-watch-foundry.md) at X: -295 Y: -150.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Spear +1](https://bg3.wiki/wiki/Spear_%2B1)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Spear +1](../equipment/weapons/spear-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Voice of Command](https://bg3.wiki/wiki/Voice_of_Command) (Bonus Action)
+[Voice of Command](../features/actions/voice-of-command.md) (Bonus Action)
 
-Command an ally in the Dark Lord's name, letting them channel [Bane's Wrath](https://bg3.wiki/wiki/Bane%27s_Wrath).
+Command an ally in the Dark Lord's name, letting them channel [Bane's Wrath](../spells/level-4/banes-wrath.md).
 
 - Range: 9 m (30 ft)
 
 ### Loot
 
-- [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
-- [Leather Helmet](https://bg3.wiki/wiki/Leather_Helmet)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
-- [Spear +1](https://bg3.wiki/wiki/Spear_%2B1)
+- [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
+- [Leather Helmet](../equipment/headwear/leather-helmet.md)
+- [Plate Armour](../equipment/armour/plate-armour.md)
+- [Spear +1](../equipment/weapons/spear-plus-1.md)

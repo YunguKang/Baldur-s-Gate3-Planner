@@ -102,13 +102,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Necrotic Veil**](https://bg3.wiki/wiki/Necrotic_Veil)Grants 20 Temp HP, resistance to all damage except [Radiant](../core-rules/damage-types/radiant.md), and cannot be [Turned](../conditions/turned.md).
-- [**Undead Ward Aura**](https://bg3.wiki/wiki/Undead_Ward_Aura)Allied undead within 9m / 30ft are [Resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [**Necrotic Veil**](../conditions/necrotic-veil.md)Grants 20 Temp HP, resistance to all damage except [Radiant](../core-rules/damage-types/radiant.md), and cannot be [Turned](../conditions/turned.md).
+- [**Undead Ward Aura**](../conditions/undead-ward-aura.md)Allied undead within 9m / 30ft are [Resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
 
 ## Explorer Difficulty Stats
 
@@ -158,13 +158,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Necrotic Veil**](https://bg3.wiki/wiki/Necrotic_Veil)Grants 20 Temp HP, resistance to all damage except [Radiant](../core-rules/damage-types/radiant.md), and cannot be [Turned](../conditions/turned.md).
-- [**Undead Ward Aura**](https://bg3.wiki/wiki/Undead_Ward_Aura)Allied undead within 9m / 30ft are [Resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [**Necrotic Veil**](../conditions/necrotic-veil.md)Grants 20 Temp HP, resistance to all damage except [Radiant](../core-rules/damage-types/radiant.md), and cannot be [Turned](../conditions/turned.md).
+- [**Undead Ward Aura**](../conditions/undead-ward-aura.md)Allied undead within 9m / 30ft are [Resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
 
 ## Tactician Difficulty Stats
 
@@ -214,14 +214,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Necrotic Veil**](https://bg3.wiki/wiki/Necrotic_Veil)Grants 20 Temp HP, resistance to all damage except [Radiant](../core-rules/damage-types/radiant.md), and cannot be [Turned](../conditions/turned.md).
-- [**Undead Ward Aura**](https://bg3.wiki/wiki/Undead_Ward_Aura)Allied undead within 9m / 30ft are [Resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [**Necrotic Veil**](../conditions/necrotic-veil.md)Grants 20 Temp HP, resistance to all damage except [Radiant](../core-rules/damage-types/radiant.md), and cannot be [Turned](../conditions/turned.md).
+- [**Undead Ward Aura**](../conditions/undead-ward-aura.md)Allied undead within 9m / 30ft are [Resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## Features
 
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
 
 ## Technical
 
@@ -245,7 +245,7 @@ wiki_categories:
 
 ## Involvement
 
-Two Death Shepherds are leading a swarm of [ghouls](../races/ghoul.md) along the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail). Another is in the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) during the assault on Moonrise Towers, and a fourth appears in the [Necrotic Laboratory](https://bg3.wiki/wiki/Necrotic_Laboratory) within the [Mind Flayer Colony](../locations/mind-flayer-colony.md). A unique Death Shepherd named [Garret Dortmell](https://bg3.wiki/wiki/Garret_Dortmell) can appear in the Lower City Graveyard if the player character helps [Nina Dortmell](https://bg3.wiki/wiki/Nina_Dortmell) resurrect him.
+Two Death Shepherds are leading a swarm of [ghouls](../races/ghoul.md) along the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md). Another is in the [Moonrise Towers Prison](../locations/moonrise-towers-prison.md) during the assault on Moonrise Towers, and a fourth appears in the [Necrotic Laboratory](../locations/necrotic-laboratory.md) within the [Mind Flayer Colony](../locations/mind-flayer-colony.md). A unique Death Shepherd named [Garret Dortmell](garret-dortmell.md) can appear in the Lower City Graveyard if the player character helps [Nina Dortmell](nina-dortmell.md) resurrect him.
 
 ## Combat
 
@@ -274,7 +274,7 @@ Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[No Rest for the Wicked](https://bg3.wiki/wiki/No_Rest_for_the_Wicked) (Bonus Action)
+[No Rest for the Wicked](../spells/level-3/no-rest-for-the-wicked.md) (Bonus Action)
 
 Death is but a temporary inconvenience - raise a fallen undead with half of its [hit points](../core-rules/hit-points.md).
 
@@ -288,7 +288,7 @@ Make a non-lethal attack against an enemy and possibly [Daze](../conditions/daze
 - Melee: 1.5 m (5 ft)
 - Recharge: [Short rest](../core-rules/resting.md)
 
-[Reach from Beyond](https://bg3.wiki/wiki/Reach_from_Beyond) (Action)
+[Reach from Beyond](../spells/level-0/reach-from-beyond.md) (Action)
 
 Defile a target with Myrkul's decaying magic.
 
@@ -302,11 +302,11 @@ Defile a target with Myrkul's decaying magic.
 
 ### Tactics
 
-- [No Rest for the Wicked](https://bg3.wiki/wiki/No_Rest_for_the_Wicked) revives its target with full HP on [Tactician](../core-rules/difficulty.md) and [Honour](../core-rules/difficulty.md) difficulty.
-- The Death Shepherd's [No Rest for the Wicked](https://bg3.wiki/wiki/No_Rest_for_the_Wicked) can be countered by picking up the corpses of defeated undead so that they cannot be revived. [Counterspell](../spells/level-3/counterspell.md) is also effective.
-- The Death Shepherd is able to revive other Death Shepherds using [No Rest for the Wicked](https://bg3.wiki/wiki/No_Rest_for_the_Wicked), and those revived can also use this ability in turn. To avoid an endless cycle of Death Shepherds reviving each other, it is recommended to make sure that there are no downed Death Shepherds when any of them start their turn. One way to achieve this is to reduce each to a few HP remaining but not kill them, and when they all are at a few remaining HP, then eliminate them all in a single turn, for example by hitting them with a [Fireball](../spells/level-3/fireball.md).
-- Death Shepherds lose most of their resistances once the temporary hit points from [Necrotic Veil](https://bg3.wiki/wiki/Necrotic_Veil) are removed. However, they retain resistance to [Slashing](../core-rules/damage-types/slashing.md), [Piercing](../core-rules/damage-types/piercing.md), and [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage and immunity to [Poison](../core-rules/damage-types/poison.md) damage, so it may be wise to use spells of other damage types to defeat them (e.g., [Fireball](../spells/level-3/fireball.md), [Lightning Bolt](../spells/level-3/lightning-bolt.md)).
+- [No Rest for the Wicked](../spells/level-3/no-rest-for-the-wicked.md) revives its target with full HP on [Tactician](../core-rules/difficulty.md) and [Honour](../core-rules/difficulty.md) difficulty.
+- The Death Shepherd's [No Rest for the Wicked](../spells/level-3/no-rest-for-the-wicked.md) can be countered by picking up the corpses of defeated undead so that they cannot be revived. [Counterspell](../spells/level-3/counterspell.md) is also effective.
+- The Death Shepherd is able to revive other Death Shepherds using [No Rest for the Wicked](../spells/level-3/no-rest-for-the-wicked.md), and those revived can also use this ability in turn. To avoid an endless cycle of Death Shepherds reviving each other, it is recommended to make sure that there are no downed Death Shepherds when any of them start their turn. One way to achieve this is to reduce each to a few HP remaining but not kill them, and when they all are at a few remaining HP, then eliminate them all in a single turn, for example by hitting them with a [Fireball](../spells/level-3/fireball.md).
+- Death Shepherds lose most of their resistances once the temporary hit points from [Necrotic Veil](../conditions/necrotic-veil.md) are removed. However, they retain resistance to [Slashing](../core-rules/damage-types/slashing.md), [Piercing](../core-rules/damage-types/piercing.md), and [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage and immunity to [Poison](../core-rules/damage-types/poison.md) damage, so it may be wise to use spells of other damage types to defeat them (e.g., [Fireball](../spells/level-3/fireball.md), [Lightning Bolt](../spells/level-3/lightning-bolt.md)).
 
 ## Death shepherd characters
 
-- [Garret Dortmell](https://bg3.wiki/wiki/Garret_Dortmell)
+- [Garret Dortmell](garret-dortmell.md)

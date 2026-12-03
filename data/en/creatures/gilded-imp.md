@@ -93,7 +93,7 @@ Gilded Imp
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
+- [**Gold Plating**](../features/passive/gold-plating.md)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -238,13 +238,13 @@ Unlike normal Imps, this variant has a body with the appearance of gold and is s
 
 ### Act Three
 
-Gilded Imps are summoned by [Helsik](helsik.md) in the [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) if she is attacked by the party. In the presence of Helsik they have the [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)) condition, which can be removed by killing Helsik.
+Gilded Imps are summoned by [Helsik](helsik.md) in the [Devil's Fee](../locations/devils-fee.md) if she is attacked by the party. In the presence of Helsik they have the [Infectious Greed](../conditions/infectious-greed-condition.md) condition, which can be removed by killing Helsik.
 
 ## Attacks and actions
 
-[Petrifying Sting](https://bg3.wiki/wiki/Petrifying_Sting) (Action)
+[Petrifying Sting](../features/actions/petrifying-sting.md) (Action)
 
-Mercilessly sting a foe and possibly inflict [Mammon's Hold](https://bg3.wiki/wiki/Mammon's_Hold), turning them temporarily to gold.
+Mercilessly sting a foe and possibly inflict [Mammon's Hold](../conditions/mammons-hold.md), turning them temporarily to gold.
 
 - [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)

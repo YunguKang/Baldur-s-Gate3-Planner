@@ -33,11 +33,11 @@ wiki_categories:
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Cloaker](https://bg3.wiki/wiki/Cloaker)
+[Cloaker](../races/cloaker.md)
 
 - Balanced
 - Explorer
@@ -83,10 +83,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Light Sensitivity**](https://bg3.wiki/wiki/Light_Sensitivity)While in bright light, this creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Perception](https://bg3.wiki/wiki/Perception) [Checks](https://bg3.wiki/wiki/Skill_Check) that rely on sight.
-- [**Multiattack**](https://bg3.wiki/wiki/Multiattack_(Cloaker)_(passive_feature))Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Cloaker)) if the target is [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Light Sensitivity**](../features/passive/light-sensitivity.md)While in bright light, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) [Checks](https://bg3.wiki/wiki/Skill_Check) that rely on sight.
+- [**Multiattack**](../features/passive/multiattack-cloaker-passive-feature.md)Can [Multiattack](../features/actions/multiattack-cloaker.md) if the target is [Frightened](../conditions/frightened.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -128,10 +128,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Light Sensitivity**](https://bg3.wiki/wiki/Light_Sensitivity)While in bright light, this creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Perception](https://bg3.wiki/wiki/Perception) [Checks](https://bg3.wiki/wiki/Skill_Check) that rely on sight.
-- [**Multiattack**](https://bg3.wiki/wiki/Multiattack_(Cloaker)_(passive_feature))Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Cloaker)) if the target is [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Light Sensitivity**](../features/passive/light-sensitivity.md)While in bright light, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) [Checks](https://bg3.wiki/wiki/Skill_Check) that rely on sight.
+- [**Multiattack**](../features/passive/multiattack-cloaker-passive-feature.md)Can [Multiattack](../features/actions/multiattack-cloaker.md) if the target is [Frightened](../conditions/frightened.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -173,11 +173,11 @@ wiki_categories:
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Light Sensitivity**](https://bg3.wiki/wiki/Light_Sensitivity)While in bright light, this creature has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Perception](https://bg3.wiki/wiki/Perception) [Checks](https://bg3.wiki/wiki/Skill_Check) that rely on sight.
-- [**Multiattack**](https://bg3.wiki/wiki/Multiattack_(Cloaker)_(passive_feature))Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Cloaker)) if the target is [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Light Sensitivity**](../features/passive/light-sensitivity.md)While in bright light, this creature has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Perception](../core-rules/skills/perception.md) [Checks](https://bg3.wiki/wiki/Skill_Check) that rely on sight.
+- [**Multiattack**](../features/passive/multiattack-cloaker-passive-feature.md)Can [Multiattack](../features/actions/multiattack-cloaker.md) if the target is [Frightened](../conditions/frightened.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -193,47 +193,47 @@ wiki_categories:
 
 `499f0cbf-2549-4502-894f-be3cd3733ab5`
 
-The **Cloaker** is a creature that can be found in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+The **Cloaker** is a creature that can be found in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md) during [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
 ### Act Two
 
-One cloaker is located in a hidden natural cavern in the Gauntlet of Shar at X: -819 Y: -867. It ambushes and [surprises](https://bg3.wiki/wiki/Surprised) the party, and can be spotted with a passive DC 18 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check).
+One cloaker is located in a hidden natural cavern in the Gauntlet of Shar at X: -819 Y: -867. It ambushes and [surprises](../conditions/surprised.md) the party, and can be spotted with a passive DC 18 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md).
 
 ## Combat
 
-Cloakers can summon copies of themselves, called [Phantasms](https://bg3.wiki/wiki/Phantasm).
+Cloakers can summon copies of themselves, called [Phantasms](phantasm.md).
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Cloaker)) (Action)
+[Bite](../features/actions/bite-cloaker.md) (Action)
 
 Bite a target.
 
 - Melee: 1.5 m (5 ft)
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Cloaker)) (Action)
+[Multiattack](../features/actions/multiattack-cloaker.md) (Action)
 
-Aim multiple attacks at a target that cause [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds) and [Bleeding](https://bg3.wiki/wiki/Bleeding).
+Aim multiple attacks at a target that cause [Gaping Wounds](../conditions/gaping-wounds.md) and [Bleeding](../conditions/bleeding.md).
 
 - Range: 2 m (7 ft)
 - Recharge: Per turn
 
-[Phantasms](https://bg3.wiki/wiki/Phantasms) (Action + Movement Speed)
+[Phantasms](../features/actions/phantasms.md) (Action + Movement Speed)
 
-Fill the shadows with three illusory duplicates of yourself that can hurt and [Frighten](https://bg3.wiki/wiki/Frightened) creatures with their haunting [Moans](https://bg3.wiki/wiki/Moan).
+Fill the shadows with three illusory duplicates of yourself that can hurt and [Frighten](../conditions/frightened.md) creatures with their haunting [Moans](../features/actions/moan.md).
 
 - Range: 100 m (333 ft)
 - Recharge: Per combat
 
 ### Tactics
 
-- Cloakers are [Ambushers](https://bg3.wiki/wiki/Ambushing), forcing the party to pass a DC 18 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) to avoid being [Surprised](https://bg3.wiki/wiki/Surprised). This check can be triggered on the toadstool platform at X: -805 Y: -862, the elevated position of which allows for easy high ground for initiating combat.
-- It has a multiattack which can be used when enemies are [Frightened](https://bg3.wiki/wiki/Frightened). However, only its phantasms can cause the frightened condition.
+- Cloakers are [Ambushers](../conditions/ambushing.md), forcing the party to pass a DC 18 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) to avoid being [Surprised](../conditions/surprised.md). This check can be triggered on the toadstool platform at X: -805 Y: -862, the elevated position of which allows for easy high ground for initiating combat.
+- It has a multiattack which can be used when enemies are [Frightened](../conditions/frightened.md). However, only its phantasms can cause the frightened condition.

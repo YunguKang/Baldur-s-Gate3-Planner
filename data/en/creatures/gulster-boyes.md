@@ -36,15 +36,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,11 +94,11 @@ Female
 
 ## Conditions
 
-- [**Unconscious**](https://bg3.wiki/wiki/Unconscious_(condition))Character is unconscious.
+- [**Unconscious**](../conditions/unconscious-condition.md)Character is unconscious.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -144,11 +144,11 @@ Female
 
 ## Conditions
 
-- [**Unconscious**](https://bg3.wiki/wiki/Unconscious_(condition))Character is unconscious.
+- [**Unconscious**](../conditions/unconscious-condition.md)Character is unconscious.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -194,11 +194,11 @@ Female
 
 ## Conditions
 
-- [**Unconscious**](https://bg3.wiki/wiki/Unconscious_(condition))Character is unconscious.
+- [**Unconscious**](../conditions/unconscious-condition.md)Character is unconscious.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -222,13 +222,13 @@ Female
 
 `None`
 
-**Gulster Boyes** is in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Gulster Boyes** is in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-Gulster Boyes is unconscious in the Lower City at X: 113 Y: -47. She was attacked by a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher) because her name "was on the list" for thievery. [Baz Hopbank](https://bg3.wiki/wiki/Baz_Hopbank) and [Scribe Goosequill](https://bg3.wiki/wiki/Goosequill) vouch for Gulster, claiming that she is no thief.[1] They ask the nearby [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist) [Gummidge](https://bg3.wiki/wiki/Gummidge), [Nateen](https://bg3.wiki/wiki/Nateen), and [Olloa](https://bg3.wiki/wiki/Olloa) to bring her to a hospital, but their request is denied.
+Gulster Boyes is unconscious in the Lower City at X: 113 Y: -47. She was attacked by a [Steel Watcher](../races/steel-watcher.md) because her name "was on the list" for thievery. [Baz Hopbank](baz-hopbank.md) and [Scribe Goosequill](goosequill.md) vouch for Gulster, claiming that she is no thief.[1] They ask the nearby [Flaming Fists](../lore/flaming-fist.md) [Gummidge](gummidge.md), [Nateen](nateen.md), and [Olloa](olloa.md) to bring her to a hospital, but their request is denied.
 
 ## Notes and references
 

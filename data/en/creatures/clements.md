@@ -285,7 +285,7 @@ Priest
 
 ### Act Three
 
-Clements is in the temple, where he is in a heated debate with [Brother Bill](bill.md). They disagree on [Father Lorgan's](https://bg3.wiki/wiki/Lorgan) harbouring of refugees and its impact on his death. Clements feels that Lorgan was correct in sheltering the suffering fugitives, whereas Bill believes the temple should focus inward, rejecting Lorgan's ways.
+Clements is in the temple, where he is in a heated debate with [Brother Bill](bill.md). They disagree on [Father Lorgan's](lorgan.md) harbouring of refugees and its impact on his death. Clements feels that Lorgan was correct in sheltering the suffering fugitives, whereas Bill believes the temple should focus inward, rejecting Lorgan's ways.
 
 For party members with the [Acolyte](../backgrounds/acolyte.md) background, siding with Clements grants the inspiration [A Scorned Closed Heart](../backgrounds/acolyte.md) while siding with Bill grants the inspiration [A Wounded Open Heart](../backgrounds/acolyte.md) instead.
 

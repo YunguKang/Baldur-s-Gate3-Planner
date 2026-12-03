@@ -36,21 +36,21 @@ wiki_categories:
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 ### Race
 
-[Merregon](https://bg3.wiki/wiki/Merregon)
+[Merregon](../races/merregon.md)
 
 - Balanced
 - Tactician
@@ -107,10 +107,10 @@ wiki_categories:
 
 ## Features
 
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -164,13 +164,13 @@ wiki_categories:
 
 ## Features
 
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sentinel: Opportunity Advantage**](https://bg3.wiki/wiki/Sentinel:_Opportunity_Advantage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
-- [**Sentinel: Snare**](https://bg3.wiki/wiki/Sentinel:_Snare)When you hit a creature with an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), it can no longer move for the rest of its turn.
-- [**Sentinel: Vengeance**](https://bg3.wiki/wiki/Sentinel:_Vengeance)When an enemy within melee range attacks an ally, you can use a [Reaction](https://bg3.wiki/wiki/Reaction) to make a weapon attack against that enemy.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sentinel: Opportunity Advantage**](../features/passive/sentinel-opportunity-advantage.md)You have [Advantage](../core-rules/advantage.md) on [Opportunity Attacks](../features/passive/opportunity-attack.md).
+- [**Sentinel: Snare**](../features/passive/sentinel-snare.md)When you hit a creature with an [Opportunity Attack](../features/passive/opportunity-attack.md), it can no longer move for the rest of its turn.
+- [**Sentinel: Vengeance**](../features/passive/sentinel-vengeance.md)When an enemy within melee range attacks an ally, you can use a [Reaction](../core-rules/resources.md) to make a weapon attack against that enemy.
 
 ## Technical
 
@@ -194,7 +194,7 @@ wiki_categories:
 
 `SHA_MerregonTrader`
 
-**Hoarding Merregon** is a [Merregon](https://bg3.wiki/wiki/Merregon_Legionnaire) and [trader](https://bg3.wiki/wiki/Trader) that dwells in [Yurgir's](https://bg3.wiki/wiki/Yurgir) chamber in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar). It serves as the [Orthon's](https://bg3.wiki/wiki/Orthon) quartermaster.
+**Hoarding Merregon** is a [Merregon](merregon-legionnaire.md) and [trader](../core-rules/traders.md) that dwells in [Yurgir's](yurgir.md) chamber in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md). It serves as the [Orthon's](https://bg3.wiki/wiki/Orthon) quartermaster.
 
 > “ Fill master's coffers. Do all that he bids. No more, no less. „
 
@@ -202,19 +202,19 @@ wiki_categories:
 
 ## Involvement
 
-The Hoarding Merregon first takes part in Yurgir's ambush. If [Yurgir](https://bg3.wiki/wiki/Yurgir) is pacified, it moves to lounge beside a campfire at X: -664 Y: -760.
+The Hoarding Merregon first takes part in Yurgir's ambush. If [Yurgir](yurgir.md) is pacified, it moves to lounge beside a campfire at X: -664 Y: -760.
 
-Using [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) on it reveals that it has slightly more self-will than other Merregons and its driving purpose is to keep feeding the [Displacer Beast](https://bg3.wiki/wiki/Nessa) and protect and grow Yurgir's stock. The party can then tell the Merregon that they are tending the Displacer Beast now, which makes the Merregon give them five [Merregon Potions](https://bg3.wiki/wiki/Merregon_Potion). These can be thrown to [befuddle](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores)) enemies.
+Using [Detect Thoughts](../spells/level-2/detect-thoughts.md) on it reveals that it has slightly more self-will than other Merregons and its driving purpose is to keep feeding the [Displacer Beast](nessa.md) and protect and grow Yurgir's stock. The party can then tell the Merregon that they are tending the Displacer Beast now, which makes the Merregon give them five [Merregon Potions](../items/consumables/merregon-potion.md). These can be thrown to [befuddle](../conditions/befuddled-timmask-spores.md) enemies.
 
 ## Store
 
 *Corresponds to `SHA_MerregonTrader`*
 
-- [Coating Table](https://bg3.wiki/wiki/Coating_Table)
-- [Poor Trader Table](https://bg3.wiki/wiki/Poor_Trader_Table)
-- [Potion Table](https://bg3.wiki/wiki/Potion_Table)
-- [Scroll Table](https://bg3.wiki/wiki/Scroll_Table)
-- [Spoiled Supply Table](https://bg3.wiki/wiki/Spoiled_Supply_Table)
+- [Coating Table](../items/tables/coating-table.md)
+- [Poor Trader Table](../items/tables/poor-trader-table.md)
+- [Potion Table](../items/tables/potion-table.md)
+- [Scroll Table](../items/tables/scroll-table.md)
+- [Spoiled Supply Table](../items/tables/spoiled-supply-table.md)
 
 Unlike most traders, the Merregon has a "gold stash", similar to enemies, rather than a "trader gold supply".
 
@@ -222,7 +222,7 @@ Unlike most traders, the Merregon has a "gold stash", similar to enemies, rather
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Merregon Halberd](https://bg3.wiki/wiki/Merregon_Halberd)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Merregon Halberd](../equipment/weapons/merregon-halberd.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -230,5 +230,5 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Devilfoil Mask](https://bg3.wiki/wiki/Devilfoil_Mask)
-- [Merregon Halberd](https://bg3.wiki/wiki/Merregon_Halberd)
+- [Devilfoil Mask](../equipment/headwear/devilfoil-mask.md)
+- [Merregon Halberd](../equipment/weapons/merregon-halberd.md)

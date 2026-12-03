@@ -38,15 +38,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -96,7 +96,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -142,7 +142,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -188,7 +188,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -204,7 +204,7 @@ Female
 
 `Human_Commoner`
 
-**Leary Dowse** is a [human](https://bg3.wiki/wiki/Human) civilian listening to [Umbrenne](https://bg3.wiki/wiki/Umbrenne), a prophet of [Talona](https://forgottenrealms.fandom.com/wiki/Talona) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Leary Dowse** is a [human](../races/human.md) civilian listening to [Umbrenne](umbrenne.md), a prophet of [Talona](https://forgottenrealms.fandom.com/wiki/Talona) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ You're good at sorting things out - want to bonk this one on the head and do us all a favour? „
 
@@ -214,9 +214,9 @@ Female
 
 ### Act Three
 
-Leary is behind the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle), and is skeptical of Umbrenne, who is trying to convince her and [Grundlgornn](https://bg3.wiki/wiki/Grundlgornn) that everyone will die soon thanks to Talona, otherwise known as the *Mistress of Disease*; she refuses to believe him.
+Leary is behind the [Stormshore Tabernacle](../locations/stormshore-tabernacle.md), and is skeptical of Umbrenne, who is trying to convince her and [Grundlgornn](grundlgornn.md) that everyone will die soon thanks to Talona, otherwise known as the *Mistress of Disease*; she refuses to believe him.
 
-Leary's [attitude](https://bg3.wiki/wiki/Attitude) towards the party changes depending on the outcome of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses).
+Leary's [attitude](../core-rules/attitude.md) towards the party changes depending on the outcome of [Stop the Presses](../quests/stop-the-presses.md).
 
 ## Idle banter
 
@@ -248,7 +248,7 @@ Leary's [attitude](https://bg3.wiki/wiki/Attitude) towards the party changes dep
 -
   - **Leary Dowse**: Oh calm down, would you? It's all in your head.
 -
-  - **Leary Dowse**: I've a good mind to get the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) before people start chucking themselves into the [Chionthar](https://bg3.wiki/wiki/Chionthar).
+  - **Leary Dowse**: I've a good mind to get the [Flaming Fist](../lore/flaming-fist.md) before people start chucking themselves into the [Chionthar](https://bg3.wiki/wiki/Chionthar).
 
 [1]
 

@@ -32,29 +32,29 @@ wiki_categories:
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-orc](https://bg3.wiki/wiki/Half-orc)
+[Half-orc](../races/half-orc.md)
 
 ### Class
 
-[Barbarian](https://bg3.wiki/wiki/Barbarian)
+[Barbarian](../classes/barbarian.md)
 
 ### Subclass
 
-[Wildheart](https://bg3.wiki/wiki/Wildheart)
+[Wildheart](../classes/subclasses/wildheart.md)
 
 - Balanced
 - Tactician
@@ -107,13 +107,13 @@ wiki_categories:
 
 ## Features
 
-- [**Brutal Critical**](https://bg3.wiki/wiki/Brutal_Critical)You've trained to strike swift and true. When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), you roll an extra damage die as well as the normal additional critical die.
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Feral Instinct**](https://bg3.wiki/wiki/Feral_Instinct)You gain a +3 to Initiative and can't be Surprised.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Brutal Critical**](../features/passive/brutal-critical.md)You've trained to strike swift and true. When you land a [Critical Hit](../core-rules/critical-hit.md), you roll an extra damage die as well as the normal additional critical die.
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Tactician Difficulty Stats
 
@@ -163,13 +163,13 @@ wiki_categories:
 
 ## Features
 
-- [**Brutal Critical**](https://bg3.wiki/wiki/Brutal_Critical)You've trained to strike swift and true. When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), you roll an extra damage die as well as the normal additional critical die.
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Feral Instinct**](https://bg3.wiki/wiki/Feral_Instinct)You gain a +3 to Initiative and can't be Surprised.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Brutal Critical**](../features/passive/brutal-critical.md)You've trained to strike swift and true. When you land a [Critical Hit](../core-rules/critical-hit.md), you roll an extra damage die as well as the normal additional critical die.
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Technical
 
@@ -185,7 +185,7 @@ wiki_categories:
 
 `LOW_Undercellar_Entrance_Halforc_Barbarian`
 
-**Tusgront** is an enforcer for [the Guild](https://bg3.wiki/wiki/The_Guild) who can be found in the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Tusgront** is an enforcer for [the Guild](../lore/the-guild.md) who can be found in the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Do not worry. Guild's friends are Tusgront's friends.
 > And I don't hurt my friends. Unless they deserve it. „
@@ -194,39 +194,39 @@ wiki_categories:
 
 ## Involvement
 
-> Main article: [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke)
+> Main article: [Aid the Underduke](../quests/aid-the-underduke.md)
 
-Tusgront can be found guarding the official entrance to the [Guildhall](https://bg3.wiki/wiki/Guildhall) in an alleyway, south of the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks), along with five other nearby grunts.
+Tusgront can be found guarding the official entrance to the [Guildhall](../locations/guildhall.md) in an alleyway, south of the [Basilisk Gate Barracks](../locations/basilisk-gate-barracks.md), along with five other nearby grunts.
 
-Upon approaching Tusgront, he immediately engages the party in dialogue and warns them to back off. The party can pass one of several dialogue checks in order to get him to stand down and allow them to enter. If the party sided with [Farlin](https://bg3.wiki/wiki/Farlin) during her battle with [Cairos](https://bg3.wiki/wiki/Ca%C3%AFros) on the shoreline of [Rivington](https://bg3.wiki/wiki/Rivington), then Tusgront remarks that she told him about the help they gave her and he allows entry without any dialogue checks. If [Jaheira](https://bg3.wiki/wiki/Jaheira) is present, Tusgront will also let the party pass.
+Upon approaching Tusgront, he immediately engages the party in dialogue and warns them to back off. The party can pass one of several dialogue checks in order to get him to stand down and allow them to enter. If the party sided with [Farlin](farlin.md) during her battle with [Cairos](cairos.md) on the shoreline of [Rivington](../locations/rivington.md), then Tusgront remarks that she told him about the help they gave her and he allows entry without any dialogue checks. If [Jaheira](jaheira.md) is present, Tusgront will also let the party pass.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greataxe](https://bg3.wiki/wiki/Greataxe)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greataxe](../equipment/weapons/greataxe.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Rage: Wolf Heart](https://bg3.wiki/wiki/Rage:_Wolf_Heart) (Bonus Action + Rage Charge)
+[Rage: Wolf Heart](../features/actions/rage-wolf-heart.md) (Bonus Action + Rage Charge)
 
-Enter a [Rage](https://bg3.wiki/wiki/Rage:_Wolf_Heart_(condition)) so inciting it spurs on you allies.
+Enter a [Rage](../conditions/rage-wolf-heart-condition.md) so inciting it spurs on you allies.
 
-You can use [Inciting Howl](https://bg3.wiki/wiki/Inciting_Howl), and your allies have [Advantage](https://bg3.wiki/wiki/Advantage) on melee [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against enemies within 2 m (7 ft) of you.
+You can use [Inciting Howl](../features/actions/inciting-howl.md), and your allies have [Advantage](../core-rules/advantage.md) on melee [Attack Rolls](../core-rules/attacks.md) against enemies within 2 m (7 ft) of you.
 
 - Range: Self
 
-[Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack) (Action)
+[Reckless Attack](../features/actions/reckless-attack.md) (Action)
 
-Until your next turn, you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), but enemies also have advantage on attack rolls against you.
+Until your next turn, you have [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md), but enemies also have advantage on attack rolls against you.
 
 - Range: Normal weapon range
 
 ### Loot
 
-- [Guild Ring](https://bg3.wiki/wiki/Guild_Ring)
-- [Guild Hall Hatch Key](https://bg3.wiki/wiki/Guild_Hall_Hatch_Key)
-- [No More Social Calls](https://bg3.wiki/wiki/No_More_Social_Calls)
-- [Greataxe](https://bg3.wiki/wiki/Greataxe)
+- [Guild Ring](../equipment/rings/guild-ring.md)
+- [Guild Hall Hatch Key](../items/other/guild-hall-hatch-key.md)
+- [No More Social Calls](../items/books/no-more-social-calls.md)
+- [Greataxe](../equipment/weapons/greataxe.md)

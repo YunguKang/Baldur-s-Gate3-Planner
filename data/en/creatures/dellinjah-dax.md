@@ -38,15 +38,15 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Night Blade](https://bg3.wiki/wiki/Night_Blade)
+[Night Blade](night-blade.md)
 
 - Balanced
 - Explorer
@@ -104,12 +104,12 @@ Medium
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -163,12 +163,12 @@ Medium
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -222,12 +222,12 @@ Medium
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -243,23 +243,23 @@ Medium
 
 `Human_Cultist_Bhaal_NightBlade`
 
-**Night Blade Dellinjah Dax** is a human [Night Blade](https://bg3.wiki/wiki/Night_Blade) found in the Stone Lord's hideout in the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern) within the [Undercity](https://bg3.wiki/wiki/Undercity) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Night Blade Dellinjah Dax** is a human [Night Blade](night-blade.md) found in the Stone Lord's hideout in the [Abandoned Cistern](../locations/abandoned-cistern.md) within the [Undercity](../locations/undercity.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Involvement
 
-Dellinjah is part of the [Stone Lord's](https://bg3.wiki/wiki/Minsc) crew and can be found in his hideout. If the party solves the Sluice Gate puzzle or opens the gate with an [Athletics](https://bg3.wiki/wiki/Athletics) check, Dellinjah and the rest of the crew become hostile and attack the party once they reach the end of the tunnel.
+Dellinjah is part of the [Stone Lord's](minsc.md) crew and can be found in his hideout. If the party solves the Sluice Gate puzzle or opens the gate with an [Athletics](../core-rules/skills/athletics.md) check, Dellinjah and the rest of the crew become hostile and attack the party once they reach the end of the tunnel.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -267,15 +267,15 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Longbow](https://bg3.wiki/wiki/Longbow)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Longbow](../equipment/weapons/longbow.md)
 
 ### Allies
 
-- ['Jaheira'](https://bg3.wiki/wiki/Jaheira_(doppelganger))
-- [Aicir Tapol](https://bg3.wiki/wiki/Aicir_Tapol)
-- [Edward Tremby](https://bg3.wiki/wiki/Edward_Tremby)
-- [Minsc](https://bg3.wiki/wiki/Minsc)
-- [Notar Esojac](https://bg3.wiki/wiki/Notar_Esojac)
-- [Nov Shmoz](https://bg3.wiki/wiki/Nov_Shmoz)
-- [Snicker](https://bg3.wiki/wiki/Snicker)
+- ['Jaheira'](jaheira-doppelganger.md)
+- [Aicir Tapol](aicir-tapol.md)
+- [Edward Tremby](edward-tremby.md)
+- [Minsc](minsc.md)
+- [Notar Esojac](notar-esojac.md)
+- [Nov Shmoz](nov-shmoz.md)
+- [Snicker](snicker.md)

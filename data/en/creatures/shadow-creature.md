@@ -102,10 +102,10 @@ wiki_categories:
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
+- [**Shadowblend**](../features/passive/shadowblend.md)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -152,10 +152,10 @@ wiki_categories:
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
+- [**Shadowblend**](../features/passive/shadowblend.md)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -202,10 +202,10 @@ wiki_categories:
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
+- [**Shadowblend**](../features/passive/shadowblend.md)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Technical
 
@@ -235,26 +235,26 @@ A **Shadow** is an [undead](../races/undead.md) creature in *[Baldur's Gate 3](.
 
 ### Act Two
 
-The generic Shadow creature can be commonly encountered in [Act Two](../quests/acts/act-two.md). Due to their [Shadowblend](https://bg3.wiki/wiki/Shadowblend) passive feature, they cannot be seen unless illuminated by a light source.
+The generic Shadow creature can be commonly encountered in [Act Two](../quests/acts/act-two.md). Due to their [Shadowblend](../features/passive/shadowblend.md) passive feature, they cannot be seen unless illuminated by a light source.
 
 ## Combat
 
 ### Attacks and actions
 
-[Dark Currents](https://bg3.wiki/wiki/Dark_Currents) (Movement Speed)
+[Dark Currents](../features/actions/dark-currents.md) (Movement Speed)
 
 Dissolve into the ground and emerge from the shadows at a different location.
 
 - Range: 8 m (27 ft)
 - Recharge: Per turn
 
-[Necrotic Claws](https://bg3.wiki/wiki/Necrotic_Claws_(Shadow)) (Action)
+[Necrotic Claws](../features/actions/necrotic-claws-shadow.md) (Action)
 
 Lash out with cursed claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Strength Drain](https://bg3.wiki/wiki/Strength_Drain) (Action)
+[Strength Drain](../features/actions/strength-drain.md) (Action)
 
 Claw a foe's heart and possibly leech its [Strength](../core-rules/abilities/strength.md) by 3. The target dies if its Strength is reduced to 0.
 
@@ -265,4 +265,4 @@ If the target is in bright light or daylight, it makes its [Saving Throw](../cor
 
 ### Loot
 
-Rather than dropping loot, a Shadow leaves behind a [Shadow Vestige](https://bg3.wiki/wiki/Shadow_Vestige) on death that contains a trace of the life it led before it became transformed by the shadow curse. Each shadow drops a unique vestige. The contained memory is spoken by the game's narrator when the vestige is interacted with.
+Rather than dropping loot, a Shadow leaves behind a [Shadow Vestige](../world/shadow-vestige.md) on death that contains a trace of the life it led before it became transformed by the shadow curse. Each shadow drops a unique vestige. The contained memory is spoken by the game's narrator when the vestige is interacted with.

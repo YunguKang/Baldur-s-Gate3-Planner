@@ -32,21 +32,21 @@ wiki_categories:
 
 ### Faction
 
-[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+[Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 - Balanced
 - Tactician
@@ -91,7 +91,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -137,7 +137,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -153,7 +153,7 @@ wiki_categories:
 
 `Githyanki_Child`
 
-**Gha'an** is a member of a new githyanki generation hatched and raised in the Crèche Y'llek during [Act One](https://bg3.wiki/wiki/Act_One).
+**Gha'an** is a member of a new githyanki generation hatched and raised in the Crèche Y'llek during [Act One](../quests/acts/act-one.md).
 
 > “ When I'm older, I'm going to be strong and scary and powerful, just like the sa'varsh. „
 
@@ -163,6 +163,6 @@ wiki_categories:
 
 ### Act One
 
-Gha'an and several other githyanki youths and children are training in the Crèche [Classroom](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Classroom), watching their teacher, [Sa'varsh Kethk](https://bg3.wiki/wiki/Kethk), mock and kick [Youth Varrl](https://bg3.wiki/wiki/Varrl).
+Gha'an and several other githyanki youths and children are training in the Crèche [Classroom](../locations/creche-yllek.md), watching their teacher, [Sa'varsh Kethk](kethk.md), mock and kick [Youth Varrl](varrl.md).
 
 If interacting, Gha'an tries to shoo the party away, arguing that outsiders are not permitted to watch githyanki train. If the interacting party member is a githyanki, Gha'an claims they look far too old to be training with the students.

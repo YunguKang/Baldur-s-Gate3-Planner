@@ -56,7 +56,7 @@ Warriors of the Comet
 
 ### Archetype
 
-[Gish'ra (melee)](https://bg3.wiki/wiki/Gish'ra_(melee))
+[Gish'ra (melee)](gishra-melee.md)
 
 ### Class
 
@@ -126,7 +126,7 @@ Warriors of the Comet
 
 ## Conditions
 
-- [**Astral Gravity**](https://bg3.wiki/wiki/Astral_Gravity)Immune to [Falling damage](../core-rules/falling-damage.md) and [Jump](../features/actions/jump.md) distance is tripled.
+- [**Astral Gravity**](../conditions/astral-gravity.md)Immune to [Falling damage](../core-rules/falling-damage.md) and [Jump](../features/actions/jump.md) distance is tripled.
 
 ## Features
 
@@ -139,7 +139,7 @@ Warriors of the Comet
 - [**Martial Arts: Deft Strikes**](../features/passive/martial-arts-deft-strikes.md)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage, unless their normal damage is higher.
 - [**Martial Arts: Dextrous Attacks**](../features/passive/martial-arts-dextrous-attacks.md)Attacks with [Monk weapons](../classes/monk.md) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 - [**Slow Fall**](../features/passive/slow-fall.md)When you fall, you can use your reaction to gain [Resistance](../core-rules/resistances.md) to Falling damage.
 - [**Stillness of Mind**](../features/passive/stillness-of-mind-passive-feature.md)If [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md), automatically cast [Stillness of Mind](../features/actions/stillness-of-mind.md) to remove them.
 - [**Unarmoured Defence**](../features/passive/unarmoured-defence-monk.md)Your reflexes are as effective as any [armour](../equipment/armour/armour.md). While not wearing armour, you add your [Wisdom Modifier](../core-rules/abilities/wisdom.md) to your [Armour Class](../core-rules/armour-class.md).
@@ -202,7 +202,7 @@ Warriors of the Comet
 
 ## Conditions
 
-- [**Astral Gravity**](https://bg3.wiki/wiki/Astral_Gravity)Immune to [Falling damage](../core-rules/falling-damage.md) and [Jump](../features/actions/jump.md) distance is tripled.
+- [**Astral Gravity**](../conditions/astral-gravity.md)Immune to [Falling damage](../core-rules/falling-damage.md) and [Jump](../features/actions/jump.md) distance is tripled.
 
 ## Features
 
@@ -215,7 +215,7 @@ Warriors of the Comet
 - [**Martial Arts: Deft Strikes**](../features/passive/martial-arts-deft-strikes.md)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage, unless their normal damage is higher.
 - [**Martial Arts: Dextrous Attacks**](../features/passive/martial-arts-dextrous-attacks.md)Attacks with [Monk weapons](../classes/monk.md) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 - [**Slow Fall**](../features/passive/slow-fall.md)When you fall, you can use your reaction to gain [Resistance](../core-rules/resistances.md) to Falling damage.
 - [**Stillness of Mind**](../features/passive/stillness-of-mind-passive-feature.md)If [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md), automatically cast [Stillness of Mind](../features/actions/stillness-of-mind.md) to remove them.
 - [**Unarmoured Defence**](../features/passive/unarmoured-defence-monk.md)Your reflexes are as effective as any [armour](../equipment/armour/armour.md). While not wearing armour, you add your [Wisdom Modifier](../core-rules/abilities/wisdom.md) to your [Armour Class](../core-rules/armour-class.md).
@@ -278,7 +278,7 @@ Warriors of the Comet
 
 ## Conditions
 
-- [**Astral Gravity**](https://bg3.wiki/wiki/Astral_Gravity)Immune to [Falling damage](../core-rules/falling-damage.md) and [Jump](../features/actions/jump.md) distance is tripled.
+- [**Astral Gravity**](../conditions/astral-gravity.md)Immune to [Falling damage](../core-rules/falling-damage.md) and [Jump](../features/actions/jump.md) distance is tripled.
 
 ## Features
 
@@ -291,7 +291,7 @@ Warriors of the Comet
 - [**Martial Arts: Deft Strikes**](../features/passive/martial-arts-deft-strikes.md)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage, unless their normal damage is higher.
 - [**Martial Arts: Dextrous Attacks**](../features/passive/martial-arts-dextrous-attacks.md)Attacks with [Monk weapons](../classes/monk.md) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 - [**Slow Fall**](../features/passive/slow-fall.md)When you fall, you can use your reaction to gain [Resistance](../core-rules/resistances.md) to Falling damage.
 - [**Stillness of Mind**](../features/passive/stillness-of-mind-passive-feature.md)If [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md), automatically cast [Stillness of Mind](../features/actions/stillness-of-mind.md) to remove them.
 - [**Unarmoured Defence**](../features/passive/unarmoured-defence-monk.md)Your reflexes are as effective as any [armour](../equipment/armour/armour.md). While not wearing armour, you add your [Wisdom Modifier](../core-rules/abilities/wisdom.md) to your [Armour Class](../core-rules/armour-class.md).
@@ -336,7 +336,7 @@ Lir'i'c is always hostile and she and the rest of the honor guard must be defeat
 
 [Ki Resonation: Blast](../features/actions/ki-resonation-blast.md) (Ki Point)
 
-Detonate the ki of a creature [Resonating](https://bg3.wiki/wiki/Resonating_Ki_(condition)) with you, hitting the creature and all creatures other than party members and summoned creatures within 5 m (17 ft) of it.
+Detonate the ki of a creature [Resonating](../conditions/resonating-ki-condition.md) with you, hitting the creature and all creatures other than party members and summoned creatures within 5 m (17 ft) of it.
 
 The resulting explosion causes any nearby creatures Resonating with you to also detonate.
 
@@ -347,7 +347,7 @@ The resulting explosion causes any nearby creatures Resonating with you to also 
 
 [Ki Resonation: Punch](../features/actions/ki-resonation-punch.md) (Action)
 
-Hit a creature with your bare fists, making the ki in its body [Resonate](https://bg3.wiki/wiki/Resonating_Ki_(condition)) with yours.
+Hit a creature with your bare fists, making the ki in its body [Resonate](../conditions/resonating-ki-condition.md) with yours.
 
 You can then make this ki explode with [Ki Resonation: Blast](../features/actions/ki-resonation-blast.md).
 
@@ -355,7 +355,7 @@ You can then make this ki explode with [Ki Resonation: Blast](../features/action
 
 [Ki Resonation: Punch (Bonus Action)](../features/actions/ki-resonation-punch-bonus-action.md) (Bonus Action)
 
-Hit a creature with your bare fists, making the ki in its body [Resonate](https://bg3.wiki/wiki/Resonating_Ki_(condition)) with yours.
+Hit a creature with your bare fists, making the ki in its body [Resonate](../conditions/resonating-ki-condition.md) with yours.
 
 You can then make this ki explode with [Ki Resonation: Blast](../features/actions/ki-resonation-blast.md).
 
@@ -367,7 +367,7 @@ Move without triggering [Opportunity Attacks](../features/passive/opportunity-at
 
 - Range: Self
 
-[Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike_(Monk)) (Bonus Action)
+[Unarmed Strike](../features/actions/unarmed-strike-monk.md) (Bonus Action)
 
 Swiftly strike an enemy as a bonus action.
 
@@ -379,9 +379,9 @@ Swiftly strike an enemy as a bonus action.
 
 ### Allies
 
-- [G'imre](https://bg3.wiki/wiki/G'imre)
-- [K'i'lar](https://bg3.wiki/wiki/K'i'lar)
-- [M'i'hayk](https://bg3.wiki/wiki/M'i'hayk)
-- [Mir'ic](https://bg3.wiki/wiki/Mir'ic)
-- [Sh'ari](https://bg3.wiki/wiki/Sh'ari)
-- [Verik](https://bg3.wiki/wiki/Verik)
+- [G'imre](gimre.md)
+- [K'i'lar](kilar.md)
+- [M'i'hayk](mihayk.md)
+- [Mir'ic](miric.md)
+- [Sh'ari](shari.md)
+- [Verik](verik.md)

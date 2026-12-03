@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Male
 
 `None`
 
-**Bosun Sharley** is a human bosun (officer) responsible for unloading a boat in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Bosun Sharley** is a human bosun (officer) responsible for unloading a boat in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ The dock's going to sink into the harbour before we get this tub unloaded. „
 
@@ -220,7 +220,7 @@ Male
 
 ### Act Three
 
-Sharley is on a boat in the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks), complaining about being stuck with [Kadugan](https://bg3.wiki/wiki/Kadugan) and [Listless](https://bg3.wiki/wiki/Listless) not moving the cargo. However, the cargo is quite heavy and they both make frequent complaints to Sharley.
+Sharley is on a boat in the [Grey Harbour Docks](../locations/grey-harbour-docks.md), complaining about being stuck with [Kadugan](kadugan.md) and [Listless](listless.md) not moving the cargo. However, the cargo is quite heavy and they both make frequent complaints to Sharley.
 
 ## Idle banter
 

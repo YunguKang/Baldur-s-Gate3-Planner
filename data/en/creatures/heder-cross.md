@@ -31,25 +31,25 @@ wiki_categories:
 
 ### Family
 
-[Thalita Cross](https://bg3.wiki/wiki/Thalita_Cross) (mother)
+[Thalita Cross](thalita-cross.md) (mother)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -99,7 +99,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -145,7 +145,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -191,7 +191,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -215,7 +215,7 @@ wiki_categories:
 
 `BG_Child`
 
-**Heder Cross** is a [human](https://bg3.wiki/wiki/Human) child gawking at the elementals inside the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) shop in the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Heder Cross** is a [human](../races/human.md) child gawking at the elementals inside the [Sorcerous Sundries](../locations/sorcerous-sundries.md) shop in the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ You look like you could drink an entire water elemental in one go! „
 
@@ -225,7 +225,7 @@ wiki_categories:
 
 ### Act Three
 
-Heder Cross, together with his mother [Thalita Cross](https://bg3.wiki/wiki/Thalita_Cross), are observing the water and lava elementals exposed in the hall of the magic shop. While doing so they discuss the elementals and some petty household problems.
+Heder Cross, together with his mother [Thalita Cross](thalita-cross.md), are observing the water and lava elementals exposed in the hall of the magic shop. While doing so they discuss the elementals and some petty household problems.
 
 If spoken with, Heder tells the interacting party member he would like to have an elemental as a pet. He promises that if this happens, he will not let the new pet die *"like a goldfish"*.
 

@@ -92,7 +92,7 @@ wiki_categories:
 
 ## Features
 
-- [**Ablaze**](https://bg3.wiki/wiki/Ablaze)Leaves behind a [fire surface](../core-rules/surfaces/fire-surface.md) and deals 2d6 [fire](../core-rules/damage-types/fire.md) to nearby creatures. Can be toggled.
+- [**Ablaze**](../features/passive/ablaze.md)Leaves behind a [fire surface](../core-rules/surfaces/fire-surface.md) and deals 2d6 [fire](../core-rules/damage-types/fire.md) to nearby creatures. Can be toggled.
 
 ## Explorer Difficulty Stats
 
@@ -134,7 +134,7 @@ wiki_categories:
 
 ## Features
 
-- [**Ablaze**](https://bg3.wiki/wiki/Ablaze)Leaves behind a [fire surface](../core-rules/surfaces/fire-surface.md) and deals 2d6 [fire](../core-rules/damage-types/fire.md) to nearby creatures. Can be toggled.
+- [**Ablaze**](../features/passive/ablaze.md)Leaves behind a [fire surface](../core-rules/surfaces/fire-surface.md) and deals 2d6 [fire](../core-rules/damage-types/fire.md) to nearby creatures. Can be toggled.
 
 **Flaming Spheres** are Elementals that can be conjured by spellcasters using the spell [Flaming Sphere](../spells/level-2/flaming-sphere.md).
 
@@ -142,7 +142,7 @@ wiki_categories:
 
 ### Attacks and actions
 
-[Ram](https://bg3.wiki/wiki/Ram) (Bonus Action)
+[Ram](../features/actions/ram.md) (Bonus Action)
 
 Slam into an enemy creature or object. On a successful save, the target still takes half damage.
 

@@ -34,7 +34,7 @@ Male
 
 ### Faction
 
-[House of Hope](https://bg3.wiki/wiki/House_of_Hope)
+[House of Hope](../locations/house-of-hope.md)
 
 ## Stats
 
@@ -44,15 +44,15 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-orc](https://bg3.wiki/wiki/Half-orc)
+[Half-orc](../races/half-orc.md)
 
 ### Archetype
 
-[Eternal Debtor](https://bg3.wiki/wiki/Eternal_Debtor)
+[Eternal Debtor](eternal-debtor.md)
 
 - Balanced
 - Explorer
@@ -106,8 +106,8 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Forever Indebted**](https://bg3.wiki/wiki/Forever_Indebted_(passive_feature))Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Forever Indebted**](../features/passive/forever-indebted-passive-feature.md)Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
 
 ## Explorer Difficulty Stats
 
@@ -157,8 +157,8 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Forever Indebted**](https://bg3.wiki/wiki/Forever_Indebted_(passive_feature))Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Forever Indebted**](../features/passive/forever-indebted-passive-feature.md)Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
 
 ## Tactician Difficulty Stats
 
@@ -208,8 +208,8 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Forever Indebted**](https://bg3.wiki/wiki/Forever_Indebted_(passive_feature))Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Forever Indebted**](../features/passive/forever-indebted-passive-feature.md)Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
 
 ## Technical
 
@@ -233,7 +233,7 @@ Medium
 
 `None`
 
-**Shameful Eternal Debtor** is an [Eternal Debtor](https://bg3.wiki/wiki/Eternal_Debtor) bound in servitude to [Raphael](https://bg3.wiki/wiki/Raphael).
+**Shameful Eternal Debtor** is an [Eternal Debtor](eternal-debtor.md) bound in servitude to [Raphael](raphael.md).
 
 > “ Don't look at me... don't look at me. „
 
@@ -243,16 +243,16 @@ Medium
 
 ### Act Three
 
-The Shameful Eternal Debtor is within the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) at X: -6495 Y: 2952. He rambles to himself and sobs.
+The Shameful Eternal Debtor is within the [House of Hope](../locations/house-of-hope.md) at X: -6495 Y: 2952. He rambles to himself and sobs.
 
 ## Combat
 
 ### Attacks and actions
 
-[Forever Indebted](https://bg3.wiki/wiki/Forever_Indebted)
+[Forever Indebted](../features/actions/forever-indebted.md)
 
 On dying, explode and reincarnate as another fiendish creature - the debt must be paid, even in death.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 - AoE: 4 m (13 ft) Radius

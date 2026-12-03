@@ -35,25 +35,25 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Tracker](https://bg3.wiki/wiki/Goblin_Tracker)
+[Goblin Tracker](goblin-tracker.md)
 
 - Balanced
 - Explorer
@@ -108,8 +108,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -159,8 +159,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -210,9 +210,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -262,9 +262,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -288,7 +288,7 @@ Female
 
 `GOB_Goblin_Generic`
 
-**Tracker Slice** orders her subordinates to loot [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Tracker Slice** orders her subordinates to loot [Blighted Village](../meta/blighted-village.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Keep your paws to yourself, and I won't cut 'em off. „
 
@@ -298,17 +298,17 @@ Female
 
 ### Act One
 
-Tracker Slice is near the south entrance of Blighted Village with [Brek](https://bg3.wiki/wiki/Brek) and a [goblin warrior](https://bg3.wiki/wiki/Goblin_Warrior). The other goblins are struggling to find any valuables, but Slice insists that they continue searching.
+Tracker Slice is near the south entrance of Blighted Village with [Brek](brek.md) and a [goblin warrior](goblin-warrior.md). The other goblins are struggling to find any valuables, but Slice insists that they continue searching.
 
 ## Combat
 
 ### Attacks and actions
 
-[Nimble Escape](https://bg3.wiki/wiki/Nimble_Escape) (Bonus Action)
+[Nimble Escape](../features/actions/nimble-escape.md) (Bonus Action)
 
-Retreat safely: moving won't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+Retreat safely: moving won't provoke [Opportunity Attacks](../features/passive/opportunity-attack.md).
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Goblin Bow](../equipment/weapons/goblin-bow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -316,7 +316,7 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow)
+- [Goblin Bow](../equipment/weapons/goblin-bow.md)
 
 ## Idle banter
 

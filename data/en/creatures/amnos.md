@@ -41,7 +41,7 @@ Male
 
 ### Faction
 
-[Zhentarim](https://bg3.wiki/wiki/Zhentarim)
+[Zhentarim](../lore/zhentarim.md)
 
 ### Occupation
 
@@ -51,15 +51,15 @@ Merchant
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -105,11 +105,11 @@ Merchant
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -151,11 +151,11 @@ Merchant
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -197,11 +197,11 @@ Merchant
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -221,25 +221,25 @@ Merchant
 
 `PLA_Corpse_Zhent`
 
-**Amnos**, named in-game as **Dead Caravan Agent**, was a human merchant who died along the [Risen Road](https://bg3.wiki/wiki/Risen_Road) during [Act One](https://bg3.wiki/wiki/Act_One), near the [bloated hyenas](https://bg3.wiki/wiki/Bloated_Hyena).
+**Amnos**, named in-game as **Dead Caravan Agent**, was a human merchant who died along the [Risen Road](../locations/the-risen-road.md) during [Act One](../quests/acts/act-one.md), near the [bloated hyenas](bloated-hyena.md).
 
 ## Involvement
 
 ### Act One
 
-Amnos' corpse is along the Risen Road near the bloated hyenas at X: 27 Y: 525. Using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) reveals that he was traveling with the Zhentarim shipment caravan when they were attacked by [gnolls](https://bg3.wiki/wiki/Gnoll). [Rugan](https://bg3.wiki/wiki/Rugan) fled north with the chest, leaving Amnos behind to his fate.
+Amnos' corpse is along the Risen Road near the bloated hyenas at X: 27 Y: 525. Using [Speak with Dead](../spells/level-3/speak-with-dead.md) reveals that he was traveling with the Zhentarim shipment caravan when they were attacked by [gnolls](../races/gnoll.md). [Rugan](rugan.md) fled north with the chest, leaving Amnos behind to his fate.
 
 ## Loot
 
-- [Shipment Orders](https://bg3.wiki/wiki/Shipment_Orders)
+- [Shipment Orders](../items/books/shipment-orders.md)
 
 ## Related quests
 
-- [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment)
+- [Find the Missing Shipment](../quests/find-the-missing-shipment.md)
 
 ## Speak with Dead
 
-Amnos can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Amnos can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 
@@ -255,7 +255,7 @@ Amnos can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_D
 
 - Where were you heading?
   -
-    - **Dead Caravan Agent**: [Tavern](https://bg3.wiki/wiki/Waukeen%27s_Rest)... [hideout](https://bg3.wiki/wiki/Zhentarim_Hideout)... secret...
+    - **Dead Caravan Agent**: [Tavern](../locations/waukeens-rest.md)... [hideout](../locations/zhentarim-basement.md)... secret...
 
 - What were you carrying in the wagons?
   -
@@ -267,9 +267,9 @@ Amnos can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_D
           -
             - **Dead Caravan Agent**: Lucky... son of a...
 
-- Who is '[NF](https://bg3.wiki/wiki/Nine-Fingers_Keene)'?
+- Who is '[NF](nine-fingers-keene.md)'?
   -
-    - **Dead Caravan Agent**: Boss... [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)... [the Guild](https://bg3.wiki/wiki/The_Guild)...
+    - **Dead Caravan Agent**: Boss... [Baldur's Gate](../locations/baldurs-gate.md)... [the Guild](../lore/the-guild.md)...
 
 ## Notes and references
 

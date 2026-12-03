@@ -37,21 +37,21 @@ Assistant
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -101,7 +101,7 @@ Assistant
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -147,7 +147,7 @@ Assistant
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -193,7 +193,7 @@ Assistant
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -209,7 +209,7 @@ Assistant
 
 `Human_Commoner`
 
-**Phlanders Hort** is an assistant employee in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Phlanders Hort** is an assistant employee in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ I'm ever so glad Master Figaro was saved - I'd have been out of a job otherwise! „
 
@@ -219,7 +219,7 @@ Assistant
 
 ### Act Three
 
-Phlanders Hort is employed by [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood) at [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique) in the [Lower City](https://bg3.wiki/wiki/Lower_City). If [Dolor](https://bg3.wiki/wiki/Dolor) escapes at the Wine Festival, he travels to the shop to kill Figaro, who is one of his murder targets in the quest [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders). If Figaro is killed, Phlanders takes his place as a [trader](https://bg3.wiki/wiki/Trader). Before and after this assassination attempt, he is mostly discussing slogans with fellow shop assistant [Bobula Hanvers](https://bg3.wiki/wiki/Bobula_Hanvers).
+Phlanders Hort is employed by [Figaro Pennygood](figaro-pennygood.md) at [Facemaker's Boutique](../locations/facemakers-boutique.md) in the [Lower City](../locations/lower-city.md). If [Dolor](dolor.md) escapes at the Wine Festival, he travels to the shop to kill Figaro, who is one of his murder targets in the quest [Investigate the Murders](../quests/investigate-the-murders.md). If Figaro is killed, Phlanders takes his place as a [trader](../core-rules/traders.md). Before and after this assassination attempt, he is mostly discussing slogans with fellow shop assistant [Bobula Hanvers](bobula-hanvers.md).
 
 ## Store
 
@@ -227,11 +227,11 @@ Phlanders Hort is employed by [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pe
 
 ## Notable loot
 
-- [Facemaker Fashion Basement Key](https://bg3.wiki/wiki/Facemaker_Fashion_Basement_Key)
+- [Facemaker Fashion Basement Key](../items/other/facemaker-fashion-basement-key.md)
 
 ## Related quests
 
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
+- [Investigate the Murders](../quests/investigate-the-murders.md)
 
 ## Idle banter
 

@@ -35,21 +35,21 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 - Balanced
 - Explorer
@@ -108,12 +108,12 @@ Female
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -167,12 +167,12 @@ Female
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -226,13 +226,13 @@ Female
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -286,13 +286,13 @@ Female
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -316,19 +316,19 @@ Female
 
 `GOB_Goblin_Generic`
 
-**Gribbo** is a goblin in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) during [Act One](https://bg3.wiki/wiki/Act_One). She is the proud owner of her new 'pigeon': the writer [Volo](https://bg3.wiki/wiki/Volo).
+**Gribbo** is a goblin in the [Goblin Camp](../locations/goblin-camp.md) during [Act One](../quests/acts/act-one.md). She is the proud owner of her new 'pigeon': the writer [Volo](volo.md).
 
 > “ Don't go botherin' my pigeon! He's mine. „
 
-— Gribbo, when approaching the captured [Volo](https://bg3.wiki/wiki/Volo)
+— Gribbo, when approaching the captured [Volo](volo.md)
 
 ## Involvement
 
 ### Act One
 
-When the party first arrives in the Goblin Camp, Volo is onstage. Gribbo has forced Volo to entertain the revellers with his singing, which is received with mixed reactions. If a party member speaks to Volo, he stumbles on his lines. Gribbo then becomes upset that they 'broke' her pigeon, and forces him to return to the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum).
+When the party first arrives in the Goblin Camp, Volo is onstage. Gribbo has forced Volo to entertain the revellers with his singing, which is received with mixed reactions. If a party member speaks to Volo, he stumbles on his lines. Gribbo then becomes upset that they 'broke' her pigeon, and forces him to return to the [Shattered Sanctum](../locations/shattered-sanctum.md).
 
-To complete [Rescue Volo](https://bg3.wiki/wiki/Rescue_Volo), the player character must convince her to release him or circumvent her through other means.
+To complete [Rescue Volo](../quests/rescue-volo.md), the player character must convince her to release him or circumvent her through other means.
 
 [1]
 
@@ -343,7 +343,7 @@ To complete [Rescue Volo](https://bg3.wiki/wiki/Rescue_Volo), the player charact
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -351,16 +351,16 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Cage Key (Gribbo)](https://bg3.wiki/wiki/Cage_Key_(Gribbo))
-- [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+- [Cage Key (Gribbo)](../items/other/cage-key-gribbo.md)
+- [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 ## Related literature
 
-- [Dearest Elminster](https://bg3.wiki/wiki/Dearest_Elminster)
+- [Dearest Elminster](../items/books/dearest-elminster.md)
 
 ## Related quests
 
-- [Rescue Volo](https://bg3.wiki/wiki/Rescue_Volo)
+- [Rescue Volo](../quests/rescue-volo.md)
 
 ## Notes and references
 

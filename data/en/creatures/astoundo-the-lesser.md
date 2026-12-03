@@ -36,19 +36,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -144,7 +144,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -190,7 +190,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -214,7 +214,7 @@ Male
 
 `LOW_Wizard_Weak`
 
-**Astoundo the Lesser** is performing a show with two wizards in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Astoundo the Lesser** is performing a show with two wizards in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Yeah! I mean, yea, verily, behold and stuff! Just like Astoundo the Greater says! „
 
@@ -224,4 +224,4 @@ Male
 
 ### Act Three
 
-Astoundo the Lesser performs in the plaza outside of [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) with [Astoundo the Greater](https://bg3.wiki/wiki/Astoundo_the_Greater) and [Salamander](https://bg3.wiki/wiki/Salamander). The group rotate between several spells including [Blade Ward](https://bg3.wiki/wiki/Blade_Ward), [Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights), [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt), [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion), [Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost), and [Thaumaturgy](https://bg3.wiki/wiki/Thaumaturgy).
+Astoundo the Lesser performs in the plaza outside of [Sorcerous Sundries](../locations/sorcerous-sundries.md) with [Astoundo the Greater](astoundo-the-greater.md) and [Salamander](salamander.md). The group rotate between several spells including [Blade Ward](../spells/level-0/blade-ward.md), [Dancing Lights](../spells/level-0/dancing-lights.md), [Fire Bolt](../spells/level-0/fire-bolt.md), [Minor Illusion](../spells/level-0/minor-illusion.md), [Ray of Frost](../spells/level-0/ray-of-frost.md), and [Thaumaturgy](../spells/level-0/thaumaturgy.md).

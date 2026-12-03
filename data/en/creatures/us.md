@@ -63,7 +63,7 @@ wiki_categories:
 
 [Intellect Devourer](intellect-devourer.md)
 
-**Us** is an [Intellect Devourer](intellect-devourer.md) and possible [Attached Follower](https://bg3.wiki/wiki/Attached_Follower) which is in the [Prologue](../quests/escape-the-nautiloid.md) of *[Baldur's Gate 3](../meta/baldurs-gate-3.md)* aboard the [Nautiloid](../locations/nautiloid.md), trapped inside the head of an Elf named [Myrnath](https://bg3.wiki/wiki/Myrnath).
+**Us** is an [Intellect Devourer](intellect-devourer.md) and possible [Attached Follower](https://bg3.wiki/wiki/Attached_Follower) which is in the [Prologue](../quests/escape-the-nautiloid.md) of *[Baldur's Gate 3](../meta/baldurs-gate-3.md)* aboard the [Nautiloid](../locations/nautiloid.md), trapped inside the head of an Elf named [Myrnath](myrnath.md).
 
 > “ Us. We are us. „
 
@@ -82,7 +82,7 @@ Us is trapped inside Myrnath, who is strapped to a chair with the top of his sku
 - [STRENGTH] *Break the skull.* (DC 10)
 - [DEXTERITY] *Gently prise the brain from the skull.* (DC 10)
 
-Passing an [Ability Check](../core-rules/abilities.md) frees it. If freed, it receives the [Newborn](https://bg3.wiki/wiki/Newborn) condition for 10 turns after, temporarily lowering its max HP and AC.
+Passing an [Ability Check](../core-rules/abilities.md) frees it. If freed, it receives the [Newborn](../conditions/newborn.md) condition for 10 turns after, temporarily lowering its max HP and AC.
 
 After the Devourer is freed, the interacting party member notices an opportunity to cripple it:
 
@@ -92,9 +92,9 @@ After the Devourer is freed, the interacting party member notices an opportunity
 - [DARK URGE] [DEXTERITY] *Imagine a brain full of holes. A brain like your own.* (DC 15)
 - *Spare the creature - any injuries might weaken it.*
 
-If one of the above checks are passed, Us becomes [Lobotomised](https://bg3.wiki/wiki/Lobotomised), reducing its [Intelligence](../core-rules/abilities/intelligence.md) from 12 to 8, and its movement from 9 m (30 ft) to 6 m (20 ft). This condition is permanent and cuts Us from the rest of the hive mind, allowing it to attack other Intellect Devourers on the nautiloid without turning Us hostile. If the dexterity check is failed, Us flees instead, turning it and all other Intellect Devourers hostile.
+If one of the above checks are passed, Us becomes [Lobotomised](../conditions/lobotomised.md), reducing its [Intelligence](../core-rules/abilities/intelligence.md) from 12 to 8, and its movement from 9 m (30 ft) to 6 m (20 ft). This condition is permanent and cuts Us from the rest of the hive mind, allowing it to attack other Intellect Devourers on the nautiloid without turning Us hostile. If the dexterity check is failed, Us flees instead, turning it and all other Intellect Devourers hostile.
 
-Once freed, Us urges the interacting party member toward the [Helm](../quests/escape-the-nautiloid.md). They can tell Us to go away, attack it, or ask it to join the party. If the party enter the Helm Room of the Nautiloid, the [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(creature)) there orders them to connect the transponder. If Us is the only one to enter the room, the mind flayer has specific dialogue ordering Us to find a thrall instead.
+Once freed, Us urges the interacting party member toward the [Helm](../quests/escape-the-nautiloid.md). They can tell Us to go away, attack it, or ask it to join the party. If the party enter the Helm Room of the Nautiloid, the [Mind Flayer](mind-flayer-creature.md) there orders them to connect the transponder. If Us is the only one to enter the room, the mind flayer has specific dialogue ordering Us to find a thrall instead.
 
 Us disappears after the nautiloid crash at the end of the Prologue.
 
@@ -116,7 +116,7 @@ Us (Prologue) • Balanced<br>• Explorer<br>• Tactician Balanced Difficulty 
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Intellect_Devourer)) (Action)
+[Claws](../features/actions/claws-intellect-devourer.md) (Action)
 
 Lash out with deadly claws.
 
@@ -126,7 +126,7 @@ Us (Act Two) • Balanced<br>• Explorer Balanced Difficulty StatsLevel 4HP 55A
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Us)) (Action)
+[Claws](../features/actions/claws-us.md) (Action)
 
 Lash out with deadly claws.
 
@@ -139,20 +139,20 @@ Consume a creature's mind. If its [Intelligence](../core-rules/abilities/intelli
 - [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Synaptic Discharge](https://bg3.wiki/wiki/Synaptic_Discharge_(Us)) (Action)
+[Synaptic Discharge](../features/actions/synaptic-discharge-us.md) (Action)
 
 Expel a wave of telepathic energy.
 
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-Us (Lobotomised) • Balanced<br>• Explorer Balanced Difficulty StatsLevel 4HP 41AC 12Initiative +2Proficiency +2Casting DC 9 (Intelligence)Movement 6 m (20 ft)Weight 20 kg (40 lb)Ability scores STR DEX CON INT WIS CHA 6<br>(-2) 14<br>(+2) 13<br>(+1) 8<br>(-1) 8<br>(-1) 10<br>(0)Saving throws STR DEX CON INT WIS CHA -2 +2 +1 -1 -1 0Conditions• [**Lobotomised**](https://bg3.wiki/wiki/Lobotomised)Us is still suffering from the crippling injury you inflicted all that time ago...Features• [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.<br>• [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.<br>• [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach. Explorer Difficulty StatsLevel 4HP 62AC 12Initiative +2Proficiency +4Casting DC 11 (Intelligence)Movement 6 m (20 ft)Weight 20 kg (40 lb)Ability scores STR DEX CON INT WIS CHA 6<br>(-2) 14<br>(+2) 13<br>(+1) 8<br>(-1) 8<br>(-1) 10<br>(0)Saving throws **STR** **DEX** **CON** **INT** **WIS** **CHA** **+2** **+6** **+5** **+3** **+3** **+4**Conditions• [**Lobotomised**](https://bg3.wiki/wiki/Lobotomised)Us is still suffering from the crippling injury you inflicted all that time ago...Features• [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.<br>• [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.<br>• [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach. TechnicalUID `Intellect_Devourer_PlayerWildshape`UUID `27b9089b-9aef-44e9-aaf7-100e3e320823`Stats `IntellectDevourer_US`
+Us (Lobotomised) • Balanced<br>• Explorer Balanced Difficulty StatsLevel 4HP 41AC 12Initiative +2Proficiency +2Casting DC 9 (Intelligence)Movement 6 m (20 ft)Weight 20 kg (40 lb)Ability scores STR DEX CON INT WIS CHA 6<br>(-2) 14<br>(+2) 13<br>(+1) 8<br>(-1) 8<br>(-1) 10<br>(0)Saving throws STR DEX CON INT WIS CHA -2 +2 +1 -1 -1 0Conditions• [**Lobotomised**](../conditions/lobotomised.md)Us is still suffering from the crippling injury you inflicted all that time ago...Features• [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.<br>• [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.<br>• [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach. Explorer Difficulty StatsLevel 4HP 62AC 12Initiative +2Proficiency +4Casting DC 11 (Intelligence)Movement 6 m (20 ft)Weight 20 kg (40 lb)Ability scores STR DEX CON INT WIS CHA 6<br>(-2) 14<br>(+2) 13<br>(+1) 8<br>(-1) 8<br>(-1) 10<br>(0)Saving throws **STR** **DEX** **CON** **INT** **WIS** **CHA** **+2** **+6** **+5** **+3** **+3** **+4**Conditions• [**Lobotomised**](../conditions/lobotomised.md)Us is still suffering from the crippling injury you inflicted all that time ago...Features• [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.<br>• [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.<br>• [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach. TechnicalUID `Intellect_Devourer_PlayerWildshape`UUID `27b9089b-9aef-44e9-aaf7-100e3e320823`Stats `IntellectDevourer_US`
 
 ### Attacks and actions
 
-If Us is [Lobotomised](https://bg3.wiki/wiki/Lobotomised) in the prologue, it is significantly weakened in Act Two if kept and summoned as a familiar; its ability scores, hit points, movement speed, resistances, and actions all are impacted.
+If Us is [Lobotomised](../conditions/lobotomised.md) in the prologue, it is significantly weakened in Act Two if kept and summoned as a familiar; its ability scores, hit points, movement speed, resistances, and actions all are impacted.
 
-[Claws](https://bg3.wiki/wiki/Claws_(Intellect_Devourer)) (Action)
+[Claws](../features/actions/claws-intellect-devourer.md) (Action)
 
 Lash out with deadly claws.
 
@@ -165,7 +165,7 @@ Consume a creature's mind. If its [Intelligence](../core-rules/abilities/intelli
 - [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Synaptic Discharge](https://bg3.wiki/wiki/Synaptic_Discharge) (Action)
+[Synaptic Discharge](../features/actions/synaptic-discharge.md) (Action)
 
 Expel a wave of telepathic energy.
 
@@ -183,4 +183,4 @@ Expel a wave of telepathic energy.
 
 ## Bugs
 
-- After being summoned with [Conjure Us](https://bg3.wiki/wiki/Conjure_Us), the Attack button is present in dialog when conversing with it, though the button has no effect.
+- After being summoned with [Conjure Us](../spells/level-0/conjure-us.md), the Attack button is present in dialog when conversing with it, though the button has no effect.

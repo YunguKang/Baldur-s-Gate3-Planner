@@ -23,7 +23,7 @@ wiki_categories:
 
 # Worg
 
-> See also: [Worg (white)](https://bg3.wiki/wiki/Worg_(white))
+> See also: [Worg (white)](worg-white.md)
 
 ## Worg
 
@@ -193,15 +193,15 @@ Worgs are more sentient than the average animal and are capable of rudimentary s
 
 Goblins use the catch-all term 'worg-meat' to describe any variety of meat fed to them. This often includes those who fall in battle with goblins[5] or are taken prisoner[6].
 
-The goblin tribe in [Act One](../quests/acts/act-one.md) have a pack of worgs, including [Klaw](https://bg3.wiki/wiki/Klaw) and her litter: [Small Klaw](https://bg3.wiki/wiki/Small_Klaw), [Ferr](https://bg3.wiki/wiki/Ferr), and [Tale](https://bg3.wiki/wiki/Tale). Ferr and Tale are in the Worg Pens in the cell next to [Halsin](halsin.md) and are driven mad with excitement.[7]
+The goblin tribe in [Act One](../quests/acts/act-one.md) have a pack of worgs, including [Klaw](klaw.md) and her litter: [Small Klaw](small-klaw.md), [Ferr](ferr.md), and [Tale](tale.md). Ferr and Tale are in the Worg Pens in the cell next to [Halsin](halsin.md) and are driven mad with excitement.[7]
 
-[Goblin Sharp-Eyes](https://bg3.wiki/wiki/Goblin_Sharp-Eye) can summon Worgs using the [Worg Companion](https://bg3.wiki/wiki/Worg_Companion) ability. These summoned variants disappear once the summoner is defeated.
+[Goblin Sharp-Eyes](goblin-sharp-eye.md) can summon Worgs using the [Worg Companion](../features/actions/worg-companion.md) ability. These summoned variants disappear once the summoner is defeated.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Wolf)) (Action)
+[Bite](../features/actions/bite-wolf.md) (Action)
 
 Bite a target.
 
@@ -213,14 +213,14 @@ Bite a target.
 
 ## Named Worgs
 
-- [Ferr](https://bg3.wiki/wiki/Ferr)
-- [Klaw](https://bg3.wiki/wiki/Klaw)
-- [Small Klaw](https://bg3.wiki/wiki/Small_Klaw)
-- [Tale](https://bg3.wiki/wiki/Tale)
+- [Ferr](ferr.md)
+- [Klaw](klaw.md)
+- [Small Klaw](small-klaw.md)
+- [Tale](tale.md)
 
 ## Related literature
 
-- [Guide to Taming Worgs](https://bg3.wiki/wiki/Guide_to_Taming_Worgs)
+- [Guide to Taming Worgs](../items/books/guide-to-taming-worgs.md)
 
 ## Notes and references
 

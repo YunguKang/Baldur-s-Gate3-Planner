@@ -37,15 +37,15 @@ Female
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -99,7 +99,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -149,7 +149,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -199,7 +199,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -219,7 +219,7 @@ Female
 
 `BG_Child`
 
-**Dolia** is a [human](https://bg3.wiki/wiki/Human) child. She is at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Dolia** is a [human](../races/human.md) child. She is at the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Why? „
 
@@ -227,4 +227,4 @@ Female
 
 ## Involvement
 
-Dolia is visiting the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington). She is a member of the audience near the stage where [Dribbles](https://bg3.wiki/wiki/Dribbles) is doing a comedy routine, and flees once combat starts.
+Dolia is visiting the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md). She is a member of the audience near the stage where [Dribbles](dribbles.md) is doing a comedy routine, and flees once combat starts.

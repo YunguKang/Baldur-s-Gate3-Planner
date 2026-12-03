@@ -37,7 +37,7 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ### Occupation
 
@@ -47,15 +47,15 @@ Guard
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -63,11 +63,11 @@ Guard
 
 ### Class
 
-[Paladin](https://bg3.wiki/wiki/Paladin)
+[Paladin](../classes/paladin.md)
 
 ### Subclass
 
-[Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance)
+[Oath of Vengeance](../classes/subclasses/oath-of-vengeance.md)
 
 - Balanced
 - Explorer
@@ -130,16 +130,16 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -198,16 +198,16 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -266,17 +266,17 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Relentless Avenger**](https://bg3.wiki/wiki/Relentless_Avenger)If you hit an enemy with an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), your [movement speed](https://bg3.wiki/wiki/Movement_Speed) increases by 4.5 m (15 ft) on your next turn.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Relentless Avenger**](../features/passive/relentless-avenger.md)If you hit an enemy with an [Opportunity Attack](../features/passive/opportunity-attack.md), your [movement speed](../core-rules/resources.md) increases by 4.5 m (15 ft) on your next turn.
 
 ## Technical
 
@@ -300,7 +300,7 @@ Guard
 
 `MOO_Cultist`
 
-**Zealot Brinn** is on the ground floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), and greets newcomers there.
+**Zealot Brinn** is on the ground floor of [Moonrise Towers](../locations/moonrise-towers.md), and greets newcomers there.
 
 > “ Welcome, True Soul. The Disciple will have work for you, I expect. So much to be done. „
 
@@ -312,67 +312,67 @@ Guard
 
 #### Moonrise Towers
 
-Brinn greets the party when they enter Moonrise Towers, remarks on their being [True Souls](https://bg3.wiki/wiki/True_Soul), and adds that [Disciple Z'rell](https://bg3.wiki/wiki/Z%27rell) would want to see them. If he is spoken with, he nudges them towards the audience chamber and throne room, where Z'rell is. He mentions Z'rell will find work for the party.
+Brinn greets the party when they enter Moonrise Towers, remarks on their being [True Souls](../unsorted/absolute.md), and adds that [Disciple Z'rell](zrell.md) would want to see them. If he is spoken with, he nudges them towards the audience chamber and throne room, where Z'rell is. He mentions Z'rell will find work for the party.
 
 #### Defending Moonrise Towers
 
-If the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed and the [Harpers](https://bg3.wiki/wiki/Harpers) launch their assault on Moonrise Towers, Brinn is part of the remaining forces defending Moonrise Towers. He remains in the ground floor hall standing behind Z'rell.
+If the [Nightsong](aylin.md) is freed and the [Harpers](../lore/harpers.md) launch their assault on Moonrise Towers, Brinn is part of the remaining forces defending Moonrise Towers. He remains in the ground floor hall standing behind Z'rell.
 
 ## Combat
 
 ### Attacks and actions
 
-[Branding Smite](https://bg3.wiki/wiki/Branding_Smite) (Action + Bonus Action + Level 2 Spell Slot) – [Halberd](https://bg3.wiki/wiki/Halberd)
+[Branding Smite](../spells/level-2/branding-smite.md) (Action + Bonus Action + Level 2 Spell Slot) – [Halberd](../equipment/weapons/halberd.md)
 
-Your weapon gleams with astral radiance as you strike and possibly mark your targets with light, preventing it from turning [Invisible](https://bg3.wiki/wiki/Invisible).
-
-- Range: Normal weapon range
-
-[Divine Smite](https://bg3.wiki/wiki/Divine_Smite) (Action + Level 1 Spell Slot) – [Halberd](https://bg3.wiki/wiki/Halberd)
-
-Your weapon deals an additional 2d8 [Radiant](https://bg3.wiki/wiki/Radiant)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage, increased by 1d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage when attacking [Fiends](https://bg3.wiki/wiki/Fiends) or [Undead](https://bg3.wiki/wiki/Undead).
+Your weapon gleams with astral radiance as you strike and possibly mark your targets with light, preventing it from turning [Invisible](../conditions/invisible.md).
 
 - Range: Normal weapon range
 
-[Lay on Hands: Greater Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Greater_Healing) (Action + 2 Lay on Hands Charge)
+[Divine Smite](../features/actions/divine-smite.md) (Action + Level 1 Spell Slot) – [Halberd](../equipment/weapons/halberd.md)
+
+Your weapon deals an additional 2d8 [Radiant](../core-rules/damage-types/radiant.md)[DRS](../core-rules/damage-mechanics.md) damage, increased by 1d8 [Radiant](../core-rules/damage-types/radiant.md) damage when attacking [Fiends](../races/fiend.md) or [Undead](../races/undead.md).
+
+- Range: Normal weapon range
+
+[Lay on Hands: Greater Healing](../features/actions/lay-on-hands-greater-healing.md) (Action + 2 Lay on Hands Charge)
 
 Imbue your hands with divine power to heal an ally.
 
 - Melee: 1.5 m (5 ft)
 
-[Lay on Hands: Lesser Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Lesser_Healing) (Action + Lay on Hands Charge)
+[Lay on Hands: Lesser Healing](../features/actions/lay-on-hands-lesser-healing.md) (Action + Lay on Hands Charge)
 
 Imbue your hands with divine power to heal an ally.
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Halberd](https://bg3.wiki/wiki/Halberd)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Halberd](../equipment/weapons/halberd.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Thunderous Smite](https://bg3.wiki/wiki/Thunderous_Smite) (Action + Bonus Action + Level 1 Spell Slot) – [Halberd](https://bg3.wiki/wiki/Halberd)
+[Thunderous Smite](../spells/level-1/thunderous-smite.md) (Action + Bonus Action + Level 1 Spell Slot) – [Halberd](../equipment/weapons/halberd.md)
 
-Your melee weapon rings with thunder as you strike, pushing your target 3 m (10 ft) away and possibly knocking them [Prone](https://bg3.wiki/wiki/Prone).
+Your melee weapon rings with thunder as you strike, pushing your target 3 m (10 ft) away and possibly knocking them [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
 #### Tactician only
 
-[Abjure Enemy](https://bg3.wiki/wiki/Abjure_Enemy) (Action + Channel Oath Charge)
+[Abjure Enemy](../features/actions/abjure-enemy.md) (Action + Channel Oath Charge)
 
-[Frighten](https://bg3.wiki/wiki/Abjure_Enemy:_Frightened) an enemy. They have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [ability checks](https://bg3.wiki/wiki/Ability_checks) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), and they cannot move.
+[Frighten](../conditions/abjure-enemy-frightened.md) an enemy. They have [Disadvantage](../core-rules/advantage.md) on [ability checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), and they cannot move.
 
-Fiends and undead have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on this [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Fiends and undead have [Disadvantage](../core-rules/advantage.md) on this [Saving Throw](../core-rules/saving-throws.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Halberd](https://bg3.wiki/wiki/Halberd)
-- [Moonrise Guard's Key](https://bg3.wiki/wiki/Moonrise_Guard%27s_Key)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
+- [Halberd](../equipment/weapons/halberd.md)
+- [Moonrise Guard's Key](../items/other/moonrise-guards-key.md)
+- [Plate Armour](../equipment/armour/plate-armour.md)
+- [Shortbow](../equipment/weapons/shortbow.md)

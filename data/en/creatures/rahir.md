@@ -35,25 +35,25 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -107,8 +107,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -158,8 +158,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -209,8 +209,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -234,7 +234,7 @@ Male
 
 `HAV_Survivor`
 
-**Fist Rahir** is a [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) under the command of [Counsellor Florrick](https://bg3.wiki/wiki/Florrick) to rescue [Duke Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Fist Rahir** is a [Flaming Fist](../lore/flaming-fist.md) under the command of [Counsellor Florrick](florrick.md) to rescue [Duke Ravengard](ulder-ravengard.md) during [Act Two](../quests/acts/act-two.md).
 
 > “ You're heading into the Towers, are you? Good. I pray it's not too late for Duke Ravengard. „
 
@@ -246,39 +246,39 @@ Male
 
 #### Last Light Inn
 
-Initially on a mission led by [Florrick](https://bg3.wiki/wiki/Florrick) to rescue [Duke Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard), Rahir and the rest of the Fists were waylaid by the dangers of the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) and found refuge with the [Harpers](https://bg3.wiki/wiki/Harpers) at [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). Rahir is within the Last Light Inn, in the same room as several other Fists, and [Art Cullagh](https://bg3.wiki/wiki/Art_Cullagh).
+Initially on a mission led by [Florrick](florrick.md) to rescue [Duke Ravengard](ulder-ravengard.md), Rahir and the rest of the Fists were waylaid by the dangers of the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) and found refuge with the [Harpers](../lore/harpers.md) at [Last Light Inn](../locations/last-light-inn.md). Rahir is within the Last Light Inn, in the same room as several other Fists, and [Art Cullagh](art-cullagh.md).
 
-If Florrick is not rescued from [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) in [Act One](https://bg3.wiki/wiki/Act_One), Rahir never appears in the game.
+If Florrick is not rescued from [Waukeen's Rest](../locations/waukeens-rest.md) in [Act One](../quests/acts/act-one.md), Rahir never appears in the game.
 
 #### Resolve the Abduction
 
-When [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) attacks the inn and attempts to kidnap [Isobel](https://bg3.wiki/wiki/Isobel) during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), Rahir is incapacitated by a [Winged Horror](https://bg3.wiki/wiki/Winged_Horror) before the party can react, and becomes [Impaled](https://bg3.wiki/wiki/Impaled) for the remainder of the battle. If Isobel is not saved, he and everyone in Last Light Inn turn into a [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)), save for [Jaheira](https://bg3.wiki/wiki/Jaheira).
+When [Marcus](marcus-falgor.md) attacks the inn and attempts to kidnap [Isobel](isobel.md) during [Resolve the Abduction](../quests/resolve-the-abduction.md), Rahir is incapacitated by a [Winged Horror](winged-horror.md) before the party can react, and becomes [Impaled](../conditions/impaled.md) for the remainder of the battle. If Isobel is not saved, he and everyone in Last Light Inn turn into a [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md), save for [Jaheira](jaheira.md).
 
 After the battle, talking to Rahir reveals that he and Marcus were close, and that he is in disbelief at how easily Marcus turned against him.[1] He acknowledges Marcus' treachery, but mourns the loss of him as a friend.[2]
 
 #### Assault Moonrise Towers
 
-If Isobel is saved at the Last Light Inn and the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), Rahir is among the Fists left by Florrick to follow Jaheira to the [assault on the fortress](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers). However, Rahir is killed during the initial fight against [Absolute](https://bg3.wiki/wiki/Absolute) forces before the party arrive. His corpse is on the bridge leading to Moonrise, implying he was amongst the first to fall in battle.
+If Isobel is saved at the Last Light Inn and the [Nightsong](aylin.md) is freed from her cage and heads for [Moonrise Towers](../locations/moonrise-towers.md), Rahir is among the Fists left by Florrick to follow Jaheira to the [assault on the fortress](../quests/infiltrate-moonrise-towers.md). However, Rahir is killed during the initial fight against [Absolute](../unsorted/absolute.md) forces before the party arrive. His corpse is on the bridge leading to Moonrise, implying he was amongst the first to fall in battle.
 
 ## Combat
 
 ### Attacks and actions
 
-[Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark) (Bonus Action + Level 1 Spell Slot)
+[Hunter's Mark](../spells/level-1/hunters-mark.md) (Bonus Action + Level 1 Spell Slot)
 
-Mark a creature as your quarry to deal an additional 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) damage whenever you hit it with a weapon attack.
+Mark a creature as your quarry to deal an additional 1d6 [Weapon](../equipment/weapons/weapons.md) damage whenever you hit it with a weapon attack.
 
-If the target dies before the spell ends, you can use [Reapply Hunter's Mark](https://bg3.wiki/wiki/Reapply_Hunter%27s_Mark) to mark a new creature.
+If the target dies before the spell ends, you can use [Reapply Hunter's Mark](../spells/level-1/reapply-hunters-mark.md) to mark a new creature.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -288,19 +288,19 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Arrow of Fire](https://bg3.wiki/wiki/Arrow_of_Fire) (if unused)
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Longbow](https://bg3.wiki/wiki/Longbow)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
+- [Arrow of Fire](../items/consumables/arrow-of-fire.md) (if unused)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Longbow](../equipment/weapons/longbow.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Rescue the Grand Duke](../quests/rescue-the-grand-duke.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
 
 ## Notes and references
 
 1. ↑ *"I've known Marcus for years, to think he would turn on us - on me... you did well to defend Isobel."* - Rahir
 2. ↑ *"We rid ourselves of a traitor, but also someone I once called friend. Leave me in peace, please."* - Rahir
-3. ↑ As of [Patch 7](https://bg3.wiki/wiki/Patch_7), despite having [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), Rahir is not able to attack twice during his turn.
+3. ↑ As of [Patch 7](../meta/patch-notes.md), despite having [Extra Attack](../features/passive/extra-attack.md), Rahir is not able to attack twice during his turn.

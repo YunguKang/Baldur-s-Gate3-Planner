@@ -40,11 +40,11 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,7 +148,7 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -198,7 +198,7 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -214,7 +214,7 @@ Medium
 
 `LOW_Guildhall_Swarm_Melee_Human`
 
-**Smilin' Ginna** is a [human](https://bg3.wiki/wiki/Human) member of the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) who can be found in the [Guildhall](https://bg3.wiki/wiki/Guildhall), during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Smilin' Ginna** is a [human](../races/human.md) member of the [Zhentarim](../lore/zhentarim.md) who can be found in the [Guildhall](../locations/guildhall.md), during [Act Three](../quests/acts/act-three.md).
 
 > “ This is supposed to be the greatest festhall under the city - so where's all that bloody fun? „
 
@@ -222,13 +222,13 @@ Medium
 
 ## Involvement
 
-Ginna can be found in the [Guildhall](https://bg3.wiki/wiki/Guildhall). When [Roah Moonglow](https://bg3.wiki/wiki/Roah), [Boss Friol](https://bg3.wiki/wiki/Friol), or [Trinoda](https://bg3.wiki/wiki/Trinoda) attempts to take over the Guildhall, Ginna joins the fight alongside her Zhentarim allies against the Guild. Siding against the Zhentarim ends in Ginna's demise, or in her disappearance if she is knocked out.
+Ginna can be found in the [Guildhall](../locations/guildhall.md). When [Roah Moonglow](https://bg3.wiki/wiki/Roah), [Boss Friol](friol.md), or [Trinoda](trinoda.md) attempts to take over the Guildhall, Ginna joins the fight alongside her Zhentarim allies against the Guild. Siding against the Zhentarim ends in Ginna's demise, or in her disappearance if she is knocked out.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Shortsword](https://bg3.wiki/wiki/Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Shortsword](../equipment/weapons/shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -236,9 +236,9 @@ Make a melee attack with your equipped weapon.
 
 ## Loot
 
-- [Shortsword](https://bg3.wiki/wiki/Shortsword)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Shortsword](../equipment/weapons/shortsword.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Related quests
 
-- [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke)
+- [Aid the Underduke](../quests/aid-the-underduke.md)

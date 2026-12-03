@@ -42,33 +42,33 @@ Female
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Family
 
-[Danis](https://bg3.wiki/wiki/Danis) (husband)
+[Danis](danis.md) (husband)
 
 ### Hometown
 
-[Elturel](https://bg3.wiki/wiki/Elturel) (former)
+[Elturel](../lore/elturel.md) (former)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -122,9 +122,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -174,9 +174,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -226,9 +226,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -252,37 +252,37 @@ Female
 
 `DEN_Refugee`
 
-**Bex** is one of the tiefling refugees seeking shelter at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One). She is married to [Danis](https://bg3.wiki/wiki/Danis).
+**Bex** is one of the tiefling refugees seeking shelter at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md). She is married to [Danis](danis.md).
 
 > “ Thank you for saving us - *again*. I'm never leaving Bex's side again. Never ever. „
 
-— [Danis](https://bg3.wiki/wiki/Danis) on Bex
+— [Danis](danis.md) on Bex
 
 ## Involvement
 
 ### Act One
 
-Bex is usually with Danis in the Grove at X: 165 Y: 550. If spoken with, she shares some of her hopes and dreams for [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), such as getting a dog.
+Bex is usually with Danis in the Grove at X: 165 Y: 550. If spoken with, she shares some of her hopes and dreams for [Baldur's Gate](../locations/baldurs-gate.md), such as getting a dog.
 
-If the party decides to [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove), Bex hides in the [Secluded Chamber](https://bg3.wiki/wiki/Secluded_Chamber) with other tieflings. If she survives [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins), she and Danis join the [celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration) at the party's [Campsite](https://bg3.wiki/wiki/Campsite). She attempts to dance but realises she has had several drinks too many. [Githyanki](https://bg3.wiki/wiki/Githyanki) characters get a unique "humorous" dialogue option, asking about cats.
+If the party decides to [Raid the Grove](../quests/raid-the-emerald-grove.md), Bex hides in the [Secluded Chamber](../locations/the-hollow.md) with other tieflings. If she survives [Defeat the Goblins](../quests/defeat-the-goblins.md), she and Danis join the [celebration](../locations/tiefling-refugee-celebration.md) at the party's [Campsite](../locations/campsite.md). She attempts to dance but realises she has had several drinks too many. [Githyanki](../races/githyanki.md) characters get a unique "humorous" dialogue option, asking about cats.
 
 ### Act Two
 
-If Bex and Danis survive Act One, she moves to the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) at X: -37 Y: 180. She is beside herself with worry after Danis was abducted by the [Absolute](https://bg3.wiki/wiki/Absolute) forces. Danis can be rescued as part of [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)[1].
+If Bex and Danis survive Act One, she moves to the [Last Light Inn](../locations/last-light-inn.md) at X: -37 Y: 180. She is beside herself with worry after Danis was abducted by the [Absolute](../unsorted/absolute.md) forces. Danis can be rescued as part of [Rescue the Tieflings](../quests/rescue-the-tieflings.md)[1].
 
-If Danis and the other tieflings are successfully retrieved from [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), Bex offers the party [homemade cookies](https://bg3.wiki/wiki/Bex%27s_Handmade_Cookies).[2]
+If Danis and the other tieflings are successfully retrieved from [Moonrise Towers](../locations/moonrise-towers.md), Bex offers the party [homemade cookies](../items/consumables/bexs-handmade-cookies.md).[2]
 
-If [Cal](https://bg3.wiki/wiki/Cal), [Lia](https://bg3.wiki/wiki/Lia), and [Rolan](https://bg3.wiki/wiki/Rolan) are not convinced to stay in the Emerald Grove, Bex dies during an ambush.
+If [Cal](cal.md), [Lia](lia.md), and [Rolan](rolan.md) are not convinced to stay in the Emerald Grove, Bex dies during an ambush.
 
 ### Act Three
 
-If Bex survives into [Act Three](https://bg3.wiki/wiki/Act_Three), she moves with the other refugees to [Rivington](https://bg3.wiki/wiki/Rivington) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn).
+If Bex survives into [Act Three](../quests/acts/act-three.md), she moves with the other refugees to [Rivington](../locations/rivington.md) near the [Requisitioned Barn](../locations/requisitioned-barn.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike) (Action)
+[Unarmed Strike](../features/actions/unarmed-strike.md) (Action)
 
 Hit a target with your bare fists.
 
@@ -331,9 +331,9 @@ During the assault on the Emerald Grove, Bex chats with Danis, Ikaron, and Okta:
 
 ## Related quests
 
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
+- [Rescue the Tieflings](../quests/rescue-the-tieflings.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Notes and references
 

@@ -36,29 +36,29 @@ Female
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
-[Wood elf](https://bg3.wiki/wiki/Wood_elf)
+[Wood elf](../races/elf.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -112,8 +112,8 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -163,8 +163,8 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -214,8 +214,8 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -239,7 +239,7 @@ Female
 
 `HAV_Survivor`
 
-**Harper Skywin** is a determined [elven](https://bg3.wiki/wiki/Elven)[1] [ranger](https://bg3.wiki/wiki/Ranger)[2] of the [Harpers](https://bg3.wiki/wiki/Harpers) patrolling the southern stairway of the docks in [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) during [Act Two](https://bg3.wiki/wiki/Act_Two).[3]
+**Harper Skywin** is a determined [elven](https://bg3.wiki/wiki/Elven)[1] [ranger](../classes/ranger.md)[2] of the [Harpers](../lore/harpers.md) patrolling the southern stairway of the docks in [Last Light Inn](../locations/last-light-inn.md) during [Act Two](../quests/acts/act-two.md).[3]
 
 > “ May the road rise to meet you, and the shadows keep at bay. „
 
@@ -251,19 +251,19 @@ Female
 
 #### Last Light Inn
 
-If the party enter the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) through [Grymforge](https://bg3.wiki/wiki/Grymforge), Skywin is at the Last Light Inn, on the southern side of the inn, patrolling the stairway to the southern docks, and behind [Quartermaster Talli's](https://bg3.wiki/wiki/Talli) tent.
+If the party enter the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) through [Grymforge](../locations/grymforge.md), Skywin is at the Last Light Inn, on the southern side of the inn, patrolling the stairway to the southern docks, and behind [Quartermaster Talli's](talli.md) tent.
 
-After speaking with [Jaheira](https://bg3.wiki/wiki/Jaheira) inside the inn, Skywin moves to the bridge in front of the Last Light Inn with [Branthos](https://bg3.wiki/wiki/Branthos), [Elindale](https://bg3.wiki/wiki/Elindale), [Lassandra](https://bg3.wiki/wiki/Lassandra), and [Manus](https://bg3.wiki/wiki/Manus). They wait for the party so they can move in to intercept and [ambush](https://bg3.wiki/wiki/Follow_the_Convoy) a nearby Absolutist convoy and acquire their [source of protection](https://bg3.wiki/wiki/Seek_Protection_from_the_Shadow_Curse) against the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse). Accepting the mission results in Skywin and her squad of Harpers casting [Light](https://bg3.wiki/wiki/Light) on their weapons and moving to the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield), where they lay in wait for the [Absolutist](https://bg3.wiki/wiki/Absolute) convoy. The party can go with the group immediately or catch up with them later, as the ambush site is marked on their map.
+After speaking with [Jaheira](jaheira.md) inside the inn, Skywin moves to the bridge in front of the Last Light Inn with [Branthos](branthos.md), [Elindale](elindale.md), [Lassandra](lassandra.md), and [Manus](manus.md). They wait for the party so they can move in to intercept and [ambush](../quests/follow-the-convoy.md) a nearby Absolutist convoy and acquire their [source of protection](../quests/seek-protection-from-the-shadow-curse.md) against the [Shadow Curse](../lore/shadow-curse.md). Accepting the mission results in Skywin and her squad of Harpers casting [Light](../spells/level-0/light.md) on their weapons and moving to the [Ruined Battlefield](../locations/ruined-battlefield.md), where they lay in wait for the [Absolutist](../unsorted/absolute.md) convoy. The party can go with the group immediately or catch up with them later, as the ambush site is marked on their map.
 
-If the party speak with [Isobel](https://bg3.wiki/wiki/Isobel_Thorm) and trigger the fight with [Marcus](https://bg3.wiki/wiki/Marcus_Falgor), Skywin will have already moved to the bridge, out of reach of the battle. If Isobel is not saved, Skywin turns into a [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)).
+If the party speak with [Isobel](isobel.md) and trigger the fight with [Marcus](marcus-falgor.md), Skywin will have already moved to the bridge, out of reach of the battle. If Isobel is not saved, Skywin turns into a [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md).
 
 #### Ambush
 
-Talking to Branthos[4] at the ambush site commences the ambush and spawns in the encounter. Once [Kar'niss](https://bg3.wiki/wiki/Kar%27niss) and the convoy arrive, the party can attack immediately or hang back. If they choose to stay hidden and keep watching, Kar'niss kills [Vez](https://bg3.wiki/wiki/Vez). From there, the party can either signal the Harpers or wait as they start the encounter themselves. After the fight, a [Moonlantern](https://bg3.wiki/wiki/Moonlantern) can be found on the drider's corpse.
+Talking to Branthos[4] at the ambush site commences the ambush and spawns in the encounter. Once [Kar'niss](karniss.md) and the convoy arrive, the party can attack immediately or hang back. If they choose to stay hidden and keep watching, Kar'niss kills [Vez](vez.md). From there, the party can either signal the Harpers or wait as they start the encounter themselves. After the fight, a [Moonlantern](../equipment/weapons/moonlantern.md) can be found on the drider's corpse.
 
-Alternatively, the party can convince Kar'niss to relinquish the Moonlantern and consign the convoy members to their fate as [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)). Either way, Elindale and his squad then depart amiably and return to Last Light Inn.
+Alternatively, the party can convince Kar'niss to relinquish the Moonlantern and consign the convoy members to their fate as [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md). Either way, Elindale and his squad then depart amiably and return to Last Light Inn.
 
-If the party enter the Shadow-Cursed Lands through the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail), a goblin greets the party and sends them to a rendezvous point to wait for Kar'niss and the convoy to guide them to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), where the party can [pass off](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers) as [True Souls](https://bg3.wiki/wiki/True_Soul). This starts [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy).
+If the party enter the Shadow-Cursed Lands through the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md), a goblin greets the party and sends them to a rendezvous point to wait for Kar'niss and the convoy to guide them to [Moonrise Towers](../locations/moonrise-towers.md), where the party can [pass off](../quests/infiltrate-moonrise-towers.md) as [True Souls](../unsorted/absolute.md). This starts [Follow the Convoy](../quests/follow-the-convoy.md).
 
 Kar'niss ferries the party, as well as the rest of the convoy to Moonrise. During the trek, Skywin, along with Branthos, Elindale, and Manus ambush the convoy. The party can choose to either turn on the convoy and help the Harpers, or protect the convoy in order to continue their cover as True Souls.
 
@@ -275,25 +275,25 @@ If the party side with Skywin and she survives, Skywin moves to the southern coa
 
 #### Assault Moonrise Towers
 
-If Isobel is saved at the Last Light Inn, and the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for Moonrise Towers, Skywin follows Jaheira there. However, she is killed during the fight against [Absolute](https://bg3.wiki/wiki/Absolute) forces before the party arrive. Her corpse is in the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), surrounded by a [Death Shepherd](https://bg3.wiki/wiki/Death_Shepherd) and a horde of [Necromites](https://bg3.wiki/wiki/Necromite).
+If Isobel is saved at the Last Light Inn, and the [Nightsong](aylin.md) is freed from her cage and heads for Moonrise Towers, Skywin follows Jaheira there. However, she is killed during the fight against [Absolute](../unsorted/absolute.md) forces before the party arrive. Her corpse is in the [Moonrise Towers Prison](../locations/moonrise-towers-prison.md), surrounded by a [Death Shepherd](death-shepherd.md) and a horde of [Necromites](necromite.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) (Action + Level 1 Spell Slot)
+[Cure Wounds](../spells/level-1/cure-wounds.md) (Action + Level 1 Spell Slot)
 
 Heal a creature you can touch.
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -303,31 +303,31 @@ Make a ranged attack with your equipped weapon.
 
 ### Allies
 
-- [Harper Branthos](https://bg3.wiki/wiki/Branthos)
-- [Harper Elindale](https://bg3.wiki/wiki/Elindale)
-- [Harper Lassandra](https://bg3.wiki/wiki/Lassandra)
-- [Harper Manus](https://bg3.wiki/wiki/Manus)
+- [Harper Branthos](branthos.md)
+- [Harper Elindale](elindale.md)
+- [Harper Lassandra](lassandra.md)
+- [Harper Manus](manus.md)
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Goodberry (item)](https://bg3.wiki/wiki/Goodberry_(item)) - 3x
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
-- [Torch](https://bg3.wiki/wiki/Torch)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Goodberry (item)](../items/consumables/goodberry-item.md) - 3x
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Shortbow](../equipment/weapons/shortbow.md)
+- [Torch](../equipment/weapons/torch.md)
 
 ## Related quests
 
-- [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy)
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
-- [Seek Protection from the Shadow Curse](https://bg3.wiki/wiki/Seek_Protection_from_the_Shadow_Curse)
+- [Follow the Convoy](../quests/follow-the-convoy.md)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
+- [Seek Protection from the Shadow Curse](../quests/seek-protection-from-the-shadow-curse.md)
 
 ## Notes and references
 
-1. ↑ Skywin lacks the features one would normally get from being an [elf](https://bg3.wiki/wiki/Elf).
-2. ↑ Skywin has the wrong stat block for a [ranger](https://bg3.wiki/wiki/Ranger); despite being a DEX-based class and ranged NPC archetype, she has 16 STR, 11 DEX and 14 CON, making her a comically weak ranged combatant. This got fixed with [Patch 8](https://bg3.wiki/wiki/Patch_8).
-3. ↑ Has an exact duplicate of her as a [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)) in the center X: 158 Y: -35 of [Reithwin](https://bg3.wiki/wiki/Reithwin). The undead Skywin has the same appearance, outfit, and weapons as the original; yet this undead copy has the correct stat block for a ranged combatant: 12 STR, 16 DEX, and 12 CON. Even though this was supposed to get patched with [Patch 8](https://bg3.wiki/wiki/Patch_8), the exact duplicate of the Skywin can still be found in [Reithwin](https://bg3.wiki/wiki/Reithwin).
-4. ↑ If [Branthos](https://bg3.wiki/wiki/Branthos) is killed during the convoy's ambush, Skywin can take the lead in talking to the player character instead and lead (or conclude) the quest.
-5. ↑ Skywin has no [spell slots](https://bg3.wiki/wiki/Spell_Slot) despite being a ranger, and cannot make use of her [Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) spell.
-6. ↑ As of [Patch 8](https://bg3.wiki/wiki/Patch_8), despite having [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), Skywin is not able to attack twice during her turns.
+1. ↑ Skywin lacks the features one would normally get from being an [elf](../races/elf.md).
+2. ↑ Skywin has the wrong stat block for a [ranger](../classes/ranger.md); despite being a DEX-based class and ranged NPC archetype, she has 16 STR, 11 DEX and 14 CON, making her a comically weak ranged combatant. This got fixed with [Patch 8](../meta/patch-notes-patch-8.md).
+3. ↑ Has an exact duplicate of her as a [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md) in the center X: 158 Y: -35 of [Reithwin](https://bg3.wiki/wiki/Reithwin). The undead Skywin has the same appearance, outfit, and weapons as the original; yet this undead copy has the correct stat block for a ranged combatant: 12 STR, 16 DEX, and 12 CON. Even though this was supposed to get patched with [Patch 8](../meta/patch-notes-patch-8.md), the exact duplicate of the Skywin can still be found in [Reithwin](https://bg3.wiki/wiki/Reithwin).
+4. ↑ If [Branthos](branthos.md) is killed during the convoy's ambush, Skywin can take the lead in talking to the player character instead and lead (or conclude) the quest.
+5. ↑ Skywin has no [spell slots](../spells/spells.md) despite being a ranger, and cannot make use of her [Cure Wounds](../spells/level-1/cure-wounds.md) spell.
+6. ↑ As of [Patch 8](../meta/patch-notes-patch-8.md), despite having [Extra Attack](../features/passive/extra-attack.md), Skywin is not able to attack twice during her turns.

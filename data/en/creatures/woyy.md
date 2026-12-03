@@ -33,15 +33,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Doppelganger](https://bg3.wiki/wiki/Doppelganger)
+[Doppelganger](../races/doppelganger.md)
 
 - Balanced
 - Explorer
@@ -95,9 +95,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -147,9 +147,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -199,10 +199,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Mindreader**](https://bg3.wiki/wiki/Mindreader)Ranged attacks have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against this creature.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Mindreader**](../features/passive/mindreader.md)Ranged attacks have [Disadvantage](../core-rules/advantage.md) against this creature.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -232,7 +232,7 @@ wiki_categories:
 
 `Elf_Commoner`
 
-**Woyy** is a [Doppelganger](https://bg3.wiki/wiki/Doppelganger). It can be found in the [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) if [Dolor](https://bg3.wiki/wiki/Dolor) is attempting to kill [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood) as part of [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders).
+**Woyy** is a [Doppelganger](../races/doppelganger.md). It can be found in the [Facemaker's Boutique](../locations/facemakers-boutique.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) if [Dolor](dolor.md) is attempting to kill [Figaro Pennygood](figaro-pennygood.md) as part of [Investigate the Murders](../quests/investigate-the-murders.md).
 
 ## Involvement
 
@@ -242,28 +242,28 @@ Woyy is disguised as a male elf, and can be found in the rear area of the Facema
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow +1](https://bg3.wiki/wiki/Shortbow_%2B1)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow +1](../equipment/weapons/shortbow-plus-1.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Morphic Ambush](https://bg3.wiki/wiki/Morphic_Ambush) (Bonus Action)
+[Morphic Ambush](../features/actions/morphic-ambush.md) (Bonus Action)
 
-Undergo a shocking transformation to startle your foes. Successfully [Ambushed](https://bg3.wiki/wiki/Ambushed) entities are more susceptible to your attacks.
+Undergo a shocking transformation to startle your foes. Successfully [Ambushed](../conditions/ambushed.md) entities are more susceptible to your attacks.
 
 - Range: Self
 - AoE: 4 m (13 ft) Radius
 - Recharge: Per combat
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) (Action)
+[Multiattack](../features/actions/multiattack-doppelganger.md) (Action)
 
-Descend on an [Ambushed](https://bg3.wiki/wiki/Ambushed) creature to eviscerate it with your doppleganger claws.
+Descend on an [Ambushed](../conditions/ambushed.md) creature to eviscerate it with your doppleganger claws.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Slam](https://bg3.wiki/wiki/Slam_(Doppelganger)) (Action)
+[Slam](../features/actions/slam-doppelganger.md) (Action)
 
 Hit a target with your bare fists.
 
@@ -271,18 +271,18 @@ Hit a target with your bare fists.
 
 ### Notable loot
 
-- [Shortbow +1](https://bg3.wiki/wiki/Shortbow_%2B1)
-- [Arrow of Darkness](https://bg3.wiki/wiki/Arrow_of_Darkness)
-- [Arrow of Piercing](https://bg3.wiki/wiki/Arrow_of_Piercing)
+- [Shortbow +1](../equipment/weapons/shortbow-plus-1.md)
+- [Arrow of Darkness](../items/consumables/arrow-of-darkness.md)
+- [Arrow of Piercing](../items/consumables/arrow-of-piercing.md)
 
 ### Allies
 
-- [Dolor](https://bg3.wiki/wiki/Dolor)
-- [Gujj](https://bg3.wiki/wiki/Gujj)
-- [Rull](https://bg3.wiki/wiki/Rull)
-- [Soxx](https://bg3.wiki/wiki/Soxx)
-- [Wobb](https://bg3.wiki/wiki/Wobb)
+- [Dolor](dolor.md)
+- [Gujj](gujj.md)
+- [Rull](rull.md)
+- [Soxx](soxx.md)
+- [Wobb](wobb.md)
 
 ## Related quests
 
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
+- [Investigate the Murders](../quests/investigate-the-murders.md)

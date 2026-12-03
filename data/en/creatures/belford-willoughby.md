@@ -34,25 +34,25 @@ Male
 
 ### Family
 
-[Harvard Willoughby](https://bg3.wiki/wiki/Harvard_Willoughby) (father)
+[Harvard Willoughby](harvard-willoughby.md) (father)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -102,7 +102,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,7 +148,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -194,7 +194,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -218,7 +218,7 @@ Male
 
 `None`
 
-**Belford[1] Willoughby** is a [human](https://bg3.wiki/wiki/Human) who supervises his father, [Harvard Willoughby](https://bg3.wiki/wiki/Harvard_Willoughby), at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern).
+**Belford[1] Willoughby** is a [human](../races/human.md) who supervises his father, [Harvard Willoughby](harvard-willoughby.md), at the [Elfsong Tavern](../locations/elfsong-tavern.md).
 
 > “ Welcome to the Elfsong Traveller, tavern. No, wait, that's backwards. Anyway, my dad tells the jokes here, sometimes they're funny. „
 
@@ -232,4 +232,4 @@ Belford has different dialogues with the player character depending on whether o
 
 ## Notes and references
 
-1. ↑ It is possible that Belford's name is a reference to the word "belfry," referring to the structure enclosing a bell atop a bell tower or steeple. This would hint at the other two steps required to summon [Harvard Willoughby (Nature's Vengeance)](https://bg3.wiki/wiki/Harvard_Willoughby_(Nature%27s_Vengeance)) after the death of his father, [Harvard Willoughby](https://bg3.wiki/wiki/Harvard_Willoughby).
+1. ↑ It is possible that Belford's name is a reference to the word "belfry," referring to the structure enclosing a bell atop a bell tower or steeple. This would hint at the other two steps required to summon [Harvard Willoughby (Nature's Vengeance)](harvard-willoughby-natures-vengeance.md) after the death of his father, [Harvard Willoughby](harvard-willoughby.md).

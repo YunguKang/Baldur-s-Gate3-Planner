@@ -35,21 +35,21 @@ Male
 
 ### Family
 
-[Noira Crysst](https://bg3.wiki/wiki/Noira_Crysst) *(mother)*<br>[Horus Crysst](https://bg3.wiki/wiki/Horus_Crysst) *(father)*
+[Noira Crysst](noira-crysst.md) *(mother)*<br>[Horus Crysst](horus-crysst.md) *(father)*
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -91,7 +91,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -129,7 +129,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -167,7 +167,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -187,7 +187,7 @@ Male
 
 `BG_Commoner_Poor`
 
-**Torin Crysst** is a [human](https://bg3.wiki/wiki/Human) child. He is waiting to get into [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) with his family at the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Torin Crysst** is a [human](../races/human.md) child. He is waiting to get into [Baldur's Gate](../locations/baldurs-gate.md) with his family at the [South Span Checkpoint](../locations/south-span-checkpoint.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ They won't let us in. And I asked real nice, too. „
 
@@ -197,4 +197,4 @@ Male
 
 ### Act Three
 
-Torin is running around with [Dannbo Indigo](https://bg3.wiki/wiki/Dannbo_Indigo) near his parents [Horus Crysst](https://bg3.wiki/wiki/Horus_Crysst) and [Noira Crysst](https://bg3.wiki/wiki/Noira_Crysst) while waiting for the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) to grant them entry. However, the checkpoint is closed and Torin remarks that he is tired.
+Torin is running around with [Dannbo Indigo](dannbo-indigo.md) near his parents [Horus Crysst](horus-crysst.md) and [Noira Crysst](noira-crysst.md) while waiting for the [Flaming Fist](../lore/flaming-fist.md) to grant them entry. However, the checkpoint is closed and Torin remarks that he is tired.

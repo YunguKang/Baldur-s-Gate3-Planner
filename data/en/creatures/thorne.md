@@ -33,21 +33,21 @@ Female
 
 ### Occupation
 
-Waiter in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
+Waiter in the [Elfsong Tavern](../locations/elfsong-tavern.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -97,7 +97,7 @@ Waiter in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -143,7 +143,7 @@ Waiter in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -189,7 +189,7 @@ Waiter in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -213,7 +213,7 @@ Waiter in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 `LOW_Elfsong_Waiter`
 
-**Waiter Thorne** is one of the employees of [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Waiter Thorne** is one of the employees of [Elfsong Tavern](../locations/elfsong-tavern.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ La-la-LA, de-da-de-dum-de-dee. Bum-bum-bum! „
 
@@ -223,7 +223,7 @@ Waiter in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ### Act Three
 
-Waiter Thorne can be encountered at Elfsong Tavern in the [Lower City](https://bg3.wiki/wiki/Lower_City). While cleaning spills and gathering empty glasses, she can be heard singing *The Roses of Eleint*.[1]
+Waiter Thorne can be encountered at Elfsong Tavern in the [Lower City](../locations/lower-city.md). While cleaning spills and gathering empty glasses, she can be heard singing *The Roses of Eleint*.[1]
 
 ## Notes and references
 

@@ -36,21 +36,21 @@ Male
 
 ### Family
 
-[Fyl Baragezian](https://bg3.wiki/wiki/Fyl_Baragezian) *(father)*<br>[Nonah Baragezian](https://bg3.wiki/wiki/Nonah_Baragezian) *(mother)*
+[Fyl Baragezian](fyl-baragezian.md) *(father)*<br>[Nonah Baragezian](nonah-baragezian.md) *(mother)*
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -104,7 +104,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -154,7 +154,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -204,7 +204,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -220,7 +220,7 @@ Male
 
 `Human_Child`
 
-**Charl Baragezian** is a human child refugee who appears immediately after entering [Rivington](https://bg3.wiki/wiki/Rivington).
+**Charl Baragezian** is a human child refugee who appears immediately after entering [Rivington](../locations/rivington.md).
 
 > “ Do you know where we're going? What kind of inn is it? Will there be feather-beds? „
 
@@ -228,7 +228,7 @@ Male
 
 ## Involvement
 
-Charl Baragezian is near the [Rivington](https://bg3.wiki/wiki/Rivington) waypoint. He is complaining to his parents [Fyl Baragezian](https://bg3.wiki/wiki/Fyl_Baragezian) and [Nonah Baragezian](https://bg3.wiki/wiki/Nonah_Baragezian) about his feet hurting from all the walking towards [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Charl Baragezian is near the [Rivington](../locations/rivington.md) waypoint. He is complaining to his parents [Fyl Baragezian](fyl-baragezian.md) and [Nonah Baragezian](nonah-baragezian.md) about his feet hurting from all the walking towards [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Idle banter
 

@@ -40,21 +40,21 @@ Male
 
 ### Faction
 
-[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+[Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 - Balanced
 - Explorer
@@ -109,11 +109,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Perfect Sentry**](https://bg3.wiki/wiki/Perfect_Sentry)Cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Psionic Revenge**](https://bg3.wiki/wiki/Psionic_Revenge)When you succeed a saving throw, the foe that caused it takes 1d4 Psychic.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Perfect Sentry**](../features/passive/perfect-sentry.md)Cannot be [surprised](../conditions/surprised.md).
+- [**Psionic Revenge**](../features/passive/psionic-revenge.md)When you succeed a saving throw, the foe that caused it takes 1d4 Psychic.
 
 ## Explorer Difficulty Stats
 
@@ -163,11 +163,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Perfect Sentry**](https://bg3.wiki/wiki/Perfect_Sentry)Cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Psionic Revenge**](https://bg3.wiki/wiki/Psionic_Revenge)When you succeed a saving throw, the foe that caused it takes 1d4 Psychic.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Perfect Sentry**](../features/passive/perfect-sentry.md)Cannot be [surprised](../conditions/surprised.md).
+- [**Psionic Revenge**](../features/passive/psionic-revenge.md)When you succeed a saving throw, the foe that caused it takes 1d4 Psychic.
 
 ## Tactician Difficulty Stats
 
@@ -217,16 +217,16 @@ Male
 
 ## Conditions
 
-- [**Legendary Resistance**](https://bg3.wiki/wiki/Legendary_Resistance)+10 to next 3 [saving throws](https://bg3.wiki/wiki/Saving_throw)
+- [**Legendary Resistance**](../conditions/legendary-resistance.md)+10 to next 3 [saving throws](../core-rules/saving-throws.md)
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Perfect Sentry**](https://bg3.wiki/wiki/Perfect_Sentry)Cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Psionic Revenge**](https://bg3.wiki/wiki/Psionic_Revenge)When you succeed a saving throw, the foe that caused it takes 1d4 Psychic.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Perfect Sentry**](../features/passive/perfect-sentry.md)Cannot be [surprised](../conditions/surprised.md).
+- [**Psionic Revenge**](../features/passive/psionic-revenge.md)When you succeed a saving throw, the foe that caused it takes 1d4 Psychic.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 
 ## Honour Difficulty Stats
 
@@ -276,18 +276,18 @@ Male
 
 ## Conditions
 
-- [**Legendary Resistance**](https://bg3.wiki/wiki/Legendary_Resistance)+10 to next 3 [saving throws](https://bg3.wiki/wiki/Saving_throw)
-- [**Mind-Claws Available**](https://bg3.wiki/wiki/Mind-Claws_Available)Twice per round, spend a Legendary Action to summon a Mind-Claw of Tu'narath after he or his allies are struck.
+- [**Legendary Resistance**](../conditions/legendary-resistance.md)+10 to next 3 [saving throws](../core-rules/saving-throws.md)
+- [**Mind-Claws Available**](../conditions/mind-claws-available.md)Twice per round, spend a Legendary Action to summon a Mind-Claw of Tu'narath after he or his allies are struck.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Perfect Sentry**](https://bg3.wiki/wiki/Perfect_Sentry)Cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Psionic Revenge**](https://bg3.wiki/wiki/Psionic_Revenge)When you succeed a saving throw, the foe that caused it takes 1d4 Psychic.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
-- [**Legendary Action: Mind-Claw of Tu'narath**](https://bg3.wiki/wiki/Legendary_Action:_Mind-Claw_of_Tu%27narath)Twice per round, Inquisitor W'wargaz can spend a Legendary Action to summon a [Mind-Claw of Tu'narath](https://bg3.wiki/wiki/Mind-Claw_of_Tu%27narath) after he or his allies are struck.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Perfect Sentry**](../features/passive/perfect-sentry.md)Cannot be [surprised](../conditions/surprised.md).
+- [**Psionic Revenge**](../features/passive/psionic-revenge.md)When you succeed a saving throw, the foe that caused it takes 1d4 Psychic.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**Legendary Action: Mind-Claw of Tu'narath**](../features/passive/legendary-action-mind-claw-of-tunarath.md)Twice per round, Inquisitor W'wargaz can spend a Legendary Action to summon a [Mind-Claw of Tu'narath](mind-claw-of-tunarath.md) after he or his allies are struck.
 
 ## Technical
 
@@ -311,7 +311,7 @@ Male
 
 `CRE_Supplies_Gith_NPC`
 
-**Ch'r'ai W'wargaz** is the inquisitor leading [Vlaakith's](https://bg3.wiki/wiki/Vlaakith) search for the [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Ch'r'ai W'wargaz** is the inquisitor leading [Vlaakith's](vlaakith.md) search for the [Mysterious Artefact](../items/other/mysterious-artefact.md) during [Act One](../quests/acts/act-one.md).
 
 > “ So. The weapon. Please. „
 
@@ -321,91 +321,91 @@ Male
 
 ### Act One
 
-A ruthless swordsman and psionic manipulator, W'wargaz can be considered the [boss](https://bg3.wiki/wiki/Non-player_characters#Types_of_NPC) enemy of [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek).
+A ruthless swordsman and psionic manipulator, W'wargaz can be considered the [boss](../core-rules/non-player-characters.md) enemy of [Crèche Y'llek](../locations/creche-yllek.md).
 
 ### Act Three
 
-If W'wargaz is not killed by the party in Crèche Y'llek, he moves to the [Knights of the Shield Hideout](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout) as part of [Visit the Emperor's Old Hideout](https://bg3.wiki/wiki/Visit_the_Emperor%27s_Old_Hideout).
+If W'wargaz is not killed by the party in Crèche Y'llek, he moves to the [Knights of the Shield Hideout](../locations/knights-of-the-shield-hideout.md) as part of [Visit the Emperor's Old Hideout](../quests/visit-the-emperors-old-hideout.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Astral Step](https://bg3.wiki/wiki/Astral_Step) (Bonus Action)
+[Astral Step](../features/actions/astral-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Githyanki Greatsword](https://bg3.wiki/wiki/Githyanki_Greatsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Githyanki Greatsword](../equipment/weapons/githyanki-greatsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Mindsteal Link](https://bg3.wiki/wiki/Mindsteal_Link) (Action)
+[Mindsteal Link](../features/actions/mindsteal-link.md) (Action)
 
 Leech off a foe's psychic energy to make them more vulnerable and strengthen yourself.
 
-You gain a +1 bonus to your [Armour Class](https://bg3.wiki/wiki/Armour_Class) and deal an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) with weapon attacks.
+You gain a +1 bonus to your [Armour Class](../core-rules/armour-class.md) and deal an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) with weapon attacks.
 
-The target receives a -2 penalty to its Armour Class and becomes [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Psychic damage.
+The target receives a -2 penalty to its Armour Class and becomes [Vulnerable](../core-rules/resistances.md) to Psychic damage.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Range: 20 m (67 ft)
 
-[Mindsteal Tempest](https://bg3.wiki/wiki/Mindsteal_Tempest) (Action)
+[Mindsteal Tempest](../features/actions/mindsteal-tempest.md) (Action)
 
-Force a psychic connection on those around you. Use [Mindsteal Link](https://bg3.wiki/wiki/Mindsteal_Link) on all nearby creatures.
+Force a psychic connection on those around you. Use [Mindsteal Link](../features/actions/mindsteal-link.md) on all nearby creatures.
 
-You gain a +1 bonus to your [Armour Class](https://bg3.wiki/wiki/Armour_Class) and deal an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) with weapon attacks.
+You gain a +1 bonus to your [Armour Class](../core-rules/armour-class.md) and deal an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) with weapon attacks.
 
-The target receives a -2 penalty to its Armour Class and becomes [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Psychic damage.
+The target receives a -2 penalty to its Armour Class and becomes [Vulnerable](../core-rules/resistances.md) to Psychic damage.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Range: 20 m (67 ft)
 - AoE: 40 m (133 ft) Radius
 - Recharge: Per combat
 
-W'wargaz is affected by [Legendary Resistance](https://bg3.wiki/wiki/Legendary_Resistance) for his first three [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) on [Tactician](https://bg3.wiki/wiki/Tactician) difficulty.
+W'wargaz is affected by [Legendary Resistance](../conditions/legendary-resistance.md) for his first three [Saving Throws](../core-rules/saving-throws.md) on [Tactician](../core-rules/difficulty.md) difficulty.
 
 ### Honour mode
 
-W'wargaz receives the passive [Legendary Action: Mind-Claw of Tu'narath](https://bg3.wiki/wiki/Legendary_Action:_Mind-Claw_of_Tu%27narath)Unknown action on [Honour Mode](https://bg3.wiki/wiki/Honour_Mode), enabling him to freely summon up to two [Mind-Claws of Tu'narath](https://bg3.wiki/wiki/Mind-Claw_of_Tu%27narath) per round, whenever he or his allies are attacked.
+W'wargaz receives the passive [Legendary Action: Mind-Claw of Tu'narath](../features/passive/legendary-action-mind-claw-of-tunarath.md)Unknown action on [Honour Mode](../core-rules/difficulty.md), enabling him to freely summon up to two [Mind-Claws of Tu'narath](mind-claw-of-tunarath.md) per round, whenever he or his allies are attacked.
 
-[Mind-Claw of Tu'narath](https://bg3.wiki/wiki/Mind-Claw_of_Tu%27narath_(class_action))
+[Mind-Claw of Tu'narath](../features/actions/mind-claw-of-tunarath-class-action.md)
 
 Summon a vestigial echo of Vlaakith's ire as a wicked psionic blade.
 
 - Recharge: Twice per round
 
-Whenever a summoned Mind-Claw strikes an opponent, W'wargaz can cast [Mindsteal Link](https://bg3.wiki/wiki/Mindsteal_Link) as a reaction on the target. All Mind-Claws are dismissed when W'wargaz is killed. The summoned Mind-Claws are not dismissed by knocking W'wargaz unconscious.
+Whenever a summoned Mind-Claw strikes an opponent, W'wargaz can cast [Mindsteal Link](../features/actions/mindsteal-link.md) as a reaction on the target. All Mind-Claws are dismissed when W'wargaz is killed. The summoned Mind-Claws are not dismissed by knocking W'wargaz unconscious.
 
 ### Allies
 
-- [Ardent Jhe'rezath](https://bg3.wiki/wiki/Jhe%27rezath)
-- [Ardent Qu'th](https://bg3.wiki/wiki/Qu%27th)
-- [Raider Kyrr'a'ath](https://bg3.wiki/wiki/Kyrr%27a%27ath)
-- [Warrior Brelal'reth](https://bg3.wiki/wiki/Brelal%27reth)
+- [Ardent Jhe'rezath](jherezath.md)
+- [Ardent Qu'th](quth.md)
+- [Raider Kyrr'a'ath](kyrraath.md)
+- [Warrior Brelal'reth](brelalreth.md)
 
 ### Tactics
 
-- An effective way to deal with his [Githyanki Parry](https://bg3.wiki/wiki/Githyanki_Parry)Unknown action is to have him use his reaction on an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), allowing the party to deal more damage per round.
+- An effective way to deal with his [Githyanki Parry](../features/passive/githyanki-parry.md)Unknown action is to have him use his reaction on an [Opportunity Attack](../features/passive/opportunity-attack.md), allowing the party to deal more damage per round.
 
 ### Loot
 
-- [Circlet of Psionic Revenge](https://bg3.wiki/wiki/Circlet_of_Psionic_Revenge)
-- [Githyanki Greatsword](https://bg3.wiki/wiki/Githyanki_Greatsword)
-- [Githyanki Half Plate](https://bg3.wiki/wiki/Githyanki_Half_Plate)
-- [Potion of Angelic Slumber](https://bg3.wiki/wiki/Potion_of_Angelic_Slumber)
+- [Circlet of Psionic Revenge](../equipment/headwear/circlet-of-psionic-revenge.md)
+- [Githyanki Greatsword](../equipment/weapons/githyanki-greatsword.md)
+- [Githyanki Half Plate](../equipment/armour/githyanki-half-plate.md)
+- [Potion of Angelic Slumber](../items/consumables/potion-of-angelic-slumber.md)
 
 ## Related literature
 
-- [Inquisitor's Prerogative - A Reminder](https://bg3.wiki/wiki/Inquisitor%27s_Prerogative_-_A_Reminder)
+- [Inquisitor's Prerogative - A Reminder](../items/other/inquisitors-prerogative-a-reminder.md)
 
 ## Speak with Dead
 
-W'wargaz's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+W'wargaz's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 

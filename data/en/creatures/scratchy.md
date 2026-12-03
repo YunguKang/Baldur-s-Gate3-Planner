@@ -29,7 +29,7 @@ wiki_categories:
 
 ### Faction
 
-[Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+[Circus of the Last Days](../locations/circus-of-the-last-days.md)
 
 ## Stats
 
@@ -39,7 +39,7 @@ Tiny
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
@@ -89,8 +89,8 @@ Tiny
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -132,8 +132,8 @@ Tiny
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -175,9 +175,9 @@ Tiny
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Necrotic Claws**](https://bg3.wiki/wiki/Necrotic_Claws)Your attacks deal an extra 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Necrotic Claws**](../features/passive/necrotic-claws.md)Your attacks deal an extra 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -193,17 +193,17 @@ Tiny
 
 `CrawlingClaw`
 
-**Scratchy** is a named [Crawling Claw](https://bg3.wiki/wiki/Crawling_Claw) in the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days).
+**Scratchy** is a named [Crawling Claw](https://bg3.wiki/wiki/Crawling_Claw) in the [Circus of the Last Days](../locations/circus-of-the-last-days.md).
 
 ## Involvement
 
-Scratchy roams around [Lucretious'](https://bg3.wiki/wiki/Lucretious) tent together with [Itchy](https://bg3.wiki/wiki/Itchy).
+Scratchy roams around [Lucretious'](lucretious.md) tent together with [Itchy](itchy.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Crawling_Claw)) (Action)
+[Claws](../features/actions/claws-crawling-claw.md) (Action)
 
 Lash out with deadly claws.
 

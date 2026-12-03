@@ -32,11 +32,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Rat](https://bg3.wiki/wiki/Rat)
+[Rat](../races/rat.md)
 
 - Balanced
 - Explorer
@@ -74,8 +74,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Infectious Madness**](https://bg3.wiki/wiki/Infectious_Madness)After the cranium rat takes damage, the attacker must make an Intelligence Saving Throw or become Confused.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Infectious Madness**](../features/passive/infectious-madness.md)After the cranium rat takes damage, the attacker must make an Intelligence Saving Throw or become Confused.
 
 ## Explorer Difficulty Stats
 
@@ -109,8 +109,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Infectious Madness**](https://bg3.wiki/wiki/Infectious_Madness)After the cranium rat takes damage, the attacker must make an Intelligence Saving Throw or become Confused.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Infectious Madness**](../features/passive/infectious-madness.md)After the cranium rat takes damage, the attacker must make an Intelligence Saving Throw or become Confused.
 
 ## Tactician Difficulty Stats
 
@@ -144,36 +144,36 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Infectious Madness**](https://bg3.wiki/wiki/Infectious_Madness)After the cranium rat takes damage, the attacker must make an Intelligence Saving Throw or become Confused.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Infectious Madness**](../features/passive/infectious-madness.md)After the cranium rat takes damage, the attacker must make an Intelligence Saving Throw or become Confused.
 
-**Cranium Rats** are a type of [rat](https://bg3.wiki/wiki/Rat) [beast](https://bg3.wiki/wiki/Beast) found in multiple areas in [Act Three](https://bg3.wiki/wiki/Act_Three). The [Netherbrain](https://bg3.wiki/wiki/Netherbrain) speaks through the rats in unison.
+**Cranium Rats** are a type of [rat](../races/rat.md) [beast](beast.md) found in multiple areas in [Act Three](../quests/acts/act-three.md). The [Netherbrain](the-netherbrain.md) speaks through the rats in unison.
 
 ## Involvement
 
-Cranium rats can be found in multiple places in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Cranium rats can be found in multiple places in [Act Three](../quests/acts/act-three.md).
 
-- At the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers), near the main sewage stream and at the entryway to the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins).
-- A large host of rats is grouped up at the [Morphic Pool Dock](https://bg3.wiki/wiki/Undercity_Ruins#Morphic_Pool_Docks) in the northern part of the Undercity Ruins.
-- At the [Upper City Sewers](https://bg3.wiki/wiki/High_Hall#Upper_City_Sewers), near the entrance, together with [Goblins](https://bg3.wiki/wiki/Vermit).
+- At the [Lower City Sewers](../locations/lower-city-sewers.md), near the main sewage stream and at the entryway to the [Undercity Ruins](../locations/undercity-ruins.md).
+- A large host of rats is grouped up at the [Morphic Pool Dock](../locations/undercity-ruins.md) in the northern part of the Undercity Ruins.
+- At the [Upper City Sewers](../locations/high-hall.md), near the entrance, together with [Goblins](vermit.md).
 
 ## Combat
 
-Cranium Rats are temporarily hostile when wandering too close to the [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool) Dock before obtaining all three Netherstones.
+Cranium Rats are temporarily hostile when wandering too close to the [Morphic Pool](../locations/morphic-pool.md) Dock before obtaining all three Netherstones.
 
-Attacking a Cranium Rat will engage their passive feature [Infectious Madness](https://bg3.wiki/wiki/Infectious_Madness), possibly causing [Confusion](https://bg3.wiki/wiki/Confused) in the attacker. This passive will not trigger when attacking with area spells like [Fireball](https://bg3.wiki/wiki/Fireball).
+Attacking a Cranium Rat will engage their passive feature [Infectious Madness](../features/passive/infectious-madness.md), possibly causing [Confusion](../conditions/confused.md) in the attacker. This passive will not trigger when attacking with area spells like [Fireball](../spells/level-3/fireball.md).
 
 ### Attacks and actions
 
-[Infectious Bite](https://bg3.wiki/wiki/Infectious_Bite_(Rat)) (Action)
+[Infectious Bite](../features/actions/infectious-bite-rat.md) (Action)
 
-Bite a creature and [Infect](https://bg3.wiki/wiki/Infected) it.
+Bite a creature and [Infect](../conditions/infected.md) it.
 
 - Melee: 1.5 m (5 ft)
 
 ## Notes
 
-- Upon approaching the swarm of cranium rats at the [Morphic Pool Dock](https://bg3.wiki/wiki/Undercity_Ruins#Morphic_Pool_Docks) the [Emperor](https://bg3.wiki/wiki/The_Emperor) will comment on them, saying:
+- Upon approaching the swarm of cranium rats at the [Morphic Pool Dock](../locations/undercity-ruins.md) the [Emperor](the-emperor.md) will comment on them, saying:
   - *Cranium rats - they swarm when an elder brain is near. We must be close to its hiding place.*
   - followed by:
     - If the party has all 3 [Netherstones](https://bg3.wiki/wiki/Netherstones):

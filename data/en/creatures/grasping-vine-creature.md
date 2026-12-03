@@ -40,7 +40,7 @@ Plant
 
 ### Race
 
-[Plant](https://bg3.wiki/wiki/Plant)
+[Plant](../races/plant.md)
 
 - Balanced
 - Tactician
@@ -121,19 +121,19 @@ Plant
 |---|---|---|---|---|---|
 | +3 | +3 | 0 | -4 | -4 | -4 |
 
-## Resistances [(info)](https://bg3.wiki/wiki/Resistances)
+## Resistances [(info)](../core-rules/resistances.md)
 
-**Grasping Vine** is a creature created by the spell [Grasping Vine](https://bg3.wiki/wiki/Grasping_Vine).
+**Grasping Vine** is a creature created by the spell [Grasping Vine](../spells/level-4/grasping-vine.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Grasping Pull](https://bg3.wiki/wiki/Grasping_Pull) (Action)
+[Grasping Pull](../features/actions/grasping-pull.md) (Action)
 
 Grasp a target and pull it 9 m (30 ft) towards you.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 - Pulls: 9 m (30 ft)
 - Recharge: Per turn

@@ -31,21 +31,21 @@ Male
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)[1]
+[Human](../races/human.md)[1]
 
 - Balanced
 
@@ -93,11 +93,11 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -121,7 +121,7 @@ Male
 
 `SCL_AasimarSurvivor_Body`
 
-**Olam**[2] is a dead[3] [aasimar](https://bg3.wiki/wiki/Aasimar)[4] [Harper](https://bg3.wiki/wiki/Harper) whose corpse is in the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue). He attempted to lift the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse) more than a hundred years before the events of [Act Two](https://bg3.wiki/wiki/Act_Two), until he eventually succumbed to the darkness.
+**Olam**[2] is a dead[3] [aasimar](../races/aasimar.md)[4] [Harper](https://bg3.wiki/wiki/Harper) whose corpse is in the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue). He attempted to lift the [Shadow Curse](../lore/shadow-curse.md) more than a hundred years before the events of [Act Two](../quests/acts/act-two.md), until he eventually succumbed to the darkness.
 
 > “ 'All beings should walk free of fear', I was taught. Oh, if only were I granted such a fine fate. „
 
@@ -131,38 +131,38 @@ Male
 
 ### Siege of Reithwin
 
-When [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) amassed an army of [Dark Justiciars](https://bg3.wiki/wiki/Dark_Justiciar) to plunge the world into shadow at the behest of [Shar](https://bg3.wiki/wiki/Shar), Olam was part of the combined forces of [Harpers](https://bg3.wiki/wiki/Harpers) and [druids](https://bg3.wiki/wiki/Druid) from the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) intent on stopping him. Their crusade suffered [setbacks and defeats](https://bg3.wiki/wiki/Letter_of_Surrender) at first, but the combined might of the Harpers and druids, along with the involvement of [Yurgir](https://bg3.wiki/wiki/Yurgir) and his [merregons](https://bg3.wiki/wiki/Merregon_Legionnaire), eventually whittled down and [destroyed](https://bg3.wiki/wiki/Break_Yurgir%27s_Contract) the entire Dark Justiciar army. Ketheric Thorm was then finally killed in battle and sealed in [Reithwin's](https://bg3.wiki/wiki/Reithwin) [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum) by the Harpers - but not before he uttered his final curse.
+When [Ketheric Thorm](ketheric-thorm.md) amassed an army of [Dark Justiciars](../races/dark-justiciar.md) to plunge the world into shadow at the behest of [Shar](shar.md), Olam was part of the combined forces of [Harpers](../lore/harpers.md) and [druids](../classes/druid.md) from the [Emerald Grove](../locations/emerald-grove.md) intent on stopping him. Their crusade suffered [setbacks and defeats](../items/books/letter-of-surrender.md) at first, but the combined might of the Harpers and druids, along with the involvement of [Yurgir](yurgir.md) and his [merregons](merregon-legionnaire.md), eventually whittled down and [destroyed](../quests/break-yurgirs-contract.md) the entire Dark Justiciar army. Ketheric Thorm was then finally killed in battle and sealed in [Reithwin's](https://bg3.wiki/wiki/Reithwin) [Grand Mausoleum](../locations/grand-mausoleum.md) by the Harpers - but not before he uttered his final curse.
 
-The Harpers and druids were scattered when Ketheric's final words brought the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse) upon the surrounding lands, afflicting any survivors from the battle and all the town's remaining inhabitants.
+The Harpers and druids were scattered when Ketheric's final words brought the [Shadow Curse](../lore/shadow-curse.md) upon the surrounding lands, afflicting any survivors from the battle and all the town's remaining inhabitants.
 
 ### Shadow Curse
 
-Over the period of a few short days, the now [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) fell into darkness, causing harm to any who remained or ventured in it, and transforming into undead any who remained too long.
+Over the period of a few short days, the now [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) fell into darkness, causing harm to any who remained or ventured in it, and transforming into undead any who remained too long.
 
-Olam survived the first few days, protected by his armour, while his fellow [Harpers](https://bg3.wiki/wiki/Harpers) fell to the curse and rose as [Shadows](https://bg3.wiki/wiki/Shadow). He hid and set up [traps](https://bg3.wiki/wiki/Trap), with the company of his [familiar](https://bg3.wiki/wiki/Familiar), Corvin.
+Olam survived the first few days, protected by his armour, while his fellow [Harpers](../lore/harpers.md) fell to the curse and rose as [Shadows](../races/shadow.md). He hid and set up [traps](../core-rules/trap.md), with the company of his [familiar](../spells/level-1/find-familiar.md), Corvin.
 
-On the fifth day, Olam set out searching for artefacts or [scrolls](https://bg3.wiki/wiki/Scroll) in hopes of finding ways to ward off the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse), as well as any other survivors. For the next weeks, his searching lead him to books, scrolls, and artefacts, but none of them useful in protecting against the curse. Olam mentioned hearing sounds from the [House of Healing](https://bg3.wiki/wiki/House_of_Healing), but did not enter as the source of those were [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)). Instead, he took comfort in his familiar Corvin's presence, and attempted to remove the Shadow Curse through [spellcraft](https://bg3.wiki/wiki/Spell).[5] Though his research was inconclusive - his efforts instead culminated in turning his gear into living armour.[6]
+On the fifth day, Olam set out searching for artefacts or [scrolls](../disambiguation/scroll.md) in hopes of finding ways to ward off the [Shadow Curse](../lore/shadow-curse.md), as well as any other survivors. For the next weeks, his searching lead him to books, scrolls, and artefacts, but none of them useful in protecting against the curse. Olam mentioned hearing sounds from the [House of Healing](../locations/house-of-healing.md), but did not enter as the source of those were [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md). Instead, he took comfort in his familiar Corvin's presence, and attempted to remove the Shadow Curse through [spellcraft](../spells/spells.md).[5] Though his research was inconclusive - his efforts instead culminated in turning his gear into living armour.[6]
 
-Eventually, on his third tenday in the Shadow Curse, Olam made his way into the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue) where he continued his research. During his last hours, he summoned his familiar Corvin for comfort and affection, despite the Shadow Curse tormenting the two of them. Olam soon succumbed to the Shadow Curse, leaving behind his [journal](https://bg3.wiki/wiki/Olam%27s_Journal) and [Research Notes (House of Healing)](https://bg3.wiki/wiki/Research_Notes_(House_of_Healing)) and [Shadow-Animated](https://bg3.wiki/wiki/Shadow-Animated_(condition)) armour behind.[7]
+Eventually, on his third tenday in the Shadow Curse, Olam made his way into the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue) where he continued his research. During his last hours, he summoned his familiar Corvin for comfort and affection, despite the Shadow Curse tormenting the two of them. Olam soon succumbed to the Shadow Curse, leaving behind his [journal](../items/books/olams-journal.md) and [Research Notes (House of Healing)](../items/books/research-notes-house-of-healing.md) and [Shadow-Animated](../conditions/shadow-animated-condition.md) armour behind.[7]
 
 ## Loot
 
-- [Necrotic Laboratory Spare Key](https://bg3.wiki/wiki/Necrotic_Laboratory_Spare_Key)
-- [Tourmaline Ring](https://bg3.wiki/wiki/Tourmaline_Ring)
+- [Necrotic Laboratory Spare Key](../items/other/necrotic-laboratory-spare-key.md)
+- [Tourmaline Ring](../equipment/rings/tourmaline-ring.md)
 
 ## Related literature
 
 ### Books by Olam
 
-- [Olam's Journal](https://bg3.wiki/wiki/Olam%27s_Journal)
-- [Research Notes (House of Healing)](https://bg3.wiki/wiki/Research_Notes_(House_of_Healing))
+- [Olam's Journal](../items/books/olams-journal.md)
+- [Research Notes (House of Healing)](../items/books/research-notes-house-of-healing.md)
 
 ## Notes and references
 
 1. ↑ Despite being an Aasimar in lore, Olam's corpse is classified as a Human.
 2. ↑ While his corpse is simply referred to as "Dead Harper", the literature left around his place of death points to the fact that his actual name is Olam.
-3. ↑ Olam's corpse is too damaged to be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
-4. ↑ [Olam's Journal](https://bg3.wiki/wiki/Olam%27s_Journal)
-5. ↑ [Research Notes (House of Healing)](https://bg3.wiki/wiki/Research_Notes_(House_of_Healing))
-6. ↑ His armour likely becomes the [Hollow Armour](https://bg3.wiki/wiki/Hollow_Armour) found by descending into the pit at X: 45 Y: -936.
-7. ↑ A unique robe called [Bided Time](https://bg3.wiki/wiki/Bided_Time) is in a chest next to his corpse, it is unclear on whether or not it belonged to Olam or is related to his armour at all.
+3. ↑ Olam's corpse is too damaged to be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
+4. ↑ [Olam's Journal](../items/books/olams-journal.md)
+5. ↑ [Research Notes (House of Healing)](../items/books/research-notes-house-of-healing.md)
+6. ↑ His armour likely becomes the [Hollow Armour](hollow-armour.md) found by descending into the pit at X: 45 Y: -936.
+7. ↑ A unique robe called [Bided Time](../equipment/armour/bided-time.md) is in a chest next to his corpse, it is unclear on whether or not it belonged to Olam or is related to his armour at all.

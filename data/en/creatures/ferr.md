@@ -32,15 +32,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Worg](https://bg3.wiki/wiki/Worg)
+[Worg](worg.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -144,7 +144,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -194,7 +194,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -218,19 +218,19 @@ wiki_categories:
 
 `Monster_Worg`
 
-**Ferr** is a named worg in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Ferr** is a named worg in the [Goblin Camp](../locations/goblin-camp.md) in [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Ferr is in the [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) of the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum), alongside [Tale](https://bg3.wiki/wiki/Tale).
+Ferr is in the [Worg Pens](../locations/worg-pens.md) of the [Shattered Sanctum](../locations/shattered-sanctum.md), alongside [Tale](tale.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Wolf)) (Action)
+[Bite](../features/actions/bite-wolf.md) (Action)
 
 Bite a target.
 
@@ -238,4 +238,4 @@ Bite a target.
 
 ### Loot
 
-- [Worg Fang](https://bg3.wiki/wiki/Worg_Fang)
+- [Worg Fang](../items/other/worg-fang.md)

@@ -38,7 +38,7 @@ Female
 
 ### Faction
 
-[Anti-Hag Support Group](https://bg3.wiki/wiki/Anti-Hag_Support_Group)
+[Anti-Hag Support Group](../lore/anti-hag-support-group.md)
 
 ## Stats
 
@@ -126,7 +126,7 @@ Female
 
 ## Features
 
-- [**Channel Divinity: Guided Strike**](https://bg3.wiki/wiki/Channel_Divinity:_Guided_Strike)Channel the guidance of your god to strike with supernatural accuracy. You gain a +10 bonus to your [Attack Roll](../core-rules/attacks.md).
+- [**Channel Divinity: Guided Strike**](../features/passive/channel-divinity-guided-strike.md)Channel the guidance of your god to strike with supernatural accuracy. You gain a +10 bonus to your [Attack Roll](../core-rules/attacks.md).
 - [**Channel Divinity: War God's Blessing**](../features/passive/channel-divinity-war-gods-blessing.md)Endow a nearby ally with the glory of your god to grant them a +10 bonus to their [Attack Roll](../core-rules/attacks.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
@@ -188,7 +188,7 @@ Female
 
 ## Features
 
-- [**Channel Divinity: Guided Strike**](https://bg3.wiki/wiki/Channel_Divinity:_Guided_Strike)Channel the guidance of your god to strike with supernatural accuracy. You gain a +10 bonus to your [Attack Roll](../core-rules/attacks.md).
+- [**Channel Divinity: Guided Strike**](../features/passive/channel-divinity-guided-strike.md)Channel the guidance of your god to strike with supernatural accuracy. You gain a +10 bonus to your [Attack Roll](../core-rules/attacks.md).
 - [**Channel Divinity: War God's Blessing**](../features/passive/channel-divinity-war-gods-blessing.md)Endow a nearby ally with the glory of your god to grant them a +10 bonus to their [Attack Roll](../core-rules/attacks.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
@@ -250,7 +250,7 @@ Female
 
 ## Features
 
-- [**Channel Divinity: Guided Strike**](https://bg3.wiki/wiki/Channel_Divinity:_Guided_Strike)Channel the guidance of your god to strike with supernatural accuracy. You gain a +10 bonus to your [Attack Roll](../core-rules/attacks.md).
+- [**Channel Divinity: Guided Strike**](../features/passive/channel-divinity-guided-strike.md)Channel the guidance of your god to strike with supernatural accuracy. You gain a +10 bonus to your [Attack Roll](../core-rules/attacks.md).
 - [**Channel Divinity: War God's Blessing**](../features/passive/channel-divinity-war-gods-blessing.md)Endow a nearby ally with the glory of your god to grant them a +10 bonus to their [Attack Roll](../core-rules/attacks.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
@@ -278,7 +278,7 @@ Female
 
 `None`
 
-**Adrielle** is a human cleric of [Helm](../lore/deities.md) who is in [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow's_Place) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md). She is part of the [Anti-Hag Support Group](https://bg3.wiki/wiki/Anti-Hag_Support_Group), a group of people who have survived encounters with [hags](../races/hag.md).
+**Adrielle** is a human cleric of [Helm](../lore/deities.md) who is in [Old Garlow's Place](../locations/old-garlows-place.md) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md). She is part of the [Anti-Hag Support Group](../lore/anti-hag-support-group.md), a group of people who have survived encounters with [hags](../races/hag.md).
 
 > “ The hag is evil incarnate. Helm, let us not fall to such a monster, I beg of you. „
 
@@ -288,13 +288,13 @@ Female
 
 ### Act Three
 
-Upon entering Old Garlow's Place, the party finds Adrielle and the other members of the Anti-Hag Support Group. Adrielle initially threatens the party, believing them to be agents of a hag. She must be persuaded to back down through dialogue checks; if successfully pacified, she explains that the group is being menaced by [Auntie Ethel](auntie-ethel.md). Otherwise, she and the Anti-Hag Support group attack the party; at this point, hitting [Jatlo](https://bg3.wiki/wiki/Jatlo) causes him to revert to his true form, and the other hag survivors then become hostile towards him and allied towards the party.
+Upon entering Old Garlow's Place, the party finds Adrielle and the other members of the Anti-Hag Support Group. Adrielle initially threatens the party, believing them to be agents of a hag. She must be persuaded to back down through dialogue checks; if successfully pacified, she explains that the group is being menaced by [Auntie Ethel](auntie-ethel.md). Otherwise, she and the Anti-Hag Support group attack the party; at this point, hitting [Jatlo](jatlo.md) causes him to revert to his true form, and the other hag survivors then become hostile towards him and allied towards the party.
 
-If [Mayrina](https://bg3.wiki/wiki/Mayrina) died in [Act One](../quests/acts/act-one.md), then Adrielle is the group leader and directs the party to search the building for a cursed doll that the Hag had sent to threaten them. Upon destroying the doll, Jatlo is revealed to be a [Redcap](../races/redcap.md) spy working for Auntie Ethel and immediately engages the party in combat.
+If [Mayrina](mayrina.md) died in [Act One](../quests/acts/act-one.md), then Adrielle is the group leader and directs the party to search the building for a cursed doll that the Hag had sent to threaten them. Upon destroying the doll, Jatlo is revealed to be a [Redcap](../races/redcap.md) spy working for Auntie Ethel and immediately engages the party in combat.
 
 If Mayrina survived Act One, then Adrielle refers to her as their leader. She explains that the hag somehow hexed Mayrina by turning her into a sheep, and the group is desperately trying to find a cure. Proceeding upstairs and destroying the cursed doll ends the curse and reveals Jatlo as a spy.
 
-After Jatlo is dealt with, either Adrielle or Mayrina directs the party to a nearby safe with instructions for creating [Hag's Bane](../items/consumables/hags-bane.md) and rewards them with [Staff of Interruption](../equipment/weapons/staff-of-interruption.md). This initiates [Avenge the Hag Survivors](https://bg3.wiki/wiki/Avenge_the_Hag_Survivors).
+After Jatlo is dealt with, either Adrielle or Mayrina directs the party to a nearby safe with instructions for creating [Hag's Bane](../items/consumables/hags-bane.md) and rewards them with [Staff of Interruption](../equipment/weapons/staff-of-interruption.md). This initiates [Avenge the Hag Survivors](../quests/avenge-the-hag-survivors.md).
 
 Once the party kills Ethel, they can return to Adrielle or Mayrina to complete the quest and be rewarded with [Fey Semblance Amulet](../equipment/amulets/fey-semblance-amulet.md).
 
@@ -336,15 +336,15 @@ Surround a creature with a shimmering field of magic that increases its [Armour 
 
 ## Related literature
 
-- [Calishem Awaits](https://bg3.wiki/wiki/Calishem_Awaits)
-- [Helm-Embossed Journal](https://bg3.wiki/wiki/Helm-Embossed_Journal)
-- [Report on Old Garlow's](https://bg3.wiki/wiki/Report_on_Old_Garlow's)
-- [The Hag's Bane](https://bg3.wiki/wiki/The_Hag's_Bane)
+- [Calishem Awaits](../items/books/calishem-awaits.md)
+- [Helm-Embossed Journal](../items/books/helm-embossed-journal.md)
+- [Report on Old Garlow's](../items/books/report-on-old-garlows.md)
+- [The Hag's Bane](../items/books/the-hags-bane.md)
 
 ## Related quests
 
-- [Avenge the Hag Survivors](https://bg3.wiki/wiki/Avenge_the_Hag_Survivors)
-- [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors)
+- [Avenge the Hag Survivors](../quests/avenge-the-hag-survivors.md)
+- [Help the Hag Survivors](../quests/help-the-hag-survivors.md)
 
 ## Quest rewards
 

@@ -27,15 +27,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Worg](https://bg3.wiki/wiki/Worg_(white))
+[Worg](worg-white.md)
 
 - Balanced
 - Explorer
@@ -93,7 +93,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -147,7 +147,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -201,7 +201,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -225,19 +225,19 @@ wiki_categories:
 
 `Monster_Worg`
 
-**Gristle** is a named white [Worg](https://bg3.wiki/wiki/Worg) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Gristle** is a named white [Worg](worg.md) in [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Involvement
 
 ### Act Three
 
-Gristle is inside [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo) along with other Worgs [Cuddleface](https://bg3.wiki/wiki/Cuddleface), [Rrripper](https://bg3.wiki/wiki/Rrripper), [Snapp](https://bg3.wiki/wiki/Snapp), and [Snarrrl](https://bg3.wiki/wiki/Snarrrl). They attack on sight, as soon as the door is opened.
+Gristle is inside [Flymm Cargo](../locations/flymm-cargo.md) along with other Worgs [Cuddleface](cuddleface.md), [Rrripper](rrripper.md), [Snapp](snapp.md), and [Snarrrl](snarrrl.md). They attack on sight, as soon as the door is opened.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Worg)) (Action)
+[Bite](../features/actions/bite-worg.md) (Action)
 
 Bite a target.
 
@@ -245,4 +245,4 @@ Bite a target.
 
 ## Loot
 
-- [Worg Fang](https://bg3.wiki/wiki/Worg_Fang)
+- [Worg Fang](../items/other/worg-fang.md)

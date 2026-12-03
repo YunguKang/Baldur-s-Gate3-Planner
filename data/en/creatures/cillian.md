@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,7 +148,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -198,7 +198,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -222,7 +222,7 @@ Male
 
 `None`
 
-**Cillian** is in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Cillian** is in [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ I'm just buying, ah, bread off my friend here - everything is fine. „
 
@@ -232,7 +232,7 @@ Male
 
 ### Act Three
 
-Cillian stands near the northern corner of the [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) building, and is talking to [Surixana](https://bg3.wiki/wiki/Surixana). It was recommended that he buy a certain medicine from her to provide a certain kind of *"'pleasurable' assistance"*. However, he is quite uneasy about exposing his need to a stranger, feeling embarrassed at the prospect of naming it for what it is.
+Cillian stands near the northern corner of the [Sharess' Caress](../locations/sharess-caress.md) building, and is talking to [Surixana](surixana.md). It was recommended that he buy a certain medicine from her to provide a certain kind of *"'pleasurable' assistance"*. However, he is quite uneasy about exposing his need to a stranger, feeling embarrassed at the prospect of naming it for what it is.
 
 ## Idle banter
 

@@ -36,25 +36,25 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -62,11 +62,11 @@ Male
 
 ### Archetype
 
-[Flaming Fist Wizard](https://bg3.wiki/wiki/Flaming_Fist_Wizard)
+[Flaming Fist Wizard](flaming-fist-wizard.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -124,9 +124,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -180,9 +180,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -236,9 +236,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -262,7 +262,7 @@ Male
 
 `BG_Guard`
 
-**Fist Anderson** is a [halfling](https://bg3.wiki/wiki/Halfling) [wizard](https://bg3.wiki/wiki/Wizard) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He can be found in [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist Anderson** is a [halfling](../races/halfling.md) [wizard](../classes/wizard.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). He can be found in [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Hah - I'll be fired for this. No loss, considering I was quitting. Maybe this is a push from the gods. „
 
@@ -272,17 +272,17 @@ Male
 
 ### Act Three
 
-Anderson is standing at the gallows outside of the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks). He only appears in the game if [Councillor Florrick](https://bg3.wiki/wiki/Florrick) is executed. He and [Fist Williams](https://bg3.wiki/wiki/Williams) are tasked with guarding Florrick's body as a measure of increased security.
+Anderson is standing at the gallows outside of the [Basilisk Gate Barracks](../locations/basilisk-gate-barracks.md). He only appears in the game if [Councillor Florrick](florrick.md) is executed. He and [Fist Williams](williams.md) are tasked with guarding Florrick's body as a measure of increased security.
 
 Unlike Williams, Anderson clearly does not approve Florrick's execution, and claims that she did not deserve such an end. He is surprised if the party manage to steal the counsellor's body, but reacts much calmer than his fellow Fist, taking his omission as a sign of fate.
 
-Anderson is one of two [halfling](https://bg3.wiki/wiki/Halfling) members of the Flaming Fist who might be encountered throughout the game. The other one is [Fist Fernhollow](https://bg3.wiki/wiki/Fernhollow), who can be encountered guarding [Audience Hall](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress#Second_floor) in [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) at the ceremony of [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) being ordained as an Archduke of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Anderson is one of two [halfling](../races/halfling.md) members of the Flaming Fist who might be encountered throughout the game. The other one is [Fist Fernhollow](fernhollow.md), who can be encountered guarding [Audience Hall](../locations/wyrms-rock-fortress.md) in [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md) at the ceremony of [Enver Gortash](enver-gortash.md) being ordained as an Archduke of [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Combat
 
 ### Attacks and Abilities[1]
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -290,9 +290,9 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)
 
 ## Notes and references
 
-1. ↑ While Anderson belongs to the "Flaming Fist Wizard" archetype and has ability scores and amount of spell slots due to a halfling caster of his level, he lacks any spells common either for other in-game Flaming Fist wizards or for halfling wizards (to compare, see [Elindale](https://bg3.wiki/wiki/Elindale))
+1. ↑ While Anderson belongs to the "Flaming Fist Wizard" archetype and has ability scores and amount of spell slots due to a halfling caster of his level, he lacks any spells common either for other in-game Flaming Fist wizards or for halfling wizards (to compare, see [Elindale](elindale.md))

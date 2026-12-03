@@ -33,29 +33,29 @@ wiki_categories:
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Wizard](https://bg3.wiki/wiki/Flaming_Fist_Wizard)
+[Flaming Fist Wizard](flaming-fist-wizard.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -109,7 +109,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -159,7 +159,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -209,7 +209,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -233,7 +233,7 @@ wiki_categories:
 
 `None`
 
-**Fist Jara** is [human](https://bg3.wiki/wiki/Human) [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) patron of [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing). She has a tadpole, and transforms into a [Mind flayer](https://bg3.wiki/wiki/Mind_flayer) upon encountering the party.
+**Fist Jara** is [human](../races/human.md) [Flaming Fist](../lore/flaming-fist.md) patron of [Sharess' Caress](../locations/sharess-caress.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md). She has a tadpole, and transforms into a [Mind flayer](../races/mind-flayer.md) upon encountering the party.
 
 > “ Tell me. Am I beautiful? „
 
@@ -243,7 +243,7 @@ wiki_categories:
 
 ### Act Three
 
-Jara can be encountered in [Naoise Nallinto's](https://bg3.wiki/wiki/Naoise_Nallinto) room, in a makeout session with her. Upon being approached by the party, an extended cutscene begins, in which Jara recognizes the party and is commanded to transform into a Mind Flayer by the [Netherbrain](https://bg3.wiki/wiki/Netherbrain). This results in combat.
+Jara can be encountered in [Naoise Nallinto's](naoise-nallinto.md) room, in a makeout session with her. Upon being approached by the party, an extended cutscene begins, in which Jara recognizes the party and is commanded to transform into a Mind Flayer by the [Netherbrain](the-netherbrain.md). This results in combat.
 
 ## Combat
 
@@ -251,86 +251,86 @@ Jara has both her regular abilities and mind flayer abilities:
 
 ### Attacks and actions
 
-[Blight](https://bg3.wiki/wiki/Blight) (Action + Level 4 Spell Slot)
+[Blight](../spells/level-4/blight.md) (Action + Level 4 Spell Slot)
 
-Deals 8d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against it.
+Deals 8d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](../core-rules/advantage.md) on the [Saving Throw](../core-rules/saving-throws.md) against it.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Conjure Elemental: Fire Elemental](https://bg3.wiki/wiki/Conjure_Elemental:_Fire_Elemental) (Action + Level 5 Spell Slot)
+[Conjure Elemental: Fire Elemental](../spells/level-5/conjure-elemental-fire-elemental.md) (Action + Level 5 Spell Slot)
 
-The fire elemental can use [Smouldering Touch](https://bg3.wiki/wiki/Smouldering_Touch), [Erupting Cinder](https://bg3.wiki/wiki/Erupting_Cinder), and can make your foes [Burn](https://bg3.wiki/wiki/Burning).
+The fire elemental can use [Smouldering Touch](../features/actions/smouldering-touch.md), [Erupting Cinder](../features/actions/erupting-cinder.md), and can make your foes [Burn](../conditions/burning.md).
 
 - Range: 18 m (60 ft)
 - Recharge: Per combat
 
-[Counterspell](https://bg3.wiki/wiki/Counterspell) (Reaction + Level 3 Spell Slot)
+[Counterspell](../spells/level-3/counterspell.md) (Reaction + Level 3 Spell Slot)
 
 Try to stop a spell being cast.
 
-If it is higher level than the spell slot you used to Counterspell, you must make a [check](https://bg3.wiki/wiki/Ability_Check) using your spellcasting ability*[[See: Bugs](https://bg3.wiki/wiki/Counterspell#Bugs)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
+If it is higher level than the spell slot you used to Counterspell, you must make a [check](../core-rules/abilities.md) using your spellcasting ability*[[See: Bugs](../spells/level-3/counterspell.md)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
 - Range: 18 m (60 ft)
 
-[Levitate](https://bg3.wiki/wiki/Levitate_(Illithid_Power)) (Movement Speed)
+[Levitate](../features/actions/levitate-illithid-power.md) (Movement Speed)
 
 Float effortlessly to a destination.
 
 - Range: 18 m (60 ft)
 
-[Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow) (Action + Level 2 Spell Slot)
+[Melf's Acid Arrow](../spells/level-2/melfs-acid-arrow.md) (Action + Level 2 Spell Slot)
 
-Shoot a green arrow that bursts in a spray of acid. Deals 4d4 [Acid](https://bg3.wiki/wiki/Acid) damage immediately and 2d4 [Acid](https://bg3.wiki/wiki/Acid) damage at the end of the target's next turn.
+Shoot a green arrow that bursts in a spray of acid. Deals 4d4 [Acid](../core-rules/damage-types/acid.md) damage immediately and 2d4 [Acid](../core-rules/damage-types/acid.md) damage at the end of the target's next turn.
 
 If the spell misses, the target still takes half the initial damage, but no damage at the end of its next turn.
 
 - Range: 18 m (60 ft)
 
-[Mind Blast](https://bg3.wiki/wiki/Mind_Blast) (Action)
+[Mind Blast](../features/illithid-powers/mind-blast.md) (Action)
 
-Spew forth a conical wave of psychic energy and possibly [Stun](https://bg3.wiki/wiki/Stunned) targets within.
+Spew forth a conical wave of psychic energy and possibly [Stun](../conditions/stunned.md) targets within.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - AoE: 14 m (47 ft) Cone
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[See Invisibility](https://bg3.wiki/wiki/See_Invisibility) (Action + Level 2 Spell Slot)
+[See Invisibility](../spells/level-2/see-invisibility.md) (Action + Level 2 Spell Slot)
 
-Become able to see [Invisible](https://bg3.wiki/wiki/Invisible) creatures, and possibly reveal them to others.
+Become able to see [Invisible](../conditions/invisible.md) creatures, and possibly reveal them to others.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 9 m (30 ft) Radius
 
-[Slow](https://bg3.wiki/wiki/Slow) (Action + Level 3 Spell Slot)
+[Slow](../spells/level-3/slow.md) (Action + Level 3 Spell Slot)
 
 Alter time around up to 6 enemies to Slow them. They won't get far, they can't do much, and they're easier to hit.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Tentacle Whip](https://bg3.wiki/wiki/Tentacle_Whip_(Mind_Flayer)) (Action)
+[Tentacle Whip](../features/actions/tentacle-whip-mind-flayer.md) (Action)
 
 Lash out with your tentacles and possibly Stun your target.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
 ### Loot
 
-- [Ruby Ring](https://bg3.wiki/wiki/Ruby_Ring)
+- [Ruby Ring](../equipment/rings/ruby-ring.md)
 
 ## Notes
 
-- Despite being a [Flaming Fist Wizard](https://bg3.wiki/wiki/Flaming_Fist_Wizard), Jara's portrait has her wearing the Flaming Fist [Leather Armour](https://bg3.wiki/wiki/Leather_Armour) rather than the [Simple Robe](https://bg3.wiki/wiki/Simple_Robe) they are known to wear. That same Flaming Fist leather armour can be found neatly folded nearby, next to the room's water spring.
+- Despite being a [Flaming Fist Wizard](flaming-fist-wizard.md), Jara's portrait has her wearing the Flaming Fist [Leather Armour](../equipment/armour/leather-armour.md) rather than the [Simple Robe](../equipment/armour/simple-robe.md) they are known to wear. That same Flaming Fist leather armour can be found neatly folded nearby, next to the room's water spring.
 
 ## Bugs
 
-- Although this character can be [revived](https://bg3.wiki/wiki/Revivify), she remains illithid (and hostile) upon doing so.
+- Although this character can be [revived](../spells/level-3/revivify.md), she remains illithid (and hostile) upon doing so.

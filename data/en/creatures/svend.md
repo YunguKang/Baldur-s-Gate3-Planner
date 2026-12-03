@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Male
 
 `BG_Commoner`
 
-Svend is a human in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+Svend is a human in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Mate, we once docked at Moonshae while a fomorian chucked rocks at us - yet here I stand, not a bother on me! „
 
@@ -220,7 +220,7 @@ Svend is a human in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) durin
 
 ### Act Three
 
-Svend is in the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid) in the [Lower City](https://bg3.wiki/wiki/Lower_City). [Siggy](https://bg3.wiki/wiki/Siggy) is trying to convince him to skip his upcoming date because their ship is leaving port at first light.[1] Svend insists that he will return on time, despite the recent dangers in the city. The party can interact with them to convince Svend to go on his date or stay with Siggy. A passive DC 15 [Insight](https://bg3.wiki/wiki/Insight) [Check](https://bg3.wiki/wiki/Ability_check) reveals that Siggy has more feelings for Svend than just those of a friend.
+Svend is in the [Blushing Mermaid](../locations/the-blushing-mermaid.md) in the [Lower City](../locations/lower-city.md). [Siggy](siggy.md) is trying to convince him to skip his upcoming date because their ship is leaving port at first light.[1] Svend insists that he will return on time, despite the recent dangers in the city. The party can interact with them to convince Svend to go on his date or stay with Siggy. A passive DC 15 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) reveals that Siggy has more feelings for Svend than just those of a friend.
 
 The party can choose one of the following options:
 
@@ -234,7 +234,7 @@ The party can choose one of the following options:
 - [PERSUASION] She's right - you should leave the city while you have the chance. (DC 15) *(if failed the Insight check)*
 - *Stay out of it.*
 
-Passing the [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) check convinces Svend to stay and grants the [Playing Sune](https://bg3.wiki/wiki/Entertainer#Playing_Sune) inspiration to party members with the [Entertainer](https://bg3.wiki/wiki/Entertainer) background.
+Passing the [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) check convinces Svend to stay and grants the [Playing Sune](../backgrounds/entertainer.md) inspiration to party members with the [Entertainer](../backgrounds/entertainer.md) background.
 
 ## Companion approval
 
@@ -304,6 +304,6 @@ After Svend is convinced to cancel his date and stay inside the Mermaid, the ban
 
 ## Notes and references
 
-1. ↑ Svend's "date" may be [Mask of Servitude](https://bg3.wiki/wiki/Mask_of_Servitude_(The_Blushing_Mermaid)), who has been luring multiple people daily while under the thrall of [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel).
+1. ↑ Svend's "date" may be [Mask of Servitude](mask-of-servitude-the-blushing-mermaid.md), who has been luring multiple people daily while under the thrall of [Auntie Ethel](auntie-ethel.md).
 2. ↑ Dialogue file: [Act3/LowerCity/LOW_BlushingMermaid_Patron_01_Patron_09_Debate](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_BlushingMermaid_Patron_01_Patron_09_Debate.html)
 3. ↑ 3.0 3.1 3.2 3.3 3.4 3.5 Dialogue file: [Act3/LowerCity/LOW_BlushingMermaid_AD_Patron_01_Patron_09_Debate](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_BlushingMermaid_AD_Patron_01_Patron_09_Debate.html)

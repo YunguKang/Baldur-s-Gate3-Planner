@@ -38,29 +38,29 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Duergar](https://bg3.wiki/wiki/Duergar)
+[Duergar](../races/dwarf.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Tactician
@@ -117,11 +117,11 @@ Female
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -175,11 +175,11 @@ Female
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -203,7 +203,7 @@ Female
 
 `UND_Duergar_Generic`
 
-**Mind Master Fonmara** is a duergar who can be found at [Grymforge](https://bg3.wiki/wiki/Grymforge) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Mind Master Fonmara** is a duergar who can be found at [Grymforge](../locations/grymforge.md) during [Act One](../quests/acts/act-one.md).
 
 > “ I've got my eye on you. Enough goin' wrong without outsider meddlin'. „
 
@@ -213,57 +213,57 @@ Female
 
 ### Act One
 
-Fonmara is near the rubble in [Grymforge](https://bg3.wiki/wiki/Grymforge). Should the party conspire with [Elder Brithvar](https://bg3.wiki/wiki/Brithvar) against [Nere](https://bg3.wiki/wiki/Nere), Fonmara sides with [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn) and the other cultists against the party.
+Fonmara is near the rubble in [Grymforge](../locations/grymforge.md). Should the party conspire with [Elder Brithvar](brithvar.md) against [Nere](nere.md), Fonmara sides with [Sergeant Thrinn](elenna-thrinn.md) and the other cultists against the party.
 
 ## Combat
 
 ### Attacks and actions
 
-[Invisibility](https://bg3.wiki/wiki/Invisibility_(duergar)) (Action)
+[Invisibility](../spells/level-0/invisibility-duergar.md) (Action)
 
 Become Invisible.
 
 - Range: Self
 - Recharge: Per combat
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Mind Mastery](https://bg3.wiki/wiki/Mind_Mastery) (Action)
+[Mind Mastery](../spells/level-3/mind-mastery.md) (Action)
 
 Cause an enemy to make a weapon attack against one of its allies.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Mind Spike](https://bg3.wiki/wiki/Mind_Spike) (Action + Level 1 Spell Slot)
+[Mind Spike](../spells/level-1/mind-spike.md) (Action + Level 1 Spell Slot)
 
-Reach into an enemy's mind and impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Wisdom [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Reach into an enemy's mind and impose [Disadvantage](../core-rules/advantage.md) on Wisdom [Saving Throws](../core-rules/saving-throws.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Reduce](https://bg3.wiki/wiki/Reduce_(duergar)) (Action)
+[Reduce](../spells/level-2/reduce-duergar.md) (Action)
 
 Shrink in size to become harder to hit but slightly weaker.
 
-Your [Armour Class](https://bg3.wiki/wiki/Armour_Class) increases by 5, but you receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using [Strength](https://bg3.wiki/wiki/Strength), and your weapons deal 1d4 less damage (minimum of 1 damage).
+Your [Armour Class](../core-rules/armour-class.md) increases by 5, but you receive [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using [Strength](../core-rules/abilities/strength.md), and your weapons deal 1d4 less damage (minimum of 1 damage).
 
 - Range: Self
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Related quests
 
-- [Blind the Absolute](https://bg3.wiki/wiki/Blind_the_Absolute)
-- [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere%27s_Head)
-- [Free True Soul Nere](https://bg3.wiki/wiki/Free_True_Soul_Nere)
-- [Rescue Wulbren](https://bg3.wiki/wiki/Rescue_Wulbren)
-- [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes)
+- [Blind the Absolute](../quests/blind-the-absolute.md)
+- [Deliver Nere's Head](../quests/deliver-neres-head.md)
+- [Free True Soul Nere](../quests/free-true-soul-nere.md)
+- [Rescue Wulbren](../quests/rescue-wulbren.md)
+- [Save the Grymforge Gnomes](../quests/save-the-grymforge-gnomes.md)

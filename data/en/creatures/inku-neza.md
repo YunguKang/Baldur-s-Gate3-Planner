@@ -33,29 +33,29 @@ Female
 
 ### Faction
 
-[Dead Eyes](https://bg3.wiki/wiki/Dead_Eyes)
+[Dead Eyes](../lore/dead-eyes.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dragonborn](https://bg3.wiki/wiki/Dragonborn)
+[Dragonborn](../races/dragonborn.md)
 
 ### Class
 
-[Barbarian](https://bg3.wiki/wiki/Barbarian)
+[Barbarian](../classes/barbarian.md)
 
 ### Subclass
 
-[Berserker](https://bg3.wiki/wiki/Berserker)
+[Berserker](../classes/subclasses/berserker.md)
 
 - Balanced
 - Explorer
@@ -117,12 +117,12 @@ Female
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Feral Instinct**](https://bg3.wiki/wiki/Feral_Instinct)You gain a +3 to Initiative and can't be Surprised.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Explorer Difficulty Stats
 
@@ -180,12 +180,12 @@ Female
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Feral Instinct**](https://bg3.wiki/wiki/Feral_Instinct)You gain a +3 to Initiative and can't be Surprised.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Tactician Difficulty Stats
 
@@ -243,12 +243,12 @@ Female
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Feral Instinct**](https://bg3.wiki/wiki/Feral_Instinct)You gain a +3 to Initiative and can't be Surprised.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Technical
 
@@ -272,47 +272,47 @@ Female
 
 `None`
 
-**Inku Neza** is a [dragonborn](https://bg3.wiki/wiki/Dragonborn) member of the [Dead Eyes](https://bg3.wiki/wiki/Dead_Eyes), a bandit group in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Inku Neza** is a [dragonborn](../races/dragonborn.md) member of the [Dead Eyes](../lore/dead-eyes.md), a bandit group in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-Inku Neza resides in [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) with the Dead Eyes. If [Save Mayrina](https://bg3.wiki/wiki/Save_Mayrina) is not completed in [Act One](https://bg3.wiki/wiki/Act_One), the Dead Eyes replace [Mayrina](https://bg3.wiki/wiki/Mayrina) and her [Anti-Hag Support Group](https://bg3.wiki/wiki/Anti-Hag_Support_Group). The group is immediately hostile to the party.
+Inku Neza resides in [Old Garlow's Place](../locations/old-garlows-place.md) with the Dead Eyes. If [Save Mayrina](../quests/save-mayrina.md) is not completed in [Act One](../quests/acts/act-one.md), the Dead Eyes replace [Mayrina](mayrina.md) and her [Anti-Hag Support Group](../lore/anti-hag-support-group.md). The group is immediately hostile to the party.
 
 ## Combat
 
 ### Attacks and actions
 
-[Frenzy](https://bg3.wiki/wiki/Frenzy) (Bonus Action + Rage Charge)
+[Frenzy](../features/actions/frenzy.md) (Bonus Action + Rage Charge)
 
-Your [Rage](https://bg3.wiki/wiki/Rage_(condition)) turns into a frenzy! You gain [Frenzied Strike](https://bg3.wiki/wiki/Frenzied_Strike) and [Enraged Throw](https://bg3.wiki/wiki/Enraged_Throw). You can also make an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon_(Bonus_Action)) attack as a bonus action.
+Your [Rage](../conditions/rage-condition.md) turns into a frenzy! You gain [Frenzied Strike](../features/actions/frenzied-strike.md) and [Enraged Throw](../features/actions/enraged-throw.md). You can also make an [Improvised Melee Weapon](../features/actions/improvised-melee-weapon-bonus-action.md) attack as a bonus action.
 
-Deal 2 extra damage with melee and improvised weapons, and throwing. Gain [Resistance](https://bg3.wiki/wiki/Resistance) to physical damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+Deal 2 extra damage with melee and improvised weapons, and throwing. Gain [Resistance](../core-rules/resistances.md) to physical damage, and [Advantage](../core-rules/advantage.md) on Strength [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 - Range: Self
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Handaxe](https://bg3.wiki/wiki/Handaxe)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Handaxe](../equipment/weapons/handaxe.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack) (Action)
+[Reckless Attack](../features/actions/reckless-attack.md) (Action)
 
-Until your next turn, you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), but enemies also have advantage on attack rolls against you.
+Until your next turn, you have [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md), but enemies also have advantage on attack rolls against you.
 
 - Range: Normal weapon range
 
 ### Allies
 
-- [Aideen Ni Chuirc](https://bg3.wiki/wiki/Aideen_Ni_Chuirc)
-- [Hiero Lue](https://bg3.wiki/wiki/Hiero_Lue)
-- [Jivin Mizzrym](https://bg3.wiki/wiki/Jivin_Mizzrym)
-- [Maggie Ni Chuirc](https://bg3.wiki/wiki/Maggie_Ni_Chuirc)
-- [Ulumpha](https://bg3.wiki/wiki/Ulumpha)
+- [Aideen Ni Chuirc](aideen-ni-chuirc.md)
+- [Hiero Lue](hiero-lue.md)
+- [Jivin Mizzrym](jivin-mizzrym.md)
+- [Maggie Ni Chuirc](maggie-ni-chuirc.md)
+- [Ulumpha](ulumpha.md)
 
 ### Loot
 
-- [Handaxe](https://bg3.wiki/wiki/Handaxe) - 2x
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
+- [Handaxe](../equipment/weapons/handaxe.md) - 2x
+- [Scale Mail](../equipment/armour/scale-mail.md)

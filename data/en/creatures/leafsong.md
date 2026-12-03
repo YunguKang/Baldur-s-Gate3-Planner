@@ -38,21 +38,21 @@ Male
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
@@ -60,11 +60,11 @@ Male
 
 ### Class
 
-[Druid](https://bg3.wiki/wiki/Druid)
+[Druid](../classes/druid.md)
 
 ### Subclass
 
-[Circle of the Moon](https://bg3.wiki/wiki/Circle_of_the_Moon)
+[Circle of the Moon](../classes/subclasses/circle-of-the-moon.md)
 
 - Balanced
 - Explorer
@@ -122,14 +122,14 @@ Male
 
 ## Conditions
 
-- [**Freedom of Movement**](https://bg3.wiki/wiki/Freedom_of_Movement_(condition))The affected creature can neither be slowed by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), spells or effects nor be [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)) or [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)).
+- [**Freedom of Movement**](../conditions/freedom-of-movement-condition.md)The affected creature can neither be slowed by [Difficult Terrain](../conditions/difficult-terrain.md), spells or effects nor be [Paralyzed](../conditions/technical/paralyzed-status-group.md) or [Restrained](../conditions/technical/restrained-status-group.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Nature's Ward**](https://bg3.wiki/wiki/Nature%27s_Ward)Can't be [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)) by elementals and fey. Immune to diseases.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Nature's Ward**](../features/passive/natures-ward.md)Can't be [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md) by elementals and fey. Immune to diseases.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -183,14 +183,14 @@ Male
 
 ## Conditions
 
-- [**Freedom of Movement**](https://bg3.wiki/wiki/Freedom_of_Movement_(condition))The affected creature can neither be slowed by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), spells or effects nor be [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)) or [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)).
+- [**Freedom of Movement**](../conditions/freedom-of-movement-condition.md)The affected creature can neither be slowed by [Difficult Terrain](../conditions/difficult-terrain.md), spells or effects nor be [Paralyzed](../conditions/technical/paralyzed-status-group.md) or [Restrained](../conditions/technical/restrained-status-group.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Nature's Ward**](https://bg3.wiki/wiki/Nature%27s_Ward)Can't be [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)) by elementals and fey. Immune to diseases.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Nature's Ward**](../features/passive/natures-ward.md)Can't be [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md) by elementals and fey. Immune to diseases.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -244,14 +244,14 @@ Male
 
 ## Conditions
 
-- [**Freedom of Movement**](https://bg3.wiki/wiki/Freedom_of_Movement_(condition))The affected creature can neither be slowed by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), spells or effects nor be [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)) or [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)).
+- [**Freedom of Movement**](../conditions/freedom-of-movement-condition.md)The affected creature can neither be slowed by [Difficult Terrain](../conditions/difficult-terrain.md), spells or effects nor be [Paralyzed](../conditions/technical/paralyzed-status-group.md) or [Restrained](../conditions/technical/restrained-status-group.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Nature's Ward**](https://bg3.wiki/wiki/Nature%27s_Ward)Can't be [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)) by elementals and fey. Immune to diseases.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Nature's Ward**](../features/passive/natures-ward.md)Can't be [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md) by elementals and fey. Immune to diseases.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -271,103 +271,103 @@ Male
 
 `BG_Agent`
 
-**Captain Leafsong** is a [high elven](https://bg3.wiki/wiki/High_elf) [druid](https://bg3.wiki/wiki/Druid) and a high-ranking[1] member of the [Harpers](https://bg3.wiki/wiki/Harpers)[2] in [Act Three](https://bg3.wiki/wiki/Act_Three). He joins [Jaheira](https://bg3.wiki/wiki/Jaheira) in the battle against the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge), should the latter choose to accept and embrace their heritage.
+**Captain Leafsong** is a [high elven](https://bg3.wiki/wiki/High_elf) [druid](../classes/druid.md) and a high-ranking[1] member of the [Harpers](../lore/harpers.md)[2] in [Act Three](../quests/acts/act-three.md). He joins [Jaheira](jaheira.md) in the battle against the [Dark Urge](the-dark-urge-origin.md), should the latter choose to accept and embrace their heritage.
 
 > “ Greetings, Bhaalspawn. I hoped to see the High Harper walk out those doors with you. „
 
-— Captain Leafsong greeting the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge).
+— Captain Leafsong greeting the [Dark Urge](the-dark-urge-origin.md).
 
 ## Involvement
 
 ### Temple of Bhaal
 
-Should the Dark Urge defeat [Orin the Red](https://bg3.wiki/wiki/Orin) and embrace Bhaal's gift, becoming the latter's Chosen, the [Harpers](https://bg3.wiki/wiki/Harpers) set up an ambush at the entrance of the [Temple of Bhaal](https://bg3.wiki/wiki/Temple_of_Bhaal), provided [Jaheira](https://bg3.wiki/wiki/Jaheira) is alive.[3]
+Should the Dark Urge defeat [Orin the Red](orin.md) and embrace Bhaal's gift, becoming the latter's Chosen, the [Harpers](../lore/harpers.md) set up an ambush at the entrance of the [Temple of Bhaal](../locations/bhaal-temple.md), provided [Jaheira](jaheira.md) is alive.[3]
 
-Led by Jaheira and accompanied by [Minsc](https://bg3.wiki/wiki/Minsc) (if rescued), the Harpers stand guard on the bridge leading out of the temple, preventing the party from leaving. The party members then have a brief exchange with Jaheira concerning the Dark Urge's role as the Chosen of [Bhaal](https://bg3.wiki/wiki/Bhaal). Should Minsc be present, the party can use his [Mind Flayer Tadpole](https://bg3.wiki/wiki/Mind_Flayer_Tadpole) to force him to stab Jaheira in the back. Doing so immediately kills Jaheira, and triggers combat with Minsc, Leafsong, and the rest of the Harpers.
+Led by Jaheira and accompanied by [Minsc](minsc.md) (if rescued), the Harpers stand guard on the bridge leading out of the temple, preventing the party from leaving. The party members then have a brief exchange with Jaheira concerning the Dark Urge's role as the Chosen of [Bhaal](bhaal.md). Should Minsc be present, the party can use his [Mind Flayer Tadpole](mind-flayer-tadpole.md) to force him to stab Jaheira in the back. Doing so immediately kills Jaheira, and triggers combat with Minsc, Leafsong, and the rest of the Harpers.
 
 [4]
 
 - [WISDOM] *Ease his confusion. Try to control him.* (DC 25)
 
-Alternatively, if the Dark Urge withdraws from Minsc's mind, Jaheira can potentially convince [Gale](https://bg3.wiki/wiki/Gale) (if under 20 approval), [Karlach](https://bg3.wiki/wiki/Karlach) (if under 40 approval), or [Wyll](https://bg3.wiki/wiki/Wyll) (always) to turn their side, forcing the party to kill them in the ensuing fight with the Harpers.
+Alternatively, if the Dark Urge withdraws from Minsc's mind, Jaheira can potentially convince [Gale](gale.md) (if under 20 approval), [Karlach](karlach.md) (if under 40 approval), or [Wyll](wyll.md) (always) to turn their side, forcing the party to kill them in the ensuing fight with the Harpers.
 
 ## Combat
 
 ### Attacks and actions
 
-[Hold Person](https://bg3.wiki/wiki/Hold_Person) (Action + Level 2 Spell Slot)
+[Hold Person](../spells/level-2/hold-person.md) (Action + Level 2 Spell Slot)
 
-Hold a humanoid enemy still. They can't move, act, or react. Attacks from within 3 m (10 ft) are always [Critical Hits](https://bg3.wiki/wiki/Critical_Hit).
+Hold a humanoid enemy still. They can't move, act, or react. Attacks from within 3 m (10 ft) are always [Critical Hits](../core-rules/critical-hit.md).
 
-At the end of each turn, the affected creature can make a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to end this condition.
+At the end of each turn, the affected creature can make a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) to end this condition.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) (Action + Level 2 Spell Slot)
+[Lesser Restoration](../spells/level-2/lesser-restoration.md) (Action + Level 2 Spell Slot)
 
-Cure a creature from [Diseased](https://bg3.wiki/wiki/Diseased_(status_group)), [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)), [Paralysis](https://bg3.wiki/wiki/Paralysed), or [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)).
+Cure a creature from [Diseased](../conditions/technical/diseased-status-group.md), [Poisoned](../conditions/technical/poisoned-status-group.md), [Paralysis](../conditions/paralysed.md), or [Blinded](../conditions/technical/blinded-status-group.md).
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Scimitar](https://bg3.wiki/wiki/Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Scimitar](../equipment/weapons/scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Polymorph](https://bg3.wiki/wiki/Polymorph) (Action + Level 4 Spell Slot)
+[Polymorph](../spells/level-4/polymorph.md) (Action + Level 4 Spell Slot)
 
 Transform a creature into a harmless sheep.
 
-If the sheep's [Hit Points](https://bg3.wiki/wiki/Hit_Points) drop to 0, the target reverts to its original form with its original Hit Points.
+If the sheep's [Hit Points](../core-rules/hit-points.md) drop to 0, the target reverts to its original form with its original Hit Points.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Sunbeam](https://bg3.wiki/wiki/Sunbeam) (Action + Level 6 Spell Slot)
+[Sunbeam](../spells/level-6/sunbeam.md) (Action + Level 6 Spell Slot)
 
-A beam of brilliant light sears and [Blinds](https://bg3.wiki/wiki/Blinded) all creatures in its path.
+A beam of brilliant light sears and [Blinds](../conditions/blinded.md) all creatures in its path.
 
-Until the spell ends, you can recast Sunbeam without expending a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+Until the spell ends, you can recast Sunbeam without expending a [spell slot](../spells/spells.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - AoE: 18 m (60 ft) Line
 
-[Thorn Whip](https://bg3.wiki/wiki/Thorn_Whip) (Action)
+[Thorn Whip](../spells/level-0/thorn-whip.md) (Action)
 
 Pulls the creature 3 m (10 ft) closer to you.
 
 - Range: 9 m (30 ft)
 - Pulls: 3 m (10 ft)
 
-[Wild Shape: Earth Myrmidon](https://bg3.wiki/wiki/Wild_Shape:_Earth_Myrmidon) (Bonus Action + 2 Wild Shape Charge)
+[Wild Shape: Earth Myrmidon](../features/actions/wild-shape-earth-myrmidon.md) (Bonus Action + 2 Wild Shape Charge)
 
 Take the shape of an Earth Myrmidon.
 
-Your earth myrmidon shape has a starting health of 103 [hit points](https://bg3.wiki/wiki/Hit_points) that increases every two druid levels. It can cast [Muck to Metal](https://bg3.wiki/wiki/Muck_to_Metal), [Sludgy Sling](https://bg3.wiki/wiki/Sludgy_Sling), and [Burrow](https://bg3.wiki/wiki/Burrow_(Earth_Myrmidon)).
+Your earth myrmidon shape has a starting health of 103 [hit points](../core-rules/hit-points.md) that increases every two druid levels. It can cast [Muck to Metal](../features/actions/muck-to-metal.md), [Sludgy Sling](../features/actions/sludgy-sling.md), and [Burrow](../features/actions/burrow-earth-myrmidon.md).
 
 ### Allies
 
-- [Jaheira](https://bg3.wiki/wiki/Jaheira)
-- [Blaird](https://bg3.wiki/wiki/Blaird)
-- [Freddo](https://bg3.wiki/wiki/Freddo)
-- [Glist](https://bg3.wiki/wiki/Glist)
-- [Sulian](https://bg3.wiki/wiki/Sulian)
-- [Minsc](https://bg3.wiki/wiki/Minsc) (if present)
-- [Wyll](https://bg3.wiki/wiki/Wyll) (if present)
-- [Gale](https://bg3.wiki/wiki/Gale) (if turned)
-- [Karlach](https://bg3.wiki/wiki/Karlach) (if turned)
+- [Jaheira](jaheira.md)
+- [Blaird](blaird.md)
+- [Freddo](freddo.md)
+- [Glist](glist.md)
+- [Sulian](sulian.md)
+- [Minsc](minsc.md) (if present)
+- [Wyll](wyll.md) (if present)
+- [Gale](gale.md) (if turned)
+- [Karlach](karlach.md) (if turned)
 
 ### Loot
 
-- [Elixir of Universal Resistance](https://bg3.wiki/wiki/Elixir_of_Universal_Resistance)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Scimitar](https://bg3.wiki/wiki/Scimitar)
+- [Elixir of Universal Resistance](../items/consumables/elixir-of-universal-resistance.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Scimitar](../equipment/weapons/scimitar.md)
 
 ## Notes and references
 
-1. ↑ Leafsong is one of only two Harpers in the game to be given or referred to with a rank - the other being [Jaheira](https://bg3.wiki/wiki/Jaheira) herself, who is referred to as a Commander at [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn).
-2. ↑ Unlike other [Harpers](https://bg3.wiki/wiki/Harpers), Leafsong and his nearby Harpers do not conform to their organization's brown and blue colour patterns. Instead, Leafsong, as well as [Freddo](https://bg3.wiki/wiki/Freddo) and [Sulian](https://bg3.wiki/wiki/Sulian), wear [Druid Leather Armour](https://bg3.wiki/wiki/Druid_Leather_Armour) identical to the ones worn by the [Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove) and their insignias.
-3. ↑ Leafsong serves as a contingency failsafe for the Harper ambush outside the Temple of Bhaal. He can take the lead in talking with the Dark Urge during the confrontation in the event that either [Jaheira](https://bg3.wiki/wiki/Jaheira) or [Minsc](https://bg3.wiki/wiki/Minsc) died in the temple. However, as the confrontation can only be triggered if Jaheira is still alive, there are no natural ways to trigger his dialogue with the party, or the encounter without Jaheira's involvement.
+1. ↑ Leafsong is one of only two Harpers in the game to be given or referred to with a rank - the other being [Jaheira](jaheira.md) herself, who is referred to as a Commander at [Last Light Inn](../locations/last-light-inn.md).
+2. ↑ Unlike other [Harpers](../lore/harpers.md), Leafsong and his nearby Harpers do not conform to their organization's brown and blue colour patterns. Instead, Leafsong, as well as [Freddo](freddo.md) and [Sulian](sulian.md), wear [Druid Leather Armour](../equipment/armour/druid-leather-armour.md) identical to the ones worn by the [Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md) and their insignias.
+3. ↑ Leafsong serves as a contingency failsafe for the Harper ambush outside the Temple of Bhaal. He can take the lead in talking with the Dark Urge during the confrontation in the event that either [Jaheira](jaheira.md) or [Minsc](minsc.md) died in the temple. However, as the confrontation can only be triggered if Jaheira is still alive, there are no natural ways to trigger his dialogue with the party, or the encounter without Jaheira's involvement.
 4. ↑ Dialogue file: [Act3/LowerCity/BhaalTemple/LOW_BhaalTemple_PostBattleDarkUrge_Acceptance](https://dialog.moxifer.com/dialog/Act3/LowerCity/BhaalTemple/LOW_BhaalTemple_PostBattleDarkUrge_Acceptance.html)

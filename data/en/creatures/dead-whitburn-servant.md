@@ -38,15 +38,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -96,15 +96,15 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Great Weapon Master: All In**](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In)When attacking with a melee weapon you are [proficient](https://bg3.wiki/wiki/Proficient) with and are wielding in both hands, [attack rolls](https://bg3.wiki/wiki/Attack_rolls) take a -5 penalty, but their damage increases by 10.
-- [**Great Weapon Master: Bonus Attack**](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack)Upon landing a [crit](https://bg3.wiki/wiki/Critical_hit) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Great Weapon Master: All In**](../features/passive/great-weapon-master-all-in.md)When attacking with a melee weapon you are [proficient](../core-rules/proficiency.md) with and are wielding in both hands, [attack rolls](../core-rules/attacks.md) take a -5 penalty, but their damage increases by 10.
+- [**Great Weapon Master: Bonus Attack**](../features/passive/great-weapon-master-bonus-attack.md)Upon landing a [crit](../core-rules/critical-hit.md) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](../core-rules/resources.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -150,15 +150,15 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Great Weapon Master: All In**](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In)When attacking with a melee weapon you are [proficient](https://bg3.wiki/wiki/Proficient) with and are wielding in both hands, [attack rolls](https://bg3.wiki/wiki/Attack_rolls) take a -5 penalty, but their damage increases by 10.
-- [**Great Weapon Master: Bonus Attack**](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack)Upon landing a [crit](https://bg3.wiki/wiki/Critical_hit) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Great Weapon Master: All In**](../features/passive/great-weapon-master-all-in.md)When attacking with a melee weapon you are [proficient](../core-rules/proficiency.md) with and are wielding in both hands, [attack rolls](../core-rules/attacks.md) take a -5 penalty, but their damage increases by 10.
+- [**Great Weapon Master: Bonus Attack**](../features/passive/great-weapon-master-bonus-attack.md)Upon landing a [crit](../core-rules/critical-hit.md) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](../core-rules/resources.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -204,15 +204,15 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Great Weapon Master: All In**](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In)When attacking with a melee weapon you are [proficient](https://bg3.wiki/wiki/Proficient) with and are wielding in both hands, [attack rolls](https://bg3.wiki/wiki/Attack_rolls) take a -5 penalty, but their damage increases by 10.
-- [**Great Weapon Master: Bonus Attack**](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack)Upon landing a [crit](https://bg3.wiki/wiki/Critical_hit) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Great Weapon Master: All In**](../features/passive/great-weapon-master-all-in.md)When attacking with a melee weapon you are [proficient](../core-rules/proficiency.md) with and are wielding in both hands, [attack rolls](../core-rules/attacks.md) take a -5 penalty, but their damage increases by 10.
+- [**Great Weapon Master: Bonus Attack**](../features/passive/great-weapon-master-bonus-attack.md)Upon landing a [crit](../core-rules/critical-hit.md) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](../core-rules/resources.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -228,17 +228,17 @@ Female
 
 `END_CityWatchMelee_Human`
 
-**Dead Whitburn Servant** is a deceased member of the [The Watch](https://bg3.wiki/wiki/City_Watch) in the [Upper City](https://bg3.wiki/wiki/Upper_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Dead Whitburn Servant** is a deceased member of the [The Watch](https://bg3.wiki/wiki/City_Watch) in the [Upper City](../locations/upper-city.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-Dead Whitburn Servant is a deceased member of the [The Watch](https://bg3.wiki/wiki/City_Watch). Her corpse is located just after the exit of the [Watch Citadel](https://bg3.wiki/wiki/High_Hall#Watch_Citadel) in [High Hall](https://bg3.wiki/wiki/High_Hall).
+Dead Whitburn Servant is a deceased member of the [The Watch](https://bg3.wiki/wiki/City_Watch). Her corpse is located just after the exit of the [Watch Citadel](../locations/high-hall.md) in [High Hall](../locations/high-hall.md).
 
 ## Loot
 
-- [Orders](https://bg3.wiki/wiki/Orders_(Upper_City))
-- [Helmet](https://bg3.wiki/wiki/Helmet)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
-- [Greatsword](https://bg3.wiki/wiki/Greatsword)
+- [Orders](../items/books/orders-upper-city.md)
+- [Helmet](../equipment/headwear/helmet.md)
+- [Plate Armour](../equipment/armour/plate-armour.md)
+- [Greatsword](../equipment/weapons/greatsword.md)

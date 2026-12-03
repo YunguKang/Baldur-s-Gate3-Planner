@@ -35,25 +35,25 @@ Female
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Hometown
 
-[Rivington](https://bg3.wiki/wiki/Rivington), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Rivington](../locations/rivington.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dragonborn](https://bg3.wiki/wiki/Dragonborn)
+[Dragonborn](../races/dragonborn.md)
 
 ### Subrace
 
@@ -115,7 +115,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -169,7 +169,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -223,7 +223,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -247,7 +247,7 @@ Female
 
 `WYR_OrinsImpersonation_Smith`
 
-**Exxvikyap** is a [brass dragonborn](https://bg3.wiki/wiki/Brass_dragonborn) trader in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three) of *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Exxvikyap** is a [brass dragonborn](https://bg3.wiki/wiki/Brass_dragonborn) trader in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md) of *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 > “ Hiiiiiiiii! Want a blade? Or a bow? Or a dagger? Or maybe a spear is more your thing? You look like you know how to use a spear. Buy a spear, whaddya say? Huh? „
 
@@ -255,13 +255,13 @@ Female
 
 ## Involvement
 
-Exxvikyap is the shop assistant of the blacksmith shop and an avid fan of its proprietor, [Gyldro Angleiron](https://bg3.wiki/wiki/Gyldro_Angleiron).
+Exxvikyap is the shop assistant of the blacksmith shop and an avid fan of its proprietor, [Gyldro Angleiron](gyldro-angleiron.md).
 
-She is in the [Rivington General](https://bg3.wiki/wiki/Rivington_General) X: 8 Y: -32 within the [Rivington](https://bg3.wiki/wiki/Rivington) area, between the Rivington and Wyrm's Crossing South Span [waypoints](https://bg3.wiki/wiki/Ancient_Rune_Circle).
+She is in the [Rivington General](../locations/rivington-general.md) X: 8 Y: -32 within the [Rivington](../locations/rivington.md) area, between the Rivington and Wyrm's Crossing South Span [waypoints](https://bg3.wiki/wiki/Ancient_Rune_Circle).
 
 Exxvikyap enthusiastically greets the party and offers to sell various items. If asked more about herself she explains how excited she is to be working for the shop of the legendary Gyldro Angleiron. She hopes that one day he will allow her a chance to use the forge.
 
-If Gyldro is impersonated by [Orin the Red](https://bg3.wiki/wiki/Orin) when the party first meets him, he disappears after a long rest. After Gyldro disappears (or if the party kills the real Gyldro), Exxvikyap's dialogue changes, sounding depressed and wondering when the missing blacksmith will return. In this case Gyldro's body is in the [Temple of Bhaal](https://bg3.wiki/wiki/Temple_of_Bhaal), but there is no way to inform her of this.
+If Gyldro is impersonated by [Orin the Red](orin.md) when the party first meets him, he disappears after a long rest. After Gyldro disappears (or if the party kills the real Gyldro), Exxvikyap's dialogue changes, sounding depressed and wondering when the missing blacksmith will return. In this case Gyldro's body is in the [Temple of Bhaal](../locations/bhaal-temple.md), but there is no way to inform her of this.
 
 ## Notable items sold
 
@@ -269,34 +269,34 @@ If Gyldro is impersonated by [Orin the Red](https://bg3.wiki/wiki/Orin) when the
 
 ### Weapons
 
-- [Ambusher](https://bg3.wiki/wiki/Ambusher)
-- [Swires' Sledboard](https://bg3.wiki/wiki/Swires%27_Sledboard)
-- [The Dancing Breeze](https://bg3.wiki/wiki/The_Dancing_Breeze)
+- [Ambusher](../equipment/weapons/ambusher.md)
+- [Swires' Sledboard](../equipment/shields/swires-sledboard.md)
+- [The Dancing Breeze](../equipment/weapons/the-dancing-breeze.md)
 
 ### Armour
 
-- [Bonespike Garb](https://bg3.wiki/wiki/Bonespike_Garb)
-- [Elven Chain](https://bg3.wiki/wiki/Elven_Chain)
-- [Stalker Gloves](https://bg3.wiki/wiki/Stalker_Gloves)
+- [Bonespike Garb](../equipment/armour/bonespike-garb.md)
+- [Elven Chain](../equipment/armour/elven-chain.md)
+- [Stalker Gloves](../equipment/handwear/stalker-gloves.md)
 
 ### Arrows
 
-- [Arrow of Arcane Interference](https://bg3.wiki/wiki/Arrow_of_Arcane_Interference)
-- [Arrow of Dragon Slaying](https://bg3.wiki/wiki/Arrow_of_Dragon_Slaying)
-- [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets)
-- [Arrow of Salving](https://bg3.wiki/wiki/Arrow_of_Salving)
-- [Arrow of Transposition](https://bg3.wiki/wiki/Arrow_of_Transposition)
-- [Smokepowder Arrow](https://bg3.wiki/wiki/Smokepowder_Arrow)
+- [Arrow of Arcane Interference](../items/consumables/arrow-of-arcane-interference.md)
+- [Arrow of Dragon Slaying](../items/consumables/arrow-of-dragon-slaying.md)
+- [Arrow of Many Targets](../items/consumables/arrow-of-many-targets.md)
+- [Arrow of Salving](../items/consumables/arrow-of-salving.md)
+- [Arrow of Transposition](../items/consumables/arrow-of-transposition.md)
+- [Smokepowder Arrow](../items/consumables/smokepowder-arrow.md)
 
 ## Combat
 
 ### Attacks and actions
 
-[Fire Breath](https://bg3.wiki/wiki/Fire_Breath_(Line)) (Action)
+[Fire Breath](../features/actions/fire-breath-line.md) (Action)
 
 Spew forth a column of fire.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 5 m (17 ft) Line
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)

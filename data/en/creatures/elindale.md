@@ -36,21 +36,21 @@ Male
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -58,7 +58,7 @@ Male
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -116,9 +116,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -172,9 +172,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -228,9 +228,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -254,7 +254,7 @@ Male
 
 `HAV_Survivor`
 
-**Harper Elindale** is a cheerful [Harper](https://bg3.wiki/wiki/Harper) who guards the entrance to [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Harper Elindale** is a cheerful [Harper](https://bg3.wiki/wiki/Harper) who guards the entrance to [Last Light Inn](../locations/last-light-inn.md) during [Act Two](../quests/acts/act-two.md).
 
 > “ I'm ready - I think. Am I? Yes. „
 
@@ -266,19 +266,19 @@ Male
 
 #### Last Light Inn
 
-If the party reach the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) through [Grymforge](https://bg3.wiki/wiki/Grymforge), Elindale is at the Last Light Inn, south of the entrance into the inn proper, a few steps from [Quartermaster Talli](https://bg3.wiki/wiki/Talli).
+If the party reach the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) through [Grymforge](../locations/grymforge.md), Elindale is at the Last Light Inn, south of the entrance into the inn proper, a few steps from [Quartermaster Talli](talli.md).
 
-After talking with [Jaheira](https://bg3.wiki/wiki/Jaheira), Elindale moves to the bridge in front of Last Light Inn with [Branthos](https://bg3.wiki/wiki/Branthos)[1], [Lassandra](https://bg3.wiki/wiki/Lassandra), [Manus](https://bg3.wiki/wiki/Manus), and [Skywin](https://bg3.wiki/wiki/Skywin). They wait for the party so they can move in to intercept and [ambush](https://bg3.wiki/wiki/Follow_the_Convoy) a nearby absolutist convoy and acquire their source of protection against the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse). Accepting the mission results in Elindale and his squad of Harpers casting [Light](https://bg3.wiki/wiki/Light) on their weapons and moving to the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield), where they lay in wait for the [Absolutist](https://bg3.wiki/wiki/Absolute) convoy. The party can go with the group immediately or catch up with them later, as the ambush site is marked on their map.
+After talking with [Jaheira](jaheira.md), Elindale moves to the bridge in front of Last Light Inn with [Branthos](branthos.md)[1], [Lassandra](lassandra.md), [Manus](manus.md), and [Skywin](skywin.md). They wait for the party so they can move in to intercept and [ambush](../quests/follow-the-convoy.md) a nearby absolutist convoy and acquire their source of protection against the [Shadow Curse](../lore/shadow-curse.md). Accepting the mission results in Elindale and his squad of Harpers casting [Light](../spells/level-0/light.md) on their weapons and moving to the [Ruined Battlefield](../locations/ruined-battlefield.md), where they lay in wait for the [Absolutist](../unsorted/absolute.md) convoy. The party can go with the group immediately or catch up with them later, as the ambush site is marked on their map.
 
-If the party speak with [Isobel](https://bg3.wiki/wiki/Isobel) and trigger the fight with [Marcus](https://bg3.wiki/wiki/Marcus_Falgor), Elindale will have already moved to the bridge, out of reach of the battle. If Isobel is not saved, Elindale dies immediately instead of turning into a [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)).
+If the party speak with [Isobel](isobel.md) and trigger the fight with [Marcus](marcus-falgor.md), Elindale will have already moved to the bridge, out of reach of the battle. If Isobel is not saved, Elindale dies immediately instead of turning into a [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md).
 
 #### Ambush
 
-Talking to Branthos at the ambush site commences the ambush and spawns in the encounter.[2] Once [Kar'niss](https://bg3.wiki/wiki/Kar%27niss) and the convoy arrive, the party can attack immediately or hang back. If choosing to stay hidden and keep watching, Kar'niss kills [Vez](https://bg3.wiki/wiki/Vez). From there, the party can either signal the Harpers or wait as they start the encounter themselves. After the fight, a [Moonlantern](https://bg3.wiki/wiki/Moonlantern) can be found on the drider's corpse.
+Talking to Branthos at the ambush site commences the ambush and spawns in the encounter.[2] Once [Kar'niss](karniss.md) and the convoy arrive, the party can attack immediately or hang back. If choosing to stay hidden and keep watching, Kar'niss kills [Vez](vez.md). From there, the party can either signal the Harpers or wait as they start the encounter themselves. After the fight, a [Moonlantern](../equipment/weapons/moonlantern.md) can be found on the drider's corpse.
 
-Alternatively, the party can convince Kar'niss to relinquish the Moonlantern and consign the convoy members to their fate as [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)). Either way, Elindale and his squad then depart amiably and return to Last Light Inn.
+Alternatively, the party can convince Kar'niss to relinquish the Moonlantern and consign the convoy members to their fate as [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md). Either way, Elindale and his squad then depart amiably and return to Last Light Inn.
 
-If the party first enter the Shadow-Cursed Lands through the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail), a goblin greets the party and sends them to a rendezvous point to wait for Kar'niss and the convoy to guide them to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), where the party can [pass off](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers) as [True Souls](https://bg3.wiki/wiki/True_Soul). This starts [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy).
+If the party first enter the Shadow-Cursed Lands through the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md), a goblin greets the party and sends them to a rendezvous point to wait for Kar'niss and the convoy to guide them to [Moonrise Towers](../locations/moonrise-towers.md), where the party can [pass off](../quests/infiltrate-moonrise-towers.md) as [True Souls](../unsorted/absolute.md). This starts [Follow the Convoy](../quests/follow-the-convoy.md).
 
 Kar'niss ferries the party, as well as the rest of the convoy, to Moonrise. During the trek, Branthos, along with Elindale, Manus, and Skywin ambush the convoy. The party can choose to turn on the convoy and help the Harpers, or protect the convoy in order to continue their cover as True Souls.
 
@@ -290,25 +290,25 @@ If the party side with Elindale and he survives, Elindale moves to the top floor
 
 #### Assault Moonrise Towers
 
-If Isobel is saved at the Last Light Inn and the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for Moonrise, Elindale follows Jaheira there. However, he is killed during the fight against [Absolute](https://bg3.wiki/wiki/Absolute) forces before the party arrive. His corpse is in the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), surrounded by a [Death Shepherd](https://bg3.wiki/wiki/Death_Shepherd) and a horde of [Necromites](https://bg3.wiki/wiki/Necromite).
+If Isobel is saved at the Last Light Inn and the [Nightsong](aylin.md) is freed from her cage and heads for Moonrise, Elindale follows Jaheira there. However, he is killed during the fight against [Absolute](../unsorted/absolute.md) forces before the party arrive. His corpse is in the [Moonrise Towers Prison](../locations/moonrise-towers-prison.md), surrounded by a [Death Shepherd](death-shepherd.md) and a horde of [Necromites](necromite.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
 - Range: 18 m (60 ft)
 
-[Magic Missile](https://bg3.wiki/wiki/Magic_Missile) (Action + Level 1 Spell Slot)
+[Magic Missile](../spells/level-1/magic-missile.md) (Action + Level 1 Spell Slot)
 
-Shoot 3 magical darts, each dealing 1d4 + 1 [Force](https://bg3.wiki/wiki/Force) damage. They always hit their target.
+Shoot 3 magical darts, each dealing 1d4 + 1 [Force](../core-rules/damage-types/force.md) damage. They always hit their target.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -316,26 +316,26 @@ Make a melee attack with your equipped weapon.
 
 ### Allies
 
-- [Harper Branthos](https://bg3.wiki/wiki/Branthos)
-- [Harper Lassandra](https://bg3.wiki/wiki/Lassandra)
-- [Harper Manus](https://bg3.wiki/wiki/Manus)
-- [Harper Skywin](https://bg3.wiki/wiki/Skywin)
+- [Harper Branthos](branthos.md)
+- [Harper Lassandra](lassandra.md)
+- [Harper Manus](manus.md)
+- [Harper Skywin](skywin.md)
 
 ### Loot
 
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)[4]
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)[4]
 
 ## Related quests
 
-- [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy)
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
-- [Seek Protection from the Shadow Curse](https://bg3.wiki/wiki/Seek_Protection_from_the_Shadow_Curse)
+- [Follow the Convoy](../quests/follow-the-convoy.md)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
+- [Seek Protection from the Shadow Curse](../quests/seek-protection-from-the-shadow-curse.md)
 
 ## Notes and references
 
 1. ↑ Elindale and Branthos seem to be close friends, or at least share an amiable level of camaraderie, as they have nicknames for each other: "Bran" for Branthos, and "Elin" for Elindale. *"I know you're keen, Elin. Be patient - your chance will come. Until then, keep watch, and keep wary. I need your senses sharp."* - Branthos to Elindale. *"Take a moment, Bran. Savour our victory over the drider."* - Elindale to Branthos.
-2. ↑ If [Branthos](https://bg3.wiki/wiki/Branthos) is killed during the convoy's ambush, Elindale can take the lead in talking to the player character instead and process (or conclude) the quest.
-3. ↑ "Dialogue with [Branthos](https://bg3.wiki/wiki/Branthos):<br>*"I'll cheer when [Ketheric's](https://bg3.wiki/wiki/Ketheric_Thorm) dead. Not before."* - Branthos <br>*"We're still alive, Bran. That's worth a cheer, at the very least."* - Elindale <br>*"Have you ever known me to cheer?"*<br> *"There's always a first time."*
-4. ↑ Elindale has a [Harp-Shaped Pin](https://bg3.wiki/wiki/Harp-Shaped_Pin) pinned on his chest.
+2. ↑ If [Branthos](branthos.md) is killed during the convoy's ambush, Elindale can take the lead in talking to the player character instead and process (or conclude) the quest.
+3. ↑ "Dialogue with [Branthos](branthos.md):<br>*"I'll cheer when [Ketheric's](ketheric-thorm.md) dead. Not before."* - Branthos <br>*"We're still alive, Bran. That's worth a cheer, at the very least."* - Elindale <br>*"Have you ever known me to cheer?"*<br> *"There's always a first time."*
+4. ↑ Elindale has a [Harp-Shaped Pin](../items/other/harp-shaped-pin.md) pinned on his chest.

@@ -28,15 +28,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Mind flayer](https://bg3.wiki/wiki/Mind_flayer)
+[Mind flayer](../races/mind-flayer.md)
 
 - Balanced
 - Explorer
@@ -86,8 +86,8 @@ wiki_categories:
 
 ## Features
 
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -133,8 +133,8 @@ wiki_categories:
 
 ## Features
 
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -180,8 +180,8 @@ wiki_categories:
 
 ## Features
 
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -201,7 +201,7 @@ wiki_categories:
 
 `TUT_Monster_Mindflayer`
 
-The prologue **Mind Flayer** battles [Commander Zhalk](https://bg3.wiki/wiki/Zhalk) on the [Nautiloid](https://bg3.wiki/wiki/Nautiloid).
+The prologue **Mind Flayer** battles [Commander Zhalk](zhalk.md) on the [Nautiloid](../locations/nautiloid.md).
 
 > “ Thrall. Connect the nerves of the transponder. We must escape. Now. „
 
@@ -211,21 +211,21 @@ The prologue **Mind Flayer** battles [Commander Zhalk](https://bg3.wiki/wiki/Zha
 
 ### Prologue
 
-When the party enter the Nautiloid helm, the mind flayer orders them to connect the transponder before the ship crashes. Several [fiends](https://bg3.wiki/wiki/Fiend) arrive and combat immediately commences.
+When the party enter the Nautiloid helm, the mind flayer orders them to connect the transponder before the ship crashes. Several [fiends](../races/fiend.md) arrive and combat immediately commences.
 
 ## Combat
 
 ### Attacks and actions
 
-[Mind Blast](https://bg3.wiki/wiki/Mind_Blast) (Action)
+[Mind Blast](../features/illithid-powers/mind-blast.md) (Action)
 
-Spew forth a conical wave of psychic energy and possibly [Stun](https://bg3.wiki/wiki/Stunned) targets within.
+Spew forth a conical wave of psychic energy and possibly [Stun](../conditions/stunned.md) targets within.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - AoE: 14 m (47 ft) Cone
 - Recharge: Per turn
 
-[Tentacle Lash](https://bg3.wiki/wiki/Tentacle_Lash) (Action)
+[Tentacle Lash](../features/actions/tentacle-lash.md) (Action)
 
 Lash out with your tentacles.
 
@@ -233,10 +233,10 @@ Lash out with your tentacles.
 
 ### Tactics
 
-The mind flayer joins combat as a party ally. It uses all its turns to fight Zhalk, ignoring all other enemies. It is possible to apply beneficial conditions like [Bless](https://bg3.wiki/wiki/Bless) to the mind flayer. However, if Zhalk and all imps and hellboars in the battle have died, the mind flayer claims that the party is no longer needed and becomes hostile.
+The mind flayer joins combat as a party ally. It uses all its turns to fight Zhalk, ignoring all other enemies. It is possible to apply beneficial conditions like [Bless](../spells/level-1/bless.md) to the mind flayer. However, if Zhalk and all imps and hellboars in the battle have died, the mind flayer claims that the party is no longer needed and becomes hostile.
 
-The prologue mind flayer is unique in that its [health](https://bg3.wiki/wiki/Hit_Points) is slightly higher than mind flayers encountered later in the game. It also does not gain [Charm](https://bg3.wiki/wiki/Charm) on [Tactician](https://bg3.wiki/wiki/Tactician) difficulty.
+The prologue mind flayer is unique in that its [health](../core-rules/hit-points.md) is slightly higher than mind flayers encountered later in the game. It also does not gain [Charm](../features/passive/charm.md) on [Tactician](../core-rules/difficulty.md) difficulty.
 
 ## Related quests
 
-- [Escape the Nautiloid](https://bg3.wiki/wiki/Escape_the_Nautiloid)
+- [Escape the Nautiloid](../quests/escape-the-nautiloid.md)

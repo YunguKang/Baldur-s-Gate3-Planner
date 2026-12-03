@@ -38,7 +38,7 @@ Male
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
@@ -262,7 +262,7 @@ Male
 
 `BG_Agent`
 
-**Geraldus** is a new recruit for the [Harpers](https://bg3.wiki/wiki/Harpers), who has been looking into the recent Bhaalist activity in the city on [Jaheira's](jaheira.md) orders. He is in [Danthelon's Dancing Axe](../locations/danthelons-dancing-axe.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md).
+**Geraldus** is a new recruit for the [Harpers](../lore/harpers.md), who has been looking into the recent Bhaalist activity in the city on [Jaheira's](jaheira.md) orders. He is in [Danthelon's Dancing Axe](../locations/danthelons-dancing-axe.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md).
 
 > “ I... I was hoping to greet the High Harper beneath Selûne's Tears. „
 
@@ -280,7 +280,7 @@ Geraldus was the only Harper left alive by the doppelgangers, to be used as live
 
 ### Act Three
 
-While in [Wyrm's Crossing](../locations/wyrms-crossing.md) with Jaheira and following [The High Harper](../quests/the-high-harper.md), she points out Danthelon's Dancing Axe, a store run by [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon), and front for a Harper safe house. After Jaheira speaks with Entharl, he gives the party the key to a secret room beneath the store, where Geraldus and a group of impersonated [Harpers](https://bg3.wiki/wiki/Harpers) are waiting to give Jaheira new information from their scouting.
+While in [Wyrm's Crossing](../locations/wyrms-crossing.md) with Jaheira and following [The High Harper](../quests/the-high-harper.md), she points out Danthelon's Dancing Axe, a store run by [Entharl Danthelon](entharl-danthelon.md), and front for a Harper safe house. After Jaheira speaks with Entharl, he gives the party the key to a secret room beneath the store, where Geraldus and a group of impersonated [Harpers](../lore/harpers.md) are waiting to give Jaheira new information from their scouting.
 
 Once below, Geraldus greets the party, saying *"May [Selûne's](selune.md) Tears shine on this meeting."* Jaheira immediately recognises the old Harper code, and tries to communicate to the player character that the Harpers present are traitors. Attacking the Harpers reveals all but Geraldus to be Bhaalist doppelgangers, their originals murdered, and Geraldus left alive as bait.
 
@@ -304,7 +304,7 @@ If Jaheira is not present, Geraldus gives them his report, assuming they were se
 
 Mark a creature as your quarry to deal an additional 1d6 [Weapon](../equipment/weapons/weapons.md) damage whenever you hit it with a weapon attack.
 
-If the target dies before the spell ends, you can use [Reapply Hunter's Mark](https://bg3.wiki/wiki/Reapply_Hunter's_Mark) to mark a new creature.
+If the target dies before the spell ends, you can use [Reapply Hunter's Mark](../spells/level-1/reapply-hunters-mark.md) to mark a new creature.
 
 - Range: 18 m (60 ft)
 
@@ -385,7 +385,7 @@ The dialogue options change slightly but are otherwise the same:
 
 ## Related literature
 
-- [Harp-stamped Letter](https://bg3.wiki/wiki/Harp-stamped_Letter)
+- [Harp-stamped Letter](../items/books/harp-stamped-letter.md)
 
 ## Notes and references
 

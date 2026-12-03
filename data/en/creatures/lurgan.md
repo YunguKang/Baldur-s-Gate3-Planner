@@ -38,27 +38,27 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Duergar](https://bg3.wiki/wiki/Duergar)
+[Duergar](../races/dwarf.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 ### Deity
 
-[Laduguer](https://bg3.wiki/wiki/Laduguer)
+[Laduguer](../lore/deities.md)
 
 - Balanced
 - Explorer
@@ -120,11 +120,11 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
 
@@ -182,11 +182,11 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -244,11 +244,11 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -272,7 +272,7 @@ Male
 
 `UND_Duergar_Generic`
 
-**Lurgan** is one of the duergars stationed in the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Lurgan** is one of the duergars stationed in the [Decrepit Village](../locations/decrepit-village.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Gekh's the talker, not me. Back off. „
 
@@ -282,76 +282,76 @@ Male
 
 ### Act One
 
-Lurgan is a member of [Gekh Coal's](https://bg3.wiki/wiki/Gekh_Coal) group that was tasked to retrieve [Sergeant Thrinn's](https://bg3.wiki/wiki/Elenna_Thrinn) stolen boots. Lurgan is not interested in socializing and instead delegates all chatter to Gekh. He can be exposed from hiding on the platform above the central webbing east of Gekh.
+Lurgan is a member of [Gekh Coal's](gekh-coal.md) group that was tasked to retrieve [Sergeant Thrinn's](elenna-thrinn.md) stolen boots. Lurgan is not interested in socializing and instead delegates all chatter to Gekh. He can be exposed from hiding on the platform above the central webbing east of Gekh.
 
 ## Combat
 
 ### Attacks and actions
 
-[Glyph of Warding: Lightning](https://bg3.wiki/wiki/Glyph_of_Warding:_Lightning) (Action + Level 3 Spell Slot)
+[Glyph of Warding: Lightning](../spells/level-3/glyph-of-warding-lightning.md) (Action + Level 3 Spell Slot)
 
-The glyph explodes, dealing [Lightning](https://bg3.wiki/wiki/Lightning) damage to enemies in the vicinity. Creatures who pass the [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) still take half damage.
+The glyph explodes, dealing [Lightning](../core-rules/damage-types/lightning.md) damage to enemies in the vicinity. Creatures who pass the [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md) still take half damage.
 
-The glyph will last until triggered, or until a [Long Rest](https://bg3.wiki/wiki/Long_Rest).
+The glyph will last until triggered, or until a [Long Rest](../core-rules/resting.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 - AoE: 4 m (13 ft) Radius
 
-[Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt) (Action + Level 1 Spell Slot)
+[Guiding Bolt](../spells/level-1/guiding-bolt.md) (Action + Level 1 Spell Slot)
 
-The next attack roll against this target has [Advantage](https://bg3.wiki/wiki/Advantage).
+The next attack roll against this target has [Advantage](../core-rules/advantage.md).
 
 - Range: 18 m (60 ft)
 
-[Healing Word](https://bg3.wiki/wiki/Healing_Word) (Bonus Action + Level 1 Spell Slot)
+[Healing Word](../spells/level-1/healing-word.md) (Bonus Action + Level 1 Spell Slot)
 
 Heal a creature you can see.
 
 - Range: 18 m (60 ft)
 
-[Invisibility](https://bg3.wiki/wiki/Invisibility_(duergar)) (Action)
+[Invisibility](../spells/level-0/invisibility-duergar.md) (Action)
 
 Become Invisible.
 
 - Range: Self
 - Recharge: Per combat
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Light Hammer](https://bg3.wiki/wiki/Light_Hammer)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Light Hammer](../equipment/weapons/light-hammer.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) (Action)
+[Sacred Flame](../spells/level-0/sacred-flame.md) (Action)
 
 Engulf a target in a flame-like radiance.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Silence](https://bg3.wiki/wiki/Silence) (Action + Level 2 Spell Slot)
+[Silence](../spells/level-2/silence.md) (Action + Level 2 Spell Slot)
 
-Create a sound-proof sphere. All within are [Silenced](https://bg3.wiki/wiki/Silenced) and [Immune](https://bg3.wiki/wiki/Damage_Types#Immunity) to [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Create a sound-proof sphere. All within are [Silenced](../conditions/silenced.md) and [Immune](../core-rules/damage.md) to [Thunder](../core-rules/damage-types/thunder.md) damage.
 
 - Range: 18 m (60 ft)
 
 ### Allies
 
-- [Garmor](https://bg3.wiki/wiki/Garmor)
-- [Gekh Coal](https://bg3.wiki/wiki/Gekh_Coal)
-- [Holvik](https://bg3.wiki/wiki/Holvik)
-- [Reanimated Corpse](https://bg3.wiki/wiki/Reanimated_Corpse) - 7x, if reanimated by Gekh
+- [Garmor](garmor.md)
+- [Gekh Coal](gekh-coal.md)
+- [Holvik](holvik.md)
+- [Reanimated Corpse](reanimated-corpse.md) - 7x, if reanimated by Gekh
 
 ### Loot
 
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Light Hammer](https://bg3.wiki/wiki/Light_Hammer)
-- [Studded Shield](https://bg3.wiki/wiki/Studded_Shield)
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Light Hammer](../equipment/weapons/light-hammer.md)
+- [Studded Shield](../equipment/shields/studded-shield.md)
 
 ## Related quests
 
-- [Avenge Glut's Circle](https://bg3.wiki/wiki/Avenge_Glut%27s_Circle)
-- [Cure the Poisoned Gnome](https://bg3.wiki/wiki/Cure_the_Poisoned_Gnome)
-- [Defeat the Duergar Intruders](https://bg3.wiki/wiki/Defeat_the_Duergar_Intruders)
-- [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots)
+- [Avenge Glut's Circle](../quests/avenge-gluts-circle.md)
+- [Cure the Poisoned Gnome](../quests/cure-the-poisoned-gnome.md)
+- [Defeat the Duergar Intruders](../quests/defeat-the-duergar-intruders.md)
+- [Find the Missing Boots](../quests/find-the-missing-boots.md)

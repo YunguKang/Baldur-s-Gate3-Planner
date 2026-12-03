@@ -32,15 +32,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -90,7 +90,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -178,39 +178,39 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Entombed Scribe** is a spellcasting [Undead](https://bg3.wiki/wiki/Undead) creature in *Baldur's Gate 3*.
+**Entombed Scribe** is a spellcasting [Undead](../races/undead.md) creature in *Baldur's Gate 3*.
 
 ## Involvement
 
-Entombed Scribes are in the [Dank Crypt](https://bg3.wiki/wiki/Dank_Crypt) in [Act One](https://bg3.wiki/wiki/Act_One).
+Entombed Scribes are in the [Dank Crypt](../locations/overgrown-ruins.md) in [Act One](../quests/acts/act-one.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Fog Cloud](https://bg3.wiki/wiki/Fog_Cloud) (Action)
+[Fog Cloud](../spells/level-1/fog-cloud.md) (Action)
 
-Create a cloud of dense fog to [Heavily Obscure](https://bg3.wiki/wiki/Heavily_Obscured) and [Blind](https://bg3.wiki/wiki/Blinded) creatures within.
+Create a cloud of dense fog to [Heavily Obscure](../conditions/heavily-obscured.md) and [Blind](../conditions/blinded.md) creatures within.
 
 - Range: 18 m (60 ft)
 - AoE: 4.5 m (15 ft) Radius
 - Recharge: Per combat
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
-[Silence](https://bg3.wiki/wiki/Silence) (Action)
+[Silence](../spells/level-2/silence.md) (Action)
 
-Create a sound-proof sphere. All within are [Silenced](https://bg3.wiki/wiki/Silenced) and [Immune](https://bg3.wiki/wiki/Damage_Types#Immunity) to [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Create a sound-proof sphere. All within are [Silenced](../conditions/silenced.md) and [Immune](../core-rules/damage.md) to [Thunder](../core-rules/damage-types/thunder.md) damage.
 
 - Range: 18 m (60 ft)
 - Recharge: Per combat
 
 ## Notes
 
-- Although not displayed in-game, these creaturer have [Darkvision](https://bg3.wiki/wiki/Darkvision).
+- Although not displayed in-game, these creaturer have [Darkvision](../features/passive/darkvision.md).

@@ -42,7 +42,7 @@ The Spider Queen<br>Mother of Lusts
 
 > “ Praise be to Lolth, Mother of All Drow. Her web binds us, body and soul, and strangles the unworthy before they can draw breath. „
 
-— [On Educating the Faithful](https://bg3.wiki/wiki/On_Educating_the_Faithful)
+— [On Educating the Faithful](../items/books/on-educating-the-faithful.md)
 
 ## Overview
 
@@ -56,11 +56,11 @@ This deity can be selected by all player character [Clerics](../classes/cleric.m
 
 ## Related characters
 
-- [Kar'niss](https://bg3.wiki/wiki/Kar'niss)
-- [Lur Fu](https://bg3.wiki/wiki/Lur_Fu)
-- [Lur Jox](https://bg3.wiki/wiki/Lur_Jox)
-- [Lur Otan](https://bg3.wiki/wiki/Lur_Otan)
-- [Lur Xanta](https://bg3.wiki/wiki/Lur_Xanta)
+- [Kar'niss](karniss.md)
+- [Lur Fu](lur-fu.md)
+- [Lur Jox](lur-jox.md)
+- [Lur Otan](lur-otan.md)
+- [Lur Xanta](lur-xanta.md)
 - [Minthara](minthara.md)
 - [Phase Spider Matriarch](phase-spider-matriarch.md)
 
@@ -69,25 +69,25 @@ This deity can be selected by all player character [Clerics](../classes/cleric.m
 - [Drow Poison](../items/consumables/drow-poison.md)
 - [Handmaiden's Mace](../equipment/weapons/handmaidens-mace.md)
 - [Lolth's Candle](../items/other/lolths-candle.md)
-- [Pale Widow Gloves](https://bg3.wiki/wiki/Pale_Widow_Gloves)
+- [Pale Widow Gloves](../equipment/handwear/pale-widow-gloves.md)
 - [Vitriol of Lolth's Candle](../items/other/vitriol-of-lolths-candle.md)
 
 ## Related literature
 
-- [Bloody Journal](https://bg3.wiki/wiki/Bloody_Journal)
-- [Burnt Journal](https://bg3.wiki/wiki/Burnt_Journal)
-- [Creased Page](https://bg3.wiki/wiki/Creased_Page)
-- [Eilistraee: Lady Silverhair](https://bg3.wiki/wiki/Eilistraee:_Lady_Silverhair)
-- [Hide-Bound Journal](https://bg3.wiki/wiki/Hide-Bound_Journal)
-- [On Educating the Faithful](https://bg3.wiki/wiki/On_Educating_the_Faithful)
-- [Ritual Diagram](https://bg3.wiki/wiki/Ritual_Diagram)
-- [Tattered Journal](https://bg3.wiki/wiki/Tattered_Journal)
-- [The Shattered Seldarine](https://bg3.wiki/wiki/The_Shattered_Seldarine)
-- [The Velkynvelve Pursuit](https://bg3.wiki/wiki/The_Velkynvelve_Pursuit)
-- [Web-Covered Journal](https://bg3.wiki/wiki/Web-Covered_Journal)
+- [Bloody Journal](../items/books/bloody-journal.md)
+- [Burnt Journal](../items/books/burnt-journal.md)
+- [Creased Page](../items/books/creased-page.md)
+- [Eilistraee: Lady Silverhair](../items/books/eilistraee-lady-silverhair.md)
+- [Hide-Bound Journal](../items/books/hide-bound-journal.md)
+- [On Educating the Faithful](../items/books/on-educating-the-faithful.md)
+- [Ritual Diagram](../items/books/ritual-diagram.md)
+- [Tattered Journal](../items/books/tattered-journal.md)
+- [The Shattered Seldarine](../items/books/the-shattered-seldarine.md)
+- [The Velkynvelve Pursuit](../items/books/the-velkynvelve-pursuit.md)
+- [Web-Covered Journal](../items/books/web-covered-journal.md)
 
 ## Quotes
 
 > “ Dark mother, weaver of destiny, offer us a blessing to slay your foes. May they be strangled by the threads of fate, and dyed red in your image. Lolth be praised! „
 
-— Excerpt from a [Creased Page](https://bg3.wiki/wiki/Creased_Page)
+— Excerpt from a [Creased Page](../items/books/creased-page.md)

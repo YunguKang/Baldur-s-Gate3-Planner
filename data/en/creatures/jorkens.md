@@ -34,15 +34,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -92,11 +92,11 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -142,11 +142,11 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -192,11 +192,11 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -220,18 +220,18 @@ Male
 
 `None`
 
-**Jorkens** is a dead sailor on a ship in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Jorkens** is a dead sailor on a ship in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-Jorkens' corpse is onboard the [Lustrous Lass](https://bg3.wiki/wiki/Lustrous_Lass) at the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) at X: -183 Y: -239. He carries the book [My Own Deal](https://bg3.wiki/wiki/My_Own_Deal).
+Jorkens' corpse is onboard the [Lustrous Lass](../locations/lustrous-lass.md) at the [Grey Harbour Docks](../locations/grey-harbour-docks.md) at X: -183 Y: -239. He carries the book [My Own Deal](../items/books/my-own-deal.md).
 
 ## Related literature
 
-- [I Told Jorkens](https://bg3.wiki/wiki/I_Told_Jorkens)
+- [I Told Jorkens](../items/books/i-told-jorkens.md)
 
 ## Notes
 
-- All victims of the curse aboard the [Lustrous Lass](https://bg3.wiki/wiki/Lustrous_Lass) are bald.
+- All victims of the curse aboard the [Lustrous Lass](../locations/lustrous-lass.md) are bald.

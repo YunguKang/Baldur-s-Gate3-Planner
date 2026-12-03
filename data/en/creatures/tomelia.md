@@ -32,15 +32,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnoll](https://bg3.wiki/wiki/Gnoll)
+[Gnoll](../races/gnoll.md)
 
 - Balanced
 - Explorer
@@ -98,13 +98,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Dominated Will**](https://bg3.wiki/wiki/Dominated_Will)• The affected entity is under the control of a nearby True Soul.
+- [**Dominated Will**](../conditions/dominated-will.md)• The affected entity is under the control of a nearby True Soul.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](https://bg3.wiki/wiki/Downed_(condition)) a creature with a melee attack, can use a [bonus action](https://bg3.wiki/wiki/Bonus_action) to move up to half its [movement speed](https://bg3.wiki/wiki/Movement_speed) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Rampage**](../features/passive/rampage.md)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](../features/actions/bite-gnoll.md).
 
 ## Explorer Difficulty Stats
 
@@ -158,13 +158,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Dominated Will**](https://bg3.wiki/wiki/Dominated_Will)• The affected entity is under the control of a nearby True Soul.
+- [**Dominated Will**](../conditions/dominated-will.md)• The affected entity is under the control of a nearby True Soul.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](https://bg3.wiki/wiki/Downed_(condition)) a creature with a melee attack, can use a [bonus action](https://bg3.wiki/wiki/Bonus_action) to move up to half its [movement speed](https://bg3.wiki/wiki/Movement_speed) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Rampage**](../features/passive/rampage.md)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](../features/actions/bite-gnoll.md).
 
 ## Tactician Difficulty Stats
 
@@ -218,13 +218,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Dominated Will**](https://bg3.wiki/wiki/Dominated_Will)• The affected entity is under the control of a nearby True Soul.
+- [**Dominated Will**](../conditions/dominated-will.md)• The affected entity is under the control of a nearby True Soul.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](https://bg3.wiki/wiki/Downed_(condition)) a creature with a melee attack, can use a [bonus action](https://bg3.wiki/wiki/Bonus_action) to move up to half its [movement speed](https://bg3.wiki/wiki/Movement_speed) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Rampage**](../features/passive/rampage.md)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](../features/actions/bite-gnoll.md).
 
 ## Technical
 
@@ -244,37 +244,37 @@ wiki_categories:
 
 `MOO_KitchenGnoll`
 
-'**Tomelia'** is a gnoll who works in the kitchen in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+'**Tomelia'** is a gnoll who works in the kitchen in [Moonrise Towers](../locations/moonrise-towers.md) during [Act Two](../quests/acts/act-two.md).
 
 > “ Much better, Tomelia! A little bloody for our tastes, but you're getting there. „
 
-— [Linsella](https://bg3.wiki/wiki/Linsella), on Tomelia's cooking
+— [Linsella](linsella.md), on Tomelia's cooking
 
 ## Involvement
 
 ### Act Two
 
-'Tomelia' and fellow gnolls, ['Barnabus'](https://bg3.wiki/wiki/%27Barnabus%27) and ['Timothy'](https://bg3.wiki/wiki/%27Timothy%27), work in Moonrise Towers' kitchens under [Linsella](https://bg3.wiki/wiki/Linsella), being trained against their vicious nature to speak and behave courteously. The party can free them from Linsella's control by succeeding a DC 16 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Check](https://bg3.wiki/wiki/Ability_check).
+'Tomelia' and fellow gnolls, ['Barnabus'](barnabus.md) and ['Timothy'](timothy.md), work in Moonrise Towers' kitchens under [Linsella](linsella.md), being trained against their vicious nature to speak and behave courteously. The party can free them from Linsella's control by succeeding a DC 16 [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md).
 
-If the gnolls are freed from their mental servitude, they ally with the party during the assault on [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).
+If the gnolls are freed from their mental servitude, they ally with the party during the assault on [Moonrise Towers](../locations/moonrise-towers.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Gnoll)) (Action)
+[Bite](../features/actions/bite-gnoll.md) (Action)
 
 Bite a target.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Seething Fury](https://bg3.wiki/wiki/Seething_Fury) (Bonus Action)
+[Seething Fury](../features/actions/seething-fury.md) (Bonus Action)
 
 Let the rage build within you. Once it overflows, you'll be able to attack multiple times per turn.
 

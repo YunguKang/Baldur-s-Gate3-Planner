@@ -32,15 +32,15 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Archetype
 
-[Veteran Raider](https://bg3.wiki/wiki/Veteran_Raider)
+[Veteran Raider](veteran-raider.md)
 
 - Balanced
 - Explorer
@@ -98,10 +98,10 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Crossbow Expert: Wounding**](https://bg3.wiki/wiki/Crossbow_Expert:_Wounding)Your [Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Crossbow Expert: Wounding**](../features/passive/crossbow-expert-wounding.md)Your [Piercing Shot](../features/actions/piercing-shot.md) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
 
 ## Explorer Difficulty Stats
 
@@ -155,10 +155,10 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Crossbow Expert: Wounding**](https://bg3.wiki/wiki/Crossbow_Expert:_Wounding)Your [Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Crossbow Expert: Wounding**](../features/passive/crossbow-expert-wounding.md)Your [Piercing Shot](../features/actions/piercing-shot.md) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
 
 ## Tactician Difficulty Stats
 
@@ -212,12 +212,12 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Crossbow Expert: Wounding**](https://bg3.wiki/wiki/Crossbow_Expert:_Wounding)Your [Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Crossbow Expert: Wounding**](../features/passive/crossbow-expert-wounding.md)Your [Piercing Shot](../features/actions/piercing-shot.md) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
 
 ## Technical
 
@@ -241,24 +241,24 @@ Medium
 
 `CRE_Gith_Generic`
 
-**Veteran Raider Nimba'as** is a githyanki [Veteran Raider](https://bg3.wiki/wiki/Veteran_Raider) who attempts to ambush the party near the Road to Baldur's Gate in [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) within the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands).
+**Veteran Raider Nimba'as** is a githyanki [Veteran Raider](veteran-raider.md) who attempts to ambush the party near the Road to Baldur's Gate in [Reithwin Town](../locations/reithwin-town.md) within the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
 
 ## Involvement
 
-If the party are marked for death by [Vlaakith](https://bg3.wiki/wiki/Vlaakith), [Ch'r'ai Tska'an](https://bg3.wiki/wiki/Tska%27an), Nimba'as, and the rest of their unit lie in wait to ambush them as they approach the western gate to Reithwin Town. Carrying the [Qua'nith Psionic Detector](https://bg3.wiki/wiki/Qua%27nith_Psionic_Detector) allows the party to spot the ambush and surprise the githyanki instead.
+If the party are marked for death by [Vlaakith](vlaakith.md), [Ch'r'ai Tska'an](tskaan.md), Nimba'as, and the rest of their unit lie in wait to ambush them as they approach the western gate to Reithwin Town. Carrying the [Qua'nith Psionic Detector](../items/other/quanith-psionic-detector.md) allows the party to spot the ambush and surprise the githyanki instead.
 
 ## Combat
 
 ### Attacks and actions
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Githyanki Crossbow](https://bg3.wiki/wiki/Githyanki_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Githyanki Crossbow](../equipment/weapons/githyanki-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -266,30 +266,30 @@ Make a ranged attack with your equipped weapon.
 
 #### Manoeuvres
 
-Nimba'as can spend up to five [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) on [manoeuvres](https://bg3.wiki/wiki/Manoeuvres):
+Nimba'as can spend up to five [Superiority Die](../features/other/superiority-die.md) on [manoeuvres](../features/other/manoeuvres.md):
 
-[Rally](https://bg3.wiki/wiki/Rally) (Bonus Action + Superiority Die)
+[Rally](../features/actions/rally.md) (Bonus Action + Superiority Die)
 
-Expend a superiority die to bolster the resolve of a friendly creature. It gains an additional 8 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+Expend a superiority die to bolster the resolve of a friendly creature. It gains an additional 8 [temporary hit points](../core-rules/hit-points.md).
 
 - Range: 18 m (60 ft)
 
-[Trip Attack (Ranged)](https://bg3.wiki/wiki/Trip_Attack_(Ranged)) (Action + Superiority Die) – [Githyanki Crossbow](https://bg3.wiki/wiki/Githyanki_Crossbow)
+[Trip Attack (Ranged)](../features/actions/trip-attack-ranged.md) (Action + Superiority Die) – [Githyanki Crossbow](../equipment/weapons/githyanki-crossbow.md)
 
-A powerful shot that possibly knocks the target [Prone](https://bg3.wiki/wiki/Prone).
+A powerful shot that possibly knocks the target [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
 ### Notable loot
 
-- [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets)
-- [Githyanki Greatsword](https://bg3.wiki/wiki/Githyanki_Greatsword)
-- [Half Plate Armour](https://bg3.wiki/wiki/Half_Plate_Armour)
+- [Arrow of Many Targets](../items/consumables/arrow-of-many-targets.md)
+- [Githyanki Greatsword](../equipment/weapons/githyanki-greatsword.md)
+- [Half Plate Armour](../equipment/armour/half-plate-armour.md)
 
 ### Allies
 
-- [Ch'r'ai Tska'an](https://bg3.wiki/wiki/Tska%27an)
-- [Veteran Warrior Bradi'ith](https://bg3.wiki/wiki/Bradi%27ith)
-- [Veteran Warrior Ma'athal](https://bg3.wiki/wiki/Ma%27athal)
-- [Veteran Raider Zunii](https://bg3.wiki/wiki/Zunii)
+- [Ch'r'ai Tska'an](tskaan.md)
+- [Veteran Warrior Bradi'ith](bradiith.md)
+- [Veteran Warrior Ma'athal](maathal.md)
+- [Veteran Raider Zunii](zunii.md)

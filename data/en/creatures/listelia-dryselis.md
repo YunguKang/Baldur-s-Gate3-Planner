@@ -40,15 +40,15 @@ Female
 
 ### Faction
 
-[Knights of the Shield](https://bg3.wiki/wiki/Knights_of_the_Shield)
+[Knights of the Shield](../lore/knights-of-the-shield.md)
 
 ### Family
 
-[Droralias Dryselis](https://bg3.wiki/wiki/Droralias_Dryselis) (sister)
+[Droralias Dryselis](droralias-dryselis.md) (sister)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -58,15 +58,15 @@ Smuggler
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dragonborn](https://bg3.wiki/wiki/Dragonborn)
+[Dragonborn](../races/dragonborn.md)
 
 - Balanced
 - Explorer
@@ -120,11 +120,11 @@ Smuggler
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -174,11 +174,11 @@ Smuggler
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -228,11 +228,11 @@ Smuggler
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -248,13 +248,13 @@ Smuggler
 
 `Dragonborn_Melee`
 
-**Listelia Dryselis** is a [Dragonborn](https://bg3.wiki/wiki/Dragonborn) who, like her sister [Droralias Dryselis](https://bg3.wiki/wiki/Droralias_Dryselis), was a smuggler for the [Knights of the Shield](https://bg3.wiki/wiki/Knights_of_the_Shield) before perishing to the [Absolute](https://bg3.wiki/wiki/Absolute).
+**Listelia Dryselis** is a [Dragonborn](../races/dragonborn.md) who, like her sister [Droralias Dryselis](droralias-dryselis.md), was a smuggler for the [Knights of the Shield](../lore/knights-of-the-shield.md) before perishing to the [Absolute](../unsorted/absolute.md).
 
 ## Involvement
 
-Listelia's corspe is in the [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool). Some of the lore pieces found throughout the area were penned by her before her death.
+Listelia's corspe is in the [Morphic Pool](../locations/morphic-pool.md). Some of the lore pieces found throughout the area were penned by her before her death.
 
-Her sister [Droralias'](https://bg3.wiki/wiki/Droralias_Dryselis) corpse is in the same area, behind a locked door at X: -885 Y: 3815. Returning [Droralias' Teddy Bear](https://bg3.wiki/wiki/Droralias%27_Teddy_Bear) found on Listelia's corpse to Droralias' corpse, after using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on Listelia's corpse, prompts special banter between party members.
+Her sister [Droralias'](droralias-dryselis.md) corpse is in the same area, behind a locked door at X: -885 Y: 3815. Returning [Droralias' Teddy Bear](../items/other/droralias-teddy-bear.md) found on Listelia's corpse to Droralias' corpse, after using [Speak with Dead](../spells/level-3/speak-with-dead.md) on Listelia's corpse, prompts special banter between party members.
 
 ## Speak with Dead
 
@@ -311,15 +311,15 @@ Her sister [Droralias'](https://bg3.wiki/wiki/Droralias_Dryselis) corpse is in t
 
 ## Loot
 
-- [Droralias' Teddy Bear](https://bg3.wiki/wiki/Droralias%27_Teddy_Bear)
-- [Torch](https://bg3.wiki/wiki/Torch)
-- Minor [Miscellaneous](https://bg3.wiki/wiki/Miscellaneous) gold and jewelry
+- [Droralias' Teddy Bear](../items/other/droralias-teddy-bear.md)
+- [Torch](../equipment/weapons/torch.md)
+- Minor [Miscellaneous](../items/other/miscellaneous.md) gold and jewelry
 
 ## Related literature
 
-- [Hastily Written Note (Morphic Pool)](https://bg3.wiki/wiki/Hastily_Written_Note_(Morphic_Pool))
-- [Inventory Report](https://bg3.wiki/wiki/Inventory_Report)
-- [Personal Note](https://bg3.wiki/wiki/Personal_Note_(L))
+- [Hastily Written Note (Morphic Pool)](../items/books/hastily-written-note-morphic-pool.md)
+- [Inventory Report](../items/books/inventory-report.md)
+- [Personal Note](../items/books/personal-note-l.md)
 
 ## Notes and references
 

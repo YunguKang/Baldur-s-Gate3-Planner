@@ -37,7 +37,7 @@ Male
 
 ### Family
 
-[Scratch](https://bg3.wiki/wiki/Scratch)
+[Scratch](scratch.md)
 
 ### Hometown
 
@@ -51,15 +51,15 @@ Courier
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Tactician
@@ -104,11 +104,11 @@ Courier
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -154,11 +154,11 @@ Courier
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -178,38 +178,38 @@ Courier
 
 `FOR_Courier`
 
-Gomwick's corpse is in the [Forest](https://bg3.wiki/wiki/Forest), protected by his dog [Scratch](https://bg3.wiki/wiki/Scratch) in [Act One](https://bg3.wiki/wiki/Act_One).
+Gomwick's corpse is in the [Forest](../locations/forest.md), protected by his dog [Scratch](scratch.md) in [Act One](../quests/acts/act-one.md).
 
 > “ I remember Gomwick would let me sleep under his cloak when I was a pup. „
 
-— [Scratch](https://bg3.wiki/wiki/Scratch), reminiscing his former master
+— [Scratch](scratch.md), reminiscing his former master
 
 ## Involvement
 
 ### Act One
 
-Using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) can reveal that he was a courier delivering letters to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). Until [Scratch](https://bg3.wiki/wiki/Scratch) calms down, the dog does not allow Gomwick's body to be looted.
+Using [Speak with Dead](../spells/level-3/speak-with-dead.md) can reveal that he was a courier delivering letters to [Baldur's Gate](../locations/baldurs-gate.md). Until [Scratch](scratch.md) calms down, the dog does not allow Gomwick's body to be looted.
 
-It is possible to return the letters which Gomwick was carrying to [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) in [Act Three](https://bg3.wiki/wiki/Act_Three). There is no reward for this, but [Danzo Arkwright](https://bg3.wiki/wiki/Danzo_Arkwright) expresses his sorrow at hearing of Gomwick's demise.
+It is possible to return the letters which Gomwick was carrying to [Sword Coast Couriers](../locations/sword-coast-couriers.md) in [Act Three](../quests/acts/act-three.md). There is no reward for this, but [Danzo Arkwright](danzo-arkwright.md) expresses his sorrow at hearing of Gomwick's demise.
 
-North of Gomwick's corpse is a small island which allows the party to jump across the river and bypass the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) to reach the [Risen Road](https://bg3.wiki/wiki/Risen_Road).
+North of Gomwick's corpse is a small island which allows the party to jump across the river and bypass the [Blighted Village](../meta/blighted-village.md) to reach the [Risen Road](../locations/the-risen-road.md).
 
 ## Loot
 
-- [Gold](https://bg3.wiki/wiki/Gold)
-- [Leather Boots](https://bg3.wiki/wiki/Leather_Boots)
-- [Personal Note (Gomwick)](https://bg3.wiki/wiki/Personal_Note_(Gomwick))
-- [Red Apple](https://bg3.wiki/wiki/Red_Apple)
-- [Soft Letter](https://bg3.wiki/wiki/Soft_Letter)
-- [Tough Letter](https://bg3.wiki/wiki/Tough_Letter)
+- [Gold](../items/other/gold.md)
+- [Leather Boots](../equipment/footwear/leather-boots.md)
+- [Personal Note (Gomwick)](../items/books/personal-note-gomwick.md)
+- [Red Apple](../items/consumables/red-apple.md)
+- [Soft Letter](../items/books/soft-letter.md)
+- [Tough Letter](../items/books/tough-letter.md)
 
 ## Related literature
 
-- [Personal Note (Gomwick)](https://bg3.wiki/wiki/Personal_Note_(Gomwick))
+- [Personal Note (Gomwick)](../items/books/personal-note-gomwick.md)
 
 ## Speak with Dead
 
-Gomwick's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Gomwick's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 

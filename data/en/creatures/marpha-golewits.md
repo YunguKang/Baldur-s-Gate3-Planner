@@ -30,21 +30,21 @@ wiki_categories:
 
 ### Family
 
-[Ben Golewits](https://bg3.wiki/wiki/Ben_Golewits) (husband)<br>[Cinta Golewits](https://bg3.wiki/wiki/Cinta_Golewits) (daughter)
+[Ben Golewits](ben-golewits.md) (husband)<br>[Cinta Golewits](cinta-golewits.md) (daughter)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -206,7 +206,7 @@ wiki_categories:
 
 `ST_Vegetables_Small`
 
-**Marpha Golewits** is a [Human](https://bg3.wiki/wiki/Human) refugee living in [Arfur's Mansion](https://bg3.wiki/wiki/Arfur%27s_Mansion) in [Act Three](https://bg3.wiki/wiki/Act_Three). She is inside the house along with her husband [Ben Golewits](https://bg3.wiki/wiki/Ben_Golewits) and daughter [Cinta Golewits](https://bg3.wiki/wiki/Cinta_Golewits).
+**Marpha Golewits** is a [Human](../races/human.md) refugee living in [Arfur's Mansion](../locations/arfurs-mansion.md) in [Act Three](../quests/acts/act-three.md). She is inside the house along with her husband [Ben Golewits](ben-golewits.md) and daughter [Cinta Golewits](cinta-golewits.md).
 
 > “ Does he think we've gotten this far only to give up without a fight? „
 
@@ -216,13 +216,13 @@ wiki_categories:
 
 ### Act Three
 
-Marpha Golewits is squatting in a mansion in [Rivington](https://bg3.wiki/wiki/Rivington). She and her family have nowhere else to stay due to the influx of refugees at [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). Outside the mansion, the landlord [Arfur Gregorio](https://bg3.wiki/wiki/Arfur_Gregorio) has hired mercenaries from the [Guild](https://bg3.wiki/wiki/Guild) led by [Zenovia Dawg](https://bg3.wiki/wiki/Zenovia_Dawg). He has plans to evict the family from his home. The party can convince or force Arfur to allow them refuge or offer the refugees 100 [Gold](https://bg3.wiki/wiki/Gold) to stay elsewhere.
+Marpha Golewits is squatting in a mansion in [Rivington](../locations/rivington.md). She and her family have nowhere else to stay due to the influx of refugees at [Baldur's Gate](../locations/baldurs-gate.md). Outside the mansion, the landlord [Arfur Gregorio](arfur-gregorio.md) has hired mercenaries from the [Guild](../lore/the-guild.md) led by [Zenovia Dawg](zenovia-dawg.md). He has plans to evict the family from his home. The party can convince or force Arfur to allow them refuge or offer the refugees 100 [Gold](../items/other/gold.md) to stay elsewhere.
 
 ## Combat
 
 ### Attacks and actions
 
-[Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike) (Action)
+[Unarmed Strike](../features/actions/unarmed-strike.md) (Action)
 
 Hit a target with your bare fists.
 

@@ -33,15 +33,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Ghoul](https://bg3.wiki/wiki/Ghoul)
+[Ghoul](../races/ghoul.md)
 
 - Balanced
 
@@ -93,8 +93,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -110,7 +110,7 @@ wiki_categories:
 
 `Ghoul`
 
-**Carpal** is a [Ghoul](https://bg3.wiki/wiki/Ghoul) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Carpal** is a [Ghoul](../races/ghoul.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 > “ Customers... only... „
 
@@ -118,7 +118,7 @@ wiki_categories:
 
 ## Involvement
 
-It is on the top floor of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion).
+It is on the top floor of [Philgrave's Mansion](../locations/philgraves-mansion.md).
 
 Carpal's name is an anatomical reference to [carpal bones](https://en.wikipedia.org/wiki/carpal_bones).
 
@@ -126,16 +126,16 @@ Carpal's name is an anatomical reference to [carpal bones](https://en.wikipedia.
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Ghoul)) (Action)
+[Claws](../features/actions/claws-ghoul.md) (Action)
 
-Lash out with deadly claws and possibly [Paralyse](https://bg3.wiki/wiki/Paralysed) the target.
+Lash out with deadly claws and possibly [Paralyse](../conditions/paralysed.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Devour](https://bg3.wiki/wiki/Devour_(Ghoul)) (Action)
+[Devour](../features/actions/devour-ghoul.md) (Action)
 
-Devour a [Downed](https://bg3.wiki/wiki/Downed) creature, killing it instantly.
+Devour a [Downed](../conditions/downed.md) creature, killing it instantly.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn

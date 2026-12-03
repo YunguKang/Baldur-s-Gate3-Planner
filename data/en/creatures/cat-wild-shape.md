@@ -17,7 +17,7 @@ wiki_categories:
 
 # Cat (wild shape)
 
-> Main article: [Cat](https://bg3.wiki/wiki/Cat)
+> Main article: [Cat](../races/cat.md)
 
 ## Cat
 
@@ -32,11 +32,11 @@ Tiny
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Cat](https://bg3.wiki/wiki/Cat)
+[Cat](../races/cat.md)
 
 - Balanced
 - Explorer
@@ -81,9 +81,9 @@ Tiny
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -125,9 +125,9 @@ Tiny
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -143,17 +143,17 @@ Tiny
 
 `Familiar_Cat`
 
-**Cats** are a type of [beast](https://bg3.wiki/wiki/Beast) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). Druids can transform into one using [Wild Shape: Cat](https://bg3.wiki/wiki/Wild_Shape:_Cat).
+**Cats** are a type of [beast](beast.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md). Druids can transform into one using [Wild Shape: Cat](../features/actions/wild-shape-cat.md).
 
 ## Combat
 
-[Claws](https://bg3.wiki/wiki/Claws_(Cat)) (Action)
+[Claws](../features/actions/claws-cat.md) (Action)
 
 Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Meow](https://bg3.wiki/wiki/Meow) (Action)
+[Meow](../features/actions/meow.md) (Action)
 
 Attract the attention of nearby creatures to draw them closer to you.
 

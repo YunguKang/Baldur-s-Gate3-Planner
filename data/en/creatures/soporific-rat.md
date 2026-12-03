@@ -35,11 +35,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Rat](https://bg3.wiki/wiki/Rat)
+[Rat](../races/rat.md)
 
 - Balanced
 
@@ -83,11 +83,11 @@ wiki_categories:
 
 ## Conditions
 
-- [**Narcoleptic Toxins**](https://bg3.wiki/wiki/Narcoleptic_Toxins)• Will explode upon death, releasing toxins that put nearby creatures to [Sleep](https://bg3.wiki/wiki/Sleeping).
+- [**Narcoleptic Toxins**](../conditions/narcoleptic-toxins.md)• Will explode upon death, releasing toxins that put nearby creatures to [Sleep](../conditions/sleeping.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
 ## Technical
 
@@ -103,25 +103,25 @@ wiki_categories:
 
 `Rat_Narcoleptic`
 
-**Soporific Rats** are a type of beast which can be found in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Soporific Rats** are a type of beast which can be found in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md) during [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
-Soporific Rats will spawn alongside [Necrotic Rats](https://bg3.wiki/wiki/Necrotic_Rat) while fighting the rat swarm in the Gauntlet of Shar after killing a certain amount of rats. They have the condition [Narcoleptic Toxins](https://bg3.wiki/wiki/Narcoleptic_Toxins), which causes nearby creatures to fall [asleep](https://bg3.wiki/wiki/Sleeping) after they die.
+Soporific Rats will spawn alongside [Necrotic Rats](necrotic-rat.md) while fighting the rat swarm in the Gauntlet of Shar after killing a certain amount of rats. They have the condition [Narcoleptic Toxins](../conditions/narcoleptic-toxins.md), which causes nearby creatures to fall [asleep](../conditions/sleeping.md) after they die.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Rat_Combatant)) (Action)
+[Bite](../features/actions/bite-rat-combatant.md) (Action)
 
 Bite a target.
 
 - Melee: 1.5 m (5 ft)
 
-[Narcoleptic Burst](https://bg3.wiki/wiki/Narcoleptic_Burst)
+[Narcoleptic Burst](../features/actions/narcoleptic-burst.md)
 
-Explode upon death, releasing toxins that put nearby creatures to [Sleep](https://bg3.wiki/wiki/Sleeping).
+Explode upon death, releasing toxins that put nearby creatures to [Sleep](../conditions/sleeping.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - AoE: 6 m (20 ft) Radius

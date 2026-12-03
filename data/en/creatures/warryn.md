@@ -35,21 +35,21 @@ Male
 
 ### Faction
 
-[Overgrown Ruin Looters](https://bg3.wiki/wiki/Overgrown_Ruins)
+[Overgrown Ruin Looters](../locations/overgrown-ruins.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -57,7 +57,7 @@ Male
 
 ### Class
 
-[Rogue](https://bg3.wiki/wiki/Rogue)
+[Rogue](../classes/rogue.md)
 
 - Balanced
 - Explorer
@@ -111,10 +111,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -164,9 +164,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -216,10 +216,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -243,7 +243,7 @@ Male
 
 `CHA_Exterior_Bandit_Ranger`
 
-**Warryn** guards the [Chapel Entrance](https://bg3.wiki/wiki/Chapel_Entrance) of the [Overgrown Ruins](https://bg3.wiki/wiki/Overgrown_Ruins) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Warryn** guards the [Chapel Entrance](https://bg3.wiki/wiki/Chapel_Entrance) of the [Overgrown Ruins](../locations/overgrown-ruins.md) in [Act One](../quests/acts/act-one.md).
 
 > “ You! Not another step, hear me? „
 
@@ -253,63 +253,63 @@ Male
 
 ### Act One
 
-Warryn guards the Chapel Entrance with [Gimblebock](https://bg3.wiki/wiki/Gimblebock), [Taman](https://bg3.wiki/wiki/Taman), and [Quelenna](https://bg3.wiki/wiki/Quelenna). He maintains a vantage point over the area opposite of Quelenna.[1]
+Warryn guards the Chapel Entrance with [Gimblebock](gimblebock.md), [Taman](taman.md), and [Quelenna](quelenna.md). He maintains a vantage point over the area opposite of Quelenna.[1]
 
 Upon approach by a party member, Gimblebock automatically engages them in conversation. They can convince the looters to leave the area or attack them. Failing any of the dialogue checks causes them to attack.
 
-Warryn keeps his lower face covered, but has marks on his face which are remarkably similar to the characteristic pattern of [partial-illithid](https://bg3.wiki/wiki/Partial_Ceremorphosis)Unknown action veins on of those undergoing [ceremorphosis](https://bg3.wiki/wiki/Ceremorphosis). However, neither explanation is given or referred to in-game regarding his appearance, nor does he have any illithid-related powers.
+Warryn keeps his lower face covered, but has marks on his face which are remarkably similar to the characteristic pattern of [partial-illithid](../features/passive/partial-ceremorphosis.md)Unknown action veins on of those undergoing [ceremorphosis](../features/actions/ceremorphosis.md). However, neither explanation is given or referred to in-game regarding his appearance, nor does he have any illithid-related powers.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee)) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Sneak Attack (Melee)](../features/actions/sneak-attack-melee.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
-[Sneak Attack (Ranged)](https://bg3.wiki/wiki/Sneak_Attack_(Ranged)) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Sneak Attack (Ranged)](../features/actions/sneak-attack-ranged.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
 ### Allies
 
-- [Gimblebock](https://bg3.wiki/wiki/Gimblebock)
-- [Quelenna](https://bg3.wiki/wiki/Quelenna)
-- [Taman](https://bg3.wiki/wiki/Taman)
+- [Gimblebock](gimblebock.md)
+- [Quelenna](quelenna.md)
+- [Taman](taman.md)
 
 ### Loot
 
-- [Arrow of Acid](https://bg3.wiki/wiki/Arrow_of_Acid) (if unused)
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Gold](https://bg3.wiki/wiki/Gold)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
+- [Arrow of Acid](../items/consumables/arrow-of-acid.md) (if unused)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Gold](../items/other/gold.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Shortbow](../equipment/weapons/shortbow.md)
 
 ## Related quests
 
-- [Explore the Ruins](https://bg3.wiki/wiki/Explore_the_Ruins)
+- [Explore the Ruins](../quests/explore-the-ruins.md)
 
 ## Notes and references
 

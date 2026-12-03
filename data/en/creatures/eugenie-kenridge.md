@@ -36,15 +36,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Female
 
 `None`
 
-**Eugenie Kenridge** is on an outing with her partner at [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Eugenie Kenridge** is on an outing with her partner at [Bloomridge Park](../locations/bloomridge-park.md) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ I'm sorry for Wendel, he does get a touch, ah, over-effusive about our courtship. Pay him no heed. „
 
@@ -220,9 +220,9 @@ Female
 
 ### Act Three
 
-Eugenie and [Wendel Ashgrove](https://bg3.wiki/wiki/Wendel_Ashgrove) are conversing at the centre of Bloomridge Park. Although the pair have dated for only one month, Wendel seems to have very strong feelings for her. Eugenie attempts to tactfully break up with him, but he misunderstands and agrees that both of them could get to know many more people around them.
+Eugenie and [Wendel Ashgrove](wendel-ashgrove.md) are conversing at the centre of Bloomridge Park. Although the pair have dated for only one month, Wendel seems to have very strong feelings for her. Eugenie attempts to tactfully break up with him, but he misunderstands and agrees that both of them could get to know many more people around them.
 
-During the battle with the cultists, Eugenie can also help the party fight alongside her if they manage to protect her, for example by using [Globe of Invulnerability](https://bg3.wiki/wiki/Globe_of_Invulnerability). But if she survives, she disappears forever after the battle.
+During the battle with the cultists, Eugenie can also help the party fight alongside her if they manage to protect her, for example by using [Globe of Invulnerability](../spells/level-6/globe-of-invulnerability.md). But if she survives, she disappears forever after the battle.
 
 ## Idle banter
 

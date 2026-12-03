@@ -35,21 +35,21 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -99,7 +99,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -145,7 +145,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -191,7 +191,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -215,7 +215,7 @@ Male
 
 `None`
 
-**Duddy Dudderken** is one of the children at the square in front of [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Duddy Dudderken** is one of the children at the square in front of [Sorcerous Sundries](../locations/sorcerous-sundries.md) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Woo-hoo! Great shit, wizzos! Keep it up! „
 
@@ -225,9 +225,9 @@ Male
 
 ### Act Three
 
-Duddy Dudderken is among the group of observers watching the magic show performed by [Astoundo the Greater](https://bg3.wiki/wiki/Astoundo_the_Greater), [Astoundo the Lesser](https://bg3.wiki/wiki/Astoundo_the_Lesser), and [Salamander](https://bg3.wiki/wiki/Salamander). If spoken with, Duddy expresses excitement toward the show and cheers the [wizards](https://bg3.wiki/wiki/Wizard) in their performance. He has some banter with [Ermlaut](https://bg3.wiki/wiki/Ermlaut), [Ma Festina](https://bg3.wiki/wiki/Ma_Festina), and [Zerillo](https://bg3.wiki/wiki/Zerillo).
+Duddy Dudderken is among the group of observers watching the magic show performed by [Astoundo the Greater](astoundo-the-greater.md), [Astoundo the Lesser](astoundo-the-lesser.md), and [Salamander](salamander.md). If spoken with, Duddy expresses excitement toward the show and cheers the [wizards](../classes/wizard.md) in their performance. He has some banter with [Ermlaut](ermlaut.md), [Ma Festina](ma-festina.md), and [Zerillo](zerillo.md).
 
-Duddy's reactions to the party vary depending on the resolution of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses).
+Duddy's reactions to the party vary depending on the resolution of [Stop the Presses](../quests/stop-the-presses.md).
 
 ## Idle banter
 

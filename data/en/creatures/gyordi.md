@@ -42,15 +42,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
@@ -58,7 +58,7 @@ Male
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -116,11 +116,11 @@ Male
 
 ## Features
 
-- [**Great Weapon Master: All In**](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In)When attacking with a melee weapon you are [proficient](https://bg3.wiki/wiki/Proficient) with and are wielding in both hands, [attack rolls](https://bg3.wiki/wiki/Attack_rolls) take a -5 penalty, but their damage increases by 10.
-- [**Great Weapon Master: Bonus Attack**](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack)Upon landing a [crit](https://bg3.wiki/wiki/Critical_hit) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Great Weapon Master: All In**](../features/passive/great-weapon-master-all-in.md)When attacking with a melee weapon you are [proficient](../core-rules/proficiency.md) with and are wielding in both hands, [attack rolls](../core-rules/attacks.md) take a -5 penalty, but their damage increases by 10.
+- [**Great Weapon Master: Bonus Attack**](../features/passive/great-weapon-master-bonus-attack.md)Upon landing a [crit](../core-rules/critical-hit.md) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](../core-rules/resources.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -174,11 +174,11 @@ Male
 
 ## Features
 
-- [**Great Weapon Master: All In**](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In)When attacking with a melee weapon you are [proficient](https://bg3.wiki/wiki/Proficient) with and are wielding in both hands, [attack rolls](https://bg3.wiki/wiki/Attack_rolls) take a -5 penalty, but their damage increases by 10.
-- [**Great Weapon Master: Bonus Attack**](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack)Upon landing a [crit](https://bg3.wiki/wiki/Critical_hit) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Great Weapon Master: All In**](../features/passive/great-weapon-master-all-in.md)When attacking with a melee weapon you are [proficient](../core-rules/proficiency.md) with and are wielding in both hands, [attack rolls](../core-rules/attacks.md) take a -5 penalty, but their damage increases by 10.
+- [**Great Weapon Master: Bonus Attack**](../features/passive/great-weapon-master-bonus-attack.md)Upon landing a [crit](../core-rules/critical-hit.md) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](../core-rules/resources.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -232,11 +232,11 @@ Male
 
 ## Features
 
-- [**Great Weapon Master: All In**](https://bg3.wiki/wiki/Great_Weapon_Master:_All_In)When attacking with a melee weapon you are [proficient](https://bg3.wiki/wiki/Proficient) with and are wielding in both hands, [attack rolls](https://bg3.wiki/wiki/Attack_rolls) take a -5 penalty, but their damage increases by 10.
-- [**Great Weapon Master: Bonus Attack**](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack)Upon landing a [crit](https://bg3.wiki/wiki/Critical_hit) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Great Weapon Master: All In**](../features/passive/great-weapon-master-all-in.md)When attacking with a melee weapon you are [proficient](../core-rules/proficiency.md) with and are wielding in both hands, [attack rolls](../core-rules/attacks.md) take a -5 penalty, but their damage increases by 10.
+- [**Great Weapon Master: Bonus Attack**](../features/passive/great-weapon-master-bonus-attack.md)Upon landing a [crit](../core-rules/critical-hit.md) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](../core-rules/resources.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -260,7 +260,7 @@ Male
 
 `BG_Guard`
 
-**Watchman Gyordi** is a member of the [City Watch](https://bg3.wiki/wiki/City_Watch)[1] in the [Upper City](https://bg3.wiki/wiki/Upper_City) in [Act Three](https://bg3.wiki/wiki/Act_Three). He attempts to flee the [High Hall's](https://bg3.wiki/wiki/High_Hall) courtyard after it has been overrun by forces belonging to the [Absolute](https://bg3.wiki/wiki/Absolute).
+**Watchman Gyordi** is a member of the [City Watch](https://bg3.wiki/wiki/City_Watch)[1] in the [Upper City](../locations/upper-city.md) in [Act Three](../quests/acts/act-three.md). He attempts to flee the [High Hall's](../locations/high-hall.md) courtyard after it has been overrun by forces belonging to the [Absolute](../unsorted/absolute.md).
 
 > “ City Watch - with me! We'll follow you. To our last breaths. „
 
@@ -270,9 +270,9 @@ Male
 
 ### Act Three
 
-During the initial battle for High Hall, a large force of Absolutist cultists coming from the [Upper City Sewers](https://bg3.wiki/wiki/Upper_City_Sewers) destroys the keep and routs the City Watch away from it, forcing what remains of the Watch to flee.[2] Faced with severe casualties, the last remnants of the Watch are composed of Gyordi, [Ebber](https://bg3.wiki/wiki/Ebber), [Fry](https://bg3.wiki/wiki/Fry), [Goodge](https://bg3.wiki/wiki/Goodge), [Matthew](https://bg3.wiki/wiki/Matthew), and [Preyn](https://bg3.wiki/wiki/Preyn). A [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(creature)) kills Matthew and Preyn as the Watchmen try to flee from High Hall, before being confronted with the party.
+During the initial battle for High Hall, a large force of Absolutist cultists coming from the [Upper City Sewers](https://bg3.wiki/wiki/Upper_City_Sewers) destroys the keep and routs the City Watch away from it, forcing what remains of the Watch to flee.[2] Faced with severe casualties, the last remnants of the Watch are composed of Gyordi, [Ebber](ebber.md), [Fry](fry.md), [Goodge](goodge.md), [Matthew](matthew.md), and [Preyn](preyn.md). A [Mind Flayer](mind-flayer-creature.md) kills Matthew and Preyn as the Watchmen try to flee from High Hall, before being confronted with the party.
 
-Gyordi is leading the remaining Watchmen out of the courtyard as he meets the party. If a Mind Flayer (be it the player character, [Karlach](https://bg3.wiki/wiki/Karlach), [The Emperor](https://bg3.wiki/wiki/The_Emperor), or [Orpheus](https://bg3.wiki/wiki/Orpheus)) is present, he is frightened by it. Succeeding a passive DC 20 [Insight](https://bg3.wiki/wiki/Insight) [Check](https://bg3.wiki/wiki/Ability_check) allows for the option of having the remaining Watchmen fight at the party's side.
+Gyordi is leading the remaining Watchmen out of the courtyard as he meets the party. If a Mind Flayer (be it the player character, [Karlach](karlach.md), [The Emperor](the-emperor.md), or [Orpheus](orpheus.md)) is present, he is frightened by it. Succeeding a passive DC 20 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) allows for the option of having the remaining Watchmen fight at the party's side.
 
 A Mind Flayer player character can convince Gyordi to partake in the ensuing battle as City Watch allies with a DC 18 ability check:
 
@@ -319,7 +319,7 @@ If the interacting party member passes any of these checks, Gyordi rallies the r
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greatsword](https://bg3.wiki/wiki/Greatsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatsword](../equipment/weapons/greatsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -327,14 +327,14 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Greatsword](https://bg3.wiki/wiki/Greatsword)
-- [Helmet](https://bg3.wiki/wiki/Helmet)[4]
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)[5]
+- [Greatsword](../equipment/weapons/greatsword.md)
+- [Helmet](../equipment/headwear/helmet.md)[4]
+- [Plate Armour](../equipment/armour/plate-armour.md)[5]
 
 ## Notes and references
 
-1. ↑ Gyordi and the rest of the named Watchmen have identical stats to the [Watcher Guardians](https://bg3.wiki/wiki/Watcher_Guardian) who can be summoned through the [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) action [The Watch](https://bg3.wiki/wiki/The_Watch_(class_action)).
-2. ↑ [Lewis Morell's](https://bg3.wiki/wiki/Lewis_Morell) [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) dialogue.
+1. ↑ Gyordi and the rest of the named Watchmen have identical stats to the [Watcher Guardians](watcher-guardian.md) who can be summoned through the [Gather Your Allies](../features/actions/gather-your-allies-class-action.md) action [The Watch](../features/actions/the-watch-class-action.md).
+2. ↑ [Lewis Morell's](lewis-morell.md) [Speak with Dead](../spells/level-3/speak-with-dead.md) dialogue.
 3. ↑ 3.0 3.1 3.2 Dialogue file: [Act3/EndGame/END_LastStand](https://dialog.moxifer.com/dialog/Act3/EndGame/END_LastStand.html)
-4. ↑ Gyordi wears the [Scalpspike Helm](https://bg3.wiki/wiki/Scalpspike_Helm).
-5. ↑ Gyordi and the rest of the named Watchmen's armour is similar in appearance to the [Breastplate +1](https://bg3.wiki/wiki/Breastplate_%2B1) dyed in blue, brown, and black colours, rather than the plate armour specifically designed and seen on the rest of [City Watch](https://bg3.wiki/wiki/City_Watch). Gyordi's breastplate is exclusively coloured black and blue, rather than having brown accents.
+4. ↑ Gyordi wears the [Scalpspike Helm](../equipment/headwear/scalpspike-helm.md).
+5. ↑ Gyordi and the rest of the named Watchmen's armour is similar in appearance to the [Breastplate +1](../equipment/armour/breastplate-plus-1.md) dyed in blue, brown, and black colours, rather than the plate armour specifically designed and seen on the rest of [City Watch](https://bg3.wiki/wiki/City_Watch). Gyordi's breastplate is exclusively coloured black and blue, rather than having brown accents.

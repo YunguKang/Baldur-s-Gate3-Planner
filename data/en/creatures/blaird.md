@@ -34,21 +34,21 @@ Male
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
@@ -56,7 +56,7 @@ Male
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -110,11 +110,11 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -164,11 +164,11 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -218,11 +218,11 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -242,68 +242,68 @@ Male
 
 `BG_Agent`
 
-**Harper Blaird** is a [high elven](https://bg3.wiki/wiki/High_elf) [ranger](https://bg3.wiki/wiki/Ranger) and a member of the [Harpers](https://bg3.wiki/wiki/Harpers)[1] in [Act Three](https://bg3.wiki/wiki/Act_Three). He joins [Jaheira](https://bg3.wiki/wiki/Jaheira) in the battle against the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge), should the latter choose to accept and embrace their heritage.
+**Harper Blaird** is a [high elven](https://bg3.wiki/wiki/High_elf) [ranger](../classes/ranger.md) and a member of the [Harpers](../lore/harpers.md)[1] in [Act Three](../quests/acts/act-three.md). He joins [Jaheira](jaheira.md) in the battle against the [Dark Urge](the-dark-urge-origin.md), should the latter choose to accept and embrace their heritage.
 
 ## Involvement
 
 ### Temple of Bhaal
 
-Should the Dark Urge defeat [Orin the Red](https://bg3.wiki/wiki/Orin) and embrace Bhaal's gift, becoming the latter's Chosen, the [Harpers](https://bg3.wiki/wiki/Harpers) set up an ambush at the entrance of the [Temple of Bhaal](https://bg3.wiki/wiki/Temple_of_Bhaal), provided [Jaheira](https://bg3.wiki/wiki/Jaheira) is alive.[2]
+Should the Dark Urge defeat [Orin the Red](orin.md) and embrace Bhaal's gift, becoming the latter's Chosen, the [Harpers](../lore/harpers.md) set up an ambush at the entrance of the [Temple of Bhaal](../locations/bhaal-temple.md), provided [Jaheira](jaheira.md) is alive.[2]
 
-Led by Jaheira and accompanied by [Minsc](https://bg3.wiki/wiki/Minsc) (if rescued), the Harpers stand guard on the bridge leading out of the temple, preventing the party from leaving. The party then have a brief exchange with Jaheira concerning the Dark Urge's role as the Chosen of [Bhaal](https://bg3.wiki/wiki/Bhaal), and should Minsc be present, have the ability to psionically control him into stabbing Jaheira in the back through his [Mind Flayer Tadpole](https://bg3.wiki/wiki/Mind_Flayer_Tadpole). Doing so immediately kills Jaheira, and triggers combat with Minsc, Blaird, and the rest of the Harpers.
+Led by Jaheira and accompanied by [Minsc](minsc.md) (if rescued), the Harpers stand guard on the bridge leading out of the temple, preventing the party from leaving. The party then have a brief exchange with Jaheira concerning the Dark Urge's role as the Chosen of [Bhaal](bhaal.md), and should Minsc be present, have the ability to psionically control him into stabbing Jaheira in the back through his [Mind Flayer Tadpole](mind-flayer-tadpole.md). Doing so immediately kills Jaheira, and triggers combat with Minsc, Blaird, and the rest of the Harpers.
 
 [3]
 
 - [WISDOM] *Ease his confusion. Try to control him.* (DC 25)
 
-Alternatively, if the Dark Urge withdraws from Minsc's mind, Jaheira can potentially convince [Gale](https://bg3.wiki/wiki/Gale) (if under 20 approval), [Karlach](https://bg3.wiki/wiki/Karlach) (if under 40 approval), or [Wyll](https://bg3.wiki/wiki/Wyll) (always) to turn their side, forcing the party to kill them in the ensuing fight with the Harpers.
+Alternatively, if the Dark Urge withdraws from Minsc's mind, Jaheira can potentially convince [Gale](gale.md) (if under 20 approval), [Karlach](karlach.md) (if under 40 approval), or [Wyll](wyll.md) (always) to turn their side, forcing the party to kill them in the ensuing fight with the Harpers.
 
 ## Combat
 
 ### Attacks and actions
 
-[Fog Cloud](https://bg3.wiki/wiki/Fog_Cloud) (Action + Level 1 Spell Slot)
+[Fog Cloud](../spells/level-1/fog-cloud.md) (Action + Level 1 Spell Slot)
 
-Create a cloud of dense fog to [Heavily Obscure](https://bg3.wiki/wiki/Heavily_Obscured) and [Blind](https://bg3.wiki/wiki/Blinded) creatures within.
+Create a cloud of dense fog to [Heavily Obscure](../conditions/heavily-obscured.md) and [Blind](../conditions/blinded.md) creatures within.
 
 - Range: 18 m (60 ft)
 - AoE: 4.5 m (15 ft) Radius
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Wolf Companion](https://bg3.wiki/wiki/Wolf_Companion) (Action)
+[Wolf Companion](../features/actions/wolf-companion.md) (Action)
 
-Summon a wolf that can inflict devastating wounds and knock down enemies with its [Lunging Bite](https://bg3.wiki/wiki/Lunging_Bite).
+Summon a wolf that can inflict devastating wounds and knock down enemies with its [Lunging Bite](../features/actions/lunging-bite.md).
 
 - Range: 18 m (60 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Allies
 
-- [Jaheira](https://bg3.wiki/wiki/Jaheira)
-- [Captain Leafsong](https://bg3.wiki/wiki/Leafsong)
-- [Freddo](https://bg3.wiki/wiki/Freddo)
-- [Glist](https://bg3.wiki/wiki/Glist)
-- [Sulian](https://bg3.wiki/wiki/Sulian)
-- [Minsc](https://bg3.wiki/wiki/Minsc) (if present)
-- [Wyll](https://bg3.wiki/wiki/Wyll) (if present)
-- [Gale](https://bg3.wiki/wiki/Gale) (if turned)
-- [Karlach](https://bg3.wiki/wiki/Karlach) (if turned)
+- [Jaheira](jaheira.md)
+- [Captain Leafsong](leafsong.md)
+- [Freddo](freddo.md)
+- [Glist](glist.md)
+- [Sulian](sulian.md)
+- [Minsc](minsc.md) (if present)
+- [Wyll](wyll.md) (if present)
+- [Gale](gale.md) (if turned)
+- [Karlach](karlach.md) (if turned)
 
 ### Loot
 
-- [Arrow of Arcane Interference](https://bg3.wiki/wiki/Arrow_of_Arcane_Interference)
-- [Arrow of Lightning](https://bg3.wiki/wiki/Arrow_of_Lightning) - 2x
-- [Elixir of Heroism](https://bg3.wiki/wiki/Elixir_of_Heroism)
-- [Longbow](https://bg3.wiki/wiki/Longbow)
-- [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour)
+- [Arrow of Arcane Interference](../items/consumables/arrow-of-arcane-interference.md)
+- [Arrow of Lightning](../items/consumables/arrow-of-lightning.md) - 2x
+- [Elixir of Heroism](../items/consumables/elixir-of-heroism.md)
+- [Longbow](../equipment/weapons/longbow.md)
+- [Studded Leather Armour](../equipment/armour/studded-leather-armour.md)
 
 ## Notes and references
 
-1. ↑ Unlike other [Harpers](https://bg3.wiki/wiki/Harpers), Blaird and the nearby Harpers do not conform to their organization's brown and blue colour patterns. Instead, [Glist](https://bg3.wiki/wiki/Glist) and Blaird wear armour identical in appearance to [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour) in green and tan colours, and a [Red Carmine Mask](https://bg3.wiki/wiki/Red_Carmine_Mask).
+1. ↑ Unlike other [Harpers](../lore/harpers.md), Blaird and the nearby Harpers do not conform to their organization's brown and blue colour patterns. Instead, [Glist](glist.md) and Blaird wear armour identical in appearance to [Studded Leather Armour](../equipment/armour/studded-leather-armour.md) in green and tan colours, and a [Red Carmine Mask](../equipment/headwear/red-carmine-mask.md).
 2. ↑ If Jaheira is dead but still a member of the party when the Dark Urge embraces their heritage, Blaird and his companions may still be found at the gates but do not attack, and Jaheira (and Minsc, if he is a party member) is permanently removed as a companion.[*verify*]
 3. ↑ Dialogue file: [Act3/LowerCity/BhaalTemple/LOW_BhaalTemple_PostBattleDarkUrge_Acceptance](https://dialog.moxifer.com/dialog/Act3/LowerCity/BhaalTemple/LOW_BhaalTemple_PostBattleDarkUrge_Acceptance.html)

@@ -35,21 +35,21 @@ Male
 
 ### Family
 
-[Johl](https://bg3.wiki/wiki/Johl) (brother)<br>[Mayrina](https://bg3.wiki/wiki/Mayrina) (sister)
+[Johl](johl.md) (brother)<br>[Mayrina](mayrina.md) (sister)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -107,7 +107,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -161,7 +161,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -215,7 +215,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -239,7 +239,7 @@ Male
 
 `Hag_Brother`
 
-**Demir** is searching for his sister in the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Demir** is searching for his sister in the [Sunlit Wetlands](../locations/sunlit-wetlands.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Just let her go. Please. „
 
@@ -249,9 +249,9 @@ Male
 
 ### Act One
 
-Demir and his brother [Johl](https://bg3.wiki/wiki/Johl) can be encountered at the east entrance to the Sunlit Wetlands, asking [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) where she took their sister [Mayrina](https://bg3.wiki/wiki/Mayrina). Upon interacting, the party learn that Mayrina disappeared and the last person to see her was Ethel. Throughout the encounter, Demir pleads with her to release their sister while she insists that she has never met their sister but is willing to help look for her. The player has the choice of siding with Ethel to defend her, siding with the brothers, or refusing to get involved.
+Demir and his brother [Johl](johl.md) can be encountered at the east entrance to the Sunlit Wetlands, asking [Auntie Ethel](auntie-ethel.md) where she took their sister [Mayrina](mayrina.md). Upon interacting, the party learn that Mayrina disappeared and the last person to see her was Ethel. Throughout the encounter, Demir pleads with her to release their sister while she insists that she has never met their sister but is willing to help look for her. The player has the choice of siding with Ethel to defend her, siding with the brothers, or refusing to get involved.
 
-If the party defend Ethel, Johl and Demir accuse the party of working with her and attack. The brothers must be defeated, but their lives can be spared by toggling on { [Toggle Non-Lethal Attacks](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks) before landing a final blow. In this case, their corpses won't appear in the swamp, and the party can later tell Mayrina that her brothers were merely knocked unconscious. However, due to what appears to be an oversight in the game's dialogue files, she still cries out as if they are dead, and the quest journal receives the same entry as when she's told of their death.
+If the party defend Ethel, Johl and Demir accuse the party of working with her and attack. The brothers must be defeated, but their lives can be spared by toggling on { [Toggle Non-Lethal Attacks](../features/passive/toggle-non-lethal-attacks.md) before landing a final blow. In this case, their corpses won't appear in the swamp, and the party can later tell Mayrina that her brothers were merely knocked unconscious. However, due to what appears to be an oversight in the game's dialogue files, she still cries out as if they are dead, and the quest journal receives the same entry as when she's told of their death.
 
 If the party sides with the brothers, Ethel chastises them and disappears in a burst of magic. The party can attempt to convince the two brothers not to pursue her into the swamp. While Demir is willing to take the party's advice if they offer to look for Mayrina instead, Johl refuses and drags his brother into the wetlands with him. In this case they always die, and their bodies can be discovered later in the wetlands. If their bodies are not found, Ethel may later claim that she sent them off to "Sutton Farm" north of Baldur's Gate, but voice actor notes in the dialogue files reveal that this is a lie and confirm that she has killed them.
 
@@ -261,7 +261,7 @@ If the party refuses to get involved during the initial confrontation between Et
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Cleaver](https://bg3.wiki/wiki/Cleaver)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Cleaver](../equipment/weapons/cleaver.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -269,11 +269,11 @@ Make a melee attack with your equipped weapon.
 
 ## Related quests
 
-- [Save Mayrina](https://bg3.wiki/wiki/Save_Mayrina)
+- [Save Mayrina](../quests/save-mayrina.md)
 
 ## Speak with Dead
 
-Demir can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Demir can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 

@@ -63,7 +63,7 @@ Vlaakith CLVII
 
 `CRE_Gith_Generic`
 
-**Vlaakith CLVII** is the current and [undying](https://bg3.wiki/wiki/Lich) ruler of the [Githyanki](../races/githyanki.md). She oversees their operations in all the planes, and at the time of the events of *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*, is actively seeking the [Mysterious Artefact](../items/other/mysterious-artefact.md) that was stolen from her. She can also be chosen as a patron [deity](../lore/deities.md) by githyanki [clerics](../classes/cleric.md).
+**Vlaakith CLVII** is the current and [undying](lich.md) ruler of the [Githyanki](../races/githyanki.md). She oversees their operations in all the planes, and at the time of the events of *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*, is actively seeking the [Mysterious Artefact](../items/other/mysterious-artefact.md) that was stolen from her. She can also be chosen as a patron [deity](../lore/deities.md) by githyanki [clerics](../classes/cleric.md).
 
 > “ We are githyanki. We move mountains, we snuff out stars, **we shake the planes.** „
 
@@ -95,9 +95,9 @@ Crèche Y'llek
 
 She orders the party to venture inside the Artefact, which she calls the Astral Prism, to kill its inhabitant, claiming they have corrupted the Prism.
 
-Defying Vlaakith by asking her to kill the being inside the prism herself, treating her with enough continuous disrespect, failing the [Detect Thoughts](../spells/level-2/detect-thoughts.md) check to read Vlaakith's mind, or revealing [Shadowheart](shadowheart.md) as the thief who stole the prism, results in her casting a Wish spell on the party, wishing for the party to End, resulting in an instant [Game Over](https://bg3.wiki/wiki/Game_Over_screens).
+Defying Vlaakith by asking her to kill the being inside the prism herself, treating her with enough continuous disrespect, failing the [Detect Thoughts](../spells/level-2/detect-thoughts.md) check to read Vlaakith's mind, or revealing [Shadowheart](shadowheart.md) as the thief who stole the prism, results in her casting a Wish spell on the party, wishing for the party to End, resulting in an instant [Game Over](../core-rules/game-over-screens.md).
 
-If the party enter the Astral Prism with W'wargaz still alive, upon their return, it is revealed that Vlaakith has ordered him to execute the party, naming [Lae'zel](laezel.md) a traitor if she is present. This betrayal has a significant effect on Lae'zel's companion quest [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior).
+If the party enter the Astral Prism with W'wargaz still alive, upon their return, it is revealed that Vlaakith has ordered him to execute the party, naming [Lae'zel](laezel.md) a traitor if she is present. This betrayal has a significant effect on Lae'zel's companion quest [The Githyanki Warrior](../quests/the-githyanki-warrior.md).
 
 ### Act 3
 
@@ -105,7 +105,7 @@ If Lae'zel is chosen as [origin](../character-creation/origins.md) or kept as a 
 
 ### Endings
 
-If Lae'zel is selected as [origin](../character-creation/origins.md) and she chooses to [Control the Elder Brain](https://bg3.wiki/wiki/Control_the_Elder_Brain), she can rally the [Githyanki](../races/githyanki.md) to launch a direct assault on Vlaakith's domain with the power of the Absolute behind her, which results in Githyanki rebels invading Vlaakith's throne room and her composure starting to break.
+If Lae'zel is selected as [origin](../character-creation/origins.md) and she chooses to [Control the Elder Brain](../quests/control-the-elder-brain.md), she can rally the [Githyanki](../races/githyanki.md) to launch a direct assault on Vlaakith's domain with the power of the Absolute behind her, which results in Githyanki rebels invading Vlaakith's throne room and her composure starting to break.
 
 If Lae'zel remains loyal to Vlaakith and leaves to ascend, she meets Vlaakith in her throne room (potentially alongside her romanced partner), where Vlaakith consumes her soul for herself.
 
@@ -113,14 +113,14 @@ If Lae'zel remains loyal to Vlaakith and leaves to ascend, she meets Vlaakith in
 
 - [Ch'r'ai Har'rak](harrak.md), Paladin of Vlaakith
 - [Ch'r'ai Tska'an](tskaan.md), Avatar of Vlaakith
-- [Ch'r'ai W'wargaz](https://bg3.wiki/wiki/W'wargaz), Inquisitor of Vlaakith
+- [Ch'r'ai W'wargaz](wwargaz.md), Inquisitor of Vlaakith
 - [Lae'zel](laezel.md)
 - [Orpheus](orpheus.md), Prince of the Comet
 - [Voss](voss.md)
 
 ## Related locations
 
-- [Crèche K'liir](https://bg3.wiki/wiki/Cr%C3%A8che_K'liir)
+- [Crèche K'liir](../lore/creche-kliir.md)
 - [Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Quotes

@@ -37,25 +37,25 @@ Female
 
 ### Occupation
 
-Barmaid at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
+Barmaid at [Sharess' Caress](../locations/sharess-caress.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
-[Wood elf](https://bg3.wiki/wiki/Wood_elf)
+[Wood elf](../races/elf.md)
 
 - Balanced
 - Explorer
@@ -105,9 +105,9 @@ Barmaid at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -153,9 +153,9 @@ Barmaid at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -201,9 +201,9 @@ Barmaid at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -227,7 +227,7 @@ Barmaid at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 `WYR_SharessCaress_Nymph`
 
-**Irenya** is an [Elven](https://bg3.wiki/wiki/Elf) waitress for a bar in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Irenya** is an [Elven](../races/elf.md) waitress for a bar in [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ I shall slake your thirst, dragon. You will part your lips and drink of my essence. „
 
@@ -237,7 +237,7 @@ Barmaid at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 ### Act Three
 
-Irenya is at the bar of [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) with [Fist Ghainemeir](https://bg3.wiki/wiki/Ghainemeir), who is intoxicated and making sexual advances toward her. Irenya informs the party she can handle the situation on her own. A party member can respond with:
+Irenya is at the bar of [Sharess' Caress](../locations/sharess-caress.md) with [Fist Ghainemeir](ghainemeir.md), who is intoxicated and making sexual advances toward her. Irenya informs the party she can handle the situation on her own. A party member can respond with:
 
 [1]
 

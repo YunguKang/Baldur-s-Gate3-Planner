@@ -35,21 +35,21 @@ Male
 
 ### Faction
 
-[Church of Gond](https://bg3.wiki/wiki/Church_of_Gond)
+[Church of Gond](gond.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -106,9 +106,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -158,13 +158,13 @@ Male
 
 ## Conditions
 
-- [**Difficulty: Explorer**](https://bg3.wiki/wiki/Difficulty:_Explorer_(allied_NPC))+50% hp, cannot be moved by any external force.
+- [**Difficulty: Explorer**](../conditions/difficulty-explorer-allied-npc.md)+50% hp, cannot be moved by any external force.
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -188,7 +188,7 @@ Male
 
 `None`
 
-**Thindo Vintervur** is a [lightfoot halfling](https://bg3.wiki/wiki/Lightfoot_Halfling) member of the [Church of Gond](https://bg3.wiki/wiki/Gond), held hostage at the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) by [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash).
+**Thindo Vintervur** is a [lightfoot halfling](../races/halfling.md) member of the [Church of Gond](gond.md), held hostage at the [Iron Throne](../locations/iron-throne.md) by [Enver Gortash](enver-gortash.md).
 
 > “ Thindo Vintervur WILL survive! He WILL! „
 
@@ -198,25 +198,25 @@ Male
 
 ### Act Three
 
-If the party enters the Iron Throne, explosions are remotely triggered by [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) which soon collapse the building. Thindo is trapped alone in the southern-most cell. If freed, he dashes towards the [Submersible](https://bg3.wiki/wiki/Submersible) to escape.
+If the party enters the Iron Throne, explosions are remotely triggered by [Enver Gortash](enver-gortash.md) which soon collapse the building. Thindo is trapped alone in the southern-most cell. If freed, he dashes towards the [Submersible](../locations/submersible.md) to escape.
 
 ## Combat
 
 ### Attacks and actions
 
-The only action Thindo uses on any turn is [Dash](https://bg3.wiki/wiki/Dash), applied in conjunction with the [Glimpse of Freedom](https://bg3.wiki/wiki/Glimpse_of_Freedom) condition when his cage is opened.
+The only action Thindo uses on any turn is [Dash](../features/actions/dash.md), applied in conjunction with the [Glimpse of Freedom](../conditions/glimpse-of-freedom.md) condition when his cage is opened.
 
-[Dash](https://bg3.wiki/wiki/Dash) (Action)
+[Dash](../features/actions/dash.md) (Action)
 
-Cover more distance this turn: double your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [Movement Speed](../core-rules/resources.md).
 
 - Range: Self
 
 ### Loot
 
-- [Potion of Speed](https://bg3.wiki/wiki/Potion_of_Speed)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Potion of Speed](../items/consumables/potion-of-speed.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Related quests
 
-- [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians)
+- [Save the Gondians](../quests/save-the-gondians.md)

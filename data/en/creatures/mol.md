@@ -44,21 +44,21 @@ Female
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -108,8 +108,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Explorer Difficulty Stats
 
@@ -155,8 +155,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Tactician Difficulty Stats
 
@@ -202,8 +202,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Technical
 
@@ -227,7 +227,7 @@ Female
 
 `DEN_Mol`
 
-**Mol** is a [tiefling](https://bg3.wiki/wiki/Tiefling) refugee in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. She is in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in the [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout), and is the leader of a gang of refugee children hiding there.
+**Mol** is a [tiefling](../races/tiefling.md) refugee in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. She is in the [Emerald Grove](../locations/emerald-grove.md) in the [Tiefling Hideout](../locations/tiefling-hideout.md), and is the leader of a gang of refugee children hiding there.
 
 > “ I wouldn't miss it for the world. Baldur's Gate is home now, and the Brats are my family. Nobody messes with my family. „
 
@@ -235,7 +235,7 @@ Female
 
 ## Overview
 
-Mol is the leader of group of young [tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees), who, along with their elders, are trying to reach Baldur's Gate after being expelled from [Elturel](https://bg3.wiki/wiki/Elturel). Comprised mostly of civilians and children, and with goblins currently blocking the road, the tieflings have taken refuge at the Emerald Grove.
+Mol is the leader of group of young [tiefling refugees](../lore/tiefling-refugees.md), who, along with their elders, are trying to reach Baldur's Gate after being expelled from [Elturel](../lore/elturel.md). Comprised mostly of civilians and children, and with goblins currently blocking the road, the tieflings have taken refuge at the Emerald Grove.
 
 Mol leads the other tiefling children as a crime boss, directing and coordinating their exploits from a small hideout beneath the grove.
 
@@ -243,19 +243,19 @@ Mol leads the other tiefling children as a crime boss, directing and coordinatin
 
 ### Act One
 
-Mol is in the [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout) in Act One. See linked page for ways to enter.
+Mol is in the [Tiefling Hideout](../locations/tiefling-hideout.md) in Act One. See linked page for ways to enter.
 
 If one or more party members enter the hideout without befriending her first, Mol demands they leave immediately. If they remain anyway after a countdown, she runs to inform the guards, usually leading to a confrontation with them after finally leaving the hideout.[1] There are a number of ways to befriend Mol:
 
-- Complete [Save Arabella](https://bg3.wiki/wiki/Save_Arabella) by saving [Arabella](https://bg3.wiki/wiki/Arabella)
-- Complete [Investigate the Beach](https://bg3.wiki/wiki/Investigate_the_Beach) by saving [Mirkon](https://bg3.wiki/wiki/Mirkon)
-- Go easy on [Silfy](https://bg3.wiki/wiki/Silfy) after catching her trying to [steal your belongings](https://bg3.wiki/wiki/Find_Your_Belongings)
-- Pocket [Mattis'](https://bg3.wiki/wiki/Mattis) ring when he tries to trick the party, but give it back to him later
-- Help or go easy on [Meli](https://bg3.wiki/wiki/Meli) when he is confronted about stealing [Barth's](https://bg3.wiki/wiki/Barth) locket
+- Complete [Save Arabella](../quests/save-arabella.md) by saving [Arabella](arabella.md)
+- Complete [Investigate the Beach](../quests/investigate-the-beach.md) by saving [Mirkon](mirkon.md)
+- Go easy on [Silfy](silfy.md) after catching her trying to [steal your belongings](../quests/find-your-belongings.md)
+- Pocket [Mattis'](mattis.md) ring when he tries to trick the party, but give it back to him later
+- Help or go easy on [Meli](meli.md) when he is confronted about stealing [Barth's](barth.md) locket
 
-Mol takes pride in her schemes, and mocks those who think she is misbehaving. A party member can instead show interest on her *enterprise* and offer an investment of 20 gold to found a Thieves' Guild when the tieflings reach [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). This also awards the inspiration [Paying It Forward](https://bg3.wiki/wiki/Urchin#Paying_It_Forward) to party members with the [Urchin](https://bg3.wiki/wiki/Urchin) background.
+Mol takes pride in her schemes, and mocks those who think she is misbehaving. A party member can instead show interest on her *enterprise* and offer an investment of 20 gold to found a Thieves' Guild when the tieflings reach [Baldur's Gate](../locations/baldurs-gate.md). This also awards the inspiration [Paying It Forward](../backgrounds/urchin.md) to party members with the [Urchin](../backgrounds/urchin.md) background.
 
-If befriended, Mol may task the party with the quest [Steal the Sacred Idol](https://bg3.wiki/wiki/Steal_the_Sacred_Idol).
+If befriended, Mol may task the party with the quest [Steal the Sacred Idol](../quests/steal-the-sacred-idol.md).
 
 She can also give the party their belongings back if they were successfully scammed by Mattis and Silfy, though she charges an *"inspection fee"* unless the interacting party member passes an ability check or has befriended the tiefling children:
 
@@ -269,15 +269,15 @@ She can also give the party their belongings back if they were successfully scam
 
 If at any point party members harass her tiefling crew, Mol tells the adult tieflings, who question them and may start a fight.
 
-If the party members are on good terms with Mol, they can trade with her at the Tiefling Hideout at X: 187 Y: 475. It is also possible to trade with her after speaking to [Zevlor](https://bg3.wiki/wiki/Zevlor) after they return from the [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins) quest as long they do not go directly to [the camp celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration).
+If the party members are on good terms with Mol, they can trade with her at the Tiefling Hideout at X: 187 Y: 475. It is also possible to trade with her after speaking to [Zevlor](zevlor.md) after they return from the [Defeat the Goblins](../quests/defeat-the-goblins.md) quest as long they do not go directly to [the camp celebration](../locations/tiefling-refugee-celebration.md).
 
-Should the party side with the [tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees), she attends the celebration at the campsite after stealing some wine. Mol reveals she is planning on selling it for an expensive price once the attendees run out of drinks. If she was given the idol during the quest [Steal the Sacred Idol](https://bg3.wiki/wiki/Steal_the_Sacred_Idol), but then the idol is pickpocketed or bought from her before the celebration, she instead comments that someone managed to steal the idol and she would like to recruit them if she finds out who they are.
+Should the party side with the [tiefling refugees](../lore/tiefling-refugees.md), she attends the celebration at the campsite after stealing some wine. Mol reveals she is planning on selling it for an expensive price once the attendees run out of drinks. If she was given the idol during the quest [Steal the Sacred Idol](../quests/steal-the-sacred-idol.md), but then the idol is pickpocketed or bought from her before the celebration, she instead comments that someone managed to steal the idol and she would like to recruit them if she finds out who they are.
 
 ### Act Two
 
 #### Lanceboard with Raphael
 
-If Mol survives Act One, she vouches for the party when they first enter the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). Afterwards, she moves near the bar, thinking about how she can scam money out of [Isobel](https://bg3.wiki/wiki/Isobel), or is playing lanceboard with [Raphael](https://bg3.wiki/wiki/Raphael), where the party can try to help her win the match:
+If Mol survives Act One, she vouches for the party when they first enter the [Last Light Inn](../locations/last-light-inn.md). Afterwards, she moves near the bar, thinking about how she can scam money out of [Isobel](isobel.md), or is playing lanceboard with [Raphael](raphael.md), where the party can try to help her win the match:
 
 [3]
 
@@ -304,16 +304,16 @@ Choosing any of these options results in Mol losing:
 
 "Helping" Mol win the game grants one or more of the following inspirations:
 
-- [Helping the Little Guy](https://bg3.wiki/wiki/Folk_Hero#Helping_the_Little_Guy) ([Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background)
-- [Orphan Camaraderie](https://bg3.wiki/wiki/Urchin#Orphan_Camaraderie) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
-- [Shuffling the Board](https://bg3.wiki/wiki/Charlatan#Shuffling_the_Board) ([Charlatan](https://bg3.wiki/wiki/Charlatan) background) - only if the [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) option was used
-- [Theskan Tactician](https://bg3.wiki/wiki/Sage#Theskan_Tactician) ([Sage](https://bg3.wiki/wiki/Sage) background)
+- [Helping the Little Guy](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background)
+- [Orphan Camaraderie](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background)
+- [Shuffling the Board](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background) - only if the [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) option was used
+- [Theskan Tactician](../backgrounds/sage.md) ([Sage](../backgrounds/sage.md) background)
 
 #### A Deal with the Devil
 
 After the game, Mol can be spoken with in which case she reveals Raphael made an offer to her. The party can try to discourage her from taking the deal, however she ultimately remains resolute in doing so.
 
-These options do not convince Mol, as she has seen [Zevlor](https://bg3.wiki/wiki/Zevlor) try many of them and fail:
+These options do not convince Mol, as she has seen [Zevlor](zevlor.md) try many of them and fail:
 
 [4]
 
@@ -336,13 +336,13 @@ The party can warn her that Raphael is a literal devil:
 - [FIEND] I swore a pact with a creature like Raphael once. He's a devil, Mol. Be cautious.
 - [THE HEXBLADE] Careful, Mol. Deals with a devil always cut both ways.
 
-Choosing one of the options above allows the party to ask what exactly Raphael offered her. She states it is protection for her and friends. However, a successful passive DC 14 [Insight](https://bg3.wiki/wiki/Insight) [Check](https://bg3.wiki/wiki/Ability_check) reveals that she is lying. The party can then ask:
+Choosing one of the options above allows the party to ask what exactly Raphael offered her. She states it is protection for her and friends. However, a successful passive DC 14 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) reveals that she is lying. The party can then ask:
 
 [4]
 
 - [PERSUASION] Raphael's dangerous, Mol. What did he *really* offer you? (DC 20)
 
-Passing this check reveals that Raphael also promised her she would be the head of the [Guild](https://bg3.wiki/wiki/Guild).
+Passing this check reveals that Raphael also promised her she would be the head of the [Guild](../lore/the-guild.md).
 
 Finally, the party can even encourage Mol to take the deal:
 
@@ -358,15 +358,15 @@ If the player character tells Wyll about Mol's contract, yet encourages her to t
 
 #### Kidnapping
 
-When the Last Light Inn is ambushed by [Marcus](https://bg3.wiki/wiki/Marcus_Falgor), Mol is kidnapped. This starts the quest [Find Mol](https://bg3.wiki/wiki/Find_Mol). Although Mol cannot be found with the other kidnappees in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony), her [eyepatch](https://bg3.wiki/wiki/Mol%27s_Eyepatch) is in [Balthazar's](https://bg3.wiki/wiki/Balthazar) laboratory at X: 693 Y: -111. Picking it up grants the [Amateur Optician](https://bg3.wiki/wiki/Urchin#Amateur_Optician) inspiration for characters with the [Urchin](https://bg3.wiki/wiki/Urchin) background.
+When the Last Light Inn is ambushed by [Marcus](marcus-falgor.md), Mol is kidnapped. This starts the quest [Find Mol](../quests/find-mol.md). Although Mol cannot be found with the other kidnappees in the [Mind Flayer Colony](../locations/mind-flayer-colony.md), her [eyepatch](../items/other/mols-eyepatch.md) is in [Balthazar's](balthazar.md) laboratory at X: 693 Y: -111. Picking it up grants the [Amateur Optician](../backgrounds/urchin.md) inspiration for characters with the [Urchin](../backgrounds/urchin.md) background.
 
 ### Act Three
 
-Mol can be found in the [Guildhall](https://bg3.wiki/wiki/Guildhall) in Act Three, working for [Sticky Dondo](https://bg3.wiki/wiki/Sticky_Dondo). If she took Raphael's deal, she no longer wears an eyepatch and has two healthy eyes. Her eyepatch can be given back to her.
+Mol can be found in the [Guildhall](../locations/guildhall.md) in Act Three, working for [Sticky Dondo](sticky-dondo.md). If she took Raphael's deal, she no longer wears an eyepatch and has two healthy eyes. Her eyepatch can be given back to her.
 
-Mol remains in her place even if the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) take over the Guild. If asked for her opinion, she predicts the new leadership will struggle to bring the members to heel, and that she can step in as a mediator.
+Mol remains in her place even if the [Zhentarim](../lore/zhentarim.md) take over the Guild. If asked for her opinion, she predicts the new leadership will struggle to bring the members to heel, and that she can step in as a mediator.
 
-In the [House of Hope](https://bg3.wiki/wiki/House_of_Hope), the party can obtain [Mol's Contract](https://bg3.wiki/wiki/Contract:_Mol). When talking to Mol about it, she says that she made the deal with Raphael to escape the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands), but does not elaborate further. If she is informed that the party killed Raphael, she becomes angry, revealing that Raphael was her patron, and the party has ruined her future career. Otherwise, if she is not told about Raphael, the player character can pass a DC 15 Persuasion check to recruit her for [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies), where she helps in the final fight by granting the [Fetcher's Favour](https://bg3.wiki/wiki/Fetcher%27s_Favour) buff. Warlock characters bypass the check.
+In the [House of Hope](../locations/house-of-hope.md), the party can obtain [Mol's Contract](../items/books/contract-mol.md). When talking to Mol about it, she says that she made the deal with Raphael to escape the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md), but does not elaborate further. If she is informed that the party killed Raphael, she becomes angry, revealing that Raphael was her patron, and the party has ruined her future career. Otherwise, if she is not told about Raphael, the player character can pass a DC 15 Persuasion check to recruit her for [Gather Your Allies](../quests/gather-your-allies-quest.md), where she helps in the final fight by granting the [Fetcher's Favour](../conditions/fetchers-favour.md) buff. Warlock characters bypass the check.
 
 If the party never visited Last Light Inn, Mol is still missing an eye. However, her contract can still be retrieved from the House of Hope and given to her to unlock her as an ally. It is unclear whether this is intended or a bug/oversight.
 
@@ -416,7 +416,7 @@ She also scolds Meli for not packing:
 -
   - **Mol**: Then *pack.*
 
-In Act Three she occasionally chats with [Floridor](https://bg3.wiki/wiki/Floridor):
+In Act Three she occasionally chats with [Floridor](floridor.md):
 
 [7]
 
@@ -456,16 +456,16 @@ In Act Three she occasionally chats with [Floridor](https://bg3.wiki/wiki/Florid
 
 ## Related quests
 
-- [Find Mol](https://bg3.wiki/wiki/Find_Mol)
-- [Find Your Belongings](https://bg3.wiki/wiki/Find_Your_Belongings)
-- [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
-- [Steal the Sacred Idol](https://bg3.wiki/wiki/Steal_the_Sacred_Idol)
+- [Find Mol](../quests/find-mol.md)
+- [Find Your Belongings](../quests/find-your-belongings.md)
+- [Gather Your Allies](../quests/gather-your-allies-quest.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
+- [Steal the Sacred Idol](../quests/steal-the-sacred-idol.md)
 
 ## Related literature
 
-- [Letter from Mol](https://bg3.wiki/wiki/Letter_from_Mol)
-- [Note from Mol](https://bg3.wiki/wiki/Note_from_Mol)
+- [Letter from Mol](../items/books/letter-from-mol.md)
+- [Note from Mol](../items/books/note-from-mol.md)
 
 ## Notes and references
 

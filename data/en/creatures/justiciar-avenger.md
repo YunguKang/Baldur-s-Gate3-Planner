@@ -36,15 +36,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar)
+[Dark Justiciar](../races/dark-justiciar.md)
 
 - Balanced
 - Explorer
@@ -94,12 +94,12 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Living Shadow**](https://bg3.wiki/wiki/Living_Shadow)While Lightly or Heavily Obscured, this character has [Resistance](https://bg3.wiki/wiki/Damage_Types) to all damage except [Force](https://bg3.wiki/wiki/Force), [Psychic](https://bg3.wiki/wiki/Psychic) or [Radiant](https://bg3.wiki/wiki/Radiant).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shar's Sight**](https://bg3.wiki/wiki/Shar%27s_Sight)The Justiciar can't be [Blinded](https://bg3.wiki/wiki/Blinded_(condition)).
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Living Shadow**](../features/passive/living-shadow.md)While Lightly or Heavily Obscured, this character has [Resistance](../core-rules/damage.md) to all damage except [Force](../core-rules/damage-types/force.md), [Psychic](../core-rules/damage-types/psychic.md) or [Radiant](../core-rules/damage-types/radiant.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shar's Sight**](../features/passive/shars-sight.md)The Justiciar can't be [Blinded](../conditions/blinded.md).
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -145,12 +145,12 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Living Shadow**](https://bg3.wiki/wiki/Living_Shadow)While Lightly or Heavily Obscured, this character has [Resistance](https://bg3.wiki/wiki/Damage_Types) to all damage except [Force](https://bg3.wiki/wiki/Force), [Psychic](https://bg3.wiki/wiki/Psychic) or [Radiant](https://bg3.wiki/wiki/Radiant).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shar's Sight**](https://bg3.wiki/wiki/Shar%27s_Sight)The Justiciar can't be [Blinded](https://bg3.wiki/wiki/Blinded_(condition)).
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Living Shadow**](../features/passive/living-shadow.md)While Lightly or Heavily Obscured, this character has [Resistance](../core-rules/damage.md) to all damage except [Force](../core-rules/damage-types/force.md), [Psychic](../core-rules/damage-types/psychic.md) or [Radiant](../core-rules/damage-types/radiant.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shar's Sight**](../features/passive/shars-sight.md)The Justiciar can't be [Blinded](../conditions/blinded.md).
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -196,16 +196,16 @@ wiki_categories:
 
 ## Conditions
 
-- [**Radiant Retort**](https://bg3.wiki/wiki/Radiant_Retort_(condition))Whenever you take [Radiant](https://bg3.wiki/wiki/Radiant) damage, reflect it back at your attacker twofold as [Force](https://bg3.wiki/wiki/Force) damage.
+- [**Radiant Retort**](../conditions/radiant-retort-condition.md)Whenever you take [Radiant](../core-rules/damage-types/radiant.md) damage, reflect it back at your attacker twofold as [Force](../core-rules/damage-types/force.md) damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Living Shadow**](https://bg3.wiki/wiki/Living_Shadow)While Lightly or Heavily Obscured, this character has [Resistance](https://bg3.wiki/wiki/Damage_Types) to all damage except [Force](https://bg3.wiki/wiki/Force), [Psychic](https://bg3.wiki/wiki/Psychic) or [Radiant](https://bg3.wiki/wiki/Radiant).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shar's Sight**](https://bg3.wiki/wiki/Shar%27s_Sight)The Justiciar can't be [Blinded](https://bg3.wiki/wiki/Blinded_(condition)).
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Living Shadow**](../features/passive/living-shadow.md)While Lightly or Heavily Obscured, this character has [Resistance](../core-rules/damage.md) to all damage except [Force](../core-rules/damage-types/force.md), [Psychic](../core-rules/damage-types/psychic.md) or [Radiant](../core-rules/damage-types/radiant.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shar's Sight**](../features/passive/shars-sight.md)The Justiciar can't be [Blinded](../conditions/blinded.md).
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -229,17 +229,17 @@ wiki_categories:
 
 `SHA_Justiciar_Generic`
 
-**Justiciar Avenger** is an Undead type of [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar) in Baldur's Gate 3.
+**Justiciar Avenger** is an Undead type of [Dark Justiciar](../races/dark-justiciar.md) in Baldur's Gate 3.
 
 ## Involvement
 
-These creatures are summoned by [Umbral Tremors](https://bg3.wiki/wiki/Umbral_Tremor) in [Balthazar's Outpost](https://bg3.wiki/wiki/Gauntlet_of_Shar#Balthazar's_Outpost) and are also found in the [Silent Library](https://bg3.wiki/wiki/Gauntlet_of_Shar#The_Silent_Library) within the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar). They are the melee variant of [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar)s.
+These creatures are summoned by [Umbral Tremors](umbral-tremor.md) in [Balthazar's Outpost](../locations/gauntlet-of-shar.md) and are also found in the [Silent Library](../locations/gauntlet-of-shar.md) within the [Gauntlet of Shar](../locations/gauntlet-of-shar.md). They are the melee variant of [Dark Justiciar](../races/dark-justiciar.md)s.
 
-While descending the [Shadowfell](https://bg3.wiki/wiki/Shadowfell), multiple Justiciar Avengers appear and disappear urging the party to move to the Nightsong.
+While descending the [Shadowfell](../locations/shadowfell.md), multiple Justiciar Avengers appear and disappear urging the party to move to the Nightsong.
 
 ## Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action)
 
 Make a melee attack with your equipped weapon.
 

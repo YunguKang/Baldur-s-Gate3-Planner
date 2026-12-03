@@ -42,11 +42,11 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 - Balanced
 - Explorer
@@ -104,9 +104,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fiendish Blessing**](https://bg3.wiki/wiki/Fiendish_Blessing)+2 to [AC](https://bg3.wiki/wiki/AC).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fiendish Blessing**](../features/passive/fiendish-blessing.md)+2 to [AC](../core-rules/armour-class.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -160,9 +160,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fiendish Blessing**](https://bg3.wiki/wiki/Fiendish_Blessing)+2 to [AC](https://bg3.wiki/wiki/AC).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fiendish Blessing**](../features/passive/fiendish-blessing.md)+2 to [AC](../core-rules/armour-class.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -216,9 +216,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fiendish Blessing**](https://bg3.wiki/wiki/Fiendish_Blessing)+2 to [AC](https://bg3.wiki/wiki/AC).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fiendish Blessing**](../features/passive/fiendish-blessing.md)+2 to [AC](../core-rules/armour-class.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -266,31 +266,31 @@ wiki_categories:
 
 `Cambion`
 
-**Cambions** are a pair of creatures found during the [Prologue](https://bg3.wiki/wiki/Prologue) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Cambions** are a pair of creatures found during the [Prologue](../quests/escape-the-nautiloid.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Involvement
 
 ### Prologue
 
-Two Cambions appear at the back of the bridge entrance after reaching 10 turns left until the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) crashes. Their high [Hit Points](https://bg3.wiki/wiki/Hit_Points), [AC](https://bg3.wiki/wiki/Armour_Class) and many [Resistances](https://bg3.wiki/wiki/Resistant) make them very difficult to kill directly. Overall, they are meant to force the party to activate the controls or risk being killed by them.
+Two Cambions appear at the back of the bridge entrance after reaching 10 turns left until the [Nautiloid](../locations/nautiloid.md) crashes. Their high [Hit Points](../core-rules/hit-points.md), [AC](../core-rules/armour-class.md) and many [Resistances](../core-rules/resistances.md) make them very difficult to kill directly. Overall, they are meant to force the party to activate the controls or risk being killed by them.
 
 ## Combat
 
 ### Attacks and actions
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
 - Range: 18 m (60 ft)
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Trident](https://bg3.wiki/wiki/Trident)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Trident](../equipment/weapons/trident.md)
 
 Make a melee attack with your equipped weapon.
 

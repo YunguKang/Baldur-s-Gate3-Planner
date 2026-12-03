@@ -34,29 +34,29 @@ Female
 
 ### Faction
 
-[House of Hope](https://bg3.wiki/wiki/House_of_Hope)
+[House of Hope](../locations/house-of-hope.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
-[Wood elf](https://bg3.wiki/wiki/Wood_elf)
+[Wood elf](../races/elf.md)
 
 ### Archetype
 
-[Eternal Debtor](https://bg3.wiki/wiki/Eternal_Debtor)
+[Eternal Debtor](eternal-debtor.md)
 
 - Balanced
 - Explorer
@@ -110,10 +110,10 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Forever Indebted**](https://bg3.wiki/wiki/Forever_Indebted_(passive_feature))Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Forever Indebted**](../features/passive/forever-indebted-passive-feature.md)Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
 
 ## Explorer Difficulty Stats
 
@@ -163,10 +163,10 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Forever Indebted**](https://bg3.wiki/wiki/Forever_Indebted_(passive_feature))Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Forever Indebted**](../features/passive/forever-indebted-passive-feature.md)Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
 
 ## Tactician Difficulty Stats
 
@@ -216,10 +216,10 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Forever Indebted**](https://bg3.wiki/wiki/Forever_Indebted_(passive_feature))Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Forever Indebted**](../features/passive/forever-indebted-passive-feature.md)Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
 
 ## Technical
 
@@ -243,7 +243,7 @@ Female
 
 `None`
 
-**Perfect Eternal Debtor** is an [Eternal Debtor](https://bg3.wiki/wiki/Eternal_Debtor) bound in servitude to [Raphael](https://bg3.wiki/wiki/Raphael).
+**Perfect Eternal Debtor** is an [Eternal Debtor](eternal-debtor.md) bound in servitude to [Raphael](raphael.md).
 
 > “ I tried. I *tried*. But I don't think I can ever be good. Instead I'll be perfect. „
 
@@ -253,16 +253,16 @@ Female
 
 ### Act Three
 
-The Perfect Eternal Debtor is within the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) at X: -6448 Y: 2912.
+The Perfect Eternal Debtor is within the [House of Hope](../locations/house-of-hope.md) at X: -6448 Y: 2912.
 
 ## Combat
 
 ### Attacks and actions
 
-[Forever Indebted](https://bg3.wiki/wiki/Forever_Indebted)
+[Forever Indebted](../features/actions/forever-indebted.md)
 
 On dying, explode and reincarnate as another fiendish creature - the debt must be paid, even in death.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 - AoE: 4 m (13 ft) Radius

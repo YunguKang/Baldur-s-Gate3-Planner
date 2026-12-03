@@ -33,25 +33,25 @@ Female
 
 ### Faction
 
-[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+[Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Archetype
 
-[Youth](https://bg3.wiki/wiki/Youth)
+[Youth](youth.md)
 
 - Balanced
 - Explorer
@@ -105,7 +105,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -155,7 +155,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -205,7 +205,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -229,7 +229,7 @@ Female
 
 `CRE_Gith_Generic`
 
-**Youth Qun’irel** is a member of a new githyanki generation hatched and raised in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Youth Qun’irel** is a member of a new githyanki generation hatched and raised in [Crèche Y'llek](../locations/creche-yllek.md) in [Act One](../quests/acts/act-one.md).
 
 > “ I heard they're making us join the patrols soon. The search must be going badly. „
 
@@ -239,17 +239,17 @@ Female
 
 ### Act One
 
-Qun'irel stands in the [corridor](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Main_Corridor) to the west from the entrance with [Tra'an](https://bg3.wiki/wiki/Tra%27an), warily discussing the arrival of the Inquisitor and uneasiness within the Crèche evoked by his arrival.
+Qun'irel stands in the [corridor](../locations/creche-yllek.md) to the west from the entrance with [Tra'an](traan.md), warily discussing the arrival of the Inquisitor and uneasiness within the Crèche evoked by his arrival.
 
 Speaking to Qun'irel (the dialogue involves both her and Tra’an), the player character might learn details about the current situation within the Crèche, and about the role of Inquisitors in gith society.
 
-The player character can roll a DC 14 [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check) (or a DC 14 [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check) if they are a githyanki; the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge) origin has unique formulation on both rolls) to fish out more information about why the Inquisitor was sent to the Crèche, about tensions between him and [Kith'rak Therezzyn](https://bg3.wiki/wiki/Therezzyn), and also about how the search is going.
+The player character can roll a DC 14 [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md) (or a DC 14 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md) if they are a githyanki; the [Dark Urge](the-dark-urge-origin.md) origin has unique formulation on both rolls) to fish out more information about why the Inquisitor was sent to the Crèche, about tensions between him and [Kith'rak Therezzyn](therezzyn.md), and also about how the search is going.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Longsword](../equipment/weapons/longsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -257,5 +257,5 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Longsword](https://bg3.wiki/wiki/Longsword)
-- [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour)
+- [Longsword](../equipment/weapons/longsword.md)
+- [Studded Leather Armour](../equipment/armour/studded-leather-armour.md)

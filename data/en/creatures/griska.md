@@ -242,7 +242,7 @@ Female
 
 `WYR_Flophouse_GuestTrader`
 
-**Traveller Griska** is a tiefling trader at [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo's_Flophouse) in [Wyrm's Crossing](../locations/wyrms-crossing.md) during [Act Three](../quests/acts/act-three.md).
+**Traveller Griska** is a tiefling trader at [Fraygo's Flophouse](../locations/fraygos-flophouse.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Word to the wise - give that Ilmater temple a wide berth. Rude buggers. Certainly not bringing *my* trade there again. „
 
@@ -259,7 +259,7 @@ Although she operates as a fully functional [merchant](../core-rules/traders.md)
 ## Loot
 
 - [Dagger](../equipment/weapons/dagger.md)
-- [Griska's Key](https://bg3.wiki/wiki/Griska's_Key)
+- [Griska's Key](../items/other/griskas-key.md)
 
 ## Store
 

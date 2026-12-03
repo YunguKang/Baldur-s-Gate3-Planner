@@ -37,15 +37,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Plant](https://bg3.wiki/wiki/Plant)
+[Plant](../races/plant.md)
 
 ### Race
 
-[Myconid](https://bg3.wiki/wiki/Myconid)
+[Myconid](../races/myconid.md)
 
 - Balanced
 - Explorer
@@ -95,9 +95,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sun Sickness**](https://bg3.wiki/wiki/Sun_Sickness)While in sunlight, has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Checks), [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls), and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sun Sickness**](../features/passive/sun-sickness.md)While in sunlight, has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md), [Attack Rolls](../core-rules/attacks.md), and [Saving Throws](../core-rules/saving-throws.md).
 
 ## Explorer Difficulty Stats
 
@@ -143,9 +143,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sun Sickness**](https://bg3.wiki/wiki/Sun_Sickness)While in sunlight, has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Checks), [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls), and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sun Sickness**](../features/passive/sun-sickness.md)While in sunlight, has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md), [Attack Rolls](../core-rules/attacks.md), and [Saving Throws](../core-rules/saving-throws.md).
 
 ## Tactician Difficulty Stats
 
@@ -191,9 +191,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sun Sickness**](https://bg3.wiki/wiki/Sun_Sickness)While in sunlight, has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Checks), [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls), and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sun Sickness**](../features/passive/sun-sickness.md)While in sunlight, has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md), [Attack Rolls](../core-rules/attacks.md), and [Saving Throws](../core-rules/saving-throws.md).
 
 ## Technical
 
@@ -209,25 +209,25 @@ wiki_categories:
 
 `Myconid_Adult_GreenSpores`
 
-**Noxious Myconids** are a kind of [myconid](https://bg3.wiki/wiki/Myconid) encountered in the [Underdark](https://bg3.wiki/wiki/Underdark) in Act One.
+**Noxious Myconids** are a kind of [myconid](../races/myconid.md) encountered in the [Underdark](../locations/underdark.md) in Act One.
 
 ## Overview
 
-Myconids are ambulatory fungus creatures that dwell in the [Underdark](https://bg3.wiki/wiki/Underdark). They are peaceful, which is a rare trait to find among creatures found there.
+Myconids are ambulatory fungus creatures that dwell in the [Underdark](../locations/underdark.md). They are peaceful, which is a rare trait to find among creatures found there.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bibberbang Spores](https://bg3.wiki/wiki/Bibberbang_Spores) (Action)
+[Bibberbang Spores](../features/actions/bibberbang-spores.md) (Action)
 
-Eject poisonous bibberbang spores and create a cloud of [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes).
+Eject poisonous bibberbang spores and create a cloud of [Noxious Fumes](../core-rules/surfaces/noxious-fumes.md).
 
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Fist](https://bg3.wiki/wiki/Fist) (Action)
+[Fist](../features/actions/fist.md) (Action)
 
 Lash out with a fungal hand.
 

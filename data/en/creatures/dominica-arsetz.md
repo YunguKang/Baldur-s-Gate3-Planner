@@ -36,29 +36,29 @@ Female
 
 ### Faction
 
-[The Gur](https://bg3.wiki/wiki/Gur)
+[The Gur](../lore/gur.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Gur Hunter Sharpshooter](https://bg3.wiki/wiki/Gur_Hunter_Sharpshooter)
+[Gur Hunter Sharpshooter](gur-hunter-sharpshooter.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -116,12 +116,12 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Land's Stride: Plants**](https://bg3.wiki/wiki/Land%27s_Stride:_Plants)You have become an expert at moving through the wilderness.Plant-based surfaces with thorns, spines, or similar hazards no longer harm you.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of the Dunes**](https://bg3.wiki/wiki/Scar_of_the_Dunes)This character's [movement speed](https://bg3.wiki/wiki/Movement_speed) is doubled and it cannot be targeted by [attacks of opportunity](https://bg3.wiki/wiki/Opportunity_Attack), if its [hit points](https://bg3.wiki/wiki/Hit_points) are lower than 90%.
-- [**Superior Padding**](https://bg3.wiki/wiki/Superior_Padding_(-1))Takes -1 bludgeoning damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Land's Stride: Plants**](../features/passive/lands-stride-plants.md)You have become an expert at moving through the wilderness.Plant-based surfaces with thorns, spines, or similar hazards no longer harm you.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of the Dunes**](../features/passive/scar-of-the-dunes.md)This character's [movement speed](../core-rules/resources.md) is doubled and it cannot be targeted by [attacks of opportunity](../features/passive/opportunity-attack.md), if its [hit points](../core-rules/hit-points.md) are lower than 90%.
+- [**Superior Padding**](../features/passive/superior-padding-1.md)Takes -1 bludgeoning damage.
 
 ## Explorer Difficulty Stats
 
@@ -175,12 +175,12 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Land's Stride: Plants**](https://bg3.wiki/wiki/Land%27s_Stride:_Plants)You have become an expert at moving through the wilderness.Plant-based surfaces with thorns, spines, or similar hazards no longer harm you.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of the Dunes**](https://bg3.wiki/wiki/Scar_of_the_Dunes)This character's [movement speed](https://bg3.wiki/wiki/Movement_speed) is doubled and it cannot be targeted by [attacks of opportunity](https://bg3.wiki/wiki/Opportunity_Attack), if its [hit points](https://bg3.wiki/wiki/Hit_points) are lower than 90%.
-- [**Superior Padding**](https://bg3.wiki/wiki/Superior_Padding_(-1))Takes -1 bludgeoning damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Land's Stride: Plants**](../features/passive/lands-stride-plants.md)You have become an expert at moving through the wilderness.Plant-based surfaces with thorns, spines, or similar hazards no longer harm you.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of the Dunes**](../features/passive/scar-of-the-dunes.md)This character's [movement speed](../core-rules/resources.md) is doubled and it cannot be targeted by [attacks of opportunity](../features/passive/opportunity-attack.md), if its [hit points](../core-rules/hit-points.md) are lower than 90%.
+- [**Superior Padding**](../features/passive/superior-padding-1.md)Takes -1 bludgeoning damage.
 
 ## Tactician Difficulty Stats
 
@@ -234,12 +234,12 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Land's Stride: Plants**](https://bg3.wiki/wiki/Land%27s_Stride:_Plants)You have become an expert at moving through the wilderness.Plant-based surfaces with thorns, spines, or similar hazards no longer harm you.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of the Dunes**](https://bg3.wiki/wiki/Scar_of_the_Dunes)This character's [movement speed](https://bg3.wiki/wiki/Movement_speed) is doubled and it cannot be targeted by [attacks of opportunity](https://bg3.wiki/wiki/Opportunity_Attack), if its [hit points](https://bg3.wiki/wiki/Hit_points) are lower than 90%.
-- [**Superior Padding**](https://bg3.wiki/wiki/Superior_Padding_(-1))Takes -1 bludgeoning damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Land's Stride: Plants**](../features/passive/lands-stride-plants.md)You have become an expert at moving through the wilderness.Plant-based surfaces with thorns, spines, or similar hazards no longer harm you.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of the Dunes**](../features/passive/scar-of-the-dunes.md)This character's [movement speed](../core-rules/resources.md) is doubled and it cannot be targeted by [attacks of opportunity](../features/passive/opportunity-attack.md), if its [hit points](../core-rules/hit-points.md) are lower than 90%.
+- [**Superior Padding**](../features/passive/superior-padding-1.md)Takes -1 bludgeoning damage.
 
 ## Technical
 
@@ -263,7 +263,7 @@ Female
 
 `None`
 
-**Dominica Arsetz** is one of the [Gur](https://bg3.wiki/wiki/Gur), the [human](https://bg3.wiki/wiki/Human) nomadic tribe. She is in the [Gur Camp](https://bg3.wiki/wiki/Gur_Camp) in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act 3](https://bg3.wiki/wiki/Act_3).
+**Dominica Arsetz** is one of the [Gur](../lore/gur.md), the [human](../races/human.md) nomadic tribe. She is in the [Gur Camp](../locations/gur-camp.md) in [Rivington](../locations/rivington.md) in [Act 3](https://bg3.wiki/wiki/Act_3).
 
 > “ No screaming children, no laughter, no scolding words. There's only silence and pain now. „
 
@@ -273,33 +273,33 @@ Female
 
 ### Act Three
 
-Dominica Arsetz is in the Gur Camp attending a funeral for the fallen from a recent offence on Cazador's palace. Dominica and her fellow Gur are all members of a group of monster hunters lead by [Ulma](https://bg3.wiki/wiki/Ulma). They are looking for their children, who have been kidnapped by [Cazador's](https://bg3.wiki/wiki/Cazador_Szarr) spawns. The nomads have camped in Rivington, trying to mount a rescue or seek revenge.
+Dominica Arsetz is in the Gur Camp attending a funeral for the fallen from a recent offence on Cazador's palace. Dominica and her fellow Gur are all members of a group of monster hunters lead by [Ulma](ulma.md). They are looking for their children, who have been kidnapped by [Cazador's](cazador-szarr.md) spawns. The nomads have camped in Rivington, trying to mount a rescue or seek revenge.
 
 Ulma asks the party for help in defeating Cazador and discovering the fate of their abducted children.
 
-Once Cazador is defeated, Dominica - along with Ulma and the other Gur - move near the waypoint in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon). She attacks the party if the ritual held in the dungeons is completed.
+Once Cazador is defeated, Dominica - along with Ulma and the other Gur - move near the waypoint in [Cazador's Dungeon](../locations/cazadors-dungeon.md). She attacks the party if the ritual held in the dungeons is completed.
 
-If [Astarion](https://bg3.wiki/wiki/Astarion) was turned in to [Gandrel](https://bg3.wiki/wiki/Gandrel) in [Act One](https://bg3.wiki/wiki/Act_One) and kidnapped, then in [Act Three](https://bg3.wiki/wiki/Act_Three) Dominica and all of her fellow Gur (except Gandrel) are dead.
+If [Astarion](astarion.md) was turned in to [Gandrel](gandrel.md) in [Act One](../quests/acts/act-one.md) and kidnapped, then in [Act Three](../quests/acts/act-three.md) Dominica and all of her fellow Gur (except Gandrel) are dead.
 
 ## Combat
 
 ### Attacks and actions
 
-[Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) (Action + Level 1 Spell Slot)
+[Cure Wounds](../spells/level-1/cure-wounds.md) (Action + Level 1 Spell Slot)
 
 Heal a creature you can touch.
 
 - Melee: 1.5 m (5 ft)
 
-[Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark) (Bonus Action + Level 1 Spell Slot)
+[Hunter's Mark](../spells/level-1/hunters-mark.md) (Bonus Action + Level 1 Spell Slot)
 
-Mark a creature as your quarry to deal an additional 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) damage whenever you hit it with a weapon attack.
+Mark a creature as your quarry to deal an additional 1d6 [Weapon](../equipment/weapons/weapons.md) damage whenever you hit it with a weapon attack.
 
-If the target dies before the spell ends, you can use [Reapply Hunter's Mark](https://bg3.wiki/wiki/Reapply_Hunter%27s_Mark) to mark a new creature.
+If the target dies before the spell ends, you can use [Reapply Hunter's Mark](../spells/level-1/reapply-hunters-mark.md) to mark a new creature.
 
 - Range: 18 m (60 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow +1](../equipment/weapons/longbow-plus-1.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -307,8 +307,8 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
-- [Studded Leather Armour +1](https://bg3.wiki/wiki/Studded_Leather_Armour_%2B1)
+- [Longbow +1](../equipment/weapons/longbow-plus-1.md)
+- [Studded Leather Armour +1](../equipment/armour/studded-leather-armour-plus-1.md)
 
 ## Idle banter
 
@@ -352,8 +352,8 @@ Dominica Arsetz talks to Ulma in the Gur Camp:
 
 ## Related quests
 
-- [Investigate Cazador's Palace](https://bg3.wiki/wiki/Investigate_Cazador%27s_Palace)
-- [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+- [Investigate Cazador's Palace](../quests/investigate-cazadors-palace.md)
+- [The Pale Elf](../quests/the-pale-elf.md)
 
 ## Notes and references
 

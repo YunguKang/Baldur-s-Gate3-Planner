@@ -35,25 +35,25 @@ Male
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Class
 
-[Rogue](https://bg3.wiki/wiki/Rogue)
+[Rogue](../classes/rogue.md)
 
 - Balanced
 - Explorer
@@ -111,10 +111,10 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Explorer Difficulty Stats
 
@@ -168,10 +168,10 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Tactician Difficulty Stats
 
@@ -225,10 +225,10 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Technical
 
@@ -252,7 +252,7 @@ Male
 
 `None`
 
-**Big Huido** is a smuggler waiting for a pick-up from [The Guild](https://bg3.wiki/wiki/The_Guild) at [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Big Huido** is a smuggler waiting for a pick-up from [The Guild](../lore/the-guild.md) at [Grey Harbour Docks](../locations/grey-harbour-docks.md) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Mate, what part of 'Guild business' isn't getting through that stone-skull of yours? „
 
@@ -262,7 +262,7 @@ Male
 
 ### Act Three
 
-Huido and his gang are at the docks beneath [The Lodge](https://bg3.wiki/wiki/The_Lodge), north of the Grey Harbour Docks waypoint. If a party member approaches Huido, a conversation with him is triggered. He then tells the party to leave, explaining that he is waiting for the Guild to pick up their shipment. A party member can lie to Huido and say they are from the guild, then pay 1000 gold to loot the shipment. Or, they can intimidate Huido:
+Huido and his gang are at the docks beneath [The Lodge](../locations/the-lodge.md), north of the Grey Harbour Docks waypoint. If a party member approaches Huido, a conversation with him is triggered. He then tells the party to leave, explaining that he is waiting for the Guild to pick up their shipment. A party member can lie to Huido and say they are from the guild, then pay 1000 gold to loot the shipment. Or, they can intimidate Huido:
 
 [1]
 
@@ -275,7 +275,7 @@ Huido and his gang are at the docks beneath [The Lodge](https://bg3.wiki/wiki/Th
   - [ROGUE] [DECEPTION] I'm actually with the Guild - I'm here to pick up that shipment. (DC 15)
   - [BARD] [DECEPTION] You didn't hear? I'm the new Guild representative. I've been trying to get my hands on that shipment. (DC 15)
 
-Afterwards, it is possible loot the nearby wooden trunk and crate and take the three barrels of [Firewine](https://bg3.wiki/wiki/Firewine_Barrel). However, this is still interpreted as stealing. Passing a second Intimidation check and asking Huido to turn out his pockets results in him handing over a small amount of gold.
+Afterwards, it is possible loot the nearby wooden trunk and crate and take the three barrels of [Firewine](../items/consumables/firewine-barrel.md). However, this is still interpreted as stealing. Passing a second Intimidation check and asking Huido to turn out his pockets results in him handing over a small amount of gold.
 
 [1]
 
@@ -318,17 +318,17 @@ The following dialogue options results in companion approval:
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee)) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Sneak Attack (Melee)](../features/actions/sneak-attack-melee.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
@@ -337,28 +337,28 @@ Also works if you have an ally within 1.5 m (5 ft) of the target and you don't h
 
 Huido is accompanied by his gang.
 
-- [Galem Meats](https://bg3.wiki/wiki/Galem_Meats)
-- [Jezzy Topps](https://bg3.wiki/wiki/Jezzy_Topps)
-- [Lo Blank](https://bg3.wiki/wiki/Lo_Blank)
+- [Galem Meats](galem-meats.md)
+- [Jezzy Topps](jezzy-topps.md)
+- [Lo Blank](lo-blank.md)
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger) - 2x
+- [Dagger](../equipment/weapons/dagger.md) - 2x
 - 530 gp
 
 Wooden Trunk:
 
-- [Arrow of Darkness](https://bg3.wiki/wiki/Arrow_of_Darkness)
-- [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets)
-- [Arrow of Roaring Thunder](https://bg3.wiki/wiki/Arrow_of_Roaring_Thunder)
-- [Infernal Iron](https://bg3.wiki/wiki/Infernal_Iron)
+- [Arrow of Darkness](../items/consumables/arrow-of-darkness.md)
+- [Arrow of Many Targets](../items/consumables/arrow-of-many-targets.md)
+- [Arrow of Roaring Thunder](../items/consumables/arrow-of-roaring-thunder.md)
+- [Infernal Iron](../items/other/infernal-iron.md)
 
 Wooden Crate:
 
-- [Dream Mist](https://bg3.wiki/wiki/Dream_Mist) x2
-- [Essence of Ether](https://bg3.wiki/wiki/Essence_of_Ether) x2
-- [Silkroot](https://bg3.wiki/wiki/Silkroot) x2
-- [Terazul](https://bg3.wiki/wiki/Terazul) x2
+- [Dream Mist](../items/consumables/dream-mist.md) x2
+- [Essence of Ether](../items/consumables/essence-of-ether.md) x2
+- [Silkroot](../items/consumables/silkroot.md) x2
+- [Terazul](../items/consumables/terazul.md) x2
 
 ## Notes and references
 

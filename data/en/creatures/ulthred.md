@@ -36,25 +36,25 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -108,8 +108,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -159,8 +159,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -210,8 +210,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -235,7 +235,7 @@ Male
 
 `Gold_Pocket_Random`
 
-**Fist Ulthred** is a [human](https://bg3.wiki/wiki/Human) [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). He can help the party during the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers).
+**Fist Ulthred** is a [human](../races/human.md) [Flaming Fist](../lore/flaming-fist.md) at the [Last Light Inn](../locations/last-light-inn.md). He can help the party during the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md).
 
 > “ Hey. That's close enough. Artefact or no, I don't like the likes of you crashing our party. „
 
@@ -247,51 +247,51 @@ Male
 
 #### Last Light Inn
 
-Ulthred is at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn)'s plaza. He arrived at the sanctuary on a mission to rescue [Grand Duke Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard). He chats with [Essius](https://bg3.wiki/wiki/Essius) next to the fountain, and is suspicious of the party at first, not trusting them the slightest to rescue the Grand Duke from Moonrise. On the other hand, Essius attempts to talk him down and get him to open up to the party's aid. Through his chats with Essius, Ulthred appears to not trust [Jaheira](https://bg3.wiki/wiki/Jaheira) and seems eager to move out rather than sit idly.[1]
+Ulthred is at the [Last Light Inn](../locations/last-light-inn.md)'s plaza. He arrived at the sanctuary on a mission to rescue [Grand Duke Ravengard](ulder-ravengard.md). He chats with [Essius](essius.md) next to the fountain, and is suspicious of the party at first, not trusting them the slightest to rescue the Grand Duke from Moonrise. On the other hand, Essius attempts to talk him down and get him to open up to the party's aid. Through his chats with Essius, Ulthred appears to not trust [Jaheira](jaheira.md) and seems eager to move out rather than sit idly.[1]
 
-If [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) is exposed as a [True Soul](https://bg3.wiki/wiki/True_Soul), Ulthred will be [Surprised](https://bg3.wiki/wiki/Surprised) and join the fight against his summoned [Crawling Claws](https://bg3.wiki/wiki/Crawling_Claw).
+If [Marcus](marcus-falgor.md) is exposed as a [True Soul](../unsorted/absolute.md), Ulthred will be [Surprised](../conditions/surprised.md) and join the fight against his summoned [Crawling Claws](https://bg3.wiki/wiki/Crawling_Claw).
 
 #### Resolve the Abduction
 
-When Marcus attacks the inn and attempts to kidnap [Isobel](https://bg3.wiki/wiki/Isobel) during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), Ulthred frequently is amongst the Fists who avoid being [Impaled](https://bg3.wiki/wiki/Impaled), and runs up to fight with the [Winged Horrors](https://bg3.wiki/wiki/Winged_Horror). If Isobel is not saved, he and everyone in Last Light Inn succumb to the Shadow Curse, save for [Jaheira](https://bg3.wiki/wiki/Jaheira). Ulthred in particular, can be seen agonizingly transforming into a [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)).
+When Marcus attacks the inn and attempts to kidnap [Isobel](isobel.md) during [Resolve the Abduction](../quests/resolve-the-abduction.md), Ulthred frequently is amongst the Fists who avoid being [Impaled](../conditions/impaled.md), and runs up to fight with the [Winged Horrors](winged-horror.md). If Isobel is not saved, he and everyone in Last Light Inn succumb to the Shadow Curse, save for [Jaheira](jaheira.md). Ulthred in particular, can be seen agonizingly transforming into a [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md).
 
 #### Assault Moonrise Towers
 
-If Isobel is saved at the Last Light Inn, and the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for Moonrise, Ulthred, along with the Flaming Fists [Hadenwell](https://bg3.wiki/wiki/Hadenwell), [Helena](https://bg3.wiki/wiki/Helena), [Nipawa](https://bg3.wiki/wiki/Nipawa) and [Rhed](https://bg3.wiki/wiki/Rhed) survive the first assault and assist the party in the remaining battle against [Absolute](https://bg3.wiki/wiki/Absolute) forces.[2][3]
+If Isobel is saved at the Last Light Inn, and the [Nightsong](aylin.md) is freed from her cage and heads for Moonrise, Ulthred, along with the Flaming Fists [Hadenwell](hadenwell.md), [Helena](helena.md), [Nipawa](nipawa.md) and [Rhed](rhed.md) survive the first assault and assist the party in the remaining battle against [Absolute](../unsorted/absolute.md) forces.[2][3]
 
-After the battle, provided he survives, Ulthred and the remaining Fists scout the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) and enter a second battle against the Myrkulites [Duckie Verish](https://bg3.wiki/wiki/Duckie_Verish), [Sarabayle](https://bg3.wiki/wiki/Sarabayle), and [Willinx Jindlebee](https://bg3.wiki/wiki/Willinx_Jindlebee), as well as a [Death Shepherd](https://bg3.wiki/wiki/Death_Shepherd) and a horde of [Necromites](https://bg3.wiki/wiki/Necromite). The party can assist the Fists in this optional battle. If the Fists survive, they guard the prison until [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) is defeated.[4]
+After the battle, provided he survives, Ulthred and the remaining Fists scout the [Moonrise Towers Prison](../locations/moonrise-towers-prison.md) and enter a second battle against the Myrkulites [Duckie Verish](duckie-verish.md), [Sarabayle](sarabayle.md), and [Willinx Jindlebee](willinx-jindlebee.md), as well as a [Death Shepherd](death-shepherd.md) and a horde of [Necromites](necromite.md). The party can assist the Fists in this optional battle. If the Fists survive, they guard the prison until [Ketheric Thorm](ketheric-thorm.md) is defeated.[4]
 
-After Ketheric Thorm is killed and the party leave for [Act Three](https://bg3.wiki/wiki/Act_Three), Uthred disappears from the game entirely.
+After Ketheric Thorm is killed and the party leave for [Act Three](../quests/acts/act-three.md), Uthred disappears from the game entirely.
 
 ## Combat
 
 ### Attack and abilities
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md) (Action + Superiority Die) – [Longsword](../equipment/weapons/longsword.md)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Longsword](../equipment/weapons/longsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Pushing Attack (Melee)](https://bg3.wiki/wiki/Pushing_Attack_(Melee)) (Action + Superiority Die) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Pushing Attack (Melee)](../features/actions/pushing-attack-melee.md) (Action + Superiority Die) – [Longsword](../equipment/weapons/longsword.md)
 
-Spend a superiority die to deal an additional 1d8 [Physical](https://bg3.wiki/wiki/Physical) damage and possibly push the target back 4.5 m (15 ft).
+Spend a superiority die to deal an additional 1d8 [Physical](../core-rules/damage.md) damage and possibly push the target back 4.5 m (15 ft).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 - Pushes: 5 m (17 ft)
 
 ### Loot
 
-- [Longsword](https://bg3.wiki/wiki/Longsword)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
+- [Longsword](../equipment/weapons/longsword.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
 
 ## Idle banter
 
@@ -300,7 +300,7 @@ Spend a superiority die to deal an additional 1d8 [Physical](https://bg3.wiki/wi
 -
   - **Ulthred**: I wish we'd gear up and head out. All this standing around is making me antsy.
 -
-  - **Essius**: Got to have a plan first. Got to trust [Jaheira](https://bg3.wiki/wiki/Jaheira) to come up with one.
+  - **Essius**: Got to have a plan first. Got to trust [Jaheira](jaheira.md) to come up with one.
 -
   - **Ulthred**: I don't.
 -
@@ -311,7 +311,7 @@ Spend a superiority die to deal an additional 1d8 [Physical](https://bg3.wiki/wi
 [5]
 
 -
-  - **Essius**: [Duke Ravengard's](https://bg3.wiki/wiki/Ulder_Ravengard) still alive, you reckon?
+  - **Essius**: [Duke Ravengard's](ulder-ravengard.md) still alive, you reckon?
 -
   - **Ulthred**: He better be, or I'm a dead man walking.
 -
@@ -326,7 +326,7 @@ Spend a superiority die to deal an additional 1d8 [Physical](https://bg3.wiki/wi
 -
   - **Ulthred**: This place gives me the creeps.
 -
-  - **Essius**: Seen alleyways in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) that are plenty worse in their way.
+  - **Essius**: Seen alleyways in [Baldur's Gate](../locations/baldurs-gate.md) that are plenty worse in their way.
 -
   - **Ulthred**: Yeah?
 -
@@ -338,13 +338,13 @@ Spend a superiority die to deal an additional 1d8 [Physical](https://bg3.wiki/wi
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
 
 ## Notes and references
 
-1. ↑ "Dialogue with [Essius](https://bg3.wiki/wiki/Essius):<br>*"I wish we'd gear up and head out. All this standing around is making me antsy."* - Ulthred <br>*"Got to have a plan first. Got to trust Jaheira to come up with one."* - Essius <br>*"I don't."*<br> *"I do."*<br> *"That's why we're still standing around."*
-2. ↑ Unlike the other Fists ([Helena](https://bg3.wiki/wiki/Helena), [Nipawa](https://bg3.wiki/wiki/Nipawa), and [Rhed](https://bg3.wiki/wiki/Rhed)) that partake in the assault on [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), Ulthred is level 6 rather than level 7.
-3. ↑ Unlike the Harpers [Antony](https://bg3.wiki/wiki/Antony), [Essius](https://bg3.wiki/wiki/Essius), [Lymn](https://bg3.wiki/wiki/Lymn), and [Naysa](https://bg3.wiki/wiki/Naysa), Ulthred has no failsafe replacement Flaming Fist if he is killed before the assault. There is a [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) by the name of "Fist Hadenwell" in the game files, referred to as "S_MOO_AssaultFlamingFist_004" not too unlike the other Fists that appear during the assault. It is possible that this Fist was originally conceived as a replacement, or failsafe in the event of an untimely demise for Ulthred.
-4. ↑ [Aubree](https://bg3.wiki/wiki/Aubree), [Gretta](https://bg3.wiki/wiki/Gretta), [J'ehlar](https://bg3.wiki/wiki/J%27ehlar), [Rahir](https://bg3.wiki/wiki/Rahir), and Ulthred are the only remaining Flaming Fists that can actually be found at [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) after [Florrick](https://bg3.wiki/wiki/Florrick) and her retinue leave for Baldur's Gate. Despite this, the former three all die in the assault on Moonrise, and are replaced by Helena, Nipawa, and Rhed, while Ulthred survives.
+1. ↑ "Dialogue with [Essius](essius.md):<br>*"I wish we'd gear up and head out. All this standing around is making me antsy."* - Ulthred <br>*"Got to have a plan first. Got to trust Jaheira to come up with one."* - Essius <br>*"I don't."*<br> *"I do."*<br> *"That's why we're still standing around."*
+2. ↑ Unlike the other Fists ([Helena](helena.md), [Nipawa](nipawa.md), and [Rhed](rhed.md)) that partake in the assault on [Moonrise Towers](../locations/moonrise-towers.md), Ulthred is level 6 rather than level 7.
+3. ↑ Unlike the Harpers [Antony](antony.md), [Essius](essius.md), [Lymn](lymn.md), and [Naysa](naysa.md), Ulthred has no failsafe replacement Flaming Fist if he is killed before the assault. There is a [Flaming Fist](../lore/flaming-fist.md) by the name of "Fist Hadenwell" in the game files, referred to as "S_MOO_AssaultFlamingFist_004" not too unlike the other Fists that appear during the assault. It is possible that this Fist was originally conceived as a replacement, or failsafe in the event of an untimely demise for Ulthred.
+4. ↑ [Aubree](aubree.md), [Gretta](gretta.md), [J'ehlar](jehlar.md), [Rahir](rahir.md), and Ulthred are the only remaining Flaming Fists that can actually be found at [Last Light Inn](../locations/last-light-inn.md) after [Florrick](florrick.md) and her retinue leave for Baldur's Gate. Despite this, the former three all die in the assault on Moonrise, and are replaced by Helena, Nipawa, and Rhed, while Ulthred survives.
 5. ↑ 5.0 5.1 5.2 Dialogue file: [Outcasts/HAV_HavenOutcasts_AD_FountainGuards_ThreeWay.html Act2/Haven/Haven Outcasts/HAV_HavenOutcasts_AD_FountainGuards_ThreeWay](https://dialog.moxifer.com/dialog/Act2/Haven/Haven)

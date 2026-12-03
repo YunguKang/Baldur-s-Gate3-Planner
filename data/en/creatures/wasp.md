@@ -37,29 +37,29 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Devout](https://bg3.wiki/wiki/Goblin_Devout)
+[Goblin Devout](goblin-devout.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 - Balanced
 - Explorer
@@ -114,12 +114,12 @@ Male
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -169,12 +169,12 @@ Male
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -224,13 +224,13 @@ Male
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -280,13 +280,13 @@ Male
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -310,7 +310,7 @@ Male
 
 `GOB_Goblin_Generic`
 
-**Devout Wasp** is a goblin stationed at the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Devout Wasp** is a goblin stationed at the [Goblin Camp](../locations/goblin-camp.md) in [Act One](../quests/acts/act-one.md).
 
 > “... an' the gnoll gnawed 'er arm clean off. So much for the Flamin' Fist, eh? „
 
@@ -320,42 +320,42 @@ Male
 
 ### Act One
 
-Devout Wasp guards the path leading to [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail), the overland route to the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) and [Act Two](https://bg3.wiki/wiki/Act_Two). Wasp is stationed with [Sluck](https://bg3.wiki/wiki/Sluck) and [Tud](https://bg3.wiki/wiki/Tud). If a party member speaks with him, Wasp eagerly shares details about their recent raid on [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest), and informs them that any prisoners gathered from the inn were sent to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).
+Devout Wasp guards the path leading to [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md), the overland route to the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) and [Act Two](../quests/acts/act-two.md). Wasp is stationed with [Sluck](sluck.md) and [Tud](tud.md). If a party member speaks with him, Wasp eagerly shares details about their recent raid on [Waukeen's Rest](../locations/waukeens-rest.md), and informs them that any prisoners gathered from the inn were sent to [Moonrise Towers](../locations/moonrise-towers.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Bless](https://bg3.wiki/wiki/Bless) (Action + Level 1 Spell Slot)
+[Bless](../spells/level-1/bless.md) (Action + Level 1 Spell Slot)
 
-Bless up to 3 creatures. They gain a **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Bless up to 3 creatures. They gain a **+1d4** bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 - Range: 9 m (30 ft)
 
-[Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) (Action + Level 1 Spell Slot)
+[Cure Wounds](../spells/level-1/cure-wounds.md) (Action + Level 1 Spell Slot)
 
 Heal a creature you can touch.
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Crude Mace](https://bg3.wiki/wiki/Crude_Mace)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Crude Mace](../equipment/weapons/crude-mace.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) (Action)
+[Sacred Flame](../spells/level-0/sacred-flame.md) (Action)
 
 Engulf a target in a flame-like radiance.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Crude Mace](https://bg3.wiki/wiki/Crude_Mace)
-- [Scrapwood Shield](https://bg3.wiki/wiki/Scrapwood_Shield)
+- [Crude Mace](../equipment/weapons/crude-mace.md)
+- [Scrapwood Shield](../equipment/shields/scrapwood-shield.md)
 
 ### Tactics
 
-Lighting the nearby [Firewine Barrels](https://bg3.wiki/wiki/Firewine_Barrel) creates a large explosion.
+Lighting the nearby [Firewine Barrels](../items/consumables/firewine-barrel.md) creates a large explosion.

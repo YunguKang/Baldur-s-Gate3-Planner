@@ -37,15 +37,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Doppelganger](https://bg3.wiki/wiki/Doppelganger)
+[Doppelganger](../races/doppelganger.md)
 
 - Balanced
 - Explorer
@@ -99,9 +99,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -151,9 +151,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -203,10 +203,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Mindreader**](https://bg3.wiki/wiki/Mindreader)Ranged attacks have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against this creature.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Mindreader**](../features/passive/mindreader.md)Ranged attacks have [Disadvantage](../core-rules/advantage.md) against this creature.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -236,7 +236,7 @@ wiki_categories:
 
 `Human_Commoner`
 
-**Rigg** is a [Doppelganger](https://bg3.wiki/wiki/Doppelganger) found at the Wine Festival at [Highberry's Home](https://bg3.wiki/wiki/Highberry%27s_Home) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). He is disguised as a male human wine drinker.
+**Rigg** is a [Doppelganger](../races/doppelganger.md) found at the Wine Festival at [Highberry's Home](../locations/highberrys-home.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md). He is disguised as a male human wine drinker.
 
 > “ I'm rather enjoying the white - maybe you should give it a try. „
 
@@ -244,28 +244,28 @@ wiki_categories:
 
 ## Involvement
 
-Rigg is disguised as one of the wine drinkers amongst the crowd. If the party find and interrupt [Dolor](https://bg3.wiki/wiki/Dolor) as he attempts to murder [Cora Highberry](https://bg3.wiki/wiki/Cora_Highberry), he commands his doppelganger allies to attack and then activate his [Spaceshunt Boots](https://bg3.wiki/wiki/Spaceshunt_Boots) to escape. At the same time, Rigg and the rest of the doppelgangers all re-disguise as Dolor, aiding his escape.
+Rigg is disguised as one of the wine drinkers amongst the crowd. If the party find and interrupt [Dolor](dolor.md) as he attempts to murder [Cora Highberry](cora-highberry.md), he commands his doppelganger allies to attack and then activate his [Spaceshunt Boots](../equipment/footwear/spaceshunt-boots.md) to escape. At the same time, Rigg and the rest of the doppelgangers all re-disguise as Dolor, aiding his escape.
 
 ## Combat
 
 ### Attacks and actions
 
-[Morphic Ambush](https://bg3.wiki/wiki/Morphic_Ambush) (Bonus Action)
+[Morphic Ambush](../features/actions/morphic-ambush.md) (Bonus Action)
 
-Undergo a shocking transformation to startle your foes. Successfully [Ambushed](https://bg3.wiki/wiki/Ambushed) entities are more susceptible to your attacks.
+Undergo a shocking transformation to startle your foes. Successfully [Ambushed](../conditions/ambushed.md) entities are more susceptible to your attacks.
 
 - Range: Self
 - AoE: 4 m (13 ft) Radius
 - Recharge: Per combat
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) (Action)
+[Multiattack](../features/actions/multiattack-doppelganger.md) (Action)
 
-Descend on an [Ambushed](https://bg3.wiki/wiki/Ambushed) creature to eviscerate it with your doppleganger claws.
+Descend on an [Ambushed](../conditions/ambushed.md) creature to eviscerate it with your doppleganger claws.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Slam](https://bg3.wiki/wiki/Slam_(Doppelganger)) (Action)
+[Slam](../features/actions/slam-doppelganger.md) (Action)
 
 Hit a target with your bare fists.
 
@@ -273,15 +273,15 @@ Hit a target with your bare fists.
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger) - 2x
+- [Dagger](../equipment/weapons/dagger.md) - 2x
 
 ### Allies
 
-- [Dolor](https://bg3.wiki/wiki/Dolor)
-- [Koll](https://bg3.wiki/wiki/Koll_(doppelganger))
-- [Ludd](https://bg3.wiki/wiki/Ludd)
-- [Podd](https://bg3.wiki/wiki/Podd)
+- [Dolor](dolor.md)
+- [Koll](koll-doppelganger.md)
+- [Ludd](ludd.md)
+- [Podd](podd.md)
 
 ## Related quests
 
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
+- [Investigate the Murders](../quests/investigate-the-murders.md)

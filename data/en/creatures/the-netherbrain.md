@@ -25,7 +25,7 @@ wiki_categories:
 
 # The Netherbrain
 
-| Overview | [Combat](https://bg3.wiki/wiki/The_Netherbrain/Combat) |
+| Overview | [Combat](the-netherbrain-combat.md) |
 |---|---|
 
 ## The Netherbrain
@@ -51,7 +51,7 @@ The Absolute
 
 ### Race
 
-[Elder Brain](https://bg3.wiki/wiki/Elder_Brain)
+[Elder Brain](elder-brain.md)
 
 ## Technical
 
@@ -95,7 +95,7 @@ The Absolute
 
 `END_Netherbrain_Face`
 
-**The Netherbrain** is an [Aberration](../races/aberration.md) of massive proportions that serves as the final boss of the game. An [Elder Brain](https://bg3.wiki/wiki/Elder_Brain) enslaved and empowered by the ancient [Crown of Karsus](../items/other/crown-of-karsus.md), the Netherbrain is the overarching antagonist of the game, with insidious plans supported by it having set in motion the events of the story.
+**The Netherbrain** is an [Aberration](../races/aberration.md) of massive proportions that serves as the final boss of the game. An [Elder Brain](elder-brain.md) enslaved and empowered by the ancient [Crown of Karsus](../items/other/crown-of-karsus.md), the Netherbrain is the overarching antagonist of the game, with insidious plans supported by it having set in motion the events of the story.
 
 > “ Bhaal's Chosen placed the Crown upon me in the depths of Moonrise Towers, and there I was born. „
 
@@ -105,7 +105,7 @@ The Absolute
 
 ### Background
 
-An [Elder Brain](https://bg3.wiki/wiki/Elder_Brain) enslaved and empowered by the [Crown of Karsus](../items/other/crown-of-karsus.md), the Netherbrain is the true identity behind the [Absolute](../unsorted/absolute.md) and its enigmatic [cult](../unsorted/absolute.md) that quickly spread all over the [Sword Coast](https://forgottenrealms.fandom.com/wiki/Sword_Coast). Chained and under control of the [Chosen](https://forgottenrealms.fandom.com/wiki/Chosen) of the [Dead Three](https://bg3.wiki/wiki/Dead_Three), in truth, the brain had already usurped the plans masterminded by [The Dark Urge](the-dark-urge-origin.md)[1][2][3], using the proud Chosen merely as pawns to serve it the Crown, amass an army and plant the seeds to control over [Baldur's Gate](../locations/baldurs-gate.md) and beyond.
+An [Elder Brain](elder-brain.md) enslaved and empowered by the [Crown of Karsus](../items/other/crown-of-karsus.md), the Netherbrain is the true identity behind the [Absolute](../unsorted/absolute.md) and its enigmatic [cult](../unsorted/absolute.md) that quickly spread all over the [Sword Coast](https://forgottenrealms.fandom.com/wiki/Sword_Coast). Chained and under control of the [Chosen](https://forgottenrealms.fandom.com/wiki/Chosen) of the [Dead Three](../lore/deities/dead-three.md), in truth, the brain had already usurped the plans masterminded by [The Dark Urge](the-dark-urge-origin.md)[1][2][3], using the proud Chosen merely as pawns to serve it the Crown, amass an army and plant the seeds to control over [Baldur's Gate](../locations/baldurs-gate.md) and beyond.
 
 ### Gameplay
 
@@ -129,11 +129,11 @@ Highly intelligent and extremely devious, the Netherbrain is a cruel creature, w
 
 ## History
 
-Before the events of the game, a [Mind Flayer Colony](../locations/mind-flayer-colony.md) was established under [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) and what would later be [Moonrise Towers](../locations/moonrise-towers.md). With the colony steadily growing unbeknownst to the inhabitants of the town, in time, an [Elder Brain](https://bg3.wiki/wiki/Elder_Brain) would emerge to lead it into furthering the [Grand Design](https://forgottenrealms.fandom.com/wiki/Grand_Design), a sacred mission to restore the once vanquished illithid empire.
+Before the events of the game, a [Mind Flayer Colony](../locations/mind-flayer-colony.md) was established under [Reithwin Town](../locations/reithwin-town.md) and what would later be [Moonrise Towers](../locations/moonrise-towers.md). With the colony steadily growing unbeknownst to the inhabitants of the town, in time, an [Elder Brain](elder-brain.md) would emerge to lead it into furthering the [Grand Design](https://forgottenrealms.fandom.com/wiki/Grand_Design), a sacred mission to restore the once vanquished illithid empire.
 
-At some point during his efforts to take over [Baldur's Gate](../locations/baldurs-gate.md), [Enver Gortash](enver-gortash.md) stumbled into the colony when visiting [Ketheric Thorm](ketheric-thorm.md) at Moonrise and, sensing an opportunity, hastily formulated a plan: using the [Crown of Karsus](../items/other/crown-of-karsus.md), an ancient artifact of immense power belonging once to the archwizard [Karsus](https://bg3.wiki/wiki/Karsus) of [Netheril](https://bg3.wiki/wiki/Netheril), he would enslave the brain in order to harness its power and take over the [Sword Coast](https://forgottenrealms.fandom.com/wiki/Sword_Coast) in [Bane's](https://bg3.wiki/wiki/Bane_(deity)) name.[6] Together with his partner, the [Bhaalspawn](the-dark-urge-origin.md), they hired the services of a diabolist named [Helsik](helsik.md) to provide passage to [Mephistar](https://forgottenrealms.fandom.com/wiki/Mephistar), lair of [Mephistopheles](https://bg3.wiki/wiki/Mephistopheles) and location of the crown. With the crown obtained, the pair returned to Moonrise to join Ketheric and chain the elder brain, yet after the Bhaalspawn placed the crown on the brain,[2] [Orin the Red](orin.md), second in command of the Bhaalspawn, betrayed her kin and superior.[3] Believing she had slain the Dark Urge, she pronounced herself the new Chosen of [Bhaal](bhaal.md).[7][8]
+At some point during his efforts to take over [Baldur's Gate](../locations/baldurs-gate.md), [Enver Gortash](enver-gortash.md) stumbled into the colony when visiting [Ketheric Thorm](ketheric-thorm.md) at Moonrise and, sensing an opportunity, hastily formulated a plan: using the [Crown of Karsus](../items/other/crown-of-karsus.md), an ancient artifact of immense power belonging once to the archwizard [Karsus](https://bg3.wiki/wiki/Karsus) of [Netheril](../lore/netheril.md), he would enslave the brain in order to harness its power and take over the [Sword Coast](https://forgottenrealms.fandom.com/wiki/Sword_Coast) in [Bane's](bane-deity.md) name.[6] Together with his partner, the [Bhaalspawn](the-dark-urge-origin.md), they hired the services of a diabolist named [Helsik](helsik.md) to provide passage to [Mephistar](https://forgottenrealms.fandom.com/wiki/Mephistar), lair of [Mephistopheles](mephistopheles.md) and location of the crown. With the crown obtained, the pair returned to Moonrise to join Ketheric and chain the elder brain, yet after the Bhaalspawn placed the crown on the brain,[2] [Orin the Red](orin.md), second in command of the Bhaalspawn, betrayed her kin and superior.[3] Believing she had slain the Dark Urge, she pronounced herself the new Chosen of [Bhaal](bhaal.md).[7][8]
 
-With the brain under control, the Chosen of the [Dead Three](https://bg3.wiki/wiki/Dead_Three) began their plan of taking over the Sword Coast, coming up with the [Cult of the Absolute](../unsorted/absolute.md), a sect dedicated to the figure of the [Absolute](../unsorted/absolute.md), the name given to the newly enslaved brain. They would use the Elder Brain's tadpoles to infect the population of important cities and amass as army to take over the entire coast, luring them with the promise of a powerful, new goddess that welcomed the meek, the outcasts. The netherese magic of the crown allowed them to create special tadpoles that would remain in their victims in a suspended state of ceremorphosis, able to be controlled psychically while not becoming properly illithid yet.[9] This way, the group would be able to target important targets while maintaining the ruse of religious fervor instead of the more sinister truth.[10][11]
+With the brain under control, the Chosen of the [Dead Three](../lore/deities/dead-three.md) began their plan of taking over the Sword Coast, coming up with the [Cult of the Absolute](../unsorted/absolute.md), a sect dedicated to the figure of the [Absolute](../unsorted/absolute.md), the name given to the newly enslaved brain. They would use the Elder Brain's tadpoles to infect the population of important cities and amass as army to take over the entire coast, luring them with the promise of a powerful, new goddess that welcomed the meek, the outcasts. The netherese magic of the crown allowed them to create special tadpoles that would remain in their victims in a suspended state of ceremorphosis, able to be controlled psychically while not becoming properly illithid yet.[9] This way, the group would be able to target important targets while maintaining the ruse of religious fervor instead of the more sinister truth.[10][11]
 
 Unbeknownst to the Chosen three, the brain was willing to go along with the Bhaalspawn's plan until they began infighting. The brain then began plotting[4], and one of its plans included the [Astral Prism](../items/other/mysterious-artefact.md), an ancient arcane item that was the key to breaking the control of its masters.[12][13] While the brain could be controlled so long as all three netherstones were separate from the crown, it was still able to guide events to its favour. The Netherbrain, the elder brain's evolved form after being infused with the crown's netherese magic, permitted the [Emperor](the-emperor.md) its freedom under guise of strength of will so it could retrieve the Prism, and planted the knowledge of [Orpheus'](orpheus.md) power[12], setting in motion its grand plan for liberation.
 
@@ -141,25 +141,25 @@ Unbeknownst to the Chosen three, the brain was willing to go along with the Bhaa
 
 ### Act One
 
-Though the Netherbrain never makes a physical appearance throughout Act One, its voice, under the guise of the voice of the Absolute, is first heard by the party in one of three locations: outside the [Goblin Camp](../locations/goblin-camp.md), the area exits of the [Wilderness](https://bg3.wiki/wiki/Wilderness) leading to the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass), or at the elevator which connects [Grymforge](../locations/grymforge.md) to the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md), whichever is visited first by the party. It attempts to command the party to obey its Chosen by controlling their tadpoles, but its efforts are prevented by the [Mysterious Artefact](../items/other/mysterious-artefact.md), which disrupts its communication. The [Dream Guardian](dream-guardian.md) later states that it has attempted to command the player character's tadpole to transform them into [Mind flayers](../races/mind-flayer.md) several times, but that they continue to block its efforts.
+Though the Netherbrain never makes a physical appearance throughout Act One, its voice, under the guise of the voice of the Absolute, is first heard by the party in one of three locations: outside the [Goblin Camp](../locations/goblin-camp.md), the area exits of the [Wilderness](../locations/wilderness.md) leading to the [Mountain Pass](../locations/mountain-pass.md), or at the elevator which connects [Grymforge](../locations/grymforge.md) to the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md), whichever is visited first by the party. It attempts to command the party to obey its Chosen by controlling their tadpoles, but its efforts are prevented by the [Mysterious Artefact](../items/other/mysterious-artefact.md), which disrupts its communication. The [Dream Guardian](dream-guardian.md) later states that it has attempted to command the player character's tadpole to transform them into [Mind flayers](../races/mind-flayer.md) several times, but that they continue to block its efforts.
 
 ### Act Two
 
 The Netherbrain makes its first physical appearance toward the end of Act Two, where one of its tentacles emerges from beneath Moonrise Towers. The brain itself is encountered later on, at the end of the Mind Flayer Colony, where it is revealed to be the true identity of the Absolute. It is also revealed that the brain is under the control of the Chosen of the Dead Three, Ketheric Thorm, Enver Gortash, and Orin the Red, through the use of the [Crown of Karsus](../items/other/crown-of-karsus.md) and its [Netherstones](https://bg3.wiki/wiki/Netherstone).
 
-If the player character investigates suspicious sounds coming from a cracked wall on the rafters of [Moonrise Towers](../locations/moonrise-towers.md) by inserting their hand into it, the Netherbrain reacts to their presence and attempts to pull them inside. If failing the first ability check to resist, the brain communicates directly to the player character, expressing amusement at its former master's presence if the Dark Urge was chosen as [origin](../character-creation/origins.md). A second ability check is then required to escape; if failed, the player character and the rest of the party are dragged into the [Oubliette](../locations/oubliette.md) beneath the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), incurring a [Dislocated Shoulder](https://bg3.wiki/wiki/Dislocated_Shoulder) injury on the player character in the process.
+If the player character investigates suspicious sounds coming from a cracked wall on the rafters of [Moonrise Towers](../locations/moonrise-towers.md) by inserting their hand into it, the Netherbrain reacts to their presence and attempts to pull them inside. If failing the first ability check to resist, the brain communicates directly to the player character, expressing amusement at its former master's presence if the Dark Urge was chosen as [origin](../character-creation/origins.md). A second ability check is then required to escape; if failed, the player character and the rest of the party are dragged into the [Oubliette](../locations/oubliette.md) beneath the [Moonrise Towers Prison](../locations/moonrise-towers-prison.md), incurring a [Dislocated Shoulder](../conditions/dislocated-shoulder.md) injury on the player character in the process.
 
-At the end of Act Two, the brain emerges from the colony and commands the Absolute's armies to march on [Baldur's Gate](../locations/baldurs-gate.md). The brain itself is also moved to Baldur's Gate by the remaining Chosen, who hide it [beneath the city](https://bg3.wiki/wiki/Undercity_Ruins).
+At the end of Act Two, the brain emerges from the colony and commands the Absolute's armies to march on [Baldur's Gate](../locations/baldurs-gate.md). The brain itself is also moved to Baldur's Gate by the remaining Chosen, who hide it [beneath the city](../locations/undercity-ruins.md).
 
 Should the player character attempt to proceed back to Act One, against the Dream Guardian's warnings, the Netherbrain will overwhelm their defenses and appear before them, forcing their transformation and resulting in a [Game Over](https://bg3.wiki/wiki/Game_Over).
 
 ### Act Three
 
-With the defeat of Ketheric Thorm by the party and the resulting loss of his Netherstone, the remaining Chosens' control over the brain is severely weakened. As a result, the brain makes frequent attempts to break free from its enslavement, resulting in regular psionic outbursts that are believed by the rest of the populace to be earthquakes. Knowing the threat that this poses to their plan, both Gortash and Orin attempt to [convince](https://bg3.wiki/wiki/Consider_Gortash's_Bargain) (or [coerce](https://bg3.wiki/wiki/Rescue_Orin's_Victim)) the party to kill the other Chosen and bring their respective Netherstones to them, in order to reestablish control over the brain.
+With the defeat of Ketheric Thorm by the party and the resulting loss of his Netherstone, the remaining Chosens' control over the brain is severely weakened. As a result, the brain makes frequent attempts to break free from its enslavement, resulting in regular psionic outbursts that are believed by the rest of the populace to be earthquakes. Knowing the threat that this poses to their plan, both Gortash and Orin attempt to [convince](../quests/consider-gortashs-bargain.md) (or [coerce](../quests/rescue-orins-victim.md)) the party to kill the other Chosen and bring their respective Netherstones to them, in order to reestablish control over the brain.
 
 Upon arrival at [Wyrm's Lookout](../locations/campsite.md), the brain calls out to the party, forcing them to take shelter within the Astral Prism, where the Dream Guardian reveals his true identity as a mind flayer. Should the party choose to kill the Emperor here, their defenses will cease and the Netherbrain will transform them into mind flayers, resulting in a Game Over.
 
-Once the party confronts the brain in the [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool) after dealing with Gortash and Orin, the brain reveals that it orchestrated the entire series of events leading up to their confrontation. The player character will attempt to dominate the brain with the rejoined Netherstones, but it overwhelms them, prompting the Emperor to force the party into the Astral Prism for safety. The Emperor explains that the brain in its current state is too powerful for any mortal to bring under control again, and that only an illithid has the mental capacity to dominate the brain.
+Once the party confronts the brain in the [Morphic Pool](../locations/morphic-pool.md) after dealing with Gortash and Orin, the brain reveals that it orchestrated the entire series of events leading up to their confrontation. The player character will attempt to dominate the brain with the rejoined Netherstones, but it overwhelms them, prompting the Emperor to force the party into the Astral Prism for safety. The Emperor explains that the brain in its current state is too powerful for any mortal to bring under control again, and that only an illithid has the mental capacity to dominate the brain.
 
 With its free will fully restored once again, the Netherbrain proclaims that it will achieve the Grand Design, rising from beneath the city to reveal itself. It commences a full-scale assault on Baldur's Gate, forcing many tadpoled civilians to transform and commanding the hordes of the Absolute's armies to attack, while simultaneously summoning a fleet of [Nautiloids](../locations/nautiloid.md) to provide additional support. With the help of an illithid, the party manages to battle their way to the brain itself, where the illithid can use the Netherstones to enter the brain's mind and defeat it once and for all.
 
@@ -169,9 +169,9 @@ If choosing to kill the brain, the illithid ally will order the brain to destroy
 
 ## Combat
 
-> Main article: [The Netherbrain/Combat](https://bg3.wiki/wiki/The_Netherbrain/Combat)
+> Main article: [The Netherbrain/Combat](the-netherbrain-combat.md)
 
-The Netherbrain serves as the final boss of Act 3 and of the game. Its defeat marks the end of the main adventure, giving way to the [Endings](https://bg3.wiki/wiki/Endings) and the [Epilogue](https://bg3.wiki/wiki/Epilogue).
+The Netherbrain serves as the final boss of Act 3 and of the game. Its defeat marks the end of the main adventure, giving way to the [Endings](../meta/endings.md) and the [Epilogue](../quests/acts/epilogue.md).
 
 ### Loot
 
@@ -179,18 +179,18 @@ The Netherbrain cannot be looted as the game ends immediately after it is defeat
 
 ## Related literature
 
-- [Accelerated Grand Design](https://bg3.wiki/wiki/Accelerated_Grand_Design)
-- [Elder Brain Domination](https://bg3.wiki/wiki/Elder_Brain_Domination)
-- [Memoir Notes with Recent Addenda](https://bg3.wiki/wiki/Memoir_Notes_with_Recent_Addenda)
-- [Next Steps](https://bg3.wiki/wiki/Next_Steps)
-- [On Illithids, Volume XXVI](https://bg3.wiki/wiki/On_Illithids,_Volume_XXVI)
-- [The Astral Prism Heist](https://bg3.wiki/wiki/The_Astral_Prism_Heist)
+- [Accelerated Grand Design](../items/books/accelerated-grand-design.md)
+- [Elder Brain Domination](../items/books/elder-brain-domination.md)
+- [Memoir Notes with Recent Addenda](../items/books/memoir-notes-with-recent-addenda.md)
+- [Next Steps](../items/books/next-steps.md)
+- [On Illithids, Volume XXVI](../items/books/on-illithids-volume-xxvi.md)
+- [The Astral Prism Heist](../items/books/the-astral-prism-heist.md)
 
 ## Related quests
 
 - [Confront the Elder Brain](../quests/confront-the-elder-brain.md)
-  - [Control the Elder Brain](https://bg3.wiki/wiki/Control_the_Elder_Brain)
-  - [Destroy the Elder Brain](https://bg3.wiki/wiki/Destroy_the_Elder_Brain)
+  - [Control the Elder Brain](../quests/control-the-elder-brain.md)
+  - [Destroy the Elder Brain](../quests/destroy-the-elder-brain.md)
 
 ## Achievements
 
@@ -202,16 +202,16 @@ The Netherbrain cannot be looted as the game ends immediately after it is defeat
 
 ## Notes and references
 
-1. ↑ If the [The Dark Urge](the-dark-urge-origin.md) is played as Origin it is revealed immediately prior to the duel with [Orin](orin.md), that it was in fact the Dark Urge who was responsible for these plans, which the Netherbrain ultimately usurped to its own ends:<br>*"**Narrator**: *You led the cultists of Bhaal and orchstrated the Absolute plot. It was your genius, your cruelty, your design.*"*<br>Later the Netherbrain itself, when speaking to the Dark urge in the [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool), confirms this: *"You think you can atone for giving me my power, child of Bhaal, by destroying me with the Netherstones...."*
+1. ↑ If the [The Dark Urge](the-dark-urge-origin.md) is played as Origin it is revealed immediately prior to the duel with [Orin](orin.md), that it was in fact the Dark Urge who was responsible for these plans, which the Netherbrain ultimately usurped to its own ends:<br>*"**Narrator**: *You led the cultists of Bhaal and orchstrated the Absolute plot. It was your genius, your cruelty, your design.*"*<br>Later the Netherbrain itself, when speaking to the Dark urge in the [Morphic Pool](../locations/morphic-pool.md), confirms this: *"You think you can atone for giving me my power, child of Bhaal, by destroying me with the Netherstones...."*
 2. ↑ 2.0 2.1 Morphic Pool, lines spoken by the Netherbrain when confronted by the Dark Urge and their companions.<br>"*You placed the Crown upon me in the depths of Moonrise Towers, and there I was born."*
 3. ↑ 3.0 3.1 3.2 *"Your plan was devious, your cruelty unparalled. I would have followed it, were your mind not destroyed by your [sister](orin.md)."*
 4. ↑ 4.0 4.1 *"...with you gone, the three pitiful [Chosen](../unsorted/absolute.md) fought like children in your wake. I gave them power to harm one another with, while I crafted my design."*
-5. ↑ [Elder Brain Domination](https://bg3.wiki/wiki/Elder_Brain_Domination) by [Ketheric Thorm](ketheric-thorm.md)
-6. ↑ [Memoir Notes with Recent Addenda](https://bg3.wiki/wiki/Memoir_Notes_with_Recent_Addenda) by [Enver Gortash](enver-gortash.md)
-7. ↑ [Memoir Notes with Recent Addenda](https://bg3.wiki/wiki/Memoir_Notes_with_Recent_Addenda) by [Enver Gortash](enver-gortash.md)
+5. ↑ [Elder Brain Domination](../items/books/elder-brain-domination.md) by [Ketheric Thorm](ketheric-thorm.md)
+6. ↑ [Memoir Notes with Recent Addenda](../items/books/memoir-notes-with-recent-addenda.md) by [Enver Gortash](enver-gortash.md)
+7. ↑ [Memoir Notes with Recent Addenda](../items/books/memoir-notes-with-recent-addenda.md) by [Enver Gortash](enver-gortash.md)
 8. ↑ If the Dark Urge is not chosen as [Origin](../character-creation/origins.md), Orin succeeds in killing them.
-9. ↑ [Accelerated Grand Design](https://bg3.wiki/wiki/Accelerated_Grand_Design) by [Enver Gortash](enver-gortash.md)
-10. ↑ [Memoir Notes with Recent Addenda](https://bg3.wiki/wiki/Memoir_Notes_with_Recent_Addenda) by [Enver Gortash](enver-gortash.md)
-11. ↑ [Next Steps](https://bg3.wiki/wiki/Next_Steps) by [Enver Gortash](enver-gortash.md)
+9. ↑ [Accelerated Grand Design](../items/books/accelerated-grand-design.md) by [Enver Gortash](enver-gortash.md)
+10. ↑ [Memoir Notes with Recent Addenda](../items/books/memoir-notes-with-recent-addenda.md) by [Enver Gortash](enver-gortash.md)
+11. ↑ [Next Steps](../items/books/next-steps.md) by [Enver Gortash](enver-gortash.md)
 12. ↑ 12.0 12.1 Morphic Pool, lines spoken by the Netherbrain when confronted by the party.<br>*"Who do you think told the Chosen about the Astral Prism? Who do you think planted the knowledge of Orpheus' power, and the fear of what it could do? When the Chosen sent my thralls to retrieve the Prism - who do you think let the 'Emperor' slip its leash, knowing it would be the one to bring you to me?"*
-13. ↑ [The Astral Prism Heist](https://bg3.wiki/wiki/The_Astral_Prism_Heist) by [Enver Gortash](enver-gortash.md)
+13. ↑ [The Astral Prism Heist](../items/books/the-astral-prism-heist.md) by [Enver Gortash](enver-gortash.md)

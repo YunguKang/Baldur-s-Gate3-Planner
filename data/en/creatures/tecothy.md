@@ -37,23 +37,23 @@ Mercenary
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Drow](https://bg3.wiki/wiki/Drow)
+[Drow](../races/drow.md)
 
 ### Subrace
 
-[Lolth-sworn drow](https://bg3.wiki/wiki/Lolth-sworn_drow)
+[Lolth-sworn drow](../races/drow.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -107,10 +107,10 @@ Mercenary
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -160,10 +160,10 @@ Mercenary
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -213,10 +213,10 @@ Mercenary
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -240,25 +240,25 @@ Mercenary
 
 `UND_PetrifiedDrow_Drow_Generic`
 
-**Tecothy** is a [Petrified](https://bg3.wiki/wiki/Petrified_(condition)) [drow](https://bg3.wiki/wiki/Drow) ranger in the [Underdark](https://bg3.wiki/wiki/Underdark).
+**Tecothy** is a [Petrified](https://bg3.wiki/wiki/Petrified_(condition)) [drow](../races/drow.md) ranger in the [Underdark](../locations/underdark.md).
 
 ## Involvement
 
 ### Act One
 
-Tecothy and several other drow are [Petrified](https://bg3.wiki/wiki/Petrified) on a battlefield west of the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost). The [Spectator](https://bg3.wiki/wiki/Spectator) can unpetrify them during combat, which causes the drow to become immediately hostile to the party. If the drow are unpetrified after the spectator is killed, the party can interact with them peacefully.
+Tecothy and several other drow are [Petrified](../conditions/petrified.md) on a battlefield west of the [Selûnite Outpost](../locations/selunite-outpost.md). The [Spectator](spectator.md) can unpetrify them during combat, which causes the drow to become immediately hostile to the party. If the drow are unpetrified after the spectator is killed, the party can interact with them peacefully.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -266,22 +266,22 @@ Make a ranged attack with your equipped weapon.
 
 ### Allies
 
-- [Arcagh](https://bg3.wiki/wiki/Arcagh)
-- [Artimezt](https://bg3.wiki/wiki/Artimezt)
-- [Dhourn](https://bg3.wiki/wiki/Dhourn)
-- [Izwae](https://bg3.wiki/wiki/Izwae)
-- [Moy](https://bg3.wiki/wiki/Moy)
+- [Arcagh](arcagh.md)
+- [Artimezt](artimezt.md)
+- [Dhourn](dhourn.md)
+- [Izwae](izwae.md)
+- [Moy](moy.md)
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
 ### Possible extra loot
 
-- [Diluted Oil of Sharpness](https://bg3.wiki/wiki/Diluted_Oil_of_Sharpness)
-- [Drow Poison](https://bg3.wiki/wiki/Drow_Poison)
-- [Gold](https://bg3.wiki/wiki/Gold) (various amounts)
-- [Ruby Ring](https://bg3.wiki/wiki/Ruby_Ring)
-- [Silver Necklace](https://bg3.wiki/wiki/Silver_Necklace)
+- [Diluted Oil of Sharpness](../items/consumables/diluted-oil-of-sharpness.md)
+- [Drow Poison](../items/consumables/drow-poison.md)
+- [Gold](../items/other/gold.md) (various amounts)
+- [Ruby Ring](../equipment/rings/ruby-ring.md)
+- [Silver Necklace](../equipment/amulets/silver-necklace.md)

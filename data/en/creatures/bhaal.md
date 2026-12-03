@@ -39,11 +39,11 @@ Lord of Murder
 
 ### Faction
 
-[Dead Three](https://bg3.wiki/wiki/Dead_Three) & [Cult of the Absolute](../unsorted/absolute.md)
+[Dead Three](../lore/deities/dead-three.md) & [Cult of the Absolute](../unsorted/absolute.md)
 
 ### Family
 
-[The Dark Urge](the-dark-urge-origin.md) (child/creation)<br>[Sarevok Anchev](sarevok-anchev.md) (son)<br>[Helena Anchev](https://bg3.wiki/wiki/Helena_Anchev) (granddaughter)<br>[Orin the Red](https://bg3.wiki/wiki/Orin_the_Red) (granddaughter and great-granddaughter)<br>The [Bhaalspawn](https://bg3.wiki/wiki/Bhaalspawn)
+[The Dark Urge](the-dark-urge-origin.md) (child/creation)<br>[Sarevok Anchev](sarevok-anchev.md) (son)<br>[Helena Anchev](helena-anchev.md) (granddaughter)<br>[Orin the Red](https://bg3.wiki/wiki/Orin_the_Red) (granddaughter and great-granddaughter)<br>The [Bhaalspawn](../unsorted/bhaalspawn.md)
 
 ## Stats
 
@@ -51,7 +51,7 @@ Lord of Murder
 
 [Deity](../lore/deities.md)
 
-**Bhaal** is the [god](../lore/deities.md) of murder, a member of the [Dead Three](https://bg3.wiki/wiki/Dead_Three) and the progenitor of all [Bhaalspawn](https://bg3.wiki/wiki/Bhaalspawn).[1] He is associated with the domain of Death. Bhaal cannot be the deity of a [Cleric](../classes/cleric.md) player character.[2] His worshippers in *Baldur's Gate 3*, the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal), play a prominent role in [Act Three](../quests/acts/act-three.md).
+**Bhaal** is the [god](../lore/deities.md) of murder, a member of the [Dead Three](../lore/deities/dead-three.md) and the progenitor of all [Bhaalspawn](../unsorted/bhaalspawn.md).[1] He is associated with the domain of Death. Bhaal cannot be the deity of a [Cleric](../classes/cleric.md) player character.[2] His worshippers in *Baldur's Gate 3*, the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal), play a prominent role in [Act Three](../quests/acts/act-three.md).
 
 > “ Domination. Slaughter. Mountains of corpses, you standing atop them. You must destroy this world. It is what you were made for. „
 
@@ -61,13 +61,13 @@ Lord of Murder
 
 ### Act Two
 
-[Orin the Red](orin.md) is revealed to be Bhaal's Chosen. In the [Mind Flayer Colony](../locations/mind-flayer-colony.md) underneath [Moonrise Towers](../locations/moonrise-towers.md), Orin is accompanied by [Enver Gortash](enver-gortash.md) and [Ketheric Thorm](ketheric-thorm.md). It is revealed that the Dead Three – [Bane](https://bg3.wiki/wiki/Bane_(deity)), Bhaal, and [Myrkul](https://bg3.wiki/wiki/Myrkul) – have once again formed an alliance to have their chosen create the Cult of the Absolute. Using her [Netherstone](https://bg3.wiki/wiki/Orin's_Netherstone), the Lash of Bhaal, Orin orders the [Netherbrain](the-netherbrain.md) to march the Absolute's armies on [Baldur's Gate](../locations/baldurs-gate.md).
+[Orin the Red](orin.md) is revealed to be Bhaal's Chosen. In the [Mind Flayer Colony](../locations/mind-flayer-colony.md) underneath [Moonrise Towers](../locations/moonrise-towers.md), Orin is accompanied by [Enver Gortash](enver-gortash.md) and [Ketheric Thorm](ketheric-thorm.md). It is revealed that the Dead Three – [Bane](bane-deity.md), Bhaal, and [Myrkul](myrkul.md) – have once again formed an alliance to have their chosen create the Cult of the Absolute. Using her [Netherstone](../items/other/orins-netherstone.md), the Lash of Bhaal, Orin orders the [Netherbrain](the-netherbrain.md) to march the Absolute's armies on [Baldur's Gate](../locations/baldurs-gate.md).
 
 ### Act Three
 
-During the confrontation with Orin at the [Temple of Bhaal](../locations/bhaal-temple.md),[3] she can be told the truth about how [Sarevok Anchev](sarevok-anchev.md) was the one who ordered her mother, [Helena Anchev](https://bg3.wiki/wiki/Helena_Anchev), to kill her when she was young. If so told, she refuses to believe it at first, but the revelation from a successful [Deception](../core-rules/skills/deception.md) or [Religion](../core-rules/skills/religion.md) [check](https://bg3.wiki/wiki/Check) causes her to have a mental breakdown; Bhaal then personally intervenes and transforms a hysterical Orin into the [Slayer](slayer.md).
+During the confrontation with Orin at the [Temple of Bhaal](../locations/bhaal-temple.md),[3] she can be told the truth about how [Sarevok Anchev](sarevok-anchev.md) was the one who ordered her mother, [Helena Anchev](helena-anchev.md), to kill her when she was young. If so told, she refuses to believe it at first, but the revelation from a successful [Deception](../core-rules/skills/deception.md) or [Religion](../core-rules/skills/religion.md) [check](https://bg3.wiki/wiki/Check) causes her to have a mental breakdown; Bhaal then personally intervenes and transforms a hysterical Orin into the [Slayer](slayer.md).
 
-If the Dark Urge is played as [Origin](../character-creation/origins.md), after Orin the Red is defeated, [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) informs the Urge that Bhaal is coming. Several blades appear from Sceleritas's body, seeming to stab through him. Within the reflection of his blood the Avatar of Bhaal appears in the likeness of Sceleritas, except with glowing red eyes and a deep, imposing voice. The Avatar then offers the Urge to become their Chosen, regardless of whether they have been resisting or indulging their urge up to this point.
+If the Dark Urge is played as [Origin](../character-creation/origins.md), after Orin the Red is defeated, [Sceleritas Fel](sceleritas-fel.md) informs the Urge that Bhaal is coming. Several blades appear from Sceleritas's body, seeming to stab through him. Within the reflection of his blood the Avatar of Bhaal appears in the likeness of Sceleritas, except with glowing red eyes and a deep, imposing voice. The Avatar then offers the Urge to become their Chosen, regardless of whether they have been resisting or indulging their urge up to this point.
 
 If the Urge accepts his offer, Bhaal grants the player character the Slayer form if they did not already have it, and allows the player character to pursue controlling the Absolute in the name of Bhaal.
 
@@ -89,14 +89,14 @@ Bhaalist characters in *Baldur's Gate 3* often use names that include their rank
 
 Some ranks observed to exist include:
 
-- *[Invoker](https://bg3.wiki/wiki/Invoker_of_Bhaal)*
-- *[Death's Head](https://bg3.wiki/wiki/Death's_Head_of_Bhaal)*
-- *[Reaper](https://bg3.wiki/wiki/Reaper_of_Bhaal)*
-- *[Night Blade](https://bg3.wiki/wiki/Night_Blade)*
+- *[Invoker](invoker-of-bhaal.md)*
+- *[Death's Head](deaths-head-of-bhaal.md)*
+- *[Reaper](reaper-of-bhaal.md)*
+- *[Night Blade](night-blade.md)*
 
 #### Bhaalspawn
 
-> Main article: [Bhaalspawn](https://bg3.wiki/wiki/Bhaalspawn)
+> Main article: [Bhaalspawn](../unsorted/bhaalspawn.md)
 
 The
 
@@ -116,7 +116,7 @@ Unless the Dark Urge is played as Origin, Orin the Red is Bhaal's "last Chosen s
 
 An unholy assassin is a specially anointed rank of Cultist, achieved by the rare few who can follow the strict murderous rituals to earn it, and win the favour of the overseeing *Murder Tribunal.*
 
-Unholy assassins are able to trade with [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal) in the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal).
+Unholy assassins are able to trade with [Echo of Abazigal](echo-of-abazigal.md) in the [Murder Tribunal](../locations/murder-tribunal.md).
 
 #### The Murder Tribunal
 
@@ -131,64 +131,64 @@ The Cult of Bhaal sometimes employs the spirits of its dead cultists in various 
 - [Amulet of Bhaal](../equipment/amulets/amulet-of-bhaal.md)
 - [Assassin of Bhaal Cowl](../equipment/headwear/assassin-of-bhaal-cowl.md)
 - [Bhaalist Armour](../equipment/armour/bhaalist-armour.md)
-- [Bhaalist Gloves](https://bg3.wiki/wiki/Bhaalist_Gloves)
+- [Bhaalist Gloves](../equipment/handwear/bhaalist-gloves.md)
 - [Bloodthirst](../equipment/weapons/bloodthirst.md)
 
 ## Related literature
 
-- [A is for Azuth, and other Gods III](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_III)
-- [A Promising Candidate](https://bg3.wiki/wiki/A_Promising_Candidate)
-- [Assassin's Instructions](https://bg3.wiki/wiki/Assassin's_Instructions)
-- [Baldur's Gate Temple Of Bhaal](https://bg3.wiki/wiki/Baldur's_Gate_Temple_Of_Bhaal)
-- [Bhaal Cult Resurgence](https://bg3.wiki/wiki/Bhaal_Cult_Resurgence)
-- [Bloodstained Parchment](https://bg3.wiki/wiki/Bloodstained_Parchment)
-- [Capture Orders](https://bg3.wiki/wiki/Capture_Orders)
-- [Concerning Orin the Red](https://bg3.wiki/wiki/Concerning_Orin_the_Red)
-- [Death & Divinity: A Godly Guide](https://bg3.wiki/wiki/Death_&_Divinity:_A_Godly_Guide)
-- [Dinner Planning](https://bg3.wiki/wiki/Dinner_Planning)
-- [Exploits of the Order of Keen Strike](https://bg3.wiki/wiki/Exploits_of_the_Order_of_Keen_Strike)
-- [Grimlark Verse 1](https://bg3.wiki/wiki/Grimlark_Verse_1)
-- [Grimlark Verse 2](https://bg3.wiki/wiki/Grimlark_Verse_2)
-- [Grimlark Verse 3](https://bg3.wiki/wiki/Grimlark_Verse_3)
-- [Grimlark Verse 4](https://bg3.wiki/wiki/Grimlark_Verse_4)
-- [Grimlark Verse 5](https://bg3.wiki/wiki/Grimlark_Verse_5)
-- [Grimlark Verse 6](https://bg3.wiki/wiki/Grimlark_Verse_6)
-- [Legacy Ledger](https://bg3.wiki/wiki/Legacy_Ledger)
-- [Our Enemies' Fate](https://bg3.wiki/wiki/Our_Enemies'_Fate)
-- [Orders from J](https://bg3.wiki/wiki/Orders_from_J)
-- [Parchment (Undercity Ruins)](https://bg3.wiki/wiki/Parchment_(Undercity_Ruins))
-- [Seekers](https://bg3.wiki/wiki/Seekers)
-- [Surveillance Notes](https://bg3.wiki/wiki/Surveillance_Notes)
-- [The Ecstasy of Murder](https://bg3.wiki/wiki/The_Ecstasy_of_Murder)
-- [The Lord of Murder's Songbook](https://bg3.wiki/wiki/The_Lord_of_Murder's_Songbook)
-- [URGENT - Bhaalist Resurgence](https://bg3.wiki/wiki/URGENT_-_Bhaalist_Resurgence)
-- [Wealth Offering to Bhaal](https://bg3.wiki/wiki/Wealth_Offering_to_Bhaal)
+- [A is for Azuth, and other Gods III](../items/books/a-is-for-azuth-and-other-gods-iii.md)
+- [A Promising Candidate](../items/books/a-promising-candidate.md)
+- [Assassin's Instructions](../items/books/assassins-instructions.md)
+- [Baldur's Gate Temple Of Bhaal](../items/books/baldurs-gate-temple-of-bhaal.md)
+- [Bhaal Cult Resurgence](../items/books/bhaal-cult-resurgence.md)
+- [Bloodstained Parchment](../items/books/bloodstained-parchment.md)
+- [Capture Orders](../items/books/capture-orders.md)
+- [Concerning Orin the Red](../items/books/concerning-orin-the-red.md)
+- [Death & Divinity: A Godly Guide](../items/books/death-and-divinity-a-godly-guide.md)
+- [Dinner Planning](../items/books/dinner-planning.md)
+- [Exploits of the Order of Keen Strike](../items/books/exploits-of-the-order-of-keen-strike.md)
+- [Grimlark Verse 1](../items/books/grimlark-verse-1.md)
+- [Grimlark Verse 2](../items/books/grimlark-verse-2.md)
+- [Grimlark Verse 3](../items/books/grimlark-verse-3.md)
+- [Grimlark Verse 4](../items/books/grimlark-verse-4.md)
+- [Grimlark Verse 5](../items/books/grimlark-verse-5.md)
+- [Grimlark Verse 6](../items/books/grimlark-verse-6.md)
+- [Legacy Ledger](../items/books/legacy-ledger.md)
+- [Our Enemies' Fate](../items/books/our-enemies-fate.md)
+- [Orders from J](../items/books/orders-from-j.md)
+- [Parchment (Undercity Ruins)](../items/books/parchment-undercity-ruins.md)
+- [Seekers](../items/books/seekers.md)
+- [Surveillance Notes](../items/books/surveillance-notes.md)
+- [The Ecstasy of Murder](../items/books/the-ecstasy-of-murder.md)
+- [The Lord of Murder's Songbook](../items/books/the-lord-of-murders-songbook.md)
+- [URGENT - Bhaalist Resurgence](../items/books/urgent-bhaalist-resurgence.md)
+- [Wealth Offering to Bhaal](../items/books/wealth-offering-to-bhaal.md)
 
 ## Related characters
 
-- [Abby](https://bg3.wiki/wiki/Abby)
-- [Barnz](https://bg3.wiki/wiki/Barnz)
-- [Blythe](https://bg3.wiki/wiki/Blythe)
-- [Cilarea](https://bg3.wiki/wiki/Cilarea)
-- [Cirian](https://bg3.wiki/wiki/Cirian)
-- [Dogaletto](https://bg3.wiki/wiki/Dogaletto)
-- [Echo of Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal)
-- [Echo of Amelyssan](https://bg3.wiki/wiki/Echo_of_Amelyssan)
-- [Echo of Illasera](https://bg3.wiki/wiki/Echo_of_Illasera)
-- [Echo of Sendai](https://bg3.wiki/wiki/Echo_of_Sendai)
-- [Elda](https://bg3.wiki/wiki/Elda_(Night_Blade))
-- [Fallen Bhaalspawn](https://bg3.wiki/wiki/Fallen_Bhaalspawn)
-- [Farslayer of Bhaal Ghislev](https://bg3.wiki/wiki/Ghislev)
-- [Grimlark](https://bg3.wiki/wiki/Grimlark)
-- [Helena Anchev](https://bg3.wiki/wiki/Helena_Anchev)
-- [Kevo Phogge](https://bg3.wiki/wiki/Kevo_Phogge)
-- [Kryss](https://bg3.wiki/wiki/Kryss)
+- [Abby](abby.md)
+- [Barnz](barnz.md)
+- [Blythe](blythe.md)
+- [Cilarea](cilarea.md)
+- [Cirian](cirian.md)
+- [Dogaletto](dogaletto.md)
+- [Echo of Abazigal](echo-of-abazigal.md)
+- [Echo of Amelyssan](echo-of-amelyssan.md)
+- [Echo of Illasera](echo-of-illasera.md)
+- [Echo of Sendai](echo-of-sendai.md)
+- [Elda](elda-night-blade.md)
+- [Fallen Bhaalspawn](fallen-bhaalspawn.md)
+- [Farslayer of Bhaal Ghislev](ghislev.md)
+- [Grimlark](grimlark.md)
+- [Helena Anchev](helena-anchev.md)
+- [Kevo Phogge](kevo-phogge.md)
+- [Kryss](kryss.md)
 - [Orin the Red](orin.md)
-- [Phylle](https://bg3.wiki/wiki/Phylle)
+- [Phylle](phylle.md)
 - [Sarevok Anchev](sarevok-anchev.md)
-- [Spaulder](https://bg3.wiki/wiki/Spaulder)
-- [Strangler Luke](https://bg3.wiki/wiki/Luke)
-- [Velki](https://bg3.wiki/wiki/Velki)
+- [Spaulder](spaulder.md)
+- [Strangler Luke](luke.md)
+- [Velki](velki.md)
 
 ## Related locations
 

@@ -39,29 +39,29 @@ Female
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Rogue](https://bg3.wiki/wiki/Rogue)
+[Rogue](../classes/rogue.md)
 
 - Balanced
 
@@ -113,7 +113,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -137,19 +137,19 @@ Female
 
 `None`
 
-**Li'l Fezmor** is a member of Fetcher's Brats within the [Guild](https://bg3.wiki/wiki/Guild).
+**Li'l Fezmor** is a member of Fetcher's Brats within the [Guild](../lore/the-guild.md).
 
 ## Involvement
 
-Fezmore is inside the [Guildhall](https://bg3.wiki/wiki/Guildhall). She replaces [Mol](https://bg3.wiki/wiki/Mol), if Mol does not survive [Act One](https://bg3.wiki/wiki/Act_One), however she does not act as a trader.
+Fezmore is inside the [Guildhall](../locations/guildhall.md). She replaces [Mol](mol.md), if Mol does not survive [Act One](../quests/acts/act-one.md), however she does not act as a trader.
 
 > “ I'm giving you a chance to prove you're not a total dunce. „
 
-— Li'l Fezmor, berating [Happy Hands](https://bg3.wiki/wiki/Happy_Hands)
+— Li'l Fezmor, berating [Happy Hands](happy-hands.md)
 
 ## Idle banter
 
-Li'l Fezmor occassionally chats with [Floridor](https://bg3.wiki/wiki/Floridor):
+Li'l Fezmor occassionally chats with [Floridor](floridor.md):
 
 [1]
 
@@ -187,7 +187,7 @@ Li'l Fezmor occassionally chats with [Floridor](https://bg3.wiki/wiki/Floridor):
 -
   - **Floridor**: Son of a lich! All right, start over, then.
 
-Li'l Fezmor will also occassionally chat with [Happy Hands](https://bg3.wiki/wiki/Happy_Hands):
+Li'l Fezmor will also occassionally chat with [Happy Hands](happy-hands.md):
 
 [2]
 

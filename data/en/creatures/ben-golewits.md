@@ -29,21 +29,21 @@ wiki_categories:
 
 ### Family
 
-[Marpha Golewits](https://bg3.wiki/wiki/Marpha_Golewits) (wife)<br>[Cinta Golewits](https://bg3.wiki/wiki/Cinta_Golewits) (daughter)
+[Marpha Golewits](marpha-golewits.md) (wife)<br>[Cinta Golewits](cinta-golewits.md) (daughter)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -97,7 +97,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -147,7 +147,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -197,7 +197,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -221,7 +221,7 @@ wiki_categories:
 
 `ST_Fruits_Small`
 
-**Ben Golewits** is a [Human](https://bg3.wiki/wiki/Human) refugee living in [Arfur's Mansion](https://bg3.wiki/wiki/Arfur%27s_Mansion) in [Act Three](https://bg3.wiki/wiki/Act_Three). He is inside the house along with his wife [Marpha](https://bg3.wiki/wiki/Marpha_Golewits) and daughter [Cinta](https://bg3.wiki/wiki/Cinta_Golewits).
+**Ben Golewits** is a [Human](../races/human.md) refugee living in [Arfur's Mansion](../locations/arfurs-mansion.md) in [Act Three](../quests/acts/act-three.md). He is inside the house along with his wife [Marpha](marpha-golewits.md) and daughter [Cinta](cinta-golewits.md).
 
 > “ We've got nowhere else to go, you heartless sod! „
 
@@ -231,23 +231,23 @@ wiki_categories:
 
 ### Act Three
 
-Ben Golewits is in a mansion in [Rivington](https://bg3.wiki/wiki/Rivington). He states he and his family have nowhere else to stay due to the influx of refugees at [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). Outside the mansion, the landlord [Arfur Gregorio](https://bg3.wiki/wiki/Arfur_Gregorio) has hired mercenaries from the [Guild](https://bg3.wiki/wiki/Guild) led by [Zenovia Dawg](https://bg3.wiki/wiki/Zenovia_Dawg). He plans to evict the family from his home. A party member can convince or force Arfur to allow them refuge, or offer the refugees 100 [Gold](https://bg3.wiki/wiki/Gold) to stay elsewhere.
+Ben Golewits is in a mansion in [Rivington](../locations/rivington.md). He states he and his family have nowhere else to stay due to the influx of refugees at [Baldur's Gate](../locations/baldurs-gate.md). Outside the mansion, the landlord [Arfur Gregorio](arfur-gregorio.md) has hired mercenaries from the [Guild](../lore/the-guild.md) led by [Zenovia Dawg](zenovia-dawg.md). He plans to evict the family from his home. A party member can convince or force Arfur to allow them refuge, or offer the refugees 100 [Gold](../items/other/gold.md) to stay elsewhere.
 
 Persuading Arfur to allow the Ben and his family to stay in the mansion earns the following inspiration:
 
-- [Finders Keepers](https://bg3.wiki/wiki/Urchin#Finders_Keepers) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
-- [Needs of the Many](https://bg3.wiki/wiki/Acolyte#Needs_of_the_Many) ([Acolyte](https://bg3.wiki/wiki/Acolyte) background)
-- [Securing Hospitality](https://bg3.wiki/wiki/Folk_Hero#Securing_Hospitality) ([Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background)
+- [Finders Keepers](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background)
+- [Needs of the Many](../backgrounds/acolyte.md) ([Acolyte](../backgrounds/acolyte.md) background)
+- [Securing Hospitality](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background)
 
 Ending the dispute with any outcome earns the inspiration:
 
-- [Exerting Judgement](https://bg3.wiki/wiki/Noble#Exerting_Judgement) ([Noble](https://bg3.wiki/wiki/Noble) background)
+- [Exerting Judgement](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background)
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 

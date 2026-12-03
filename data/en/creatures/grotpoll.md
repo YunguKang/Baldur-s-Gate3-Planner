@@ -35,21 +35,21 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
@@ -219,7 +219,7 @@ Male
 
 `BG_Commoner`
 
-**Saer Grotpoll** is a high elven character, a Baldurian in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Saer Grotpoll** is a high elven character, a Baldurian in [Act Three](../quests/acts/act-three.md).
 
 > “ Baldurians! Stand with me against this tide that threatens to overwhelm us. „
 
@@ -227,15 +227,15 @@ Male
 
 ## Involvement
 
-Saer Grotpoll is in Rivington, near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn) at ([Rivington](https://bg3.wiki/wiki/Rivington) X: 44 Y: -103). He is trying to draw everyone's attention (mostly to himself) by shouting out his indignation with hundreds of refugees who temporarily reside around Baldur's Gate, trying to find safety from the armies of the Absolute.
+Saer Grotpoll is in Rivington, near the [Requisitioned Barn](../locations/requisitioned-barn.md) at ([Rivington](../locations/rivington.md) X: 44 Y: -103). He is trying to draw everyone's attention (mostly to himself) by shouting out his indignation with hundreds of refugees who temporarily reside around Baldur's Gate, trying to find safety from the armies of the Absolute.
 
-[Fist Lochan](https://bg3.wiki/wiki/Lochan) nearby tries to bring him to reason, however, without any success.
+[Fist Lochan](lochan.md) nearby tries to bring him to reason, however, without any success.
 
 When spoken to, Saer Grotpoll calls the player character 'another visitor'.
 
-If the player character is a Baldurian themselves (for example, a [Human](https://bg3.wiki/wiki/Human) or a [High Elf](https://bg3.wiki/wiki/High_Elf) custom origin, or [Karlach](https://bg3.wiki/wiki/Karlach), [Astarion](https://bg3.wiki/wiki/Astarion) or [Shadowheart](https://bg3.wiki/wiki/Shadowheart)), they have several additional dialogue options to counter Grotpoll's rumblings, including the line about his own accent that betrays himself being from Rivington rather then a 'pure' Baldurian (using this line brings approval from [Astarion](https://bg3.wiki/wiki/Astarion), [Karlach](https://bg3.wiki/wiki/Karlach) and [Jaheira](https://bg3.wiki/wiki/Jaheira)).
+If the player character is a Baldurian themselves (for example, a [Human](../races/human.md) or a [High Elf](../races/elf.md) custom origin, or [Karlach](karlach.md), [Astarion](astarion.md) or [Shadowheart](shadowheart.md)), they have several additional dialogue options to counter Grotpoll's rumblings, including the line about his own accent that betrays himself being from Rivington rather then a 'pure' Baldurian (using this line brings approval from [Astarion](astarion.md), [Karlach](karlach.md) and [Jaheira](jaheira.md)).
 
-If the player character is a custom origin who clearly is not a native-born of Baldur's Gate (like a [Drow](https://bg3.wiki/wiki/Drow)), they have an option to make a DC 15 [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check) to convince him.
+If the player character is a custom origin who clearly is not a native-born of Baldur's Gate (like a [Drow](../races/drow.md)), they have an option to make a DC 15 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md) to convince him.
 
 However, even any of these do not change Grotpoll's opinion or tamp down his temper.
 

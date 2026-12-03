@@ -36,11 +36,11 @@ wiki_categories:
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Phase spider](https://bg3.wiki/wiki/Phase_spider)
+[Phase spider](../races/phase-spider.md)
 
 - Balanced
 - Explorer
@@ -86,9 +86,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Explorer Difficulty Stats
 
@@ -130,9 +130,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Tactician Difficulty Stats
 
@@ -174,15 +174,15 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
-**Phase Spiderlings** are a type of [monstrosity](https://bg3.wiki/wiki/Monstrosity) and [phase spider](https://bg3.wiki/wiki/Phase_spider) creature in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Phase Spiderlings** are a type of [monstrosity](monstrosity.md) and [phase spider](../races/phase-spider.md) creature in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## About
 
-Phase Spiderlings are hatched from the small spider eggs near the [Phase Spider Matriarch](https://bg3.wiki/wiki/Phase_Spider_Matriarch) in the [Whispering Depths](https://bg3.wiki/wiki/Whispering_Depths). Three egg clusters with six eggs each are scattered throughout the [Phase Spider Matriarch](https://bg3.wiki/wiki/Phase_Spider_Matriarch) arena, which the matriarch can cause to hatch.
+Phase Spiderlings are hatched from the small spider eggs near the [Phase Spider Matriarch](phase-spider-matriarch.md) in the [Whispering Depths](../locations/whispering-depths.md). Three egg clusters with six eggs each are scattered throughout the [Phase Spider Matriarch](phase-spider-matriarch.md) arena, which the matriarch can cause to hatch.
 
 The eggs can be destroyed before the spiderlings hatch.
 
@@ -190,13 +190,13 @@ The eggs can be destroyed before the spiderlings hatch.
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Phase_Spiderling)) (Action)
+[Bite](../features/actions/bite-phase-spiderling.md) (Action)
 
 Bite a target.
 
 - Melee: 1.5 m (5 ft)
 
-[Ethereal Jaunt](https://bg3.wiki/wiki/Ethereal_Jaunt) (Bonus Action)
+[Ethereal Jaunt](../features/actions/ethereal-jaunt.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
@@ -205,4 +205,4 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 ## Notes
 
-- On [Tactician](https://bg3.wiki/wiki/Tactician) difficulty, phase spiderlings gain +1 bonuses to [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity). This improvement does not significantly affect their combat statistics, as it brings their respective ability scores to odd numbers.
+- On [Tactician](../core-rules/difficulty.md) difficulty, phase spiderlings gain +1 bonuses to [Strength](../core-rules/abilities/strength.md) and [Dexterity](../core-rules/abilities/dexterity.md). This improvement does not significantly affect their combat statistics, as it brings their respective ability scores to odd numbers.

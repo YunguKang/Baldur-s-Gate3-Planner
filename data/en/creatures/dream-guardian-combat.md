@@ -19,7 +19,7 @@ wiki_categories:
 
 # Dream Guardian/Combat
 
-| [Overview<br>The Emperor](https://bg3.wiki/wiki/The_Emperor) | [Combat<br>The Emperor](https://bg3.wiki/wiki/The_Emperor/Combat) | [Overview<br>Dream Guardian](https://bg3.wiki/wiki/Dream_Guardian) | Combat<br>Dream Guardian |
+| [Overview<br>The Emperor](the-emperor.md) | [Combat<br>The Emperor](the-emperor-combat.md) | [Overview<br>Dream Guardian](dream-guardian.md) | Combat<br>Dream Guardian |
 |---|---|---|---|
 
 ## Dream Guardian
@@ -31,11 +31,11 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 - Balanced
 - Explorer
@@ -89,9 +89,9 @@ wiki_categories:
 
 ## Features
 
-- [**Charm**](https://bg3.wiki/wiki/Charm)Can [charm](https://bg3.wiki/wiki/Charmed_(condition)) an attacking enemy, preventing further attacks until their next turn.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Charm**](../features/passive/charm.md)Can [charm](../conditions/charmed.md) an attacking enemy, preventing further attacks until their next turn.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -141,9 +141,9 @@ wiki_categories:
 
 ## Features
 
-- [**Charm**](https://bg3.wiki/wiki/Charm)Can [charm](https://bg3.wiki/wiki/Charmed_(condition)) an attacking enemy, preventing further attacks until their next turn.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Charm**](../features/passive/charm.md)Can [charm](../conditions/charmed.md) an attacking enemy, preventing further attacks until their next turn.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -193,9 +193,9 @@ wiki_categories:
 
 ## Features
 
-- [**Charm**](https://bg3.wiki/wiki/Charm)Can [charm](https://bg3.wiki/wiki/Charmed_(condition)) an attacking enemy, preventing further attacks until their next turn.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Charm**](../features/passive/charm.md)Can [charm](../conditions/charmed.md) an attacking enemy, preventing further attacks until their next turn.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -299,89 +299,89 @@ wiki_categories:
 
 `None`
 
-This page focuses on the [Dream Guardian's](https://bg3.wiki/wiki/Dream_Guardian) behaviour during turn-based combat gameplay.
+This page focuses on the [Dream Guardian's](dream-guardian.md) behaviour during turn-based combat gameplay.
 
 ## Attacks and actions
 
-[Fleeting Dream](https://bg3.wiki/wiki/Fleeting_Dream) (Bonus Action + Level 2 Spell Slot)
+[Fleeting Dream](../spells/level-2/fleeting-dream.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Spear +2](https://bg3.wiki/wiki/Spear_%2B2)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Spear +2](../equipment/weapons/spear-plus-2.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Psionic Suggestion: Drop](https://bg3.wiki/wiki/Psionic_Suggestion:_Drop) (Action)
+[Psionic Suggestion: Drop](../spells/level-1/psionic-suggestion-drop.md) (Action)
 
 Command a creature to drop its weapon on its turn and do nothing else.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Psionic Suggestion: Flee](https://bg3.wiki/wiki/Psionic_Suggestion:_Flee) (Action)
+[Psionic Suggestion: Flee](../spells/level-1/psionic-suggestion-flee.md) (Action)
 
 Command a creature to flee from you on its turn and do nothing else.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Psionic Suggestion: Grovel](https://bg3.wiki/wiki/Psionic_Suggestion:_Grovel) (Action)
+[Psionic Suggestion: Grovel](../spells/level-1/psionic-suggestion-grovel.md) (Action)
 
-Command a creature to fall [Prone](https://bg3.wiki/wiki/Prone) immediately and do nothing else.
+Command a creature to fall [Prone](../conditions/prone.md) immediately and do nothing else.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Psionic Suggestion: Halt](https://bg3.wiki/wiki/Psionic_Suggestion:_Halt) (Action)
+[Psionic Suggestion: Halt](../spells/level-1/psionic-suggestion-halt.md) (Action)
 
-Command a creature to fall [Prone](https://bg3.wiki/wiki/Prone) on its turn and do nothing else.
+Command a creature to fall [Prone](../conditions/prone.md) on its turn and do nothing else.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Psionic Suggestion: Hush](https://bg3.wiki/wiki/Psionic_Suggestion:_Hush) (Action)
+[Psionic Suggestion: Hush](../spells/level-1/psionic-suggestion-hush.md) (Action)
 
-[Silence](https://bg3.wiki/wiki/Silenced) a creature with a psionic command.
+[Silence](../conditions/silenced.md) a creature with a psionic command.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action) – [Spear +2](https://bg3.wiki/wiki/Spear_%2B2)
+[Rush Attack](../features/actions/rush-attack.md) (Action) – [Spear +2](../equipment/weapons/spear-plus-2.md)
 
-Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance).
+Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](../conditions/off-balance.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Tactician Only
 
-[Mind Flayer Domination](https://bg3.wiki/wiki/Mind_Flayer_Domination) (Action)
+[Mind Flayer Domination](../spells/level-4/mind-flayer-domination.md) (Action)
 
 Dominate a nearby humanoid. Allies are unaffected.
 
-Each time the dominated creature takes damage, it may repeat the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against your domination.
+Each time the dominated creature takes damage, it may repeat the [Saving Throw](../core-rules/saving-throws.md) against your domination.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ## Encounter details
 
-The [Dream Guardian](https://bg3.wiki/wiki/Dream_Guardian) will only appear in combat during the final battle [Atop the Netherbrain](https://bg3.wiki/wiki/Confront_the_Elder_Brain#Atop_the_Netherbrain) if the party chose to side with [Orpheus](https://bg3.wiki/wiki/Orpheus) rather than [the Emperor](https://bg3.wiki/wiki/The_Emperor). At the start of combat, the Emperor will summon four Dream Guardians to fight alongside him.
+The [Dream Guardian](dream-guardian.md) will only appear in combat during the final battle [Atop the Netherbrain](../quests/confront-the-elder-brain.md) if the party chose to side with [Orpheus](orpheus.md) rather than [the Emperor](the-emperor.md). At the start of combat, the Emperor will summon four Dream Guardians to fight alongside him.
 
-The Dream Guardians typically spend their turn using a variant of **Psionic Suggestion** (a unique spell similar to [Command](https://bg3.wiki/wiki/Command)) to control the party's actions and [Fleeting Dream](https://bg3.wiki/wiki/Fleeting_Dream) to reposition themselves.
+The Dream Guardians typically spend their turn using a variant of **Psionic Suggestion** (a unique spell similar to [Command](../spells/level-1/command.md)) to control the party's actions and [Fleeting Dream](../spells/level-2/fleeting-dream.md) to reposition themselves.
 
 ## Tactics
 
-The Dream Guardians' low number of hit points make them very vulnerable to high damage spells and attacks that can take them out before they begin using Psionic Suggestion to interfere with the party. Area of Effect spells and attacks such as [Chain Lightning](https://bg3.wiki/wiki/Chain_Lightning) or [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets) can kill several of them in a single turn.
+The Dream Guardians' low number of hit points make them very vulnerable to high damage spells and attacks that can take them out before they begin using Psionic Suggestion to interfere with the party. Area of Effect spells and attacks such as [Chain Lightning](../spells/level-6/chain-lightning.md) or [Arrow of Many Targets](../items/consumables/arrow-of-many-targets.md) can kill several of them in a single turn.
 
-Alternatively, the party can use [Heroes' Feast](https://bg3.wiki/wiki/Heroes%27_Feast) before ascending the Brain Stem, since its [Advantage](https://bg3.wiki/wiki/Advantage) on Wisdom saving throws counteracts Psionic Suggestion.
+Alternatively, the party can use [Heroes' Feast](../spells/level-6/heroes-feast.md) before ascending the Brain Stem, since its [Advantage](../core-rules/advantage.md) on Wisdom saving throws counteracts Psionic Suggestion.
 
-On Tactician or Honour mode, the party should be wary of summoning any Humanoid allies via [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) since the Dream Guardians will often attempt to gain control of them with [Mind Flayer Domination](https://bg3.wiki/wiki/Mind_Flayer_Domination).
+On Tactician or Honour mode, the party should be wary of summoning any Humanoid allies via [Gather Your Allies](../features/actions/gather-your-allies-class-action.md) since the Dream Guardians will often attempt to gain control of them with [Mind Flayer Domination](../spells/level-4/mind-flayer-domination.md).
 
 ## Notes
 
@@ -391,7 +391,7 @@ On Tactician or Honour mode, the party should be wary of summoning any Humanoid 
 
 ## Loot
 
-- [Dreamsome Boots](https://bg3.wiki/wiki/Dreamsome_Boots)
-- [Dreamwalker Plate](https://bg3.wiki/wiki/Dreamwalker_Plate)
-- [Metallic Gloves](https://bg3.wiki/wiki/Metallic_Gloves_(Dream_Guardian))
-- [Spear +2](https://bg3.wiki/wiki/Spear_%2B2)
+- [Dreamsome Boots](../equipment/footwear/dreamsome-boots.md)
+- [Dreamwalker Plate](../equipment/armour/dreamwalker-plate.md)
+- [Metallic Gloves](../equipment/handwear/metallic-gloves-dream-guardian.md)
+- [Spear +2](../equipment/weapons/spear-plus-2.md)

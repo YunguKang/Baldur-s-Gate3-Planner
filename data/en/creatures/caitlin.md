@@ -36,15 +36,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,7 +148,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -198,7 +198,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -222,7 +222,7 @@ Female
 
 `None`
 
-**Caitlin** is a patron at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Caitlin** is a patron at the [Elfsong Tavern](../locations/elfsong-tavern.md) in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ You want the who's who and the what's what? Speak to Carys. She's always got the best goss - none of it's been wrong yet. „
 
@@ -232,9 +232,9 @@ Female
 
 ### Act Three
 
-Caitlin can be encountered at the Elfsong Tavern in the [Lower City](https://bg3.wiki/wiki/Lower_City), asking [Carys](https://bg3.wiki/wiki/Carys) for the latest gossip from the [Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette). Carys warns the party to be wary of Caitlin, who she describes as an "awful liar".
+Caitlin can be encountered at the Elfsong Tavern in the [Lower City](../locations/lower-city.md), asking [Carys](carys.md) for the latest gossip from the [Baldur's Mouth Gazette](../items/other/baldurs-mouth-gazette.md). Carys warns the party to be wary of Caitlin, who she describes as an "awful liar".
 
-If [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) is defeated, Caitlin leaves and cannot be interacted with again. However, Carys still tells the party not to "believe Cait over there" even though she is no longer around.
+If [Enver Gortash](enver-gortash.md) is defeated, Caitlin leaves and cannot be interacted with again. However, Carys still tells the party not to "believe Cait over there" even though she is no longer around.
 
 ## Idle banter
 
@@ -245,9 +245,9 @@ If [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) is defeated, Caitlin lea
 -
   - **Carys**: Afraid not - both the gossip *and* the Gazette have been drier than the Anauroch recently.
 -
-  - **Caitlin**: It's a shame, [Ettvard](https://bg3.wiki/wiki/Ettvard_Needle) used to do *such* a good job running the Gazette.
+  - **Caitlin**: It's a shame, [Ettvard](ettvard-needle.md) used to do *such* a good job running the Gazette.
 -
-  - **Carys**: But these days it's hard to tell if I'm reading the Baldur's Mouth or [Gortash's](https://bg3.wiki/wiki/Enver_Gortash) diary!
+  - **Carys**: But these days it's hard to tell if I'm reading the Baldur's Mouth or [Gortash's](enver-gortash.md) diary!
 -
   - **Caitlin**: Oh, come now, Carys, the broadsheet isn't *that* bad.
 -
@@ -260,7 +260,7 @@ If [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) is defeated, Caitlin lea
 -
   - **Carys**: Hah! Not of late - unless you want more lordly boot-licking - *straight from the Baldur's Mouth!*
 -
-  - **Caitlin**: What about [Estra's](https://bg3.wiki/wiki/Estra_Stir) column? She always has something juicy in the Gazette.
+  - **Caitlin**: What about [Estra's](estra-stir.md) column? She always has something juicy in the Gazette.
 -
   - **Carys**: Even Estra's column has been lacking sauce of late... It's a real shame. It's not what it used to be, the Baldur's Mouth. Not at all.
 

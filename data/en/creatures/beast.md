@@ -37,8 +37,8 @@ Alioramus are a type of dinosaur beast found in the jungles of [Chult](https://f
 
 **Alioramus in Baldur's Gate 3**
 
-- [Chult Alioramus](https://bg3.wiki/wiki/Chult_Alioramus)
-- [Chult Alioramus Colossa](https://bg3.wiki/wiki/Chult_Alioramus_Colossa)
+- [Chult Alioramus](chult-alioramus.md)
+- [Chult Alioramus Colossa](chult-alioramus-colossa.md)
 
 ### Badger
 
@@ -52,7 +52,7 @@ Badgers are burrowing beasts characterized by white stripes, giant claws, and se
 
 **Badgers in Baldur's Gate 3**
 
-- [Postmaster Badger](https://bg3.wiki/wiki/Postmaster_Badger)
+- [Postmaster Badger](postmaster-badger.md)
 
 ### Bat
 
@@ -76,9 +76,9 @@ Birds are winged creatures with feathers and a lightweight body that allow them 
 
 **Birds in Baldur's Gate 3**
 
-- [Blue Jay](https://bg3.wiki/wiki/Blue_Jay)
-- [Commander Lightfeather](https://bg3.wiki/wiki/Commander_Lightfeather)
-- [Dishevelled Chicken](https://bg3.wiki/wiki/Dishevelled_Chicken)
+- [Blue Jay](blue-jay.md)
+- [Commander Lightfeather](commander-lightfeather.md)
+- [Dishevelled Chicken](dishevelled-chicken.md)
 
 ### Boar
 
@@ -92,11 +92,11 @@ Boar are the wild cousins of the domesticated pig. They frequently use their tus
 
 **Boar in Baldur's Gate 3**
 
-- [Scared Boar](https://bg3.wiki/wiki/Scared_Boar)
-- [Tusk](https://bg3.wiki/wiki/Tusk)
-- [Verres](https://bg3.wiki/wiki/Verres)
-- [Verres Calamitosus](https://bg3.wiki/wiki/Verres_Calamitosus)
-- [Verres Major](https://bg3.wiki/wiki/Verres_Major)
+- [Scared Boar](scared-boar.md)
+- [Tusk](tusk.md)
+- [Verres](verres.md)
+- [Verres Calamitosus](verres-calamitosus.md)
+- [Verres Major](verres-major.md)
 
 ### Crab
 
@@ -110,8 +110,8 @@ Crabs are multi-legged crustaceans that live in the sea and sport an armoured sh
 
 **Crabs in Baldur's Gate 3**
 
-- [Armoured Crab](https://bg3.wiki/wiki/Armoured_Crab)
-- [Conjured Crab](https://bg3.wiki/wiki/Conjured_Crab)
+- [Armoured Crab](armoured-crab.md)
+- [Conjured Crab](conjured-crab.md)
 
 ### Displacer beast
 
@@ -125,8 +125,8 @@ Displacer beast are cat-like, six-legged magical creatures with a pair of tentac
 
 **Displacer beasts in Baldur's Gate 3**
 
-- [Nessa](https://bg3.wiki/wiki/Nessa)
-- [Shadow-Whiskers](https://bg3.wiki/wiki/Shadow-Whiskers)
+- [Nessa](nessa.md)
+- [Shadow-Whiskers](shadow-whiskers.md)
 
 ### Frog
 
@@ -140,8 +140,8 @@ Frogs are carnivorous, amphibious creatures that dwell in a variety of climates 
 
 **Frogs in Baldur's Gate 3**
 
-- [Addled Frog](https://bg3.wiki/wiki/Addled_Frog)
-- [Conjured Frog](https://bg3.wiki/wiki/Conjured_Frog)
+- [Addled Frog](addled-frog.md)
+- [Conjured Frog](conjured-frog.md)
 
 ### Giant Eagle
 
@@ -155,7 +155,7 @@ Giant Eagle are large carnivorous birds with much larger wingspans. Unlike regul
 
 **Giant eagles in Baldur's Gate 3**
 
-- [Ancient Giant Eagle](https://bg3.wiki/wiki/Ancient_Giant_Eagle)
+- [Ancient Giant Eagle](ancient-giant-eagle.md)
 
 ### Hyena
 
@@ -169,8 +169,8 @@ Hyenas are canine-like creatures, but are significantly more feral than dogs. Th
 
 **Hyena in Baldur's Gate 3**
 
-- [Bloated Hyena](https://bg3.wiki/wiki/Bloated_Hyena)
-- [Hyena (Shadow-Cursed Lands)](https://bg3.wiki/wiki/Hyena_(Shadow-Cursed_Lands))
+- [Bloated Hyena](bloated-hyena.md)
+- [Hyena (Shadow-Cursed Lands)](hyena-shadow-cursed-lands.md)
 
 ### Rat
 
@@ -184,10 +184,10 @@ Rats are small rodent creatures that typically reside in sewers, or places with 
 
 **Rats in Baldur's Gate 3**
 
-- [Cranium Rat](https://bg3.wiki/wiki/Cranium_Rat)
-- [Giant Rat](https://bg3.wiki/wiki/Giant_Rat)
-- [Necrotic Rat](https://bg3.wiki/wiki/Necrotic_Rat)
-- [Soporific Rat](https://bg3.wiki/wiki/Soporific_Rat)
+- [Cranium Rat](cranium-rat.md)
+- [Giant Rat](giant-rat.md)
+- [Necrotic Rat](necrotic-rat.md)
+- [Soporific Rat](soporific-rat.md)
 
 ### Raven
 
@@ -201,11 +201,11 @@ Ravens are relatively larger and more intelligent versions of birds; they have b
 
 **Ravens in Baldur's Gate 3**
 
-- [Corvus](https://bg3.wiki/wiki/Corvus)
-- [Corvus Celer](https://bg3.wiki/wiki/Corvus_Celer)
-- [Corvus Major](https://bg3.wiki/wiki/Corvus_Major)
-- [Quothe](https://bg3.wiki/wiki/Quothe)
-- [Raven (white)](https://bg3.wiki/wiki/Raven_(white))
+- [Corvus](corvus.md)
+- [Corvus Celer](corvus-celer.md)
+- [Corvus Major](corvus-major.md)
+- [Quothe](quothe.md)
+- [Raven (white)](raven-white.md)
 - [Shadow-Cursed Raven](shadow-cursed-raven.md)
 
 ### Spider
@@ -220,15 +220,15 @@ Spiders are eight-legged invertebrates that are characterized by their many legs
 
 **Spiders in Baldur's Gate 3**
 
-- [Aggressive Crag Spider](https://bg3.wiki/wiki/Aggressive_Crag_Spider)
-- [Aranea](https://bg3.wiki/wiki/Aranea)
-- [Aranea Major](https://bg3.wiki/wiki/Aranea_Major)
-- [Aranea Aculeata](https://bg3.wiki/wiki/Aranea_Aculeata)
-- [Combustion Belly Spiderling](https://bg3.wiki/wiki/Combustion_Belly_Spiderling)
+- [Aggressive Crag Spider](aggressive-crag-spider.md)
+- [Aranea](aranea.md)
+- [Aranea Major](aranea-major.md)
+- [Aranea Aculeata](aranea-aculeata.md)
+- [Combustion Belly Spiderling](combustion-belly-spiderling.md)
 - [Crag Spider](crag-spider.md)
-- [Larger Giant Spider](https://bg3.wiki/wiki/Larger_Giant_Spider)
-- [Smaller Giant Spider](https://bg3.wiki/wiki/Smaller_Giant_Spider)
-- [Sword Spider](https://bg3.wiki/wiki/Sword_Spider)
+- [Larger Giant Spider](larger-giant-spider.md)
+- [Smaller Giant Spider](smaller-giant-spider.md)
+- [Sword Spider](sword-spider.md)
 
 ### Wolf
 
@@ -242,30 +242,30 @@ Wolves are wilder, larger versions of dogs. Although some of them can be loners,
 
 **Wolves in Baldur's Gate 3**
 
-- [Lupus](https://bg3.wiki/wiki/Lupus)
-- [Lupus Major](https://bg3.wiki/wiki/Lupus_Major)
-- [Lupus Optumus](https://bg3.wiki/wiki/Lupus_Optumus)
+- [Lupus](lupus.md)
+- [Lupus Major](lupus-major.md)
+- [Lupus Optumus](lupus-optumus.md)
 - [Dire Wolf](dire-wolf.md)
-- [Dire Wolf (wild shape)](https://bg3.wiki/wiki/Dire_Wolf_(wild_shape))
+- [Dire Wolf (wild shape)](dire-wolf-wild-shape.md)
 
 ### Other beasts
 
-- [Cat](https://bg3.wiki/wiki/Cat_(wild_shape))
-- [Chicken](https://bg3.wiki/wiki/Chicken)
+- [Cat](cat-wild-shape.md)
+- [Chicken](../races/chicken.md)
 - [Deep Rothé](deep-rothe.md)
 - [Dilophosaurus](dilophosaurus.md)
 - [Dog](dog.md)
 - [Owlbear](owlbear.md)
 - [Ox](../races/ox.md)
-- [Pig](https://bg3.wiki/wiki/Pig)
+- [Pig](pig.md)
 - [Rabbit](rabbit.md)
 - [Squirrel](squirrel.md)
 - [Sheep](sheep.md)
 
 ## Related items
 
-- [Arrow of Beast Slaying](https://bg3.wiki/wiki/Arrow_of_Beast_Slaying) - consumable arrow which deals double damage against beast targets.
-- [Hoots' Hooch](https://bg3.wiki/wiki/Hoots'_Hooch) - [Hoots' Hooch: Beast Tongue](https://bg3.wiki/wiki/Hoots'_Hooch:_Beast_Tongue) grants [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) checks and [Animal Handling](../core-rules/skills/animal-handling.md) checks against Beasts.
+- [Arrow of Beast Slaying](../items/consumables/arrow-of-beast-slaying.md) - consumable arrow which deals double damage against beast targets.
+- [Hoots' Hooch](../items/consumables/hoots-hooch.md) - [Hoots' Hooch: Beast Tongue](../conditions/hoots-hooch-beast-tongue.md) grants [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) checks and [Animal Handling](../core-rules/skills/animal-handling.md) checks against Beasts.
 - [Nature's Snare](../equipment/weapons/natures-snare.md) - [Ensnares](../conditions/ensnared-ensnaring-strike.md) targets only if they are not a plant or a beast.
 - [Rat Bat](../equipment/weapons/rat-bat.md) - [Advantage](../core-rules/advantage.md) on attack rolls against beasts
 - [The Oak Father's Embrace](../equipment/armour/the-oak-fathers-embrace.md) - beasts that strike the wearer deal extra [Radiant](../core-rules/damage-types/radiant.md) damage.
@@ -273,10 +273,10 @@ Wolves are wilder, larger versions of dogs. Although some of them can be loners,
 ## Related spells and abilities
 
 - [Animal Friendship](../spells/level-1/animal-friendship.md) - applies [Charmed](../conditions/charmed.md) to beasts
-- [Animating Spores](https://bg3.wiki/wiki/Animating_Spores) - can only be used on [Monstrosities](monstrosity.md), [Humanoids](../races/humanoid.md), or Beasts
-- [Burden of Time Aura](https://bg3.wiki/wiki/Burden_of_Time_Aura) - beasts have [Disadvantage](../core-rules/advantage.md) on saving throws within 3 m (10 ft) of the creature with the aura
+- [Animating Spores](../features/actions/animating-spores.md) - can only be used on [Monstrosities](monstrosity.md), [Humanoids](../races/humanoid.md), or Beasts
+- [Burden of Time Aura](../conditions/burden-of-time-aura.md) - beasts have [Disadvantage](../core-rules/advantage.md) on saving throws within 3 m (10 ft) of the creature with the aura
 - [Charm Animals and Plants](../features/actions/charm-animals-and-plants.md) - applies [Charmed](../conditions/charmed.md) to all nearby beasts and plants
 - [Dominate Beast](../spells/level-4/dominate-beast.md) - allows the caster to control a beast for up to 10 turns
-- [Fear Aura](https://bg3.wiki/wiki/Fear_Aura) - Fear only applies to beasts and humanoids
+- [Fear Aura](../conditions/fear-aura.md) - Fear only applies to beasts and humanoids
 - [Fungal Infestation](../features/actions/fungal-infestation.md) - can only be used on beasts and humanoids
 - [Speak with Animals](../spells/level-1/speak-with-animals.md), [Beast Speech](../features/passive/beast-speech.md), [Potion of Animal Speaking](../items/consumables/potion-of-animal-speaking.md) - allows speaking to most beasts

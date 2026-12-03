@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dragonborn](https://bg3.wiki/wiki/Dragonborn)
+[Dragonborn](../races/dragonborn.md)
 
 - Balanced
 - Explorer
@@ -93,7 +93,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -139,7 +139,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -163,7 +163,7 @@ Male
 
 `BG_Commoner_Poor`
 
-**Klorrvank** is a sailor sorting a haul of fish in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Klorrvank** is a sailor sorting a haul of fish in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Trust me - you don't want to eat these. „
 
@@ -173,7 +173,7 @@ Male
 
 ### Act Three
 
-Klorrvank is at the pier of the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) together with [Nets Blandorf](https://bg3.wiki/wiki/Nets_Blandorf). Both he and Nets Blandorf notice a strange smell coming off the fish, and he minces no words in telling the party the fish found there should not be eaten.
+Klorrvank is at the pier of the [Grey Harbour Docks](../locations/grey-harbour-docks.md) together with [Nets Blandorf](nets-blandorf.md). Both he and Nets Blandorf notice a strange smell coming off the fish, and he minces no words in telling the party the fish found there should not be eaten.
 
 ## Idle banter
 

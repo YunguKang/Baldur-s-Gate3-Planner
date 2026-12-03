@@ -43,21 +43,21 @@ Female
 
 ### Hometown
 
-[Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Lower City Sewers](../locations/lower-city-sewers.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -111,11 +111,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](https://bg3.wiki/wiki/Obscurity), becomes [invisible](https://bg3.wiki/wiki/Invisible_(condition)).
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadowblend**](../features/passive/shadowblend.md)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -165,11 +165,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](https://bg3.wiki/wiki/Obscurity), becomes [invisible](https://bg3.wiki/wiki/Invisible_(condition)).
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadowblend**](../features/passive/shadowblend.md)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -219,11 +219,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](https://bg3.wiki/wiki/Obscurity), becomes [invisible](https://bg3.wiki/wiki/Invisible_(condition)).
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadowblend**](../features/passive/shadowblend.md)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Technical
 
@@ -239,13 +239,13 @@ Female
 
 `LOW_Sewer_HeadlessGhost`
 
-**Sarin** is a dead, ghostly character located in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers).
+**Sarin** is a dead, ghostly character located in the [Lower City Sewers](../locations/lower-city-sewers.md).
 
 ## Overview
 
 ### Background
 
-Sarin was once part of a group of thieves, alongside [Aelis Siryasius](https://bg3.wiki/wiki/Aelis_Siryasius) and [Bareki](https://bg3.wiki/wiki/Bareki), who broke into Gortash's office. In doing so, they discovered the secret plot of the [Absolute](https://bg3.wiki/wiki/Absolute) and were hunted by [Absolute Cultists](https://bg3.wiki/wiki/Cult_of_the_Absolute) until they fled into the sewers. Sarin believed that Aelis and Bareki would get them all caught by recklessly spending the treasure they stole from [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash), so she decided to hide it - inadvertently fueling their paranoia and causing them to fear that she had been taken over by the Absolute. As a result, Bareki decapitated her and Aelis burned her until only her skeleton remained.
+Sarin was once part of a group of thieves, alongside [Aelis Siryasius](aelis-siryasius.md) and [Bareki](bareki.md), who broke into Gortash's office. In doing so, they discovered the secret plot of the [Absolute](../unsorted/absolute.md) and were hunted by [Absolute Cultists](../unsorted/absolute.md) until they fled into the sewers. Sarin believed that Aelis and Bareki would get them all caught by recklessly spending the treasure they stole from [Enver Gortash](enver-gortash.md), so she decided to hide it - inadvertently fueling their paranoia and causing them to fear that she had been taken over by the Absolute. As a result, Bareki decapitated her and Aelis burned her until only her skeleton remained.
 
 ## Involvement
 
@@ -253,28 +253,28 @@ Sarin was once part of a group of thieves, alongside [Aelis Siryasius](https://b
 
 #### Finding Sarin's Skeleton
 
-[Aelis Siryasius](https://bg3.wiki/wiki/Aelis_Siryasius) guards the coffin containing Sarin's Skeleton in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) at X: -125 Y: 829. Aelis explains the story of this ill-fated trio and threatens to attack the party unless they pass a DC 18 [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check), DC 18 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check), or DC 18 [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check) to convince him to stand down.
+[Aelis Siryasius](aelis-siryasius.md) guards the coffin containing Sarin's Skeleton in the [Lower City Sewers](../locations/lower-city-sewers.md) at X: -125 Y: 829. Aelis explains the story of this ill-fated trio and threatens to attack the party unless they pass a DC 18 [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md), DC 18 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md), or DC 18 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md) to convince him to stand down.
 
-**Sarin's Skeleton** is in the coffin behind Aelis, glowing with [Light](https://bg3.wiki/wiki/Light_(condition)), and missing its head. The skeleton's body has an [interactable slot](https://bg3.wiki/wiki/Combining) to reattach [Sarin's Skull](https://bg3.wiki/wiki/Sarin%27s_Skull).
+**Sarin's Skeleton** is in the coffin behind Aelis, glowing with [Light](../conditions/light-condition.md), and missing its head. The skeleton's body has an [interactable slot](../core-rules/combining.md) to reattach [Sarin's Skull](../items/other/sarins-skull.md).
 
 #### Finding Sarin's Skull
 
-The key to find the missing skull for repairing Sarin's skeleton is to seek out [Bareki](https://bg3.wiki/wiki/Bareki) - the man who decapitated her during their group's falling out. [Sarin's Skull](https://bg3.wiki/wiki/Sarin%27s_Skull) can be found in a pouch in the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins) at X: -156 Y: 946 behind Bareki, who acts as a trader. Taking the skull counts as stealing but Bareki never turns around, so it can be safely pilfered after [hiding](https://bg3.wiki/wiki/Hide).
+The key to find the missing skull for repairing Sarin's skeleton is to seek out [Bareki](bareki.md) - the man who decapitated her during their group's falling out. [Sarin's Skull](../items/other/sarins-skull.md) can be found in a pouch in the [Undercity Ruins](../locations/undercity-ruins.md) at X: -156 Y: 946 behind Bareki, who acts as a trader. Taking the skull counts as stealing but Bareki never turns around, so it can be safely pilfered after [hiding](../features/actions/hide.md).
 
 Once the skull is picked up, a Headless Ghost begins to follow the party while they remain in the sewers, and disappears when the party leave the area or the skull is sent to camp. It cannot be interacted with and has nothing to pickpocket.
 
-Once the party return to Sarin's skeleton, they can reattach her head. Upon doing so Sarin's ghost bows and rewards the party with [Chancer's Carcanet](https://bg3.wiki/wiki/Chancer%27s_Carcanet).
+Once the party return to Sarin's skeleton, they can reattach her head. Upon doing so Sarin's ghost bows and rewards the party with [Chancer's Carcanet](../equipment/amulets/chancers-carcanet.md).
 
 Once the skull is returned to the skeleton, it stops glowing and is renamed **Sarin at Peace**.
 
 ## Related literature
 
-- [Incomplete Journal](https://bg3.wiki/wiki/Incomplete_Journal)
-- [Scorched Book](https://bg3.wiki/wiki/Scorched_Book)
-- [Stained Journal Fragment](https://bg3.wiki/wiki/Stained_Journal_Fragment)
-- [Torn Journal Fragment](https://bg3.wiki/wiki/Torn_Journal_Fragment)
+- [Incomplete Journal](../items/books/incomplete-journal.md)
+- [Scorched Book](../items/books/scorched-book.md)
+- [Stained Journal Fragment](../items/books/stained-journal-fragment.md)
+- [Torn Journal Fragment](../items/books/torn-journal-fragment.md)
 
 ## Notes
 
-- Sarin is labeled as [Human](https://bg3.wiki/wiki/Human) in-game despite being a [Ghost](https://bg3.wiki/wiki/Ghost).
+- Sarin is labeled as [Human](../races/human.md) in-game despite being a [Ghost](../races/ghost.md).
 - Killing the Headless Ghost grants the party 400xp and does not negatively impact the reward.

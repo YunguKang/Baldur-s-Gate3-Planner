@@ -44,11 +44,11 @@ Female
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Frog](https://bg3.wiki/wiki/Frog)
+[Frog](../races/frog.md)
 
 - Balanced
 - Explorer
@@ -102,12 +102,12 @@ Female
 
 ## Conditions
 
-- [**Reflective Mucus**](https://bg3.wiki/wiki/Reflective_Mucus_(condition))[Armour Class](https://bg3.wiki/wiki/Armour_Class) +2, reflects the first projectile back to the attacker and the mucus is removed.
+- [**Reflective Mucus**](../conditions/reflective-mucus-condition.md)[Armour Class](../core-rules/armour-class.md) +2, reflects the first projectile back to the attacker and the mucus is removed.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toxic Secretions**](https://bg3.wiki/wiki/Toxic_Secretions)When an enemy makes a melee attack against the frog, they need to succeed a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), or succumb to [Madness](https://bg3.wiki/wiki/Madness_(condition)) for two turns.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toxic Secretions**](../features/passive/toxic-secretions.md)When an enemy makes a melee attack against the frog, they need to succeed a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md), or succumb to [Madness](../conditions/madness.md) for two turns.
 
 ## Explorer Difficulty Stats
 
@@ -157,12 +157,12 @@ Female
 
 ## Conditions
 
-- [**Reflective Mucus**](https://bg3.wiki/wiki/Reflective_Mucus_(condition))[Armour Class](https://bg3.wiki/wiki/Armour_Class) +2, reflects the first projectile back to the attacker and the mucus is removed.
+- [**Reflective Mucus**](../conditions/reflective-mucus-condition.md)[Armour Class](../core-rules/armour-class.md) +2, reflects the first projectile back to the attacker and the mucus is removed.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toxic Secretions**](https://bg3.wiki/wiki/Toxic_Secretions)When an enemy makes a melee attack against the frog, they need to succeed a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), or succumb to [Madness](https://bg3.wiki/wiki/Madness_(condition)) for two turns.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toxic Secretions**](../features/passive/toxic-secretions.md)When an enemy makes a melee attack against the frog, they need to succeed a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md), or succumb to [Madness](../conditions/madness.md) for two turns.
 
 ## Tactician Difficulty Stats
 
@@ -212,13 +212,13 @@ Female
 
 ## Conditions
 
-- [**Reflective Mucus**](https://bg3.wiki/wiki/Reflective_Mucus_(condition))[Armour Class](https://bg3.wiki/wiki/Armour_Class) +2, reflects the first projectile back to the attacker and the mucus is removed.
+- [**Reflective Mucus**](../conditions/reflective-mucus-condition.md)[Armour Class](../core-rules/armour-class.md) +2, reflects the first projectile back to the attacker and the mucus is removed.
 
 ## Features
 
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toxic Secretions**](https://bg3.wiki/wiki/Toxic_Secretions)When an enemy makes a melee attack against the frog, they need to succeed a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), or succumb to [Madness](https://bg3.wiki/wiki/Madness_(condition)) for two turns.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toxic Secretions**](../features/passive/toxic-secretions.md)When an enemy makes a melee attack against the frog, they need to succeed a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md), or succumb to [Madness](../conditions/madness.md) for two turns.
 
 ## Technical
 
@@ -248,7 +248,7 @@ Female
 
 `Familiar_Frog`
 
-The **Addled Frog** is a [frog](https://bg3.wiki/wiki/Frog) in the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) in [Act One](https://bg3.wiki/wiki/Act_One).
+The **Addled Frog** is a [frog](../races/frog.md) in the [Sunlit Wetlands](../locations/sunlit-wetlands.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Green. Leaves. Shallow. Water. Argh. „
 
@@ -258,7 +258,7 @@ The **Addled Frog** is a [frog](https://bg3.wiki/wiki/Frog) in the [Sunlit Wetla
 
 ### Act One
 
-Using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) reveals that the frog seems to be in a state of painful madness, somehow caused by the corruptive magic of [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel). If the hag is dead or forced out of the area, the frog regains her sanity and leads the party to a hidden stash of items at X: 7 Y: 294 as a reward. Otherwise, the pouch can be identified by passing a passive DC 20 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check).
+Using [Speak with Animals](../spells/level-1/speak-with-animals.md) reveals that the frog seems to be in a state of painful madness, somehow caused by the corruptive magic of [Auntie Ethel](auntie-ethel.md). If the hag is dead or forced out of the area, the frog regains her sanity and leads the party to a hidden stash of items at X: 7 Y: 294 as a reward. Otherwise, the pouch can be identified by passing a passive DC 20 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md).
 
 If pestered for too long, she becomes hostile.
 
@@ -266,26 +266,26 @@ If pestered for too long, she becomes hostile.
 
 ### Attacks and actions
 
-[Mirror Image](https://bg3.wiki/wiki/Mirror_Image) (Action + Level 2 Spell Slot)
+[Mirror Image](../spells/level-2/mirror-image.md) (Action + Level 2 Spell Slot)
 
-Create 3 illusory duplicates of yourself to distract attackers. Each duplicate increases your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 3.
+Create 3 illusory duplicates of yourself to distract attackers. Each duplicate increases your [Armour Class](../core-rules/armour-class.md) by 3.
 
 Whenever you successfully evade an attack, one of the duplicates disappears.
 
 - Range: Self
 
-[Reflective Mucus](https://bg3.wiki/wiki/Reflective_Mucus) (Bonus Action)
+[Reflective Mucus](../features/actions/reflective-mucus.md) (Bonus Action)
 
-Increases [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 2, and reflects the first projectile flying towards it back at the attacker, after which the mucus is removed.
+Increases [Armour Class](../core-rules/armour-class.md) by 2, and reflects the first projectile flying towards it back at the attacker, after which the mucus is removed.
 
 - Range: Self
 - Recharge: Per turn
 
-[Venomous Discharge](https://bg3.wiki/wiki/Venomous_Discharge_(Addled_Frog)) (Action)
+[Venomous Discharge](../features/actions/venomous-discharge-addled-frog.md) (Action)
 
-Spit out a venomous substance and possibly [Poison](https://bg3.wiki/wiki/Poisoned) those it hits.
+Spit out a venomous substance and possibly [Poison](../conditions/poisoned.md) those it hits.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 12 m (40 ft)
 
 ### Loot
@@ -294,9 +294,9 @@ Spit out a venomous substance and possibly [Poison](https://bg3.wiki/wiki/Poison
 
 ### Tactics
 
-The Addled Frog has an unusually high [Armour Class](https://bg3.wiki/wiki/Armour_Class) due to her Reflective Mucus passive and [Mirror Image](https://bg3.wiki/wiki/Mirror_Image_(condition)) ability. While she only has one attack, Venomous Discharge is a powerful AoE that can strike multiple party members at once. The frog also frequently uses [Jump](https://bg3.wiki/wiki/Jump) to create distance. Additionally, the first ranged attack or spell that strikes the Addled Frog is reflected due to Reflective Mucus. Notably, all missiles from the first [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) spell are reflected. Her [Toxic Secretions](https://bg3.wiki/wiki/Toxic_Secretions) can inflict [Madness](https://bg3.wiki/wiki/Madness) on characters who attack the frog.
+The Addled Frog has an unusually high [Armour Class](../core-rules/armour-class.md) due to her Reflective Mucus passive and [Mirror Image](../conditions/mirror-image-condition.md) ability. While she only has one attack, Venomous Discharge is a powerful AoE that can strike multiple party members at once. The frog also frequently uses [Jump](../features/actions/jump.md) to create distance. Additionally, the first ranged attack or spell that strikes the Addled Frog is reflected due to Reflective Mucus. Notably, all missiles from the first [Magic Missile](../spells/level-1/magic-missile.md) spell are reflected. Her [Toxic Secretions](../features/passive/toxic-secretions.md) can inflict [Madness](../conditions/madness.md) on characters who attack the frog.
 
-While the Addled Frog can be quite deadly, she has relatively low [health](https://bg3.wiki/wiki/Hit_Points), and is vulnerable to the [Sleep](https://bg3.wiki/wiki/Sleep) spell. After the initial projectile is reflected, using [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) likely kills the Addled Frog due to her low health. Additionally, her only high [saving throw](https://bg3.wiki/wiki/Saving_throw) modifier is [dexterity](https://bg3.wiki/wiki/Dexterity), so she almost always fails saving throws with other abilities.
+While the Addled Frog can be quite deadly, she has relatively low [health](../core-rules/hit-points.md), and is vulnerable to the [Sleep](../spells/level-1/sleep.md) spell. After the initial projectile is reflected, using [Magic Missile](../spells/level-1/magic-missile.md) likely kills the Addled Frog due to her low health. Additionally, her only high [saving throw](../core-rules/saving-throws.md) modifier is [dexterity](../core-rules/abilities/dexterity.md), so she almost always fails saving throws with other abilities.
 
 ## Notes
 

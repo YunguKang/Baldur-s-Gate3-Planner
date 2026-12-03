@@ -37,25 +37,25 @@ Male
 
 ### Family
 
-[Cora Highberry](https://bg3.wiki/wiki/Cora_Highberry) (wife)<br>Gwynn (child, stillborn)[1]
+[Cora Highberry](cora-highberry.md) (wife)<br>Gwynn (child, stillborn)[1]
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -113,9 +113,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -165,9 +165,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -217,9 +217,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -259,26 +259,26 @@ Act Three
 
 ### Act Three
 
-During the wine festival, Roger is accompanied by his wife [Cora Highberry](https://bg3.wiki/wiki/Cora_Highberry), the wine connoisseur [Master Meztli](https://bg3.wiki/wiki/Dolor), and several other guests.
+During the wine festival, Roger is accompanied by his wife [Cora Highberry](cora-highberry.md), the wine connoisseur [Master Meztli](dolor.md), and several other guests.
 
-Cora is one of the murder targets during the quest [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders). "Master Meztli" is actually the Bhaalist aspirant [Dolor](https://bg3.wiki/wiki/Dolor), who seeks to kill Cora and chop off her hand to gain the approval of the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) and become an Assassin of Bhaal.
+Cora is one of the murder targets during the quest [Investigate the Murders](../quests/investigate-the-murders.md). "Master Meztli" is actually the Bhaalist aspirant [Dolor](dolor.md), who seeks to kill Cora and chop off her hand to gain the approval of the [Murder Tribunal](../locations/murder-tribunal.md) and become an Assassin of Bhaal.
 
 Depending on the options selected, Roger may be poisoned by Dolor and his wife can be poisoned. If Cora is poisoned, the party can inform him about the list of murder targets and he will go to her.
 
 ## Loot
 
-- [Counting House Vault nº4 Key](https://bg3.wiki/wiki/Counting_House_Vault_n%C2%BA4_Key)
+- [Counting House Vault nº4 Key](../items/other/counting-house-vault-no4-key.md)
 
 ## Related quests
 
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
+- [Investigate the Murders](../quests/investigate-the-murders.md)
 
 ## Related literature
 
-- [Merchant's Almanac: The Coast Way](https://bg3.wiki/wiki/Merchant%27s_Almanac:_The_Coast_Way)
-- [Merchant's Almanac: The Trade Way](https://bg3.wiki/wiki/Merchant%27s_Almanac:_The_Trade_Way)
+- [Merchant's Almanac: The Coast Way](../items/books/merchants-almanac-the-coast-way.md)
+- [Merchant's Almanac: The Trade Way](../items/books/merchants-almanac-the-trade-way.md)
 
 ## Notes
 
-1. ↑ Tombstone in the [Lower City Graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)) at X: 6 Y: 14
+1. ↑ Tombstone in the [Lower City Graveyard](../locations/graveyard-lower-city.md) at X: 6 Y: 14
 2. ↑ Quote source: LOW_HighberrysHouse_WithoutMurderer

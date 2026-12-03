@@ -27,15 +27,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Plant](https://bg3.wiki/wiki/Plant)
+[Plant](../races/plant.md)
 
 ### Race
 
-[Blight](https://bg3.wiki/wiki/Blight_(race))
+[Blight](blight-race.md)
 
 - Balanced
 - Explorer
@@ -77,9 +77,9 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Perfect Sentry**](https://bg3.wiki/wiki/Perfect_Sentry)Cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Perfect Sentry**](../features/passive/perfect-sentry.md)Cannot be [surprised](../conditions/surprised.md).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
 
@@ -117,9 +117,9 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Perfect Sentry**](https://bg3.wiki/wiki/Perfect_Sentry)Cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Perfect Sentry**](../features/passive/perfect-sentry.md)Cannot be [surprised](../conditions/surprised.md).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -157,11 +157,11 @@ wiki_categories:
 
 ## Features
 
-- [**Tanglevine Form**](https://bg3.wiki/wiki/Tanglevine_Form)Creatures making a melee attack against this entity may become [entangled](https://bg3.wiki/wiki/Entangled_(condition)).
-- [**Sprouting Necrosis**](https://bg3.wiki/wiki/Sprouting_Necrosis)At the end of its turns, [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines) will sprout at this creature's feet.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Perfect Sentry**](https://bg3.wiki/wiki/Perfect_Sentry)Cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Tanglevine Form**](../features/passive/tanglevine-form.md)Creatures making a melee attack against this entity may become [entangled](https://bg3.wiki/wiki/Entangled_(condition)).
+- [**Sprouting Necrosis**](../features/passive/sprouting-necrosis.md)At the end of its turns, [Shadow-Cursed Vines](../core-rules/surfaces/shadow-cursed-vines.md) will sprout at this creature's feet.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Perfect Sentry**](../features/passive/perfect-sentry.md)Cannot be [surprised](../conditions/surprised.md).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -181,38 +181,38 @@ wiki_categories:
 
 `Monster_Blight`
 
-A **Shadow-Cursed Vine Blight** is a [blight](https://bg3.wiki/wiki/Blight_(race)) [Plant](https://bg3.wiki/wiki/Plant) creature found in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+A **Shadow-Cursed Vine Blight** is a [blight](blight-race.md) [Plant](../races/plant.md) creature found in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) in [Act Two](../quests/acts/act-two.md).
 
 ## Overview
 
-Shadow-Cursed Vine Blights, like its brethren the [Shadow-Cursed Shambling Mound](https://bg3.wiki/wiki/Shadow-Cursed_Shambling_Mound) and the [Shadow-Cursed Needle Blight](https://bg3.wiki/wiki/Shadow-Cursed_Needle_Blight), conceal themselves within the surrounding vegetation in order to ambush passersby. The party must pass a DC 30 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) to spot these ambush parties and avoid being surprised.
+Shadow-Cursed Vine Blights, like its brethren the [Shadow-Cursed Shambling Mound](shadow-cursed-shambling-mound.md) and the [Shadow-Cursed Needle Blight](shadow-cursed-needle-blight.md), conceal themselves within the surrounding vegetation in order to ambush passersby. The party must pass a DC 30 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) to spot these ambush parties and avoid being surprised.
 
 ## Combat
 
-During the [Shadow-Cursed Shambling Mound](https://bg3.wiki/wiki/Shadow-Cursed_Shambling_Mound) fight, blights heavily prioritize using their restraining abilities. Since the Shambling Mound can instantly kill a restrained target with [Devour](https://bg3.wiki/wiki/Devour_(Shambling_Mound)), getting restrained can be deadly. As a result, if a party member is targeted by [Constrict](https://bg3.wiki/wiki/Constrict), breaking free should be prioritized.
+During the [Shadow-Cursed Shambling Mound](shadow-cursed-shambling-mound.md) fight, blights heavily prioritize using their restraining abilities. Since the Shambling Mound can instantly kill a restrained target with [Devour](../features/actions/devour-shambling-mound.md), getting restrained can be deadly. As a result, if a party member is targeted by [Constrict](../features/actions/constrict.md), breaking free should be prioritized.
 
-This can be done by breaking the blight's [concentration](https://bg3.wiki/wiki/Concentration). Blights have a fairly low [Constitution](https://bg3.wiki/wiki/Constitution) modifier of +2, so breaking concentration with damage can be fairly reliable. Allies can also be freed from their restraints by spending an action using [Help](https://bg3.wiki/wiki/Help).
+This can be done by breaking the blight's [concentration](../core-rules/concentration.md). Blights have a fairly low [Constitution](../core-rules/abilities/constitution.md) modifier of +2, so breaking concentration with damage can be fairly reliable. Allies can also be freed from their restraints by spending an action using [Help](../features/actions/help.md).
 
-Features like [Land's Stride: Plants](https://bg3.wiki/wiki/Land%27s_Stride:_Plants) and [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement) prevent being restrained and make blights far less dangerous.
+Features like [Land's Stride: Plants](../features/passive/lands-stride-plants.md) and [Freedom of Movement](../spells/level-4/freedom-of-movement.md) prevent being restrained and make blights far less dangerous.
 
 ### Attacks and actions
 
-[Constrict](https://bg3.wiki/wiki/Constrict) (Action)
+[Constrict](../features/actions/constrict.md) (Action)
 
 Wrap your cursed tendrils around a creature to constrict it.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 14 m (47 ft)
 - Recharge: Per turn
 
-[Entangling Plants](https://bg3.wiki/wiki/Entangling_Plants) (Action)
+[Entangling Plants](../features/actions/entangling-plants.md) (Action)
 
-Sprout cursed roots and vines all around you, slowing non-plant creatures and possibly [Entangling](https://bg3.wiki/wiki/Shadow-Cursed_Vines_(condition)) enemies.
+Sprout cursed roots and vines all around you, slowing non-plant creatures and possibly [Entangling](../conditions/shadow-cursed-vines-condition.md) enemies.
 
 - Range: Self
 - Recharge: Per turn
 
-[Slam](https://bg3.wiki/wiki/Slam_(Shadow-Cursed_Vine_Blight)) (Action)
+[Slam](../features/actions/slam-shadow-cursed-vine-blight.md) (Action)
 
 Hit a target with your bare fists.
 
@@ -222,22 +222,22 @@ Hit a target with your bare fists.
 
 Shadow-Cursed Vine Blights are immune to the following conditions:
 
-- All conditions under [Blinded](https://bg3.wiki/wiki/Blinded_(status_group))
-- [Bleeding](https://bg3.wiki/wiki/Bleeding)
-- [Difficult Terrain: Vines](https://bg3.wiki/wiki/Difficult_Terrain:_Vines)
-- [Entangled](https://bg3.wiki/wiki/Entangled)
-- [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds)
-- [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines_(condition))
+- All conditions under [Blinded](../conditions/technical/blinded-status-group.md)
+- [Bleeding](../conditions/bleeding.md)
+- [Difficult Terrain: Vines](../conditions/difficult-terrain-vines.md)
+- [Entangled](../conditions/entangled.md)
+- [Gaping Wounds](../conditions/gaping-wounds.md)
+- [Shadow-Cursed Vines](../conditions/shadow-cursed-vines-condition.md)
 
 ### Notable Loot
 
-- [Wood Bark](https://bg3.wiki/wiki/Wood_Bark)
+- [Wood Bark](../items/other/wood-bark.md)
 
 ## Notes
 
-- Shadow-Cursed Vine Blights are immune to [Blinded](https://bg3.wiki/wiki/Blinded).
+- Shadow-Cursed Vine Blights are immune to [Blinded](../conditions/blinded.md).
 
 ## See also
 
-- [Shadow-Cursed Needle Blight](https://bg3.wiki/wiki/Shadow-Cursed_Needle_Blight)
-- [Shadow-Cursed Shambling Mound](https://bg3.wiki/wiki/Shadow-Cursed_Shambling_Mound)
+- [Shadow-Cursed Needle Blight](shadow-cursed-needle-blight.md)
+- [Shadow-Cursed Shambling Mound](shadow-cursed-shambling-mound.md)

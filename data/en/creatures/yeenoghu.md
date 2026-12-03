@@ -14,28 +14,28 @@ wiki_categories:
 
 # Yeenoghu
 
-**Yeenoghu** is a Demon Lord mentioned in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Yeenoghu** is a Demon Lord mentioned in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 | “ | Holy, good holy. We follow Yeenoghu holy. He makes us hungry. Always hungry. | „ |
 |---|---|---|
-|  | — **[Hyena](https://bg3.wiki/wiki/Hyena) on the [Risen Road](https://bg3.wiki/wiki/Risen_Road)** |  |
+|  | — **[Hyena](../races/hyena.md) on the [Risen Road](../locations/the-risen-road.md)** |  |
 
 ## Overview
 
-Yeenoghu's chosen are [Gnolls](https://bg3.wiki/wiki/Gnoll), insatiably hungry monstrosities.
+Yeenoghu's chosen are [Gnolls](../races/gnoll.md), insatiably hungry monstrosities.
 
 ## Related creatures
 
-- [Flind](https://bg3.wiki/wiki/Flind)
-- [Gnolls](https://bg3.wiki/wiki/Gnoll)
-  - [Fangs of Yeenoghu](https://bg3.wiki/wiki/Gnoll_Fang_of_Yeenoghu)
-  - [Flesh Gnawers](https://bg3.wiki/wiki/Gnoll_Flesh_Gnawer)
-  - [Hunters](https://bg3.wiki/wiki/Gnoll_Hunter)
+- [Flind](flind.md)
+- [Gnolls](../races/gnoll.md)
+  - [Fangs of Yeenoghu](gnoll-fang-of-yeenoghu.md)
+  - [Flesh Gnawers](gnoll-flesh-gnawer.md)
+  - [Hunters](gnoll-hunter.md)
 
 ## Related items
 
-- [Shattered Flail](https://bg3.wiki/wiki/Shattered_Flail)
+- [Shattered Flail](../equipment/weapons/shattered-flail.md)
 
 ## Related literature
 
-- [The Lords of Madness, Vol 4: Yeenoghu](https://bg3.wiki/wiki/The_Lords_of_Madness,_Vol_4:_Yeenoghu)
+- [The Lords of Madness, Vol 4: Yeenoghu](../items/books/the-lords-of-madness-vol-4-yeenoghu.md)

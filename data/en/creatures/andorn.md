@@ -293,15 +293,15 @@ Also works if you have an ally within 1.5 m (5 ft) of the target and you don't h
 
 ### Loot
 
-- [Bandit's Key](https://bg3.wiki/wiki/Bandit's_Key)
-- [Bottle](https://bg3.wiki/wiki/Bottle)
+- [Bandit's Key](../items/other/bandits-key.md)
+- [Bottle](../items/other/bottle.md)
 - [Leather Armour](../equipment/armour/leather-armour.md)
 - [Shortsword](../equipment/weapons/shortsword.md)
 - [Torch](../equipment/weapons/torch.md)
 
 ## Related quests
 
-- [Explore the Ruins](https://bg3.wiki/wiki/Explore_the_Ruins)
+- [Explore the Ruins](../quests/explore-the-ruins.md)
 
 ## Notes and references
 

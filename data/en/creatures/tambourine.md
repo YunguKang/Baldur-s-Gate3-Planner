@@ -30,11 +30,11 @@ wiki_categories:
 
 ### Family
 
-[Zambomba](https://bg3.wiki/wiki/Zambomba)
+[Zambomba](zambomba.md)
 
 ### Hometown
 
-[Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Elfsong Tavern](../locations/elfsong-tavern.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
@@ -44,11 +44,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Cat](https://bg3.wiki/wiki/Cat)
+[Cat](../races/cat.md)
 
 - Balanced
 - Explorer
@@ -102,9 +102,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -154,9 +154,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -206,9 +206,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -232,7 +232,7 @@ wiki_categories:
 
 `None`
 
-**Tambourine** is a blue-eyed, medium haired white [cat](https://bg3.wiki/wiki/Cat) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Tambourine** is a blue-eyed, medium haired white [cat](../races/cat.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Hello, servant ape. Would you kill those rats, please? „
 
@@ -242,7 +242,7 @@ wiki_categories:
 
 ### Act Three
 
-Tambourine can be found in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) kitchen of the [Lower City](https://bg3.wiki/wiki/Lower_City).
+Tambourine can be found in the [Elfsong Tavern](../locations/elfsong-tavern.md) kitchen of the [Lower City](../locations/lower-city.md).
 
 ## Dialogue
 

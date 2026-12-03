@@ -35,15 +35,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Hyena](https://bg3.wiki/wiki/Hyena)
+[Hyena](../races/hyena.md)
 
 - Balanced
 - Explorer
@@ -93,8 +93,8 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Explorer Difficulty Stats
 
@@ -140,8 +140,8 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Tactician Difficulty Stats
 
@@ -187,8 +187,8 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Technical
 
@@ -208,23 +208,23 @@ wiki_categories:
 
 `Monster_Hyena`
 
-A **Hyena** is a type of beast creature who can be found travelling with [gnolls](https://bg3.wiki/wiki/Gnoll) and the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute).
+A **Hyena** is a type of beast creature who can be found travelling with [gnolls](../races/gnoll.md) and the [Cult of the Absolute](../unsorted/absolute.md).
 
 ## Involvement
 
 ### Act One
 
-2 hyenas can be found along travelling with [Flind](https://bg3.wiki/wiki/Flind) in the [Risen Road](https://bg3.wiki/wiki/Risen_Road) during [Act One](https://bg3.wiki/wiki/Act_One).
+2 hyenas can be found along travelling with [Flind](flind.md) in the [Risen Road](../locations/the-risen-road.md) during [Act One](../quests/acts/act-one.md).
 
 ### Act Three
 
-More hyenas can be found in the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern) with members of the [Stone Lord's](https://bg3.wiki/wiki/Minsc) gang after solving the steam puzzle.
+More hyenas can be found in the [Abandoned Cistern](../locations/abandoned-cistern.md) with members of the [Stone Lord's](minsc.md) gang after solving the steam puzzle.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Hyena)) (Action)
+[Bite](../features/actions/bite-hyena.md) (Action)
 
 Bite a target.
 
@@ -232,10 +232,10 @@ Bite a target.
 
 ### Notable loot
 
-- [Hyena Ear](https://bg3.wiki/wiki/Hyena_Ear)
+- [Hyena Ear](../items/other/hyena-ear.md)
 
 ## Notes
 
-- There is a unique hyena in [Act One](https://bg3.wiki/wiki/Act_One) at X: 9 Y: 522 with several improved abilities. It possesses the [Alert](https://bg3.wiki/wiki/Alert) passive and has an additional +5 to initiative on [Tactician](https://bg3.wiki/wiki/Tactician), as well as 18 [Wisdom](https://bg3.wiki/wiki/Wisdom).
-  - This hyena dashes to alert nearby [gnolls](https://bg3.wiki/wiki/Gnoll) at X: -3 Y: 546 of the party's presence, and the boosts to initiative and Wisdom make it much more difficult to catch and restrain.
+- There is a unique hyena in [Act One](../quests/acts/act-one.md) at X: 9 Y: 522 with several improved abilities. It possesses the [Alert](../features/passive/alert.md) passive and has an additional +5 to initiative on [Tactician](../core-rules/difficulty.md), as well as 18 [Wisdom](../core-rules/abilities/wisdom.md).
+  - This hyena dashes to alert nearby [gnolls](../races/gnoll.md) at X: -3 Y: 546 of the party's presence, and the boosts to initiative and Wisdom make it much more difficult to catch and restrain.
   - The total +11 bonus to Initiative is the single highest bonus on any character in the game.

@@ -35,29 +35,29 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Wizard](https://bg3.wiki/wiki/Flaming_Fist_Wizard)
+[Flaming Fist Wizard](flaming-fist-wizard.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -115,11 +115,11 @@ Male
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -173,11 +173,11 @@ Male
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -231,11 +231,11 @@ Male
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -259,7 +259,7 @@ Male
 
 `BG_Guard`
 
-**Fist Ivarus** is [human](https://bg3.wiki/wiki/Human) [wizard](https://bg3.wiki/wiki/Wizard) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He can be found in [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist Ivarus** is [human](../races/human.md) [wizard](../classes/wizard.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). He can be found in [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Bet you don't even remember half the foolery you got up to. Well, make yourself at home - you'll be staying a while. „
 
@@ -269,78 +269,78 @@ Male
 
 ### Act Three
 
-Ivarus together with [Fist Jagic](https://bg3.wiki/wiki/Jagic), [Fist Saunder](https://bg3.wiki/wiki/Saunder), and [Fist Creekrider](https://bg3.wiki/wiki/Creekrider) guards the [Wyrm's Rock Prison](https://bg3.wiki/wiki/Wyrm%27s_Rock_Prison) underneath the fortress. Ivarus constantly patrols the prison, walking from the end of the cell section to the Storage room door, past the entrance. None of the other guards ever change his route.
+Ivarus together with [Fist Jagic](jagic.md), [Fist Saunder](saunder.md), and [Fist Creekrider](creekrider.md) guards the [Wyrm's Rock Prison](../locations/wyrms-rock-prison.md) underneath the fortress. Ivarus constantly patrols the prison, walking from the end of the cell section to the Storage room door, past the entrance. None of the other guards ever change his route.
 
-If the party attempt to free [Florrick](https://bg3.wiki/wiki/Florrick) as part of the [Free Counsellor Florrick](https://bg3.wiki/wiki/Free_Counsellor_Florrick) quest, Ivarus potentially spots the attempt and must be dealt with.
+If the party attempt to free [Florrick](florrick.md) as part of the [Free Counsellor Florrick](../quests/free-counsellor-florrick.md) quest, Ivarus potentially spots the attempt and must be dealt with.
 
-If the player character comes to their senses in the prison cell after tasting [Hoots Hooligan's](https://bg3.wiki/wiki/Hoots_Hooligan) special [hooch](https://bg3.wiki/wiki/Hoots%27_Hooch), Ivarus greets them with mockery, tauntingly offering they make themselves at home, after having heavily caroused around after blacking out.
+If the player character comes to their senses in the prison cell after tasting [Hoots Hooligan's](hoots-hooligan.md) special [hooch](../items/consumables/hoots-hooch.md), Ivarus greets them with mockery, tauntingly offering they make themselves at home, after having heavily caroused around after blacking out.
 
-Ivarus expresses utter devotion to his duty, but even more he is loyal to [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) personally. If Gortash is defeated, Ivarus plainly claims that his own life no longer has meaning.
+Ivarus expresses utter devotion to his duty, but even more he is loyal to [Enver Gortash](enver-gortash.md) personally. If Gortash is defeated, Ivarus plainly claims that his own life no longer has meaning.
 
 ## Combat
 
 ### Attacks and actions
 
-[Blight](https://bg3.wiki/wiki/Blight) (Action + Level 4 Spell Slot)
+[Blight](../spells/level-4/blight.md) (Action + Level 4 Spell Slot)
 
-Deals 8d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against it.
+Deals 8d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](../core-rules/advantage.md) on the [Saving Throw](../core-rules/saving-throws.md) against it.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Conjure Elemental: Fire Elemental](https://bg3.wiki/wiki/Conjure_Elemental:_Fire_Elemental) (Action + Level 5 Spell Slot)
+[Conjure Elemental: Fire Elemental](../spells/level-5/conjure-elemental-fire-elemental.md) (Action + Level 5 Spell Slot)
 
-The fire elemental can use [Smouldering Touch](https://bg3.wiki/wiki/Smouldering_Touch), [Erupting Cinder](https://bg3.wiki/wiki/Erupting_Cinder), and can make your foes [Burn](https://bg3.wiki/wiki/Burning).
+The fire elemental can use [Smouldering Touch](../features/actions/smouldering-touch.md), [Erupting Cinder](../features/actions/erupting-cinder.md), and can make your foes [Burn](../conditions/burning.md).
 
 - Range: 18 m (60 ft)
 
-[Counterspell](https://bg3.wiki/wiki/Counterspell) (Reaction + Level 3 Spell Slot)
+[Counterspell](../spells/level-3/counterspell.md) (Reaction + Level 3 Spell Slot)
 
 Try to stop a spell being cast.
 
-If it is higher level than the spell slot you used to Counterspell, you must make a [check](https://bg3.wiki/wiki/Ability_Check) using your spellcasting ability*[[See: Bugs](https://bg3.wiki/wiki/Counterspell#Bugs)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
+If it is higher level than the spell slot you used to Counterspell, you must make a [check](../core-rules/abilities.md) using your spellcasting ability*[[See: Bugs](../spells/level-3/counterspell.md)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow) (Action + Level 2 Spell Slot)
+[Melf's Acid Arrow](../spells/level-2/melfs-acid-arrow.md) (Action + Level 2 Spell Slot)
 
-Shoot a green arrow that bursts in a spray of acid. Deals 4d4 [Acid](https://bg3.wiki/wiki/Acid) damage immediately and 2d4 [Acid](https://bg3.wiki/wiki/Acid) damage at the end of the target's next turn.
+Shoot a green arrow that bursts in a spray of acid. Deals 4d4 [Acid](../core-rules/damage-types/acid.md) damage immediately and 2d4 [Acid](../core-rules/damage-types/acid.md) damage at the end of the target's next turn.
 
 If the spell misses, the target still takes half the initial damage, but no damage at the end of its next turn.
 
 - Range: 18 m (60 ft)
 
-[See Invisibility](https://bg3.wiki/wiki/See_Invisibility) (Action + Level 2 Spell Slot)
+[See Invisibility](../spells/level-2/see-invisibility.md) (Action + Level 2 Spell Slot)
 
-Become able to see [Invisible](https://bg3.wiki/wiki/Invisible) creatures, and possibly reveal them to others.
+Become able to see [Invisible](../conditions/invisible.md) creatures, and possibly reveal them to others.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 9 m (30 ft) Radius
 
-[Slow](https://bg3.wiki/wiki/Slow) (Action + Level 3 Spell Slot)
+[Slow](../spells/level-3/slow.md) (Action + Level 3 Spell Slot)
 
 Alter time around up to 6 enemies to Slow them. They won't get far, they can't do much, and they're easier to hit.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Prison Entrance Key](https://bg3.wiki/wiki/Prison_Entrance_Key)
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
-- [Storage Room Key](https://bg3.wiki/wiki/Storage_Room_Key)
-- [Wyrm's Rock Prison Cell Key](https://bg3.wiki/wiki/Wyrm%27s_Rock_Prison_Cell_Key)
+- [Prison Entrance Key](../items/other/prison-entrance-key.md)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)
+- [Storage Room Key](../items/other/storage-room-key.md)
+- [Wyrm's Rock Prison Cell Key](../items/other/wyrms-rock-prison-cell-key.md)

@@ -37,25 +37,25 @@ Male
 
 ### Faction
 
-[Cult of Bhaal](https://bg3.wiki/wiki/Bhaal)
+[Cult of Bhaal](bhaal.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Death's Head of Bhaal](https://bg3.wiki/wiki/Death%27s_Head_of_Bhaal)
+[Death's Head of Bhaal](deaths-head-of-bhaal.md)
 
 - Balanced
 - Explorer
@@ -113,17 +113,17 @@ Male
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Unstoppable**](https://bg3.wiki/wiki/Unstoppable)Reduces damage of the next instance to 1 and consumes one charge of Unstoppable. Cannot be moved by external forces.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Unstoppable**](../conditions/unstoppable.md)Reduces damage of the next instance to 1 and consumes one charge of Unstoppable. Cannot be moved by external forces.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Murder Hungry**](https://bg3.wiki/wiki/Murder_Hungry)Each time you kill a creature, gain 1 charge of Unstoppable.
-- [**Prey Upon the Weak**](https://bg3.wiki/wiki/Prey_Upon_the_Weak)Targets at or below half their HP receive +1d4 piercing damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Murder Hungry**](../features/passive/murder-hungry.md)Each time you kill a creature, gain 1 charge of Unstoppable.
+- [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
 
 ## Explorer Difficulty Stats
 
@@ -177,17 +177,17 @@ Male
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Unstoppable**](https://bg3.wiki/wiki/Unstoppable)Reduces damage of the next instance to 1 and consumes one charge of Unstoppable. Cannot be moved by external forces.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Unstoppable**](../conditions/unstoppable.md)Reduces damage of the next instance to 1 and consumes one charge of Unstoppable. Cannot be moved by external forces.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Murder Hungry**](https://bg3.wiki/wiki/Murder_Hungry)Each time you kill a creature, gain 1 charge of Unstoppable.
-- [**Prey Upon the Weak**](https://bg3.wiki/wiki/Prey_Upon_the_Weak)Targets at or below half their HP receive +1d4 piercing damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Murder Hungry**](../features/passive/murder-hungry.md)Each time you kill a creature, gain 1 charge of Unstoppable.
+- [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
 
 ## Tactician Difficulty Stats
 
@@ -241,20 +241,20 @@ Male
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Unstoppable**](https://bg3.wiki/wiki/Unstoppable)Reduces damage of the next instance to 1 and consumes one charge of Unstoppable. Cannot be moved by external forces.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Unstoppable**](../conditions/unstoppable.md)Reduces damage of the next instance to 1 and consumes one charge of Unstoppable. Cannot be moved by external forces.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Murder Hungry**](https://bg3.wiki/wiki/Murder_Hungry)Each time you kill a creature, gain 1 charge of Unstoppable.
-- [**Prey Upon the Weak**](https://bg3.wiki/wiki/Prey_Upon_the_Weak)Targets at or below half their HP receive +1d4 piercing damage.
-- [**Sentinel: Opportunity Advantage**](https://bg3.wiki/wiki/Sentinel:_Opportunity_Advantage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
-- [**Sentinel: Snare**](https://bg3.wiki/wiki/Sentinel:_Snare)When you hit a creature with an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), it can no longer move for the rest of its turn.
-- [**Sentinel: Vengeance**](https://bg3.wiki/wiki/Sentinel:_Vengeance)When an enemy within melee range attacks an ally, you can use a [Reaction](https://bg3.wiki/wiki/Reaction) to make a weapon attack against that enemy.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Murder Hungry**](../features/passive/murder-hungry.md)Each time you kill a creature, gain 1 charge of Unstoppable.
+- [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
+- [**Sentinel: Opportunity Advantage**](../features/passive/sentinel-opportunity-advantage.md)You have [Advantage](../core-rules/advantage.md) on [Opportunity Attacks](../features/passive/opportunity-attack.md).
+- [**Sentinel: Snare**](../features/passive/sentinel-snare.md)When you hit a creature with an [Opportunity Attack](../features/passive/opportunity-attack.md), it can no longer move for the rest of its turn.
+- [**Sentinel: Vengeance**](../features/passive/sentinel-vengeance.md)When an enemy within melee range attacks an ally, you can use a [Reaction](../core-rules/resources.md) to make a weapon attack against that enemy.
 
 ## Technical
 
@@ -278,52 +278,52 @@ Male
 
 `LOW_CountingHouse_BhaalCultist`
 
-**Death's Head of Bhaal Feona** is a member of the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal), in the High Security Vaults in the [Counting House](https://bg3.wiki/wiki/Counting_House) in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Death's Head of Bhaal Feona** is a member of the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal), in the High Security Vaults in the [Counting House](../locations/the-counting-house.md) in the [Lower City](../locations/lower-city.md).
 
 ## Involvement
 
 ### Act Three
 
-During the [The High Harper](https://bg3.wiki/wiki/The_High_Harper) quest, the party can go to the [Counting House](https://bg3.wiki/wiki/Counting_House) in hopes of catching up to [Minsc](https://bg3.wiki/wiki/Minsc). Inside the vaults, the party can witness Minsc emerge from a [Mimic](https://bg3.wiki/wiki/Mimic) and defeat it. 'Jaheira' then appears with a handful of Bhaalists including Feona, and teleports away with Minsc, leaving the cultists to attack the party and the staff.
+During the [The High Harper](../quests/the-high-harper.md) quest, the party can go to the [Counting House](../locations/the-counting-house.md) in hopes of catching up to [Minsc](minsc.md). Inside the vaults, the party can witness Minsc emerge from a [Mimic](mimic.md) and defeat it. 'Jaheira' then appears with a handful of Bhaalists including Feona, and teleports away with Minsc, leaving the cultists to attack the party and the staff.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Murderous Cut](https://bg3.wiki/wiki/Murderous_Cut)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Murderous Cut](../equipment/weapons/murderous-cut.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Stunning Gaze](https://bg3.wiki/wiki/Stunning_Gaze) (Bonus Action)
+[Stunning Gaze](../features/actions/stunning-gaze.md) (Bonus Action)
 
-Targets one creature it can see within 18 m (60 ft). The target must succeed a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or be [Stunned](https://bg3.wiki/wiki/Stunned) until the end of its next turn.
+Targets one creature it can see within 18 m (60 ft). The target must succeed a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) or be [Stunned](../conditions/stunned.md) until the end of its next turn.
 
-**Tactician difficulty:** This action does not require [concentration](https://bg3.wiki/wiki/Concentration).
+**Tactician difficulty:** This action does not require [concentration](../core-rules/concentration.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
 ### Loot
 
-- [Murderous Cut](https://bg3.wiki/wiki/Murderous_Cut)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Murderous Cut](../equipment/weapons/murderous-cut.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ### Allies
 
-- [Deera](https://bg3.wiki/wiki/Deera)
-- [Grice](https://bg3.wiki/wiki/Grice)
-- [M'alice](https://bg3.wiki/wiki/M%27alice)
-- [Onilla](https://bg3.wiki/wiki/Onilla)
-- [Shrev](https://bg3.wiki/wiki/Shrev)
-- [Skoan](https://bg3.wiki/wiki/Skoan)
-- [Vagga](https://bg3.wiki/wiki/Vagga)
+- [Deera](deera.md)
+- [Grice](grice.md)
+- [M'alice](malice.md)
+- [Onilla](onilla.md)
+- [Shrev](shrev.md)
+- [Skoan](skoan.md)
+- [Vagga](vagga.md)
 
 ## Speak with Dead
 
-Feona's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Feona's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 
@@ -360,7 +360,7 @@ Feona's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wik
 
 ## Related quests
 
-- [The High Harper](https://bg3.wiki/wiki/The_High_Harper)
+- [The High Harper](../quests/the-high-harper.md)
 
 ## Notes and references
 

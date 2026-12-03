@@ -25,7 +25,7 @@ wiki_categories:
 
 # Arcane Cannon
 
-> Not to be confused with [Arcane Turret](https://bg3.wiki/wiki/Arcane_Turret)
+> Not to be confused with [Arcane Turret](arcane-turret.md)
 
 ## Arcane Cannon
 
@@ -36,15 +36,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Construct](https://bg3.wiki/wiki/Construct)
+[Construct](construct.md)
 
 ### Race
 
-[Construct](https://bg3.wiki/wiki/Construct)
+[Construct](construct.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Medium Toughness**](https://bg3.wiki/wiki/Medium_Toughness)• This material is unusually strong. Only a hit that deals at least 22 damage can damage it.
+- [**Medium Toughness**](../conditions/medium-toughness.md)• This material is unusually strong. Only a hit that deals at least 22 damage can damage it.
 
 ## Explorer Difficulty Stats
 
@@ -148,7 +148,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Medium Toughness**](https://bg3.wiki/wiki/Medium_Toughness)• This material is unusually strong. Only a hit that deals at least 22 damage can damage it.
+- [**Medium Toughness**](../conditions/medium-toughness.md)• This material is unusually strong. Only a hit that deals at least 22 damage can damage it.
 
 ## Tactician Difficulty Stats
 
@@ -198,7 +198,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Medium Toughness**](https://bg3.wiki/wiki/Medium_Toughness)• This material is unusually strong. Only a hit that deals at least 22 damage can damage it.
+- [**Medium Toughness**](../conditions/medium-toughness.md)• This material is unusually strong. Only a hit that deals at least 22 damage can damage it.
 
 ## Technical
 
@@ -214,16 +214,16 @@ wiki_categories:
 
 `LOW_RamazithTower_ArcaneTurret`
 
-**Arcane Cannons** are stationary [Constructs](https://bg3.wiki/wiki/Construct) found in [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower). They are a variation on [Arcane Turret](https://bg3.wiki/wiki/Arcane_Turret).
+**Arcane Cannons** are stationary [Constructs](construct.md) found in [Ramazith's Tower](../locations/ramaziths-tower.md). They are a variation on [Arcane Turret](arcane-turret.md).
 
 ## Involvement
 
 ### Act Three
 
-Arcane Cannons are [Constructs](https://bg3.wiki/wiki/Construct), used by [Lorroakan](https://bg3.wiki/wiki/Lorroakan) to defend [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower). These turrets have the [Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness) condition and are vulnerable to antimagic and [Lightning](https://bg3.wiki/wiki/Lightning) damage. Strong non-resisted attacks such as [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) with [Agonising Blast](https://bg3.wiki/wiki/Agonising_Blast) or Two-Handed [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) weapons can also be used to damage them.
+Arcane Cannons are [Constructs](construct.md), used by [Lorroakan](lorroakan.md) to defend [Ramazith's Tower](../locations/ramaziths-tower.md). These turrets have the [Medium Toughness](../conditions/medium-toughness.md) condition and are vulnerable to antimagic and [Lightning](../core-rules/damage-types/lightning.md) damage. Strong non-resisted attacks such as [Eldritch Blast](../spells/level-0/eldritch-blast.md) with [Agonising Blast](../features/passive/agonising-blast.md) or Two-Handed [Bludgeoning](../core-rules/damage-types/bludgeoning.md) weapons can also be used to damage them.
 
-The cannons are located at the [middle floor](https://bg3.wiki/wiki/Ramazith%27s_Tower#Middle_floor) of the tower, detecting any of them here requires a DC 15 [Arcana](https://bg3.wiki/wiki/Arcana) [Check](https://bg3.wiki/wiki/Ability_check). They are activated upon pressing the **Security** button at X: 4977 Y: 719.
+The cannons are located at the [middle floor](../locations/ramaziths-tower.md) of the tower, detecting any of them here requires a DC 15 [Arcana](../core-rules/skills/arcana.md) [Check](../core-rules/abilities.md). They are activated upon pressing the **Security** button at X: 4977 Y: 719.
 
 ## Loot
 
-- [Bronze Ingot](https://bg3.wiki/wiki/Bronze_Ingot)
+- [Bronze Ingot](../items/other/bronze-ingot.md)

@@ -36,25 +36,25 @@ Female
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
-Cook at [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse)
+Cook at [Fraygo's Flophouse](../locations/fraygos-flophouse.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -108,7 +108,7 @@ Cook at [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -158,7 +158,7 @@ Cook at [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -208,7 +208,7 @@ Cook at [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -232,7 +232,7 @@ Cook at [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse)
 
 `WYR_Flophouse_Cook`
 
-**Queelia Arvis** is the cook at [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Queelia Arvis** is the cook at [Fraygo's Flophouse](../locations/fraygos-flophouse.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ You look famished, hon'. How about some victuals? „
 
@@ -246,15 +246,15 @@ Upon interaction, Queelia comments that the party look famished, and offers to s
 
 ## Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Queelia's Key](https://bg3.wiki/wiki/Queelia%27s_Key)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Queelia's Key](../items/other/queelias-key.md)
 
 ## Store
 
 *Corresponds to `WYR_Flophouse_Cook`*
 
-- [Fruit Porridge](https://bg3.wiki/wiki/Fruit_Porridge)
-- [Pumpkin Soup](https://bg3.wiki/wiki/Pumpkin_Soup)
-- [Sourdough Bread](https://bg3.wiki/wiki/Sourdough_Bread)
-- [Split Pea Soup](https://bg3.wiki/wiki/Split_Pea_Soup)
-- [Sunmelon Half](https://bg3.wiki/wiki/Sunmelon_Half)
+- [Fruit Porridge](../items/consumables/fruit-porridge.md)
+- [Pumpkin Soup](../items/consumables/pumpkin-soup.md)
+- [Sourdough Bread](../items/consumables/sourdough-bread.md)
+- [Split Pea Soup](../items/consumables/split-pea-soup.md)
+- [Sunmelon Half](../items/consumables/sunmelon-half.md)

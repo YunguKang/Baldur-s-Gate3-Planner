@@ -38,15 +38,15 @@ Orin's Butler
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 ### Race
 
-[Imp](https://bg3.wiki/wiki/Imp)
+[Imp](../races/imp.md)
 
 - Balanced
 - Explorer
@@ -96,13 +96,13 @@ Orin's Butler
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,13 +148,13 @@ Orin's Butler
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -200,13 +200,13 @@ Orin's Butler
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -222,16 +222,16 @@ Orin's Butler
 
 `Imp`
 
-**Cruor** is an dead imp. Its corpse is in the Chosen's Room in the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) within the [Undercity](https://bg3.wiki/wiki/Undercity). It was sent to [Orin](https://bg3.wiki/wiki/Orin) to become her butler but instead, she experimented on it leading to its death.
+**Cruor** is an dead imp. Its corpse is in the Chosen's Room in the [Bhaal Temple](../locations/bhaal-temple.md) within the [Undercity](../locations/undercity.md). It was sent to [Orin](orin.md) to become her butler but instead, she experimented on it leading to its death.
 
 ## Involvement
 
-Cruor was sent to Orin by [Bhaal](https://bg3.wiki/wiki/Bhaal), against her wishes. According to a nearby book, Orin grew increasingly frustrated at the imp praising the way she slaughtered her enemies that she decided to end its life to silence it. Butlers of Bhaal which are no longer needed, for whatever reason, die permanently.
+Cruor was sent to Orin by [Bhaal](bhaal.md), against her wishes. According to a nearby book, Orin grew increasingly frustrated at the imp praising the way she slaughtered her enemies that she decided to end its life to silence it. Butlers of Bhaal which are no longer needed, for whatever reason, die permanently.
 
 ## Related literature
 
-- [Experiment on Cruor](https://bg3.wiki/wiki/Experiment_on_Cruor)
+- [Experiment on Cruor](../items/books/experiment-on-cruor.md)
 
 ## Notes
 
-- Cruor may be a reference to [Cespenar](https://baldursgate.fandom.com/wiki/Cespenar), Bhaal's imp butler from Baldur's Gate 2 which served [Gorion's Ward](https://forgottenrealms.fandom.com/wiki/Gorion%27s_Ward) in their Pocket Plane as they explored the limits of their divinity inherited from [Bhaal](https://bg3.wiki/wiki/Bhaal). Some players have found Cespenar's attitude, voice, and lengthy dialogue lines to be annoying.
+- Cruor may be a reference to [Cespenar](https://baldursgate.fandom.com/wiki/Cespenar), Bhaal's imp butler from Baldur's Gate 2 which served [Gorion's Ward](https://forgottenrealms.fandom.com/wiki/Gorion%27s_Ward) in their Pocket Plane as they explored the limits of their divinity inherited from [Bhaal](bhaal.md). Some players have found Cespenar's attitude, voice, and lengthy dialogue lines to be annoying.

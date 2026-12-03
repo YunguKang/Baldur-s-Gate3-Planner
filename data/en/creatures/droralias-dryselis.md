@@ -29,15 +29,15 @@ Female
 
 ### Faction
 
-[Knights of the Shield](https://bg3.wiki/wiki/Knights_of_the_Shield)
+[Knights of the Shield](../lore/knights-of-the-shield.md)
 
 ### Family
 
-[Listelia Dryselis](https://bg3.wiki/wiki/Listelia_Dryselis) (sister)
+[Listelia Dryselis](listelia-dryselis.md) (sister)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -47,15 +47,15 @@ Smuggler
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dragonborn](https://bg3.wiki/wiki/Dragonborn)
+[Dragonborn](../races/dragonborn.md)
 
 - Balanced
 - Explorer
@@ -109,7 +109,7 @@ Smuggler
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -159,7 +159,7 @@ Smuggler
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -209,7 +209,7 @@ Smuggler
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -225,17 +225,17 @@ Smuggler
 
 `Dragonborn_Melee`
 
-**Droralias Dryselis** is a [Dragonborn](https://bg3.wiki/wiki/Dragonborn) who, like her sister [Listelia Dryselis](https://bg3.wiki/wiki/Listelia_Dryselis), was a smuggler for the [Knights of the Shield](https://bg3.wiki/wiki/Knights_of_the_Shield) before perishing to the [Absolute](https://bg3.wiki/wiki/Absolute).
+**Droralias Dryselis** is a [Dragonborn](../races/dragonborn.md) who, like her sister [Listelia Dryselis](listelia-dryselis.md), was a smuggler for the [Knights of the Shield](../lore/knights-of-the-shield.md) before perishing to the [Absolute](../unsorted/absolute.md).
 
 ## Involvement
 
-Droralias corpse is in the [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool). It is is too damaged to use [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on. Returning [Droralias' Teddy Bear](https://bg3.wiki/wiki/Droralias%27_Teddy_Bear) to the inventory of Droralias' corpse prompts special party banter. Using Speak With Dead on her sister Listelia's corpse beforehand is likely required to trigger this banter - in order to learn about the significance of the teddy bear first.
+Droralias corpse is in the [Morphic Pool](../locations/morphic-pool.md). It is is too damaged to use [Speak with Dead](../spells/level-3/speak-with-dead.md) on. Returning [Droralias' Teddy Bear](../items/other/droralias-teddy-bear.md) to the inventory of Droralias' corpse prompts special party banter. Using Speak With Dead on her sister Listelia's corpse beforehand is likely required to trigger this banter - in order to learn about the significance of the teddy bear first.
 
 ## Loot
 
-- [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing)
+- [Potion of Healing](../items/consumables/potion-of-healing.md)
 
 ## Related Items
 
-- [Droralias' Teddy Bear](https://bg3.wiki/wiki/Droralias%27_Teddy_Bear)
-- [Hastily Written Note (Morphic Pool)](https://bg3.wiki/wiki/Hastily_Written_Note_(Morphic_Pool))
+- [Droralias' Teddy Bear](../items/other/droralias-teddy-bear.md)
+- [Hastily Written Note (Morphic Pool)](../items/books/hastily-written-note-morphic-pool.md)

@@ -36,7 +36,7 @@ wiki_categories:
 
 ### Race
 
-[Mud elemental](https://bg3.wiki/wiki/Mud_elemental)
+[Mud elemental](../races/mud-elemental.md)
 
 - Balanced
 - Explorer
@@ -87,7 +87,7 @@ wiki_categories:
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Multiattack: Muddy**](https://bg3.wiki/wiki/Multiattack:_Muddy)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Earth_Elemental)) targets that are [Muddy](https://bg3.wiki/wiki/Muddy_(condition)) or standing in [Mud](https://bg3.wiki/wiki/Mud).
+- [**Multiattack: Muddy**](../features/passive/multiattack-muddy.md)Can [Multiattack](../features/actions/multiattack-earth-elemental.md) targets that are [Muddy](https://bg3.wiki/wiki/Muddy_(condition)) or standing in [Mud](../core-rules/surfaces/mud.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -135,7 +135,7 @@ wiki_categories:
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Multiattack: Muddy**](https://bg3.wiki/wiki/Multiattack:_Muddy)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Earth_Elemental)) targets that are [Muddy](https://bg3.wiki/wiki/Muddy_(condition)) or standing in [Mud](https://bg3.wiki/wiki/Mud).
+- [**Multiattack: Muddy**](../features/passive/multiattack-muddy.md)Can [Multiattack](../features/actions/multiattack-earth-elemental.md) targets that are [Muddy](https://bg3.wiki/wiki/Muddy_(condition)) or standing in [Mud](../core-rules/surfaces/mud.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
@@ -183,7 +183,7 @@ wiki_categories:
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Multiattack: Muddy**](https://bg3.wiki/wiki/Multiattack:_Muddy)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Earth_Elemental)) targets that are [Muddy](https://bg3.wiki/wiki/Muddy_(condition)) or standing in [Mud](https://bg3.wiki/wiki/Mud).
+- [**Multiattack: Muddy**](../features/passive/multiattack-muddy.md)Can [Multiattack](../features/actions/multiattack-earth-elemental.md) targets that are [Muddy](https://bg3.wiki/wiki/Muddy_(condition)) or standing in [Mud](../core-rules/surfaces/mud.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -200,13 +200,13 @@ wiki_categories:
 
 `LOW_GreaseWizard_Elemental`
 
-**Grease Elementals** are a type of [mud elemental](https://bg3.wiki/wiki/Mud_elemental) in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) where they guard [Aelis Siryasius](aelis-siryasius.md). Aelis speaks to them and even calls one of them his "cousin."
+**Grease Elementals** are a type of [mud elemental](../races/mud-elemental.md) in the [Lower City Sewers](../locations/lower-city-sewers.md) where they guard [Aelis Siryasius](aelis-siryasius.md). Aelis speaks to them and even calls one of them his "cousin."
 
 ## Combat
 
 ### Attacks and actions
 
-[Slam](https://bg3.wiki/wiki/Slam_(Grease_Elemental)) (Action)
+[Slam](../features/actions/slam-grease-elemental.md) (Action)
 
 Hit a target with your bare fists.
 

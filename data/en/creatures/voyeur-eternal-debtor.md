@@ -30,21 +30,21 @@ wiki_categories:
 
 ### Faction
 
-[House of Hope](https://bg3.wiki/wiki/House_of_Hope)
+[House of Hope](../locations/house-of-hope.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -52,7 +52,7 @@ wiki_categories:
 
 ### Archetype
 
-[Eternal Debtor](https://bg3.wiki/wiki/Eternal_Debtor)
+[Eternal Debtor](eternal-debtor.md)
 
 - Balanced
 - Explorer
@@ -106,11 +106,11 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Forever Indebted**](https://bg3.wiki/wiki/Forever_Indebted_(passive_feature))Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Forever Indebted**](../features/passive/forever-indebted-passive-feature.md)Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
 
 ## Explorer Difficulty Stats
 
@@ -160,11 +160,11 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Forever Indebted**](https://bg3.wiki/wiki/Forever_Indebted_(passive_feature))Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Forever Indebted**](../features/passive/forever-indebted-passive-feature.md)Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
 
 ## Tactician Difficulty Stats
 
@@ -214,11 +214,11 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Forever Indebted**](https://bg3.wiki/wiki/Forever_Indebted_(passive_feature))Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Forever Indebted**](../features/passive/forever-indebted-passive-feature.md)Upon dying, explodes in a fireball and is then reincarnated into a fiendish creature bound to Raphael.
 
 ## Technical
 
@@ -242,7 +242,7 @@ wiki_categories:
 
 `None`
 
-**Voyeur Eternal Debtor** is an [Eternal Debtor](https://bg3.wiki/wiki/Eternal_Debtor) bound in servitude to [Raphael](https://bg3.wiki/wiki/Raphael).
+**Voyeur Eternal Debtor** is an [Eternal Debtor](eternal-debtor.md) bound in servitude to [Raphael](raphael.md).
 
 > “ I like to watch the door to the boudoir. I like to see who goes in. Who comes back out. And who never does. „
 
@@ -252,16 +252,16 @@ wiki_categories:
 
 ### Act Three
 
-The Voyeur Eternal Debtor is within the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) at X: -6481 Y: 2951. She watches the boudoir by peeping through the keyhole, but she can never join.
+The Voyeur Eternal Debtor is within the [House of Hope](../locations/house-of-hope.md) at X: -6481 Y: 2951. She watches the boudoir by peeping through the keyhole, but she can never join.
 
 ## Combat
 
 ### Attacks and actions
 
-[Forever Indebted](https://bg3.wiki/wiki/Forever_Indebted)
+[Forever Indebted](../features/actions/forever-indebted.md)
 
 On dying, explode and reincarnate as another fiendish creature - the debt must be paid, even in death.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 - AoE: 4 m (13 ft) Radius

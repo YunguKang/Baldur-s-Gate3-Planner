@@ -40,7 +40,7 @@ Female
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Family
 
@@ -50,23 +50,23 @@ Almara (wife, deceased)
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -120,13 +120,13 @@ Almara (wife, deceased)
 
 ## Conditions
 
-- [**Paralysed**](https://bg3.wiki/wiki/Paralysed)The affected creature cannot move or take actions. All attacks against the affected creature have advantage, melee attacks are always critical hits.
+- [**Paralysed**](../conditions/paralysed.md)The affected creature cannot move or take actions. All attacks against the affected creature have advantage, melee attacks are always critical hits.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -176,13 +176,13 @@ Almara (wife, deceased)
 
 ## Conditions
 
-- [**Paralysed**](https://bg3.wiki/wiki/Paralysed)The affected creature cannot move or take actions. All attacks against the affected creature have advantage, melee attacks are always critical hits.
+- [**Paralysed**](../conditions/paralysed.md)The affected creature cannot move or take actions. All attacks against the affected creature have advantage, melee attacks are always critical hits.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -232,13 +232,13 @@ Almara (wife, deceased)
 
 ## Conditions
 
-- [**Paralysed**](https://bg3.wiki/wiki/Paralysed)The affected creature cannot move or take actions. All attacks against the affected creature have advantage, melee attacks are always critical hits.
+- [**Paralysed**](../conditions/paralysed.md)The affected creature cannot move or take actions. All attacks against the affected creature have advantage, melee attacks are always critical hits.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -262,7 +262,7 @@ Almara (wife, deceased)
 
 `DEN_Refugee`
 
-**Pandirna** is one of the tiefling refugees seeking shelter at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One). With her legs paralysed from a dodgy brew, she is given the duty of guarding the refugees' storage hut.
+**Pandirna** is one of the tiefling refugees seeking shelter at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md). With her legs paralysed from a dodgy brew, she is given the duty of guarding the refugees' storage hut.
 
 > “ Never buying a potion off that old bat again. „
 
@@ -276,7 +276,7 @@ Pandirna was married to Almara, who passed away prior to Act One. In letters to 
 
 ### Act One
 
-Pandirna guards the storage hut in the Emerald Grove. Pandirna can be reached by lockpicking the front door or entering through the rear roof. Behind [Sazza's](https://bg3.wiki/wiki/Sazza) cage, a path leads around the cavern toward the rear of the storage hut.
+Pandirna guards the storage hut in the Emerald Grove. Pandirna can be reached by lockpicking the front door or entering through the rear roof. Behind [Sazza's](sazza.md) cage, a path leads around the cavern toward the rear of the storage hut.
 
 When spotted, she tells the party the place is off-limits and to leave. The party can choose a number of options:
 
@@ -292,24 +292,24 @@ When spotted, she tells the party the place is off-limits and to leave. The part
   - Nothing. Do you need a hand?
   - *Bare your fangs and lunge at her throat.*
 
-If the party attacks Pandirna, pickpockets her, or loots the nearby crates, she becomes hostile and calls for the guards. Otherwise, successfully passing a check and offering to help, Pandirna tells the party she drank a [potion](https://bg3.wiki/wiki/Potion), which was supposed to make her "as strong as a [bugbear](https://bg3.wiki/wiki/Bugbear)".
+If the party attacks Pandirna, pickpockets her, or loots the nearby crates, she becomes hostile and calls for the guards. Otherwise, successfully passing a check and offering to help, Pandirna tells the party she drank a [potion](../items/other/potion.md), which was supposed to make her "as strong as a [bugbear](../races/bugbear.md)".
 
-If the party asks where she got this potion, she explains she got it from [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel). Although the potion worked it also caused [Paralysis](https://bg3.wiki/wiki/Paralysed) in Pandirna's legs, relegating her to guard duty.
+If the party asks where she got this potion, she explains she got it from [Auntie Ethel](auntie-ethel.md). Although the potion worked it also caused [Paralysis](../conditions/paralysed.md) in Pandirna's legs, relegating her to guard duty.
 
-To receive the dialogue option to offer Pandirna a cure, the party member who interacts with her must be a [bard](https://bg3.wiki/wiki/Bard), [cleric](https://bg3.wiki/wiki/Cleric), [druid](https://bg3.wiki/wiki/Druid), or [paladin](https://bg3.wiki/wiki/Paladin), and can ask for payment with a successful Persuasion:
+To receive the dialogue option to offer Pandirna a cure, the party member who interacts with her must be a [bard](../classes/bard.md), [cleric](../classes/cleric.md), [druid](../classes/druid.md), or [paladin](../classes/paladin.md), and can ask for payment with a successful Persuasion:
 
 [1]
 
 - [BARD] [CLERIC] [DRUID] [PALADIN] That doesn't sound like a side effect at all. Let me heal you.
 - [BARD] [CLERIC] [DRUID] [PALADIN] [PERSUASION] You'll be dead in seconds if the goblins come. I can heal you. For a price. (DC 10)
 
-The paralysis can be cured with [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) or the [Amulet of Silvanus](https://bg3.wiki/wiki/Amulet_of_Silvanus). After being cured, Pandirna allows the party to wander the room, but not to touch anything.
+The paralysis can be cured with [Lesser Restoration](../spells/level-2/lesser-restoration.md) or the [Amulet of Silvanus](../equipment/amulets/amulet-of-silvanus.md). After being cured, Pandirna allows the party to wander the room, but not to touch anything.
 
-[The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge) has the unique option of breaking Pandirna's legs, which kills her without alerting the guards. This is an [oathbreaking action](https://bg3.wiki/wiki/Oathbreaker) for all [Paladins](https://bg3.wiki/wiki/Paladin).
+[The Dark Urge](the-dark-urge-origin.md) has the unique option of breaking Pandirna's legs, which kills her without alerting the guards. This is an [oathbreaking action](../classes/subclasses/oathbreaker.md) for all [Paladins](../classes/paladin.md).
 
-If the party cause hostilities in the area, Pandirna is [Knocked Out](https://bg3.wiki/wiki/Knocked_Out) and [Paralysed](https://bg3.wiki/wiki/Paralysed), and they cannot interact with her. This can be done after promising to cure her, getting approvals, then telling her to wait.[*verify*]
+If the party cause hostilities in the area, Pandirna is [Knocked Out](../conditions/knocked-out.md) and [Paralysed](../conditions/paralysed.md), and they cannot interact with her. This can be done after promising to cure her, getting approvals, then telling her to wait.[*verify*]
 
-If [Minthara](https://bg3.wiki/wiki/Minthara) and her raiding party are primed to assault the Emerald Grove, Pandirna will be fit once more and be atop the grove's ramparts alongside [Guex](https://bg3.wiki/wiki/Guex), busy filling up empty barrels with [oil](https://bg3.wiki/wiki/Oil). If the raid is beaten back or the [goblins](https://bg3.wiki/wiki/Goblins)' leaders are dead, Pandirna moves with the other tieflings near the entrance of the Grove, and makes preparations for the road ahead.
+If [Minthara](minthara.md) and her raiding party are primed to assault the Emerald Grove, Pandirna will be fit once more and be atop the grove's ramparts alongside [Guex](guex.md), busy filling up empty barrels with [oil](../core-rules/surfaces/oil.md). If the raid is beaten back or the [goblins](../races/goblin.md)' leaders are dead, Pandirna moves with the other tieflings near the entrance of the Grove, and makes preparations for the road ahead.
 
 ## Companion approval
 
@@ -338,7 +338,7 @@ If [Minthara](https://bg3.wiki/wiki/Minthara) and her raiding party are primed t
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Shortsword](https://bg3.wiki/wiki/Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Shortsword](../equipment/weapons/shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -346,17 +346,17 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Pandirna's Diary](https://bg3.wiki/wiki/Pandirna%27s_Diary)
-- [Storage Key (Emerald Grove)](https://bg3.wiki/wiki/Storage_Key_(Emerald_Grove))
+- [Pandirna's Diary](../items/books/pandirnas-diary.md)
+- [Storage Key (Emerald Grove)](../items/other/storage-key-emerald-grove.md)
 
 ## Related quests
 
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Idle banter
 
-During the Emerald Grove assault, Pandirna will be rallied by [Asharak](https://bg3.wiki/wiki/Asharak):
+During the Emerald Grove assault, Pandirna will be rallied by [Asharak](asharak.md):
 
 [2]
 
@@ -389,7 +389,7 @@ During the Emerald Grove assault, Pandirna will be rallied by [Asharak](https://
 -
   - **Asharak**: Good. Reckon we can brave a few nights without lamp-light if it means burning these buggers.
 
-Pandirna can also be seen chatting to [Guex](https://bg3.wiki/wiki/Guex) while filling barrels of oil:
+Pandirna can also be seen chatting to [Guex](guex.md) while filling barrels of oil:
 
 [3]
 

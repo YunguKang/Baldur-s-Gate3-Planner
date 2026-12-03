@@ -78,8 +78,8 @@ wiki_categories:
 
 ## Features
 
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -95,19 +95,19 @@ wiki_categories:
 
 `GaseousForm`
 
-**Gaseous Form** is a special "creature" that players and NPCs may transform into while using several abilities and spells such as [Gaseous Form](https://bg3.wiki/wiki/Gaseous_Form).
+**Gaseous Form** is a special "creature" that players and NPCs may transform into while using several abilities and spells such as [Gaseous Form](../spells/level-3/gaseous-form.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Dismiss Gaseous Form](https://bg3.wiki/wiki/Dismiss_Gaseous_Form)
+[Dismiss Gaseous Form](../features/actions/dismiss-gaseous-form.md)
 
 Dismiss your gaseous shape and turn back into your original form.
 

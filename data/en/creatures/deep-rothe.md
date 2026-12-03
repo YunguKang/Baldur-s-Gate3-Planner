@@ -223,7 +223,7 @@ Working animal
 
 ## About
 
-Deep Rothé[1] are common beasts in Faerûn, mostly used as a beef breed and beasts of burden; one of the common supplies that the party may find around or buy from traders throughout the game is [Grilled Rothé Ribs](https://bg3.wiki/wiki/Grilled_Roth%C3%A9_Ribs). Deep Rothé are a sub-species of common Rothé, adapted to live in the Underdark. Rothé resemble herd beasts like muskoxen or yaks.
+Deep Rothé[1] are common beasts in Faerûn, mostly used as a beef breed and beasts of burden; one of the common supplies that the party may find around or buy from traders throughout the game is [Grilled Rothé Ribs](../items/consumables/grilled-rothe-ribs.md). Deep Rothé are a sub-species of common Rothé, adapted to live in the Underdark. Rothé resemble herd beasts like muskoxen or yaks.
 
 ## Involvement
 
@@ -231,8 +231,8 @@ The [Underdark](../locations/underdark.md) is the only place in the game where t
 
 There are six Deep Rothé, which the party can meet and speak with throughout the game:
 
-- In the [Ebonlake Grotto](../unsorted/ebonlake-grotto.md) - [Deep Rothé](https://bg3.wiki/wiki/Deep_Roth%C3%A9_(myconid_colony)) at X: 54 Y: -89
-- In [Grymforge](../locations/grymforge.md) - Deep Rothé, [Deep Rothé Calf](https://bg3.wiki/wiki/Deep_Roth%C3%A9_Calf) and [Elder Rothé](https://bg3.wiki/wiki/Elder_Roth%C3%A9) at X: -657 Y: 402
+- In the [Ebonlake Grotto](../locations/ebonlake-grotto.md) - [Deep Rothé](deep-rothe-myconid-colony.md) at X: 54 Y: -89
+- In [Grymforge](../locations/grymforge.md) - Deep Rothé, [Deep Rothé Calf](deep-rothe-calf.md) and [Elder Rothé](elder-rothe.md) at X: -657 Y: 402
 - In Grymforge - another pair of Deep Rothé clearing the debris at X: -670 Y: 441
 
 ## Combat
@@ -246,32 +246,32 @@ Illuminate a 9 m (30 ft) radius.
 - Range: 18 m (60 ft)
 - AoE: 9 m (30 ft) Radius
 
-[Frenzied Charge](https://bg3.wiki/wiki/Frenzied_Charge) (Action)
+[Frenzied Charge](../features/actions/frenzied-charge.md) (Action)
 
 Charge forward, attacking all enemies in the way and pushing them back 3 m (10 ft).
 
 - AoE: 9 m (30 ft) Line
 - Recharge: Per turn
 
-[Gore](https://bg3.wiki/wiki/Gore_(Deep_Roth%C3%A9)) (Action)
+[Gore](../features/actions/gore-deep-rothe.md) (Action)
 
 Impale a target
 
-Deals an additional 11 [Force](../core-rules/damage-types/force.md) damage to targets with [Lesser](https://bg3.wiki/wiki/Sturdy), [Medium](https://bg3.wiki/wiki/Medium_Toughness), or [Greater Toughness](https://bg3.wiki/wiki/Greater_Toughness).
+Deals an additional 11 [Force](../core-rules/damage-types/force.md) damage to targets with [Lesser](../conditions/sturdy.md), [Medium](../conditions/medium-toughness.md), or [Greater Toughness](../conditions/greater-toughness.md).
 
 - Melee: 1.5 m (5 ft)
 - Pushes: 1.5 m (5 ft)
 
 ## Deep Rothé characters
 
-- [Deep Rothé (myconid colony)](https://bg3.wiki/wiki/Deep_Roth%C3%A9_(myconid_colony))
-- [Deep Rothé Calf](https://bg3.wiki/wiki/Deep_Roth%C3%A9_Calf)
-- [Elder Rothé](https://bg3.wiki/wiki/Elder_Roth%C3%A9)
+- [Deep Rothé (myconid colony)](deep-rothe-myconid-colony.md)
+- [Deep Rothé Calf](deep-rothe-calf.md)
+- [Elder Rothé](elder-rothe.md)
 
 ## Related quests
 
 - [Find the Mushroom Picker](../quests/find-the-mushroom-picker.md)
-- [Get Past the Rubble](https://bg3.wiki/wiki/Get_Past_the_Rubble)
+- [Get Past the Rubble](../quests/get-past-the-rubble.md)
 
 ## Notes and references
 

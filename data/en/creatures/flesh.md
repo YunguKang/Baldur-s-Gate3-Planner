@@ -36,21 +36,21 @@ Male
 
 ### Family
 
-[Balthazar](https://bg3.wiki/wiki/Balthazar) (brother)
+[Balthazar](balthazar.md) (brother)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Construct](https://bg3.wiki/wiki/Construct)
+[Construct](construct.md)
 
 ### Race
 
-[Flesh golem](https://bg3.wiki/wiki/Flesh_golem)
+[Flesh golem](../races/flesh-golem.md)
 
 - Balanced
 - Tactician
@@ -111,12 +111,12 @@ Male
 
 ## Features
 
-- [**Aversion of Fire**](https://bg3.wiki/wiki/Aversion_of_Fire)If this entity takes Fire damage, it receives [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Ability Checks](https://bg3.wiki/wiki/Ability_Checks) until the end of its next turn.
-- [**Berserk**](https://bg3.wiki/wiki/Berserk)This entity will go [Berserk](https://bg3.wiki/wiki/Berserk_(condition)) if its health diminishes.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Immutable Form**](https://bg3.wiki/wiki/Immutable_Form)Immune to form-altering spells. +5 on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [Banishment](https://bg3.wiki/wiki/Banishment).
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Aversion of Fire**](../features/passive/aversion-of-fire.md)If this entity takes Fire damage, it receives [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md) until the end of its next turn.
+- [**Berserk**](../features/passive/berserk.md)This entity will go [Berserk](../conditions/berserk-condition.md) if its health diminishes.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Immutable Form**](../features/passive/immutable-form.md)Immune to form-altering spells. +5 on [saving throws](../core-rules/saving-throws.md) against [Banishment](../spells/level-4/banishment.md).
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -174,12 +174,12 @@ Male
 
 ## Features
 
-- [**Aversion of Fire**](https://bg3.wiki/wiki/Aversion_of_Fire)If this entity takes Fire damage, it receives [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) and [Ability Checks](https://bg3.wiki/wiki/Ability_Checks) until the end of its next turn.
-- [**Berserk**](https://bg3.wiki/wiki/Berserk)This entity will go [Berserk](https://bg3.wiki/wiki/Berserk_(condition)) if its health diminishes.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Immutable Form**](https://bg3.wiki/wiki/Immutable_Form)Immune to form-altering spells. +5 on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [Banishment](https://bg3.wiki/wiki/Banishment).
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Aversion of Fire**](../features/passive/aversion-of-fire.md)If this entity takes Fire damage, it receives [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md) until the end of its next turn.
+- [**Berserk**](../features/passive/berserk.md)This entity will go [Berserk](../conditions/berserk-condition.md) if its health diminishes.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Immutable Form**](../features/passive/immutable-form.md)Immune to form-altering spells. +5 on [saving throws](../core-rules/saving-throws.md) against [Banishment](../spells/level-4/banishment.md).
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -199,46 +199,46 @@ Male
 
 `SHA_Necromancer_Golem`
 
-**Flesh** is a [flesh golem](https://bg3.wiki/wiki/Flesh_golem), a [construct](https://bg3.wiki/wiki/Construct)[1] creature in *Baldur's Gate 3*. It is found in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar), working as a servant for [Balthazar](https://bg3.wiki/wiki/Balthazar).
+**Flesh** is a [flesh golem](../races/flesh-golem.md), a [construct](construct.md)[1] creature in *Baldur's Gate 3*. It is found in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md), working as a servant for [Balthazar](balthazar.md).
 
 ## Overview
 
-After defeating various [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar)s and [Umbral Tremors](https://bg3.wiki/wiki/Umbral_Tremor) outside Balthazar's room in the Gauntlet of Shar, the party can enter and talk with Balthazar. During the course of conversation, Balthazar can be asked about Flesh, and reveals that it is partly made up of pieces of his unborn twin brother.
+After defeating various [Dark Justiciar](../races/dark-justiciar.md)s and [Umbral Tremors](umbral-tremor.md) outside Balthazar's room in the Gauntlet of Shar, the party can enter and talk with Balthazar. During the course of conversation, Balthazar can be asked about Flesh, and reveals that it is partly made up of pieces of his unborn twin brother.
 
-The party can gain the ability to summon Flesh as a temporary ally if they ask Balthazar for supplies and succeed a DC 14 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check). He then gives the party the [Summon Golem Bell](https://bg3.wiki/wiki/Summon_Golem_Bell) which allows them to summon Flesh as an ally in battle anywhere inside the Gauntlet of Shar.[2] Doing so grants the [Meat Shield](https://bg3.wiki/wiki/Noble#Meat_Shield) inspiration to party members with the [Noble](https://bg3.wiki/wiki/Noble) background.[3]
+The party can gain the ability to summon Flesh as a temporary ally if they ask Balthazar for supplies and succeed a DC 14 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md). He then gives the party the [Summon Golem Bell](../items/other/summon-golem-bell.md) which allows them to summon Flesh as an ally in battle anywhere inside the Gauntlet of Shar.[2] Doing so grants the [Meat Shield](../backgrounds/noble.md) inspiration to party members with the [Noble](../backgrounds/noble.md) background.[3]
 
 ## Combat
 
 ### Tactics
 
-Should the party wish to avoid fighting Flesh, [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor) in rat form is an attractive option to dispose of him with minimal effort. A single party member can descend to the broken effigy, initiate the fight, summon Flesh in the first round with the bell, drink an [Invisibility Potion](https://bg3.wiki/wiki/Potion_of_Invisibility), and stand back. Flesh and the [Rats](https://bg3.wiki/wiki/Rat_(albino)) each have an AC of 11. Consequently he is virtually guaranteed to land his attacks on them and they on him. Their sheer number overwhelms him, as he only attacks one target per turn.
+Should the party wish to avoid fighting Flesh, [Lyrthindor](lyrthindor.md) in rat form is an attractive option to dispose of him with minimal effort. A single party member can descend to the broken effigy, initiate the fight, summon Flesh in the first round with the bell, drink an [Invisibility Potion](../items/consumables/potion-of-invisibility.md), and stand back. Flesh and the [Rats](rat-albino.md) each have an AC of 11. Consequently he is virtually guaranteed to land his attacks on them and they on him. Their sheer number overwhelms him, as he only attacks one target per turn.
 
 ### Attacks and actions
 
-Flesh starts combat using only Slam, but after it reaches a certain health threshold it goes [Berserk](https://bg3.wiki/wiki/Berserk_(condition)) and begins using its Multiattack instead.
+Flesh starts combat using only Slam, but after it reaches a certain health threshold it goes [Berserk](../conditions/berserk-condition.md) and begins using its Multiattack instead.
 
-[Corpulent Rage](https://bg3.wiki/wiki/Corpulent_Rage)
+[Corpulent Rage](../features/actions/corpulent-rage.md)
 
-As your health diminishes, let out a bone-quaking roar that pushes back anyone near you, and go [Berserk](https://bg3.wiki/wiki/Berserk_(condition)).
+As your health diminishes, let out a bone-quaking roar that pushes back anyone near you, and go [Berserk](../conditions/berserk-condition.md).
 
-**Tactician difficulty:** In addition, you gain the effects of [Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack_(condition)).
+**Tactician difficulty:** In addition, you gain the effects of [Reckless Attack](../conditions/reckless-attack-condition.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 2 m (7 ft) Radius
 - Pushes: 3 m (10 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-On Tactician difficulty or higher, Corpulent Rage also grants permanent [Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack_(condition)).
+On Tactician difficulty or higher, Corpulent Rage also grants permanent [Reckless Attack](../conditions/reckless-attack-condition.md).
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Flesh)) (Action)
+[Multiattack](../features/actions/multiattack-flesh.md) (Action)
 
-Aim multiple attacks at a target. If you have gone [Berserk](https://bg3.wiki/wiki/Berserk_(condition)), the target is also knocked [Prone](https://bg3.wiki/wiki/Prone).
+Aim multiple attacks at a target. If you have gone [Berserk](../conditions/berserk-condition.md), the target is also knocked [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Slam](https://bg3.wiki/wiki/Slam_(Flesh)) (Action)
+[Slam](../features/actions/slam-flesh.md) (Action)
 
 Hit a target with your bare fists.
 
@@ -246,10 +246,10 @@ Hit a target with your bare fists.
 
 ## Related items
 
-- [Summon Golem Bell](https://bg3.wiki/wiki/Summon_Golem_Bell)
+- [Summon Golem Bell](../items/other/summon-golem-bell.md)
 
 ## Notes and references
 
-1. ↑ Unlike the rest of [Balthazar](https://bg3.wiki/wiki/Balthazar)'s necromantic creations, Flesh is categorized as a construct rather than an undead due to being a [Flesh Golem](https://bg3.wiki/wiki/Flesh_Golem).
-2. ↑ Flesh cannot be healed by any spell or potion.[*verify*] If summoned by Balthazar's [bell](https://bg3.wiki/wiki/Summon_Golem_Bell) and Flesh is in, or enters the state of [Corpulent Rage](https://bg3.wiki/wiki/Corpulent_Rage), it attacks the closest available target, including (former) allies. Therefore, if Flesh is in a state of rage when a combat encounter ends and the party returns to Balthazar, he and his retinue immediately become hostile and attack the party.
+1. ↑ Unlike the rest of [Balthazar](balthazar.md)'s necromantic creations, Flesh is categorized as a construct rather than an undead due to being a [Flesh Golem](https://bg3.wiki/wiki/Flesh_Golem).
+2. ↑ Flesh cannot be healed by any spell or potion.[*verify*] If summoned by Balthazar's [bell](../items/other/summon-golem-bell.md) and Flesh is in, or enters the state of [Corpulent Rage](../features/actions/corpulent-rage.md), it attacks the closest available target, including (former) allies. Therefore, if Flesh is in a state of rage when a combat encounter ends and the party returns to Balthazar, he and his retinue immediately become hostile and attack the party.
 3. ↑ Flesh is meant to protect its summoner, but he knows its true loyalties well. If summoned in the fight against Balthazar, he immediately allies with the necromancer. In this case, the inspiration is not granted, and the party is locked out of obtaining it.

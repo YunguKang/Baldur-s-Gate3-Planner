@@ -38,15 +38,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -96,7 +96,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -142,7 +142,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -188,7 +188,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -204,7 +204,7 @@ Female
 
 `Human_Commoner`
 
-**Cecee Gaborr** is a [human](https://bg3.wiki/wiki/Human) stall keeper in the Heapside district of the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Cecee Gaborr** is a [human](../races/human.md) stall keeper in the Heapside district of the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ More beggars than customers these days. S'pose I should count my blessings. „
 
@@ -214,7 +214,7 @@ Female
 
 ### Act Three
 
-Cecee is at a corner stall near the [Crimson Draughts](https://bg3.wiki/wiki/Crimson_Draughts). [Strange Beggar Sacrum](https://bg3.wiki/wiki/Sacrum) also wanders nearby, and occasionally approaches her to beg for money.
+Cecee is at a corner stall near the [Crimson Draughts](../locations/crimson-draughts.md). [Strange Beggar Sacrum](sacrum.md) also wanders nearby, and occasionally approaches her to beg for money.
 
 ## Idle banter
 

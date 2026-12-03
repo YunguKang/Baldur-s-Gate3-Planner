@@ -36,25 +36,25 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Tracker](https://bg3.wiki/wiki/Goblin_Tracker)
+[Goblin Tracker](goblin-tracker.md)
 
 - Balanced
 - Explorer
@@ -113,13 +113,13 @@ Male
 
 ## Conditions
 
-- [**Drunk**](https://bg3.wiki/wiki/Drunk)Has Disadvantage on Dexterity and Charisma checks.
-- [**Sleeping**](https://bg3.wiki/wiki/Sleeping)Cannot move or act and automatically fails [Strength](https://bg3.wiki/wiki/Strength)/[Dexterity](https://bg3.wiki/wiki/Dexterity) saving throws. Attacks against it have [Advantage](https://bg3.wiki/wiki/Advantage) and automatically critical hits within melee distance.
+- [**Drunk**](../conditions/drunk.md)Has Disadvantage on Dexterity and Charisma checks.
+- [**Sleeping**](../conditions/sleeping.md)Cannot move or act and automatically fails [Strength](../core-rules/abilities/strength.md)/[Dexterity](../core-rules/abilities/dexterity.md) saving throws. Attacks against it have [Advantage](../core-rules/advantage.md) and automatically critical hits within melee distance.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -173,13 +173,13 @@ Male
 
 ## Conditions
 
-- [**Drunk**](https://bg3.wiki/wiki/Drunk)Has Disadvantage on Dexterity and Charisma checks.
-- [**Sleeping**](https://bg3.wiki/wiki/Sleeping)Cannot move or act and automatically fails [Strength](https://bg3.wiki/wiki/Strength)/[Dexterity](https://bg3.wiki/wiki/Dexterity) saving throws. Attacks against it have [Advantage](https://bg3.wiki/wiki/Advantage) and automatically critical hits within melee distance.
+- [**Drunk**](../conditions/drunk.md)Has Disadvantage on Dexterity and Charisma checks.
+- [**Sleeping**](../conditions/sleeping.md)Cannot move or act and automatically fails [Strength](../core-rules/abilities/strength.md)/[Dexterity](../core-rules/abilities/dexterity.md) saving throws. Attacks against it have [Advantage](../core-rules/advantage.md) and automatically critical hits within melee distance.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -233,14 +233,14 @@ Male
 
 ## Conditions
 
-- [**Drunk**](https://bg3.wiki/wiki/Drunk)Has Disadvantage on Dexterity and Charisma checks.
-- [**Sleeping**](https://bg3.wiki/wiki/Sleeping)Cannot move or act and automatically fails [Strength](https://bg3.wiki/wiki/Strength)/[Dexterity](https://bg3.wiki/wiki/Dexterity) saving throws. Attacks against it have [Advantage](https://bg3.wiki/wiki/Advantage) and automatically critical hits within melee distance.
+- [**Drunk**](../conditions/drunk.md)Has Disadvantage on Dexterity and Charisma checks.
+- [**Sleeping**](../conditions/sleeping.md)Cannot move or act and automatically fails [Strength](../core-rules/abilities/strength.md)/[Dexterity](../core-rules/abilities/dexterity.md) saving throws. Attacks against it have [Advantage](../core-rules/advantage.md) and automatically critical hits within melee distance.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -294,14 +294,14 @@ Male
 
 ## Conditions
 
-- [**Drunk**](https://bg3.wiki/wiki/Drunk)Has Disadvantage on Dexterity and Charisma checks.
-- [**Sleeping**](https://bg3.wiki/wiki/Sleeping)Cannot move or act and automatically fails [Strength](https://bg3.wiki/wiki/Strength)/[Dexterity](https://bg3.wiki/wiki/Dexterity) saving throws. Attacks against it have [Advantage](https://bg3.wiki/wiki/Advantage) and automatically critical hits within melee distance.
+- [**Drunk**](../conditions/drunk.md)Has Disadvantage on Dexterity and Charisma checks.
+- [**Sleeping**](../conditions/sleeping.md)Cannot move or act and automatically fails [Strength](../core-rules/abilities/strength.md)/[Dexterity](../core-rules/abilities/dexterity.md) saving throws. Attacks against it have [Advantage](../core-rules/advantage.md) and automatically critical hits within melee distance.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -325,7 +325,7 @@ Male
 
 `GOB_Goblin_Generic`
 
-**Tracker Dullwill** is a [goblin](https://bg3.wiki/wiki/Goblin) stationed in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Tracker Dullwill** is a [goblin](../races/goblin.md) stationed in the [Goblin Camp](../locations/goblin-camp.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Try to keep it down, boss. My head's killing me. „
 
@@ -335,13 +335,13 @@ Male
 
 ### Act One
 
-Tracker Dullwill is on the secluded northern edge of the Goblin Camp with several other goblins and [bugbears](https://bg3.wiki/wiki/Bugbear_(Race)) who have fallen into a drunk slumber. If the party attack the cracked wall to gain entry into the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum), it causes all nearby enemies to wake up and initiate combat.
+Tracker Dullwill is on the secluded northern edge of the Goblin Camp with several other goblins and [bugbears](https://bg3.wiki/wiki/Bugbear_(Race)) who have fallen into a drunk slumber. If the party attack the cracked wall to gain entry into the [Shattered Sanctum](../locations/shattered-sanctum.md), it causes all nearby enemies to wake up and initiate combat.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Goblin Bow](../equipment/weapons/goblin-bow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -349,4 +349,4 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow)
+- [Goblin Bow](../equipment/weapons/goblin-bow.md)

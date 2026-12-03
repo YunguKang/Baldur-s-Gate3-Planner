@@ -42,11 +42,11 @@ Livestock
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 - Balanced
 - Explorer
@@ -192,19 +192,19 @@ Livestock
 
 `Ox`
 
-**Hungry Ox** is an [ox](https://bg3.wiki/wiki/Ox) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Hungry Ox** is an [ox](../races/ox.md) in the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-A party character can use [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) to converse with Hungry Ox.
+A party character can use [Speak with Animals](../spells/level-1/speak-with-animals.md) to converse with Hungry Ox.
 
 ## Combat
 
 ### Attacks and actions
 
-[Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike) (Action)
+[Unarmed Strike](../features/actions/unarmed-strike.md) (Action)
 
 Hit a target with your bare fists.
 

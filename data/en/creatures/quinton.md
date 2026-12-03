@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 
@@ -88,7 +88,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -108,7 +108,7 @@ Male
 
 `BG_Commoner`
 
-**Quinton** is a [human](https://bg3.wiki/wiki/Human) commoner in the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington).
+**Quinton** is a [human](../races/human.md) commoner in the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md).
 
 > “ Booo. „
 
@@ -116,6 +116,6 @@ Male
 
 ## Involvement
 
-Quinton is at the Circus of the Last Days and a member of the audience near the stage where [Dribbles](https://bg3.wiki/wiki/Dribbles) is doing a comedy routine. When the fight breaks out against the fake Dribbles, Quinton might be attacked and killed by Dribbles or [Bitey Buddy](https://bg3.wiki/wiki/Bitey_Buddy).
+Quinton is at the Circus of the Last Days and a member of the audience near the stage where [Dribbles](dribbles.md) is doing a comedy routine. When the fight breaks out against the fake Dribbles, Quinton might be attacked and killed by Dribbles or [Bitey Buddy](bitey-buddy.md).
 
 If the player character refuses to join Dribbles on the stage and does not nominate a companion, Quinton volunteers for the next trick. He is then killed by Bitey Buddy, which starts a fight.

@@ -33,25 +33,25 @@ Female
 
 ### Family
 
-[Elias Fischer](https://bg3.wiki/wiki/Elias_Fischer) *(husband)*<br>Lily Fischer *(daughter, deceased)*
+[Elias Fischer](elias-fischer.md) *(husband)*<br>Lily Fischer *(daughter, deceased)*
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -105,7 +105,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -155,7 +155,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -205,7 +205,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -229,7 +229,7 @@ Female
 
 `BG_Commoner`
 
-**Anita Fischer** is a grieving mother in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Anita Fischer** is a grieving mother in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ If you're here for a coffin, get ready to *wait.* „
 
@@ -239,11 +239,11 @@ Female
 
 ### Act Three
 
-Anita and [Elias Fischer](https://bg3.wiki/wiki/Elias_Fischer) are at the [Mortuary](https://bg3.wiki/wiki/Mortuary) in the [Lower City](https://bg3.wiki/wiki/Lower_City) seeking a coffin for their deceased daughter. However, there is a one-month wait time for coffins due to the recent serial killings in the city. If the party tells Anita that a month seems excessive, she mentions a "priority" fee that is too costly for them. The party can cover this fee on their behalf or convince [Ulkov Sully](https://bg3.wiki/wiki/Ulkov_Sully) to expedite the coffin.
+Anita and [Elias Fischer](elias-fischer.md) are at the [Mortuary](https://bg3.wiki/wiki/Mortuary) in the [Lower City](../locations/lower-city.md) seeking a coffin for their deceased daughter. However, there is a one-month wait time for coffins due to the recent serial killings in the city. If the party tells Anita that a month seems excessive, she mentions a "priority" fee that is too costly for them. The party can cover this fee on their behalf or convince [Ulkov Sully](ulkov-sully.md) to expedite the coffin.
 
 Helping Anita and Elias may grant one or both of the following inspirations:
 
-- [Empathy for the Fallen](https://bg3.wiki/wiki/Folk_Hero#Empathy_for_the_Fallen) ([Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background)
-- [Part of Life](https://bg3.wiki/wiki/Urchin#Part_of_Life) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
+- [Empathy for the Fallen](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background)
+- [Part of Life](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background)
 
 The party may also suggest dumping the body in a hole because it is "far cheaper", but this option greatly upsets the couple. +1 +1 -1 -1 -1 +1 +1 -1 -1 -1

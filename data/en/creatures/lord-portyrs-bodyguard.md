@@ -37,15 +37,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -53,7 +53,7 @@ Male
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -107,12 +107,12 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Padding**](https://bg3.wiki/wiki/Superior_Padding_(-1))Takes -1 bludgeoning damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Padding**](../features/passive/superior-padding-1.md)Takes -1 bludgeoning damage.
 
 ## Explorer Difficulty Stats
 
@@ -162,12 +162,12 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Padding**](https://bg3.wiki/wiki/Superior_Padding_(-1))Takes -1 bludgeoning damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Padding**](../features/passive/superior-padding-1.md)Takes -1 bludgeoning damage.
 
 ## Tactician Difficulty Stats
 
@@ -217,12 +217,12 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Padding**](https://bg3.wiki/wiki/Superior_Padding_(-1))Takes -1 bludgeoning damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Padding**](../features/passive/superior-padding-1.md)Takes -1 bludgeoning damage.
 
 ## Technical
 
@@ -246,9 +246,9 @@ Male
 
 `BG_Guard`
 
-**Lord Portyr's Bodyguard** is a [half-elven](https://bg3.wiki/wiki/Half-elven) [ranger](https://bg3.wiki/wiki/Ranger) who accompanies his master to the ceremony of ordaining [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) as an Archduke of Baldur's Gate in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Lord Portyr's Bodyguard** is a [half-elven](https://bg3.wiki/wiki/Half-elven) [ranger](../classes/ranger.md) who accompanies his master to the ceremony of ordaining [Enver Gortash](enver-gortash.md) as an Archduke of Baldur's Gate in [Act Three](../quests/acts/act-three.md).
 
-> “ Head up, chest out. [Lord Portyr](https://bg3.wiki/wiki/Dillard_Portyr) could descend any moment. „
+> “ Head up, chest out. [Lord Portyr](dillard-portyr.md) could descend any moment. „
 
 — Lord Portyr's Bodyguard
 
@@ -256,7 +256,7 @@ Male
 
 ### Act Three
 
-Lord Portyr's Bodyguard is in the mess hall, on the first floor of the [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress). He came with his master, [Duke Dillard Portyr](https://bg3.wiki/wiki/Dillard_Portyr), and while waiting for his lord to descend from Audience Hall, spends time with retinue members of other patriars.
+Lord Portyr's Bodyguard is in the mess hall, on the first floor of the [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md). He came with his master, [Duke Dillard Portyr](dillard-portyr.md), and while waiting for his lord to descend from Audience Hall, spends time with retinue members of other patriars.
 
 If a party member speaks with him, he reproaches them for their behavior (or maybe outlook), unstately for an official event. He says that his master might return from the ceremony at any moment.
 
@@ -266,15 +266,15 @@ If the party confronts Gortash, Lord Portyr's Bodyguard can be found slaughtered
 
 ### Attacks and actions
 
-[Hail of Thorns](https://bg3.wiki/wiki/Hail_of_Thorns) (Action + Bonus Action + Level 1 Spell Slot)
+[Hail of Thorns](../spells/level-1/hail-of-thorns.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Shoot a volley of thorns. The thorns deal weapon damage to the target and then explode. The explosion deals an additional 1d10 [Piercing](https://bg3.wiki/wiki/Piercing) damage to the target and surrounding creatures. On miss, the thorns still explode. On save, targets still take half damage from the explosion.
+Shoot a volley of thorns. The thorns deal weapon damage to the target and then explode. The explosion deals an additional 1d10 [Piercing](../core-rules/damage-types/piercing.md) damage to the target and surrounding creatures. On miss, the thorns still explode. On save, targets still take half damage from the explosion.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -282,5 +282,5 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
-- [Studded Leather Armour +1](https://bg3.wiki/wiki/Studded_Leather_Armour_%2B1)
+- [Longbow +1](../equipment/weapons/longbow-plus-1.md)
+- [Studded Leather Armour +1](../equipment/armour/studded-leather-armour-plus-1.md)

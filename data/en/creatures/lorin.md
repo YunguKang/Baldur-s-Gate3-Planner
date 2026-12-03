@@ -40,23 +40,23 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
-[Wood elf](https://bg3.wiki/wiki/Wood_elf)
+[Wood elf](../races/elf.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -114,7 +114,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -168,7 +168,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -222,7 +222,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -246,17 +246,17 @@ Male
 
 `HAG_HagVictim_Traveler`
 
-**Lorin** is one of [Auntie Ethel's](https://bg3.wiki/wiki/Auntie_Ethel) victims. He is in the Entrance Gallery of the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel) shouting at the party to stay back, and not to look. Lorin came to Auntie Ethel to look into his future and see what life path to pick.
+**Lorin** is one of [Auntie Ethel's](auntie-ethel.md) victims. He is in the Entrance Gallery of the [Overgrown Tunnel](../locations/overgrown-tunnel.md) shouting at the party to stay back, and not to look. Lorin came to Auntie Ethel to look into his future and see what life path to pick.
 
 > “ My gentle Lorin. He wished to know what was to come. „
 
-— [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel), on Lorin's fate
+— [Auntie Ethel](auntie-ethel.md), on Lorin's fate
 
 ## Overview
 
 ### Act One
 
-If the party speak with Lorin while [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) still lives, he tries to avoid looking at them, but eventually turns if they continue to speak to him. Lorin exclaims in panic that the interacting party member is a monster, seeing them as a [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(creature)).
+If the party speak with Lorin while [Auntie Ethel](auntie-ethel.md) still lives, he tries to avoid looking at them, but eventually turns if they continue to speak to him. Lorin exclaims in panic that the interacting party member is a monster, seeing them as a [Mind Flayer](mind-flayer-creature.md).
 
 If he is spoken with again after killing Auntie Ethel, Lorin remembers seeing the party member as a Mind Flayer and runs away. If a party member does not speak to him before killing Auntie Ethel, he is more reasonable, yet still scared.
 
@@ -266,32 +266,32 @@ If he is blinded prior to killing Auntie Ethel, he runs towards the Gnarled Door
 
 ### Attacks and actions
 
-[Blindness](https://bg3.wiki/wiki/Blindness) (Action + Level 2 Spell Slot)
+[Blindness](../spells/level-2/blindness.md) (Action + Level 2 Spell Slot)
 
-[Blind](https://bg3.wiki/wiki/Blindness_(condition)) a creature. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage) and the foe attacks with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+[Blind](../conditions/blindness-condition.md) a creature. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md) and the foe attacks with [Disadvantage](../core-rules/advantage.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) (Action)
+[Shocking Grasp](../spells/level-0/shocking-grasp.md) (Action)
 
-The target cannot use [Reactions](https://bg3.wiki/wiki/Reaction). This spell has [Advantage](https://bg3.wiki/wiki/Advantage) on creatures with metal [Armour](https://bg3.wiki/wiki/Armour).
+The target cannot use [Reactions](../core-rules/resources.md). This spell has [Advantage](../core-rules/advantage.md) on creatures with metal [Armour](../equipment/armour/armour.md).
 
 - Melee: 1.5 m (5 ft)
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
+- [Dagger](../equipment/weapons/dagger.md)
 
 ## Speak with Dead
 
-Lorin can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Lorin can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 

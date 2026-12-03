@@ -37,19 +37,19 @@ wiki_categories:
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -100,8 +100,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -147,7 +147,7 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
 ## Tactician Difficulty Stats
 
@@ -193,9 +193,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -241,9 +241,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -251,62 +251,62 @@ wiki_categories:
 
 `Goblin_Caster`
 
-**Goblin Booyahgs** are generic [goblin](https://bg3.wiki/wiki/Goblin) characters found throughout [Act One](https://bg3.wiki/wiki/Act_One) of *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Goblin Booyahgs** are generic [goblin](../races/goblin.md) characters found throughout [Act One](../quests/acts/act-one.md) of *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Overview
 
-The Booyahgs are the [wizards](https://bg3.wiki/wiki/Wizard) of goblinkind, although their skills and knowledge are primitive compared to more learned spellcasters.
+The Booyahgs are the [wizards](../classes/wizard.md) of goblinkind, although their skills and knowledge are primitive compared to more learned spellcasters.
 
-Despite these shortcomings, they are still dangerous when ambushing in large groups. Their area of effect and crowd control [spells](https://bg3.wiki/wiki/Spells) make them high-priority targets in early encounters.
+Despite these shortcomings, they are still dangerous when ambushing in large groups. Their area of effect and crowd control [spells](../spells/spells.md) make them high-priority targets in early encounters.
 
 ## Combat
 
 ### Attacks and actions
 
-[Acid Splash](https://bg3.wiki/wiki/Acid_Splash) (Action)
+[Acid Splash](../spells/level-0/acid-splash.md) (Action)
 
 Throw a bubble of acid that damages each creature it hits.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Grease](https://bg3.wiki/wiki/Grease) (Action + Level 1 Spell Slot)
+[Grease](../spells/level-1/grease.md) (Action + Level 1 Spell Slot)
 
-Cover the ground in flammable grease. It becomes [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) and creatures within can fall [Prone](https://bg3.wiki/wiki/Prone).
+Cover the ground in flammable grease. It becomes [Difficult Terrain](../conditions/difficult-terrain.md) and creatures within can fall [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Ritual Staff](https://bg3.wiki/wiki/Ritual_Staff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Ritual Staff](../equipment/weapons/ritual-staff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) (Action + Level 1 Spell Slot)
+[Ray of Sickness](../spells/level-1/ray-of-sickness.md) (Action + Level 1 Spell Slot)
 
-Possibly [Poisons](https://bg3.wiki/wiki/Poisoned) the target.
+Possibly [Poisons](../conditions/poisoned.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Topple](https://bg3.wiki/wiki/Topple) (Action) – [Ritual Staff](https://bg3.wiki/wiki/Ritual_Staff)
+[Topple](../features/actions/topple.md) (Action) – [Ritual Staff](../equipment/weapons/ritual-staff.md)
 
-Swipe at a creature to knock it [Prone](https://bg3.wiki/wiki/Prone).
+Swipe at a creature to knock it [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ## Known goblin booyahgs
 
-- [Benta](https://bg3.wiki/wiki/Benta)
-- [Culk](https://bg3.wiki/wiki/Culk)
-- [Gnat](https://bg3.wiki/wiki/Gnat)
-- [Piddle](https://bg3.wiki/wiki/Piddle)
-- [Shekt](https://bg3.wiki/wiki/Shekt)
+- [Benta](benta.md)
+- [Culk](culk.md)
+- [Gnat](gnat.md)
+- [Piddle](piddle.md)
+- [Shekt](shekt.md)
 
 ## Related literature
 
-- [On Goblins: My Life Among the Conquering Host](https://bg3.wiki/wiki/On_Goblins:_My_Life_Among_the_Conquering_Host)
+- [On Goblins: My Life Among the Conquering Host](../items/books/on-goblins-my-life-among-the-conquering-host.md)

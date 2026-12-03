@@ -39,15 +39,15 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -105,9 +105,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -157,9 +157,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -209,9 +209,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -227,7 +227,7 @@ Male
 
 `Halfling_Commoner`
 
-'**Zinfandel'[1] Gorse** is a [halfling](https://bg3.wiki/wiki/Halfling) wine taster. He is at the Wine Festival at [Highberry's Home](https://bg3.wiki/wiki/Highberry%27s_Home) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+'**Zinfandel'[1] Gorse** is a [halfling](../races/halfling.md) wine taster. He is at the Wine Festival at [Highberry's Home](../locations/highberrys-home.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ Why, I think I should 'sample' several more glasses, don't you agree? „
 
@@ -235,13 +235,13 @@ Male
 
 ## Involvement
 
-Gorse mingles among the patrons of the wine festival if the party began [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders) and the wine festival takes place.
+Gorse mingles among the patrons of the wine festival if the party began [Investigate the Murders](../quests/investigate-the-murders.md) and the wine festival takes place.
 
-After Dolor reveals himself and attempts to kill [Cora Highberry](https://bg3.wiki/wiki/Cora_Highberry), Gorse runs off and is not seen again.
+After Dolor reveals himself and attempts to kill [Cora Highberry](cora-highberry.md), Gorse runs off and is not seen again.
 
 ## Idle banter
 
-Gorse occasionally chats with [Dave Hosmo](https://bg3.wiki/wiki/Dave_Hosmo) and [Jaycen Borgu](https://bg3.wiki/wiki/Jaycen_Borgu).
+Gorse occasionally chats with [Dave Hosmo](dave-hosmo.md) and [Jaycen Borgu](jaycen-borgu.md).
 
 [2]
 
@@ -289,9 +289,9 @@ Gorse occasionally chats with [Dave Hosmo](https://bg3.wiki/wiki/Dave_Hosmo) and
 
 ## Related quests
 
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
+- [Investigate the Murders](../quests/investigate-the-murders.md)
 
 ## Notes and references
 
-1. ↑ His nickname refers to the wine [Moonshae Zinfandel](https://bg3.wiki/wiki/Moonshae_Zinfandel).
+1. ↑ His nickname refers to the wine [Moonshae Zinfandel](../items/consumables/moonshae-zinfandel.md).
 2. ↑ 2.0 2.1 2.2 2.3 Dialogue file: [Act3/LowerCity/LOW_SerialKiller_AD_WineFestivalChatter_002](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_SerialKiller_AD_WineFestivalChatter_002.html)

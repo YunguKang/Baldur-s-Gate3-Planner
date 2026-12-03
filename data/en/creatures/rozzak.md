@@ -37,25 +37,25 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Boss](https://bg3.wiki/wiki/Goblin_Boss)
+[Goblin Boss](goblin-boss.md)
 
 - Balanced
 - Explorer
@@ -110,9 +110,9 @@ Male
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -162,9 +162,9 @@ Male
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -214,10 +214,10 @@ Male
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -267,10 +267,10 @@ Male
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -294,7 +294,7 @@ Male
 
 `GOB_Goblin_Raider`
 
-**Rozzak** is a goblin stationed in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Rozzak** is a goblin stationed in the [Goblin Camp](../locations/goblin-camp.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Get your arse movin'! Don't wanna keep the drow waitin', do ya? „
 
@@ -304,30 +304,30 @@ Male
 
 ### Act One
 
-Rozzak is usually speaking with [Minthara](https://bg3.wiki/wiki/Minthara) at the war table in the northeastern area of the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum). If Minthara discovers the location of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) and launches an attack, Rozzak participates in the raid.
+Rozzak is usually speaking with [Minthara](minthara.md) at the war table in the northeastern area of the [Shattered Sanctum](../locations/shattered-sanctum.md). If Minthara discovers the location of the [Emerald Grove](../locations/emerald-grove.md) and launches an attack, Rozzak participates in the raid.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Reckless Warcry](https://bg3.wiki/wiki/Reckless_Warcry) (Bonus Action)
+[Reckless Warcry](../features/actions/reckless-warcry.md) (Bonus Action)
 
-Increase your [Strength](https://bg3.wiki/wiki/Strength) by 3, at the cost of decreasing your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 1.
+Increase your [Strength](../core-rules/abilities/strength.md) by 3, at the cost of decreasing your [Armour Class](../core-rules/armour-class.md) by 1.
 
 - Range: Self
 - AoE: 15 m (50 ft) Radius
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Loot
 
-- [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
-- [Spiked Shield](https://bg3.wiki/wiki/Spiked_Shield)
+- [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
+- [Spiked Shield](../equipment/shields/spiked-shield.md)
 
 ## Idle banter
 
@@ -379,7 +379,7 @@ Rozzak will occasionally chat with Minthara:
 -
   - **Nightwarden Minthara**: The prisoner can keep his tongue - it's Spike's I'll be removing.
 
-Rozzak can be found scolding [Clack](https://bg3.wiki/wiki/Clack) and [Gurd](https://bg3.wiki/wiki/Gurd) after the raid on the Emerald Grove:
+Rozzak can be found scolding [Clack](clack.md) and [Gurd](gurd.md) after the raid on the Emerald Grove:
 
 [2]
 

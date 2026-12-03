@@ -35,21 +35,21 @@ Female
 
 ### Family
 
-[Becca](https://bg3.wiki/wiki/Becca) *(daughter)*
+[Becca](becca.md) *(daughter)*
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -211,15 +211,15 @@ Female
 
 `BG_Commoner_Poor`
 
-**Asumi** is a [human](https://bg3.wiki/wiki/Human) commoner. She is visiting the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Asumi** is a [human](../races/human.md) commoner. She is visiting the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md) in [Act Three](../quests/acts/act-three.md).
 
-> “ I want to go, but if I don't let [her majesty](https://bg3.wiki/wiki/Becca) here see [Dribbles](https://bg3.wiki/wiki/Dribbles) for the *third* time, I'll never hear the end of it. Kids, right? „
+> “ I want to go, but if I don't let [her majesty](becca.md) here see [Dribbles](dribbles.md) for the *third* time, I'll never hear the end of it. Kids, right? „
 
 — Asumi
 
 ## Involvement
 
-Asumi is visiting the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington) together with her daughter [Becca](https://bg3.wiki/wiki/Becca). She is watching the beasts [Crimson](https://bg3.wiki/wiki/Crimson) and [Shadow-Whiskers](https://bg3.wiki/wiki/Shadow-Whiskers) while waiting for the next [Dribbles](https://bg3.wiki/wiki/Dribbles) performance.
+Asumi is visiting the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md) together with her daughter [Becca](becca.md). She is watching the beasts [Crimson](crimson.md) and [Shadow-Whiskers](shadow-whiskers.md) while waiting for the next [Dribbles](dribbles.md) performance.
 
 ## Idle banter
 

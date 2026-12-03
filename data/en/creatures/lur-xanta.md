@@ -38,15 +38,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Spider](https://bg3.wiki/wiki/Spider)
+[Spider](../races/spider.md)
 
 - Balanced
 - Explorer
@@ -104,9 +104,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Explorer Difficulty Stats
 
@@ -160,9 +160,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Tactician Difficulty Stats
 
@@ -216,9 +216,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Technical
 
@@ -234,7 +234,7 @@ Female
 
 `Spider_Tiny_Underdark`
 
-**Lur Xanta** is a [spider](https://bg3.wiki/wiki/Spider) in [Grymforge](https://bg3.wiki/wiki/Grymforge) during [Act One](https://bg3.wiki/wiki/Act_One). It can be found near the cages west of the waypoint with several other spiders and [Murmath](https://bg3.wiki/wiki/Murmath).
+**Lur Xanta** is a [spider](../races/spider.md) in [Grymforge](../locations/grymforge.md) during [Act One](../quests/acts/act-one.md). It can be found near the cages west of the waypoint with several other spiders and [Murmath](murmath.md).
 
 > “ We do not turn on Father Murmath. But we do outgrow him. The fate of clan Lur lies with the Spider Queen! „
 
@@ -244,7 +244,7 @@ Female
 
 ### Act One
 
-If approaching, the party can use [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) to listen to the conversation between Xanta and the other spiders. Xanta is trying to convince the other spiders to leave [Murmath](https://bg3.wiki/wiki/Murmath) and join the cult of [Lolth](https://bg3.wiki/wiki/Lolth).
+If approaching, the party can use [Speak with Animals](../spells/level-1/speak-with-animals.md) to listen to the conversation between Xanta and the other spiders. Xanta is trying to convince the other spiders to leave [Murmath](murmath.md) and join the cult of [Lolth](lolth.md).
 
 Depending on dialogue choices, the other spiders can attack Xanta, or be convinced to join the cult.
 
@@ -285,36 +285,36 @@ Lastly, without Speak with Animals the party can attempt to communicate to varyi
   - *Stand back and see how things play out.* (spiders attack each other)
 - *Attack the nearest spider.* (begins combat)
 
-Failing a check or choosing to not get involved results in Xanta being attacked by the other three spiders. Otherwise, the spiders are convinced and leave Grymforge peacefully. Party members with the [Acolyte](https://bg3.wiki/wiki/Acolyte) background subsequently gain the [Acolytes of the Demonweb Pits](https://bg3.wiki/wiki/Acolyte#Acolytes_of_the_Demonweb_Pits) inspiration.
+Failing a check or choosing to not get involved results in Xanta being attacked by the other three spiders. Otherwise, the spiders are convinced and leave Grymforge peacefully. Party members with the [Acolyte](../backgrounds/acolyte.md) background subsequently gain the [Acolytes of the Demonweb Pits](../backgrounds/acolyte.md) inspiration.
 
-Killing each spider gives 40 XP; killing [Murmath](https://bg3.wiki/wiki/Murmath) gives 75 XP. Convincing them to leave earns the same experience as defeating them all.
+Killing each spider gives 40 XP; killing [Murmath](murmath.md) gives 75 XP. Convincing them to leave earns the same experience as defeating them all.
 
 ## Combat
 
 ### Attacks and actions
 
-[Arachnid Jump](https://bg3.wiki/wiki/Arachnid_Jump) (Bonus Action)
+[Arachnid Jump](../features/actions/arachnid-jump.md) (Bonus Action)
 
-Jump up, down, and across. Your [Strength](https://bg3.wiki/wiki/Strength) affects how far you can jump.
+Jump up, down, and across. Your [Strength](../core-rules/abilities/strength.md) affects how far you can jump.
 
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Bite](https://bg3.wiki/wiki/Bite_(Tiny_Spider)) (Action)
+[Bite](../features/actions/bite-tiny-spider.md) (Action)
 
 Bite a target.
 
-Deals 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) damage and possibly deals an additional 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage.
+Deals 1d4 [Piercing](../core-rules/damage-types/piercing.md) damage and possibly deals an additional 1d4 [Poison](../core-rules/damage-types/poison.md) damage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
 ### Allies
 
-- [Lur Fu](https://bg3.wiki/wiki/Lur_Fu)
-- [Lur Jox](https://bg3.wiki/wiki/Lur_Jox)
-- [Lur Otan](https://bg3.wiki/wiki/Lur_Otan)
-- [Murmath](https://bg3.wiki/wiki/Murmath)
+- [Lur Fu](lur-fu.md)
+- [Lur Jox](lur-jox.md)
+- [Lur Otan](lur-otan.md)
+- [Murmath](murmath.md)
 
 ## Notes and references
 

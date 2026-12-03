@@ -38,23 +38,23 @@ Male
 
 ### Family
 
-[Owlbear](https://bg3.wiki/wiki/Owlbear) (mother)
+[Owlbear](owlbear.md) (mother)
 
-[Owlbear Mate](https://bg3.wiki/wiki/Owlbear_Mate) (father)
+[Owlbear Mate](owlbear-mate.md) (father)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 - Balanced
 - Explorer
@@ -108,9 +108,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Skittish**](https://bg3.wiki/wiki/Skittish)Will flee for 2 turns when badly hurt.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Skittish**](../features/passive/skittish.md)Will flee for 2 turns when badly hurt.
 
 ## Explorer Difficulty Stats
 
@@ -160,9 +160,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Skittish**](https://bg3.wiki/wiki/Skittish)Will flee for 2 turns when badly hurt.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Skittish**](../features/passive/skittish.md)Will flee for 2 turns when badly hurt.
 
 ## Tactician Difficulty Stats
 
@@ -212,9 +212,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Skittish**](https://bg3.wiki/wiki/Skittish)Will flee for 2 turns when badly hurt.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Skittish**](../features/passive/skittish.md)Will flee for 2 turns when badly hurt.
 
 ## Technical
 
@@ -244,7 +244,7 @@ Male
 
 `Owlbear_Cub`
 
-**Owlbear Cub** is a [Beast](https://bg3.wiki/wiki/Beast)[1] and a potential [Camp Follower](https://bg3.wiki/wiki/Camp_Follower) in the [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest) with his mother in [Act One](https://bg3.wiki/wiki/Act_One).
+**Owlbear Cub** is a [Beast](beast.md)[1] and a potential [Camp Follower](../characters/camp-followers.md) in the [Owlbear Nest](../locations/owlbear-nest.md) with his mother in [Act One](../quests/acts/act-one.md).
 
 > “ Like it here. Warm fire. Scratch reminds me of big brother. „
 
@@ -252,22 +252,22 @@ Male
 
 ## Involvement
 
-The Owlbear Cub can be recruited as a pet [Camp Follower](https://bg3.wiki/wiki/Camp_Follower) and remains in the [Campsite](https://bg3.wiki/wiki/Campsite) afterwards.
+The Owlbear Cub can be recruited as a pet [Camp Follower](../characters/camp-followers.md) and remains in the [Campsite](../locations/campsite.md) afterwards.
 
 ### Owlbear Cave
 
-To recruit the Owlbear Cub, the [Owlbear Mother](https://bg3.wiki/wiki/Owlbear) must be encountered in the [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest) in the [Forest](https://bg3.wiki/wiki/Forest), near the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village). It does not matter whether the Owlbear Mother survives the encounter, but the cub must be spared to be available as a camp follower later. The principal scenarios to recruit the Owlbear Cub include:
+To recruit the Owlbear Cub, the [Owlbear Mother](owlbear.md) must be encountered in the [Owlbear Nest](../locations/owlbear-nest.md) in the [Forest](../locations/forest.md), near the [Blighted Village](../meta/blighted-village.md). It does not matter whether the Owlbear Mother survives the encounter, but the cub must be spared to be available as a camp follower later. The principal scenarios to recruit the Owlbear Cub include:
 
-1. Meeting the Owlbear Mother in a cutscene, then retreating without combat. After long resting, the party can return to the cave and find the Owlbear Mother killed by a goblin hunting party. The cub survives and reappears in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) after the next long rest.
+1. Meeting the Owlbear Mother in a cutscene, then retreating without combat. After long resting, the party can return to the cave and find the Owlbear Mother killed by a goblin hunting party. The cub survives and reappears in the [Goblin Camp](../locations/goblin-camp.md) after the next long rest.
 2. Meeting the Owlbear Mother in a cutscene, then fighting and killing her. A second cutscene in which the cub begins eating its mother gives the party an opportunity to spare the cub. The cub survives and reappears in the Goblin Camp after the next long rest.[2]
 3. Attacking the Owlbear Mother from stealth, skipping the initial conversation cutscene with her. In this case, the second cutscene with the cub eating his mother after she is killed is not triggered, and the cub remains hostile. To save the cub in this scenario, it is necessary to flee from combat while the cub is still alive. After a long rest, if he survived, he reappears in the Goblin Camp. *Downing the cub with non-lethal combat does NOT spare him for this purpose.*
 4. If not in turn-based mode, a party member can launch a ranged attack, then be seen by the Owlbear Mother and trigger her cutscene before the ranged attack lands. In this case, the first cutscene ends when the ranged attack hits or misses, and combat begins. When it ends, the second cutscene with the cub eating his mother is still triggered, and the party can spare him.
 
-In [Honour mode](https://bg3.wiki/wiki/Honour_mode), the Owlbear Mother summons her [Owlbear Mate](https://bg3.wiki/wiki/Owlbear_Mate) if not immediately defeated or [Silenced](https://bg3.wiki/wiki/Silenced). During scenarios 2 and 4 described above, if the Owlbear Mother is killed before her Owlbear Mate, there is no second cutscene, and the party must flee, as in scenario 3, to save the cub. If the Owlbear Mother is killed after her Owlbear Mate, the second cutscene plays normally.
+In [Honour mode](../core-rules/difficulty.md), the Owlbear Mother summons her [Owlbear Mate](owlbear-mate.md) if not immediately defeated or [Silenced](../conditions/silenced.md). During scenarios 2 and 4 described above, if the Owlbear Mother is killed before her Owlbear Mate, there is no second cutscene, and the party must flee, as in scenario 3, to save the cub. If the Owlbear Mother is killed after her Owlbear Mate, the second cutscene plays normally.
 
 ### Goblin Camp
 
-If he is successfully spared in one of the above scenarios, then after long resting, the Owlbear Cub moves to the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp), where [Krolla](https://bg3.wiki/wiki/Krolla) invites the party to play the [Chicken Chase](https://bg3.wiki/wiki/Krolla#Act_One) game to earn a bit of money. Playing Chicken Chase is *not required* to recruit the Owlbear Cub.
+If he is successfully spared in one of the above scenarios, then after long resting, the Owlbear Cub moves to the [Goblin Camp](../locations/goblin-camp.md), where [Krolla](krolla.md) invites the party to play the [Chicken Chase](krolla.md) game to earn a bit of money. Playing Chicken Chase is *not required* to recruit the Owlbear Cub.
 
 #### Chicken Chase
 
@@ -316,11 +316,11 @@ However, before the Owlbear Cub can be freed, the goblins must be dealt with. Th
 
 If a party member plays and wins the Chicken Chase and intimidates or convinces Krolla into giving them their winnings, she does not have to be intimidated again to let the party leave with the Owlbear Cub.
 
-The cub does not seem to appear in the Goblin Camp if [Devout Mezzka](https://bg3.wiki/wiki/Mezzka) is killed before a long rest or if the Goblin Camp is poisoned through the [Booze Tub](https://bg3.wiki/wiki/Goblin_Camp#Booze_Tub).[*verify*] Should the party kill the entire Goblin Camp before encountering the owlbears, then the mother is killed by a goblin hunting party, and the cub shows up at the campsite after a couple of long rests.
+The cub does not seem to appear in the Goblin Camp if [Devout Mezzka](mezzka.md) is killed before a long rest or if the Goblin Camp is poisoned through the [Booze Tub](../locations/goblin-camp.md).[*verify*] Should the party kill the entire Goblin Camp before encountering the owlbears, then the mother is killed by a goblin hunting party, and the cub shows up at the campsite after a couple of long rests.
 
-If the party calls [Lump the Enlightened](https://bg3.wiki/wiki/Lump) to participate in combat with the Goblin Camp exterior when the cub is present, then the Owlbear Cub becomes hostile to the three [Ogres](https://bg3.wiki/wiki/Ogre_(creature)) and, by extension, the party. If this happens, recruiting the cub is likely not possible anymore, as it is difficult to prevent the Ogres from eventually killing him. Even if the cub is knocked out using non-lethal attacks, he still disappears after a long rest.
+If the party calls [Lump the Enlightened](lump.md) to participate in combat with the Goblin Camp exterior when the cub is present, then the Owlbear Cub becomes hostile to the three [Ogres](ogre-creature.md) and, by extension, the party. If this happens, recruiting the cub is likely not possible anymore, as it is difficult to prevent the Ogres from eventually killing him. Even if the cub is knocked out using non-lethal attacks, he still disappears after a long rest.
 
-The final cut-off point for recruiting the Owlbear Cub is entering the [Mindflayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) at the end of [Act Two](https://bg3.wiki/wiki/Act_Two).
+The final cut-off point for recruiting the Owlbear Cub is entering the [Mindflayer Colony](../locations/mind-flayer-colony.md) at the end of [Act Two](../quests/acts/act-two.md).
 
 ### Owlbear Cub is Hungry
 
@@ -403,25 +403,25 @@ If he is already a friend:
 
 Successfully passing a check recruits him for good.
 
-The cub quickly acclimates to camp life. At some point after recruitment, a long rest is interrupted by a noise. If [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) is active, it is revealed that the cub had a nightmare, and [Scratch](https://bg3.wiki/wiki/Scratch) is trying to calm him down. The cub also remarks that Scratch reminds him of his older brother. If asked about that, the cub says that he used to have an older brother, but his mother ate him.
+The cub quickly acclimates to camp life. At some point after recruitment, a long rest is interrupted by a noise. If [Speak with Animals](../spells/level-1/speak-with-animals.md) is active, it is revealed that the cub had a nightmare, and [Scratch](scratch.md) is trying to calm him down. The cub also remarks that Scratch reminds him of his older brother. If asked about that, the cub says that he used to have an older brother, but his mother ate him.
 
 ### Act Three
 
-If the cub is a camp follower and [Dammon](https://bg3.wiki/wiki/Dammon) survives until the game's finale, then Dammon transforms the cub into a battle-ready beast before the group arrives in the [Upper City](https://bg3.wiki/wiki/Upper_City). Dammon feeds the cub potions to accelerate his growth and outfits him with steel armour, granting him the [Dammon's Special Brew](https://bg3.wiki/wiki/Dammon%27s_Special_Brew) condition and transforming him into an [Armoured Owlbear](https://bg3.wiki/wiki/Armoured_Owlbear). The party can summon the owlbear to assist in the final battle using [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)), though he is one of two major characters who can permanently die in this fight and be removed from the [Epilogue](https://bg3.wiki/wiki/Epilogue), the other being [Zevlor](https://bg3.wiki/wiki/Zevlor).
+If the cub is a camp follower and [Dammon](dammon.md) survives until the game's finale, then Dammon transforms the cub into a battle-ready beast before the group arrives in the [Upper City](../locations/upper-city.md). Dammon feeds the cub potions to accelerate his growth and outfits him with steel armour, granting him the [Dammon's Special Brew](../conditions/dammons-special-brew.md) condition and transforming him into an [Armoured Owlbear](armoured-owlbear.md). The party can summon the owlbear to assist in the final battle using [Gather Your Allies](../features/actions/gather-your-allies-class-action.md), though he is one of two major characters who can permanently die in this fight and be removed from the [Epilogue](../quests/acts/epilogue.md), the other being [Zevlor](zevlor.md).
 
 ### Epilogue
 
-If the cub survives the final battle, he appears at [Withers'](https://bg3.wiki/wiki/Withers) reunion celebration still armoured. The player character can pet him, tell him that it is good to see him, to which he becomes flustered, and ask what he is up to, though his answer is mistaken for dancing. If the player character uses [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), the cub reveals that he was never invited but instead followed the player character's pleasant smell to join the gathering. Speak with Animals casters can also comment on the cub being so much larger than his "big brother" Scratch and ask again what he has been up to, to which he shares that he made new cat, turtle, and kraken friends but killed the kraken after it ate the cat.
+If the cub survives the final battle, he appears at [Withers'](withers.md) reunion celebration still armoured. The player character can pet him, tell him that it is good to see him, to which he becomes flustered, and ask what he is up to, though his answer is mistaken for dancing. If the player character uses [Speak with Animals](../spells/level-1/speak-with-animals.md), the cub reveals that he was never invited but instead followed the player character's pleasant smell to join the gathering. Speak with Animals casters can also comment on the cub being so much larger than his "big brother" Scratch and ask again what he has been up to, to which he shares that he made new cat, turtle, and kraken friends but killed the kraken after it ate the cat.
 
-If the cub survived but was *not* upgraded by Dammon, due to not completing [The Hellion's Heart](https://bg3.wiki/wiki/The_Hellion%27s_Heart) or because Dammon is killed at any point, he still appears as a juvenile owlbear and shares the same story of what he has been up to. However, he lacks the enhanced strength or armour, so he instead says that he had to run away when the kraken ate his cat friend.
+If the cub survived but was *not* upgraded by Dammon, due to not completing [The Hellion's Heart](../quests/the-hellions-heart.md) or because Dammon is killed at any point, he still appears as a juvenile owlbear and shares the same story of what he has been up to. However, he lacks the enhanced strength or armour, so he instead says that he had to run away when the kraken ate his cat friend.
 
-Either way, the player character then has the opportunity to let a former party member adopt the cub: either [Halsin](https://bg3.wiki/wiki/Halsin), [Shadowheart](https://bg3.wiki/wiki/Shadowheart) (if she turned away from [Shar](https://bg3.wiki/wiki/Shar)), or the player character themselves if they romanced Selûnite Shadowheart or Halsin[10] in [Act Three](https://bg3.wiki/wiki/Act_Three) and went home with one of them. Regardless of who adopts him, the cub says that he likes the player character's choice and will go to them after the party.
+Either way, the player character then has the opportunity to let a former party member adopt the cub: either [Halsin](halsin.md), [Shadowheart](shadowheart.md) (if she turned away from [Shar](shar.md)), or the player character themselves if they romanced Selûnite Shadowheart or Halsin[10] in [Act Three](../quests/acts/act-three.md) and went home with one of them. Regardless of who adopts him, the cub says that he likes the player character's choice and will go to them after the party.
 
 ## Combat
 
 ### Attacks and actions
 
-[Tiny Claws](https://bg3.wiki/wiki/Tiny_Claws) (Action)
+[Tiny Claws](../features/actions/tiny-claws.md) (Action)
 
 Lash out with your tiny but deadly paws.
 
@@ -429,25 +429,25 @@ Lash out with your tiny but deadly paws.
 
 ## Companion approval
 
-- After killing the owlbear in the [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest):
+- After killing the owlbear in the [Owlbear Nest](../locations/owlbear-nest.md):
 
 - • *Let the creature live.* +1 +1 +1 +1 • *Attack.* -1 -1 +1 -1
 
 - The first time the cub comes to camp:
 
-- • Feed the cub something from your pack +1 +1 +1 +1 +1 • Tell the cub to go away, or attack him *(with Speak with Animals)* -1 -1 • Attack *(without [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals))* -1 -1 -1
+- • Feed the cub something from your pack +1 +1 +1 +1 +1 • Tell the cub to go away, or attack him *(with Speak with Animals)* -1 -1 • Attack *(without [Speak with Animals](../spells/level-1/speak-with-animals.md))* -1 -1 -1
 
 - The second time the cub comes to camp:
 
-- • [Nature](https://bg3.wiki/wiki/Nature), [Medicine](https://bg3.wiki/wiki/Medicine), or [Survival](https://bg3.wiki/wiki/Survival) check to heal him +1 +1 +1 +1 • Scare him away *(without Speak with Animals)* -1 -1 • Attack -1 -1
+- • [Nature](../core-rules/skills/nature.md), [Medicine](../core-rules/skills/medicine.md), or [Survival](../core-rules/skills/survival.md) check to heal him +1 +1 +1 +1 • Scare him away *(without Speak with Animals)* -1 -1 • Attack -1 -1
 
 ## Inspiration
 
 Interacting with the Owlbear Cub grants the following inspirations:
 
-- [Born Innocent](https://bg3.wiki/wiki/Urchin#Born_Innocent) ([Urchin](https://bg3.wiki/wiki/Urchin) background) – for saving the Owlbear Cub in the Goblin Camp
-- [Chicken Chase Extraordinaire](https://bg3.wiki/wiki/Entertainer#Chicken_Chase_Extraordinaire) ([Entertainer](https://bg3.wiki/wiki/Entertainer) background) – for playing the Chicken Chase game in the Goblin Camp
-- [Cub Tamer](https://bg3.wiki/wiki/Outlander#Cub_Tamer) ([Outlander](https://bg3.wiki/wiki/Outlander) background) – for healing and recruiting the Owlbear Cub at the campsite
+- [Born Innocent](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background) – for saving the Owlbear Cub in the Goblin Camp
+- [Chicken Chase Extraordinaire](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background) – for playing the Chicken Chase game in the Goblin Camp
+- [Cub Tamer](../backgrounds/outlander.md) ([Outlander](../backgrounds/outlander.md) background) – for healing and recruiting the Owlbear Cub at the campsite
 
 ## Achievements
 
@@ -455,7 +455,7 @@ Interacting with the Owlbear Cub grants the following inspirations:
 
 ## Notes and references
 
-1. ↑ In the 5th edition of Dungeons and Dragons, an owlbear is classified as a [Monstrosity](https://bg3.wiki/wiki/Monstrosity), not a [Beast](https://bg3.wiki/wiki/Beast). Owlbears being classified as Beasts in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)* is more in line with 3rd and 4th edition, although the Owlbears get their in-game physical appearance from 5th edition.
+1. ↑ In the 5th edition of Dungeons and Dragons, an owlbear is classified as a [Monstrosity](monstrosity.md), not a [Beast](beast.md). Owlbears being classified as Beasts in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)* is more in line with 3rd and 4th edition, although the Owlbears get their in-game physical appearance from 5th edition.
 2. ↑ In some cases, after winning the fight against the Owlbear Mother, the Owlbear Cub never appears in the Goblin Camp the next day. In this case, it may be necessary to reload a save from when the party first entered the Owlbear Nest.[*verify*]
 3. ↑ 3.0 3.1 3.2 Dialogue file: [Act1/Goblin/GOB_ChickenChase_Owlbear](https://dialog.moxifer.com/dialog/Act1/Goblin/GOB_ChickenChase_Owlbear.html)
 4. ↑ 4.0 4.1 4.2 The cub attacks the goblins and likely dies in the process.

@@ -30,15 +30,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 ### Race
 
-[Hellsboar](https://bg3.wiki/wiki/Hellsboar)
+[Hellsboar](../races/hellsboar.md)
 
 - Balanced
 - Explorer
@@ -88,9 +88,9 @@ wiki_categories:
 
 ## Features
 
-- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](https://bg3.wiki/wiki/Burning_(condition)) for 3 turns.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blazing Hide**](../features/passive/blazing-hide.md)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -136,9 +136,9 @@ wiki_categories:
 
 ## Features
 
-- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](https://bg3.wiki/wiki/Burning_(condition)) for 3 turns.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blazing Hide**](../features/passive/blazing-hide.md)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -184,9 +184,9 @@ wiki_categories:
 
 ## Features
 
-- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](https://bg3.wiki/wiki/Burning_(condition)) for 3 turns.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blazing Hide**](../features/passive/blazing-hide.md)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -202,25 +202,25 @@ wiki_categories:
 
 `Boar_Hell`
 
-**Hellsboars** are a type of [fiend](https://bg3.wiki/wiki/Fiend) creature in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. They are fiendish monsters native to the [Nine Hells](https://bg3.wiki/wiki/Nine_Hells).
+**Hellsboars** are a type of [fiend](../races/fiend.md) creature in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They are fiendish monsters native to the [Nine Hells](../locations/nine-hells.md).
 
 ## Involvement
 
 ### Act One
 
-Three hellsboars are in a small abandoned chapel in the [Grymforge](https://bg3.wiki/wiki/Grymforge), along with a [Merregon](https://bg3.wiki/wiki/Merregon).
+Three hellsboars are in a small abandoned chapel in the [Grymforge](../locations/grymforge.md), along with a [Merregon](../races/merregon.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Rush](https://bg3.wiki/wiki/Rush_(Boar)) (Action)
+[Rush](../features/actions/rush-boar.md) (Action)
 
 Charge forward and attack all enemies and objects in the way.
 
 - Range: 9 m (30 ft)
 
-[Tusk Attack](https://bg3.wiki/wiki/Tusk_Attack_(Boar)) (Action)
+[Tusk Attack](../features/actions/tusk-attack-boar.md) (Action)
 
 Gore a target.
 

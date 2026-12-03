@@ -34,25 +34,25 @@ Female
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)[1]
+[Wizard](../classes/wizard.md)[1]
 
 - Balanced
 - Explorer
@@ -110,7 +110,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -164,7 +164,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -218,7 +218,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -242,7 +242,7 @@ Female
 
 `HAV_Survivor`
 
-**Harper Mijah** is a calm and collected [Harper](https://bg3.wiki/wiki/Harper) veteran who patrols the upper floor of [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) during [Act Two](https://bg3.wiki/wiki/Act_Two).[2]
+**Harper Mijah** is a calm and collected [Harper](https://bg3.wiki/wiki/Harper) veteran who patrols the upper floor of [Last Light Inn](../locations/last-light-inn.md) during [Act Two](../quests/acts/act-two.md).[2]
 
 > “ You're lucky Jaheira gave you the all-clear, or I'd be looking at you next. „
 
@@ -258,29 +258,29 @@ Mijah is at the Last Light Inn, where she patrols the entirety of the inn's uppe
 
 #### Resolve the Abduction
 
-When [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) attacks the inn and attempts to kidnap [Isobel](https://bg3.wiki/wiki/Isobel) during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), Mijah is not affected by the [Impaled](https://bg3.wiki/wiki/Impaled) condition and is instead [Surprised](https://bg3.wiki/wiki/Surprised). If the party fail to protect Isobel, she and everyone in Last Light Inn turns into a [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)), save for [Jaheira](https://bg3.wiki/wiki/Jaheira).
+When [Marcus](marcus-falgor.md) attacks the inn and attempts to kidnap [Isobel](isobel.md) during [Resolve the Abduction](../quests/resolve-the-abduction.md), Mijah is not affected by the [Impaled](../conditions/impaled.md) condition and is instead [Surprised](../conditions/surprised.md). If the party fail to protect Isobel, she and everyone in Last Light Inn turns into a [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md), save for [Jaheira](jaheira.md).
 
 #### Assault Moonrise Towers
 
-Mijah does not join the assault against [Absolute](https://bg3.wiki/wiki/Absolute) forces. She remains at the Last Light Inn and continues patrolling the same path she usually takes atop the inn, before completely disappearing once [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) is defeated.[3]
+Mijah does not join the assault against [Absolute](../unsorted/absolute.md) forces. She remains at the Last Light Inn and continues patrolling the same path she usually takes atop the inn, before completely disappearing once [Ketheric Thorm](ketheric-thorm.md) is defeated.[3]
 
 ## Combat
 
 ### Attacks and actions
 
-[Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) (Action + Level 1 Spell Slot)
+[Cure Wounds](../spells/level-1/cure-wounds.md) (Action + Level 1 Spell Slot)
 
 Heal a creature you can touch.
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -290,19 +290,19 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)[5]
+- [Dagger](../equipment/weapons/dagger.md)
+- [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)[5]
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
 
 ## Notes and references
 
-1. ↑ Despite being a [wizard](https://bg3.wiki/wiki/Wizard), Mijah has no cantrips and her only available spell is [Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds), which is normally inaccessible to wizards and has no combat capability. It is possible she was intended to be a [ranger](https://bg3.wiki/wiki/Ranger) and simply had the wrong class assigned to her, much like how [Skywin](https://bg3.wiki/wiki/Skywin) has a melee [fighter](https://bg3.wiki/wiki/Fighter) stat block assigned to her. Mijah mainly engages in combat through ranged attacks rather than any magic, making her an ineffective combatant.
+1. ↑ Despite being a [wizard](../classes/wizard.md), Mijah has no cantrips and her only available spell is [Cure Wounds](../spells/level-1/cure-wounds.md), which is normally inaccessible to wizards and has no combat capability. It is possible she was intended to be a [ranger](../classes/ranger.md) and simply had the wrong class assigned to her, much like how [Skywin](skywin.md) has a melee [fighter](../classes/fighter.md) stat block assigned to her. Mijah mainly engages in combat through ranged attacks rather than any magic, making her an ineffective combatant.
 2. ↑ Devnotes: *Mijah is calm, cool and collected. Despite her young age Mijah has seen more than her fair share of fights. She is an excellent example of a Harper Veteran.*
-3. ↑ Mijah does not partake on the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers). Unlike [Lassandra](https://bg3.wiki/wiki/Lassandra), [Meygan](https://bg3.wiki/wiki/Meygan), and [Karrow](https://bg3.wiki/wiki/Karrow), this might be an unintended bug, as Mijah is found patrolling the same route as she did before the assault, and any attempt to enact dialogue with her instantly pulls the party member out of dialogue without any line being said.
-4. ↑ Despite wielding a [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow), she doesn't have the proficiency for it.
-5. ↑ Mijah wears a set of armor similar to the [Padded Armour +1](https://bg3.wiki/wiki/Padded_Armour_%2B1) but with cloth patterns accessible only to NPCs, and dyed in Harper colours.
+3. ↑ Mijah does not partake on the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md). Unlike [Lassandra](lassandra.md), [Meygan](meygan.md), and [Karrow](karrow.md), this might be an unintended bug, as Mijah is found patrolling the same route as she did before the assault, and any attempt to enact dialogue with her instantly pulls the party member out of dialogue without any line being said.
+4. ↑ Despite wielding a [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md), she doesn't have the proficiency for it.
+5. ↑ Mijah wears a set of armor similar to the [Padded Armour +1](../equipment/armour/padded-armour-plus-1.md) but with cloth patterns accessible only to NPCs, and dyed in Harper colours.

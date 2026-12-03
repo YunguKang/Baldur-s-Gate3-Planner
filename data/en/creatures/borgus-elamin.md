@@ -37,29 +37,29 @@ Male
 
 ### Faction
 
-[Zhentarim](https://bg3.wiki/wiki/Zhentarim)
+[Zhentarim](../lore/zhentarim.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
-[Wood elf](https://bg3.wiki/wiki/Wood_elf)
+[Wood elf](../races/elf.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -117,9 +117,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -173,9 +173,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -229,9 +229,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -255,7 +255,7 @@ Male
 
 `BG_Commoner`
 
-**Borgus Elamin** is an [elven](https://bg3.wiki/wiki/Elven) member of the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) visiting [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in [Act Three](https://bg3.wiki/wiki/Act_Three). He is whispering to [Earspoon](https://bg3.wiki/wiki/Earspoon).
+**Borgus Elamin** is an [elven](https://bg3.wiki/wiki/Elven) member of the [Zhentarim](../lore/zhentarim.md) visiting [Sharess' Caress](../locations/sharess-caress.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act Three](../quests/acts/act-three.md). He is whispering to [Earspoon](earspoon.md).
 
 > “ Hello. And goodbye. „
 
@@ -265,37 +265,37 @@ Male
 
 ### Act Three
 
-Borgus and Earspoon are whispering to each other in the rear of Sharess' Caress. Approaching them triggers a passive DC 15 [History](https://bg3.wiki/wiki/History) [Check](https://bg3.wiki/wiki/Ability_check) (with Rogues and Baldurians having advantage) and a DC 10 [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check) or DC 15 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) to determine they are talking about [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene). The party can ask Earspoon where Nine-Fingers is by passing another ability check.
+Borgus and Earspoon are whispering to each other in the rear of Sharess' Caress. Approaching them triggers a passive DC 15 [History](../core-rules/skills/history.md) [Check](../core-rules/abilities.md) (with Rogues and Baldurians having advantage) and a DC 10 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md) or DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) to determine they are talking about [Nine-Fingers Keene](nine-fingers-keene.md). The party can ask Earspoon where Nine-Fingers is by passing another ability check.
 
 ## Combat
 
 ### Attacks and actions
 
-[Acid Splash](https://bg3.wiki/wiki/Acid_Splash) (Action)
+[Acid Splash](../spells/level-0/acid-splash.md) (Action)
 
 Throw a bubble of acid that damages each creature it hits.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Armour of Agathys](https://bg3.wiki/wiki/Armour_of_Agathys) (Action + Level 1 Spell Slot)
+[Armour of Agathys](../spells/level-1/armour-of-agathys.md) (Action + Level 1 Spell Slot)
 
-Gain 5 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) and deal 5 [Cold](https://bg3.wiki/wiki/Cold) damage to any creature that hits you with a melee attack.
+Gain 5 [temporary hit points](../core-rules/hit-points.md) and deal 5 [Cold](../core-rules/damage-types/cold.md) damage to any creature that hits you with a melee attack.
 
 - Range: Self
 
-[Arms of Hadar](https://bg3.wiki/wiki/Arms_of_Hadar) (Action + Level 1 Spell Slot)
+[Arms of Hadar](../spells/level-1/arms-of-hadar.md) (Action + Level 1 Spell Slot)
 
 Prevent targets from using reactions.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 3 m (10 ft) Radius
 
-[Chromatic Orb: Acid](https://bg3.wiki/wiki/Chromatic_Orb:_Acid) (Action + Level 1 Spell Slot)
+[Chromatic Orb: Acid](../spells/level-1/chromatic-orb-acid.md) (Action + Level 1 Spell Slot)
 
-Hurl a sphere of energy that deals 2d8 [Acid](https://bg3.wiki/wiki/Acid) damage and creates an [Acid](https://bg3.wiki/wiki/Acid_(surface)) surface.
+Hurl a sphere of energy that deals 2d8 [Acid](../core-rules/damage-types/acid.md) damage and creates an [Acid](../core-rules/surfaces/acid-surface.md) surface.
 
 - Range: 18 m (60 ft)
 
@@ -319,7 +319,7 @@ Hurl a sphere of energy that deals 2d8 [Acid](https://bg3.wiki/wiki/Acid) damage
 -
   - **Borgus Elamin**: ...new guy... trouble?
 -
-  - **Earspoon**: ...got that right... [Guild](https://bg3.wiki/wiki/Guild)...
+  - **Earspoon**: ...got that right... [Guild](../lore/the-guild.md)...
 -
   - **Borgus Elamin**: ...your tongue, Spoon... cut out...
 -

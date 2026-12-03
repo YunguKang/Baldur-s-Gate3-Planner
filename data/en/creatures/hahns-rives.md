@@ -42,27 +42,27 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Black Gauntlet of Bane](https://bg3.wiki/wiki/Black_Gauntlet_of_Bane)
+[Black Gauntlet of Bane](black-gauntlet-of-bane.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 ### Deity
 
-[Bane](https://bg3.wiki/wiki/Bane_(deity))
+[Bane](bane-deity.md)
 
 - Balanced
 - Explorer
@@ -124,10 +124,10 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Infernal Weapon**](https://bg3.wiki/wiki/Infernal_Weapon)On a hit, this weapon deals an additional 3 [Poison](https://bg3.wiki/wiki/Poison) damage and can possibly [Poison](https://bg3.wiki/wiki/Poisoned_(condition)) its target.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Infernal Weapon**](../features/passive/infernal-weapon.md)On a hit, this weapon deals an additional 3 [Poison](../core-rules/damage-types/poison.md) damage and can possibly [Poison](../conditions/poisoned.md) its target.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Explorer Difficulty Stats
 
@@ -185,10 +185,10 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Infernal Weapon**](https://bg3.wiki/wiki/Infernal_Weapon)On a hit, this weapon deals an additional 3 [Poison](https://bg3.wiki/wiki/Poison) damage and can possibly [Poison](https://bg3.wiki/wiki/Poisoned_(condition)) its target.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Infernal Weapon**](../features/passive/infernal-weapon.md)On a hit, this weapon deals an additional 3 [Poison](../core-rules/damage-types/poison.md) damage and can possibly [Poison](../conditions/poisoned.md) its target.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Tactician Difficulty Stats
 
@@ -246,10 +246,10 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Infernal Weapon**](https://bg3.wiki/wiki/Infernal_Weapon)On a hit, this weapon deals an additional 3 [Poison](https://bg3.wiki/wiki/Poison) damage and can possibly [Poison](https://bg3.wiki/wiki/Poisoned_(condition)) its target.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Infernal Weapon**](../features/passive/infernal-weapon.md)On a hit, this weapon deals an additional 3 [Poison](../core-rules/damage-types/poison.md) damage and can possibly [Poison](../conditions/poisoned.md) its target.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Technical
 
@@ -273,7 +273,7 @@ Male
 
 `None`
 
-**Hahns Rives** is a [Black Gauntlet of Bane](https://bg3.wiki/wiki/Black_Gauntlet_of_Bane) who oversees the [Steel Watch Foundry's](https://bg3.wiki/wiki/Steel_Watch_Foundry) underground lab area. He is at X: -1957 Y: 454.
+**Hahns Rives** is a [Black Gauntlet of Bane](black-gauntlet-of-bane.md) who oversees the [Steel Watch Foundry's](../locations/steel-watch-foundry.md) underground lab area. He is at X: -1957 Y: 454.
 
 > “ "We seek a realm without conflict, without ego, without free will. We seek unity. We seek the Ultimate State." „
 
@@ -283,105 +283,105 @@ Male
 
 ### Act Three
 
-Hahns Rives is a Black Gauntlet at the Lab Level in the Steel Watch Foundry. He is in charge of overseeing the Foundry's operations, and ordering and controlling the [Gondian](https://bg3.wiki/wiki/Gondian) workers.[1] Hans was also in charge of sourcing a vessel and pilot, [Redhammer](https://bg3.wiki/wiki/Redhammer), for transporting Gondian hostages to the Iron Throne.[2] Previously a research facility for the [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher), the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) was converted into a prison, mainly to contain the hostages. [3]
+Hahns Rives is a Black Gauntlet at the Lab Level in the Steel Watch Foundry. He is in charge of overseeing the Foundry's operations, and ordering and controlling the [Gondian](https://bg3.wiki/wiki/Gondian) workers.[1] Hans was also in charge of sourcing a vessel and pilot, [Redhammer](redhammer.md), for transporting Gondian hostages to the Iron Throne.[2] Previously a research facility for the [Steel Watchers](../races/steel-watcher.md), the [Iron Throne](../locations/iron-throne.md) was converted into a prison, mainly to contain the hostages. [3]
 
-With the production of Gortash's Steel Watchers reaching completion, Rives was ordered to begin winding down operations in the Foundry and executing any Gondians who proved difficult.[4] Hahns also recieved orders from [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash), which he dispersed to the other [Banites](https://bg3.wiki/wiki/Bane_(deity)), to sweep the Iron Throne and dispose of any leftover technical prototypes and experiment logs. With the Gondian workers no longer needed, they were ordered to dispose of the remaining hostages as well.
+With the production of Gortash's Steel Watchers reaching completion, Rives was ordered to begin winding down operations in the Foundry and executing any Gondians who proved difficult.[4] Hahns also recieved orders from [Enver Gortash](enver-gortash.md), which he dispersed to the other [Banites](bane-deity.md), to sweep the Iron Throne and dispose of any leftover technical prototypes and experiment logs. With the Gondian workers no longer needed, they were ordered to dispose of the remaining hostages as well.
 
 ## Combat
 
 ### Attacks and actions
 
-[Aura of Terror](https://bg3.wiki/wiki/Aura_of_Terror) (Action)
+[Aura of Terror](../features/actions/aura-of-terror.md) (Action)
 
-Give enemies [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attacks](https://bg3.wiki/wiki/Attack) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in your oppressive presence.
+Give enemies [disadvantage](../core-rules/advantage.md) on [Attacks](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in your oppressive presence.
 
-Creatures that can't be [Frightened](https://bg3.wiki/wiki/Frightened_(condition)) are immune to this aura.
+Creatures that can't be [Frightened](../conditions/frightened.md) are immune to this aura.
 
 - Range: Self
 - AoE: 3 m (10 ft) Radius
 - Recharge: Per combat
 
-[Blight](https://bg3.wiki/wiki/Blight) (Action + Level 4 Spell Slot)
+[Blight](../spells/level-4/blight.md) (Action + Level 4 Spell Slot)
 
-Deals 8d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against it.
+Deals 8d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](../core-rules/advantage.md) on the [Saving Throw](../core-rules/saving-throws.md) against it.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Dominate Person](https://bg3.wiki/wiki/Dominate_Person) (Action + Level 5 Spell Slot)
+[Dominate Person](../spells/level-5/dominate-person.md) (Action + Level 5 Spell Slot)
 
-[Dominate](https://bg3.wiki/wiki/Dominated) a nearby humanoid. Allies are unaffected.
+[Dominate](../conditions/dominated.md) a nearby humanoid. Allies are unaffected.
 
-Every time the creature takes damage, it may repeat the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against your domination.
+Every time the creature takes damage, it may repeat the [Saving Throw](../core-rules/saving-throws.md) against your domination.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Inflict Wounds](https://bg3.wiki/wiki/Inflict_Wounds) (Action + Level 1 Spell Slot)
+[Inflict Wounds](../spells/level-1/inflict-wounds.md) (Action + Level 1 Spell Slot)
 
-Putrefy a creature with [Necrotic](https://bg3.wiki/wiki/Necrotic) energy filling your hands.
+Putrefy a creature with [Necrotic](../core-rules/damage-types/necrotic.md) energy filling your hands.
 
 - Melee: 1.5 m (5 ft)
 
-[Initiate Collar Detonation](https://bg3.wiki/wiki/Initiate_Collar_Detonation) (Action)
+[Initiate Collar Detonation](../features/actions/initiate-collar-detonation.md) (Action)
 
 After the countdown is over, all Gondians will suffer a terrible fate.
 
 - Range: 9 m (30 ft)
 - Recharge: Per combat
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Infernal Mace](https://bg3.wiki/wiki/Infernal_Mace)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Infernal Mace](../equipment/weapons/infernal-mace.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Phantasmal Killer](https://bg3.wiki/wiki/Phantasmal_Killer) (Action + Level 4 Spell Slot)
+[Phantasmal Killer](../spells/level-4/phantasmal-killer.md) (Action + Level 4 Spell Slot)
 
-Haunt a creature with illusions of its greatest fears. It takes 4d10 [Psychic](https://bg3.wiki/wiki/Psychic) damage per turn, cannot move, has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Checks) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls).
+Haunt a creature with illusions of its greatest fears. It takes 4d10 [Psychic](../core-rules/damage-types/psychic.md) damage per turn, cannot move, has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Spirit Guardians: Necrotic](https://bg3.wiki/wiki/Spirit_Guardians_(Necrotic)) (Action + Level 3 Spell Slot)
+[Spirit Guardians: Necrotic](../spells/level-3/spirit-guardians-necrotic.md) (Action + Level 3 Spell Slot)
 
 Call forth spirits to protect the area around you.
 
-Nearby enemies take 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage per turn, and their [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is halved. Lasts for 10 turns.
+Nearby enemies take 3d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage per turn, and their [Movement Speed](../core-rules/resources.md) is halved. Lasts for 10 turns.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 3 m (10 ft) Radius
 
 ### Loot
 
-- [Control Level Key](https://bg3.wiki/wiki/Control_Level_Key)
-- [Helmet](https://bg3.wiki/wiki/Helmet)
-- [Infernal Mace](https://bg3.wiki/wiki/Infernal_Mace)
-- [Motivator](https://bg3.wiki/wiki/Motivator)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
+- [Control Level Key](../items/other/control-level-key.md)
+- [Helmet](../equipment/headwear/helmet.md)
+- [Infernal Mace](../equipment/weapons/infernal-mace.md)
+- [Motivator](../items/other/motivator.md)
+- [Plate Armour](../equipment/armour/plate-armour.md)
 
 ## Related literature
 
-- [Banite Request Form](https://bg3.wiki/wiki/Banite_Request_Form), orders to protect Gortash's submersible
-- [Iron Throne - Windup and Shutdown](https://bg3.wiki/wiki/Iron_Throne_-_Windup_and_Shutdown), orders from Gortash to shutdown the Iron Throne
-- [Orders to Black Gauntlet Rives](https://bg3.wiki/wiki/Orders_to_Black_Gauntlet_Rives), a note from Gortash to Hans about the [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher) quota, and the use of illithid tadpoles in their production.
-- [Rives' Failures as a Banite](https://bg3.wiki/wiki/Rives%27_Failures_as_a_Banite), found on the body of [Iron Consul Underbite Yoonce](https://bg3.wiki/wiki/Yoonce) and presumably written by him. Lists some of Hahns Rives' shortcomings.
+- [Banite Request Form](../items/books/banite-request-form.md), orders to protect Gortash's submersible
+- [Iron Throne - Windup and Shutdown](../items/books/iron-throne-windup-and-shutdown.md), orders from Gortash to shutdown the Iron Throne
+- [Orders to Black Gauntlet Rives](../items/books/orders-to-black-gauntlet-rives.md), a note from Gortash to Hans about the [Steel Watcher](../races/steel-watcher.md) quota, and the use of illithid tadpoles in their production.
+- [Rives' Failures as a Banite](../items/books/rives-failures-as-a-banite.md), found on the body of [Iron Consul Underbite Yoonce](yoonce.md) and presumably written by him. Lists some of Hahns Rives' shortcomings.
 
 ### Written by Rives
 
-- [Control Centre Guards](https://bg3.wiki/wiki/Control_Centre_Guards), a log about the [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan) replacing the guards.
-- [STOP - Do Not Open](https://bg3.wiki/wiki/STOP_-_Do_Not_Open), attached to a wall in the Lab Level. Instructions include "Do not open this door without my key", and is signed by a "Black Gauntlet Rives."
-- [Vessel Identified](https://bg3.wiki/wiki/Vessel_Identified), on hiring [Redhammer](https://bg3.wiki/wiki/Redhammer) and his vessel to transport hostages to the Iron Throne.
+- [Control Centre Guards](../items/books/control-centre-guards.md), a log about the [Steel Watcher Titan](steel-watcher-titan.md) replacing the guards.
+- [STOP - Do Not Open](../items/books/stop-do-not-open.md), attached to a wall in the Lab Level. Instructions include "Do not open this door without my key", and is signed by a "Black Gauntlet Rives."
+- [Vessel Identified](../items/books/vessel-identified.md), on hiring [Redhammer](redhammer.md) and his vessel to transport hostages to the Iron Throne.
 
 ## Related quests
 
-- [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch)
-- [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians)
+- [Disable the Steel Watch](../quests/disable-the-steel-watch.md)
+- [Save the Gondians](../quests/save-the-gondians.md)
 
 ## Notes and references
 
-1. ↑ [Orders to Black Gauntlet Rives](https://bg3.wiki/wiki/Orders_to_Black_Gauntlet_Rives) by [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
-2. ↑ [Vessel Identified](https://bg3.wiki/wiki/Vessel_Identified) by Hahns Rives
-3. ↑ [Iron Throne - Windup and Shutdown](https://bg3.wiki/wiki/Iron_Throne_-_Windup_and_Shutdown) by Hahns Rives
-4. ↑ [Orders to Black Gauntlet Rives](https://bg3.wiki/wiki/Orders_to_Black_Gauntlet_Rives) by [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
+1. ↑ [Orders to Black Gauntlet Rives](../items/books/orders-to-black-gauntlet-rives.md) by [Enver Gortash](enver-gortash.md)
+2. ↑ [Vessel Identified](../items/books/vessel-identified.md) by Hahns Rives
+3. ↑ [Iron Throne - Windup and Shutdown](../items/books/iron-throne-windup-and-shutdown.md) by Hahns Rives
+4. ↑ [Orders to Black Gauntlet Rives](../items/books/orders-to-black-gauntlet-rives.md) by [Enver Gortash](enver-gortash.md)

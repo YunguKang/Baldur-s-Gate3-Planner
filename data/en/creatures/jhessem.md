@@ -35,11 +35,11 @@ Female
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers), [Jaheira's Family](https://bg3.wiki/wiki/Jaheira%27s_Family)
+[Harpers](../lore/harpers.md), [Jaheira's Family](../lore/jaheiras-family.md)
 
 ### Family
 
-[Jaheira](https://bg3.wiki/wiki/Jaheira) (adoptive mother)<br>[Jord](https://bg3.wiki/wiki/Jord) (adoptive brother)<br>[Tate](https://bg3.wiki/wiki/Tate) (adoptive brother)<br>[Rion](https://bg3.wiki/wiki/Rion) (adoptive sister)<br>[Fig](https://bg3.wiki/wiki/Fig) (adoptive sister)
+[Jaheira](jaheira.md) (adoptive mother)<br>[Jord](jord.md) (adoptive brother)<br>[Tate](tate.md) (adoptive brother)<br>[Rion](rion.md) (adoptive sister)<br>[Fig](fig.md) (adoptive sister)
 
 ### Hometown
 
@@ -49,15 +49,15 @@ Baldur's Gate
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -99,7 +99,7 @@ Baldur's Gate
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -137,7 +137,7 @@ Baldur's Gate
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -175,7 +175,7 @@ Baldur's Gate
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -199,7 +199,7 @@ Baldur's Gate
 
 `None`
 
-**Jhessem** is a [human](https://bg3.wiki/wiki/Human) child in [Lower City](https://bg3.wiki/wiki/Lower_City) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Jhessem** is a [human](../races/human.md) child in [Lower City](../locations/lower-city.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Bah. I'm not a tyrant. If anyone calls me one, I'll have Fig chop their head off. „
 
@@ -209,11 +209,11 @@ Baldur's Gate
 
 ### Act Three
 
-Jhessem is [Jaheira's](https://bg3.wiki/wiki/Jaheira) adoptive daughter and lives in what is now [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home) along with Jaheira's other children. Jhessem is a small child who speaks with the decorum of nobility. Jhessem and the others found a family tree of Jaheira which suggests that she may be royalty.
+Jhessem is [Jaheira's](jaheira.md) adoptive daughter and lives in what is now [Elerrathin's Home](../locations/elerrathins-home.md) along with Jaheira's other children. Jhessem is a small child who speaks with the decorum of nobility. Jhessem and the others found a family tree of Jaheira which suggests that she may be royalty.
 
 ## Idle banter
 
-Jhessem will occassionally chat with [Jord](https://bg3.wiki/wiki/Jord):
+Jhessem will occassionally chat with [Jord](jord.md):
 
 [1]
 
@@ -261,8 +261,8 @@ Jhessem will occassionally chat with [Jord](https://bg3.wiki/wiki/Jord):
 
 ## Related literature
 
-- [Jhessem's Journal](https://bg3.wiki/wiki/Jhessem%27s_Journal)
-- [The Landed Families of Tethyr](https://bg3.wiki/wiki/The_Landed_Families_of_Tethyr)
+- [Jhessem's Journal](../items/books/jhessems-journal.md)
+- [The Landed Families of Tethyr](../items/books/the-landed-families-of-tethyr.md)
 
 ## Notes and references
 

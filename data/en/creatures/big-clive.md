@@ -35,15 +35,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -97,7 +97,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -147,7 +147,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -197,7 +197,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -221,7 +221,7 @@ Male
 
 `None`
 
-**Big Clive** is a [human](https://bg3.wiki/wiki/Human) customer of the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Big Clive** is a [human](../races/human.md) customer of the [Sorcerous Sundries](../locations/sorcerous-sundries.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ Did I not tell you I was busy? If I have to hole up in my basement without my favourite parchment, I'll go spare! „
 
@@ -231,4 +231,4 @@ Male
 
 ### Act Three
 
-Clive is walking in a circle from one area to the next on the main floor of the Sorcerous Sundries. If spoken with, he says he has no time to talk, and must spend what time he has left shopping before the [Absolute](https://bg3.wiki/wiki/Absolute) forces the shop to close.
+Clive is walking in a circle from one area to the next on the main floor of the Sorcerous Sundries. If spoken with, he says he has no time to talk, and must spend what time he has left shopping before the [Absolute](../unsorted/absolute.md) forces the shop to close.

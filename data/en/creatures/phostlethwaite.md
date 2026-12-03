@@ -37,21 +37,21 @@ Male
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -109,10 +109,10 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -162,10 +162,10 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -215,10 +215,10 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -256,17 +256,17 @@ X: -16 Y: 739
 
 > “ Don't care about Stone Lord, Tut. Don't care about some ambush. I asked - d'you eat my last pickled ooze? „
 
-— Phostlethwaite, to [Tut Thistlebog](https://bg3.wiki/wiki/Tut_Thistlebog)[1]
+— Phostlethwaite, to [Tut Thistlebog](tut-thistlebog.md)[1]
 
 ## Involvement
 
 ### Act Three
 
-If the party succeed a passive DC 18 [Insight](https://bg3.wiki/wiki/Insight) [Check](https://bg3.wiki/wiki/Ability_check), or have Jaheira in the party, it is revealed that Phostlethwaite is not actually drunk but just pretending to in order to keep Tut out of trouble. If the party fail the check, it is neccessary to pass a DC 15 [Constitution](https://bg3.wiki/wiki/Constitution) [Check](https://bg3.wiki/wiki/Ability_check) to resist Tut's belching.
+If the party succeed a passive DC 18 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md), or have Jaheira in the party, it is revealed that Phostlethwaite is not actually drunk but just pretending to in order to keep Tut out of trouble. If the party fail the check, it is neccessary to pass a DC 15 [Constitution](../core-rules/abilities/constitution.md) [Check](../core-rules/abilities.md) to resist Tut's belching.
 
-If all checks are passed, Tut reveals that the [Stone Lord](https://bg3.wiki/wiki/Minsc) is going after [The Counting House](https://bg3.wiki/wiki/The_Counting_House), which is a trap by [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene) to catch him.
+If all checks are passed, Tut reveals that the [Stone Lord](minsc.md) is going after [The Counting House](../locations/the-counting-house.md), which is a trap by [Nine-Fingers Keene](nine-fingers-keene.md) to catch him.
 
-If the [Stone Lord's](https://bg3.wiki/wiki/Minsc) plans are revealed by [Uktar](https://bg3.wiki/wiki/Uktar), Tut will tell the party to *"G'WAY"*, with Phostlethewaite mentioning he's all riled up. No further information can be obtained from them.
+If the [Stone Lord's](minsc.md) plans are revealed by [Uktar](uktar.md), Tut will tell the party to *"G'WAY"*, with Phostlethewaite mentioning he's all riled up. No further information can be obtained from them.
 
 ## References
 

@@ -38,29 +38,29 @@ Female
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -118,9 +118,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -174,9 +174,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -230,9 +230,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -256,7 +256,7 @@ Female
 
 `DEN_Refugee`
 
-**Kaldani** is one of the tiefling refugees seeking shelter at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One). She overlooks the area in front of the grove's entrance from atop the gate.
+**Kaldani** is one of the tiefling refugees seeking shelter at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md). She overlooks the area in front of the grove's entrance from atop the gate.
 
 > “ Aradin's back with his tail between his legs. I'm glad for your help, but I'd hoped you were Halsin. „
 
@@ -266,39 +266,39 @@ Female
 
 ### Act One
 
-Kaldani guards the gate at the Emerald Grove. If a party member interacts with her, she comments that she had hoped they were [Halsin](https://bg3.wiki/wiki/Halsin) instead.
+Kaldani guards the gate at the Emerald Grove. If a party member interacts with her, she comments that she had hoped they were [Halsin](halsin.md) instead.
 
-If the party travel to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) before resolving [Kagha's](https://bg3.wiki/wiki/Kagha) ritual the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)), the [tieflings](https://bg3.wiki/wiki/Tiefling) are expelled from the Emerald Grove and Kaldani's corpse is among the pile of refugees near the bridge to the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village).
+If the party travel to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) before resolving [Kagha's](kagha.md) ritual the [Rite of Thorns](../lore/rite-of-thorns-ritual.md), the [tieflings](../races/tiefling.md) are expelled from the Emerald Grove and Kaldani's corpse is among the pile of refugees near the bridge to the [Blighted Village](../meta/blighted-village.md).
 
 ### Act Two
 
-If Kaldani survives through Act One, her murdered body is in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) X: -9 Y: 54 among the tiefling refugees who did not make it to the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn).
+If Kaldani survives through Act One, her murdered body is in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) X: -9 Y: 54 among the tiefling refugees who did not make it to the [Last Light Inn](../locations/last-light-inn.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) (Action + Level 1 Spell Slot)
+[Cure Wounds](../spells/level-1/cure-wounds.md) (Action + Level 1 Spell Slot)
 
 Heal a creature you can touch.
 
 - Melee: 1.5 m (5 ft)
 
-[Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark) (Bonus Action + Level 1 Spell Slot)
+[Hunter's Mark](../spells/level-1/hunters-mark.md) (Bonus Action + Level 1 Spell Slot)
 
-Mark a creature as your quarry to deal an additional 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) damage whenever you hit it with a weapon attack.
+Mark a creature as your quarry to deal an additional 1d6 [Weapon](../equipment/weapons/weapons.md) damage whenever you hit it with a weapon attack.
 
-If the target dies before the spell ends, you can use [Reapply Hunter's Mark](https://bg3.wiki/wiki/Reapply_Hunter%27s_Mark) to mark a new creature.
+If the target dies before the spell ends, you can use [Reapply Hunter's Mark](../spells/level-1/reapply-hunters-mark.md) to mark a new creature.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Shortsword](https://bg3.wiki/wiki/Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Shortsword](../equipment/weapons/shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -306,15 +306,15 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
-- [Shield](https://bg3.wiki/wiki/Shield_(item))
-- [Shortsword](https://bg3.wiki/wiki/Shortsword)
+- [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
+- [Shield](../equipment/shields/shield-item.md)
+- [Shortsword](../equipment/weapons/shortsword.md)
 
 ## Related quests
 
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Idle banter
 
@@ -323,7 +323,7 @@ Make a ranged attack with your equipped weapon.
 [1]
 
 -
-  - **Rikka**: Why does this keep happening? He was joking about [Okta's](https://bg3.wiki/wiki/Okta) soup just a moment ago...
+  - **Rikka**: Why does this keep happening? He was joking about [Okta's](okta.md) soup just a moment ago...
 -
   - **Kaldani**: Come on, Rikka.
 -
@@ -333,7 +333,7 @@ Make a ranged attack with your equipped weapon.
 -
   - **Rikka**: Yeah... yeah, that would be good.
 -
-  - **Rikka**: O [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne), Our Lady of Silver. Please, may he rest by Your side.
+  - **Rikka**: O [Selûne](selune.md), Our Lady of Silver. Please, may he rest by Your side.
 -
   - **Rikka**: He... he never hurt anyone. He always knew what to say... when I was homesick. He never let it show, but he was homesick, too. He didn't deserve this.
 

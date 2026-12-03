@@ -20,11 +20,11 @@ Sometimes, the word "lich" was used as a curse word in the Forgotten Realms.
 Liches mentioned in *Baldur's Gate 3* include:
 
 - [Blue Apex](https://bg3.wiki/wiki/Blue_Apex), an [illithid](https://bg3.wiki/wiki/Mind_flayers)
-- [Szass Tam](https://bg3.wiki/wiki/Szass_Tam), a [Zulkir](https://forgottenrealms.fandom.com/wiki/Zulkir)
-- [Vecna](https://bg3.wiki/wiki/Vecna), human ascended to Godhood
-- [Vlaakith](https://bg3.wiki/wiki/Vlaakith), ruler of the [Githyanki](https://bg3.wiki/wiki/Githyanki) worshiped as their Goddess
-- An unknown lich slain by [Wyll](https://bg3.wiki/wiki/Wyll)
+- [Szass Tam](szass-tam.md), a [Zulkir](https://forgottenrealms.fandom.com/wiki/Zulkir)
+- [Vecna](../characters/vecna.md), human ascended to Godhood
+- [Vlaakith](vlaakith.md), ruler of the [Githyanki](../races/githyanki.md) worshiped as their Goddess
+- An unknown lich slain by [Wyll](wyll.md)
 
 ## Related literature
 
-[ABC, the Liches and Me](https://bg3.wiki/wiki/ABC,_the_Liches_and_Me)
+[ABC, the Liches and Me](../items/books/abc-the-liches-and-me.md)

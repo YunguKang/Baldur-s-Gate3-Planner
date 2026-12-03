@@ -41,15 +41,15 @@ Journalist
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
@@ -107,9 +107,9 @@ Journalist
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -159,9 +159,9 @@ Journalist
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -211,9 +211,9 @@ Journalist
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -237,7 +237,7 @@ Journalist
 
 `LOW_Journalist`
 
-**Lens** is a journalist working for the [Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Lens** is a journalist working for the [Baldur's Mouth Gazette](../items/other/baldurs-mouth-gazette.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ I'm Lens, roving reporter for the Baldur's Mouth Gazette. My editor's sent me to cover the drama out here at the gate. „
 
@@ -247,18 +247,18 @@ Journalist
 
 ### Act Three
 
-Lens is north of [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) next to the bridge to [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in [Rivington](https://bg3.wiki/wiki/Rivington). Lens hails the party as they pass and informs them that she is gathering information on the city closing its doors to refugees. She can direct the party to the Baldur's Mouth Gazette to initiate [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses).
+Lens is north of [Sword Coast Couriers](../locations/sword-coast-couriers.md) next to the bridge to [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Rivington](../locations/rivington.md). Lens hails the party as they pass and informs them that she is gathering information on the city closing its doors to refugees. She can direct the party to the Baldur's Mouth Gazette to initiate [Stop the Presses](../quests/stop-the-presses.md).
 
-If the party have not yet encountered [Orin](https://bg3.wiki/wiki/Orin) twice, she may appear as Lens and ask several questions about their victory over [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) and plans for the Netherbrain. The real Lens' corpse can later be found in the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple). Completing Orin's "interview" grants the following inspiration:
+If the party have not yet encountered [Orin](orin.md) twice, she may appear as Lens and ask several questions about their victory over [Ketheric Thorm](ketheric-thorm.md) and plans for the Netherbrain. The real Lens' corpse can later be found in the [Bhaal Temple](../locations/bhaal-temple.md). Completing Orin's "interview" grants the following inspiration:
 
-- [Press Release](https://bg3.wiki/wiki/Noble#Press_Release) ([Noble](https://bg3.wiki/wiki/Noble) backgrounds)
-- [Blabbermouth](https://bg3.wiki/wiki/Entertainer#Blabbermouth) ([Entertainer](https://bg3.wiki/wiki/Entertainer) backgrounds)
-- [Free Advertisement](https://bg3.wiki/wiki/Guild_Artisan#Free_Advertisement) ([Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) backgrounds).
+- [Press Release](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) backgrounds)
+- [Blabbermouth](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) backgrounds)
+- [Free Advertisement](../backgrounds/guild-artisan.md) ([Guild Artisan](../backgrounds/guild-artisan.md) backgrounds).
 
-If Lens is the first Orin's impersonation encountered in the current playthrough, this also grants the [Personal Relations](https://bg3.wiki/wiki/Haunted_One#Personal_Relations) inspiration to characters with the [Haunted One](https://bg3.wiki/wiki/Haunted_One) background.
+If Lens is the first Orin's impersonation encountered in the current playthrough, this also grants the [Personal Relations](../backgrounds/haunted-one.md) inspiration to characters with the [Haunted One](../backgrounds/haunted-one.md) background.
 
 These inspirations are not available if the real Lens is present, as an interview is not actually conducted.
 
 ## Related quests
 
-- [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses)
+- [Stop the Presses](../quests/stop-the-presses.md)

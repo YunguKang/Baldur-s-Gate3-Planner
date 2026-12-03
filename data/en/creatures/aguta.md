@@ -35,29 +35,29 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Protector](https://bg3.wiki/wiki/Flaming_Fist_Protector)
+[Flaming Fist Protector](flaming-fist-protector.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Tactician
@@ -118,9 +118,9 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Tactician Difficulty Stats
 
@@ -178,9 +178,9 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Technical
 
@@ -204,7 +204,7 @@ Female
 
 `BG_Guard`
 
-**Fist Aguta** is a [human](https://bg3.wiki/wiki/Human) [fighter](https://bg3.wiki/wiki/Fighter) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). She is in [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist Aguta** is a [human](../races/human.md) [fighter](../classes/fighter.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). She is in [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Chances are the constable will throw you down the stairs, but go ahead, citizen. I could do with something to break the monotony. „
 
@@ -214,44 +214,44 @@ Female
 
 ### Act Three
 
-Aguta together with [Fist Rusk](https://bg3.wiki/wiki/Thauniel_Rusk) is standing watch inside the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern), in its northwest corner. They guard the stairs leading to [Belynne Stelmane's](https://bg3.wiki/wiki/Belynne_Stelmane) private room, stopping civilians from entering the scene of the Duke’s murder until constable [Gauntlet Devella Fountainhead](https://bg3.wiki/wiki/Devella_Fountainhead) finishes the investigation.
+Aguta together with [Fist Rusk](thauniel-rusk.md) is standing watch inside the [Elfsong Tavern](../locations/elfsong-tavern.md), in its northwest corner. They guard the stairs leading to [Belynne Stelmane's](belynne-stelmane.md) private room, stopping civilians from entering the scene of the Duke’s murder until constable [Gauntlet Devella Fountainhead](devella-fountainhead.md) finishes the investigation.
 
 When approached by the party, Aguta reasons with her fellow Flaming Fist, allowing the party to proceed upstairs after Rusk tries to turn the party away, keeping to the letter of the rule. This dialogue is enacted every time the couple of guards remain at the tavern, unless Rusk is defeated. In this case, Aguta also lets the player character go, telling them she has no patience to talk after losing her partner.
 
-Aguta (along with Rusk, and under command of Gauntlet Devella, if they are alive) moves to the [Highberry's Home](https://bg3.wiki/wiki/Highberry%27s_Home), if the party allows [the serial killer](https://bg3.wiki/wiki/Dolor) to murder [Cora Highberry](https://bg3.wiki/wiki/Cora_Highberry) at the Wine Festival. She is then inside the house, guarding the crime scene while the constable is working on it.
+Aguta (along with Rusk, and under command of Gauntlet Devella, if they are alive) moves to the [Highberry's Home](../locations/highberrys-home.md), if the party allows [the serial killer](dolor.md) to murder [Cora Highberry](cora-highberry.md) at the Wine Festival. She is then inside the house, guarding the crime scene while the constable is working on it.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Spear](https://bg3.wiki/wiki/Spear)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Spear](../equipment/weapons/spear.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Javelin](https://bg3.wiki/wiki/Javelin)
+[Throw](../features/actions/throw.md) (Action) – [Javelin](../equipment/weapons/javelin.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
-[Trip Attack (Melee)](https://bg3.wiki/wiki/Trip_Attack_(Melee)) (Action + Superiority Die) – [Spear](https://bg3.wiki/wiki/Spear)
+[Trip Attack (Melee)](../features/actions/trip-attack-melee.md) (Action + Superiority Die) – [Spear](../equipment/weapons/spear.md)
 
-A powerful attack that possibly knocks the target [Prone](https://bg3.wiki/wiki/Prone).
+A powerful attack that possibly knocks the target [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 - Recharge: Per turn
 
 ### Loot
 
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Helmet](https://bg3.wiki/wiki/Helmet)
-- [Javelin](https://bg3.wiki/wiki/Javelin) - 2x (if unused)
-- [Metal Shield](https://bg3.wiki/wiki/Metal_Shield)
-- [Spear](https://bg3.wiki/wiki/Spear)
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Helmet](../equipment/headwear/helmet.md)
+- [Javelin](../equipment/weapons/javelin.md) - 2x (if unused)
+- [Metal Shield](../equipment/shields/metal-shield.md)
+- [Spear](../equipment/weapons/spear.md)

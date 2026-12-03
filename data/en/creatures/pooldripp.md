@@ -106,10 +106,10 @@ High priest
 
 ## Features
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL's_Faithful_(passive_feature))Chance to apply Bleeding to targets.
+- [**BOOOAL's Faithful**](../features/passive/boooals-faithful-passive-feature.md)Chance to apply Bleeding to targets.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -163,10 +163,10 @@ High priest
 
 ## Features
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL's_Faithful_(passive_feature))Chance to apply Bleeding to targets.
+- [**BOOOAL's Faithful**](../features/passive/boooals-faithful-passive-feature.md)Chance to apply Bleeding to targets.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -220,10 +220,10 @@ High priest
 
 ## Features
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL's_Faithful_(passive_feature))Chance to apply Bleeding to targets.
+- [**BOOOAL's Faithful**](../features/passive/boooals-faithful-passive-feature.md)Chance to apply Bleeding to targets.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -261,7 +261,7 @@ The player character can reveal BOOOAL's true identity, which angers him and sta
 
 Should the party fail to reveal BOOOAL's true identity, the Kuo-toa aid BOOOAL in his fight against the party.
 
-Convincing Pooldripp to build an army leads to the party gaining [Kuo-Toa Acolytes](https://bg3.wiki/wiki/Kuo-Toa_Acolytes) during the final battle in [Act Three](../quests/acts/act-three.md) as part of [Gather Your Allies](../quests/gather-your-allies-quest.md).
+Convincing Pooldripp to build an army leads to the party gaining [Kuo-Toa Acolytes](../features/actions/kuo-toa-acolytes.md) during the final battle in [Act Three](../quests/acts/act-three.md) as part of [Gather Your Allies](../quests/gather-your-allies-quest.md).
 
 ## Combat
 

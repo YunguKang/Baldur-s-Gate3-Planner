@@ -41,25 +41,25 @@ Absolutist torturer
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ### Family
 
-[Jasin](https://bg3.wiki/wiki/Jasin) (sister)
+[Jasin](jasin.md) (sister)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -67,11 +67,11 @@ Absolutist torturer
 
 ### Archetype
 
-[Absolute Questioner](https://bg3.wiki/wiki/Absolute_Questioner)
+[Absolute Questioner](absolute-questioner.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -125,12 +125,12 @@ Absolutist torturer
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dreadful Word**](https://bg3.wiki/wiki/Dreadful_Word)You can cast [Confusion](https://bg3.wiki/wiki/Confusion) with a Warlock [spell slot](https://bg3.wiki/wiki/Spell_Slot).
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Repelling Blast**](https://bg3.wiki/wiki/Repelling_Blast)[Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) can push away a creature up to 4.5 m (15 ft).
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dreadful Word**](../features/passive/dreadful-word.md)You can cast [Confusion](../spells/level-4/confusion.md) with a Warlock [spell slot](../spells/spells.md).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Repelling Blast**](../features/passive/repelling-blast.md)[Eldritch Blast](../spells/level-0/eldritch-blast.md) can push away a creature up to 4.5 m (15 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -180,12 +180,12 @@ Absolutist torturer
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dreadful Word**](https://bg3.wiki/wiki/Dreadful_Word)You can cast [Confusion](https://bg3.wiki/wiki/Confusion) with a Warlock [spell slot](https://bg3.wiki/wiki/Spell_Slot).
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Repelling Blast**](https://bg3.wiki/wiki/Repelling_Blast)[Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) can push away a creature up to 4.5 m (15 ft).
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dreadful Word**](../features/passive/dreadful-word.md)You can cast [Confusion](../spells/level-4/confusion.md) with a Warlock [spell slot](../spells/spells.md).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Repelling Blast**](../features/passive/repelling-blast.md)[Eldritch Blast](../spells/level-0/eldritch-blast.md) can push away a creature up to 4.5 m (15 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -235,12 +235,12 @@ Absolutist torturer
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dreadful Word**](https://bg3.wiki/wiki/Dreadful_Word)You can cast [Confusion](https://bg3.wiki/wiki/Confusion) with a Warlock [spell slot](https://bg3.wiki/wiki/Spell_Slot).
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Repelling Blast**](https://bg3.wiki/wiki/Repelling_Blast)[Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) can push away a creature up to 4.5 m (15 ft).
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dreadful Word**](../features/passive/dreadful-word.md)You can cast [Confusion](../spells/level-4/confusion.md) with a Warlock [spell slot](../spells/spells.md).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Repelling Blast**](../features/passive/repelling-blast.md)[Eldritch Blast](../spells/level-0/eldritch-blast.md) can push away a creature up to 4.5 m (15 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -264,7 +264,7 @@ Absolutist torturer
 
 `MOO_Cultist`
 
-**Questioner Sumera** is charged with interrogating prisoners in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) with [Jasin](https://bg3.wiki/wiki/Jasin) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Questioner Sumera** is charged with interrogating prisoners in [Moonrise Towers Prison](../locations/moonrise-towers-prison.md) with [Jasin](jasin.md) during [Act Two](../quests/acts/act-two.md).
 
 > “ The prisoners will say anything to get your attention. Do not acknowledge them. „
 
@@ -276,46 +276,46 @@ Absolutist torturer
 
 #### Torturing Minthara
 
-> Main article: [Decide Minthara's Fate](https://bg3.wiki/wiki/Decide_Minthara%27s_Fate)
+> Main article: [Decide Minthara's Fate](../quests/decide-mintharas-fate.md)
 
-If [Minthara](https://bg3.wiki/wiki/Minthara) is present in the prison, Sumera can be found alongside her sister, Questioner [Jasin](https://bg3.wiki/wiki/Jasin), working to break Minthara's mind.
+If [Minthara](minthara.md) is present in the prison, Sumera can be found alongside her sister, Questioner [Jasin](jasin.md), working to break Minthara's mind.
 
 #### Without Minthara
 
-If Minthara did not survive Act One, Sumera is still found in the prison. She talks with her sister about hoping for new "playthings," while insisting that the prisoners in the cells are for [Balthazar](https://bg3.wiki/wiki/Balthazar) alone.
+If Minthara did not survive Act One, Sumera is still found in the prison. She talks with her sister about hoping for new "playthings," while insisting that the prisoners in the cells are for [Balthazar](balthazar.md) alone.
 
 #### Defending Moonrise Towers
 
-If the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed and the [Harpers](https://bg3.wiki/wiki/Harpers) launch the assault on Moonrise Towers, Sumera is killed and her body can be found amongst the dead bodies at the entrance.
+If the [Nightsong](aylin.md) is freed and the [Harpers](../lore/harpers.md) launch the assault on Moonrise Towers, Sumera is killed and her body can be found amongst the dead bodies at the entrance.
 
 ## Combat
 
 ### Attacks and actions
 
-[Blindness](https://bg3.wiki/wiki/Blindness) (Action + Level 2 Spell Slot)
+[Blindness](../spells/level-2/blindness.md) (Action + Level 2 Spell Slot)
 
-[Blind](https://bg3.wiki/wiki/Blindness_(condition)) a creature. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage) and the foe attacks with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+[Blind](../conditions/blindness-condition.md) a creature. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md) and the foe attacks with [Disadvantage](../core-rules/advantage.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers) (Action + Level 2 Spell Slot)
+[Cloud of Daggers](../spells/level-2/cloud-of-daggers.md) (Action + Level 2 Spell Slot)
 
 Conjure a cloud of spinning daggers that attack anyone inside.
 
 - Range: 18 m (60 ft)
 
-[Confusion](https://bg3.wiki/wiki/Confusion) (Action + Level 4 Spell Slot)
+[Confusion](../spells/level-4/confusion.md) (Action + Level 4 Spell Slot)
 
-[Confuse](https://bg3.wiki/wiki/Confused) a group of creatures, causing them to attack at random, wander around aimlessly, and occasionally skip turns in the stupor.
+[Confuse](../conditions/confused.md) a group of creatures, causing them to attack at random, wander around aimlessly, and occasionally skip turns in the stupor.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
-[Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) (Action)
+[Eldritch Blast](../spells/level-0/eldritch-blast.md) (Action)
 
-Conjure a beam of crackling energy. Deals 1d10 [Force](https://bg3.wiki/wiki/Force) damage to a target.
+Conjure a beam of crackling energy. Deals 1d10 [Force](../core-rules/damage-types/force.md) damage to a target.
 
 - Range: 18 m (60 ft)
 - Pushes: 4.5 m (15 ft)

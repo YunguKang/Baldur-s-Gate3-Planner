@@ -38,19 +38,19 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -96,9 +96,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,9 +140,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -184,9 +184,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Female
 
 `None`
 
-**Vistra** is a retired [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) who idealizes the past. She can be found with a group of retirees in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Vistra** is a retired [Flaming Fist](../lore/flaming-fist.md) who idealizes the past. She can be found with a group of retirees in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Fist these days cannae take a piss without a Steel Watcher helpin' them aim. It's pathetic. „
 
@@ -220,14 +220,14 @@ Female
 
 ### Act Three
 
-Vistra is in [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) lamenting the state of the Flaming Fists to [Avourel](https://bg3.wiki/wiki/Avourel), [Eldaernth](https://bg3.wiki/wiki/Eldaernth), and [Thokki](https://bg3.wiki/wiki/Thokki). She believes the Fists are too reliant on the [Steel Watch](https://bg3.wiki/wiki/Steel_Watcher) and no longer know how to properly fight.
+Vistra is in [Bloomridge Park](../locations/bloomridge-park.md) lamenting the state of the Flaming Fists to [Avourel](avourel.md), [Eldaernth](eldaernth.md), and [Thokki](thokki.md). She believes the Fists are too reliant on the [Steel Watch](../races/steel-watcher.md) and no longer know how to properly fight.
 
 ## Idle banter
 
 [1]
 
 -
-  - **Vistra**: '[Absolute](https://bg3.wiki/wiki/Absolute)' this... 'end of the world' that... These young folk've *no* idea how good they've got it.
+  - **Vistra**: '[Absolute](../unsorted/absolute.md)' this... 'end of the world' that... These young folk've *no* idea how good they've got it.
 -
   - **Eldaernth**: Come off it, Vistra. You've been doing this same rant for years.
 -
@@ -242,7 +242,7 @@ Vistra is in [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) lamenting 
 -
   - **Vistra**: What d'you mean?
 -
-  - **Eldaernth**: You telling me you'd have refused the [Steel Watch's](https://bg3.wiki/wiki/Steel_Watcher) help on Returning Day a decade ago?
+  - **Eldaernth**: You telling me you'd have refused the [Steel Watch's](../races/steel-watcher.md) help on Returning Day a decade ago?
 -
   - **Vistra**: You'll, uh... remind me?
 -
@@ -291,7 +291,7 @@ Vistra is in [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) lamenting 
 -
   - **Vistra**: You're right, you're right. We Fists had to *proper* fight back then. We knew how to watch each other's backs.
 -
-  - **Eldaernth**: [Helm](https://bg3.wiki/wiki/Helm_(deity)) give me *strength.*
+  - **Eldaernth**: [Helm](helm-deity.md) give me *strength.*
 
 [1]
 

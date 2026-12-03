@@ -31,11 +31,11 @@ Medium
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Zombie](https://bg3.wiki/wiki/Zombie)
+[Zombie](../races/zombie.md)
 
 - Balanced
 - Explorer
@@ -80,12 +80,12 @@ Medium
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Undead Fortitude**](../features/passive/undead-fortitude.md)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Explorer Difficulty Stats
 
@@ -127,12 +127,12 @@ Medium
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Undead Fortitude**](../features/passive/undead-fortitude.md)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Technical
 
@@ -148,19 +148,19 @@ Medium
 
 `Zombie_FungalInfestation`
 
-**Fungal Zombie** are a special type of [zombie](https://bg3.wiki/wiki/Zombie) creature created from the class action [Fungal Infestation](https://bg3.wiki/wiki/Fungal_Infestation) available to [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) druid at Level 6.
+**Fungal Zombie** are a special type of [zombie](../races/zombie.md) creature created from the class action [Fungal Infestation](../features/actions/fungal-infestation.md) available to [Circle of the Spores](../classes/subclasses/circle-of-the-spores.md) druid at Level 6.
 
 ## About
 
-This version of the zombie can apply [Crawling Gnaw](https://bg3.wiki/wiki/Crawling_Gnaw) to targets it hits. When a creature dies with the [Crawling Gnaw](https://bg3.wiki/wiki/Crawling_Gnaw) condition active, they raise as a "Newborn Zombie." A Newborn Zombie has 10 HP and takes 1 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage each turn. A Newborn Zombie otherwise has the same stats as a regular Zombie.
+This version of the zombie can apply [Crawling Gnaw](../conditions/crawling-gnaw.md) to targets it hits. When a creature dies with the [Crawling Gnaw](../conditions/crawling-gnaw.md) condition active, they raise as a "Newborn Zombie." A Newborn Zombie has 10 HP and takes 1 [Necrotic](../core-rules/damage-types/necrotic.md) damage each turn. A Newborn Zombie otherwise has the same stats as a regular Zombie.
 
 ## Combat
 
 ### Attacks and actions
 
-[Slam](https://bg3.wiki/wiki/Slam_(Animate_Dead_Zombie)) (Action)
+[Slam](../features/actions/slam-animate-dead-zombie.md) (Action)
 
-Hit a target with your bare fists and infect it with the [Crawling Gnaw](https://bg3.wiki/wiki/Crawling_Gnaw).
+Hit a target with your bare fists and infect it with the [Crawling Gnaw](../conditions/crawling-gnaw.md).
 
 Constructs, elementals, oozes, plants, undead, and members of your adventuring party can't be infected.
 
@@ -168,9 +168,9 @@ Constructs, elementals, oozes, plants, undead, and members of your adventuring p
 
 ### Undead Fortitude
 
-Due to its passive [Undead Fortitude](https://bg3.wiki/wiki/Undead_Fortitude), zombies can come back to life at 1 HP when killed, unless the killing blow was a critical hit, or the damage type is [Radiant](https://bg3.wiki/wiki/Radiant). This can make zombies resilient to death, thus requiring more actions to kill.
+Due to its passive [Undead Fortitude](../features/passive/undead-fortitude.md), zombies can come back to life at 1 HP when killed, unless the killing blow was a critical hit, or the damage type is [Radiant](../core-rules/damage-types/radiant.md). This can make zombies resilient to death, thus requiring more actions to kill.
 
 ## See also
 
-- [Zombie](https://bg3.wiki/wiki/Zombie)
-- [Zombie (Animate Dead)](https://bg3.wiki/wiki/Zombie_(Animate_Dead))
+- [Zombie](../races/zombie.md)
+- [Zombie (Animate Dead)](zombie-animate-dead.md)

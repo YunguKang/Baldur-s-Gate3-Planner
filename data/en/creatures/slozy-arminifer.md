@@ -35,15 +35,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -97,7 +97,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -147,7 +147,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -197,7 +197,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -221,7 +221,7 @@ Male
 
 `None`
 
-**Slozy Arminifer** is in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Slozy Arminifer** is in [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Excuse me, we're discussing Steel Watcher gyronetics - a topic beyond your understanding, I imagine. „
 
@@ -231,8 +231,8 @@ Male
 
 ### Act Three
 
-Slozy Arminifer, [Vinegaroon](https://bg3.wiki/wiki/Vinegaroon), and [Trinigan Gazotts](https://bg3.wiki/wiki/Trinigan_Gazotts) are standing together near [Carm's Garms](https://bg3.wiki/wiki/Carm%27s_Garms), discussing spiritedly the technical features of the [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher_(creature)). The three of them are fascinated by this latest novelty in maintaining order, and meet every day to discuss the automatons' specialties.
+Slozy Arminifer, [Vinegaroon](vinegaroon.md), and [Trinigan Gazotts](trinigan-gazotts.md) are standing together near [Carm's Garms](../locations/carms-garms.md), discussing spiritedly the technical features of the [Steel Watchers](steel-watcher-creature.md). The three of them are fascinated by this latest novelty in maintaining order, and meet every day to discuss the automatons' specialties.
 
-Slozy's friend, Vinegaroon, dreams of meeting a [Gondian](https://bg3.wiki/wiki/Gondian) who invented the Steel Watch, seemingly proud of these mechanisms being a product of a gnome's mind. Slozy argues with this, calling [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) - a human - an actual inventor of the automatons. If spoken with, Slozy behaves arrogantly, deeming the party member too inexpert in mechanics to discuss the subject with them.
+Slozy's friend, Vinegaroon, dreams of meeting a [Gondian](https://bg3.wiki/wiki/Gondian) who invented the Steel Watch, seemingly proud of these mechanisms being a product of a gnome's mind. Slozy argues with this, calling [Enver Gortash](enver-gortash.md) - a human - an actual inventor of the automatons. If spoken with, Slozy behaves arrogantly, deeming the party member too inexpert in mechanics to discuss the subject with them.
 
-If the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) is destroyed, idle banter of the three enthusiasts changes: they are saddened because of it, and Slozy blames the Cult of the [Absolute](https://bg3.wiki/wiki/Absolute) for doing this.
+If the [Steel Watch Foundry](../locations/steel-watch-foundry.md) is destroyed, idle banter of the three enthusiasts changes: they are saddened because of it, and Slozy blames the Cult of the [Absolute](../unsorted/absolute.md) for doing this.

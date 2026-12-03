@@ -25,7 +25,7 @@ wiki_categories:
 
 # Aylin
 
-| Overview | [Combat](https://bg3.wiki/wiki/Aylin/Combat) |
+| Overview | [Combat](aylin-combat.md) |
 |---|---|
 
 ## Nightsong
@@ -125,7 +125,7 @@ Aylin embraces her emotions. She is passionate and fiercely protective of those 
 
 Aylin can become a partial [Camp Follower](../characters/camp-followers.md) if she survives the events of Act Two, but eventually leaves camp again upon resolution of certain quests in Act Three.
 
-If *Find the Nightsong* is completed with Aylin freed, she becomes an ally as part of [Gather Your Allies](../quests/gather-your-allies-quest.md). During the final quest, [Confront the Elder Brain](../quests/confront-the-elder-brain.md), Aylin can be summoned with [Sword of the Silverlight](https://bg3.wiki/wiki/Sword_of_the_Silverlight) and become an [Attached Follower](https://bg3.wiki/wiki/Attached_Follower).
+If *Find the Nightsong* is completed with Aylin freed, she becomes an ally as part of [Gather Your Allies](../quests/gather-your-allies-quest.md). During the final quest, [Confront the Elder Brain](../quests/confront-the-elder-brain.md), Aylin can be summoned with [Sword of the Silverlight](../features/actions/sword-of-the-silverlight.md) and become an [Attached Follower](https://bg3.wiki/wiki/Attached_Follower).
 
 ### History
 
@@ -141,11 +141,11 @@ While trapped in the Shadowfell, Ketheric fed on Aylin's immortality as she was 
 
 > Main article: [Find Ketheric Thorm's Relic](../quests/find-ketheric-thorms-relic.md)
 
-During the final stages of act two, Dame Aylin is met by the party imprisoned in a [Soul Cage](https://bg3.wiki/wiki/Soul_Caged_(Shadowfell)) inside the [Shadowfell](https://bg3.wiki/wiki/Shadowfell), being used as a source of immortality for Ketheric Thorm. Balthazar is preparing to remove her from the Shadowfell and bring her to Moonrise Towers to keep Ketheric's immortality safe. Meeting Aylin grants the inspiration [Emblem of the Moonmaiden](../backgrounds/sage.md) to party members with the [Sage](../backgrounds/sage.md) background.
+During the final stages of act two, Dame Aylin is met by the party imprisoned in a [Soul Cage](../conditions/soul-caged-shadowfell.md) inside the [Shadowfell](../locations/shadowfell.md), being used as a source of immortality for Ketheric Thorm. Balthazar is preparing to remove her from the Shadowfell and bring her to Moonrise Towers to keep Ketheric's immortality safe. Meeting Aylin grants the inspiration [Emblem of the Moonmaiden](../backgrounds/sage.md) to party members with the [Sage](../backgrounds/sage.md) background.
 
 The party can either choose to aid Balthazar or fight him. If they aid him, Aylin is transported to [Moonrise Towers](../locations/moonrise-towers.md) and the party can return there for an audience with Ketheric. If they fight him, combat begins. If Aylin is killed during the fight with Balthazar, she respawns after a couple of turns.
 
-If [Shadowheart](shadowheart.md) is present, she can kill Aylin or spare and free her. If she is killed during the cutscene with Shadowheart, Aylin's death is permanent. Shadowheart has a unique, additional approval mechanic, which influences her decision. See [Nightsong Points](https://bg3.wiki/wiki/Nightsong_Point).
+If [Shadowheart](shadowheart.md) is present, she can kill Aylin or spare and free her. If she is killed during the cutscene with Shadowheart, Aylin's death is permanent. Shadowheart has a unique, additional approval mechanic, which influences her decision. See [Nightsong Points](../core-rules/nightsong-point.md).
 
 A different party member can also attack Aylin, or attempt to kill her in dialogue, and although Aylin cannot be killed by such attacks, it grants that party member the Dark Justiciar [tag](https://bg3.wiki/wiki/Tag), which gives them [Advantage](../core-rules/advantage.md) on the DC 25 [Religion](../core-rules/skills/religion.md) [Check](../core-rules/abilities.md) to offer a prayer to the [Mirror of Loss](../meta/mirror-of-loss.md).
 
@@ -178,7 +178,7 @@ While travelling in the city, the party can discover that the wizard [Lorroakan]
 
 The party can finally side with Lorroakan and capture Aylin, or side with Aylin and attack him. If Lorroakan is killed, Aylin expresses sadness. Party members can offer their thoughts; that perhaps she is tired of revenge or was reminded of those who sought to use her in the past. It is hinted by Isobel at camp that Aylin's sadness is a result of the hurt she has experienced over the past century. After a long rest, she and Isobel depart from camp to help a [Selûnite](https://bg3.wiki/wiki/Sel%C3%BBnite) enclave outside the city. They later can be met in [High Hall](../locations/high-hall.md) during the final fight to lend aid.
 
-If the party side with Lorroakan, Aylin kneels in prayer to Selûne who in turn blesses Aylin with a condition called [Moonmother's Embrace](https://bg3.wiki/wiki/Moonmother's_Embrace) and sends three powerful [Moonlight Slivers](moonlight-sliver.md) to fight by her side, which makes for a significantly more difficult fight. If Aylin is allowed to be caged by Lorroakan, informing Isobel incites her to travel to [Ramazith's Tower](../locations/ramaziths-tower.md) to rescue Aylin. With Aylin caged and Lorroakan now immortal, Isobel is ultimately killed by him. A heartbroken Aylin then vows that she will kill the player character's "children, and their children beside". If Lorroakan is defeated during the fight, after one long rest, Aylin leaves a threatening note in the tower and she and Isobel leave camp permanently.
+If the party side with Lorroakan, Aylin kneels in prayer to Selûne who in turn blesses Aylin with a condition called [Moonmother's Embrace](../conditions/moonmothers-embrace.md) and sends three powerful [Moonlight Slivers](moonlight-sliver.md) to fight by her side, which makes for a significantly more difficult fight. If Aylin is allowed to be caged by Lorroakan, informing Isobel incites her to travel to [Ramazith's Tower](../locations/ramaziths-tower.md) to rescue Aylin. With Aylin caged and Lorroakan now immortal, Isobel is ultimately killed by him. A heartbroken Aylin then vows that she will kill the player character's "children, and their children beside". If Lorroakan is defeated during the fight, after one long rest, Aylin leaves a threatening note in the tower and she and Isobel leave camp permanently.
 
 The party's ultimate choice between siding with Lorroakan or with Dame Aylin may grant one or more of the following inspirations:
 
@@ -190,11 +190,11 @@ Also, choosing to surrender Dame Aylin to Lorroakan (regardless of bargaining ab
 
 ## Combat
 
-> Main article: [Aylin/Combat](https://bg3.wiki/wiki/Aylin/Combat)
+> Main article: [Aylin/Combat](aylin-combat.md)
 
 Depending on the party's choices, Aylin can appear during several combat encounters as an allied, neutral, or hostile entity.
 
-Aylin cannot die in combat; if her HP reaches 0, she becomes [Downed](../conditions/downed.md) for one turn and attempts to regain 1 HP on the following turn. This healing can be prevented by certain effects, such as [Bone Chilled](https://bg3.wiki/wiki/Bone_Chilled), but she continues attempts to heal on subsequent turns until she finally stands up.
+Aylin cannot die in combat; if her HP reaches 0, she becomes [Downed](../conditions/downed.md) for one turn and attempts to regain 1 HP on the following turn. This healing can be prevented by certain effects, such as [Bone Chilled](../conditions/bone-chilled.md), but she continues attempts to heal on subsequent turns until she finally stands up.
 
 ### Equipment
 
@@ -203,14 +203,14 @@ Her equipment is not lootable or pickpocketable but can be accessed via mods / t
 - [Greatsword +1](../equipment/weapons/greatsword-plus-1.md)
 - [Nightsong Boots](../equipment/footwear/nightsong-boots.md)
 - [Nightsong's Armour](../equipment/armour/nightsongs-armour.md)
-- [Nightsong Gloves](https://bg3.wiki/wiki/Nightsong_Gloves)
+- [Nightsong Gloves](../equipment/handwear/nightsong-gloves.md)
 - [Nightsong Helmet](../equipment/headwear/nightsong-helmet.md)
 
 ## Related quests
 
-- [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness)
-  - [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar)
-- [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong)
+- [Daughter of Darkness](../quests/daughter-of-darkness.md)
+  - [The Chosen of Shar](../quests/the-chosen-of-shar.md)
+- [Find the Nightsong](../quests/find-the-nightsong.md)
 - [Gather Your Allies](../quests/gather-your-allies-quest.md)
 
 ## Related items
@@ -220,14 +220,14 @@ Her equipment is not lootable or pickpocketable but can be accessed via mods / t
 
 ## Related literature
 
-- [Letter from Dame Aylin](https://bg3.wiki/wiki/Letter_from_Dame_Aylin)
-- [Letter from Isobel](https://bg3.wiki/wiki/Letter_from_Isobel)
-- [The Final Sacrifice of the Moon Daughter](https://bg3.wiki/wiki/The_Final_Sacrifice_of_the_Moon_Daughter) - found in the library in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md)
-- [An Assurance](https://bg3.wiki/wiki/An_Assurance) - found on the floor in [Ramazith's Tower](../locations/ramaziths-tower.md) after a long rest if Aylin is sided against and killed, but Lorroakan is also killed during the battle
+- [Letter from Dame Aylin](../items/books/letter-from-dame-aylin.md)
+- [Letter from Isobel](../items/books/letter-from-isobel.md)
+- [The Final Sacrifice of the Moon Daughter](../items/books/the-final-sacrifice-of-the-moon-daughter.md) - found in the library in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md)
+- [An Assurance](../items/books/an-assurance.md) - found on the floor in [Ramazith's Tower](../locations/ramaziths-tower.md) after a long rest if Aylin is sided against and killed, but Lorroakan is also killed during the battle
 
 ## Datamined content
 
-> Main article: [Aylin/Cut content](https://bg3.wiki/wiki/Aylin/Cut_content)
+> Main article: [Aylin/Cut content](aylin-cut-content.md)
 
 According to the datamined content, the **Nightsong** was a [cleric](../classes/cleric.md) of [Shar](shar.md) and was supposed to be a potential boss fight, her abilities and voice lines can be seen on YouTube.[3]
 
@@ -239,7 +239,7 @@ According to the datamined content, the **Nightsong** was a [cleric](../classes/
   - Aylin is explicitly immortal, both in terms of not aging and resurrecting after death, whereas aasimar have finite lifespans similar to that of half-elves.
   - She can use her wings for as long as she wishes as many times as she wants, whereas only one kind of aasimar can use theirs, and only a limited time per day.
   - Her presence and the fact that she is explicitly Selune's child mark her as more divine than aasimars, whose divine parentage is usually extremely distant and seldom remarked upon in such a way.
-- If Aylin participates in the fight against Lorroakan, her [Child of the Moonmaiden](https://bg3.wiki/wiki/Child_of_the_Moonmaiden) passive is removed permanently, regardless of who the party sides with.
+- If Aylin participates in the fight against Lorroakan, her [Child of the Moonmaiden](../features/passive/child-of-the-moonmaiden.md) passive is removed permanently, regardless of who the party sides with.
 
 ## References
 

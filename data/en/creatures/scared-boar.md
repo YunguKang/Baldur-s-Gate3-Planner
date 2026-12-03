@@ -31,15 +31,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Boar](https://bg3.wiki/wiki/Boar)
+[Boar](../races/boar.md)
 
 - Balanced
 - Explorer
@@ -93,7 +93,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -143,7 +143,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -193,7 +193,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -213,7 +213,7 @@ wiki_categories:
 
 `WLD_Boar`
 
-**Scared Boar** is on the [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Scared Boar** is on the [Ravaged Beach](../locations/ravaged-beach.md) during [Act One](../quests/acts/act-one.md).
 
 > “ You're all the same. Too many of my kind died because of your spears. But not me! „
 
@@ -223,7 +223,7 @@ wiki_categories:
 
 ### Act One
 
-The Scared Boar is near the location of [Astarion's](https://bg3.wiki/wiki/Astarion) first meeting with the party. The boar is fearful of [humanoids](https://bg3.wiki/wiki/Humanoid) and views them as murderous predators, but it can be calmed using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) or passing a DC 10 [Animal Handling](https://bg3.wiki/wiki/Animal_Handling) [Check](https://bg3.wiki/wiki/Ability_check). Calming the boar grants [approval](https://bg3.wiki/wiki/Approval) from some of the party members. Alternatively, the boar can be killed for [camp supplies](https://bg3.wiki/wiki/Camp_Supplies). Simply observing the boar causes it to leave peacefully.
+The Scared Boar is near the location of [Astarion's](astarion.md) first meeting with the party. The boar is fearful of [humanoids](../races/humanoid.md) and views them as murderous predators, but it can be calmed using [Speak with Animals](../spells/level-1/speak-with-animals.md) or passing a DC 10 [Animal Handling](../core-rules/skills/animal-handling.md) [Check](../core-rules/abilities.md). Calming the boar grants [approval](../core-rules/approval.md) from some of the party members. Alternatively, the boar can be killed for [camp supplies](../items/consumables/camp-supplies.md). Simply observing the boar causes it to leave peacefully.
 
 #### Without Speak with Animals
 
@@ -254,13 +254,13 @@ The Scared Boar is near the location of [Astarion's](https://bg3.wiki/wiki/Astar
 
 ### Attacks and abilities
 
-[Rush](https://bg3.wiki/wiki/Rush_(Boar)) (Action)
+[Rush](../features/actions/rush-boar.md) (Action)
 
 Charge forward and attack all enemies and objects in the way.
 
 - Range: 9 m (30 ft)
 
-[Tusk Attack](https://bg3.wiki/wiki/Tusk_Attack_(Boar)) (Action)
+[Tusk Attack](../features/actions/tusk-attack-boar.md) (Action)
 
 Gore a target.
 
@@ -268,8 +268,8 @@ Gore a target.
 
 ### Loot
 
-- [Pig's Head](https://bg3.wiki/wiki/Pig%27s_Head)
-- [Pork Shoulder](https://bg3.wiki/wiki/Pork_Shoulder)
+- [Pig's Head](../items/consumables/pigs-head.md)
+- [Pork Shoulder](../items/consumables/pork-shoulder.md)
 
 ## Notes and references
 

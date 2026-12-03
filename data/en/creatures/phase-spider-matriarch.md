@@ -97,7 +97,7 @@ Predator of the Ethereal Plane
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Explorer Difficulty Stats
 
@@ -149,7 +149,7 @@ Predator of the Ethereal Plane
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Tactician Difficulty Stats
 
@@ -201,7 +201,7 @@ Predator of the Ethereal Plane
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Honour Difficulty Stats
 
@@ -251,15 +251,15 @@ Predator of the Ethereal Plane
 
 ## Conditions
 
-- [**Legendary Action: Gossamer Tomb**](https://bg3.wiki/wiki/Legendary_Action:_Gossamer_Tomb_(condition))Spend a legendary action to trap a [Phase Spiderling](https://bg3.wiki/wiki/Phase_Spiderling) attacker in a [Gossamer Tomb](https://bg3.wiki/wiki/Gossamer_Tomb_(condition)).
+- [**Legendary Action: Gossamer Tomb**](../conditions/legendary-action-gossamer-tomb-condition.md)Spend a legendary action to trap a [Phase Spiderling](phase-spiderling.md) attacker in a [Gossamer Tomb](../conditions/gossamer-tomb-condition.md).
 - [**See Invisibility**](../conditions/see-invisibility-condition.md)Can see Invisible creatures within 9m (30ft).
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Legendary Action: Gossamer Tomb**](https://bg3.wiki/wiki/Legendary_Action:_Gossamer_Tomb)Spend a legendary action to trap a [Phase Spiderling](https://bg3.wiki/wiki/Phase_Spiderling) attacker in a Gossamer Tomb.
+- [**Legendary Action: Gossamer Tomb**](../features/passive/legendary-action-gossamer-tomb.md)Spend a legendary action to trap a [Phase Spiderling](phase-spiderling.md) attacker in a Gossamer Tomb.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Technical
 
@@ -279,40 +279,40 @@ The **Phase Spider Matriarch** is a type of [monstrosity](monstrosity.md) and [p
 
 > “ In Her form I find ecstasy. The spell is not enough. „
 
-— [Eliette](https://bg3.wiki/wiki/Eliette), on her transformation
+— [Eliette](../characters/eliette.md), on her transformation
 
 ## Overview
 
 ### History
 
-The phase spider matriarch was once an arachnomancer named [Eliette](https://bg3.wiki/wiki/Eliette)[1] and worshipper of [Lolth](lolth.md). She wished to transform so as to "refashion myself in the Queen's image".[2]
+The phase spider matriarch was once an arachnomancer named [Eliette](../characters/eliette.md)[1] and worshipper of [Lolth](lolth.md). She wished to transform so as to "refashion myself in the Queen's image".[2]
 
 ## Combat
 
 ### Attacks and actions
 
-[Ethereal Jaunt](https://bg3.wiki/wiki/Ethereal_Jaunt) (Bonus Action)
+[Ethereal Jaunt](../features/actions/ethereal-jaunt.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 22 m (73 ft)
 - Recharge: Per turn
 
-[Matriarch's Call](https://bg3.wiki/wiki/Matriarch's_Call) (Action)
+[Matriarch's Call](../features/actions/matriarchs-call.md) (Action)
 
 The spider matriarch calls on her brood, causing her nearby eggs to hatch.
 
 - Range: 3 m (10 ft)
 - Recharge: Every 2 turns
 
-[Spider Queen's Wrath](https://bg3.wiki/wiki/Spider_Queen's_Wrath)
+[Spider Queen's Wrath](../features/actions/spider-queens-wrath.md)
 
 Gain one additional attack per turn. Increase [Strength](../core-rules/abilities/strength.md) by 2, while [Armour Class](../core-rules/armour-class.md) is reduced by 1.<br>**Tactician Difficulty:** Gain one additional attack per turn. Increase Strength by 2 and grant [Resistance](../core-rules/resistances.md) to physical damage.
 
 - Range: Self
 - Recharge: Per combat
 
-[Venomous Bite](https://bg3.wiki/wiki/Venomous_Bite_(Phase_Spider_Matriarch)) (Action)
+[Venomous Bite](../features/actions/venomous-bite-phase-spider-matriarch.md) (Action)
 
 Bite a target and possibly Poison it.
 
@@ -321,7 +321,7 @@ Deals 2d6 [Poison](../core-rules/damage-types/poison.md) damage and 1d8+4 [Pierc
 - [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Venomous Discharge](https://bg3.wiki/wiki/Venomous_Discharge_(Phase_Spider_Matriarch)) (Action)
+[Venomous Discharge](../features/actions/venomous-discharge-phase-spider-matriarch.md) (Action)
 
 Spit out a venomous substance and possibly [Poison](../conditions/poisoned.md) those it hits.
 
@@ -330,13 +330,13 @@ Spit out a venomous substance and possibly [Poison](../conditions/poisoned.md) t
 
 ### Honour mode
 
-In honour mode only, the matriarch and her [Phase Spiders](https://bg3.wiki/wiki/Phase_Spider_(creature)) will all have See Invisibility.
+In honour mode only, the matriarch and her [Phase Spiders](phase-spider-creature.md) will all have See Invisibility.
 
-[Gossamer Tomb](https://bg3.wiki/wiki/Gossamer_Tomb)
+[Gossamer Tomb](../features/actions/gossamer-tomb.md)
 
-Entomb a creature that attacks your offspring with an [Infested](https://bg3.wiki/wiki/Infested_(Ettercap)) glob of web.
+Entomb a creature that attacks your offspring with an [Infested](../conditions/infested-ettercap.md) glob of web.
 
-Unless removed with Fire or Acid damage, this glob of web will eventually explode, dealing 10d8 [Poison](../core-rules/damage-types/poison.md)*[[See: Bugs](https://bg3.wiki/wiki/Gossamer_Tomb#Bugs)]* to the entombed creature.
+Unless removed with Fire or Acid damage, this glob of web will eventually explode, dealing 10d8 [Poison](../core-rules/damage-types/poison.md)*[[See: Bugs](../features/actions/gossamer-tomb.md)]* to the entombed creature.
 
 - [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 30 m (100 ft)
@@ -344,20 +344,20 @@ Unless removed with Fire or Acid damage, this glob of web will eventually explod
 
 ### Allies
 
-- [Phase Spider (creature)](https://bg3.wiki/wiki/Phase_Spider_(creature)) - 2x
-- [Phase Spiderling](https://bg3.wiki/wiki/Phase_Spiderling) - 17x, maximum possible, in 3 groups of 6, 6, and 5.
+- [Phase Spider (creature)](phase-spider-creature.md) - 2x
+- [Phase Spiderling](phase-spiderling.md) - 17x, maximum possible, in 3 groups of 6, 6, and 5.
 
 ### Encounter details
 
-- When combat begins, the Matriarch attempts to hatch her nearby [Phase Spiderling](https://bg3.wiki/wiki/Phase_Spiderling) eggs. There are three groups of 6 spider eggs scattered throughout the chamber, two on top of the large stone platforms and one at the base of a platform.
+- When combat begins, the Matriarch attempts to hatch her nearby [Phase Spiderling](phase-spiderling.md) eggs. There are three groups of 6 spider eggs scattered throughout the chamber, two on top of the large stone platforms and one at the base of a platform.
 - The Phase Spider Matriarch uses its phase abilities to teleport around the arena.
-- At 50% or less [Hit Points](../core-rules/hit-points.md), the Matriarch casts [Spider Queen's Wrath](https://bg3.wiki/wiki/Spider_Queen's_Wrath) on itself, entering into an enraged state.
-- Knocking the Phase Spider Matriarch into one of the side holes labelled 'Chasm' kills her and grant the party 250xp. However, knocking her into the centre hole (not labelled 'Chasm') does *not* grant [experience](../core-rules/experience.md), but its corpse can be found in the [Underdark](../locations/underdark.md) (X:140 Y:151) to loot and possibly animate with [Glut](https://bg3.wiki/wiki/Glut). On Tactician and Honour mode, the Matriach *cannot* be knocked into any of these drops since it just teleport back to its former location.
+- At 50% or less [Hit Points](../core-rules/hit-points.md), the Matriarch casts [Spider Queen's Wrath](../features/actions/spider-queens-wrath.md) on itself, entering into an enraged state.
+- Knocking the Phase Spider Matriarch into one of the side holes labelled 'Chasm' kills her and grant the party 250xp. However, knocking her into the centre hole (not labelled 'Chasm') does *not* grant [experience](../core-rules/experience.md), but its corpse can be found in the [Underdark](../locations/underdark.md) (X:140 Y:151) to loot and possibly animate with [Glut](glut.md). On Tactician and Honour mode, the Matriach *cannot* be knocked into any of these drops since it just teleport back to its former location.
 - The Phase Spider Matriach has +1 bonuses to [Strength](../core-rules/abilities/strength.md) and [Dexterity](../core-rules/abilities/dexterity.md) on [Tactician](../core-rules/difficulty.md) difficulty, with resultant bonuses to [Initiative](../core-rules/initiative.md), [Armour Class](../core-rules/armour-class.md), [Attack rolls](../core-rules/attacks.md), and [Saving throws](../core-rules/saving-throws.md), making an already fairly fierce early game enemy even deadlier.
 
 ### Tactics
 
-- The Matriarch's eggs can be destroyed before the battle begins if the party can stay hidden (which also allows for an easy [Pest Control](https://bg3.wiki/wiki/Pest_Control) achievement). Failing that, area damage spells work well on their low [Hit Points](../core-rules/hit-points.md). It is preferable to destroy all the eggs in Tactician/Honour mode due to her legendary action, but in lower difficulties it can be beneficial to leave a single egg behind in a batch as the Matriarch then essentially wastes an action to summon a single Phase Spiderling. Destroying the eggs with an [Arrow of Fire](../items/consumables/arrow-of-fire.md) destroys nearby webs even though it does not deal damage to any webs. If any webs are destroyed, a [Phase spider](../races/phase-spider.md) will cast [Ethereal Jaunt](https://bg3.wiki/wiki/Ethereal_Jaunt) to find somebody who recently touched the web.
+- The Matriarch's eggs can be destroyed before the battle begins if the party can stay hidden (which also allows for an easy [Pest Control](../meta/pest-control.md) achievement). Failing that, area damage spells work well on their low [Hit Points](../core-rules/hit-points.md). It is preferable to destroy all the eggs in Tactician/Honour mode due to her legendary action, but in lower difficulties it can be beneficial to leave a single egg behind in a batch as the Matriarch then essentially wastes an action to summon a single Phase Spiderling. Destroying the eggs with an [Arrow of Fire](../items/consumables/arrow-of-fire.md) destroys nearby webs even though it does not deal damage to any webs. If any webs are destroyed, a [Phase spider](../races/phase-spider.md) will cast [Ethereal Jaunt](../features/actions/ethereal-jaunt.md) to find somebody who recently touched the web.
 - In Honour mode, [Spiritual Weapon](../spells/level-2/spiritual-weapon.md) can be used to kill a Phase Spiderling and the Matriarch will then use Gossamer Tomb on the Spiritual Weapon, but due to the weapon being immune to this action, this will essentially waste the Matriarch's legendary action.
 - When the Matriarch is on a web bridge, destroying the bridge using [Fire](../core-rules/damage-types/fire.md) damage inflicts a significant amount of fall damage on her (~45, varying with height). The stone platforms they connect to have no loot on them and are mostly accessible even without the bridges, thus it is recommended to use this tactic whenever the opportunity presents itself.
 - Almost all of the Spider Matriarch's damage is [Poison](../core-rules/damage-types/poison.md) so the party can benefit from casting [Protection from Poison](../spells/level-2/protection-from-poison.md) or drinking [Elixir of Poison Resistance](../items/consumables/elixir-of-poison-resistance.md) before entering combat.
@@ -379,13 +379,13 @@ Unless removed with Fire or Acid damage, this glob of web will eventually explod
 
 ## Related literature
 
-- [Bloody Journal](https://bg3.wiki/wiki/Bloody_Journal)
-- [Burnt Journal](https://bg3.wiki/wiki/Burnt_Journal)
-- [Ritual Diagram](https://bg3.wiki/wiki/Ritual_Diagram)
-- [Tattered Journal](https://bg3.wiki/wiki/Tattered_Journal)
-- [Web-Covered Journal](https://bg3.wiki/wiki/Web-Covered_Journal)
+- [Bloody Journal](../items/books/bloody-journal.md)
+- [Burnt Journal](../items/books/burnt-journal.md)
+- [Ritual Diagram](../items/books/ritual-diagram.md)
+- [Tattered Journal](../items/books/tattered-journal.md)
+- [Web-Covered Journal](../items/books/web-covered-journal.md)
 
 ## References
 
-1. ↑ [Bloody Journal](https://bg3.wiki/wiki/Bloody_Journal) by Eliette
-2. ↑ [Web-Covered Journal](https://bg3.wiki/wiki/Web-Covered_Journal) by Eliette
+1. ↑ [Bloody Journal](../items/books/bloody-journal.md) by Eliette
+2. ↑ [Web-Covered Journal](../items/books/web-covered-journal.md) by Eliette

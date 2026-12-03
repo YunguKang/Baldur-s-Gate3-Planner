@@ -20,7 +20,7 @@ wiki_categories:
 
 # Bella (Bloomridge Park)
 
-> Not to be confused with [Bella (Wyrm's Rock Fortress)](https://bg3.wiki/wiki/Bella_(Wyrm%27s_Rock_Fortress))
+> Not to be confused with [Bella (Wyrm's Rock Fortress)](bella-wyrms-rock-fortress.md)
 
 ## Fist Bella
 
@@ -37,33 +37,33 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Guisarmier](https://bg3.wiki/wiki/Flaming_Fist_Guisarmier)
+[Flaming Fist Guisarmier](flaming-fist-guisarmier.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -121,11 +121,11 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
 
 ## Explorer Difficulty Stats
 
@@ -179,11 +179,11 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
 
 ## Tactician Difficulty Stats
 
@@ -237,11 +237,11 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
 
 ## Technical
 
@@ -265,7 +265,7 @@ Female
 
 `BG_Guard`
 
-**Fist Bella** is a [human](https://bg3.wiki/wiki/Human) [fighter](https://bg3.wiki/wiki/Fighter) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). She can be found in the streets of [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist Bella** is a [human](../races/human.md) [fighter](../classes/fighter.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). She can be found in the streets of [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ The captain's the one in charge; take your woes to her. „
 
@@ -275,42 +275,42 @@ Female
 
 ### Act Three
 
-Bella is guarding the [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) with [Fist Pard](https://bg3.wiki/wiki/Pard), under the command of [Manip Edenosa](https://bg3.wiki/wiki/Edenosa). Her route runs forth and back from eastern to western entrance to the park, approximately from X: -90 Y: -61 to X: -128 Y: -51.
+Bella is guarding the [Bloomridge Park](../locations/bloomridge-park.md) with [Fist Pard](pard.md), under the command of [Manip Edenosa](edenosa.md). Her route runs forth and back from eastern to western entrance to the park, approximately from X: -90 Y: -61 to X: -128 Y: -51.
 
 Bella is not very talkative if the player character attempts to speak with her, sending them to her superiors instead.
 
-If the party members take a long rest after dispatching the Bhaalists’ ambush near the park fountain, Bella (along with Pard), if not killed, disappears from the game for good. She is replaced by [Fist Brottor](https://bg3.wiki/wiki/Brottor), [Fist Elda](https://bg3.wiki/wiki/Elda_(Flaming_Fist)), [Fist Moss](https://bg3.wiki/wiki/Moss), [Fist Ulinn](https://bg3.wiki/wiki/Ulinn) and a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature)).
+If the party members take a long rest after dispatching the Bhaalists’ ambush near the park fountain, Bella (along with Pard), if not killed, disappears from the game for good. She is replaced by [Fist Brottor](brottor.md), [Fist Elda](elda-flaming-fist.md), [Fist Moss](moss.md), [Fist Ulinn](ulinn.md) and a [Steel Watcher](steel-watcher-creature.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Halberd](https://bg3.wiki/wiki/Halberd)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Halberd](../equipment/weapons/halberd.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sweeping Attack](https://bg3.wiki/wiki/Sweeping_Attack) (Action + Superiority Die) – [Halberd](https://bg3.wiki/wiki/Halberd)
+[Sweeping Attack](../features/actions/sweeping-attack.md) (Action + Superiority Die) – [Halberd](../equipment/weapons/halberd.md)
 
 Swing your weapon in a rapid, sweeping arc to attack multiple enemies at once. Roll your superiority die for damage.
 
 - AoE: 2 m (7 ft) Cone
 - Recharge: Per turn
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Javelin](https://bg3.wiki/wiki/Javelin)
+[Throw](../features/actions/throw.md) (Action) – [Javelin](../equipment/weapons/javelin.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
 ### Notable loot
 
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Halberd](https://bg3.wiki/wiki/Halberd)
-- [Helmet](https://bg3.wiki/wiki/Helmet)
-- [Javelin](https://bg3.wiki/wiki/Javelin) - 2x (if unused)
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Halberd](../equipment/weapons/halberd.md)
+- [Helmet](../equipment/headwear/helmet.md)
+- [Javelin](../equipment/weapons/javelin.md) - 2x (if unused)

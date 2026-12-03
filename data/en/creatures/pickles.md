@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Male
 
 `BG_Commoner_Poor`
 
-**Pickles** is a human child who is behind the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Pickles** is a human child who is behind the [Elfsong Tavern](../locations/elfsong-tavern.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Some days we get to eat *two* times. Those are my favourite days. „
 
@@ -220,4 +220,4 @@ Male
 
 ### Act Three
 
-Pickles can be encountered just outside the kitchen of the Elfsong Tavern alongside [Harissa Chopeta](https://bg3.wiki/wiki/Harissa_Chopeta), [Slumgullion](https://bg3.wiki/wiki/Slumgullion) and [Tooralooralayo](https://bg3.wiki/wiki/Tooralooralayo) hoping to receive leftovers from [Spatula Farggo](https://bg3.wiki/wiki/Spatula_Farggo). When spoken with, he complains about how hungry he is.
+Pickles can be encountered just outside the kitchen of the Elfsong Tavern alongside [Harissa Chopeta](harissa-chopeta.md), [Slumgullion](slumgullion.md) and [Tooralooralayo](tooralooralayo.md) hoping to receive leftovers from [Spatula Farggo](spatula-farggo.md). When spoken with, he complains about how hungry he is.

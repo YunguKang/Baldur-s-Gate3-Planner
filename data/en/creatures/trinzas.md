@@ -36,29 +36,29 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Warrior](https://bg3.wiki/wiki/Goblin_Warrior)
+[Goblin Warrior](goblin-warrior.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -113,8 +113,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -164,8 +164,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -215,9 +215,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -267,9 +267,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -293,7 +293,7 @@ Female
 
 `GOB_Goblin_Generic`
 
-**Warrior Trinzas** is a goblin stationed in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Warrior Trinzas** is a goblin stationed in the [Goblin Camp](../locations/goblin-camp.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Forgive the reception. Had some intruders a while back - can't be too careful. „
 
@@ -303,9 +303,9 @@ Female
 
 ### Act One
 
-Warrior Trinzas is one of the guards at the inner entrance to the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum). [Nrog](https://bg3.wiki/wiki/Nrog) occasionally converses with Trinzas about the loud party in the courtyard or the recent prisoner from [Aradin's](https://bg3.wiki/wiki/Aradin_Beno) adventuring party. Upon first entering the area, Trinzas questions the party for the intrusion; venturing further peacefully requires passing a skill check.
+Warrior Trinzas is one of the guards at the inner entrance to the [Shattered Sanctum](../locations/shattered-sanctum.md). [Nrog](nrog.md) occasionally converses with Trinzas about the loud party in the courtyard or the recent prisoner from [Aradin's](aradin-beno.md) adventuring party. Upon first entering the area, Trinzas questions the party for the intrusion; venturing further peacefully requires passing a skill check.
 
-If a party member frees [Sazza](https://bg3.wiki/wiki/Sazza) as part of [Save the Goblin Sazza](https://bg3.wiki/wiki/Save_the_Goblin_Sazza), combat is avoided as she vouches for them.
+If a party member frees [Sazza](sazza.md) as part of [Save the Goblin Sazza](../quests/save-the-goblin-sazza.md), combat is avoided as she vouches for them.
 
 [1]
 
@@ -318,28 +318,28 @@ If a party member frees [Sazza](https://bg3.wiki/wiki/Sazza) as part of [Save th
 - [DETECT THOUGHTS] [WISDOM] *Probe her thoughts.*
   - I'm here to see the True Souls. Do you want to keep them waiting?
 
-If the party fails any of the checks, its members are forced to leave and can only enter the area through stealth or violence. If passed, entry is permitted to the area and 120 [XP](https://bg3.wiki/wiki/Experience) is awarded as if all the goblins were defeated in the entrance hall.
+If the party fails any of the checks, its members are forced to leave and can only enter the area through stealth or violence. If passed, entry is permitted to the area and 120 [XP](../core-rules/experience.md) is awarded as if all the goblins were defeated in the entrance hall.
 
-Tricking Trinzas to get access into Shattered Sanctum is one of the ways to earn the inspiration [Very Important Parasite](https://bg3.wiki/wiki/Charlatan#Very_Important_Parasite) ([Charlatan](https://bg3.wiki/wiki/Charlatan) background), if it was not granted earlier when talking to [Sentinel Olak](https://bg3.wiki/wiki/Olak). In order to obtain it, the interacting party member must successfully use [Deception](https://bg3.wiki/wiki/Deception), [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts), or must be [disguised](https://bg3.wiki/wiki/Disguise_Self) as a [Drow](https://bg3.wiki/wiki/Drow). Using [Illithid Persuasion](https://bg3.wiki/wiki/Illithid_Persuasion), [Intimidation](https://bg3.wiki/wiki/Intimidation), or race-based lines for [Drow](https://bg3.wiki/wiki/Drow) characters does not count.
+Tricking Trinzas to get access into Shattered Sanctum is one of the ways to earn the inspiration [Very Important Parasite](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background), if it was not granted earlier when talking to [Sentinel Olak](olak.md). In order to obtain it, the interacting party member must successfully use [Deception](../core-rules/skills/deception.md), [Detect Thoughts](../spells/level-2/detect-thoughts.md), or must be [disguised](../spells/level-1/disguise-self.md) as a [Drow](../races/drow.md). Using [Illithid Persuasion](../features/illithid-powers/illithid-persuasion.md), [Intimidation](../core-rules/skills/intimidation.md), or race-based lines for [Drow](../races/drow.md) characters does not count.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greataxe](https://bg3.wiki/wiki/Greataxe)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greataxe](../equipment/weapons/greataxe.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (Action + Superiority Die) – [Greataxe](https://bg3.wiki/wiki/Greataxe)
+[Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md) (Action + Superiority Die) – [Greataxe](../equipment/weapons/greataxe.md)
 
-Possibly [Frighten](https://bg3.wiki/wiki/Frightened) your target. They'll have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and be unable to move.
+Possibly [Frighten](../conditions/frightened.md) your target. They'll have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md) and be unable to move.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -347,7 +347,7 @@ Throws a sharp stone at a foe.
 
 ### Loot
 
-- [Greataxe](https://bg3.wiki/wiki/Greataxe)
+- [Greataxe](../equipment/weapons/greataxe.md)
 
 ## Idle banter
 

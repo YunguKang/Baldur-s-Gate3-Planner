@@ -33,15 +33,15 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -99,7 +99,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -149,7 +149,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -199,7 +199,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -223,7 +223,7 @@ Male
 
 `BG_Commoner_Wealthy`
 
-**Rowan Elkfriend** is a patron at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Rowan Elkfriend** is a patron at the [Elfsong Tavern](../locations/elfsong-tavern.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ On days like this I miss the forest. I used to scamper amongst my woodland friends, if you can believe it. Here? Not a squirrel in sight. „
 
@@ -233,7 +233,7 @@ Male
 
 ### Act Three
 
-Rowan Elkfriend can be encountered sitting at one of the outdoor tables at the Elfsong Tavern in the [Lower City](https://bg3.wiki/wiki/Lower_City). He laments the lack of wildlife in the area. [Frenello](https://bg3.wiki/wiki/Frenello) occasionally chats with him about his job hunt.
+Rowan Elkfriend can be encountered sitting at one of the outdoor tables at the Elfsong Tavern in the [Lower City](../locations/lower-city.md). He laments the lack of wildlife in the area. [Frenello](frenello.md) occasionally chats with him about his job hunt.
 
 ## Idle banter
 
@@ -268,13 +268,13 @@ Rowan Elkfriend can be encountered sitting at one of the outdoor tables at the E
 [1]
 
 -
-  - **Rowan Elkfriend**: Did you hear that? Lord Gortash has been killed! Who would do such a thing? *(If [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) is killed)*
+  - **Rowan Elkfriend**: Did you hear that? Lord Gortash has been killed! Who would do such a thing? *(If [Enver Gortash](enver-gortash.md) is killed)*
 -
   - **Saer Frenello**: Whoever it was, they did me a big favour! The council is going to need to plan a state funeral.
 -
   - **Rowan Elkfriend**: Of course. And here you are, an event planner just looking for work.
 -
-  - **Saer Frenello**: Exactly! As soon as I gather my wits, I'm off to [Wyrm's Rock](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) to offer my expert services.
+  - **Saer Frenello**: Exactly! As soon as I gather my wits, I'm off to [Wyrm's Rock](../locations/wyrms-rock-fortress.md) to offer my expert services.
 
 ## Notes and references
 

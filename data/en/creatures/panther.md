@@ -30,7 +30,7 @@ Medium
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
@@ -86,9 +86,9 @@ Medium
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -104,41 +104,41 @@ Medium
 
 `Wildshape_Panther`
 
-**Panther** is a wild shape available to druids via [Wild Shape: Panther](https://bg3.wiki/wiki/Wild_Shape:_Panther).
+**Panther** is a wild shape available to druids via [Wild Shape: Panther](../features/actions/wild-shape-panther.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Panther)) (Action)
+[Bite](../features/actions/bite-panther.md) (Action)
 
 Bite a target.
 
 - Melee: 1.5 m (5 ft)
 
-[Pounce](https://bg3.wiki/wiki/Pounce_(Panther)) (Action + Movement Speed)
+[Pounce](../features/actions/pounce-panther.md) (Action + Movement Speed)
 
-Leap at a target to bite it and potentially knock it [Prone](https://bg3.wiki/wiki/Prone).
+Leap at a target to bite it and potentially knock it [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
-- Range: [Jump](https://bg3.wiki/wiki/Jump) range
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
+- Range: [Jump](../features/actions/jump.md) range
 - Recharge: Per turn
 
-[Jugular Strike](https://bg3.wiki/wiki/Jugular_Strike) (Action)
+[Jugular Strike](../features/actions/jugular-strike.md) (Action)
 
-Lunge at a creature's throat. If the target is [Prone](https://bg3.wiki/wiki/Prone), you deal an additional 2d6 + Strength or Dexterity modifier [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+Lunge at a creature's throat. If the target is [Prone](../conditions/prone.md), you deal an additional 2d6 + Strength or Dexterity modifier [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 - Melee: 1.5 m (5 ft)
 
-[Prowl](https://bg3.wiki/wiki/Prowl) (Action)
+[Prowl](../features/actions/prowl.md) (Action)
 
-Turn [Invisible](https://bg3.wiki/wiki/Invisible) while stalking your prey. While Invisible, your first attack deals an additional 1d8 damage.
+Turn [Invisible](../conditions/invisible.md) while stalking your prey. While Invisible, your first attack deals an additional 1d8 damage.
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Enhanced Jump](https://bg3.wiki/wiki/Enhanced_Jump) (Bonus Action + Movement Speed)
+[Enhanced Jump](../features/actions/enhanced-jump.md) (Bonus Action + Movement Speed)
 
-Jump up, down, and across. Your [Strength](https://bg3.wiki/wiki/Strength) affects how far you can jump.
+Jump up, down, and across. Your [Strength](../core-rules/abilities/strength.md) affects how far you can jump.
 
 - Range: 13 m (43 ft)

@@ -37,33 +37,33 @@ Male
 
 ### Faction
 
-[Clan Flameshade](https://bg3.wiki/wiki/Clan_Flameshade)
+[Clan Flameshade](../lore/clan-flameshade.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Duergar](https://bg3.wiki/wiki/Duergar)
+[Duergar](../races/dwarf.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Battle Master](https://bg3.wiki/wiki/Battle_Master)
+[Battle Master](../classes/subclasses/battle-master.md)
 
 - Balanced
 - Tactician
@@ -116,13 +116,13 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -172,13 +172,13 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -202,7 +202,7 @@ Male
 
 `UND_Duergar_Generic`
 
-**Stone Guard Orgarth** and [Morghal](https://bg3.wiki/wiki/Morghal) guard the entrance to [Grymforge](https://bg3.wiki/wiki/Grymforge) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Stone Guard Orgarth** and [Morghal](morghal.md) guard the entrance to [Grymforge](../locations/grymforge.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Deep gnomes, mostly. Easy to feed, fat thumbs for digging. „
 
@@ -212,80 +212,80 @@ Male
 
 ### Act One
 
-Orgarth and [Morghal](https://bg3.wiki/wiki/Morghal) greet the party when they arrive at Grymforge the first time. Morghal demands money from the party as a fee, as [Nere](https://bg3.wiki/wiki/Nere) still has not paid the duergar of Clan Flameshade. The party can refuse to pay without consequence.
+Orgarth and [Morghal](morghal.md) greet the party when they arrive at Grymforge the first time. Morghal demands money from the party as a fee, as [Nere](nere.md) still has not paid the duergar of Clan Flameshade. The party can refuse to pay without consequence.
 
-Orgarth is loyal to [Clan Flameshade](https://bg3.wiki/wiki/Clan_Flameshade). Should the party conspire with [Brithvar](https://bg3.wiki/wiki/Brithvar) against Nere, he joins them against the drow and duergar cultists.
+Orgarth is loyal to [Clan Flameshade](../lore/clan-flameshade.md). Should the party conspire with [Brithvar](brithvar.md) against Nere, he joins them against the drow and duergar cultists.
 
 ## Combat
 
 ### Attacks and actions
 
-[Action Surge](https://bg3.wiki/wiki/Action_Surge)
+[Action Surge](../features/actions/action-surge.md)
 
-Immediately gain an extra [Action](https://bg3.wiki/wiki/Resources#Action) to use this turn.
+Immediately gain an extra [Action](../core-rules/resources.md) to use this turn.
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [King's Knife](https://bg3.wiki/wiki/King%27s_Knife)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [King's Knife](../equipment/weapons/kings-knife.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (Action + Superiority Die) – [King's Knife](https://bg3.wiki/wiki/King%27s_Knife)
+[Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md) (Action + Superiority Die) – [King's Knife](../equipment/weapons/kings-knife.md)
 
-Possibly [Frighten](https://bg3.wiki/wiki/Frightened) your target. They'll have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and be unable to move.
+Possibly [Frighten](../conditions/frightened.md) your target. They'll have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md) and be unable to move.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Javelin](https://bg3.wiki/wiki/Javelin)
+[Throw](../features/actions/throw.md) (Action) – [Javelin](../equipment/weapons/javelin.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb)
+[Throw](../features/actions/throw.md) (Action) – [Smokepowder Bomb](../items/consumables/smokepowder-bomb.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
 ### Tactician only
 
-[Shove](https://bg3.wiki/wiki/Shove) (Bonus Action)
+[Shove](../features/actions/shove.md) (Bonus Action)
 
-Try to push your target away. Your chances depend on your [Athletics](https://bg3.wiki/wiki/Athletics), and are higher if you're hidden or invisible.
+Try to push your target away. Your chances depend on your [Athletics](../core-rules/skills/athletics.md), and are higher if you're hidden or invisible.
 
-The shove distance depends on your [Strength](https://bg3.wiki/wiki/Strength) and the target's weight.
+The shove distance depends on your [Strength](../core-rules/abilities/strength.md) and the target's weight.
 
 - Range: 1.5 m (5 ft)
-- Pushes: [Shove distance](https://bg3.wiki/wiki/Shove#Distance)
+- Pushes: [Shove distance](../features/actions/shove.md)
 
 ### Allies
 
-- [Morghal](https://bg3.wiki/wiki/Morghal)
+- [Morghal](morghal.md)
 
 ### Loot
 
-- [Javelin](https://bg3.wiki/wiki/Javelin) - 2x (if unused)
-- [King's Knife](https://bg3.wiki/wiki/King%27s_Knife)
-- [Ring Mail Armour](https://bg3.wiki/wiki/Ring_Mail_Armour)
-- [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb) (if unused)
+- [Javelin](../equipment/weapons/javelin.md) - 2x (if unused)
+- [King's Knife](../equipment/weapons/kings-knife.md)
+- [Ring Mail Armour](../equipment/armour/ring-mail-armour.md)
+- [Smokepowder Bomb](../items/consumables/smokepowder-bomb.md) (if unused)
 
 ## Related quests
 
-- [Blind the Absolute](https://bg3.wiki/wiki/Blind_the_Absolute)
-- [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere%27s_Head)
-- [Free True Soul Nere](https://bg3.wiki/wiki/Free_True_Soul_Nere)
+- [Blind the Absolute](../quests/blind-the-absolute.md)
+- [Deliver Nere's Head](../quests/deliver-neres-head.md)
+- [Free True Soul Nere](../quests/free-true-soul-nere.md)
 - [Rescue the Gnomes in Moonrise Towers](https://bg3.wiki/wiki/Rescue_the_Gnomes_in_Moonrise_Towers)
-- [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes)
+- [Save the Grymforge Gnomes](../quests/save-the-grymforge-gnomes.md)

@@ -41,15 +41,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Zombie](https://bg3.wiki/wiki/Zombie)
+[Zombie](../races/zombie.md)
 
 - Balanced
 - Explorer
@@ -103,13 +103,13 @@ Male
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Undead Fortitude**](../features/passive/undead-fortitude.md)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Explorer Difficulty Stats
 
@@ -159,13 +159,13 @@ Male
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Undead Fortitude**](../features/passive/undead-fortitude.md)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Tactician Difficulty Stats
 
@@ -215,13 +215,13 @@ Male
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Undead Fortitude**](../features/passive/undead-fortitude.md)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Technical
 
@@ -245,7 +245,7 @@ Male
 
 `None`
 
-The **Blighted Troubador** is an undead zombie in [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+The **Blighted Troubador** is an undead zombie in [Reithwin Town](../locations/reithwin-town.md) in [Act Two](../quests/acts/act-two.md).
 
 > “ Hey! for the pub - Ho! for the pub - We'll soon be stinkin' drunk! „
 
@@ -255,13 +255,13 @@ The **Blighted Troubador** is an undead zombie in [Reithwin Town](https://bg3.wi
 
 ### Act Two
 
-The Blighted Troubador can be encountered alongside [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm) in the [Waning Moon](https://bg3.wiki/wiki/Waning_Moon). According to dev notes, the Blighted Troubador was once known as Billy. As an undead, he continues to sing and chant drinking rhymes.
+The Blighted Troubador can be encountered alongside [Thisobald Thorm](thisobald-thorm.md) in the [Waning Moon](https://bg3.wiki/wiki/Waning_Moon). According to dev notes, the Blighted Troubador was once known as Billy. As an undead, he continues to sing and chant drinking rhymes.
 
 ## Combat
 
 ### Attacks and actions
 
-[Slam](https://bg3.wiki/wiki/Slam_(Brewer_Zombie)) (Action)
+[Slam](../features/actions/slam-brewer-zombie.md) (Action)
 
 Hit a target with your bare fists.
 
@@ -269,16 +269,16 @@ Hit a target with your bare fists.
 
 ### Tactician and higher
 
-[Slam](https://bg3.wiki/wiki/Slam_(Brewer_Zombie,_tactician)) (Action)
+[Slam](../features/actions/slam-brewer-zombie-tactician.md) (Action)
 
-Hit a target with your bare fists, possibly sending them [Prone](https://bg3.wiki/wiki/Prone).
+Hit a target with your bare fists, possibly sending them [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
 ### Allies
 
-- [Blighted Actor](https://bg3.wiki/wiki/Blighted_Actor)
-- [Blighted Barman](https://bg3.wiki/wiki/Blighted_Barman)
-- [Blighted Patron](https://bg3.wiki/wiki/Blighted_Patron)
-- [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm)
+- [Blighted Actor](blighted-actor.md)
+- [Blighted Barman](blighted-barman.md)
+- [Blighted Patron](blighted-patron.md)
+- [Thisobald Thorm](thisobald-thorm.md)

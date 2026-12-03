@@ -30,11 +30,11 @@ wiki_categories:
 
 ### Family
 
-[Tambourine](https://bg3.wiki/wiki/Tambourine)
+[Tambourine](tambourine.md)
 
 ### Hometown
 
-[Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Elfsong Tavern](../locations/elfsong-tavern.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
@@ -44,11 +44,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Cat](https://bg3.wiki/wiki/Cat)
+[Cat](../races/cat.md)
 
 - Balanced
 - Explorer
@@ -102,9 +102,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -154,9 +154,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -206,9 +206,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -232,7 +232,7 @@ wiki_categories:
 
 `None`
 
-**Zambomba** is a medium haired grey [cat](https://bg3.wiki/wiki/Cat) with yellow eyes in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Zambomba** is a medium haired grey [cat](../races/cat.md) with yellow eyes in the [Elfsong Tavern](../locations/elfsong-tavern.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ Mrah! Look, Tambourine, a servant comes to help us. „
 
@@ -242,7 +242,7 @@ wiki_categories:
 
 ### Act Three
 
-Zambomba can be found inside or behind the kitchen of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern). Zambomba and [Tambourine](https://bg3.wiki/wiki/Tambourine) are meant to hunt the rats in the cellar of the Elfsong Tavern, but they are both lazy. The party can speak with Zambomba using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals).
+Zambomba can be found inside or behind the kitchen of the [Elfsong Tavern](../locations/elfsong-tavern.md). Zambomba and [Tambourine](tambourine.md) are meant to hunt the rats in the cellar of the Elfsong Tavern, but they are both lazy. The party can speak with Zambomba using [Speak with Animals](../spells/level-1/speak-with-animals.md).
 
 ## Dialogue
 

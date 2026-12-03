@@ -38,21 +38,21 @@ Male
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -106,8 +106,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Explorer Difficulty Stats
 
@@ -157,8 +157,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Tactician Difficulty Stats
 
@@ -208,8 +208,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Technical
 
@@ -233,7 +233,7 @@ Male
 
 `DEN_Kid`
 
-**Meli** is a tiefling pickpocket who works for [Mol's](https://bg3.wiki/wiki/Mol) children's gang in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove).
+**Meli** is a tiefling pickpocket who works for [Mol's](mol.md) children's gang in the [Emerald Grove](../locations/emerald-grove.md).
 
 > “ You're the first grown-up who's ever gotten in here. Not bad. „
 
@@ -243,29 +243,29 @@ Male
 
 ### Act One
 
-If [Aradin Beno](https://bg3.wiki/wiki/Aradin_Beno) and his crew leave the Emerald Grove, Meli is in the [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout) X: 87 Y: 71, practicing pickpocketing on a dummy.
+If [Aradin Beno](aradin-beno.md) and his crew leave the Emerald Grove, Meli is in the [Tiefling Hideout](../locations/tiefling-hideout.md) X: 87 Y: 71, practicing pickpocketing on a dummy.
 
 #### Pickpocketing Barth
 
-> Main article: [Return the Locket](https://bg3.wiki/wiki/Return_the_Locket)
+> Main article: [Return the Locket](../quests/return-the-locket.md)
 
-If Aradin's crew stays for a drink, Meli spawns in the [Hollow](https://bg3.wiki/wiki/Hollow) at X: 174 Y: 544 pretending to search an open crate while the crew heads to a nearby table. The party can watch Meli steal a [Brass Locket](https://bg3.wiki/wiki/Brass_Locket) from [Barth's](https://bg3.wiki/wiki/Barth) pocket and run up the ladder where Barth catches him. Initiating conversation with either one allows the choice to intervene and protect Meli, convince him to return the locket, or let Barth do what he wants. This starts [Return the Locket](https://bg3.wiki/wiki/Return_the_Locket).
+If Aradin's crew stays for a drink, Meli spawns in the [Hollow](../locations/the-hollow.md) at X: 174 Y: 544 pretending to search an open crate while the crew heads to a nearby table. The party can watch Meli steal a [Brass Locket](../equipment/amulets/brass-locket.md) from [Barth's](barth.md) pocket and run up the ladder where Barth catches him. Initiating conversation with either one allows the choice to intervene and protect Meli, convince him to return the locket, or let Barth do what he wants. This starts [Return the Locket](../quests/return-the-locket.md).
 
 There are four options:
 
-1. Protect Meli: *"Don't lay a finger on that child."* (DC 10 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) or DC 10 [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check)) and he runs off with the locket.
-2. Convince Meli to return the locket: (DC 5 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) or DC 15 [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check)) and he might be persuaded to reveal that he stole the locket because it reminded him of his mother's.
-3. Let Barth strike Meli: the locket falls out of his pocket, and the nearby guard [Ikaron](https://bg3.wiki/wiki/Ikaron) comes over to investigate the disturbance.
+1. Protect Meli: *"Don't lay a finger on that child."* (DC 10 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) or DC 10 [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md)) and he runs off with the locket.
+2. Convince Meli to return the locket: (DC 5 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) or DC 15 [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md)) and he might be persuaded to reveal that he stole the locket because it reminded him of his mother's.
+3. Let Barth strike Meli: the locket falls out of his pocket, and the nearby guard [Ikaron](ikaron.md) comes over to investigate the disturbance.
 4. If a party member has already pickpocketed the locket from Meli, it is possible to return it to Barth: *"He's good, but I'm better."* This both impresses Meli and placates Barth.
 
-Siding with either Barth or Meli in their conflict grants characters with the [Urchin](https://bg3.wiki/wiki/Urchin) background one of the mutually exclusive inspirations:
+Siding with either Barth or Meli in their conflict grants characters with the [Urchin](../backgrounds/urchin.md) background one of the mutually exclusive inspirations:
 
-- [Protect Your Own](https://bg3.wiki/wiki/Urchin#Protect_Your_Own) - for defending Meli
-- [Family Comes First](https://bg3.wiki/wiki/Urchin#Family_Comes_First) - for encourageing Meli to return the locket
+- [Protect Your Own](../backgrounds/urchin.md) - for defending Meli
+- [Family Comes First](../backgrounds/urchin.md) - for encourageing Meli to return the locket
 
-The sheer finding out of Meli's thievery is one of the ways to set a necessary condition for obtaining the inspiration [Paying It Forward](https://bg3.wiki/wiki/Urchin#Paying_It_Forward), also for characters with [Urchin](https://bg3.wiki/wiki/Urchin) background, but only if Meli was not hurt by Barth.[1]
+The sheer finding out of Meli's thievery is one of the ways to set a necessary condition for obtaining the inspiration [Paying It Forward](../backgrounds/urchin.md), also for characters with [Urchin](../backgrounds/urchin.md) background, but only if Meli was not hurt by Barth.[1]
 
-After the encounter, Meli runs to the [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout) near the practice dummy and Barth returns to his crew at the table in The Hollow. If the party speaks with Barth afterward, he may reveal that the locket was given to him by his mother while she was on her deathbed. If the party allows Meli to take the locket, it can be recovered from the Tiefling Hideout and returned to Barth. He can then be persuaded to tell a backstory about the locket and its importance to him.
+After the encounter, Meli runs to the [Tiefling Hideout](../locations/tiefling-hideout.md) near the practice dummy and Barth returns to his crew at the table in The Hollow. If the party speaks with Barth afterward, he may reveal that the locket was given to him by his mother while she was on her deathbed. If the party allows Meli to take the locket, it can be recovered from the Tiefling Hideout and returned to Barth. He can then be persuaded to tell a backstory about the locket and its importance to him.
 
 ## Idle banter
 
@@ -324,12 +324,12 @@ Meli will also be scolded by Mol:
 
 ## Related quests
 
-- [Return the Locket](https://bg3.wiki/wiki/Return_the_Locket)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Return the Locket](../quests/return-the-locket.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Notes and references
 
-1. ↑ Other conditions are not allowing [Arabella](https://bg3.wiki/wiki/Arabella) and / or [Mirkon](https://bg3.wiki/wiki/Mirkon) die, and letting [Silfy](https://bg3.wiki/wiki/Silfy) go if the party catches her on robbing them.
+1. ↑ Other conditions are not allowing [Arabella](arabella.md) and / or [Mirkon](mirkon.md) die, and letting [Silfy](silfy.md) go if the party catches her on robbing them.
 2. ↑ 2.0 2.1 2.2 Dialogue file: [Act1/DEN/DEN_Thieflings_AD_AdventurervsKid](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_Thieflings_AD_AdventurervsKid.html)
 3. ↑ Dialogue file: [Act1/DEN/DEN_AttackOnDen_AD_PackingTraders](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_AttackOnDen_AD_PackingTraders.html)
 4. ↑ Dialogue file: [Act1/DEN/DEN_AttackOnDen_AD_HideoutLeaderScolding](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_AttackOnDen_AD_HideoutLeaderScolding.html)

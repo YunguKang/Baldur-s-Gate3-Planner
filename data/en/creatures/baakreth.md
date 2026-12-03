@@ -33,25 +33,25 @@ Female
 
 ### Faction
 
-[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+[Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Archetype
 
-[Youth](https://bg3.wiki/wiki/Youth)
+[Youth](youth.md)
 
 - Balanced
 - Explorer
@@ -105,7 +105,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -155,7 +155,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -205,7 +205,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -229,7 +229,7 @@ Female
 
 `CRE_Gith_Generic`
 
-**Youth Ba’akreth** is a member of a new githyanki generation hatched and raised in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Youth Ba’akreth** is a member of a new githyanki generation hatched and raised in [Crèche Y'llek](../locations/creche-yllek.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Stop bothering me. I'm trying to concentrate! „
 
@@ -239,7 +239,7 @@ Female
 
 ### Act One
 
-Ba’akreth and several other githyanki youths and children are training in the Crèche [Classroom](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Classroom). When the party arrive, everyone is watching their mentor, [Sa'varsh Kethk](https://bg3.wiki/wiki/Kethk), goad [Youth Varrl](https://bg3.wiki/wiki/Varrl) to strike back.
+Ba’akreth and several other githyanki youths and children are training in the Crèche [Classroom](../locations/creche-yllek.md). When the party arrive, everyone is watching their mentor, [Sa'varsh Kethk](kethk.md), goad [Youth Varrl](varrl.md) to strike back.
 
 After the situation with Varrl is resolved, Ba’akreth continues to train on a dummy.
 
@@ -249,7 +249,7 @@ If the party speak with her, Ba'akreth snaps at them for distracting her from tr
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Shortsword](https://bg3.wiki/wiki/Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Shortsword](../equipment/weapons/shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -257,5 +257,5 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Shortsword](https://bg3.wiki/wiki/Shortsword) - 2x
-- [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour)
+- [Shortsword](../equipment/weapons/shortsword.md) - 2x
+- [Studded Leather Armour](../equipment/armour/studded-leather-armour.md)

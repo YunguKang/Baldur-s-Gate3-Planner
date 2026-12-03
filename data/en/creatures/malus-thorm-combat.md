@@ -21,7 +21,7 @@ wiki_categories:
 
 # Malus Thorm/Combat
 
-| [Overview](https://bg3.wiki/wiki/Malus_Thorm) | Combat |
+| [Overview](malus-thorm.md) | Combat |
 |---|---|
 
 ## Malus Thorm
@@ -33,15 +33,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Undead](https://bg3.wiki/wiki/Undead), former, [Elf](https://bg3.wiki/wiki/Elf)
+[Undead](../races/undead.md), former, [Elf](../races/elf.md)
 
 - Balanced
 - Explorer
@@ -88,10 +88,10 @@ wiki_categories:
 
 ## Features
 
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Multiattack: Wounded**](https://bg3.wiki/wiki/Multiattack:_Wounded_(Malus_Thorm))Malus Thorm can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Malus_Thorm)) if his [hit points](https://bg3.wiki/wiki/Hit_Points) are at 40% or less.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Multiattack: Wounded**](../features/passive/multiattack-wounded-malus-thorm.md)Malus Thorm can [Multiattack](../features/actions/multiattack-malus-thorm.md) if his [hit points](../core-rules/hit-points.md) are at 40% or less.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Explorer Difficulty Stats
 
@@ -133,10 +133,10 @@ wiki_categories:
 
 ## Features
 
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Multiattack: Wounded**](https://bg3.wiki/wiki/Multiattack:_Wounded_(Malus_Thorm))Malus Thorm can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Malus_Thorm)) if his [hit points](https://bg3.wiki/wiki/Hit_Points) are at 40% or less.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Multiattack: Wounded**](../features/passive/multiattack-wounded-malus-thorm.md)Malus Thorm can [Multiattack](../features/actions/multiattack-malus-thorm.md) if his [hit points](../core-rules/hit-points.md) are at 40% or less.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Tactician Difficulty Stats
 
@@ -178,14 +178,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Legendary Resistance: Incapacitation**](https://bg3.wiki/wiki/Legendary_Resistance:_Incapacitation)+10 to next [saving throw](https://bg3.wiki/wiki/Saving_throw) against any incapacitating condition. Can be used thrice.
+- [**Legendary Resistance: Incapacitation**](../conditions/legendary-resistance-incapacitation.md)+10 to next [saving throw](../core-rules/saving-throws.md) against any incapacitating condition. Can be used thrice.
 
 ## Features
 
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Multiattack: Wounded**](https://bg3.wiki/wiki/Multiattack:_Wounded_(Malus_Thorm))Malus Thorm can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Malus_Thorm)) if his [hit points](https://bg3.wiki/wiki/Hit_Points) are at 40% or less.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Multiattack: Wounded**](../features/passive/multiattack-wounded-malus-thorm.md)Malus Thorm can [Multiattack](../features/actions/multiattack-malus-thorm.md) if his [hit points](../core-rules/hit-points.md) are at 40% or less.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Honour Difficulty Stats
 
@@ -227,16 +227,16 @@ wiki_categories:
 
 ## Conditions
 
-- [**Legendary Resistance: Incapacitation**](https://bg3.wiki/wiki/Legendary_Resistance:_Incapacitation)+10 to next [saving throw](https://bg3.wiki/wiki/Saving_throw) against any incapacitating condition. Can be used thrice.
+- [**Legendary Resistance: Incapacitation**](../conditions/legendary-resistance-incapacitation.md)+10 to next [saving throw](../core-rules/saving-throws.md) against any incapacitating condition. Can be used thrice.
 
 ## Features
 
-- [**Legendary Action: Grasping Appendage**](https://bg3.wiki/wiki/Legendary_Action:_Grasping_Appendage)Once per round, Malus Thorm can use his Legendary Action to [Grasp](https://bg3.wiki/wiki/Grasping_Appendage) a creature and pull it closer.
-- [**Legendary Action: Wail of Loss**](https://bg3.wiki/wiki/Legendary_Action:_Wail_of_Loss)Once per round, Malus Thorm can use his Legendary Action after being attacked to make every assistant cast [Wail of Loss](https://bg3.wiki/wiki/Wail_of_Loss_(Assistant)) simultaneously.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Multiattack: Wounded**](https://bg3.wiki/wiki/Multiattack:_Wounded_(Malus_Thorm))Malus Thorm can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Malus_Thorm)) if his [hit points](https://bg3.wiki/wiki/Hit_Points) are at 40% or less.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Legendary Action: Grasping Appendage**](../features/passive/legendary-action-grasping-appendage.md)Once per round, Malus Thorm can use his Legendary Action to [Grasp](../features/actions/grasping-appendage.md) a creature and pull it closer.
+- [**Legendary Action: Wail of Loss**](../features/passive/legendary-action-wail-of-loss.md)Once per round, Malus Thorm can use his Legendary Action after being attacked to make every assistant cast [Wail of Loss](../spells/level-4/wail-of-loss-assistant.md) simultaneously.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Multiattack: Wounded**](../features/passive/multiattack-wounded-malus-thorm.md)Malus Thorm can [Multiattack](../features/actions/multiattack-malus-thorm.md) if his [hit points](../core-rules/hit-points.md) are at 40% or less.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Technical
 
@@ -252,31 +252,31 @@ wiki_categories:
 
 `Surgeon`
 
-This page focuses on Malus' behaviour during his combat encounter. He can be fought in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) alongside his many undead nurses.
+This page focuses on Malus' behaviour during his combat encounter. He can be fought in the [House of Healing](../locations/house-of-healing.md) alongside his many undead nurses.
 
 ## Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Malus_Thorm)) (Action)
+[Claws](../features/actions/claws-malus-thorm.md) (Action)
 
 Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Lovely Assistant](https://bg3.wiki/wiki/Lovely_Assistant) (Bonus Action)
+[Lovely Assistant](../spells/level-5/lovely-assistant.md) (Bonus Action)
 
 The Surgeon reanimates the corpse of one of his nurses.
 
 - Range: 8 m (27 ft)
 - Recharge: Per turn
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Malus_Thorm)) (Action)
+[Multiattack](../features/actions/multiattack-malus-thorm.md) (Action)
 
 Aim multiple attacks at a target.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Request Surgical Instrument](https://bg3.wiki/wiki/Request_Surgical_Instrument) (Bonus Action)
+[Request Surgical Instrument](../features/actions/request-surgical-instrument.md) (Bonus Action)
 
 Request a tool for advanced surgery.
 
@@ -285,75 +285,75 @@ Request a tool for advanced surgery.
 
 ### Special attacks
 
-Malus can only use these special attacks after he used [Request Surgical Instrument](https://bg3.wiki/wiki/Request_Surgical_Instrument) to ask one of his nurses for a surgical tool and the nurse uses one of the following actions:
+Malus can only use these special attacks after he used [Request Surgical Instrument](../features/actions/request-surgical-instrument.md) to ask one of his nurses for a surgical tool and the nurse uses one of the following actions:
 
-- [Hand Me My Leech](https://bg3.wiki/wiki/Hand_Me_My_Leech)
-- [Hand Me My Saw](https://bg3.wiki/wiki/Hand_Me_My_Saw)
-- [Hand Me My Syringe](https://bg3.wiki/wiki/Hand_Me_My_Syringe)
-- [Hand Me My Trepan](https://bg3.wiki/wiki/Hand_Me_My_Trepan)
+- [Hand Me My Leech](../features/actions/hand-me-my-leech.md)
+- [Hand Me My Saw](../features/actions/hand-me-my-saw.md)
+- [Hand Me My Syringe](../features/actions/hand-me-my-syringe.md)
+- [Hand Me My Trepan](../features/actions/hand-me-my-trepan.md)
 
 Depending on the instrument given, it unlocks one of the following actions:
 
-[Bloody Bonesaw](https://bg3.wiki/wiki/Bloody_Bonesaw) (Action)
+[Bloody Bonesaw](../features/actions/bloody-bonesaw.md) (Action)
 
-Hack at a target and possibly [Slow](https://bg3.wiki/wiki/Slowed) it.
+Hack at a target and possibly [Slow](../conditions/slowed.md) it.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 2.5 m (8 ft)
 
-[Lethal Leech](https://bg3.wiki/wiki/Lethal_Leech) (Action)
+[Lethal Leech](../features/actions/lethal-leech.md) (Action)
 
-Suckle a foe with hundreds of piercing teeth, making them [Bleed](https://bg3.wiki/wiki/Bleeding).
+Suckle a foe with hundreds of piercing teeth, making them [Bleed](../conditions/bleeding.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 2.5 m (8 ft)
 
-[Terror Trepan](https://bg3.wiki/wiki/Terror_Trepan) (Action)
+[Terror Trepan](../features/actions/terror-trepan.md) (Action)
 
-Bore into a foe's brain and [Frighten](https://bg3.wiki/wiki/Frightened) them.
+Bore into a foe's brain and [Frighten](../conditions/frightened.md) them.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 2.5 m (8 ft)
 - Recharge: Per turn
 
-[This Won't Hurt A Bit](https://bg3.wiki/wiki/This_Won%27t_Hurt_A_Bit) (Action)
+[This Won't Hurt A Bit](../features/actions/this-wont-hurt-a-bit.md) (Action)
 
-Jab a foe with a syringe and [Poison](https://bg3.wiki/wiki/Poisoned) them.
+Jab a foe with a syringe and [Poison](../conditions/poisoned.md) them.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 2.5 m (8 ft)
 
 ### Honour mode
 
-[Legendary Action: Grasping Appendage](https://bg3.wiki/wiki/Legendary_Action:_Grasping_Appendage)
+[Legendary Action: Grasping Appendage](../features/passive/legendary-action-grasping-appendage.md)
 
-Once per round, Malus Thorm can use his Legendary Action to [Grasp](https://bg3.wiki/wiki/Grasping_Appendage) a creature and pull it closer.
+Once per round, Malus Thorm can use his Legendary Action to [Grasp](../features/actions/grasping-appendage.md) a creature and pull it closer.
 
-[Legendary Action: Wail of Loss](https://bg3.wiki/wiki/Legendary_Action:_Wail_of_Loss)
+[Legendary Action: Wail of Loss](../features/passive/legendary-action-wail-of-loss.md)
 
-Once per round, Malus Thorm can use his Legendary Action after being attacked to make every assistant cast [Wail of Loss](https://bg3.wiki/wiki/Wail_of_Loss_(Assistant)) simultaneously.
+Once per round, Malus Thorm can use his Legendary Action after being attacked to make every assistant cast [Wail of Loss](../spells/level-4/wail-of-loss-assistant.md) simultaneously.
 
 ## Immunities
 
 Malus Thorm and all the Sisters share a set of condition immunities:
 
-- [Bleeding](https://bg3.wiki/wiki/Bleeding)
-- [Chest Trauma](https://bg3.wiki/wiki/Chest_Trauma)
-- [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds)
-- [Paralysed](https://bg3.wiki/wiki/Paralysed)
+- [Bleeding](../conditions/bleeding.md)
+- [Chest Trauma](../conditions/chest-trauma.md)
+- [Gaping Wounds](../conditions/gaping-wounds.md)
+- [Paralysed](../conditions/paralysed.md)
 
-They are likely also meant to be immune to the unique [Paralysed](https://bg3.wiki/wiki/Paralysed_(Karabasan%27s_Gift)) condition inflicted by [Karabasan's Gift](https://bg3.wiki/wiki/Karabasan%27s_Gift), but they are instead immune to an unimplemented paralysis potion and vulnerable to Karabasan's Gift.
+They are likely also meant to be immune to the unique [Paralysed](../conditions/paralysed-karabasans-gift.md) condition inflicted by [Karabasan's Gift](../items/consumables/karabasans-gift.md), but they are instead immune to an unimplemented paralysis potion and vulnerable to Karabasan's Gift.
 
 ## Allies
 
-Potential allies, if Malus reanimates them with [Lovely Assistant](https://bg3.wiki/wiki/Lovely_Assistant):
+Potential allies, if Malus reanimates them with [Lovely Assistant](../spells/level-5/lovely-assistant.md):
 
-- [Sister Clara](https://bg3.wiki/wiki/Clara)
-- [Sister Inessa](https://bg3.wiki/wiki/Inessa)
-- [Sister Julia](https://bg3.wiki/wiki/Julia)
-- [Sister Patricia](https://bg3.wiki/wiki/Patricia)
+- [Sister Clara](clara.md)
+- [Sister Inessa](inessa.md)
+- [Sister Julia](julia.md)
+- [Sister Patricia](patricia.md)
 
 ## Tactics
 
 - By sneaking around the theatre area before engaging Malus, the weapons on the Sisters' corpses can be removed to make them weaker if reanimated by Malus. Their corpses can also be picked up or put into a container to prevent Malus from being able to reanimate them at all.
-- Unlike the other Thorms, Malus does not have the [Immune to Control Undead](https://bg3.wiki/wiki/Immune_to_Control_Undead) passive. Therefore, an [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker) paladin of level 8 or higher can use [Control Undead](https://bg3.wiki/wiki/Control_Undead) on him to mostly bypass his encounter. He also makes for a powerful ally to use in other fights.
+- Unlike the other Thorms, Malus does not have the [Immune to Control Undead](../features/passive/immune-to-control-undead.md) passive. Therefore, an [Oathbreaker](../classes/subclasses/oathbreaker.md) paladin of level 8 or higher can use [Control Undead](../features/actions/control-undead.md) on him to mostly bypass his encounter. He also makes for a powerful ally to use in other fights.

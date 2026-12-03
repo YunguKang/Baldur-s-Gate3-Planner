@@ -35,19 +35,19 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
-[Lightfoot Halfling](https://bg3.wiki/wiki/Lightfoot_Halfling)
+[Lightfoot Halfling](../races/halfling.md)
 
 - Balanced
 
@@ -99,14 +99,14 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -122,19 +122,19 @@ Male
 
 `Halfling_Ranger`
 
-**Dead Halfling** is a character in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Dead Halfling** is a character in the [Lower City Sewers](../locations/lower-city-sewers.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-Dead Halfling is a dead adventurer whose corpse is in the antechamber of the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair) in the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins) together with [Dead Human (Fighter)](https://bg3.wiki/wiki/Dead_Human_(Fighter,_Ancient_Lair)) and [Dead Human (Wizard)](https://bg3.wiki/wiki/Dead_Human_(Wizard,_Ancient_Lair)). They apparently discovered the Ancient Lair, belonging to the dreadful mummy lord [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion) and lost their lives to the protective curse and the multiple undead guarding the lair.[1]
+Dead Halfling is a dead adventurer whose corpse is in the antechamber of the [Ancient Lair](../locations/ancient-lair.md) in the [Undercity Ruins](../locations/undercity-ruins.md) together with [Dead Human (Fighter)](dead-human-fighter-ancient-lair.md) and [Dead Human (Wizard)](dead-human-wizard-ancient-lair.md). They apparently discovered the Ancient Lair, belonging to the dreadful mummy lord [Mystic Carrion](mystic-carrion.md) and lost their lives to the protective curse and the multiple undead guarding the lair.[1]
 
 ## Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Longbow](https://bg3.wiki/wiki/Longbow)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Longbow](../equipment/weapons/longbow.md)
 
 ## Notes and references
 
-1. ↑ His internal name `S_LOW_DeadAdventurer_002` suggests that he is or should have been somehow connected to [Taron](https://bg3.wiki/wiki/Taron), as his internal name is `S_LOW_DeadAdventurer_001`.
+1. ↑ His internal name `S_LOW_DeadAdventurer_002` suggests that he is or should have been somehow connected to [Taron](taron.md), as his internal name is `S_LOW_DeadAdventurer_001`.

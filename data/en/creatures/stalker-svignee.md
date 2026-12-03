@@ -35,11 +35,11 @@ Medium
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Death knight](https://bg3.wiki/wiki/Death_knight)
+[Death knight](../races/death-knight.md)
 
 - Balanced
 - Explorer
@@ -102,17 +102,17 @@ Medium
 
 ## Conditions
 
-- [**Marshal Undead**](https://bg3.wiki/wiki/Marshal_Undead)• An undying magnitude grants the Death Knight and nearby undead [Advantage](https://bg3.wiki/wiki/Advantage) against being [Turned](https://bg3.wiki/wiki/Turned).
+- [**Marshal Undead**](../conditions/marshal-undead.md)• An undying magnitude grants the Death Knight and nearby undead [Advantage](../core-rules/advantage.md) against being [Turned](../conditions/turned.md).
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](https://bg3.wiki/wiki/Dexterity) Modifier.
-- [**Revenant's Ire**](https://bg3.wiki/wiki/Revenant%27s_Ire)This profane entity's weapon attacks deal an additional 4d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Parry**](../features/passive/parry.md)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
+- [**Revenant's Ire**](../features/passive/revenants-ire.md)This profane entity's weapon attacks deal an additional 4d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Explorer Difficulty Stats
 
@@ -171,17 +171,17 @@ Medium
 
 ## Conditions
 
-- [**Marshal Undead**](https://bg3.wiki/wiki/Marshal_Undead)• An undying magnitude grants the Death Knight and nearby undead [Advantage](https://bg3.wiki/wiki/Advantage) against being [Turned](https://bg3.wiki/wiki/Turned).
+- [**Marshal Undead**](../conditions/marshal-undead.md)• An undying magnitude grants the Death Knight and nearby undead [Advantage](../core-rules/advantage.md) against being [Turned](../conditions/turned.md).
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](https://bg3.wiki/wiki/Dexterity) Modifier.
-- [**Revenant's Ire**](https://bg3.wiki/wiki/Revenant%27s_Ire)This profane entity's weapon attacks deal an additional 4d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Parry**](../features/passive/parry.md)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
+- [**Revenant's Ire**](../features/passive/revenants-ire.md)This profane entity's weapon attacks deal an additional 4d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Tactician Difficulty Stats
 
@@ -240,17 +240,17 @@ Medium
 
 ## Conditions
 
-- [**Marshal Undead**](https://bg3.wiki/wiki/Marshal_Undead)• An undying magnitude grants the Death Knight and nearby undead [Advantage](https://bg3.wiki/wiki/Advantage) against being [Turned](https://bg3.wiki/wiki/Turned).
+- [**Marshal Undead**](../conditions/marshal-undead.md)• An undying magnitude grants the Death Knight and nearby undead [Advantage](../core-rules/advantage.md) against being [Turned](../conditions/turned.md).
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](https://bg3.wiki/wiki/Dexterity) Modifier.
-- [**Revenant's Ire**](https://bg3.wiki/wiki/Revenant%27s_Ire)This profane entity's weapon attacks deal an additional 4d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Parry**](../features/passive/parry.md)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
+- [**Revenant's Ire**](../features/passive/revenants-ire.md)This profane entity's weapon attacks deal an additional 4d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Technical
 
@@ -270,55 +270,55 @@ Medium
 
 ## Involvement
 
-Stalker Svignee is always hostile on sight. Defeating it allows the party to obtain a valuable [Potion of Angelic Slumber](https://bg3.wiki/wiki/Potion_of_Angelic_Slumber).
+Stalker Svignee is always hostile on sight. Defeating it allows the party to obtain a valuable [Potion of Angelic Slumber](../items/consumables/potion-of-angelic-slumber.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Staggering Smite](https://bg3.wiki/wiki/Staggering_Smite) (Action + Bonus Action + Level 4 Spell Slot)
+[Staggering Smite](../spells/level-4/staggering-smite.md) (Action + Bonus Action + Level 4 Spell Slot)
 
-Possibly [Stagger](https://bg3.wiki/wiki/Staggering_Smite_(condition)) your target. It can't take reactions and is more likely to miss.
+Possibly [Stagger](../conditions/staggering-smite-condition.md) your target. It can't take reactions and is more likely to miss.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Hellfire Orb](https://bg3.wiki/wiki/Hellfire_Orb) (Action)
+[Hellfire Orb](../spells/level-6/hellfire-orb.md) (Action)
 
 Hurl an exploding ball of hellfire that damages all nearby creatures and objects.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 4 m (13 ft) Radius
 - Recharge: Per combat
 
-[Searing Smite](https://bg3.wiki/wiki/Searing_Smite) (Action + Bonus Action + Level 1 Spell Slot)
+[Searing Smite](../spells/level-1/searing-smite.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Your weapon flares with white-hot intensity. It deals, on top of weapon damage, an extra 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage and marks the target with [Searing Smite](https://bg3.wiki/wiki/Searing_Smite_(condition)).
+Your weapon flares with white-hot intensity. It deals, on top of weapon damage, an extra 1d6 [Fire](../core-rules/damage-types/fire.md) damage and marks the target with [Searing Smite](../conditions/searing-smite-condition.md).
 
 - Range: Normal weapon range
 
-[Compelled Duel](https://bg3.wiki/wiki/Compelled_Duel) (Bonus Action + Level 1 Spell Slot)
+[Compelled Duel](../spells/level-1/compelled-duel.md) (Bonus Action + Level 1 Spell Slot)
 
-Force an enemy to attack only you, giving it [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against other targets.
+Force an enemy to attack only you, giving it [Disadvantage](../core-rules/advantage.md) against other targets.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
 ### Allies
 
-- [Adept of the Absolute](https://bg3.wiki/wiki/Adept_of_the_Absolute)
-- [Black Gauntlet of Bane](https://bg3.wiki/wiki/Black_Gauntlet_of_Bane)
-- [Goblin Sharp-Eye](https://bg3.wiki/wiki/Goblin_Sharp-Eye) 2x
-- [Goblin Boss](https://bg3.wiki/wiki/Goblin_Boss)
-- [Illithid Arcanist](https://bg3.wiki/wiki/Illithid_Arcanist)
-- [Necromite](https://bg3.wiki/wiki/Necromite) 3x
-- [Zealot of the Absolute](https://bg3.wiki/wiki/Zealot_of_the_Absolute)
+- [Adept of the Absolute](adept-of-the-absolute.md)
+- [Black Gauntlet of Bane](black-gauntlet-of-bane.md)
+- [Goblin Sharp-Eye](goblin-sharp-eye.md) 2x
+- [Goblin Boss](goblin-boss.md)
+- [Illithid Arcanist](illithid-arcanist.md)
+- [Necromite](necromite.md) 3x
+- [Zealot of the Absolute](zealot-of-the-absolute.md)
 
 ### Loot
 
-- [Potion of Angelic Slumber](https://bg3.wiki/wiki/Potion_of_Angelic_Slumber)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
-- [Longsword](https://bg3.wiki/wiki/Longsword)
-- [Wooden Shield](https://bg3.wiki/wiki/Wooden_Shield)
-- [Helmet](https://bg3.wiki/wiki/Helmet)
+- [Potion of Angelic Slumber](../items/consumables/potion-of-angelic-slumber.md)
+- [Plate Armour](../equipment/armour/plate-armour.md)
+- [Longsword](../equipment/weapons/longsword.md)
+- [Wooden Shield](../equipment/shields/wooden-shield.md)
+- [Helmet](../equipment/headwear/helmet.md)

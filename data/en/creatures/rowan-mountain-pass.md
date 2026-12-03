@@ -18,7 +18,7 @@ wiki_categories:
 
 # Rowan (Mountain Pass)
 
-> Not to be confused with [Rowan (Requisitioned Barn)](https://bg3.wiki/wiki/Rowan_(Requisitioned_Barn))
+> Not to be confused with [Rowan (Requisitioned Barn)](rowan-requisitioned-barn.md)
 
 ## Flaming Fist Rowan
 
@@ -32,21 +32,21 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -100,7 +100,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -150,7 +150,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -200,7 +200,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -224,25 +224,25 @@ Male
 
 `BG_Guard`
 
-**Flaming Fist Rowan** is a [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) killed by a [githyanki](https://bg3.wiki/wiki/Githyanki) patrol on the [Risen Road](https://bg3.wiki/wiki/Risen_Road) at X: -148 Y: 569.
+**Flaming Fist Rowan** is a [Flaming Fist](../lore/flaming-fist.md) killed by a [githyanki](../races/githyanki.md) patrol on the [Risen Road](../locations/the-risen-road.md) at X: -148 Y: 569.
 
 > “ Stop wasting time, Baretha. You're not here to play with the locals. „
 
-— [Voss](https://bg3.wiki/wiki/Voss), commenting on Rowan being taunted before his incineration
+— [Voss](voss.md), commenting on Rowan being taunted before his incineration
 
 ## Involvement
 
 ### Act One
 
-Rowan is briefly seen as part of a squad of Flaming Fists opposing a githyanki patrol along the Risen Road, on a bridge near the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) entrance.
+Rowan is briefly seen as part of a squad of Flaming Fists opposing a githyanki patrol along the Risen Road, on a bridge near the [Mountain Pass](../locations/mountain-pass.md) entrance.
 
-Faced with githyanki, [Gauntlet Dion](https://bg3.wiki/wiki/Dion) demands they drop their weapons, but is swiftly rebuked by their leader [Sarth Baretha](https://bg3.wiki/wiki/Baretha). Before the Fists can respond, [Qudenos](https://bg3.wiki/wiki/Qudenos) swoops in from overhead and incinerates both the Fists and the nearby bridge.
+Faced with githyanki, [Gauntlet Dion](dion.md) demands they drop their weapons, but is swiftly rebuked by their leader [Sarth Baretha](baretha.md). Before the Fists can respond, [Qudenos](qudenos.md) swoops in from overhead and incinerates both the Fists and the nearby bridge.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Longsword](../equipment/weapons/longsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -250,13 +250,13 @@ Make a melee attack with your equipped weapon.
 
 ### Allies
 
-- [Flaming Fist Bryanne](https://bg3.wiki/wiki/Bryanne)
-- [Flaming Fist Wexford](https://bg3.wiki/wiki/Wexford)
-- [Gauntlet Dion](https://bg3.wiki/wiki/Dion)
+- [Flaming Fist Bryanne](bryanne.md)
+- [Flaming Fist Wexford](wexford.md)
+- [Gauntlet Dion](dion.md)
 
 ## Notes
 
 - Rowan cannot be looted, as he dies during the cutscene and his corpse cannot be found.
   - Rowan cannot be interacted with, attacked, or even killed with Area of Effect attacks during the cutscene. Aiming at him simply shows an *Invalid Target!* prompt.
   - None of the Flaming Fist Mercenary corpses by the destroyed bridge resemble him or any of his squad.
-- Rowan shares his name with another Flaming Fist in [Act Three](https://bg3.wiki/wiki/Act_Three), that being [Fist Rowan](https://bg3.wiki/wiki/Rowan_(Requisitioned_Barn)).
+- Rowan shares his name with another Flaming Fist in [Act Three](../quests/acts/act-three.md), that being [Fist Rowan](rowan-requisitioned-barn.md).

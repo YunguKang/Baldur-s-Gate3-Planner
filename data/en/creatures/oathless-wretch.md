@@ -27,21 +27,21 @@ Countermeasure: Paladin
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 - Balanced
 - Explorer
@@ -92,15 +92,15 @@ Countermeasure: Paladin
 
 ## Conditions
 
-- [**Aura of Courage**](https://bg3.wiki/wiki/Aura_of_Courage_(aura))The paladin and any nearby allies can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group))
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Courage**](../conditions/aura-of-courage-aura.md)The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Improved Divine Smite**](https://bg3.wiki/wiki/Improved_Divine_Smite)Melee weapon attacks deal +1d8 [Radiant](https://bg3.wiki/wiki/Radiant).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Improved Divine Smite**](../features/passive/improved-divine-smite.md)Melee weapon attacks deal +1d8 [Radiant](../core-rules/damage-types/radiant.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -147,15 +147,15 @@ Countermeasure: Paladin
 
 ## Conditions
 
-- [**Aura of Courage**](https://bg3.wiki/wiki/Aura_of_Courage_(aura))The paladin and any nearby allies can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group))
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Courage**](../conditions/aura-of-courage-aura.md)The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Improved Divine Smite**](https://bg3.wiki/wiki/Improved_Divine_Smite)Melee weapon attacks deal +1d8 [Radiant](https://bg3.wiki/wiki/Radiant).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Improved Divine Smite**](../features/passive/improved-divine-smite.md)Melee weapon attacks deal +1d8 [Radiant](../core-rules/damage-types/radiant.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -202,15 +202,15 @@ Countermeasure: Paladin
 
 ## Conditions
 
-- [**Aura of Courage**](https://bg3.wiki/wiki/Aura_of_Courage_(aura))The paladin and any nearby allies can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group))
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Courage**](../conditions/aura-of-courage-aura.md)The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Improved Divine Smite**](https://bg3.wiki/wiki/Improved_Divine_Smite)Melee weapon attacks deal +1d8 [Radiant](https://bg3.wiki/wiki/Radiant).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Improved Divine Smite**](../features/passive/improved-divine-smite.md)Melee weapon attacks deal +1d8 [Radiant](../core-rules/damage-types/radiant.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -226,54 +226,54 @@ Countermeasure: Paladin
 
 `KillerReplica_Paladin`
 
-**Oathless Wretch** is a hostile [Countermeasure](https://bg3.wiki/wiki/Countermeasure) Aberration in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Oathless Wretch** is a hostile [Countermeasure](countermeasure.md) Aberration in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Involvement
 
-Oathless Wretch may appear during the final battle [Atop the Netherbrain](https://bg3.wiki/wiki/Confront_the_Elder_Brain#Atop_the_Netherbrain) if the party side with [the Emperor](https://bg3.wiki/wiki/The_Emperor) and a [Paladin](https://bg3.wiki/wiki/Paladin) is present.
+Oathless Wretch may appear during the final battle [Atop the Netherbrain](../quests/confront-the-elder-brain.md) if the party side with [the Emperor](the-emperor.md) and a [Paladin](../classes/paladin.md) is present.
 
 ## Combat
 
 ### Attacks and actions
 
-[Divine Smite](https://bg3.wiki/wiki/Divine_Smite) (Action + Level 1 Spell Slot) – [Longsword +2](https://bg3.wiki/wiki/Longsword_%2B2)
+[Divine Smite](../features/actions/divine-smite.md) (Action + Level 1 Spell Slot) – [Longsword +2](../equipment/weapons/longsword-plus-2.md)
 
-Your weapon deals an additional 2d8 [Radiant](https://bg3.wiki/wiki/Radiant)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage, increased by 1d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage when attacking [Fiends](https://bg3.wiki/wiki/Fiends) or [Undead](https://bg3.wiki/wiki/Undead).
+Your weapon deals an additional 2d8 [Radiant](../core-rules/damage-types/radiant.md)[DRS](../core-rules/damage-mechanics.md) damage, increased by 1d8 [Radiant](../core-rules/damage-types/radiant.md) damage when attacking [Fiends](../races/fiend.md) or [Undead](../races/undead.md).
 
 - Range: Normal weapon range
 
-[Heat Metal](https://bg3.wiki/wiki/Heat_Metal) (Action + Level 2 Spell Slot)
+[Heat Metal](../spells/level-2/heat-metal.md) (Action + Level 2 Spell Slot)
 
-Cause a metal weapon or armour to glow red-hot and force the wearer to let go or receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+Cause a metal weapon or armour to glow red-hot and force the wearer to let go or receive [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md).
 
-If the creature is only wearing metal armour, it always receives Disadvantage.<br>If the creature is still touching the metal, you can use a bonus action on subsequent turns to deal another 2d8 [Fire](https://bg3.wiki/wiki/Fire) and force the creature to let go or receive Disadvantage.
+If the creature is only wearing metal armour, it always receives Disadvantage.<br>If the creature is still touching the metal, you can use a bonus action on subsequent turns to deal another 2d8 [Fire](../core-rules/damage-types/fire.md) and force the creature to let go or receive Disadvantage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword +2](https://bg3.wiki/wiki/Longsword_%2B2)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Longsword +2](../equipment/weapons/longsword-plus-2.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Repulsor (Illithid Power)](https://bg3.wiki/wiki/Repulsor_(Illithid_Power)) (Action)
+[Repulsor (Illithid Power)](../features/illithid-powers/repulsor-illithid-power.md) (Action)
 
 Push anything and anyone back 6 m (20 ft).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 6 m (20 ft)
 - Pushes: 6 m (20 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Thunderous Smite](https://bg3.wiki/wiki/Thunderous_Smite) (Action + Bonus Action + Level 1 Spell Slot) – [Longsword +2](https://bg3.wiki/wiki/Longsword_%2B2)
+[Thunderous Smite](../spells/level-1/thunderous-smite.md) (Action + Bonus Action + Level 1 Spell Slot) – [Longsword +2](../equipment/weapons/longsword-plus-2.md)
 
-Your melee weapon rings with thunder as you strike, pushing your target 3 m (10 ft) away and possibly knocking them [Prone](https://bg3.wiki/wiki/Prone).
+Your melee weapon rings with thunder as you strike, pushing your target 3 m (10 ft) away and possibly knocking them [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
 ## Loot
 
-- [Longsword +2](https://bg3.wiki/wiki/Longsword_%2B2)
-- [Shield +1](https://bg3.wiki/wiki/Shield_%2B1)
+- [Longsword +2](../equipment/weapons/longsword-plus-2.md)
+- [Shield +1](../equipment/shields/shield-plus-1.md)

@@ -25,15 +25,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 - Balanced
 - Explorer
@@ -83,9 +83,9 @@ wiki_categories:
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scenting Blood**](https://bg3.wiki/wiki/Scenting_Blood)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scenting Blood**](../features/passive/scenting-blood.md)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
 
 ## Explorer Difficulty Stats
 
@@ -131,9 +131,9 @@ wiki_categories:
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scenting Blood**](https://bg3.wiki/wiki/Scenting_Blood)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scenting Blood**](../features/passive/scenting-blood.md)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
 
 ## Tactician Difficulty Stats
 
@@ -179,9 +179,9 @@ wiki_categories:
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scenting Blood**](https://bg3.wiki/wiki/Scenting_Blood)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scenting Blood**](../features/passive/scenting-blood.md)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
 
 ## Technical
 
@@ -205,50 +205,50 @@ wiki_categories:
 
 `Monster_Sahuagin`
 
-**Sahuagin Hunters** are a type of [Sahuagin](https://bg3.wiki/wiki/Sahuagin) that can be found primary in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Sahuagin Hunters** are a type of [Sahuagin](sahuagin.md) that can be found primary in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
-They are found near the docks that are east of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion), in the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) and in the [Water Queen's Cellar](https://bg3.wiki/wiki/Water_Queen%27s_Cellar).
+They are found near the docks that are east of [Philgrave's Mansion](../locations/philgraves-mansion.md), in the [Iron Throne](../locations/iron-throne.md) and in the [Water Queen's Cellar](https://bg3.wiki/wiki/Water_Queen's_Cellar).
 
 ## Combat
 
 ### Attacks and actions
 
-[Blood Frenzy](https://bg3.wiki/wiki/Blood_Frenzy) (Bonus Action)
+[Blood Frenzy](../features/actions/blood-frenzy.md) (Bonus Action)
 
-The scent of blood sends the sahuagin into a [Blood-Scent Frenzy](https://bg3.wiki/wiki/Blood-Scent_Frenzy)!
+The scent of blood sends the sahuagin into a [Blood-Scent Frenzy](../conditions/blood-scent-frenzy.md)!
 
-[Blood-Scent Frenzy](https://bg3.wiki/wiki/Blood-Scent_Frenzy) grants the sahuagin [Advantage](https://bg3.wiki/wiki/Advantage) on melee [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against any target that doesn't have all of its [hit points](https://bg3.wiki/wiki/Hit_Points), provided it's not a construct, an ooze, a plant or an elemental.
+[Blood-Scent Frenzy](../conditions/blood-scent-frenzy.md) grants the sahuagin [Advantage](../core-rules/advantage.md) on melee [Attack Rolls](../core-rules/attacks.md) against any target that doesn't have all of its [hit points](../core-rules/hit-points.md), provided it's not a construct, an ooze, a plant or an elemental.
 
 - Range: 12 m (40 ft)
 - Recharge: Per turn
 
-[Claws](https://bg3.wiki/wiki/Claws_(action)) (Action)
+[Claws](../features/actions/claws-action.md) (Action)
 
 Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Net](https://bg3.wiki/wiki/Net) (Action)
+[Net](../features/actions/net.md) (Action)
 
-Throw a net to [Ensnare](https://bg3.wiki/wiki/Ensnared_(Net)) your target.
+Throw a net to [Ensnare](../conditions/ensnared-net.md) your target.
 
-[Helping](https://bg3.wiki/wiki/Help) the target frees them from the net.
+[Helping](../features/actions/help.md) the target frees them from the net.
 
 - Range: 8 m (27 ft)
 - Recharge: Per combat
 
 ### Loot
 
-- [Clamshell](https://bg3.wiki/wiki/Clamshell)
-- [Sahuagin Longbow](https://bg3.wiki/wiki/Sahuagin_Longbow)
+- [Clamshell](../items/other/clamshell.md)
+- [Sahuagin Longbow](../equipment/weapons/sahuagin-longbow.md)
 
 ## Sahuagin Hunter variants
 
-- [Devotee of Mahkloompah](https://bg3.wiki/wiki/Devotee_of_Mahkloompah)
+- [Devotee of Mahkloompah](devotee-of-mahkloompah.md)
 
 ## Other Sahuagin creatures
 
-- [Sahuagin](https://bg3.wiki/wiki/Sahuagin)
-- [Sahuagin Champion](https://bg3.wiki/wiki/Sahuagin_Champion)
+- [Sahuagin](sahuagin.md)
+- [Sahuagin Champion](sahuagin-champion.md)

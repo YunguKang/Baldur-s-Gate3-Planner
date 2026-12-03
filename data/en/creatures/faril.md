@@ -34,25 +34,25 @@ Female
 
 ### Faction
 
-[The Counting House](https://bg3.wiki/wiki/The_Counting_House)
+[The Counting House](../locations/the-counting-house.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Paladin](https://bg3.wiki/wiki/Paladin)
+[Paladin](../classes/paladin.md)
 
 - Balanced
 - Explorer
@@ -115,18 +115,18 @@ Female
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Charger**](https://bg3.wiki/wiki/Charger)Let your speed intensify your onslaught. You can [Shove](https://bg3.wiki/wiki/Charger:_Shove) or deal additional [Weapon Damage](https://bg3.wiki/wiki/Charger:_Weapon_Attack) when you attack.
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Improved Divine Smite**](https://bg3.wiki/wiki/Improved_Divine_Smite)Melee weapon attacks deal +1d8 [Radiant](https://bg3.wiki/wiki/Radiant).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Plate**](https://bg3.wiki/wiki/Superior_Plate_(-1))You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
-- [**Tough**](https://bg3.wiki/wiki/Tough)Your [hit point](https://bg3.wiki/wiki/Hit_point) maximum increases by 2 for every level you have gained.
+- [**Charger**](../features/passive/charger.md)Let your speed intensify your onslaught. You can [Shove](../features/actions/charger-shove.md) or deal additional [Weapon Damage](../features/actions/charger-weapon-attack.md) when you attack.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Improved Divine Smite**](../features/passive/improved-divine-smite.md)Melee weapon attacks deal +1d8 [Radiant](../core-rules/damage-types/radiant.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Plate**](../features/passive/superior-plate-1.md)You take 1 less [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
+- [**Tough**](../features/passive/tough.md)Your [hit point](../core-rules/hit-points.md) maximum increases by 2 for every level you have gained.
 
 ## Explorer Difficulty Stats
 
@@ -185,18 +185,18 @@ Female
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Charger**](https://bg3.wiki/wiki/Charger)Let your speed intensify your onslaught. You can [Shove](https://bg3.wiki/wiki/Charger:_Shove) or deal additional [Weapon Damage](https://bg3.wiki/wiki/Charger:_Weapon_Attack) when you attack.
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Improved Divine Smite**](https://bg3.wiki/wiki/Improved_Divine_Smite)Melee weapon attacks deal +1d8 [Radiant](https://bg3.wiki/wiki/Radiant).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Plate**](https://bg3.wiki/wiki/Superior_Plate_(-1))You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
-- [**Tough**](https://bg3.wiki/wiki/Tough)Your [hit point](https://bg3.wiki/wiki/Hit_point) maximum increases by 2 for every level you have gained.
+- [**Charger**](../features/passive/charger.md)Let your speed intensify your onslaught. You can [Shove](../features/actions/charger-shove.md) or deal additional [Weapon Damage](../features/actions/charger-weapon-attack.md) when you attack.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Improved Divine Smite**](../features/passive/improved-divine-smite.md)Melee weapon attacks deal +1d8 [Radiant](../core-rules/damage-types/radiant.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Plate**](../features/passive/superior-plate-1.md)You take 1 less [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
+- [**Tough**](../features/passive/tough.md)Your [hit point](../core-rules/hit-points.md) maximum increases by 2 for every level you have gained.
 
 ## Tactician Difficulty Stats
 
@@ -255,18 +255,18 @@ Female
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Charger**](https://bg3.wiki/wiki/Charger)Let your speed intensify your onslaught. You can [Shove](https://bg3.wiki/wiki/Charger:_Shove) or deal additional [Weapon Damage](https://bg3.wiki/wiki/Charger:_Weapon_Attack) when you attack.
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Improved Divine Smite**](https://bg3.wiki/wiki/Improved_Divine_Smite)Melee weapon attacks deal +1d8 [Radiant](https://bg3.wiki/wiki/Radiant).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Plate**](https://bg3.wiki/wiki/Superior_Plate_(-1))You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
-- [**Tough**](https://bg3.wiki/wiki/Tough)Your [hit point](https://bg3.wiki/wiki/Hit_point) maximum increases by 2 for every level you have gained.
+- [**Charger**](../features/passive/charger.md)Let your speed intensify your onslaught. You can [Shove](../features/actions/charger-shove.md) or deal additional [Weapon Damage](../features/actions/charger-weapon-attack.md) when you attack.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Improved Divine Smite**](../features/passive/improved-divine-smite.md)Melee weapon attacks deal +1d8 [Radiant](../core-rules/damage-types/radiant.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Plate**](../features/passive/superior-plate-1.md)You take 1 less [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
+- [**Tough**](../features/passive/tough.md)Your [hit point](../core-rules/hit-points.md) maximum increases by 2 for every level you have gained.
 
 ## Technical
 
@@ -290,7 +290,7 @@ Female
 
 `LOW_CountingHouse_Guard`
 
-**Cashguard Captain Faril** is the captain of the [Counting House's](https://bg3.wiki/wiki/Counting_House) Cashguard.
+**Cashguard Captain Faril** is the captain of the [Counting House's](../locations/the-counting-house.md) Cashguard.
 
 > “ Word is the Gondian guild has downed tools and gone walkabouts. „
 
@@ -300,7 +300,7 @@ Female
 
 ### Act Three
 
-Faril guards the door to the lower levels of the Counting House in the [Lower City](https://bg3.wiki/wiki/Lower_City). She asks for a [Vault Pass](https://bg3.wiki/wiki/Bank_Pass), and the party can either obtain one from [Head Clerk Meadhoney](https://bg3.wiki/wiki/Bloris_Meadhoney) and present it or attempt to bribe Faril to access the vaults:
+Faril guards the door to the lower levels of the Counting House in the [Lower City](../locations/lower-city.md). She asks for a [Vault Pass](../items/other/bank-pass.md), and the party can either obtain one from [Head Clerk Meadhoney](bloris-meadhoney.md) and present it or attempt to bribe Faril to access the vaults:
 
 [1]
 
@@ -313,33 +313,33 @@ Faril guards the door to the lower levels of the Counting House in the [Lower Ci
 
 ### Attacks and actions
 
-[Blinding Smite](https://bg3.wiki/wiki/Blinding_Smite) (Action + Bonus Action + Level 3 Spell Slot)
+[Blinding Smite](../spells/level-3/blinding-smite.md) (Action + Bonus Action + Level 3 Spell Slot)
 
-Evoke a heavenly flare and possibly [Blind](https://bg3.wiki/wiki/Blinded_(Blinding_Smite)) your target
+Evoke a heavenly flare and possibly [Blind](../conditions/blinded-blinding-smite.md) your target
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Compelled Duel](https://bg3.wiki/wiki/Compelled_Duel) (Bonus Action + Level 1 Spell Slot)
+[Compelled Duel](../spells/level-1/compelled-duel.md) (Bonus Action + Level 1 Spell Slot)
 
-Force an enemy to attack only you, giving it [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against other targets.
+Force an enemy to attack only you, giving it [Disadvantage](../core-rules/advantage.md) against other targets.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Lay on Hands: Greater Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Greater_Healing) (Action + 2 Lay on Hands Charge)
+[Lay on Hands: Greater Healing](../features/actions/lay-on-hands-greater-healing.md) (Action + 2 Lay on Hands Charge)
 
 Imbue your hands with divine power to heal an ally.
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Maul +1](https://bg3.wiki/wiki/Maul_%2B1)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Maul +1](../equipment/weapons/maul-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Hand Crossbow +1](https://bg3.wiki/wiki/Hand_Crossbow_%2B1)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Hand Crossbow +1](../equipment/weapons/hand-crossbow-plus-1.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -347,10 +347,10 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Hand Crossbow +1](https://bg3.wiki/wiki/Hand_Crossbow_%2B1)
-- [Maul +1](https://bg3.wiki/wiki/Maul_%2B1)
-- [Plate Armour +1](https://bg3.wiki/wiki/Plate_Armour_%2B1)
-- [Torch](https://bg3.wiki/wiki/Torch)
+- [Hand Crossbow +1](../equipment/weapons/hand-crossbow-plus-1.md)
+- [Maul +1](../equipment/weapons/maul-plus-1.md)
+- [Plate Armour +1](../equipment/armour/plate-armour-plus-1.md)
+- [Torch](../equipment/weapons/torch.md)
 
 ## Idle banter
 

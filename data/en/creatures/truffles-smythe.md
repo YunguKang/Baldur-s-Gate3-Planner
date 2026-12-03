@@ -35,15 +35,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -97,7 +97,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -147,7 +147,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -197,7 +197,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -221,7 +221,7 @@ Female
 
 `BG_Commoner`
 
-**Truffles Smythe** is a human patron at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Truffles Smythe** is a human patron at the [Elfsong Tavern](../locations/elfsong-tavern.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ What the devil was that commotion out in the harbour? Did the Sea Bitch burp? „
 
@@ -231,8 +231,8 @@ Female
 
 ### Act Three
 
-Truffles can be encountered in the Elfsong Tavern in the [Lower City](https://bg3.wiki/wiki/Lower_City). She comments on various events that happen in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Truffles can be encountered in the Elfsong Tavern in the [Lower City](../locations/lower-city.md). She comments on various events that happen in [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Loot
 
-- [Rules for Elfsong Customers](https://bg3.wiki/wiki/Rules_for_Elfsong_Customers)
+- [Rules for Elfsong Customers](../items/books/rules-for-elfsong-customers.md)

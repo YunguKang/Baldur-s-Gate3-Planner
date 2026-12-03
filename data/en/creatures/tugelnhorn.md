@@ -38,19 +38,19 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -100,9 +100,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,9 +148,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -196,9 +196,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -232,7 +232,7 @@ Female
 
 `BG_Commoner_Poor`
 
-**Tugelnhorn** struggles with working conditions but hesitates to join an employee strike in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Tugelnhorn** struggles with working conditions but hesitates to join an employee strike in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Lots of grumbling around here. Too much work for too little pay. It'll turn around though, always does. „
 
@@ -242,7 +242,7 @@ Female
 
 ### Act Three
 
-Tugelnhorn and [Ormont](https://bg3.wiki/wiki/Ormont) are members of the Harborhand crew. While Ormont is intent on striking, Tugelnhorn believes that the [Absolute's](https://bg3.wiki/wiki/Absolute) impending approach signals a bad time to strike. The pair are in the [Lower City](https://bg3.wiki/wiki/Lower_City), north of [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place).
+Tugelnhorn and [Ormont](ormont.md) are members of the Harborhand crew. While Ormont is intent on striking, Tugelnhorn believes that the [Absolute's](../unsorted/absolute.md) impending approach signals a bad time to strike. The pair are in the [Lower City](../locations/lower-city.md), north of [Old Garlow's Place](../locations/old-garlows-place.md).
 
 ## Idle banter
 
@@ -266,9 +266,9 @@ Tugelnhorn and [Ormont](https://bg3.wiki/wiki/Ormont) are members of the Harborh
 -
   - **Tugelnhorn**: I know, but moaning isn't helping anyone, is it?
 -
-  - **Ormont**: Helps me - good to get it off your chest. Anyway, we just going to let [what's-his-name](https://bg3.wiki/wiki/Enver_Gortash) and his [toy soldiers](https://bg3.wiki/wiki/Steel_Watcher) take over the whole city?
+  - **Ormont**: Helps me - good to get it off your chest. Anyway, we just going to let [what's-his-name](enver-gortash.md) and his [toy soldiers](../races/steel-watcher.md) take over the whole city?
 -
-  - **Tugelnhorn**: He's not gone that far. Not even close. And if you keep talking the way you're talking, the [Fists](https://bg3.wiki/wiki/Flaming_Fist) will start breaking heads.
+  - **Tugelnhorn**: He's not gone that far. Not even close. And if you keep talking the way you're talking, the [Fists](../lore/flaming-fist.md) will start breaking heads.
 -
   - **Ormont**: Good - I might get some sleep if I took a crack on the noggin.
 

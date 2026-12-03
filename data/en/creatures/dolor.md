@@ -47,7 +47,7 @@ Male
 
 ### Family
 
-[Ffion Goldgrind](https://bg3.wiki/wiki/Ffion_Goldgrind) (Mother)
+[Ffion Goldgrind](ffion-goldgrind.md) (Mother)
 
 ## Stats
 
@@ -132,8 +132,8 @@ Male
 - [**Dolor Amarus**](../features/passive/dolor-amarus-passive-feature.md)When you land a [Critical Hit](../core-rules/critical-hit.md) with a weapon or unarmed attack,*[[See: Bugs](../features/passive/dolor-amarus-passive-feature.md)]* it deals an additional 7 damage.
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 - [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Morphic Ambush**](https://bg3.wiki/wiki/Morphic_Ambush_(passive_feature))Any successful [Attack Roll](../core-rules/attacks.md) against a creature that has been Ambushed by a [Doppelganger](../races/doppelganger.md) is a [Critical Hit](../core-rules/critical-hit.md).
-- [**Nimble Alchemist**](https://bg3.wiki/wiki/Nimble_Alchemist)A potions master, Dolor can throw or drink potions as a free action.
+- [**Morphic Ambush**](../features/passive/morphic-ambush-passive-feature.md)Any successful [Attack Roll](../core-rules/attacks.md) against a creature that has been Ambushed by a [Doppelganger](../races/doppelganger.md) is a [Critical Hit](../core-rules/critical-hit.md).
+- [**Nimble Alchemist**](../features/passive/nimble-alchemist.md)A potions master, Dolor can throw or drink potions as a free action.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Reliable Talent**](../features/passive/reliable-talent.md)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](../core-rules/abilities.md) you are [Proficient](../core-rules/proficiency.md) with, the lowest result you can roll on the die is 10.
 - [**Resilient: Wisdom**](../features/passive/resilient-wisdom.md)Increase your [Wisdom](../core-rules/abilities/wisdom.md) by 1 and gain [Proficiency](../core-rules/proficiency.md) in Wisdom [Saving Throws](../core-rules/saving-throws.md).
@@ -193,8 +193,8 @@ Male
 - [**Dolor Amarus**](../features/passive/dolor-amarus-passive-feature.md)When you land a [Critical Hit](../core-rules/critical-hit.md) with a weapon or unarmed attack,*[[See: Bugs](../features/passive/dolor-amarus-passive-feature.md)]* it deals an additional 7 damage.
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 - [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Morphic Ambush**](https://bg3.wiki/wiki/Morphic_Ambush_(passive_feature))Any successful [Attack Roll](../core-rules/attacks.md) against a creature that has been Ambushed by a [Doppelganger](../races/doppelganger.md) is a [Critical Hit](../core-rules/critical-hit.md).
-- [**Nimble Alchemist**](https://bg3.wiki/wiki/Nimble_Alchemist)A potions master, Dolor can throw or drink potions as a free action.
+- [**Morphic Ambush**](../features/passive/morphic-ambush-passive-feature.md)Any successful [Attack Roll](../core-rules/attacks.md) against a creature that has been Ambushed by a [Doppelganger](../races/doppelganger.md) is a [Critical Hit](../core-rules/critical-hit.md).
+- [**Nimble Alchemist**](../features/passive/nimble-alchemist.md)A potions master, Dolor can throw or drink potions as a free action.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Reliable Talent**](../features/passive/reliable-talent.md)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](../core-rules/abilities.md) you are [Proficient](../core-rules/proficiency.md) with, the lowest result you can roll on the die is 10.
 - [**Resilient: Wisdom**](../features/passive/resilient-wisdom.md)Increase your [Wisdom](../core-rules/abilities/wisdom.md) by 1 and gain [Proficiency](../core-rules/proficiency.md) in Wisdom [Saving Throws](../core-rules/saving-throws.md).
@@ -254,8 +254,8 @@ Male
 - [**Dolor Amarus**](../features/passive/dolor-amarus-passive-feature.md)When you land a [Critical Hit](../core-rules/critical-hit.md) with a weapon or unarmed attack,*[[See: Bugs](../features/passive/dolor-amarus-passive-feature.md)]* it deals an additional 7 damage.
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 - [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Morphic Ambush**](https://bg3.wiki/wiki/Morphic_Ambush_(passive_feature))Any successful [Attack Roll](../core-rules/attacks.md) against a creature that has been Ambushed by a [Doppelganger](../races/doppelganger.md) is a [Critical Hit](../core-rules/critical-hit.md).
-- [**Nimble Alchemist**](https://bg3.wiki/wiki/Nimble_Alchemist)A potions master, Dolor can throw or drink potions as a free action.
+- [**Morphic Ambush**](../features/passive/morphic-ambush-passive-feature.md)Any successful [Attack Roll](../core-rules/attacks.md) against a creature that has been Ambushed by a [Doppelganger](../races/doppelganger.md) is a [Critical Hit](../core-rules/critical-hit.md).
+- [**Nimble Alchemist**](../features/passive/nimble-alchemist.md)A potions master, Dolor can throw or drink potions as a free action.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Reliable Talent**](../features/passive/reliable-talent.md)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](../core-rules/abilities.md) you are [Proficient](../core-rules/proficiency.md) with, the lowest result you can roll on the die is 10.
 - [**Resilient: Wisdom**](../features/passive/resilient-wisdom.md)Increase your [Wisdom](../core-rules/abilities/wisdom.md) by 1 and gain [Proficiency](../core-rules/proficiency.md) in Wisdom [Saving Throws](../core-rules/saving-throws.md).
@@ -290,7 +290,7 @@ Male
 
 `Dwarf_Commoner`
 
-**Dolor**[1] is a serial killer seeking to gain the [Bhaalist](https://bg3.wiki/wiki/Cult_of_Bhaal) title of *Unholy Assassin* by impressing the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal). He is the son of [Ffion Goldgrind](https://bg3.wiki/wiki/Ffion_Goldgrind), who was a sex worker at [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress) before being murdered by Dolor. He is first encountered under the false name **Master Meztli**.[2]
+**Dolor**[1] is a serial killer seeking to gain the [Bhaalist](https://bg3.wiki/wiki/Cult_of_Bhaal) title of *Unholy Assassin* by impressing the [Murder Tribunal](../locations/murder-tribunal.md). He is the son of [Ffion Goldgrind](ffion-goldgrind.md), who was a sex worker at [Sharess' Caress](../locations/sharess-caress.md) before being murdered by Dolor. He is first encountered under the false name **Master Meztli**.[2]
 
 > “ It was perfect... perfectperfectperfect... You have sullied it with knowledge. Made it an unclean sacrifice. I will remember your face. And I will peel it from your skull should you interfere again. „
 
@@ -300,21 +300,21 @@ Male
 
 While most of Dolor's confirmed murders were committed in order to [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md), the murder of his mother - according to Ffion herself (via [Speak with Dead](../spells/level-3/speak-with-dead.md)) - was committed because she discovered his 'secret'. According to Ffion, Dolor enjoys murder, specifically killing people slowly.
 
-Despite the fact that he was only required to murder two targets in order to become an *Unholy Assassin*, Dolor continued and so far has successfully murdered four victims; [Father Lorgan](https://bg3.wiki/wiki/Lorgan), [Franc Peartree](https://bg3.wiki/wiki/Franc_Peartree), [Alexander Rainforest](https://bg3.wiki/wiki/Alexander_Rainforest) and [Duke Stelmane](belynne-stelmane.md). This string of successes has earned the attention[3] as well as admiration[4] of Bhaalist [Doppelgangers](https://bg3.wiki/wiki/Doppelganger_(creature)) who are witnesses to his murders and assist him if need be.[5]
+Despite the fact that he was only required to murder two targets in order to become an *Unholy Assassin*, Dolor continued and so far has successfully murdered four victims; [Father Lorgan](lorgan.md), [Franc Peartree](franc-peartree.md), [Alexander Rainforest](alexander-rainforest.md) and [Duke Stelmane](belynne-stelmane.md). This string of successes has earned the attention[3] as well as admiration[4] of Bhaalist [Doppelgangers](doppelganger-creature.md) who are witnesses to his murders and assist him if need be.[5]
 
-His murders are currently being investigated by two [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) officers, [Valeria](https://bg3.wiki/wiki/Valeria) and [Devella Fountainhead](devella-fountainhead.md). Investigator Valeria is in Sharess' Caress having drinks as she has concluded that a refugee named [Brilgor](https://bg3.wiki/wiki/Brilgor) is responsible for Father Lorgar's murder. However her assistant is much closer in finding the truth; Constable Fountainhead can be found in [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) investigating for clues in the room of Duke Stelmane, Dolor's latest murder victim.
+His murders are currently being investigated by two [Flaming Fist](../lore/flaming-fist.md) officers, [Valeria](valeria.md) and [Devella Fountainhead](devella-fountainhead.md). Investigator Valeria is in Sharess' Caress having drinks as she has concluded that a refugee named [Brilgor](brilgor.md) is responsible for Father Lorgar's murder. However her assistant is much closer in finding the truth; Constable Fountainhead can be found in [Elfsong Tavern](../locations/elfsong-tavern.md) investigating for clues in the room of Duke Stelmane, Dolor's latest murder victim.
 
-Dolor can be encountered in the [Lower City](../locations/lower-city.md), on different occasions, first at the [Wine Festival](../locations/highberrys-home.md) where he can be found posing as a wine connoisseur (under the alias Master Meztli) in order to poison [Cora Highberry](https://bg3.wiki/wiki/Cora_Highberry). This only happens if the party have read any of the [Bloodstained Parchments](https://bg3.wiki/wiki/Bloodstained_Parchment) before, which can be found in several locations. The party can expose him here, triggering a battle with several doppelgangers, during which he attempts to flee using [Dimension Door](https://bg3.wiki/wiki/Boots_of_Dimension_Door).[6] If it is Counterspelled, he attempts to escape via [invisibility](../conditions/invisible.md).
+Dolor can be encountered in the [Lower City](../locations/lower-city.md), on different occasions, first at the [Wine Festival](../locations/highberrys-home.md) where he can be found posing as a wine connoisseur (under the alias Master Meztli) in order to poison [Cora Highberry](cora-highberry.md). This only happens if the party have read any of the [Bloodstained Parchments](../items/books/bloodstained-parchment.md) before, which can be found in several locations. The party can expose him here, triggering a battle with several doppelgangers, during which he attempts to flee using [Dimension Door](../spells/level-5/boots-of-dimension-door.md).[6] If it is Counterspelled, he attempts to escape via [invisibility](../conditions/invisible.md).
 
-If Dolor is able to flee from the Wine Festival, his next mark is [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood), owner of [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique). The party can disturb him mid-assassination and kill him in the ensuing battle. A paralyzed Devella Fountainhead is also there and is the first target of Dolor during combat. If Dolor is killed his looted corpse contains the [Dirge of the Unholy Assassin](https://bg3.wiki/wiki/Dirge_of_the_Unholy_Assassin), which reveals the location of the Bhaalist Murder Tribunal and the password *Sicarius*, as well as the [Hand Bag](https://bg3.wiki/wiki/Hand_Bag) with the severed hands required for entry.
+If Dolor is able to flee from the Wine Festival, his next mark is [Figaro Pennygood](figaro-pennygood.md), owner of [Facemaker's Boutique](../locations/facemakers-boutique.md). The party can disturb him mid-assassination and kill him in the ensuing battle. A paralyzed Devella Fountainhead is also there and is the first target of Dolor during combat. If Dolor is killed his looted corpse contains the [Dirge of the Unholy Assassin](../items/books/dirge-of-the-unholy-assassin.md), which reveals the location of the Bhaalist Murder Tribunal and the password *Sicarius*, as well as the [Hand Bag](../items/other/hand-bag.md) with the severed hands required for entry.
 
-If the player character independently seeks the Murder Tribunal by becoming an Unholy Assassin and certain conditions are [met](../quests/impress-the-murder-tribunal.md), Dolor must be fought at the Tribunal as a professional rival. Alternatively, Dolor can be convinced with a DC 25 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) to turn on the Tribunal, arguing it does not properly serve [Bhaal](bhaal.md) since it is pitting two perfect killers against each other. If Dolor is convinced, he states that Bhaal is not a god of decrees and doctrines and attacks the Guardians. If he survives the encounter he proceeds to attack [Sarevok Anchev](sarevok-anchev.md) as well as [Echo of Amelyssan](https://bg3.wiki/wiki/Echo_of_Amelyssan), [Echo of Sendai](https://bg3.wiki/wiki/Echo_of_Sendai), and [Echo of Illasera](https://bg3.wiki/wiki/Echo_of_Illasera). However he is instantly killed as Sarevok uses [Power Word Kill](../spells/level-9/power-word-kill.md) on the dwarf. If the Murder Tribunal is defeated and Dolor survives, he turns on the party and immediately attacks them.
+If the player character independently seeks the Murder Tribunal by becoming an Unholy Assassin and certain conditions are [met](../quests/impress-the-murder-tribunal.md), Dolor must be fought at the Tribunal as a professional rival. Alternatively, Dolor can be convinced with a DC 25 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) to turn on the Tribunal, arguing it does not properly serve [Bhaal](bhaal.md) since it is pitting two perfect killers against each other. If Dolor is convinced, he states that Bhaal is not a god of decrees and doctrines and attacks the Guardians. If he survives the encounter he proceeds to attack [Sarevok Anchev](sarevok-anchev.md) as well as [Echo of Amelyssan](echo-of-amelyssan.md), [Echo of Sendai](echo-of-sendai.md), and [Echo of Illasera](echo-of-illasera.md). However he is instantly killed as Sarevok uses [Power Word Kill](../spells/level-9/power-word-kill.md) on the dwarf. If the Murder Tribunal is defeated and Dolor survives, he turns on the party and immediately attacks them.
 
 If the player character encounters Dolor at the wine festival, steals both the Dirge of the Unholy Assassin and the Hand Bag, and leaves without combat, then Dolor can be found wandering outside the Murder Tribunal complaining that he is not allowed entry.
 
 ## Combat
 
-Dolor is explicitly coded to have two [Bonus Actions](../core-rules/resources.md), one of which he spends using a [grenade](../items/consumables/grenades.md) (typically [Karabasan's Gift](https://bg3.wiki/wiki/Karabasan's_Gift)) as a special variant of [Throw](../features/actions/throw.md) that uses bonus actions.
+Dolor is explicitly coded to have two [Bonus Actions](../core-rules/resources.md), one of which he spends using a [grenade](../items/consumables/grenades.md) (typically [Karabasan's Gift](../items/consumables/karabasans-gift.md)) as a special variant of [Throw](../features/actions/throw.md) that uses bonus actions.
 
 Because of Dolor's high Dexterity and [Alert](../features/passive/alert.md) passive, it can be difficult to start before him in combat. Furthermore, failing the appropriate checks can leave the party surprised, allowing Dolor to escape to this next target on unprepared parties. [Elixir of Vigilance](../items/consumables/elixir-of-vigilance.md) and party members with the [Alert](../feats/feats.md) feat are useful when encountering him.
 
@@ -341,7 +341,7 @@ Also works if you have an ally within 1.5 m (5 ft) of the target and you don't h
 - Range: Normal weapon range
 - Recharge: Per turn
 
-[Throw](../features/actions/throw.md) (Bonus Action) – [Karabasan's Gift](https://bg3.wiki/wiki/Karabasan's_Gift)
+[Throw](../features/actions/throw.md) (Bonus Action) – [Karabasan's Gift](../items/consumables/karabasans-gift.md)
 
 Throw a grenade or potion
 
@@ -353,20 +353,20 @@ The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md
 
 ### Loot
 
-- [Acid Vial](https://bg3.wiki/wiki/Acid_Vial)
+- [Acid Vial](../items/consumables/acid-vial.md)
 - [Dagger +2](../equipment/weapons/dagger-plus-2.md)
-- [Dirge of the Unholy Assassin](https://bg3.wiki/wiki/Dirge_of_the_Unholy_Assassin)
+- [Dirge of the Unholy Assassin](../items/books/dirge-of-the-unholy-assassin.md)
 - [Dolor Amarus](../equipment/weapons/dolor-amarus.md)
 - [Grease Bottle](../items/consumables/grease-bottle.md)
-- [Hand Bag](https://bg3.wiki/wiki/Hand_Bag) containing:
-  - [Alexander Rainforest's Hand](https://bg3.wiki/wiki/Alexander's_Hand)
-  - [Duke Stelmane's Hand](https://bg3.wiki/wiki/Duke_Stelmane's_Hand)
-  - [Father Lorgan's Hand](https://bg3.wiki/wiki/Father_Lorgan's_Hand)
-  - [Franc Peartree's Hand](https://bg3.wiki/wiki/Franc's_Hand)
-- [Karabasan's Gift](https://bg3.wiki/wiki/Karabasan's_Gift) 3x
+- [Hand Bag](../items/other/hand-bag.md) containing:
+  - [Alexander Rainforest's Hand](../items/other/alexanders-hand.md)
+  - [Duke Stelmane's Hand](../items/other/duke-stelmanes-hand.md)
+  - [Father Lorgan's Hand](../items/other/father-lorgans-hand.md)
+  - [Franc Peartree's Hand](../items/other/francs-hand.md)
+- [Karabasan's Gift](../items/consumables/karabasans-gift.md) 3x
 - [Potion of Greater Healing](../items/consumables/potion-of-greater-healing.md)
 - [Potion of Invisibility](../items/consumables/potion-of-invisibility.md)
-- [Potion of Sleep](https://bg3.wiki/wiki/Potion_of_Sleep)
+- [Potion of Sleep](../items/consumables/potion-of-sleep.md)
 - [Scarlet Leather Armour](../equipment/armour/scarlet-leather-armour.md)
 - [Spaceshunt Boots](../equipment/footwear/spaceshunt-boots.md)
 
@@ -379,12 +379,12 @@ Gathering information about Dolor and confronting him may grant the following in
 
 ## Related literature
 
-- [A Promising Candidate](https://bg3.wiki/wiki/A_Promising_Candidate)
-- [A Murderous Masterpiece](https://bg3.wiki/wiki/A_Murderous_Masterpiece)
-- [Bloodstained Note](https://bg3.wiki/wiki/Bloodstained_Note)
-- [Diary, 1492DR, Ffion Goldgrind](https://bg3.wiki/wiki/Diary,_1492DR,_Ffion_Goldgrind)
-- [Field Report - Deathstalker Zumm](https://bg3.wiki/wiki/Field_Report_-_Deathstalker_Zumm)
-- [Torn Orders](https://bg3.wiki/wiki/Torn_Orders)
+- [A Promising Candidate](../items/books/a-promising-candidate.md)
+- [A Murderous Masterpiece](../items/books/a-murderous-masterpiece.md)
+- [Bloodstained Note](../items/books/bloodstained-note.md)
+- [Diary, 1492DR, Ffion Goldgrind](../items/books/diary-1492dr-ffion-goldgrind.md)
+- [Field Report - Deathstalker Zumm](../items/books/field-report-deathstalker-zumm.md)
+- [Torn Orders](../items/books/torn-orders.md)
 
 ## Speak with Dead
 
@@ -426,18 +426,18 @@ Dolor can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.
 
 ## Related quests
 
-- [Find the 'Stern Librarian' Ffion](https://bg3.wiki/wiki/Find_the_'Stern_Librarian'_Ffion)
+- [Find the 'Stern Librarian' Ffion](../quests/find-the-stern-librarian-ffion.md)
 - [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md)
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
+- [Investigate the Murders](../quests/investigate-the-murders.md)
 
 ## Notes and references
 
 1. ↑ Dolor means "pain" or "grief" in Latin. It is also the incantation of [Eldritch Blast](../spells/level-0/eldritch-blast.md).
 2. ↑ This pseudonym may be a reference to the Aztec moon deity [of the same name](https://en.wikipedia.org/wiki/Meztli).
-3. ↑ [A Promising Candidate](https://bg3.wiki/wiki/A_Promising_Candidate)
-4. ↑ [A Murderous Masterpiece](https://bg3.wiki/wiki/A_Murderous_Masterpiece)
-5. ↑ For example, during [Cora's](https://bg3.wiki/wiki/Cora_Highberry) attempted murder they do not intervene if Cora simply drinks the wine and Dolor murders her before teleporting away, however if the player character intervenes they assist the dwarf during his escape attempt.
-6. ↑ While Dolor carries the [Spaceshunt Boots](../equipment/footwear/spaceshunt-boots.md), the `Act3b_LOW_SerialKiller_HighberrysHouse` script contains a trigger for him to cast [Boots of Dimension Door](https://bg3.wiki/wiki/Boots_of_Dimension_Door), a 5th level version of Dimension Door with a range of 100 m (333 ft) as opposed to the usual 50 m (167 ft), exclusively at the wine festival.
+3. ↑ [A Promising Candidate](../items/books/a-promising-candidate.md)
+4. ↑ [A Murderous Masterpiece](../items/books/a-murderous-masterpiece.md)
+5. ↑ For example, during [Cora's](cora-highberry.md) attempted murder they do not intervene if Cora simply drinks the wine and Dolor murders her before teleporting away, however if the player character intervenes they assist the dwarf during his escape attempt.
+6. ↑ While Dolor carries the [Spaceshunt Boots](../equipment/footwear/spaceshunt-boots.md), the `Act3b_LOW_SerialKiller_HighberrysHouse` script contains a trigger for him to cast [Boots of Dimension Door](../spells/level-5/boots-of-dimension-door.md), a 5th level version of Dimension Door with a range of 100 m (333 ft) as opposed to the usual 50 m (167 ft), exclusively at the wine festival.
 7. ↑ Dialogue file: [Act3/LowerCity/LOW_SerialKiller_Dolor_Dead](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_SerialKiller_Dolor_Dead.html)
 
 ## Bugs

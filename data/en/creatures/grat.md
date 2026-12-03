@@ -37,25 +37,25 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Brawler](https://bg3.wiki/wiki/Goblin_Brawler)
+[Goblin Brawler](goblin-brawler.md)
 
 - Balanced
 - Explorer
@@ -114,12 +114,12 @@ Male
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -173,12 +173,12 @@ Male
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -232,13 +232,13 @@ Male
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -292,13 +292,13 @@ Male
 
 ## Conditions
 
-- [**Slightly Drunk**](https://bg3.wiki/wiki/Slightly_Drunk)[Strength](https://bg3.wiki/wiki/Strength) increased by 2, [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Charisma](https://bg3.wiki/wiki/Charisma) and [Dexterity](https://bg3.wiki/wiki/Dexterity) checks.
+- [**Slightly Drunk**](../conditions/slightly-drunk.md)[Strength](../core-rules/abilities/strength.md) increased by 2, [Disadvantage](../core-rules/advantage.md) on [Charisma](../core-rules/abilities/charisma.md) and [Dexterity](../core-rules/abilities/dexterity.md) checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -322,7 +322,7 @@ Male
 
 `GOB_Festivities_Trader`
 
-**Grat the Trader** is a goblin [trader](https://bg3.wiki/wiki/Trader) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Grat the Trader** is a goblin [trader](../core-rules/traders.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Grat's always has this stuff, if you got coin. „
 
@@ -332,7 +332,7 @@ Male
 
 ### Act One
 
-Grat tends his makeshift shop which is in the main area of the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp). He recently participated in a raid on [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) and is trying to sell the items he looted from the dead. If the goblins in the courtyard are poisoned and go on high alert, Grat closes his shop.
+Grat tends his makeshift shop which is in the main area of the [Goblin Camp](../locations/goblin-camp.md). He recently participated in a raid on [Waukeen's Rest](../locations/waukeens-rest.md) and is trying to sell the items he looted from the dead. If the goblins in the courtyard are poisoned and go on high alert, Grat closes his shop.
 
 ## Store
 
@@ -342,25 +342,25 @@ Grat tends his makeshift shop which is in the main area of the [Goblin Camp](htt
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Boots of Aid and Comfort](https://bg3.wiki/wiki/Boots_of_Aid_and_Comfort) | [Boots of Aid and Comfort](https://bg3.wiki/wiki/Boots_of_Aid_and_Comfort) | 1 | Always |
-| [Doom Hammer](https://bg3.wiki/wiki/Doom_Hammer) | [Doom Hammer](https://bg3.wiki/wiki/Doom_Hammer) | 1 | Always |
-| [Dye Remover](https://bg3.wiki/wiki/Dye_Remover) | [Dye Remover](https://bg3.wiki/wiki/Dye_Remover) | 10 | Always |
-| [Dye Subtable](https://bg3.wiki/wiki/Dye_Subtable) | [Dye Subtable](https://bg3.wiki/wiki/Dye_Subtable) | 7 | Always |
-| [Gloves of Archery](https://bg3.wiki/wiki/Gloves_of_Archery) | [Gloves of Archery](https://bg3.wiki/wiki/Gloves_of_Archery) | 1 | Always |
-| [Greatclub +1](https://bg3.wiki/wiki/Greatclub_%2B1) | [Greatclub +1](https://bg3.wiki/wiki/Greatclub_%2B1) | 1 | Always |
-| [Greatsword +1](https://bg3.wiki/wiki/Greatsword_%2B1) | [Greatsword +1](https://bg3.wiki/wiki/Greatsword_%2B1) | 1 | Always |
-| [Hide Armour +2](https://bg3.wiki/wiki/Hide_Armour_%2B2) | [Hide Armour +2](https://bg3.wiki/wiki/Hide_Armour_%2B2) | 1 | Always |
-| [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1) | [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1) | 1 | Always |
-| [Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing) | [Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing) | 2 | Always |
-| [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing) | [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing) | 3-5 | Always |
-| [Returning Pike](https://bg3.wiki/wiki/Returning_Pike) | [Returning Pike](https://bg3.wiki/wiki/Returning_Pike) | 1 | Always |
-| [Scroll of Revivify](https://bg3.wiki/wiki/Scroll_of_Revivify) | [Scroll of Revivify](https://bg3.wiki/wiki/Scroll_of_Revivify) | 3 | Always |
-| [Shovel (item)](https://bg3.wiki/wiki/Shovel_(item)) | [Shovel (item)](https://bg3.wiki/wiki/Shovel_(item)) | 1 | Always |
-| [Supply Pack](https://bg3.wiki/wiki/Supply_Pack) | [Supply Pack](https://bg3.wiki/wiki/Supply_Pack) | 2-3 | Always |
-| [Swiresy Shoes](https://bg3.wiki/wiki/Swiresy_Shoes) | [Swiresy Shoes](https://bg3.wiki/wiki/Swiresy_Shoes) | 1 | Always |
-| [Torch](https://bg3.wiki/wiki/Torch) | [Torch](https://bg3.wiki/wiki/Torch) | 3 | Always |
-| [War Pick +1](https://bg3.wiki/wiki/War_Pick_%2B1) | [War Pick +1](https://bg3.wiki/wiki/War_Pick_%2B1) | 1 | Always |
-| [Gold](https://bg3.wiki/wiki/Gold) [1] | [Gold](https://bg3.wiki/wiki/Gold) [1] | 200 - 1350 | Always |
+| [Boots of Aid and Comfort](../equipment/footwear/boots-of-aid-and-comfort.md) | [Boots of Aid and Comfort](../equipment/footwear/boots-of-aid-and-comfort.md) | 1 | Always |
+| [Doom Hammer](../equipment/weapons/doom-hammer.md) | [Doom Hammer](../equipment/weapons/doom-hammer.md) | 1 | Always |
+| [Dye Remover](../items/other/dye-remover.md) | [Dye Remover](../items/other/dye-remover.md) | 10 | Always |
+| [Dye Subtable](../items/dyes/dye-subtable.md) | [Dye Subtable](../items/dyes/dye-subtable.md) | 7 | Always |
+| [Gloves of Archery](../equipment/handwear/gloves-of-archery.md) | [Gloves of Archery](../equipment/handwear/gloves-of-archery.md) | 1 | Always |
+| [Greatclub +1](../equipment/weapons/greatclub-plus-1.md) | [Greatclub +1](../equipment/weapons/greatclub-plus-1.md) | 1 | Always |
+| [Greatsword +1](../equipment/weapons/greatsword-plus-1.md) | [Greatsword +1](../equipment/weapons/greatsword-plus-1.md) | 1 | Always |
+| [Hide Armour +2](../equipment/armour/hide-armour-plus-2.md) | [Hide Armour +2](../equipment/armour/hide-armour-plus-2.md) | 1 | Always |
+| [Longbow +1](../equipment/weapons/longbow-plus-1.md) | [Longbow +1](../equipment/weapons/longbow-plus-1.md) | 1 | Always |
+| [Potion of Greater Healing](../items/consumables/potion-of-greater-healing.md) | [Potion of Greater Healing](../items/consumables/potion-of-greater-healing.md) | 2 | Always |
+| [Potion of Healing](../items/consumables/potion-of-healing.md) | [Potion of Healing](../items/consumables/potion-of-healing.md) | 3-5 | Always |
+| [Returning Pike](../equipment/weapons/returning-pike.md) | [Returning Pike](../equipment/weapons/returning-pike.md) | 1 | Always |
+| [Scroll of Revivify](../items/consumables/scroll-of-revivify.md) | [Scroll of Revivify](../items/consumables/scroll-of-revivify.md) | 3 | Always |
+| [Shovel (item)](../items/other/shovel-item.md) | [Shovel (item)](../items/other/shovel-item.md) | 1 | Always |
+| [Supply Pack](../items/consumables/supply-pack.md) | [Supply Pack](../items/consumables/supply-pack.md) | 2-3 | Always |
+| [Swiresy Shoes](../equipment/footwear/swiresy-shoes.md) | [Swiresy Shoes](../equipment/footwear/swiresy-shoes.md) | 1 | Always |
+| [Torch](../equipment/weapons/torch.md) | [Torch](../equipment/weapons/torch.md) | 3 | Always |
+| [War Pick +1](../equipment/weapons/war-pick-plus-1.md) | [War Pick +1](../equipment/weapons/war-pick-plus-1.md) | 1 | Always |
+| [Gold](../items/other/gold.md) [1] | [Gold](../items/other/gold.md) [1] | 200 - 1350 | Always |
 
 ### Goblin weapons
 
@@ -368,31 +368,31 @@ Grat tends his makeshift shop which is in the main area of the [Goblin Camp](htt
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Crude Mace](https://bg3.wiki/wiki/Crude_Mace) | [Crude Mace](https://bg3.wiki/wiki/Crude_Mace) | 1 | 2/10 |
-| [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow) | [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow) | 1 | 2/10 |
-| [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar) | [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar) | 1 | 2/10 |
-| [Makeshift Spear](https://bg3.wiki/wiki/Makeshift_Spear) | [Makeshift Spear](https://bg3.wiki/wiki/Makeshift_Spear) | 1 | 2/10 |
-| [Ritual Staff](https://bg3.wiki/wiki/Ritual_Staff) | [Ritual Staff](https://bg3.wiki/wiki/Ritual_Staff) | 1 | 2/10 |
+| [Crude Mace](../equipment/weapons/crude-mace.md) | [Crude Mace](../equipment/weapons/crude-mace.md) | 1 | 2/10 |
+| [Goblin Bow](../equipment/weapons/goblin-bow.md) | [Goblin Bow](../equipment/weapons/goblin-bow.md) | 1 | 2/10 |
+| [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md) | [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md) | 1 | 2/10 |
+| [Makeshift Spear](../equipment/weapons/makeshift-spear.md) | [Makeshift Spear](../equipment/weapons/makeshift-spear.md) | 1 | 2/10 |
+| [Ritual Staff](../equipment/weapons/ritual-staff.md) | [Ritual Staff](../equipment/weapons/ritual-staff.md) | 1 | 2/10 |
 
 ### Loot
 
-*Rolls once on the [Music Instrument Subtable](https://bg3.wiki/wiki/Music_Instrument_Subtable)*. *Consists of one roll each on the [Common Music Instrument Subtable](https://bg3.wiki/wiki/Common_Music_Instrument_Subtable) and [Rare Music Instrument Subtable](https://bg3.wiki/wiki/Rare_Music_Instrument_Subtable).*
+*Rolls once on the [Music Instrument Subtable](../items/tables/music-instrument-subtable.md)*. *Consists of one roll each on the [Common Music Instrument Subtable](../items/tables/common-music-instrument-subtable.md) and [Rare Music Instrument Subtable](../items/tables/rare-music-instrument-subtable.md).*
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Flute](https://bg3.wiki/wiki/Flute) | [Flute](https://bg3.wiki/wiki/Flute) | 1 | 1/3 |
-| [Hand Drum](https://bg3.wiki/wiki/Hand_Drum) | [Hand Drum](https://bg3.wiki/wiki/Hand_Drum) | 1 | 1/3 |
-| [Lute](https://bg3.wiki/wiki/Lute) | [Lute](https://bg3.wiki/wiki/Lute) | 1 | 1/3 |
+| [Flute](../items/other/flute.md) | [Flute](../items/other/flute.md) | 1 | 1/3 |
+| [Hand Drum](../items/other/hand-drum.md) | [Hand Drum](../items/other/hand-drum.md) | 1 | 1/3 |
+| [Lute](../items/other/lute.md) | [Lute](../items/other/lute.md) | 1 | 1/3 |
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Lute](https://bg3.wiki/wiki/Lute) | [Lute](https://bg3.wiki/wiki/Lute) | 1 | 1/3 |
-| [Lyre](https://bg3.wiki/wiki/Lyre) | [Lyre](https://bg3.wiki/wiki/Lyre) | 1 | 1/3 |
-| [Violin](https://bg3.wiki/wiki/Violin) | [Violin](https://bg3.wiki/wiki/Violin) | 1 | 1/3 |
+| [Lute](../items/other/lute.md) | [Lute](../items/other/lute.md) | 1 | 1/3 |
+| [Lyre](../items/other/lyre.md) | [Lyre](../items/other/lyre.md) | 1 | 1/3 |
+| [Violin](../items/other/violin.md) | [Violin](../items/other/violin.md) | 1 | 1/3 |
 
 ### Supplies
 
-*Rolls one or two times on the [Tiny Trader Table](https://bg3.wiki/wiki/Tiny_Trader_Table). Worth 5.0 [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) on average.*
+*Rolls one or two times on the [Tiny Trader Table](../items/tables/tiny-trader-table.md). Worth 5.0 [Camp Supplies](../items/consumables/camp-supplies.md) on average.*
 
 | Quantity | 1 | 2 |
 |---|---|---|
@@ -400,14 +400,14 @@ Grat tends his makeshift shop which is in the main area of the [Goblin Camp](htt
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Food Supply Table 2](https://bg3.wiki/wiki/Food_Supply_Table_2) | [Food Supply Table 2](https://bg3.wiki/wiki/Food_Supply_Table_2) | 1 | 1/5 |
-| [Food Supply Table 3](https://bg3.wiki/wiki/Food_Supply_Table_3) | [Food Supply Table 3](https://bg3.wiki/wiki/Food_Supply_Table_3) | 1 | 2/5 |
-| [Food Supply Table 4](https://bg3.wiki/wiki/Food_Supply_Table_4) | [Food Supply Table 4](https://bg3.wiki/wiki/Food_Supply_Table_4) | 1 | 2/5 |
+| [Food Supply Table 2](../items/tables/food-supply-table-2.md) | [Food Supply Table 2](../items/tables/food-supply-table-2.md) | 1 | 1/5 |
+| [Food Supply Table 3](../items/tables/food-supply-table-3.md) | [Food Supply Table 3](../items/tables/food-supply-table-3.md) | 1 | 2/5 |
+| [Food Supply Table 4](../items/tables/food-supply-table-4.md) | [Food Supply Table 4](../items/tables/food-supply-table-4.md) | 1 | 2/5 |
 
 Rolls 2-3 times on Supplies_Food_10, Supply_Alcohol
 
 ## Notes
 
-- Almost all of Grat's dialogue is different when speaking with a [drow](https://bg3.wiki/wiki/Drow) (or a character [disguised](https://bg3.wiki/wiki/Disguise_Self_(condition)) as such). He addresses the character as "your greatness" and is considerably more deferential.
+- Almost all of Grat's dialogue is different when speaking with a [drow](../races/drow.md) (or a character [disguised](../conditions/disguise-self-condition.md) as such). He addresses the character as "your greatness" and is considerably more deferential.
 
 1. ↑ Gold for a normal trader from levels 1 to 6

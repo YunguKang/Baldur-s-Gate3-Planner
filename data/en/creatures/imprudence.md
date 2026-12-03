@@ -31,15 +31,15 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -97,9 +97,9 @@ Medium
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -153,9 +153,9 @@ Medium
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -209,9 +209,9 @@ Medium
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -235,19 +235,19 @@ Medium
 
 `BG_Bandit`
 
-**Imprudence** is a [Human](https://bg3.wiki/wiki/Human) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). She is near the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks), as part of [Churg Elvek's](https://bg3.wiki/wiki/Churg_Elvek) mob, ready to bring [Volo](https://bg3.wiki/wiki/Volo) to "justice".
+**Imprudence** is a [Human](../races/human.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md). She is near the [Grey Harbour Docks](../locations/grey-harbour-docks.md), as part of [Churg Elvek's](churg-elvek.md) mob, ready to bring [Volo](volo.md) to "justice".
 
 ## Involvement
 
 ### Act Three
 
-When approaching the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry), the party can come across Churg Elvek and his mob, as well as Volo who is tied up to some [Smokepowder Barrels](https://bg3.wiki/wiki/Smokepowder_Barrel). Upon approaching, a cutscene plays out where Churg accusses Volo of harmful lies, conspiracies and fear mongering. The party can opt to intervene or simply draw their weapons after which Churg and his mob attack.
+When approaching the [Steel Watch Foundry](../locations/steel-watch-foundry.md), the party can come across Churg Elvek and his mob, as well as Volo who is tied up to some [Smokepowder Barrels](../items/consumables/smokepowder-barrel.md). Upon approaching, a cutscene plays out where Churg accusses Volo of harmful lies, conspiracies and fear mongering. The party can opt to intervene or simply draw their weapons after which Churg and his mob attack.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Warhammer](https://bg3.wiki/wiki/Warhammer)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Warhammer](../equipment/weapons/warhammer.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -255,16 +255,16 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Helmet](https://bg3.wiki/wiki/Helmet)
-- [Ring Mail Armour](https://bg3.wiki/wiki/Ring_Mail_Armour)
-- [Torch](https://bg3.wiki/wiki/Torch)
-- [Warhammer](https://bg3.wiki/wiki/Warhammer)
+- [Helmet](../equipment/headwear/helmet.md)
+- [Ring Mail Armour](../equipment/armour/ring-mail-armour.md)
+- [Torch](../equipment/weapons/torch.md)
+- [Warhammer](../equipment/weapons/warhammer.md)
 
 ### Allies
 
-- [Antinia the Goon](https://bg3.wiki/wiki/Antinia)
-- [Bully Gal Vharranne](https://bg3.wiki/wiki/Vharranne)
-- [Churg Elvek](https://bg3.wiki/wiki/Churg_Elvek)
-- [Dart Dirtwood](https://bg3.wiki/wiki/Dart_Dirtwood)
-- [Nobster](https://bg3.wiki/wiki/Nobster)
-- [Ruffian Ormo](https://bg3.wiki/wiki/Ormo)
+- [Antinia the Goon](antinia.md)
+- [Bully Gal Vharranne](vharranne.md)
+- [Churg Elvek](churg-elvek.md)
+- [Dart Dirtwood](dart-dirtwood.md)
+- [Nobster](nobster.md)
+- [Ruffian Ormo](ormo.md)

@@ -38,21 +38,21 @@ wiki_categories:
 
 ### Hometown
 
-[Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Szarr Palace](../locations/szarr-palace.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Vampire spawn](https://bg3.wiki/wiki/Vampire_spawn)
+[Vampire spawn](../races/vampire-spawn.md)
 
 - Balanced
 
@@ -108,9 +108,9 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Technical
 
@@ -134,7 +134,7 @@ wiki_categories:
 
 `BG_Commoner_Wealthy`
 
-**Dalyria** is a [Vampire Spawn](https://bg3.wiki/wiki/Vampire_Spawn) enslaved to [Cazador](https://bg3.wiki/wiki/Cazador_Szarr), and one of [Astarion's](https://bg3.wiki/wiki/Astarion) siblings.
+**Dalyria** is a [Vampire Spawn](https://bg3.wiki/wiki/Vampire_Spawn) enslaved to [Cazador](cazador-szarr.md), and one of [Astarion's](astarion.md) siblings.
 
 > “ There's a celebration being held in the palace of Cazador Szarr - why not join us? „
 
@@ -144,13 +144,13 @@ wiki_categories:
 
 Prior to being a spawn, she was a doctor, Physician General to the Parliament of Baldur's Gate. She believes that vampirism can be cured as any other disease can, and so sought youthful blood to try to overwhelm the vampirism infection.[1]
 
-She sought [Leon's](https://bg3.wiki/wiki/Leon) daughter, [Victoria](https://bg3.wiki/wiki/Victoria), brought her to the Szarr Palace and bit into her. However, Leon had placed a curse on Victoria as a means of protection, which was triggered when she was bitten. Cazador then found Dalyria, who was retching in reaction to tasting cursed blood, and dragged her away for disobeying the rules and drinking a thinking creature.[2]
+She sought [Leon's](leon.md) daughter, [Victoria](victoria.md), brought her to the Szarr Palace and bit into her. However, Leon had placed a curse on Victoria as a means of protection, which was triggered when she was bitten. Cazador then found Dalyria, who was retching in reaction to tasting cursed blood, and dragged her away for disobeying the rules and drinking a thinking creature.[2]
 
 ## Involvement
 
 ### Act Three
 
-Dalyria can first be encountered on the first floor of [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing), where she is hunting with [Pale Petras](https://bg3.wiki/wiki/Petras).[3] If Astarion is present, the three have a confrontation about Cazador and his intentions for the Black Mass ritual being held at the [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace).
+Dalyria can first be encountered on the first floor of [Fraygo's Flophouse](../locations/fraygos-flophouse.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md), where she is hunting with [Pale Petras](petras.md).[3] If Astarion is present, the three have a confrontation about Cazador and his intentions for the Black Mass ritual being held at the [Szarr Palace](../locations/szarr-palace.md).
 
 If Astarion is not present, the party can eavesdrop on their conversation:
 
@@ -161,29 +161,29 @@ If Astarion is not present, the party can eavesdrop on their conversation:
 
 Whether or not the check succeeds or fails, the party can interject by stating that they know Astarion or that they are interested in the 'party'. The spawn invite the party and then leave.
 
-She later can be encountered with the other spawn in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon), suspended and awaiting Cazador's ritual to finish. Like the other spawn, she can be spared or killed after the ritual, or allowed to be consumed as one of the ritual's sacrifices.
+She later can be encountered with the other spawn in [Cazador's Dungeon](../locations/cazadors-dungeon.md), suspended and awaiting Cazador's ritual to finish. Like the other spawn, she can be spared or killed after the ritual, or allowed to be consumed as one of the ritual's sacrifices.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Vampire_Spawn)) (Action)
+[Bite](../features/actions/bite-vampire-spawn.md) (Action)
 
-Sink your fangs into a target and [Sap](https://bg3.wiki/wiki/Blood-Sapped) its blood.
+Sink your fangs into a target and [Sap](../conditions/blood-sapped.md) its blood.
 
 Subsequent attacks that sap blood will further reduce the target's maximum hit points.
 
 - Melee: 1.5 m (5 ft)
 
-[Claws](https://bg3.wiki/wiki/Claws_(action)) (Action)
+[Claws](../features/actions/claws-action.md) (Action)
 
 Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Vampire_Spawn)) (Action)
+[Multiattack](../features/actions/multiattack-vampire-spawn.md) (Action)
 
-Aim multiple attacks at a target. Each attack deals 2d4 [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+Aim multiple attacks at a target. Each attack deals 2d4 [Slashing](../core-rules/damage-types/slashing.md) damage.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
@@ -200,7 +200,7 @@ Aim multiple attacks at a target. Each attack deals 2d4 [Slashing](https://bg3.w
 [5]
 
 -
-  - **Pale Petras**: Do you think [the master](https://bg3.wiki/wiki/Cazador) plans to expand his territory? Take [Candlekeep](https://bg3.wiki/wiki/Candlekeep) - maybe even [Amn](https://bg3.wiki/wiki/Amn)?
+  - **Pale Petras**: Do you think [the master](cazador-szarr.md) plans to expand his territory? Take [Candlekeep](../lore/candlekeep.md) - maybe even [Amn](../lore/amn.md)?
 -
   - **Dalyria**: Oh, I'm sure he has plans. But I wouldn't dare guess at them.
 
@@ -209,21 +209,21 @@ Aim multiple attacks at a target. Each attack deals 2d4 [Slashing](https://bg3.w
 -
   - **Dalyria**: Haven't we lingered long enough? We should return for the ceremony.
 -
-  - **Pale Petras**: We have time - [the runaway](https://bg3.wiki/wiki/Astarion) is still missing, after all. Nothing happens until he's found.
+  - **Pale Petras**: We have time - [the runaway](astarion.md) is still missing, after all. Nothing happens until he's found.
 
 ## Related quests
 
-- [Call of the Blood](https://bg3.wiki/wiki/Call_of_the_Blood)
-- [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+- [Call of the Blood](../quests/call-of-the-blood.md)
+- [The Pale Elf](../quests/the-pale-elf.md)
 
 ## Related literature
 
-- [Dalyria's Journal](https://bg3.wiki/wiki/Dalyria%27s_Journal)
+- [Dalyria's Journal](../items/books/dalyrias-journal.md)
 
 ## Notes and references
 
 1. ↑ Dalyria's Journal
-2. ↑ Victoria's [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) dialogue.
-3. ↑ Pale Petras and Dalyria vanish if they are affected by [Lathander's Light](https://bg3.wiki/wiki/Lathander%27s_Light) due to their [Sunlight Hypersensitivity](https://bg3.wiki/wiki/Sunlight_Hypersensitivity). This happens even if the player character is currently using a ranged weapon as long as the [The Blood of Lathander](https://bg3.wiki/wiki/The_Blood_of_Lathander) is equipped in their melee weapon slot.
+2. ↑ Victoria's [Speak with Dead](../spells/level-3/speak-with-dead.md) dialogue.
+3. ↑ Pale Petras and Dalyria vanish if they are affected by [Lathander's Light](../features/passive/lathanders-light.md) due to their [Sunlight Hypersensitivity](../features/passive/sunlight-hypersensitivity.md). This happens even if the player character is currently using a ranged weapon as long as the [The Blood of Lathander](../equipment/weapons/the-blood-of-lathander.md) is equipped in their melee weapon slot.
 4. ↑ Dialogue file: [Act3/Wyrm/WYR_VampireSpawns_NoAstarion](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_VampireSpawns_NoAstarion.html)
 5. ↑ 5.0 5.1 5.2 Dialogue file: [Act3/Wyrm/WYR_VampireSpawns_AD_DalyriaAndPetras](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_VampireSpawns_AD_DalyriaAndPetras.html)

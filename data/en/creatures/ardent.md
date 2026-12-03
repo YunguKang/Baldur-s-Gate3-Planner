@@ -31,11 +31,11 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 - Balanced
 - Explorer
@@ -77,8 +77,8 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 
 ## Explorer Difficulty Stats
 
@@ -116,8 +116,8 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 
 ## Tactician Difficulty Stats
 
@@ -155,10 +155,10 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Potent Cantrip**](https://bg3.wiki/wiki/Potent_Cantrip)Enemies succeeding a [saving throw](https://bg3.wiki/wiki/Saving_throw) against a cantrip still take half the damage.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Potent Cantrip**](../features/passive/potent-cantrip.md)Enemies succeeding a [saving throw](../core-rules/saving-throws.md) against a cantrip still take half the damage.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 
 ## Technical
 
@@ -166,46 +166,46 @@ Medium
 
 `Githyanki_IntelligenceOfficer`
 
-**Githyanki ardents** are a [class-like](https://bg3.wiki/wiki/Class) archetype of [githyanki](https://bg3.wiki/wiki/Githyanki) [NPC](https://bg3.wiki/wiki/NPC) encountered in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek). Mages that specialize in psionic combat, ardents are the purest githyanki spellcasters encountered in the game.
+**Githyanki ardents** are a [class-like](../classes/classes.md) archetype of [githyanki](../races/githyanki.md) [NPC](../core-rules/non-player-characters.md) encountered in [Crèche Y'llek](../locations/creche-yllek.md). Mages that specialize in psionic combat, ardents are the purest githyanki spellcasters encountered in the game.
 
 ## Combat
 
 ### Attacks and actions
 
-Ardents wield a [Githyanki Shortsword](https://bg3.wiki/wiki/Githyanki_Shortsword), though they will always prefer casting a cantrip over swinging their sword, unless forced by [silence](https://bg3.wiki/wiki/Silence). Despite this reluctance for swordsmanship, they also benefit from an [extra attack](https://bg3.wiki/wiki/Extra_Attack).
+Ardents wield a [Githyanki Shortsword](../equipment/weapons/githyanki-shortsword.md), though they will always prefer casting a cantrip over swinging their sword, unless forced by [silence](../spells/level-2/silence.md). Despite this reluctance for swordsmanship, they also benefit from an [extra attack](../features/passive/extra-attack.md).
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Githyanki Shortsword](https://bg3.wiki/wiki/Githyanki_Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Githyanki Shortsword](../equipment/weapons/githyanki-shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Psychic Rend](https://bg3.wiki/wiki/Psychic_Rend) (Action)
+[Psychic Rend](../spells/level-0/psychic-rend.md) (Action)
 
-Reach into an enemy's mind. Tear it to pieces and inflict [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Intelligence](https://bg3.wiki/wiki/Intelligence) and [Wisdom](https://bg3.wiki/wiki/Wisdom) [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Reach into an enemy's mind. Tear it to pieces and inflict [Disadvantage](../core-rules/advantage.md) on [Intelligence](../core-rules/abilities/intelligence.md) and [Wisdom](../core-rules/abilities/wisdom.md) [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Mirror Image](https://bg3.wiki/wiki/Mirror_Image) (Action + Level 2 Spell Slot)
+[Mirror Image](../spells/level-2/mirror-image.md) (Action + Level 2 Spell Slot)
 
-Create 3 illusory duplicates of yourself to distract attackers. Each duplicate increases your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 3.
+Create 3 illusory duplicates of yourself to distract attackers. Each duplicate increases your [Armour Class](../core-rules/armour-class.md) by 3.
 
 Whenever you successfully evade an attack, one of the duplicates disappears.
 
 - Range: Self
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Sleep](https://bg3.wiki/wiki/Sleep) (Action + Level 1 Spell Slot)
+[Sleep](../spells/level-1/sleep.md) (Action + Level 1 Spell Slot)
 
-Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](https://bg3.wiki/wiki/Hit_Points).
+Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](../core-rules/hit-points.md).
 
 - Range: 18 m (60 ft)
 
@@ -213,9 +213,9 @@ Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Po
 
 ### Crèche Y'llek
 
-- [Ardent G'nuril](https://bg3.wiki/wiki/G%27nuril)
-- [Ardent Jhe'rezath](https://bg3.wiki/wiki/Jhe%27rezath)
-- [Ardent Kur'ashk](https://bg3.wiki/wiki/Kur%27ashk)
-- [Ardent Lin'a'an](https://bg3.wiki/wiki/Lin%27a%27an)
-- [Ardent Qu'th](https://bg3.wiki/wiki/Qu%27th)
-- [Ardent Vraalsith](https://bg3.wiki/wiki/Vraalsith)
+- [Ardent G'nuril](gnuril.md)
+- [Ardent Jhe'rezath](jherezath.md)
+- [Ardent Kur'ashk](kurashk.md)
+- [Ardent Lin'a'an](linaan.md)
+- [Ardent Qu'th](quth.md)
+- [Ardent Vraalsith](vraalsith.md)

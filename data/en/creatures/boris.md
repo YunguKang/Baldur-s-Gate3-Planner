@@ -30,21 +30,21 @@ wiki_categories:
 
 ### Faction
 
-[Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+[Circus of the Last Days](../locations/circus-of-the-last-days.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -102,7 +102,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -156,7 +156,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -210,7 +210,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -226,31 +226,31 @@ wiki_categories:
 
 `WYR_Circus_Skeletons`
 
-**Boris** is a named [Skeleton](https://bg3.wiki/wiki/Skeleton) employed in the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Boris** is a named [Skeleton](../races/skeleton.md) employed in the [Circus of the Last Days](../locations/circus-of-the-last-days.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ And Boris, BORIS. Put some sensuality into those lovely hip bones! I know you have it in you. Step. It. Up. „
 
-— [Lucretious](https://bg3.wiki/wiki/Lucretious), on Boris
+— [Lucretious](lucretious.md), on Boris
 
 ## Involvement
 
 ### Act Three
 
-Boris was likely raised by [Lucretious](https://bg3.wiki/wiki/Lucretious) to perform duties for the circus. The party can talk to him, but he does not respond.
+Boris was likely raised by [Lucretious](lucretious.md) to perform duties for the circus. The party can talk to him, but he does not respond.
 
 ## Combat
 
 ### Attacks and actions
 
-[Acid Splash](https://bg3.wiki/wiki/Acid_Splash) (Action)
+[Acid Splash](../spells/level-0/acid-splash.md) (Action)
 
 Throw a bubble of acid that damages each creature it hits.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
 ### Loot
 
-- [Bone](https://bg3.wiki/wiki/Bone)
-- [Quill](https://bg3.wiki/wiki/Quill)
+- [Bone](../items/other/bone.md)
+- [Quill](../items/other/quill.md)

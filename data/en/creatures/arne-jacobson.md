@@ -38,15 +38,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -88,7 +88,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -126,7 +126,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -164,7 +164,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -180,7 +180,7 @@ Male
 
 `Human_Commoner`
 
-**Arne Jacobson** is an unhappy [human](https://bg3.wiki/wiki/Human) refugee in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Arne Jacobson** is an unhappy [human](../races/human.md) refugee in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ I thought it'd be different here - that people would help us. „
 
@@ -190,7 +190,7 @@ Male
 
 ### Act Three
 
-Arne is just outside the entrance to the [Rivington General](https://bg3.wiki/wiki/Rivington_General) with [Belron Strongstep](https://bg3.wiki/wiki/Belron_Strongstep). He is complaining to Belron about the unreasonably high cost to pass the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) to enter [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), where he had hoped to find safety. Belron attempts to reassure Arne with various alternative options such as pawning his wife's ring.
+Arne is just outside the entrance to the [Rivington General](../locations/rivington-general.md) with [Belron Strongstep](belron-strongstep.md). He is complaining to Belron about the unreasonably high cost to pass the [South Span Checkpoint](../locations/south-span-checkpoint.md) to enter [Baldur's Gate](../locations/baldurs-gate.md), where he had hoped to find safety. Belron attempts to reassure Arne with various alternative options such as pawning his wife's ring.
 
 ## Idle banter
 

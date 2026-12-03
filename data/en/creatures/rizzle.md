@@ -36,15 +36,15 @@ Rizzle
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 - Balanced
 - Explorer
@@ -95,8 +95,8 @@ Rizzle
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -142,8 +142,8 @@ Rizzle
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -189,9 +189,9 @@ Rizzle
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -237,9 +237,9 @@ Rizzle
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -263,7 +263,7 @@ Rizzle
 
 `GOB_Goblin_Generic`
 
-**Rizzle**, named in-game as **Goblin Brawler**, is a goblin brawler who greets the party if they enter the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) from the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Rizzle**, named in-game as **Goblin Brawler**, is a goblin brawler who greets the party if they enter the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) from the [Mountain Pass](../locations/mountain-pass.md) during [Act Two](../quests/acts/act-two.md).
 
 > “ Don't stick about. A torch will keep you safe - more or less. „
 
@@ -273,19 +273,19 @@ Rizzle
 
 ### Act Two
 
-Rizzle meets the party if they enter the Shadow-Cursed Lands through the Mountain Pass. She assumes the party are True Souls and asks them to grab a torch and move to meet up with the convoy, beginning [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy).
+Rizzle meets the party if they enter the Shadow-Cursed Lands through the Mountain Pass. She assumes the party are True Souls and asks them to grab a torch and move to meet up with the convoy, beginning [Follow the Convoy](../quests/follow-the-convoy.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -293,11 +293,11 @@ Throws a sharp stone at a foe.
 
 ### Loot
 
-- [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+- [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 ## Speak with Dead
 
-If the party leaves the area and comes back, they find Rizzle dead on the floor. [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) can then be used on her corpse to find out more information.
+If the party leaves the area and comes back, they find Rizzle dead on the floor. [Speak with Dead](../spells/level-3/speak-with-dead.md) can then be used on her corpse to find out more information.
 
 [1]
 

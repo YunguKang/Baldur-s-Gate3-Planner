@@ -42,15 +42,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Bugbear](https://bg3.wiki/wiki/Bugbear)
+[Bugbear](../races/bugbear.md)
 
 - Balanced
 - Explorer
@@ -108,9 +108,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -164,9 +164,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -220,10 +220,10 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Savage Attacker**](https://bg3.wiki/wiki/Savage_Attacker)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -247,7 +247,7 @@ Male
 
 `COL_Barracks_SkullLasher`
 
-**Hairy Henry** is a member of the [Cult of Myrkul](https://bg3.wiki/wiki/Cult_of_Myrkul) in the sanctum north of the Barracks in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony).
+**Hairy Henry** is a member of the [Cult of Myrkul](https://bg3.wiki/wiki/Cult_of_Myrkul) in the sanctum north of the Barracks in the [Mind Flayer Colony](../locations/mind-flayer-colony.md).
 
 > “ Heed the Mistress. She is blessed. „
 
@@ -255,7 +255,7 @@ Male
 
 ## Involvement
 
-Henry is being rallied by [Kressa Bonedaughter](https://bg3.wiki/wiki/Kressa_Bonedaughter) along with his fellow cultists [Ironfinger](https://bg3.wiki/wiki/Ironfinger) and [Maghtew Budj](https://bg3.wiki/wiki/Maghtew_Budj). On approaching, Kressa casts [Myrkul's Gift](https://bg3.wiki/wiki/Myrkul%27s_Gift), which gives her and the other cultists 10 temporary hitpoints.
+Henry is being rallied by [Kressa Bonedaughter](kressa-bonedaughter.md) along with his fellow cultists [Ironfinger](ironfinger.md) and [Maghtew Budj](maghtew-budj.md). On approaching, Kressa casts [Myrkul's Gift](../conditions/myrkuls-gift.md), which gives her and the other cultists 10 temporary hitpoints.
 
 Henry attacks along with the other followers in the barracks if combat is initiated through dialogue with Kressa or if he is attacked.
 
@@ -265,51 +265,51 @@ If left alone, he moves to his room in the south-western part of the barracks, g
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Flail of Myrkul](https://bg3.wiki/wiki/Flail_of_Myrkul)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Flail of Myrkul](../equipment/weapons/flail-of-myrkul.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) (Action + Level 1 Spell Slot)
+[Ray of Sickness](../spells/level-1/ray-of-sickness.md) (Action + Level 1 Spell Slot)
 
-Possibly [Poisons](https://bg3.wiki/wiki/Poisoned) the target.
+Possibly [Poisons](../conditions/poisoned.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Shield](https://bg3.wiki/wiki/Shield_(spell)) (Reaction + Level 1 Spell Slot)
+[Shield](../spells/level-1/shield-spell.md) (Reaction + Level 1 Spell Slot)
 
-When you are about to be hit by an enemy, use your [Reaction](https://bg3.wiki/wiki/Reaction) to increase your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 5. You also take no damage from [Magic Missile](https://bg3.wiki/wiki/Magic_Missile). These effects last until the start of your next turn.
+When you are about to be hit by an enemy, use your [Reaction](../core-rules/resources.md) to increase your [Armour Class](../core-rules/armour-class.md) by 5. You also take no damage from [Magic Missile](../spells/level-1/magic-missile.md). These effects last until the start of your next turn.
 
 - Range: Self
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Javelin](https://bg3.wiki/wiki/Javelin)
+[Throw](../features/actions/throw.md) (Action) – [Javelin](../equipment/weapons/javelin.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
 ### Allies
 
-- [Ironfinger](https://bg3.wiki/wiki/Ironfinger)
-- [Kressa Bonedaughter](https://bg3.wiki/wiki/Kressa_Bonedaughter)
-- [Maghtew Budj](https://bg3.wiki/wiki/Maghtew_Budj)
+- [Ironfinger](ironfinger.md)
+- [Kressa Bonedaughter](kressa-bonedaughter.md)
+- [Maghtew Budj](maghtew-budj.md)
 
 ### Loot
 
-- [Flail of Myrkul](https://bg3.wiki/wiki/Flail_of_Myrkul)
+- [Flail of Myrkul](../equipment/weapons/flail-of-myrkul.md)
 
 ## Related items
 
-- [Hairy Henry's Journal](https://bg3.wiki/wiki/Hairy_Henry%27s_Journal)
+- [Hairy Henry's Journal](../items/books/hairy-henrys-journal.md)

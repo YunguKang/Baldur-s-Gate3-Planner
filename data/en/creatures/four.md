@@ -35,25 +35,25 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ### Hometown
 
-[Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp)
+[Goblin Camp](../locations/goblin-camp.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 - Balanced
 - Explorer
@@ -107,8 +107,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -158,8 +158,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -209,9 +209,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -235,7 +235,7 @@ Male
 
 `GOB_Goblin_Kid_Looter`
 
-**Four** is a goblin child in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp).
+**Four** is a goblin child in the [Goblin Camp](../locations/goblin-camp.md).
 
 > “ You look like you think you're hard. Mess with us, and you'll end up like this bleeder. „
 
@@ -245,15 +245,15 @@ Male
 
 ### Act One
 
-Four is on the eastern most side of the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) near the cliff where [Brawler Rancer](https://bg3.wiki/wiki/Rancer) is stationed. He stands over the corpse of a dead adventurer along with two other goblin children, [Five](https://bg3.wiki/wiki/Five), and [Eight](https://bg3.wiki/wiki/Eight).[1][2] Despite his age, he proves to be overly aggressive, doling out threats to everyone who initiates conversation.
+Four is on the eastern most side of the [Goblin Camp](../locations/goblin-camp.md) near the cliff where [Brawler Rancer](rancer.md) is stationed. He stands over the corpse of a dead adventurer along with two other goblin children, [Five](five.md), and [Eight](eight.md).[1][2] Despite his age, he proves to be overly aggressive, doling out threats to everyone who initiates conversation.
 
-If the talking party member has [War Paint](https://bg3.wiki/wiki/War_Paint) on their face, Four comments that they smell like they have been *"kissin' a worg's backside"*.
+If the talking party member has [War Paint](../conditions/war-paint.md) on their face, Four comments that they smell like they have been *"kissin' a worg's backside"*.
 
 ## Loot
 
-- [Potion of Speed](https://bg3.wiki/wiki/Potion_of_Speed)
+- [Potion of Speed](../items/consumables/potion-of-speed.md)
 
 ## Notes and references
 
-1. ↑ Four, Five, and Eight immediately escape without joining the fight when attacked, though they can still be killed during their escape. This is a rare exception to the game's standard treatment of minor NPCs; human and tiefling children can only be [Knocked Out](https://bg3.wiki/wiki/Knocked_Out), and any narrative deaths they suffer (such as during the [Raid on the Emerald Grove](https://bg3.wiki/wiki/Raid_the_Emerald_Grove)) occur strictly off-screen.
-2. ↑ As a Small Humanoid of 10 kg, Four's corpse is one of the lightest that can be used for both [Fungal Infestation](https://bg3.wiki/wiki/Fungal_Infestation) and [Animate Dead](https://bg3.wiki/wiki/Animate_Dead).
+1. ↑ Four, Five, and Eight immediately escape without joining the fight when attacked, though they can still be killed during their escape. This is a rare exception to the game's standard treatment of minor NPCs; human and tiefling children can only be [Knocked Out](../conditions/knocked-out.md), and any narrative deaths they suffer (such as during the [Raid on the Emerald Grove](../quests/raid-the-emerald-grove.md)) occur strictly off-screen.
+2. ↑ As a Small Humanoid of 10 kg, Four's corpse is one of the lightest that can be used for both [Fungal Infestation](../features/actions/fungal-infestation.md) and [Animate Dead](../spells/level-3/animate-dead.md).

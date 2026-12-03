@@ -36,33 +36,33 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Guisarmier](https://bg3.wiki/wiki/Flaming_Fist_Guisarmier)
+[Flaming Fist Guisarmier](flaming-fist-guisarmier.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -120,11 +120,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Explorer Difficulty Stats
 
@@ -178,11 +178,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Tactician Difficulty Stats
 
@@ -236,11 +236,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Technical
 
@@ -264,7 +264,7 @@ Male
 
 `BG_Guard`
 
-**Fist Ernestus** is a [human](https://bg3.wiki/wiki/Human) [fighter](https://bg3.wiki/wiki/Fighter) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He is on the streets of the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist Ernestus** is a [human](../races/human.md) [fighter](../classes/fighter.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). He is on the streets of the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ If this lot have got a problem with the Gazette they should take it up with the editor, not make a scene in the streets. „
 
@@ -274,9 +274,9 @@ Male
 
 ### Act Three
 
-Ernestus patrols the streets of Lower City. He is at X: 43 Y: -71, arguing with a group of Baldurians ([Saer Frunilla](https://bg3.wiki/wiki/Frunilla), [Wuloona Dor](https://bg3.wiki/wiki/Wuloona_Dor), [Porter Juxon](https://bg3.wiki/wiki/Juxon), and [Bliggerillo](https://bg3.wiki/wiki/Bliggerillo)). They are slandering aloud the contents of latest issues of the *[Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette)* and blaming the newspaper (and [Gortash](https://bg3.wiki/wiki/Enver_Gortash) as well) for sweeping under the rug obvious crimes that happen in the city.
+Ernestus patrols the streets of Lower City. He is at X: 43 Y: -71, arguing with a group of Baldurians ([Saer Frunilla](frunilla.md), [Wuloona Dor](wuloona-dor.md), [Porter Juxon](juxon.md), and [Bliggerillo](bliggerillo.md)). They are slandering aloud the contents of latest issues of the *[Baldur's Mouth Gazette](../items/other/baldurs-mouth-gazette.md)* and blaming the newspaper (and [Gortash](enver-gortash.md) as well) for sweeping under the rug obvious crimes that happen in the city.
 
-Ernestus's reaction to the player character might differ depending on the contents of the article printed about them in the Baldur's Mouth Gazette (or neither printed at all), as an outcome for [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses) quest. Also, he might notice if a party member tries to break in and enter any restricted areas nearby (e.g., [Old Jol's house](https://bg3.wiki/wiki/Old_Jol%27s) or the backdoor of the [Nortale's Hostel](https://bg3.wiki/wiki/Nortale%27s_Hostel)), and react accordingly.
+Ernestus's reaction to the player character might differ depending on the contents of the article printed about them in the Baldur's Mouth Gazette (or neither printed at all), as an outcome for [Stop the Presses](../quests/stop-the-presses.md) quest. Also, he might notice if a party member tries to break in and enter any restricted areas nearby (e.g., [Old Jol's house](../locations/old-jols.md) or the backdoor of the [Nortale's Hostel](../locations/nortales-hostel.md)), and react accordingly.
 
 If Gortash is defeated, Ernestus and the rest of the group disperse and are are not seen again.
 
@@ -284,13 +284,13 @@ If Gortash is defeated, Ernestus and the rest of the group disperse and are are 
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Halberd](https://bg3.wiki/wiki/Halberd)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Halberd](../equipment/weapons/halberd.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sweeping Attack](https://bg3.wiki/wiki/Sweeping_Attack) (Action + Superiority Die)
+[Sweeping Attack](../features/actions/sweeping-attack.md) (Action + Superiority Die)
 
 Swing your weapon in a rapid, sweeping arc to attack multiple enemies at once. Roll your superiority die for damage.
 
@@ -298,9 +298,9 @@ Swing your weapon in a rapid, sweeping arc to attack multiple enemies at once. R
 
 ### Loot
 
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Flaming Fist Helmet](https://bg3.wiki/wiki/Flaming_Fist_Helmet)
-- [Halberd](https://bg3.wiki/wiki/Halberd)
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Flaming Fist Helmet](../equipment/headwear/flaming-fist-helmet.md)
+- [Halberd](../equipment/weapons/halberd.md)
 
 ## Idle banter
 

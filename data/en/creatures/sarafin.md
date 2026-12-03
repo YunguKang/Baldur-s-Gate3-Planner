@@ -39,15 +39,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
@@ -93,9 +93,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -133,9 +133,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -173,9 +173,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -191,7 +191,7 @@ Female
 
 `Elf_Commoner`
 
-**Sarafin** is an [elven](https://bg3.wiki/wiki/Elven) adventurer. She is meeting up with her group in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Sarafin** is an [elven](https://bg3.wiki/wiki/Elven) adventurer. She is meeting up with her group in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ If you've ever considered bathing in the Chionthar, don't. I tried it once, and came out dirtier than I was when I went in. „
 
@@ -201,7 +201,7 @@ Female
 
 ### Act Three
 
-Sarafin is between the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) and the [Rivington General](https://bg3.wiki/wiki/Rivington_General) talking to the rest of her adventuring group [Quinara](https://bg3.wiki/wiki/Quinara), [Yonks](https://bg3.wiki/wiki/Yonks), and [Zog](https://bg3.wiki/wiki/Zog) about whether to stay or go. Sarafin wants to stay the night for the comfortable beds, but Zog reminds her that the [Absolute](https://bg3.wiki/wiki/Absolute) is on its way to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Sarafin is between the [Circus of the Last Days](../locations/circus-of-the-last-days.md) and the [Rivington General](../locations/rivington-general.md) talking to the rest of her adventuring group [Quinara](quinara.md), [Yonks](yonks.md), and [Zog](zog.md) about whether to stay or go. Sarafin wants to stay the night for the comfortable beds, but Zog reminds her that the [Absolute](../unsorted/absolute.md) is on its way to [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Idle banter
 

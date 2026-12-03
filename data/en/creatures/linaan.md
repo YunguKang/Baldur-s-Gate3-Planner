@@ -33,25 +33,25 @@ Male
 
 ### Faction
 
-[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+[Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Archetype
 
-[Ardent](https://bg3.wiki/wiki/Ardent)
+[Ardent](ardent.md)
 
 - Balanced
 - Explorer
@@ -109,8 +109,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -164,8 +164,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -219,10 +219,10 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Potent Cantrip**](https://bg3.wiki/wiki/Potent_Cantrip)Enemies succeeding a [saving throw](https://bg3.wiki/wiki/Saving_throw) against a cantrip still take half the damage.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Potent Cantrip**](../features/passive/potent-cantrip.md)Enemies succeeding a [saving throw](../core-rules/saving-throws.md) against a cantrip still take half the damage.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 
 ## Technical
 
@@ -246,7 +246,7 @@ Male
 
 `CRE_Supplies_Gith_NPC`
 
-**Ardent Lin'a'an** is a githyanki ardent and member of [Inquisitor W'wargaz's](https://bg3.wiki/wiki/W%27wargaz) retinue in [Act One](https://bg3.wiki/wiki/Act_One).
+**Ardent Lin'a'an** is a githyanki ardent and member of [Inquisitor W'wargaz's](wwargaz.md) retinue in [Act One](../quests/acts/act-one.md).
 
 > “ I find an operation runs much more efficiently under... *proper* observation. „
 
@@ -256,46 +256,46 @@ Male
 
 ### Act One
 
-Lin'a'an arrived at the Crèche with [Inquisitor W'wargaz](https://bg3.wiki/wiki/W%27wargaz), who was sent to locate and retrieve the mystical ultimate weapon against *ghaik*. While the search continues, Lin'a'an accompanies the Crèche guards at the [Rosymorn Monastery Basement entrance](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Monastery_Basement_Entrance).
+Lin'a'an arrived at the Crèche with [Inquisitor W'wargaz](wwargaz.md), who was sent to locate and retrieve the mystical ultimate weapon against *ghaik*. While the search continues, Lin'a'an accompanies the Crèche guards at the [Rosymorn Monastery Basement entrance](../locations/creche-yllek.md).
 
-When the party enter the Crèche, [Warrior Khunaruth](https://bg3.wiki/wiki/Khunaruth) and Lin'a'an are arguing about the Inquisition's presence in the area. Lin'a'an scolds the Crèche githyanki for their negligence and lack of results in producing the weapon.
+When the party enter the Crèche, [Warrior Khunaruth](khunaruth.md) and Lin'a'an are arguing about the Inquisition's presence in the area. Lin'a'an scolds the Crèche githyanki for their negligence and lack of results in producing the weapon.
 
-Lin'a'an and the other guards become hostile if the party fail to explain their infiltration into the Crèche or if they progress far enough in [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior).
+Lin'a'an and the other guards become hostile if the party fail to explain their infiltration into the Crèche or if they progress far enough in [The Githyanki Warrior](../quests/the-githyanki-warrior.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Githyanki Shortsword](https://bg3.wiki/wiki/Githyanki_Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Githyanki Shortsword](../equipment/weapons/githyanki-shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Psychic Rend](https://bg3.wiki/wiki/Psychic_Rend) (Action)
+[Psychic Rend](../spells/level-0/psychic-rend.md) (Action)
 
-Reach into an enemy's mind. Tear it to pieces and inflict [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Intelligence](https://bg3.wiki/wiki/Intelligence) and [Wisdom](https://bg3.wiki/wiki/Wisdom) [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Reach into an enemy's mind. Tear it to pieces and inflict [Disadvantage](../core-rules/advantage.md) on [Intelligence](../core-rules/abilities/intelligence.md) and [Wisdom](../core-rules/abilities/wisdom.md) [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Sleep](https://bg3.wiki/wiki/Sleep) (Action + Level 1 Spell Slot) – [Scroll of Sleep](https://bg3.wiki/wiki/Scroll_of_Sleep)
+[Sleep](../spells/level-1/sleep.md) (Action + Level 1 Spell Slot) – [Scroll of Sleep](../items/consumables/scroll-of-sleep.md)
 
-Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](https://bg3.wiki/wiki/Hit_Points).
+Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](../core-rules/hit-points.md).
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Githyanki Shortsword](https://bg3.wiki/wiki/Githyanki_Shortsword)
-- [Key (Crèche Main Entrance Secondary)](https://bg3.wiki/wiki/Key_(Cr%C3%A8che_Main_Entrance_Secondary))
-- [Scroll of Sleep](https://bg3.wiki/wiki/Scroll_of_Sleep) (if unused)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Githyanki Shortsword](../equipment/weapons/githyanki-shortsword.md)
+- [Key (Crèche Main Entrance Secondary)](../items/other/key-creche-main-entrance-secondary.md)
+- [Scroll of Sleep](../items/consumables/scroll-of-sleep.md) (if unused)
+- [Simple Robe](../equipment/armour/simple-robe.md)

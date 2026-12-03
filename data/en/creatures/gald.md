@@ -33,25 +33,25 @@ wiki_categories:
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Sapper](https://bg3.wiki/wiki/Goblin_Sapper)
+[Goblin Sapper](goblin-sapper.md)
 
 - Balanced
 - Explorer
@@ -109,12 +109,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Death Wish**](https://bg3.wiki/wiki/Death_Wish)• Creature carries a powder keg. It could explode at any moment.
+- [**Death Wish**](../conditions/death-wish.md)• Creature carries a powder keg. It could explode at any moment.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -168,12 +168,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Death Wish**](https://bg3.wiki/wiki/Death_Wish)• Creature carries a powder keg. It could explode at any moment.
+- [**Death Wish**](../conditions/death-wish.md)• Creature carries a powder keg. It could explode at any moment.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -227,14 +227,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Death Wish**](https://bg3.wiki/wiki/Death_Wish)• Creature carries a powder keg. It could explode at any moment.
+- [**Death Wish**](../conditions/death-wish.md)• Creature carries a powder keg. It could explode at any moment.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Mobile: Evade Difficult Terrain**](https://bg3.wiki/wiki/Mobile:_Evade_Difficult_Terrain)When you [Dash](https://bg3.wiki/wiki/Dash), [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)) doesn't slow you down.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Mobile: Evade Difficult Terrain**](../features/passive/mobile-evade-difficult-terrain.md)When you [Dash](../features/actions/dash.md), [Difficult Terrain](../conditions/difficult-terrain.md) doesn't slow you down.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -250,7 +250,7 @@ wiki_categories:
 
 `GOB_GoblinSapper`
 
-**Sapper Gald** is a [goblin sapper](https://bg3.wiki/wiki/Goblin_Sapper) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Sapper Gald** is a [goblin sapper](goblin-sapper.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Let's just keep out of her way. She's smiling. I get scared when she smiles. „
 
@@ -260,19 +260,19 @@ wiki_categories:
 
 ### Act One
 
-Gald only appears if [Minthara](https://bg3.wiki/wiki/Minthara) launches a raid on the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove). If Minthara learns of the Grove's location such as through the party, [Liam's](https://bg3.wiki/wiki/Liam) interrogation, or [Sazza](https://bg3.wiki/wiki/Sazza), she gathers a group of goblins to attack the sanctuary. Gald does not appear in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) and is only encountered during this raid. As a sapper, Gald's only purpose is to act as a suicide bomber against enemy targets.
+Gald only appears if [Minthara](minthara.md) launches a raid on the [Emerald Grove](../locations/emerald-grove.md). If Minthara learns of the Grove's location such as through the party, [Liam's](liam.md) interrogation, or [Sazza](sazza.md), she gathers a group of goblins to attack the sanctuary. Gald does not appear in the [Goblin Camp](../locations/goblin-camp.md) and is only encountered during this raid. As a sapper, Gald's only purpose is to act as a suicide bomber against enemy targets.
 
 ## Combat
 
 ### Attacks and actions
 
-[Dash](https://bg3.wiki/wiki/Dash) (Action)
+[Dash](../features/actions/dash.md) (Action)
 
-Cover more distance this turn: double your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [Movement Speed](../core-rules/resources.md).
 
 - Range: Self
 
-[Detonate](https://bg3.wiki/wiki/Detonate) (Action)
+[Detonate](../features/actions/detonate.md) (Action)
 
 Blow up the powder keg on your back, damaging all nearby creatures and objects.
 
@@ -282,4 +282,4 @@ Doesn't affect creatures that have total cover from you.
 
 ## Related quests
 
-- [Raid the Emerald Grove](https://bg3.wiki/wiki/Raid_the_Emerald_Grove)
+- [Raid the Emerald Grove](../quests/raid-the-emerald-grove.md)

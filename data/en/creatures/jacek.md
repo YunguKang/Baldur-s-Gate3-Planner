@@ -28,29 +28,29 @@ wiki_categories:
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ### Family
 
-[Molly](https://bg3.wiki/wiki/Molly) *(daughter)*
+[Molly](molly.md) *(daughter)*
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -104,11 +104,11 @@ wiki_categories:
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -158,11 +158,11 @@ wiki_categories:
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -212,11 +212,11 @@ wiki_categories:
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -240,29 +240,29 @@ wiki_categories:
 
 `PLA_Tavern_Paladin`
 
-**Flaming Fist Jacek** is a deceased [Human](https://bg3.wiki/wiki/Human) [Fighter](https://bg3.wiki/wiki/Fighter) who served the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) at [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest).
+**Flaming Fist Jacek** is a deceased [Human](../races/human.md) [Fighter](../classes/fighter.md) who served the [Flaming Fist](../lore/flaming-fist.md) at [Waukeen's Rest](../locations/waukeens-rest.md).
 
 ## Involvement
 
 ### Act One
 
-Jacek was one of the contingent of [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) soldiers accompanying [Duke Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) and stayed at Waukeen's Rest when it was attack. During the subsequent battle, he was killed. His body is at the entrance to Waukeen's Rest, alongside [Fist Recruit Ephren](https://bg3.wiki/wiki/Ephren) who mourns his loss and says a prayer. He cannot be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Jacek was one of the contingent of [Flaming Fist](../lore/flaming-fist.md) soldiers accompanying [Duke Ulder Ravengard](ulder-ravengard.md) and stayed at Waukeen's Rest when it was attack. During the subsequent battle, he was killed. His body is at the entrance to Waukeen's Rest, alongside [Fist Recruit Ephren](ephren.md) who mourns his loss and says a prayer. He cannot be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 ### Act Three
 
-Later in Act Three in [Highberry's Home](https://bg3.wiki/wiki/Highberry%27s_Home), talking to [Molly the Orphan](https://bg3.wiki/wiki/Molly) reveals that she is waiting for Jacek, her father, and that they had come to Baldur's Gate but he had to leave soon after.
+Later in Act Three in [Highberry's Home](../locations/highberrys-home.md), talking to [Molly the Orphan](molly.md) reveals that she is waiting for Jacek, her father, and that they had come to Baldur's Gate but he had to leave soon after.
 
 ## Combat
 
 ### Attacks and actions
 
-[Archer's Eye](https://bg3.wiki/wiki/Archer%27s_Eye) (Action)
+[Archer's Eye](../features/actions/archers-eye.md) (Action)
 
-As a [bonus action](https://bg3.wiki/wiki/Bonus_action), add 1d10 to your next ranged attack roll or damage roll.
+As a [bonus action](../core-rules/resources.md), add 1d10 to your next ranged attack roll or damage roll.
 
 - Range: 18 m (60 ft)
 
 ## Related literature
 
-- [My Thanks, Cora](https://bg3.wiki/wiki/My_Thanks,_Cora)
-- [Tear-stained letter](https://bg3.wiki/wiki/Tear-stained_letter)
+- [My Thanks, Cora](../items/books/my-thanks-cora.md)
+- [Tear-stained letter](../items/books/tear-stained-letter.md)

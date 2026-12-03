@@ -59,11 +59,11 @@ Zlorb
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 - Balanced
 - Explorer
@@ -113,9 +113,9 @@ Zlorb
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -161,9 +161,9 @@ Zlorb
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -209,11 +209,11 @@ Zlorb
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Caustic Strikes**](https://bg3.wiki/wiki/Caustic_Strikes)This creature's attack deals additional 4d8 [Acid](https://bg3.wiki/wiki/Acid) damage and may inflict [Paralysed](https://bg3.wiki/wiki/Paralysed).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Caustic Strikes**](../features/passive/caustic-strikes.md)This creature's attack deals additional 4d8 [Acid](../core-rules/damage-types/acid.md) damage and may inflict [Paralysed](../conditions/paralysed.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -233,7 +233,7 @@ Zlorb
 
 `HAV_PhasmOx`
 
-The **Strange Ox** is a mysterious [ox](https://bg3.wiki/wiki/Ox) first encountered in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One).
+The **Strange Ox** is a mysterious [ox](../races/ox.md) first encountered in the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Move along. I mean - moo. „
 
@@ -243,7 +243,7 @@ The **Strange Ox** is a mysterious [ox](https://bg3.wiki/wiki/Ox) first encounte
 
 ### Act One
 
-Walking past the Strange Ox prompts a DC 10 [Insight](https://bg3.wiki/wiki/Insight) [Check](https://bg3.wiki/wiki/Ability_check) to notice its odd behavior. A character who passes the check can talk to the Strange Ox via [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) or a [Potion of Animal Speaking](https://bg3.wiki/wiki/Potion_of_Animal_Speaking) and make a DC 10 [Arcana](https://bg3.wiki/wiki/Arcana) [Check](https://bg3.wiki/wiki/Ability_check) to investigate further:
+Walking past the Strange Ox prompts a DC 10 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) to notice its odd behavior. A character who passes the check can talk to the Strange Ox via [Speak with Animals](../spells/level-1/speak-with-animals.md) or a [Potion of Animal Speaking](../items/consumables/potion-of-animal-speaking.md) and make a DC 10 [Arcana](../core-rules/skills/arcana.md) [Check](../core-rules/abilities.md) to investigate further:
 
 [1]
 
@@ -252,11 +252,11 @@ Walking past the Strange Ox prompts a DC 10 [Insight](https://bg3.wiki/wiki/Insi
 
 Passing this check confirms the creature is not what it appears to be.[2]
 
-The interacting party member must successfully pass a DC 10 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check), DC 10 [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check), or DC 10 [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check) to pressure the Ox into revealing its secret. On success, the Ox tells them it is heading to Baldur's Gate but refuses to elaborate further.
+The interacting party member must successfully pass a DC 10 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md), DC 10 [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md), or DC 10 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md) to pressure the Ox into revealing its secret. On success, the Ox tells them it is heading to Baldur's Gate but refuses to elaborate further.
 
-Attacking the Strange Ox in Act One causes its caretaker, [Toron](https://bg3.wiki/wiki/Toron), and neighboring oxen to become hostile. The ox drops pools of [Acid](https://bg3.wiki/wiki/Acid_(surface)) when damaged. On death, it drops a [Glyph of Warding: Acid](https://bg3.wiki/wiki/Glyph_of_Warding:_Acid) that immediately explodes for 8d8 [acid](https://bg3.wiki/wiki/Acid) damage.
+Attacking the Strange Ox in Act One causes its caretaker, [Toron](toron.md), and neighboring oxen to become hostile. The ox drops pools of [Acid](../core-rules/surfaces/acid-surface.md) when damaged. On death, it drops a [Glyph of Warding: Acid](../spells/level-3/glyph-of-warding-acid.md) that immediately explodes for 8d8 [acid](../core-rules/damage-types/acid.md) damage.
 
-If the party completes [Raid the Emerald Grove](https://bg3.wiki/wiki/Raid_the_Emerald_Grove) and attack the refugees, the Strange Ox disappears with the other oxen when the grove prepares for the siege, and can be encountered later on.
+If the party completes [Raid the Emerald Grove](../quests/raid-the-emerald-grove.md) and attack the refugees, the Strange Ox disappears with the other oxen when the grove prepares for the siege, and can be encountered later on.
 
 ## Strange Ox (Act 2)
 
@@ -267,15 +267,15 @@ If the party completes [Raid the Emerald Grove](https://bg3.wiki/wiki/Raid_the_E
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Ooze](https://bg3.wiki/wiki/Ooze)
+[Ooze](ooze.md)
 
 ### Race
 
-[Ooze](https://bg3.wiki/wiki/Ooze)[3]
+[Ooze](ooze.md)[3]
 
 - Balanced
 - Explorer
@@ -321,9 +321,9 @@ If the party completes [Raid the Emerald Grove](https://bg3.wiki/wiki/Raid_the_E
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -365,9 +365,9 @@ If the party completes [Raid the Emerald Grove](https://bg3.wiki/wiki/Raid_the_E
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -409,11 +409,11 @@ If the party completes [Raid the Emerald Grove](https://bg3.wiki/wiki/Raid_the_E
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Caustic Strikes**](https://bg3.wiki/wiki/Caustic_Strikes)This creature's attack deals additional 4d8 [Acid](https://bg3.wiki/wiki/Acid) damage and may inflict [Paralysed](https://bg3.wiki/wiki/Paralysed).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Caustic Strikes**](../features/passive/caustic-strikes.md)This creature's attack deals additional 4d8 [Acid](../core-rules/damage-types/acid.md) damage and may inflict [Paralysed](../conditions/paralysed.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 Walking towards the Strange Ox in the stables of the
 
@@ -445,21 +445,21 @@ Emerald Grove
 
 On success, the Ox telepathically shows images of disfigured corpses with the sound of screaming in the background. Failing the check causes the conversation to end, but it is still possible to continue speaking with the Ox, essentially skipping the check.
 
-Pressuring it to reveal its true identity results in the Ox threatening the party member. The conversation can either end here or the interacting party member can continue asking questions. Questioning the Ox further causes it to revert to its native state: a cyan [Phasm Ooze](https://bg3.wiki/wiki/Ochre_Jelly) and enter combat with the party [5][6]. Before doing so, it tells the player character it was seeking a simple life of hay and a clean stable to live in. Alternatively, telling the creature its secrets are safe ends the conversation peacefully (+1 +1 +1).
+Pressuring it to reveal its true identity results in the Ox threatening the party member. The conversation can either end here or the interacting party member can continue asking questions. Questioning the Ox further causes it to revert to its native state: a cyan [Phasm Ooze](ochre-jelly.md) and enter combat with the party [5][6]. Before doing so, it tells the player character it was seeking a simple life of hay and a clean stable to live in. Alternatively, telling the creature its secrets are safe ends the conversation peacefully (+1 +1 +1).
 
-The [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) may relate to the ox's revelations and can tell it about their own murderous nature, to which it remarks they may be a kindred spirit, but it only wishes to be an ox. The player character can either respect or chastise it for not giving in to its bloodlust - the latter option causes the Dark Urge to brutally attack the creature mid-dialogue, killing it without initiating combat as it struggles to retain its ox form until the very end.[7]
+The [Dark Urge](the-dark-urge-origin.md) may relate to the ox's revelations and can tell it about their own murderous nature, to which it remarks they may be a kindred spirit, but it only wishes to be an ox. The player character can either respect or chastise it for not giving in to its bloodlust - the latter option causes the Dark Urge to brutally attack the creature mid-dialogue, killing it without initiating combat as it struggles to retain its ox form until the very end.[7]
 
 Alternatively, The Dark Urge can, after sharing its violent visions, choose to respect its wishes by answering, *"I don't care what you might be behind it all; you're an ox to me."* The Strange Ox responds to the Urge's discretion by regurgitating a leveled [gem](https://bg3.wiki/wiki/Gem) as a gift.
 
-If the protection surrounding [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) crumbles and the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse) falls upon the area, the Strange Ox disappears but manages to survive and can be encountered later on.
+If the protection surrounding [Last Light Inn](../locations/last-light-inn.md) crumbles and the [Shadow Curse](../lore/shadow-curse.md) falls upon the area, the Strange Ox disappears but manages to survive and can be encountered later on.
 
 ### Act Three
 
-If the Strange Ox survives into [Act Three](https://bg3.wiki/wiki/Act_Three), it moves to [Rivington](https://bg3.wiki/wiki/Rivington) at X: 36 Y: -149 on a hill west of the requisitioned barn. Approaching it triggers a DC 10 [Insight](https://bg3.wiki/wiki/Insight) [Check](https://bg3.wiki/wiki/Ability_check) check to confirm its likeness. This time, the Ox is glad to see the party and has worried about the player character's health since the previous encounter.
+If the Strange Ox survives into [Act Three](../quests/acts/act-three.md), it moves to [Rivington](../locations/rivington.md) at X: 36 Y: -149 on a hill west of the requisitioned barn. Approaching it triggers a DC 10 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) check to confirm its likeness. This time, the Ox is glad to see the party and has worried about the player character's health since the previous encounter.
 
-As previously, the Ox can be questioned about its true nature and, as before, doing so causes it to deform into its natural shape and become hostile. Any other conversation path leads to initiating [Help the Devilish Ox](https://bg3.wiki/wiki/Help_the_Devilish_Ox). If the player character decides to help, it turns into a [Strange Apple](https://bg3.wiki/wiki/Strange_Apple) on the stable floor that can be picked up. The moment the player character enters the [Lower City](https://bg3.wiki/wiki/Lower_City) with it inside their inventory, the Ox declares, *"Oh-ho! Thank you for the lift, my friend. Thank you very much indeed. Ta-ta!"* The quest then ends and it disappears, leaving behind its [Shapeshifter's Boon Ring](https://bg3.wiki/wiki/Shapeshifter%27s_Boon_Ring) and a [Slightly Slimy Note](https://bg3.wiki/wiki/Slightly_Slimy_Note).[8] If the party enters the Lower City before speaking to the Ox, it disappears and the quest cannot be started. If the quest was not previously started, the Ox cannot be recruited for [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies).[9]
+As previously, the Ox can be questioned about its true nature and, as before, doing so causes it to deform into its natural shape and become hostile. Any other conversation path leads to initiating [Help the Devilish Ox](../quests/help-the-devilish-ox.md). If the player character decides to help, it turns into a [Strange Apple](../items/other/strange-apple.md) on the stable floor that can be picked up. The moment the player character enters the [Lower City](../locations/lower-city.md) with it inside their inventory, the Ox declares, *"Oh-ho! Thank you for the lift, my friend. Thank you very much indeed. Ta-ta!"* The quest then ends and it disappears, leaving behind its [Shapeshifter's Boon Ring](../equipment/rings/shapeshifters-boon-ring.md) and a [Slightly Slimy Note](../items/books/slightly-slimy-note.md).[8] If the party enters the Lower City before speaking to the Ox, it disappears and the quest cannot be started. If the quest was not previously started, the Ox cannot be recruited for [Gather Your Allies](../quests/gather-your-allies-quest.md).[9]
 
-Completing [Help the Devilish Ox](https://bg3.wiki/wiki/Help_the_Devilish_Ox) allows the party to summon it using a [Gather Your Allies (class action)](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain). It reveals its true form as [Phasm](https://forgottenrealms.fandom.com/wiki/Phasm), a type of [Ooze](https://bg3.wiki/wiki/Ooze) with a true form similar to an [Ochre Jelly](https://bg3.wiki/wiki/Ochre_Jelly) which can shapeshift into different monsters with unique abilities during combat.[10]
+Completing [Help the Devilish Ox](../quests/help-the-devilish-ox.md) allows the party to summon it using a [Gather Your Allies (class action)](../features/actions/gather-your-allies-class-action.md) during [Confront the Elder Brain](../quests/confront-the-elder-brain.md). It reveals its true form as [Phasm](https://forgottenrealms.fandom.com/wiki/Phasm), a type of [Ooze](ooze.md) with a true form similar to an [Ochre Jelly](ochre-jelly.md) which can shapeshift into different monsters with unique abilities during combat.[10]
 
 ## Strange Ox (Act 3)
 
@@ -474,11 +474,11 @@ Completing [Help the Devilish Ox](https://bg3.wiki/wiki/Help_the_Devilish_Ox) al
 
 ### Type
 
-[Ooze](https://bg3.wiki/wiki/Ooze)
+[Ooze](ooze.md)
 
 ### Race
 
-[Ooze](https://bg3.wiki/wiki/Ooze)[3]
+[Ooze](ooze.md)[3]
 
 - Balanced
 - Explorer
@@ -524,9 +524,9 @@ Completing [Help the Devilish Ox](https://bg3.wiki/wiki/Help_the_Devilish_Ox) al
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -568,9 +568,9 @@ Completing [Help the Devilish Ox](https://bg3.wiki/wiki/Help_the_Devilish_Ox) al
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -612,55 +612,55 @@ Completing [Help the Devilish Ox](https://bg3.wiki/wiki/Help_the_Devilish_Ox) al
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Caustic Strikes**](https://bg3.wiki/wiki/Caustic_Strikes)This creature's attack deals additional 4d8 [Acid](https://bg3.wiki/wiki/Acid) damage and may inflict [Paralysed](https://bg3.wiki/wiki/Paralysed).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Caustic Strikes**](../features/passive/caustic-strikes.md)This creature's attack deals additional 4d8 [Acid](../core-rules/damage-types/acid.md) damage and may inflict [Paralysed](../conditions/paralysed.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Combat
 
 ### Attacks and abilities (Act 2)
 
-[Ochre Sputum](https://bg3.wiki/wiki/Ochre_Sputum_(acid)) (Action)
+[Ochre Sputum](../features/actions/ochre-sputum-acid.md) (Action)
 
-Spit out an acidic substance and create an [Acid](https://bg3.wiki/wiki/Acid_(surface)) surface on impact.
+Spit out an acidic substance and create an [Acid](../core-rules/surfaces/acid-surface.md) surface on impact.
 
 - Range: 12 m (40 ft)
 
 ### Attacks and abilities (Act 3)
 
-[Alternate Form: Dire Wolf](https://bg3.wiki/wiki/Alternate_Form:_Dire_Wolf) (Bonus Action)
+[Alternate Form: Dire Wolf](../features/actions/alternate-form-dire-wolf.md) (Bonus Action)
 
-Assume the form of a [Dire Wolf](https://bg3.wiki/wiki/Dire_Wolf).
-
-- Recharge: Per turn
-
-[Alternate Form: Minotaur](https://bg3.wiki/wiki/Alternate_Form:_Minotaur) (Bonus Action)
-
-Assume the form of a [Minotaur](https://bg3.wiki/wiki/Minotaur).
+Assume the form of a [Dire Wolf](dire-wolf.md).
 
 - Recharge: Per turn
 
-[Alternate Form: Phase Spider](https://bg3.wiki/wiki/Alternate_Form:_Phase_Spider) (Bonus Action)
+[Alternate Form: Minotaur](../features/actions/alternate-form-minotaur.md) (Bonus Action)
 
-Assume the form of a [Phase Spider](https://bg3.wiki/wiki/Phase_Spider_(creature)).
+Assume the form of a [Minotaur](minotaur.md).
 
 - Recharge: Per turn
 
-[Alternate Form: Shadow Mastiff](https://bg3.wiki/wiki/Alternate_Form:_Shadow_Mastiff) (Bonus Action)
+[Alternate Form: Phase Spider](../features/actions/alternate-form-phase-spider.md) (Bonus Action)
+
+Assume the form of a [Phase Spider](phase-spider-creature.md).
+
+- Recharge: Per turn
+
+[Alternate Form: Shadow Mastiff](../features/actions/alternate-form-shadow-mastiff.md) (Bonus Action)
 
 Assume the form of a [Shadow Mastiff](https://bg3.wiki/wiki/Shadow_Mastiff).
 
 - Recharge: Per turn
 
-[Ochre Sputum](https://bg3.wiki/wiki/Ochre_Sputum_(acid)) (Action)
+[Ochre Sputum](../features/actions/ochre-sputum-acid.md) (Action)
 
-Spit out an acidic substance and create an [Acid](https://bg3.wiki/wiki/Acid_(surface)) surface on impact.
+Spit out an acidic substance and create an [Acid](../core-rules/surfaces/acid-surface.md) surface on impact.
 
 - Range: 12 m (40 ft)
 
-[Pseudopod](https://bg3.wiki/wiki/Pseudopod) (Action)
+[Pseudopod](../features/actions/pseudopod.md) (Action)
 
 Lash out with a slimy grey tentacle.
 
@@ -668,12 +668,12 @@ Lash out with a slimy grey tentacle.
 
 ### Loot
 
-- [Hat of Fire Acuity](https://bg3.wiki/wiki/Hat_of_Fire_Acuity) (only if killed in Act Two or Act Three)
-- [Shapeshifter's Boon Ring](https://bg3.wiki/wiki/Shapeshifter%27s_Boon_Ring) (if killed or traded with in any Act or as a reward in Act Three)
+- [Hat of Fire Acuity](../equipment/headwear/hat-of-fire-acuity.md) (only if killed in Act Two or Act Three)
+- [Shapeshifter's Boon Ring](../equipment/rings/shapeshifters-boon-ring.md) (if killed or traded with in any Act or as a reward in Act Three)
 
 ## Related literature
 
-- [Slightly Slimy Note](https://bg3.wiki/wiki/Slightly_Slimy_Note)
+- [Slightly Slimy Note](../items/books/slightly-slimy-note.md)
 
 ## Bugs
 
@@ -682,12 +682,12 @@ Lash out with a slimy grey tentacle.
 ## Notes and references
 
 1. ↑ Dialogue file: [Act1/DEN/DEN_DevilishOx_MeetAtDruidsGrove](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_DevilishOx_MeetAtDruidsGrove.html)
-2. ↑ If the player character is a [Barbarian](https://bg3.wiki/wiki/Barbarian), [Druid](https://bg3.wiki/wiki/Druid), or possibly a [Ranger](https://bg3.wiki/wiki/Ranger), speaking with the Strange Ox may reveal it was discriminating in its choice of what kind of animal to present as: a rare Red-Backed River Ox.
+2. ↑ If the player character is a [Barbarian](../classes/barbarian.md), [Druid](../classes/druid.md), or possibly a [Ranger](../classes/ranger.md), speaking with the Strange Ox may reveal it was discriminating in its choice of what kind of animal to present as: a rare Red-Backed River Ox.
 3. ↑ 3.0 3.1 In-game, it is incorrectly classified as an Ooze when it should be a Phasm
 4. ↑ Dialogue file: [Act2/Haven/HAV_LastLightOx002](https://dialog.moxifer.com/dialog/Act2/Haven/HAV_LastLightOx002.html)
-5. ↑ The Strange Ox has a hidden passive that generates a 3 m (10 ft) radius [Acid](https://bg3.wiki/wiki/Acid_(surface)) surface when struck.
+5. ↑ The Strange Ox has a hidden passive that generates a 3 m (10 ft) radius [Acid](../core-rules/surfaces/acid-surface.md) surface when struck.
 6. ↑ If the Strange Ox is killed, the player character says afterwards, *"I don't think I'll ever look at an ox quite the same."* If killed in Act Two, Dammon then examines the remains of the dead creature and exclaims, *"Just when I think I've seen it all... At least it's dead now."*
-7. ↑ If the player character kills the Ox as [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge), no XP is gained. Additionally, doing so also causes [Paladins](https://bg3.wiki/wiki/Paladin) to break their Oath.
-8. ↑ If the [Shapeshifter's Boon Ring](https://bg3.wiki/wiki/Shapeshifter%27s_Boon_Ring) was obtained earlier, the Ox leaves a random potion of moderate value in place of the ring.
+7. ↑ If the player character kills the Ox as [The Dark Urge](the-dark-urge-origin.md), no XP is gained. Additionally, doing so also causes [Paladins](../classes/paladin.md) to break their Oath.
+8. ↑ If the [Shapeshifter's Boon Ring](../equipment/rings/shapeshifters-boon-ring.md) was obtained earlier, the Ox leaves a random potion of moderate value in place of the ring.
 9. ↑ This can be fixed by using the third party Script Extender and typing the following: `Osi.TeleportTo("49eb5b4b-c6ed-4d37-8f68-97b1128b7d56", GetHostCharacter())` This moves the Strange Ox to the party.
-10. ↑ The tooltip on the summoning action [An Apple a Day](https://bg3.wiki/wiki/An_Apple_a_Day) reveals the Phasm's name to be **Zlorb** while game dialog files refer to it simply as "Phasm".
+10. ↑ The tooltip on the summoning action [An Apple a Day](../features/actions/an-apple-a-day.md) reveals the Phasm's name to be **Zlorb** while game dialog files refer to it simply as "Phasm".

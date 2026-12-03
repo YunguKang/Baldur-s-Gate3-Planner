@@ -37,15 +37,15 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -95,7 +95,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -141,7 +141,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -187,7 +187,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -211,7 +211,7 @@ Male
 
 `None`
 
-**Tam** and two other children visit [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Tam** and two other children visit [Bloomridge Park](../locations/bloomridge-park.md) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ This place is so cool, Cyrella. I think I saw a whole eyeball. „
 
@@ -221,7 +221,7 @@ Male
 
 ### Act Three
 
-Tam, [Cyrella](https://bg3.wiki/wiki/Cyrella), and [Skip](https://bg3.wiki/wiki/Skip) are three children who appear in Bloomridge Park after the [Bhaal cultist](https://bg3.wiki/wiki/Bhaal#Cult_of_Bhaal) attack. While Cyrella leads the exploration, Tam is excited and eager about the prospect of battle.
+Tam, [Cyrella](cyrella.md), and [Skip](skip.md) are three children who appear in Bloomridge Park after the [Bhaal cultist](bhaal.md) attack. While Cyrella leads the exploration, Tam is excited and eager about the prospect of battle.
 
 ## Idle banter
 

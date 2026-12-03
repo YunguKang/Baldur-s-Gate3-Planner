@@ -37,7 +37,7 @@ Male
 
 ### Faction
 
-[Clan Flameshade](https://bg3.wiki/wiki/Clan_Flameshade)
+[Clan Flameshade](../lore/clan-flameshade.md)
 
 ## Stats
 
@@ -123,7 +123,7 @@ Male
 - [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
 - [**Last Stand**](../features/passive/last-stand.md)During combat, when the wearer starts their turn with 50% [Hit Points](../core-rules/hit-points.md) or less, they gain [Wrath](../conditions/wrath.md) for 2 turns.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
@@ -186,7 +186,7 @@ Male
 - [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
 - [**Last Stand**](../features/passive/last-stand.md)During combat, when the wearer starts their turn with 50% [Hit Points](../core-rules/hit-points.md) or less, they gain [Wrath](../conditions/wrath.md) for 2 turns.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
@@ -212,7 +212,7 @@ Male
 
 `UND_Duergar_Generic`
 
-**Thudd** is a [Flameshade](https://bg3.wiki/wiki/Clan_Flameshade) duergar barbarian who can be found in [Grymforge](../locations/grymforge.md) during [Act One](../quests/acts/act-one.md).
+**Thudd** is a [Flameshade](../lore/clan-flameshade.md) duergar barbarian who can be found in [Grymforge](../locations/grymforge.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Drugnin' True Soul getting himself trapped. Let him suffocate, if the Absolute can't save him. „
 
@@ -274,8 +274,8 @@ The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md
 
 ## Related quests
 
-- [Blind the Absolute](https://bg3.wiki/wiki/Blind_the_Absolute)
-- [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere's_Head)
+- [Blind the Absolute](../quests/blind-the-absolute.md)
+- [Deliver Nere's Head](../quests/deliver-neres-head.md)
 - [Free True Soul Nere](../quests/free-true-soul-nere.md)
 - [Rescue the Gnomes in Moonrise Towers](https://bg3.wiki/wiki/Rescue_the_Gnomes_in_Moonrise_Towers)
-- [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes)
+- [Save the Grymforge Gnomes](../quests/save-the-grymforge-gnomes.md)

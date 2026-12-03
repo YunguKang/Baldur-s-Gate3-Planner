@@ -41,33 +41,33 @@ Female
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Hometown
 
-[Elturel](https://bg3.wiki/wiki/Elturel)
+[Elturel](../lore/elturel.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -121,9 +121,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -173,9 +173,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -225,9 +225,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -251,7 +251,7 @@ Female
 
 `DEN_Refugee`
 
-**Tilses** is a tiefling refugee and former [Hellrider](https://bg3.wiki/wiki/Hellrider) seeking shelter at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One). She was [Zevlor's](https://bg3.wiki/wiki/Zevlor) former lieutenant[1] and now acts as his second, helping manage the [scouts](https://bg3.wiki/wiki/Cerys) sent ahead to find a way to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Tilses** is a tiefling refugee and former [Hellrider](https://bg3.wiki/wiki/Hellrider) seeking shelter at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md). She was [Zevlor's](zevlor.md) former lieutenant[1] and now acts as his second, helping manage the [scouts](cerys.md) sent ahead to find a way to [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ With respect, sir - being a Hellrider is for life. „
 
@@ -261,17 +261,17 @@ Female
 
 ### Act One
 
-Tilses is with [Zevlor](https://bg3.wiki/wiki/Zevlor)[2] in the [Secluded Chamber](https://bg3.wiki/wiki/Secluded_Chamber) within the Emerald Grove. She occasionally seeks advice on what to do once they reach Baldur's Gate. Zevlor reminds her that their days as Hellriders are over and that he is no longer her commanding officer. Thus, she should refer to him by name rather than rank.[3]
+Tilses is with [Zevlor](zevlor.md)[2] in the [Secluded Chamber](../locations/the-hollow.md) within the Emerald Grove. She occasionally seeks advice on what to do once they reach Baldur's Gate. Zevlor reminds her that their days as Hellriders are over and that he is no longer her commanding officer. Thus, she should refer to him by name rather than rank.[3]
 
-Tilses holds the [Iron Cell Key](https://bg3.wiki/wiki/Iron_Cell_Key) which is used to open the [Makeshift Prison](https://bg3.wiki/wiki/Makeshift_Prison) and free [Sazza](https://bg3.wiki/wiki/Sazza) as part of [Save the Goblin Sazza](https://bg3.wiki/wiki/Save_the_Goblin_Sazza).
+Tilses holds the [Iron Cell Key](../items/other/iron-cell-key.md) which is used to open the [Makeshift Prison](https://bg3.wiki/wiki/Makeshift_Prison) and free [Sazza](sazza.md) as part of [Save the Goblin Sazza](../quests/save-the-goblin-sazza.md).
 
-If the party travel to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) before resolving [Kagha's](https://bg3.wiki/wiki/Kagha) ritual the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)), the [tieflings](https://bg3.wiki/wiki/Tiefling) are expelled from the Emerald Grove and Tilses' corpse is among the pile of refugees near the bridge to the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village).
+If the party travel to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) before resolving [Kagha's](kagha.md) ritual the [Rite of Thorns](../lore/rite-of-thorns-ritual.md), the [tieflings](../races/tiefling.md) are expelled from the Emerald Grove and Tilses' corpse is among the pile of refugees near the bridge to the [Blighted Village](../meta/blighted-village.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Longsword](../equipment/weapons/longsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -279,12 +279,12 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Iron Cell Key](https://bg3.wiki/wiki/Iron_Cell_Key)
+- [Iron Cell Key](../items/other/iron-cell-key.md)
 
 ## Related quests
 
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Notes and references
 

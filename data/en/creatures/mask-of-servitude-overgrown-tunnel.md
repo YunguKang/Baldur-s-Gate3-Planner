@@ -23,7 +23,7 @@ wiki_categories:
 
 # Mask of Servitude (Overgrown Tunnel)
 
-> Not to be confused with [Mask of Servitude (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Servitude_(The_Blushing_Mermaid))
+> Not to be confused with [Mask of Servitude (The Blushing Mermaid)](mask-of-servitude-the-blushing-mermaid.md)
 
 ## Mask of Servitude
 
@@ -43,19 +43,19 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -109,9 +109,9 @@ Female
 
 ## Features
 
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Part of the Flock**](https://bg3.wiki/wiki/Part_of_the_Flock)Auntie Ethel welcomes you, dearie.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Part of the Flock**](../features/passive/part-of-the-flock.md)Auntie Ethel welcomes you, dearie.
 
 ## Explorer Difficulty Stats
 
@@ -161,9 +161,9 @@ Female
 
 ## Features
 
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Part of the Flock**](https://bg3.wiki/wiki/Part_of_the_Flock)Auntie Ethel welcomes you, dearie.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Part of the Flock**](../features/passive/part-of-the-flock.md)Auntie Ethel welcomes you, dearie.
 
 ## Tactician Difficulty Stats
 
@@ -213,9 +213,9 @@ Female
 
 ## Features
 
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Part of the Flock**](https://bg3.wiki/wiki/Part_of_the_Flock)Auntie Ethel welcomes you, dearie.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Part of the Flock**](../features/passive/part-of-the-flock.md)Auntie Ethel welcomes you, dearie.
 
 ## Technical
 
@@ -235,52 +235,52 @@ Female
 
 `EQP_Unarmed`
 
-The **Mask of Servitude** is an [Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling) member of [Auntie Ethel's](https://bg3.wiki/wiki/Auntie_Ethel) flock. She is in the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel) inside the [Riverside Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse) / [Gnarled Teahouse](https://bg3.wiki/wiki/Gnarled_Teahouse) in [Act One](https://bg3.wiki/wiki/Act_One).
+The **Mask of Servitude** is an [Asmodeus tiefling](../races/tiefling.md) member of [Auntie Ethel's](auntie-ethel.md) flock. She is in the [Overgrown Tunnel](../locations/overgrown-tunnel.md) inside the [Riverside Teahouse](../locations/sunlit-wetlands.md) / [Gnarled Teahouse](https://bg3.wiki/wiki/Gnarled_Teahouse) in [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Like the other Masks, the Mask of Servitude is initially hostile by virtue of wearing a [Whispering Mask](https://bg3.wiki/wiki/Whispering_Mask), placing her under the [Charming](https://bg3.wiki/wiki/Charmed) effect of [Part of the Flock](https://bg3.wiki/wiki/Part_of_the_Flock).
+Like the other Masks, the Mask of Servitude is initially hostile by virtue of wearing a [Whispering Mask](../equipment/headwear/whispering-mask.md), placing her under the [Charming](../conditions/charmed.md) effect of [Part of the Flock](../features/passive/part-of-the-flock.md).
 
-If she is encountered after Ethel is dead, she is no longer hostile, but her sanity is broken. She remains hostile if Ethel is defeated but the party accept the offer of [Hag's Hair](https://bg3.wiki/wiki/Auntie_Ethel%27s_Hair) and let Ethel escape.
+If she is encountered after Ethel is dead, she is no longer hostile, but her sanity is broken. She remains hostile if Ethel is defeated but the party accept the offer of [Hag's Hair](../items/consumables/auntie-ethels-hair.md) and let Ethel escape.
 
 ## Combat
 
 ### Attacks and actions
 
-Mask of Servitude must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 17 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the start of each of her turns or become affected by [Hag's Pawn](https://bg3.wiki/wiki/Hag%27s_Pawn). If she succeeds the save, she passes her turn without harming the party.
+Mask of Servitude must succeed a [DC](../core-rules/dice-rolls.md) 17 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) at the start of each of her turns or become affected by [Hag's Pawn](../conditions/hags-pawn.md). If she succeeds the save, she passes her turn without harming the party.
 
 Mask of Servitude acts as a healer and buffer for Auntie Ethel and the other Masks.
 
-[Boon of Servitude](https://bg3.wiki/wiki/Boon_of_Servitude) (Action)
+[Boon of Servitude](../spells/level-1/boon-of-servitude.md) (Action)
 
-Bask in Ethel's boons. You regain 2d4+Spellcasting Modifier [Hit Points](https://bg3.wiki/wiki/Hit_points) each turn, and your [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 2.
+Bask in Ethel's boons. You regain 2d4+Spellcasting Modifier [Hit Points](../core-rules/hit-points.md) each turn, and your [Armour Class](../core-rules/armour-class.md) increased by 2.
 
 - Range: 18 m (60 ft)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Heavy Stone](https://bg3.wiki/wiki/Heavy_Stone)
+[Throw](../features/actions/throw.md) (Action) – [Heavy Stone](../items/other/heavy-stone.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
 ### Allies
 
-- [Mask of Regret](https://bg3.wiki/wiki/Mask_of_Regret_(Overgrown_Tunnel))
-- [Mask of Terror](https://bg3.wiki/wiki/Mask_of_Terror_(Overgrown_Tunnel))
-- [Mask of Vengeance](https://bg3.wiki/wiki/Mask_of_Vengeance_(Overgrown_Tunnel))
+- [Mask of Regret](mask-of-regret-overgrown-tunnel.md)
+- [Mask of Terror](mask-of-terror-overgrown-tunnel.md)
+- [Mask of Vengeance](mask-of-vengeance-overgrown-tunnel.md)
 
 ### Loot
 
-- [Faded Note](https://bg3.wiki/wiki/Faded_Note)
-- [Poisonous Slime Bomb](https://bg3.wiki/wiki/Poisonous_Slime_Bomb) (if unused)
-- [Whispering Mask](https://bg3.wiki/wiki/Whispering_Mask)
+- [Faded Note](../items/books/faded-note.md)
+- [Poisonous Slime Bomb](../items/consumables/poisonous-slime-bomb.md) (if unused)
+- [Whispering Mask](../equipment/headwear/whispering-mask.md)
 
 ## Related quests
 
-- [Save Mayrina](https://bg3.wiki/wiki/Save_Mayrina)
+- [Save Mayrina](../quests/save-mayrina.md)

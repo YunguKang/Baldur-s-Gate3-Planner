@@ -61,11 +61,11 @@ Female
 
 ### Family
 
-[Lakrissa](https://bg3.wiki/wiki/Lakrissa) (girlfriend)
+[Lakrissa](lakrissa.md) (girlfriend)
 
 ### Hometown
 
-[Elturel](https://bg3.wiki/wiki/Elturel)
+[Elturel](../lore/elturel.md)
 
 ## Stats
 
@@ -330,7 +330,7 @@ If a party member offers aid by encouraging Alfira with words, she becomes inspi
 
 #### The Weeping Dawn
 
-After helping her in either way, she titles her song *[The Weeping Dawn](https://bg3.wiki/wiki/The_Weeping_Dawn)* and confesses in tears she was with her teacher Lihala when they were ambushed by [gnolls](../races/gnoll.md), and has been struggling to create a worthy eulogy for her. The party can also gain the [A Bard's Muse](../backgrounds/entertainer.md) inspiration ([Entertainer](../backgrounds/entertainer.md) background). Alfira remains in this location, giving her song the finishing touches and singing it periodically.
+After helping her in either way, she titles her song *[The Weeping Dawn](../unsorted/the-weeping-dawn.md)* and confesses in tears she was with her teacher Lihala when they were ambushed by [gnolls](../races/gnoll.md), and has been struggling to create a worthy eulogy for her. The party can also gain the [A Bard's Muse](../backgrounds/entertainer.md) inspiration ([Entertainer](../backgrounds/entertainer.md) background). Alfira remains in this location, giving her song the finishing touches and singing it periodically.
 
 #### Not helping Alfira
 
@@ -346,17 +346,17 @@ If the player character or their companions choose not to help, they may leave, 
 
 #### Celebration in the camp
 
-If Alfira is still alive after the party returns from the [Goblin Camp](../locations/goblin-camp.md), she moves to the other tieflings who are preparing to leave for the [Campsite](../locations/campsite.md). At the [celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration), she talks to [Lakrissa](https://bg3.wiki/wiki/Lakrissa) and, if spoken with, offers to compose a song about the player character and their deeds.
+If Alfira is still alive after the party returns from the [Goblin Camp](../locations/goblin-camp.md), she moves to the other tieflings who are preparing to leave for the [Campsite](../locations/campsite.md). At the [celebration](../locations/tiefling-refugee-celebration.md), she talks to [Lakrissa](lakrissa.md) and, if spoken with, offers to compose a song about the player character and their deeds.
 
 After the party, Alfira leaves with the other tieflings and moves to the [Last Light Inn](../locations/last-light-inn.md) in [Act Two](../quests/acts/act-two.md).
 
-During [Raid the Emerald Grove](../quests/raid-the-emerald-grove.md), Alfira's corpse is with those of the tiefling children in the [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout).
+During [Raid the Emerald Grove](../quests/raid-the-emerald-grove.md), Alfira's corpse is with those of the tiefling children in the [Tiefling Hideout](../locations/tiefling-hideout.md).
 
 #### The Dark Urge
 
 If the [Dark Urge](the-dark-urge-origin.md) is chosen as [Origin](../character-creation/origins.md), after crossing the bridge to the [Blighted Village](../meta/blighted-village.md), whether she has been spoken with or not, Alfira visits the camp once the party prepares to long rest. Regardless of the player character's choice to allow her to spend the night at camp or not, they wake up to find her disemboweled by their own hands, earning the [Snipping the Chords](../backgrounds/haunted-one.md) inspiration. They can decide whether or not to hide the evidence, embrace their handiwork (which causes [Paladins](../classes/paladin.md) to break their Oath) or be horrified by it.
 
-To keep Alfira alive, she must be [knocked out](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks) in the Emerald Grove before taking the long rest that triggers her visit. If Alfira is already dead, knocked out, or otherwise unavailable immediately prior to the party's committing to a rest, she is replaced by the [dragonborn](../races/dragonborn.md) [bard](../classes/bard.md) [Quil](quil-grootslang.md).
+To keep Alfira alive, she must be [knocked out](../features/passive/toggle-non-lethal-attacks.md) in the Emerald Grove before taking the long rest that triggers her visit. If Alfira is already dead, knocked out, or otherwise unavailable immediately prior to the party's committing to a rest, she is replaced by the [dragonborn](../races/dragonborn.md) [bard](../classes/bard.md) [Quil](quil-grootslang.md).
 
 This event may be delayed by others. For example, if Karlach is recruited before Wyll, his arrival takes precedence as the camp event that night; Quil then arrives the following night instead. To ensure her survival (especially in honour mode) it may be necessary to either knock out Alfira more than once, or resolve any cutscenes prior to crossing the bridge to the Blighted Village, which appears to be the trigger for this event.[*verify*] Going to Wakeen's Rest does not trigger the scene on long rest.
 
@@ -364,13 +364,13 @@ In this case, when the long rest is completed and Alfira survives the night, she
 
 ### Act Two
 
-In [Act Two](../quests/acts/act-two.md), Alfira is inside the [Last Light Inn](../locations/last-light-inn.md) sitting by the fire at X: -66 Y: 142. If spoken to, she recounts being ambushed by cultists of the [Absolute](../unsorted/absolute.md) and that some of the tieflings were taken to [Moonrise Towers](../locations/moonrise-towers.md). This starts the [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings) quest. Giving a hopeful response awards the [A Smile Better Suits...](../backgrounds/folk-hero.md) inspiration ([Folk Hero](../backgrounds/folk-hero.md) background). If Lakrissa is saved along with the other tieflings, Alfira rewards the [Potent Robe](../equipment/armour/potent-robe.md) and other loot to the party.
+In [Act Two](../quests/acts/act-two.md), Alfira is inside the [Last Light Inn](../locations/last-light-inn.md) sitting by the fire at X: -66 Y: 142. If spoken to, she recounts being ambushed by cultists of the [Absolute](../unsorted/absolute.md) and that some of the tieflings were taken to [Moonrise Towers](../locations/moonrise-towers.md). This starts the [Rescue the Tieflings](../quests/rescue-the-tieflings.md) quest. Giving a hopeful response awards the [A Smile Better Suits...](../backgrounds/folk-hero.md) inspiration ([Folk Hero](../backgrounds/folk-hero.md) background). If Lakrissa is saved along with the other tieflings, Alfira rewards the [Potent Robe](../equipment/armour/potent-robe.md) and other loot to the party.
 
 If she survives to the end of Act Two, Alfira moves to Moonrise Towers. A conversation reveals that she wants to use her music to help calm the tiefling children in the room with her. If the active character is a Bard, they can speak with her again to gain the [Improved Bardic Inspiration (class action)](../features/actions/improved-bardic-inspiration-class-action.md) class action; it is not necessary to perform the song.
 
 ### Act Three
 
-If she survives to [Act Three](../quests/acts/act-three.md), Alfira journeys to the rooftop of [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern). Reuniting with her awards the following inspiration:
+If she survives to [Act Three](../quests/acts/act-three.md), Alfira journeys to the rooftop of [Elfsong Tavern](../locations/elfsong-tavern.md). Reuniting with her awards the following inspiration:
 
 - [Finding her Stage](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background)
 - [Safeguarding the Songbird](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background)
@@ -391,7 +391,7 @@ Below is the available dialogue if Alfira is killed in camp by the [Dark Urge](t
 
 - Did you have any valuables?
   -
-    - **Alfira**: [Lihala's lute](https://bg3.wiki/wiki/Lihala's_Lute)... where is... where...
+    - **Alfira**: [Lihala's lute](../items/other/lihalas-lute.md)... where is... where...
 
 - Where were you going?
   -
@@ -412,26 +412,26 @@ Below is the available dialogue if Alfira is killed in camp by the [Dark Urge](t
 
 ## Related items
 
-- [Alfira's Lute](https://bg3.wiki/wiki/Alfira's_Lute) looted from Alfira or gifted by [Ripper](https://bg3.wiki/wiki/Ripper) during the [goblin celebration](https://bg3.wiki/wiki/Goblin_Celebration)
-- [Lihala's Lute](https://bg3.wiki/wiki/Lihala's_Lute) looted / given while playing music with Alfira in the [Druid Grove](../locations/emerald-grove.md)
-- [Potent Robe](../equipment/armour/potent-robe.md) reward for successfully completing [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
+- [Alfira's Lute](../items/other/alfiras-lute.md) looted from Alfira or gifted by [Ripper](ripper.md) during the [goblin celebration](../locations/goblin-celebration.md)
+- [Lihala's Lute](../items/other/lihalas-lute.md) looted / given while playing music with Alfira in the [Druid Grove](../locations/emerald-grove.md)
+- [Potent Robe](../equipment/armour/potent-robe.md) reward for successfully completing [Rescue the Tieflings](../quests/rescue-the-tieflings.md)
 
 ## Related literature
 
-- [Folksongs of Faerûn](https://bg3.wiki/wiki/Folksongs_of_Faer%C3%BBn)
-- [Letter from Alfira](https://bg3.wiki/wiki/Letter_from_Alfira)
+- [Folksongs of Faerûn](../items/books/folksongs-of-faerun.md)
+- [Letter from Alfira](../items/books/letter-from-alfira.md)
 
 ## Related quests
 
 - [Raid the Grove](../quests/raid-the-emerald-grove.md)
-- [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Rescue the Tieflings](../quests/rescue-the-tieflings.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Idle banter
 
 ### Act Three
 
-Alfira can be met on the roof of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in Act Three where she has idle conversations with [Lakrissa](https://bg3.wiki/wiki/Lakrissa).
+Alfira can be met on the roof of the [Elfsong Tavern](../locations/elfsong-tavern.md) in Act Three where she has idle conversations with [Lakrissa](lakrissa.md).
 
 [4]
 

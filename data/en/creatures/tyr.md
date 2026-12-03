@@ -41,13 +41,13 @@ The Blind God<br>The Maimed God
 
 > “ And it is justice that Tyr and Torm, Helm and Hoar demand. „
 
-— [Order of the Gauntlet: On Matters of Law and Justice](https://bg3.wiki/wiki/Order_of_the_Gauntlet:_On_Matters_of_Law_and_Justice)
+— [Order of the Gauntlet: On Matters of Law and Justice](../items/books/order-of-the-gauntlet-on-matters-of-law-and-justice.md)
 
 ## Overview
 
 Tyr is associated with the domains of Order and [War](../classes/subclasses/war-domain.md). This deity can be selected by a player character [Cleric](../classes/cleric.md).
 
-Tyr was once worshiped by [Anders](anders.md), [Cyrel](https://bg3.wiki/wiki/Cyrel), [Trynn](https://bg3.wiki/wiki/Trynn), and an [unnamed](https://bg3.wiki/wiki/Refugee_(The_Risen_Road)) fourth companion. They eventually signed a pact with [Zariel](zariel.md); who later ordered them to hunt down [Karlach](karlach.md) and return her to [Avernus](https://bg3.wiki/wiki/Avernus).
+Tyr was once worshiped by [Anders](anders.md), [Cyrel](cyrel.md), [Trynn](trynn.md), and an [unnamed](refugee-the-risen-road.md) fourth companion. They eventually signed a pact with [Zariel](zariel.md); who later ordered them to hunt down [Karlach](karlach.md) and return her to [Avernus](../locations/avernus.md).
 
 ## Related Items
 
@@ -56,9 +56,9 @@ Tyr was once worshiped by [Anders](anders.md), [Cyrel](https://bg3.wiki/wiki/Cyr
 
 ## Related literature
 
-- [The Hound and the Hand](https://bg3.wiki/wiki/The_Hound_and_the_Hand)
-- [Order of the Gauntlet: On Matters of Law and Justice](https://bg3.wiki/wiki/Order_of_the_Gauntlet:_On_Matters_of_Law_and_Justice)
-- [Sod The Maimed God](https://bg3.wiki/wiki/Sod_The_Maimed_God)
+- [The Hound and the Hand](../items/books/the-hound-and-the-hand.md)
+- [Order of the Gauntlet: On Matters of Law and Justice](../items/books/order-of-the-gauntlet-on-matters-of-law-and-justice.md)
+- [Sod The Maimed God](../items/books/sod-the-maimed-god.md)
 
 ## Quotes
 
@@ -70,4 +70,4 @@ Tyr was once worshiped by [Anders](anders.md), [Cyrel](https://bg3.wiki/wiki/Cyr
 
 ## Notes
 
-- Tyr is allied with Ilmater, Torm and [Lathander](lathander.md), and an enemy of [Bane](https://bg3.wiki/wiki/Bane_(deity)), [Bhaal](bhaal.md), Cyric, Mask, Talona and Talos.
+- Tyr is allied with Ilmater, Torm and [Lathander](lathander.md), and an enemy of [Bane](bane-deity.md), [Bhaal](bhaal.md), Cyric, Mask, Talona and Talos.

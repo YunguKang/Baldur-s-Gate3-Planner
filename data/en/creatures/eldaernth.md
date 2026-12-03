@@ -37,19 +37,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
-[Wood elf](https://bg3.wiki/wiki/Wood_elf)
+[Wood elf](../races/elf.md)
 
 - Balanced
 - Explorer
@@ -99,9 +99,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -147,9 +147,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -195,9 +195,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -221,7 +221,7 @@ Male
 
 `BG_Commoner_Poor`
 
-**Eldaernth** is a retired [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) who believes in the new Fist cohort. Eldaernth can be found with a group of retirees in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Eldaernth** is a retired [Flaming Fist](../lore/flaming-fist.md) who believes in the new Fist cohort. Eldaernth can be found with a group of retirees in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Don't listen to Vistra. She talks big for a short, old dwarf - those 'good ol' days' weren't all rosy. „
 
@@ -231,14 +231,14 @@ Male
 
 ### Act Three
 
-Eldaernth can be encountered in [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) attempting to challenge [Vistra's](https://bg3.wiki/wiki/Vistra) views of the Flaming Fist. While Vistra is cynical of the current Fists, Eldaernth believes they are doing the best they can, given the circumstances. [Avourel](https://bg3.wiki/wiki/Avourel) and [Thokki](https://bg3.wiki/wiki/Thokki) occasionally comment on their views.
+Eldaernth can be encountered in [Bloomridge Park](../locations/bloomridge-park.md) attempting to challenge [Vistra's](vistra.md) views of the Flaming Fist. While Vistra is cynical of the current Fists, Eldaernth believes they are doing the best they can, given the circumstances. [Avourel](avourel.md) and [Thokki](thokki.md) occasionally comment on their views.
 
 ## Idle banter
 
 [1]
 
 -
-  - **Vistra**: '[Absolute](https://bg3.wiki/wiki/Absolute)' this... 'end of the world' that... These young folk've *no* idea how good they've got it.
+  - **Vistra**: '[Absolute](../unsorted/absolute.md)' this... 'end of the world' that... These young folk've *no* idea how good they've got it.
 -
   - **Eldaernth**: Come off it, Vistra. You've been doing this same rant for years.
 -
@@ -253,7 +253,7 @@ Eldaernth can be encountered in [Bloomridge Park](https://bg3.wiki/wiki/Bloomrid
 -
   - **Vistra**: What d'you mean?
 -
-  - **Eldaernth**: You telling me you'd have refused the [Steel Watch's](https://bg3.wiki/wiki/Steel_Watcher) help on Returning Day a decade ago?
+  - **Eldaernth**: You telling me you'd have refused the [Steel Watch's](../races/steel-watcher.md) help on Returning Day a decade ago?
 -
   - **Vistra**: You'll, uh... remind me?
 -
@@ -302,7 +302,7 @@ Eldaernth can be encountered in [Bloomridge Park](https://bg3.wiki/wiki/Bloomrid
 -
   - **Vistra**: You're right, you're right. We Fists had to *proper* fight back then. We knew how to watch each other's backs.
 -
-  - **Eldaernth**: [Helm](https://bg3.wiki/wiki/Helm_(deity)) give me *strength.*
+  - **Eldaernth**: [Helm](helm-deity.md) give me *strength.*
 
 [1]
 

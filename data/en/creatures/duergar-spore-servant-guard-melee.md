@@ -31,15 +31,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Plant](https://bg3.wiki/wiki/Plant)
+[Plant](../races/plant.md)
 
 ### Race
 
-[Duergar](https://bg3.wiki/wiki/Duergar) (formerly)
+[Duergar](../races/dwarf.md) (formerly)
 
 - Balanced
 
@@ -83,10 +83,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sun Sickness**](https://bg3.wiki/wiki/Sun_Sickness)While in sunlight, has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Checks), [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls), and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sun Sickness**](../features/passive/sun-sickness.md)While in sunlight, has [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md), [Attack Rolls](../core-rules/attacks.md), and [Saving Throws](../core-rules/saving-throws.md).
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -110,11 +110,11 @@ wiki_categories:
 
 `UND_Duergar_Generic`
 
-**Duergar Spore Servant** is a [creature](https://bg3.wiki/wiki/List_of_Creature_Types) found in the [Act One](https://bg3.wiki/wiki/Act_One).
+**Duergar Spore Servant** is a [creature](../lists/list-of-creature-types.md) found in the [Act One](../quests/acts/act-one.md).
 
 ## Overview
 
-Duergar Spore Servants can be encountered in the [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) of the [Underdark](https://bg3.wiki/wiki/Underdark) region only. They are duergar who attacked the [Myconid](https://bg3.wiki/wiki/Myconid) colony in the grotto, died in the process, and were later reanimated by Myconids through their [Animating Spores](https://bg3.wiki/wiki/Animating_Spores) ability.
+Duergar Spore Servants can be encountered in the [Ebonlake Grotto](../locations/ebonlake-grotto.md) of the [Underdark](../locations/underdark.md) region only. They are duergar who attacked the [Myconid](../races/myconid.md) colony in the grotto, died in the process, and were later reanimated by Myconids through their [Animating Spores](../features/actions/animating-spores.md) ability.
 
 Brought back from the dead, they implicitly obey the myconids' sovereign (the colony leader) and defend the colony inhabitants against any threat.
 
@@ -124,18 +124,18 @@ This Spore Servant guards the main entrance to the myconid colony and can be spo
 
 ### Attacks and actions
 
-[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action)
+[Concussive Smash](../features/actions/concussive-smash.md) (Action)
 
-Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed) them.
+Hit an enemy with all your might to deal damage and possibly [Daze](../conditions/dazed.md) them.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ## Loot
 
-- [Greatclub](https://bg3.wiki/wiki/Greatclub)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Greatclub](../equipment/weapons/greatclub.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Notes
 

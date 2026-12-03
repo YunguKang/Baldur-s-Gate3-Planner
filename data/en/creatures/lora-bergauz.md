@@ -18,7 +18,7 @@ wiki_categories:
 
 # Lora Bergauz
 
-> Not to be confused with [Lora (goblin)](https://bg3.wiki/wiki/Lora_(goblin))
+> Not to be confused with [Lora (goblin)](lora-goblin.md)
 
 ## Lora
 
@@ -40,25 +40,25 @@ Female
 
 ### Family
 
-[Vanra Bergauz](https://bg3.wiki/wiki/Vanra_Bergauz) (Daughter)<br>Lenore the Fleet (Mother)[1]
+[Vanra Bergauz](vanra-bergauz.md) (Daughter)<br>Lenore the Fleet (Mother)[1]
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric), [Light Domain](https://bg3.wiki/wiki/Light_Domain)
+[Cleric](../classes/cleric.md), [Light Domain](../classes/subclasses/light-domain.md)
 
 - Balanced
 - Explorer
@@ -120,8 +120,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Warding Flare**](https://bg3.wiki/wiki/Warding_Flare)Shield yourself with divine light. Use your [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on an attacker, possibly causing their attack to miss.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Warding Flare**](../features/passive/warding-flare.md)Shield yourself with divine light. Use your [Reaction](../core-rules/resources.md) to impose [Disadvantage](../core-rules/advantage.md) on an attacker, possibly causing their attack to miss.
 
 ## Explorer Difficulty Stats
 
@@ -179,8 +179,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Warding Flare**](https://bg3.wiki/wiki/Warding_Flare)Shield yourself with divine light. Use your [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on an attacker, possibly causing their attack to miss.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Warding Flare**](../features/passive/warding-flare.md)Shield yourself with divine light. Use your [Reaction](../core-rules/resources.md) to impose [Disadvantage](../core-rules/advantage.md) on an attacker, possibly causing their attack to miss.
 
 ## Tactician Difficulty Stats
 
@@ -238,8 +238,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Warding Flare**](https://bg3.wiki/wiki/Warding_Flare)Shield yourself with divine light. Use your [Reaction](https://bg3.wiki/wiki/Resources#Reaction) to impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on an attacker, possibly causing their attack to miss.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Warding Flare**](../features/passive/warding-flare.md)Shield yourself with divine light. Use your [Reaction](../core-rules/resources.md) to impose [Disadvantage](../core-rules/advantage.md) on an attacker, possibly causing their attack to miss.
 
 ## Technical
 
@@ -263,7 +263,7 @@ Female
 
 `None`
 
-**Lora**, also known as **Lora Bergauz**,[2] is a human in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), initially found inside the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks) during [Act Three](https://bg3.wiki/wiki/Act_Three). She is the mother of [Vanra](https://bg3.wiki/wiki/Vanra_Bergauz). Speaking to her can initiate the quest [Save Vanra](https://bg3.wiki/wiki/Save_Vanra).
+**Lora**, also known as **Lora Bergauz**,[2] is a human in [Baldur's Gate](../locations/baldurs-gate.md), initially found inside the [Basilisk Gate Barracks](../locations/basilisk-gate-barracks.md) during [Act Three](../quests/acts/act-three.md). She is the mother of [Vanra](vanra-bergauz.md). Speaking to her can initiate the quest [Save Vanra](../quests/save-vanra.md).
 
 > “ How many times do I need to say it? You sent word about a lead - said that I should come see you about it. „
 
@@ -273,69 +273,69 @@ Female
 
 ### Act Three
 
-> Main article: [Save Vanra](https://bg3.wiki/wiki/Save_Vanra)
+> Main article: [Save Vanra](../quests/save-vanra.md)
 
-If spoken to at the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks), she provides the player character with the quest *Save Vanra*. If the party chooses options that assert their wish to help Lora, she provides details they can use to start their investigation, then departs from the barracks. If the party agrees to save Vanra, and has spoken with [Captain Grisly](https://bg3.wiki/wiki/Quenora_Grisly) about her side of the story, an option is unlocked to ask Lora about the details given by Captain Grisly in her home southwest of the Lower City Central Waypoint at X: -57 Y: -93.
+If spoken to at the [Basilisk Gate Barracks](../locations/basilisk-gate-barracks.md), she provides the player character with the quest *Save Vanra*. If the party chooses options that assert their wish to help Lora, she provides details they can use to start their investigation, then departs from the barracks. If the party agrees to save Vanra, and has spoken with [Captain Grisly](quenora-grisly.md) about her side of the story, an option is unlocked to ask Lora about the details given by Captain Grisly in her home southwest of the Lower City Central Waypoint at X: -57 Y: -93.
 
-Captain Grisly asks the party to kill Lora for 3000 gp. [Rogues](https://bg3.wiki/wiki/Rogue) can ask for double the amount and Grisly agres. Killing Lora grants the agreed upon money as well as [Veil of the Weird](https://bg3.wiki/wiki/Veil_of_the_Weird) during [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies).
+Captain Grisly asks the party to kill Lora for 3000 gp. [Rogues](../classes/rogue.md) can ask for double the amount and Grisly agres. Killing Lora grants the agreed upon money as well as [Veil of the Weird](../spells/level-0/veil-of-the-weird.md) during [Gather Your Allies](../quests/gather-your-allies-quest.md).
 
-If Vanra is successfully saved and Lora is spoken with in her home again, she grants [Duellist's Prerogative](https://bg3.wiki/wiki/Duellist%27s_Prerogative) and [Amulet of Windrider](https://bg3.wiki/wiki/Amulet_of_Windrider).
+If Vanra is successfully saved and Lora is spoken with in her home again, she grants [Duellist's Prerogative](../equipment/weapons/duellists-prerogative.md) and [Amulet of Windrider](../equipment/amulets/amulet-of-windrider.md).
 
-All of this only occurs if Ethel was denied access to [Mayrina](https://bg3.wiki/wiki/Mayrina) in [Act One](https://bg3.wiki/wiki/Act_One). Otherwise, Lora and Vanra are in their [house](https://bg3.wiki/wiki/Lora%27s_House) in the [Lower City](https://bg3.wiki/wiki/Lower_City) and have little to say other than berating the party for barging into their home.
+All of this only occurs if Ethel was denied access to [Mayrina](mayrina.md) in [Act One](../quests/acts/act-one.md). Otherwise, Lora and Vanra are in their [house](../locations/loras-house.md) in the [Lower City](../locations/lower-city.md) and have little to say other than berating the party for barging into their home.
 
 ## Combat
 
 ### Attacks and actions
 
-[Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt) (Action + Level 1 Spell Slot)
+[Guiding Bolt](../spells/level-1/guiding-bolt.md) (Action + Level 1 Spell Slot)
 
-The next attack roll against this target has [Advantage](https://bg3.wiki/wiki/Advantage).
+The next attack roll against this target has [Advantage](../core-rules/advantage.md).
 
 - Range: 18 m (60 ft)
 
-[Radiance of the Dawn](https://bg3.wiki/wiki/Radiance_of_the_Dawn) (Action + Channel Divinity Charge)
+[Radiance of the Dawn](../features/actions/radiance-of-the-dawn.md) (Action + Channel Divinity Charge)
 
 The sun's divine power dispels any magical darkness.
 
 Doesn't affect creatures that have total cover from you.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - AoE: 9 m (30 ft) Radius
 
-[Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) (Action)
+[Sacred Flame](../spells/level-0/sacred-flame.md) (Action)
 
 Engulf a target in a flame-like radiance.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Spirit Guardians](https://bg3.wiki/wiki/Spirit_Guardians) (Action + Level 3 Spell Slot)
+[Spirit Guardians](../spells/level-3/spirit-guardians.md) (Action + Level 3 Spell Slot)
 
 Call forth spirits to protect you.
 
-Nearby enemies take 3d8 [Radiant](https://bg3.wiki/wiki/Radiant) or 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage per turn, and their [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is halved.
+Nearby enemies take 3d8 [Radiant](../core-rules/damage-types/radiant.md) or 3d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage per turn, and their [Movement Speed](../core-rules/resources.md) is halved.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 3 m (10 ft) Radius
 
 ### Notable loot
 
-- [Amulet of Windrider](https://bg3.wiki/wiki/Amulet_of_Windrider)
-- [Lora's Key](https://bg3.wiki/wiki/Lora%27s_Key)
+- [Amulet of Windrider](../equipment/amulets/amulet-of-windrider.md)
+- [Lora's Key](../items/other/loras-key.md)
 
 ## Related literature
 
-- [An Overdue Reunion](https://bg3.wiki/wiki/An_Overdue_Reunion)
-- [Adventures on the Sea of Fallen Stars](https://bg3.wiki/wiki/Adventures_on_the_Sea_of_Fallen_Stars)
-- [Starborn Auction Receipt](https://bg3.wiki/wiki/Starborn_Auction_Receipt)
-- [Treasured Map](https://bg3.wiki/wiki/Treasured_Map)
+- [An Overdue Reunion](../items/books/an-overdue-reunion.md)
+- [Adventures on the Sea of Fallen Stars](../items/books/adventures-on-the-sea-of-fallen-stars.md)
+- [Starborn Auction Receipt](../items/books/starborn-auction-receipt.md)
+- [Treasured Map](../items/books/treasured-map.md)
 
 ## Related quests
 
-- [Save Vanra](https://bg3.wiki/wiki/Save_Vanra)
+- [Save Vanra](../quests/save-vanra.md)
 
 ## Notes and references
 
 1. ↑ Dialogue suggests that Lora's mother, Lenore the Fleet, is most likely deceased.
-2. ↑ Lora's surname is revealed by interacting with the signboard just outside her [home](https://bg3.wiki/wiki/Lora%27s_House) in Heapside Strand.
+2. ↑ Lora's surname is revealed by interacting with the signboard just outside her [home](../locations/loras-house.md) in Heapside Strand.

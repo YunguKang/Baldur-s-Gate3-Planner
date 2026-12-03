@@ -19,7 +19,7 @@ wiki_categories:
 
 # Aelis (Fist Recruit)
 
-> Not to be confused with [Aelis Siryasius](https://bg3.wiki/wiki/Aelis_Siryasius)
+> Not to be confused with [Aelis Siryasius](aelis-siryasius.md)
 
 ## Fist Recruit Aelis
 
@@ -37,29 +37,29 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Healer](https://bg3.wiki/wiki/Flaming_Fist_Healer)
+[Flaming Fist Healer](flaming-fist-healer.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 - Balanced
 - Explorer
@@ -121,7 +121,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -179,7 +179,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -237,7 +237,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -261,7 +261,7 @@ Female
 
 `PLA_Tavern_Paladin`
 
-**Fist Recruit Aelis** is a [human](https://bg3.wiki/wiki/Human) [cleric](https://bg3.wiki/wiki/Cleric) and a recruit of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). She is on the [Risen Road](https://bg3.wiki/wiki/Risen_Road) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Fist Recruit Aelis** is a [human](../races/human.md) [cleric](../classes/cleric.md) and a recruit of the [Flaming Fist](../lore/flaming-fist.md). She is on the [Risen Road](../locations/the-risen-road.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Stop gawking and look for a way inside! „
 
@@ -269,7 +269,7 @@ Female
 
 ## Involvement
 
-Aelis is at [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest), struggling to get inside the burning inn together with her fellow Fists - [Fist Recruit Ito](https://bg3.wiki/wiki/Ito), [Fist Recruit Pavel](https://bg3.wiki/wiki/Pavel) and [Fist Recruit Tristan](https://bg3.wiki/wiki/Tristan), along with [Gauntlet Yeva](https://bg3.wiki/wiki/Yeva). They are trying to rescue [Counsellor Florrick](https://bg3.wiki/wiki/Florrick) and [Duke Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) who are said to be blocked inside the building.
+Aelis is at [Waukeen's Rest](../locations/waukeens-rest.md), struggling to get inside the burning inn together with her fellow Fists - [Fist Recruit Ito](ito.md), [Fist Recruit Pavel](pavel.md) and [Fist Recruit Tristan](tristan.md), along with [Gauntlet Yeva](yeva.md). They are trying to rescue [Counsellor Florrick](florrick.md) and [Duke Ravengard](ulder-ravengard.md) who are said to be blocked inside the building.
 
 If a party member helps the Fists to unblock the front door, Aelis with the rest of the squad runs upstairs to the room where Florrick is trapped, and descends back after the counsellor’s fate is resolved.
 
@@ -279,34 +279,34 @@ If Florrick survives, Aelis receives her orders (with the other Fists) to search
 
 ### Attacks and actions
 
-[Bane](https://bg3.wiki/wiki/Bane_(spell)) (Action + Level 1 Spell Slot)
+[Bane](../spells/level-1/bane-spell.md) (Action + Level 1 Spell Slot)
 
-Up to 3 creatures receive a **-1d4** penalty to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Up to 3 creatures receive a **-1d4** penalty to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md).
 
-- [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CHA](../core-rules/abilities/charisma.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) (Action + Level 2 Spell Slot)
+[Lesser Restoration](../spells/level-2/lesser-restoration.md) (Action + Level 2 Spell Slot)
 
-Cure a creature from [Diseased](https://bg3.wiki/wiki/Diseased_(status_group)), [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)), [Paralysis](https://bg3.wiki/wiki/Paralysed), or [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)).
+Cure a creature from [Diseased](../conditions/technical/diseased-status-group.md), [Poisoned](../conditions/technical/poisoned-status-group.md), [Paralysis](../conditions/paralysed.md), or [Blinded](../conditions/technical/blinded-status-group.md).
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Warhammer](https://bg3.wiki/wiki/Warhammer)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Warhammer](../equipment/weapons/warhammer.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) (Action)
+[Sacred Flame](../spells/level-0/sacred-flame.md) (Action)
 
 Engulf a target in a flame-like radiance.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ## Loot
 
-- [Metal Shield](https://bg3.wiki/wiki/Metal_Shield)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
-- [Warhammer](https://bg3.wiki/wiki/Warhammer)
+- [Metal Shield](../equipment/shields/metal-shield.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
+- [Warhammer](../equipment/weapons/warhammer.md)

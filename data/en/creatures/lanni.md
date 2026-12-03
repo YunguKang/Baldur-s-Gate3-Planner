@@ -37,21 +37,21 @@ Female
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -59,7 +59,7 @@ Female
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -117,10 +117,10 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -174,10 +174,10 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -231,10 +231,10 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -258,7 +258,7 @@ Female
 
 `HAV_Survivor`
 
-**Harper Lanni** is a [lightfoot halfling](https://bg3.wiki/wiki/Lightfoot_halfling) [ranger](https://bg3.wiki/wiki/Ranger) and [Harper](https://bg3.wiki/wiki/Harper). Depending on if one of the original Harper allies are dead, she can take their place and help the party during the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers) and be a potential ally during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain).
+**Harper Lanni** is a [lightfoot halfling](https://bg3.wiki/wiki/Lightfoot_halfling) [ranger](../classes/ranger.md) and [Harper](https://bg3.wiki/wiki/Harper). Depending on if one of the original Harper allies are dead, she can take their place and help the party during the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md) and be a potential ally during [Confront the Elder Brain](../quests/confront-the-elder-brain.md).
 
 > “ That figure... Selûne herself fights with us. „
 
@@ -270,27 +270,27 @@ Female
 
 #### Assault Moonrise Towers
 
-If [Isobel](https://bg3.wiki/wiki/Isobel) is saved in the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), and the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage to wage war against [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), Lanni takes the place of one of the original Harper allies (either [Antony](https://bg3.wiki/wiki/Antony), [Essius](https://bg3.wiki/wiki/Essius), [Lymn](https://bg3.wiki/wiki/Lymn), or [Naysa](https://bg3.wiki/wiki/Naysa)) as a failsafe in the event that one of them has been killed before the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers).
+If [Isobel](isobel.md) is saved in the [Last Light Inn](../locations/last-light-inn.md), and the [Nightsong](aylin.md) is freed from her cage to wage war against [Ketheric Thorm](ketheric-thorm.md) at [Moonrise Towers](../locations/moonrise-towers.md), Lanni takes the place of one of the original Harper allies (either [Antony](antony.md), [Essius](essius.md), [Lymn](lymn.md), or [Naysa](naysa.md)) as a failsafe in the event that one of them has been killed before the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md).
 
-After the main battle, if she manages to survive the fight, she guards the first floor of Moonrise Towers with the remaining [Harpers](https://bg3.wiki/wiki/Harpers).[1]
+After the main battle, if she manages to survive the fight, she guards the first floor of Moonrise Towers with the remaining [Harpers](../lore/harpers.md).[1]
 
-Speaking with Lanni after Ketheric Thorm has been defeated reveals her awe of the [Elder Brain](https://bg3.wiki/wiki/Elder_Brain). She mentions how she fought a [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(creature)) before and lost half her squad to it.[2]
+Speaking with Lanni after Ketheric Thorm has been defeated reveals her awe of the [Elder Brain](elder-brain.md). She mentions how she fought a [Mind Flayer](mind-flayer-creature.md) before and lost half her squad to it.[2]
 
 ### Act Three
 
-Provided Lanni survives Moonrise Towers, she can be summoned as an ally through the [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) variant [Silver Harp Squadron](https://bg3.wiki/wiki/Silver_Harp_Squadron), if [The High Harper](https://bg3.wiki/wiki/The_High_Harper) is completed with [Minsc](https://bg3.wiki/wiki/Minsc) alive, and either Antony, Naysa, or Lymn are dead.
+Provided Lanni survives Moonrise Towers, she can be summoned as an ally through the [Gather Your Allies](../features/actions/gather-your-allies-class-action.md) variant [Silver Harp Squadron](../features/actions/silver-harp-squadron.md), if [The High Harper](../quests/the-high-harper.md) is completed with [Minsc](minsc.md) alive, and either Antony, Naysa, or Lymn are dead.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -300,24 +300,24 @@ Make a ranged attack with your equipped weapon.
 
 ### Items (Act 3)
 
-- [Arrow of Lightning](https://bg3.wiki/wiki/Arrow_of_Lightning)[5]
+- [Arrow of Lightning](../items/consumables/arrow-of-lightning.md)[5]
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)[6]
-- [Longbow](https://bg3.wiki/wiki/Longbow)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)[6]
+- [Longbow](../equipment/weapons/longbow.md)
 
 ## Related quests
 
-- [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain)
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
+- [Confront the Elder Brain](../quests/confront-the-elder-brain.md)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
 
 ## Notes and references
 
-1. ↑ If killed during the Assault on Moonrise Towers, a replacement Harper failsafe (either [Grenywald](https://bg3.wiki/wiki/Grenywald) or [Olys](https://bg3.wiki/wiki/Olys)), or a generic Harper Archer will take her place as a [Silver Harp Squadron](https://bg3.wiki/wiki/Silver_Harp_Squadron) summon.
+1. ↑ If killed during the Assault on Moonrise Towers, a replacement Harper failsafe (either [Grenywald](grenywald.md) or [Olys](olys.md)), or a generic Harper Archer will take her place as a [Silver Harp Squadron](../features/actions/silver-harp-squadron.md) summon.
 2. ↑ *"A colony. A godsdamned elder brain. I faced a lone mind flayer, once, and it slaughtered half my squad."*
-3. ↑ Lanni has four level 1 [spell slots](https://bg3.wiki/wiki/Spell_Slot), and two level 2 spell slots, despite having no spell to cast.
-4. ↑ Unlike the original Harper allies, who are unable to attack twice during a turn despite having the [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) feature, Lanni is not affected by this bug.
-5. ↑ When summoned during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain), Lanni has an unlimited [Arrow of Lightning](https://bg3.wiki/wiki/Arrow_of_Lightning) supply to use.
-6. ↑ Lanni wears a unique combination of a [Leather Helmet](https://bg3.wiki/wiki/Leather_Helmet) and bandit's mask that is impossible to replicate as a player character. However, Lanni appears in the [Baldurs Gate 3 Official Launch Month at The Game Awards 2022](https://www.youtube.com/watch?v=tavPnYeFrV4) trailer during the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers), but without the leather helmet.
+3. ↑ Lanni has four level 1 [spell slots](../spells/spells.md), and two level 2 spell slots, despite having no spell to cast.
+4. ↑ Unlike the original Harper allies, who are unable to attack twice during a turn despite having the [Extra Attack](../features/passive/extra-attack.md) feature, Lanni is not affected by this bug.
+5. ↑ When summoned during [Confront the Elder Brain](../quests/confront-the-elder-brain.md), Lanni has an unlimited [Arrow of Lightning](../items/consumables/arrow-of-lightning.md) supply to use.
+6. ↑ Lanni wears a unique combination of a [Leather Helmet](../equipment/headwear/leather-helmet.md) and bandit's mask that is impossible to replicate as a player character. However, Lanni appears in the [Baldurs Gate 3 Official Launch Month at The Game Awards 2022](https://www.youtube.com/watch?v=tavPnYeFrV4) trailer during the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md), but without the leather helmet.

@@ -36,21 +36,21 @@ Principal Sniffer
 
 ### Faction
 
-[Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+[Circus of the Last Days](../locations/circus-of-the-last-days.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Ghoul](https://bg3.wiki/wiki/Ghoul)
+[Ghoul](../races/ghoul.md)
 
 - Balanced
 - Explorer
@@ -108,8 +108,8 @@ Principal Sniffer
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -163,8 +163,8 @@ Principal Sniffer
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -218,8 +218,8 @@ Principal Sniffer
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -235,11 +235,11 @@ Principal Sniffer
 
 `WYR_Circus_Sniffer`
 
-**Benji** is a [ghoul](https://bg3.wiki/wiki/Ghoul) at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Act Three](https://bg3.wiki/wiki/Act_Three). As "principal sniffer," its job is to sniff everyone who wants to enter the circus. It is the assistant of an elven handler, [Klaus](https://bg3.wiki/wiki/Klaus).
+**Benji** is a [ghoul](../races/ghoul.md) at the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Act Three](../quests/acts/act-three.md). As "principal sniffer," its job is to sniff everyone who wants to enter the circus. It is the assistant of an elven handler, [Klaus](klaus.md).
 
 > “ *Sniff.* STINKS of CHEESE. *Sniff.* Between his PIGGY TOES „
 
-— Benji, smelling [Montgomery](https://bg3.wiki/wiki/Montgomery)
+— Benji, smelling [Montgomery](montgomery.md)
 
 ## Involvement
 
@@ -274,22 +274,22 @@ Benji and Klaus guard the entryway to the Circus of the Last Days. Benji's react
   -
     - **Klaus**: I'm afraid you'll have to move along - no circus for you.
 
-Gaining access to the circus by any means grants the [The Right Oil for Any Situation](https://bg3.wiki/wiki/Noble#The_Right_Oil_for_Any_Situation) inspiration to party members with the [Noble](https://bg3.wiki/wiki/Noble) background. Gaining access by [Deception](https://bg3.wiki/wiki/Deception) grants the [inspiration](https://bg3.wiki/wiki/Charlatan#Seams_of_Lavender_and_Thyme) to party members with the [Charlatan](https://bg3.wiki/wiki/Charlatan) background.
+Gaining access to the circus by any means grants the [The Right Oil for Any Situation](../backgrounds/noble.md) inspiration to party members with the [Noble](../backgrounds/noble.md) background. Gaining access by [Deception](../core-rules/skills/deception.md) grants the [inspiration](../backgrounds/charlatan.md) to party members with the [Charlatan](../backgrounds/charlatan.md) background.
 
 ## Combat
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Ghoul)) (Action)
+[Claws](../features/actions/claws-ghoul.md) (Action)
 
-Lash out with deadly claws and possibly [Paralyse](https://bg3.wiki/wiki/Paralysed) the target.
+Lash out with deadly claws and possibly [Paralyse](../conditions/paralysed.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Devour](https://bg3.wiki/wiki/Devour_(Ghoul)) (Action)
+[Devour](../features/actions/devour-ghoul.md) (Action)
 
-Devour a [Downed](https://bg3.wiki/wiki/Downed) creature, killing it instantly.
+Devour a [Downed](../conditions/downed.md) creature, killing it instantly.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn

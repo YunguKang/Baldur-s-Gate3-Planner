@@ -36,21 +36,21 @@ Female
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -108,10 +108,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -161,10 +161,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -214,10 +214,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -233,22 +233,22 @@ Female
 
 `Gnome_Commoner`
 
-**Rossina** is a [forest gnome](https://bg3.wiki/wiki/Forest_Gnome) on a stroll on the docks east of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Rossina** is a [forest gnome](../races/gnome.md) on a stroll on the docks east of [Philgrave's Mansion](../locations/philgraves-mansion.md) in the [Lower City](../locations/lower-city.md).
 
 > “ I have to admit being attacked by sea devils definitely isn't my best date - but it wasn't the worst, either. „
 
-— Rossina, after the [Sahuagin](https://bg3.wiki/wiki/Sahuagin) attack
+— Rossina, after the [Sahuagin](sahuagin.md) attack
 
 ## Involvement
 
 ### Act Three
 
-Rossina can be initially found on the edge of the docks near [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) and the [Heapside Strand waypoint](https://bg3.wiki/wiki/Waypoint) X: 22 Y: -135. She is with her date [Grout](https://bg3.wiki/wiki/Grout).
+Rossina can be initially found on the edge of the docks near [Philgrave's Mansion](../locations/philgraves-mansion.md) and the [Heapside Strand waypoint](https://bg3.wiki/wiki/Waypoint) X: 22 Y: -135. She is with her date [Grout](grout.md).
 
-If Rossina and Grout survive the [Sahuagin](https://bg3.wiki/wiki/Sahuagin) attack on the docks, Rossina is ecstatic at the uniqueness of her date. In contrast, Grout is horrified.
+If Rossina and Grout survive the [Sahuagin](sahuagin.md) attack on the docks, Rossina is ecstatic at the uniqueness of her date. In contrast, Grout is horrified.
 
 ## Notes
 
-- Rossina is one of only two [forest gnomes](https://bg3.wiki/wiki/Gnome#Forest_Gnome) in the entirety of the game.
-  - The other forest gnome is none other than her date, [Grout](https://bg3.wiki/wiki/Grout).
+- Rossina is one of only two [forest gnomes](../races/gnome.md) in the entirety of the game.
+  - The other forest gnome is none other than her date, [Grout](grout.md).
 - Rossina has a rare and unusual developer comment in the code that's shared with all nearby NPCs in the docks/beach area, simply describing her as "POTENTIAL SIMPLE CHARACTER".

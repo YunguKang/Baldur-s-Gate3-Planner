@@ -44,15 +44,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -110,16 +110,16 @@ Female
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Murder Hungry**](https://bg3.wiki/wiki/Murder_Hungry)Each time you kill a creature, gain 1 charge of Unstoppable.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Murder Hungry**](../features/passive/murder-hungry.md)Each time you kill a creature, gain 1 charge of Unstoppable.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -173,16 +173,16 @@ Female
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Murder Hungry**](https://bg3.wiki/wiki/Murder_Hungry)Each time you kill a creature, gain 1 charge of Unstoppable.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Murder Hungry**](../features/passive/murder-hungry.md)Each time you kill a creature, gain 1 charge of Unstoppable.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -236,20 +236,20 @@ Female
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Unstoppable**](https://bg3.wiki/wiki/Unstoppable)Reduces damage of the next instance to 1 and consumes one charge of Unstoppable. Cannot be moved by external forces.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Unstoppable**](../conditions/unstoppable.md)Reduces damage of the next instance to 1 and consumes one charge of Unstoppable. Cannot be moved by external forces.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Murder Hungry**](https://bg3.wiki/wiki/Murder_Hungry)Each time you kill a creature, gain 1 charge of Unstoppable.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sentinel: Opportunity Advantage**](https://bg3.wiki/wiki/Sentinel:_Opportunity_Advantage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
-- [**Sentinel: Snare**](https://bg3.wiki/wiki/Sentinel:_Snare)When you hit a creature with an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), it can no longer move for the rest of its turn.
-- [**Sentinel: Vengeance**](https://bg3.wiki/wiki/Sentinel:_Vengeance)When an enemy within melee range attacks an ally, you can use a [Reaction](https://bg3.wiki/wiki/Reaction) to make a weapon attack against that enemy.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Murder Hungry**](../features/passive/murder-hungry.md)Each time you kill a creature, gain 1 charge of Unstoppable.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sentinel: Opportunity Advantage**](../features/passive/sentinel-opportunity-advantage.md)You have [Advantage](../core-rules/advantage.md) on [Opportunity Attacks](../features/passive/opportunity-attack.md).
+- [**Sentinel: Snare**](../features/passive/sentinel-snare.md)When you hit a creature with an [Opportunity Attack](../features/passive/opportunity-attack.md), it can no longer move for the rest of its turn.
+- [**Sentinel: Vengeance**](../features/passive/sentinel-vengeance.md)When an enemy within melee range attacks an ally, you can use a [Reaction](../core-rules/resources.md) to make a weapon attack against that enemy.
 
 ## Technical
 
@@ -265,51 +265,51 @@ Female
 
 `LOW_MinscHideout_SluiceGuard_Ranger`
 
-**Kevo Phogge** is a member of the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal), found in the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern) in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Kevo Phogge** is a member of the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal), found in the [Abandoned Cistern](../locations/abandoned-cistern.md) in the [Lower City Sewers](../locations/lower-city-sewers.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
-Kevo Phogge can be found guarding Sluice Gate in the Abandoned Cistern with [Barnz](https://bg3.wiki/wiki/Barnz) and [Cilarea](https://bg3.wiki/wiki/Cilarea). Getting close to her triggers a fight.
+Kevo Phogge can be found guarding Sluice Gate in the Abandoned Cistern with [Barnz](barnz.md) and [Cilarea](cilarea.md). Getting close to her triggers a fight.
 
 ## Combat
 
 ### Attacks and actions
 
-[Conjure Murder of Crows](https://bg3.wiki/wiki/Conjure_Murder_of_Crows) (Action)
+[Conjure Murder of Crows](../features/actions/conjure-murder-of-crows.md) (Action)
 
 Conjure a murder of crows to fight alongside you.
 
 - Range: 18 m (60 ft)
 - Recharge: Per combat
 
-[Hail of Thorns](https://bg3.wiki/wiki/Hail_of_Thorns) (Action + Bonus Action + Level 1 Spell Slot)
+[Hail of Thorns](../spells/level-1/hail-of-thorns.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Shoot a volley of thorns. The thorns deal weapon damage to the target and then explode. The explosion deals an additional 1d10 [Piercing](https://bg3.wiki/wiki/Piercing) damage to the target and surrounding creatures. On miss, the thorns still explode. On save, targets still take half damage from the explosion.
+Shoot a volley of thorns. The thorns deal weapon damage to the target and then explode. The explosion deals an additional 1d10 [Piercing](../core-rules/damage-types/piercing.md) damage to the target and surrounding creatures. On miss, the thorns still explode. On save, targets still take half damage from the explosion.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Hand Crossbow +1](https://bg3.wiki/wiki/Hand_Crossbow_%2B1)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Hand Crossbow +1](../equipment/weapons/hand-crossbow-plus-1.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Stunning Gaze](https://bg3.wiki/wiki/Stunning_Gaze) (Bonus Action)
+[Stunning Gaze](../features/actions/stunning-gaze.md) (Bonus Action)
 
-Targets one creature it can see within 18 m (60 ft). The target must succeed a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or be [Stunned](https://bg3.wiki/wiki/Stunned) until the end of its next turn.
+Targets one creature it can see within 18 m (60 ft). The target must succeed a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) or be [Stunned](../conditions/stunned.md) until the end of its next turn.
 
-**Tactician difficulty:** This action does not require [concentration](https://bg3.wiki/wiki/Concentration).
+**Tactician difficulty:** This action does not require [concentration](../core-rules/concentration.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
 ## Loot
 
-- [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets)
-- [Arrow of Roaring Thunder](https://bg3.wiki/wiki/Arrow_of_Roaring_Thunder)
-- [Dagger](https://bg3.wiki/wiki/Dagger) - 3x
-- [Hand Crossbow +1](https://bg3.wiki/wiki/Hand_Crossbow_%2B1)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Arrow of Many Targets](../items/consumables/arrow-of-many-targets.md)
+- [Arrow of Roaring Thunder](../items/consumables/arrow-of-roaring-thunder.md)
+- [Dagger](../equipment/weapons/dagger.md) - 3x
+- [Hand Crossbow +1](../equipment/weapons/hand-crossbow-plus-1.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)

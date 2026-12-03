@@ -43,25 +43,25 @@ Male
 
 ### Faction
 
-[Church of Gond](https://bg3.wiki/wiki/Church_of_Gond)
+[Church of Gond](gond.md)
 
 ### Family
 
-[Obelia Toobin](https://bg3.wiki/wiki/Obelia_Toobin) (daughter)
+[Obelia Toobin](obelia-toobin.md) (daughter)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -119,14 +119,14 @@ Male
 
 ## Conditions
 
-- [**Blinded**](https://bg3.wiki/wiki/Blinded)• Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- [**Blinded**](../conditions/blinded.md)• Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -176,14 +176,14 @@ Male
 
 ## Conditions
 
-- [**Blinded**](https://bg3.wiki/wiki/Blinded)• Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- [**Blinded**](../conditions/blinded.md)• Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -233,14 +233,14 @@ Male
 
 ## Conditions
 
-- [**Blinded**](https://bg3.wiki/wiki/Blinded)• Has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](https://bg3.wiki/wiki/Advantage).
+- [**Blinded**](../conditions/blinded.md)• Has [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Range of attacks and spells reduced to 3 m (10 ft).<br>• Attack Rolls against Blinded creatures have [Advantage](../core-rules/advantage.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -264,7 +264,7 @@ Male
 
 `None`
 
-**Zanner Toobin** is a [Rock Gnome](https://bg3.wiki/wiki/Rock_Gnome), first found in the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) in [Act Three](https://bg3.wiki/wiki/Act_Three). If the party helps to save the kidnapped Gondians in the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne), he becomes an [Attached Follower](https://bg3.wiki/wiki/Attached_Follower) while progressing through the Foundry.
+**Zanner Toobin** is a [Rock Gnome](../races/gnome.md), first found in the [Steel Watch Foundry](../locations/steel-watch-foundry.md) in [Act Three](../quests/acts/act-three.md). If the party helps to save the kidnapped Gondians in the [Iron Throne](../locations/iron-throne.md), he becomes an [Attached Follower](https://bg3.wiki/wiki/Attached_Follower) while progressing through the Foundry.
 
 > “ Let's make these bastards pay! „
 
@@ -274,13 +274,13 @@ Male
 
 ### Act Three
 
-If the party has not first travelled to the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne), Zanner Toobin can be encountered in the back room of the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry). He wears a [Kill Collar](https://bg3.wiki/wiki/Kill_Collar), which, in case of fighting against the Banites, must be disabled by deactivating a [Motivator](https://bg3.wiki/wiki/Motivator) held by one of the Black Gauntlets. He informs the party that the [Gondians](https://bg3.wiki/wiki/Gondian) dare not fight back against the Banites for fear of killing the hostages in the Iron Throne. The party can either choose to heed his pleas and free the hostages first, or ignore them and turn all the Gondians hostile.
+If the party has not first travelled to the [Iron Throne](../locations/iron-throne.md), Zanner Toobin can be encountered in the back room of the [Steel Watch Foundry](../locations/steel-watch-foundry.md). He wears a [Kill Collar](../equipment/amulets/kill-collar.md), which, in case of fighting against the Banites, must be disabled by deactivating a [Motivator](../items/other/motivator.md) held by one of the Black Gauntlets. He informs the party that the [Gondians](https://bg3.wiki/wiki/Gondian) dare not fight back against the Banites for fear of killing the hostages in the Iron Throne. The party can either choose to heed his pleas and free the hostages first, or ignore them and turn all the Gondians hostile.
 
-If the party returns after rescuing the hostages, Zanner moves to the main floor of the foundry and leads an uprising against [Tamia Holzt](https://bg3.wiki/wiki/Tamia_Holzt) and her allies. After defeating them, Zanner mentions that he knows a secret passcode to make the foundry self-destruct; the player character can either agree to take him with them as a [Attached Follower](https://bg3.wiki/wiki/Attached_Follower) or tell him to flee since they have the [Runepowder Bomb](https://bg3.wiki/wiki/Runepowder_Bomb). If Zanner accompanies the party, he aids them in combat until they reach the doors to the control centre, where he senses the power of the [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan) and warns the party that he cannot hope to survive against it. He remains outside the entrance of the control centre until the titan is defeated.[1]
+If the party returns after rescuing the hostages, Zanner moves to the main floor of the foundry and leads an uprising against [Tamia Holzt](tamia-holzt.md) and her allies. After defeating them, Zanner mentions that he knows a secret passcode to make the foundry self-destruct; the player character can either agree to take him with them as a [Attached Follower](https://bg3.wiki/wiki/Attached_Follower) or tell him to flee since they have the [Runepowder Bomb](../items/consumables/runepowder-bomb.md). If Zanner accompanies the party, he aids them in combat until they reach the doors to the control centre, where he senses the power of the [Steel Watcher Titan](steel-watcher-titan.md) and warns the party that he cannot hope to survive against it. He remains outside the entrance of the control centre until the titan is defeated.[1]
 
-If the party returns after rescuing the hostages, but [Obelia](https://bg3.wiki/wiki/Obelia_Toobin) is dead, it is necessary to pass a [deception](https://bg3.wiki/wiki/Deception) check - otherwise he becomes hostile.[2]
+If the party returns after rescuing the hostages, but [Obelia](obelia-toobin.md) is dead, it is necessary to pass a [deception](../core-rules/skills/deception.md) check - otherwise he becomes hostile.[2]
 
-There is a chance for Zanner to survive the collar explosions caused by the [Motivator](https://bg3.wiki/wiki/Motivator). In that case, he attributes it to divine intervention and can agree to help the party destroy the [Neurocitor](https://bg3.wiki/wiki/Neurocitor). This can happen after a party member sets off the Motivator themselves, without having first gone to the Iron Throne and without having acquired the Runepowder Bomb from Wulbren.
+There is a chance for Zanner to survive the collar explosions caused by the [Motivator](../items/other/motivator.md). In that case, he attributes it to divine intervention and can agree to help the party destroy the [Neurocitor](../locations/steel-watch-foundry.md). This can happen after a party member sets off the Motivator themselves, without having first gone to the Iron Throne and without having acquired the Runepowder Bomb from Wulbren.
 
 ### Dialogue
 
@@ -299,47 +299,47 @@ There is a chance for Zanner to survive the collar explosions caused by the [Mot
 
 ### Attacks and actions
 
-[Aid](https://bg3.wiki/wiki/Aid) (Action + Level 2 Spell Slot)
+[Aid](../spells/level-2/aid.md) (Action + Level 2 Spell Slot)
 
-Bolster your allies with toughness and resolve to heal and increase their [Hit Points](https://bg3.wiki/wiki/Hit_Points) maximum.
+Bolster your allies with toughness and resolve to heal and increase their [Hit Points](../core-rules/hit-points.md) maximum.
 
 - Range: Self
 - AoE: 9 m (30 ft) Radius
 
-[Blur](https://bg3.wiki/wiki/Blur) (Action + Level 2 Spell Slot)
+[Blur](../spells/level-2/blur.md) (Action + Level 2 Spell Slot)
 
-Attackers have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against you.
+Attackers have [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against you.
 
 Doesn't affect creatures that don't rely on sight or that can see through illusions.
 
 - Range: Self
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) (Action)
+[Shocking Grasp](../spells/level-0/shocking-grasp.md) (Action)
 
-The target cannot use [Reactions](https://bg3.wiki/wiki/Reaction). This spell has [Advantage](https://bg3.wiki/wiki/Advantage) on creatures with metal [Armour](https://bg3.wiki/wiki/Armour).
+The target cannot use [Reactions](../core-rules/resources.md). This spell has [Advantage](../core-rules/advantage.md) on creatures with metal [Armour](../equipment/armour/armour.md).
 
 - Melee: 1.5 m (5 ft)
 
 ### Loot
 
-- [Destroyed Kill Collar](https://bg3.wiki/wiki/Destroyed_Kill_Collar)
-- [Winkling Gloves](https://bg3.wiki/wiki/Winkling_Gloves)
+- [Destroyed Kill Collar](../equipment/amulets/destroyed-kill-collar.md)
+- [Winkling Gloves](../equipment/handwear/winkling-gloves.md)
 
 ### Allies
 
-- [Gondian Droo Falbo](https://bg3.wiki/wiki/Droo_Falbo)
-- [Gondian Frell Olsin](https://bg3.wiki/wiki/Frell_Olsin)
-- [Gondian Lowa](https://bg3.wiki/wiki/Lowa)
+- [Gondian Droo Falbo](droo-falbo.md)
+- [Gondian Frell Olsin](frell-olsin.md)
+- [Gondian Lowa](lowa.md)
 
 ## Speak with Dead
 
-Zanner Toobin's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Zanner Toobin's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [3]
 
@@ -369,7 +369,7 @@ Zanner Toobin's corpse can be communed with using [Speak with Dead](https://bg3.
 -
   - **Ifran**: We have your designs. We have your methods. We have no more use for you.
 -
-  - **Zanner Toobin**: We are the greatest engineers in the realm - you need us to maintain the [Steel Watch](https://bg3.wiki/wiki/Steel_Watcher)!
+  - **Zanner Toobin**: We are the greatest engineers in the realm - you need us to maintain the [Steel Watch](../races/steel-watcher.md)!
 
 [4]
 
@@ -394,24 +394,24 @@ Zanner Toobin's corpse can be communed with using [Speak with Dead](https://bg3.
 
 ## Related quests
 
-- [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands)
-- [Disable the Steel Watch](https://bg3.wiki/wiki/Disable_the_Steel_Watch)
-- [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians)
+- [Avenge the Ironhands](../quests/avenge-the-ironhands.md)
+- [Disable the Steel Watch](../quests/disable-the-steel-watch.md)
+- [Save the Gondians](../quests/save-the-gondians.md)
 
 ## Related literature
 
-- [Gondian Automaton Conversion](https://bg3.wiki/wiki/Gondian_Automaton_Conversion)
-- [Mechanical Diagrams](https://bg3.wiki/wiki/Mechanical_Diagrams)
-- [Property of Zanner Toobin](https://bg3.wiki/wiki/Property_of_Zanner_Toobin)
-- [To Bendobrus](https://bg3.wiki/wiki/To_Bendobrus)
+- [Gondian Automaton Conversion](../items/books/gondian-automaton-conversion.md)
+- [Mechanical Diagrams](../items/books/mechanical-diagrams.md)
+- [Property of Zanner Toobin](../items/books/property-of-zanner-toobin.md)
+- [To Bendobrus](../items/books/to-bendobrus.md)
 
 ## Notes and references
 
-1. ↑ Zanner's blindness is distinct from [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)) and cannot be directly cured. In addition, [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) cannot be cast on him if he is not also [Diseased](https://bg3.wiki/wiki/Diseased_(status_group)), [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)), [Paralysed](https://bg3.wiki/wiki/Paralysed), or [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)). However, if his particular form of blindness is overridden by another which shares the same StackID (e.g., from an [Arrow of Darkness](https://bg3.wiki/wiki/Arrow_of_Darkness) or [Darkness](https://bg3.wiki/wiki/Darkness)), clearing the newly acquired source of blindness removes the condition altogether - though he retains his blindfold.
-2. ↑ While out of combat, Zanner has minor ambient dialogue for certain parts of the Lab Level of the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry), connecting the foundry's story to certain events and characters from [Act Two](https://bg3.wiki/wiki/Act_Two).
+1. ↑ Zanner's blindness is distinct from [Blinded](../conditions/technical/blinded-status-group.md) and cannot be directly cured. In addition, [Lesser Restoration](../spells/level-2/lesser-restoration.md) cannot be cast on him if he is not also [Diseased](../conditions/technical/diseased-status-group.md), [Poisoned](../conditions/technical/poisoned-status-group.md), [Paralysed](../conditions/paralysed.md), or [Blinded](../conditions/technical/blinded-status-group.md). However, if his particular form of blindness is overridden by another which shares the same StackID (e.g., from an [Arrow of Darkness](../items/consumables/arrow-of-darkness.md) or [Darkness](../spells/level-2/darkness.md)), clearing the newly acquired source of blindness removes the condition altogether - though he retains his blindfold.
+2. ↑ While out of combat, Zanner has minor ambient dialogue for certain parts of the Lab Level of the [Steel Watch Foundry](../locations/steel-watch-foundry.md), connecting the foundry's story to certain events and characters from [Act Two](../quests/acts/act-two.md).
 3. ↑ Dialogue file: [Act3/LowerCity/SteelWatchFoundry/LabLevel/LOW_SteelWatchFoundry_Dead_GondianWorker08_Leader](https://dialog.moxifer.com/dialog/Act3/LowerCity/SteelWatchFoundry/LabLevel/LOW_SteelWatchFoundry_Dead_GondianWorker08_Leader.html)
 4. ↑ 4.0 4.1 4.2 4.3 Dialogue file: [Act3/LowerCity/SteelWatchFoundry/GroundLevel/LOW_SteelWatchFoundry_AD_BeforeConfrontation](https://dialog.moxifer.com/dialog/Act3/LowerCity/SteelWatchFoundry/GroundLevel/LOW_SteelWatchFoundry_AD_BeforeConfrontation.html)
 
 ## Bugs
 
-- While an attached follower, Zanner Toobin can be instructed to deactivate a [Motivator](https://bg3.wiki/wiki/Motivator). Doing so causes him consume his action but still does not deactivate the motivator.
+- While an attached follower, Zanner Toobin can be instructed to deactivate a [Motivator](../items/other/motivator.md). Doing so causes him consume his action but still does not deactivate the motivator.

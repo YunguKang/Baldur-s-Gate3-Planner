@@ -35,25 +35,25 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
-Owner and Bartender of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
+Owner and Bartender of the [Elfsong Tavern](../locations/elfsong-tavern.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 - Balanced
 - Explorer
@@ -107,9 +107,9 @@ Owner and Bartender of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -159,9 +159,9 @@ Owner and Bartender of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -211,9 +211,9 @@ Owner and Bartender of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -237,7 +237,7 @@ Owner and Bartender of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern
 
 `LOW_Elfsong_Barkeep`
 
-**Alan Alyth** is the owner and bartender of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of Baldur's Gate.[1]
+**Alan Alyth** is the owner and bartender of the [Elfsong Tavern](../locations/elfsong-tavern.md) in the [Lower City](../locations/lower-city.md) of Baldur's Gate.[1]
 
 > “ Oi oi, pull up a seat - if you can find one to spare, that is! „
 
@@ -247,7 +247,7 @@ Owner and Bartender of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern
 
 ### Act Three
 
-The party can ask Alan about [Duke Stelmane's](https://bg3.wiki/wiki/Belynne_Stelmane) murder and about whether he has a free room. Alan remarks that the murder has spooked off many potential customers and offers to let the party stay in the whole upstairs floor until the panic subdues and people realize there is nothing to worry about.
+The party can ask Alan about [Duke Stelmane's](belynne-stelmane.md) murder and about whether he has a free room. Alan remarks that the murder has spooked off many potential customers and offers to let the party stay in the whole upstairs floor until the panic subdues and people realize there is nothing to worry about.
 
 Alan asks for a mere 200 gold for the party to use the whole floor, though he can also be persuaded to make the room available for free through dialogue ability checks:
 
@@ -265,35 +265,35 @@ Alan asks for a mere 200 gold for the party to use the whole floor, though he ca
 
 Failing any of the checks results in Alan raising the price to 300 gold.
 
-If the party spends gold or uses an ability check, the Elfsong Tavern campsite becomes the permanent camp while the party is in the [Lower City](https://bg3.wiki/wiki/Lower_City), replacing the waterside back alley camp.
+If the party spends gold or uses an ability check, the Elfsong Tavern campsite becomes the permanent camp while the party is in the [Lower City](../locations/lower-city.md), replacing the waterside back alley camp.
 
-Obtaining the room awards the following [inspirations](https://bg3.wiki/wiki/Inspiration):
+Obtaining the room awards the following [inspirations](../core-rules/inspiration.md):
 
-- [For Once, a Warm Meal](https://bg3.wiki/wiki/Outlander#For_Once,_a_Warm_Meal) ([Outlander](https://bg3.wiki/wiki/Outlander) background)
-- [Perks of the Trade](https://bg3.wiki/wiki/Charlatan#Perks_of_the_Trade) if a rebate was gained ([Charlatan](https://bg3.wiki/wiki/Charlatan) background)
-- [Proper Lodging, Finally](https://bg3.wiki/wiki/Urchin#Proper_Lodging,_Finally) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
-- [Veteran's Hotspot](https://bg3.wiki/wiki/Soldier#Veteran's_Hotspot) ([Soldier](https://bg3.wiki/wiki/Soldier) background)
+- [For Once, a Warm Meal](../backgrounds/outlander.md) ([Outlander](../backgrounds/outlander.md) background)
+- [Perks of the Trade](../backgrounds/charlatan.md) if a rebate was gained ([Charlatan](../backgrounds/charlatan.md) background)
+- [Proper Lodging, Finally](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background)
+- [Veteran's Hotspot](../backgrounds/soldier.md) ([Soldier](../backgrounds/soldier.md) background)
 
-Alan Alyth's [attitude](https://bg3.wiki/wiki/Attitude) towards the party often changes depending on the outcome of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses) quest.
+Alan Alyth's [attitude](../core-rules/attitude.md) towards the party often changes depending on the outcome of [Stop the Presses](../quests/stop-the-presses.md) quest.
 
 ## Shop
 
 *Corresponds to `LOW_Elfsong_Barkeep`*
 
-- Various [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies).
+- Various [Camp Supplies](../items/consumables/camp-supplies.md).
 
 ## Loot
 
-- [Carafe of Wine](https://bg3.wiki/wiki/Carafe_of_Wine)
-- [Cold Room Chest Key](https://bg3.wiki/wiki/Cold_Room_Chest_Key)
-- [Counting House Vault nº3 Key](https://bg3.wiki/wiki/Counting_House_Vault_n%C2%BA3_Key)
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Wine](https://bg3.wiki/wiki/Wine)
+- [Carafe of Wine](../items/consumables/carafe-of-wine.md)
+- [Cold Room Chest Key](../items/other/cold-room-chest-key.md)
+- [Counting House Vault nº3 Key](../items/other/counting-house-vault-no3-key.md)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Wine](../items/consumables/wine.md)
 
 ## Related literature
 
-- [Address Book](https://bg3.wiki/wiki/Address_Book)
-- [Rules for Elfsong Customers](https://bg3.wiki/wiki/Rules_for_Elfsong_Customers)
+- [Address Book](../items/books/address-book.md)
+- [Rules for Elfsong Customers](../items/books/rules-for-elfsong-customers.md)
 
 ## Notes and references
 

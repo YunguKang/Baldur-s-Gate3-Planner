@@ -41,21 +41,21 @@ Female
 
 ### Family
 
-[Isobel Thorm](https://bg3.wiki/wiki/Isobel_Thorm), [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), [Melodia Thorm](https://bg3.wiki/wiki/Melodia_Thorm)
+[Isobel Thorm](isobel.md), [Ketheric Thorm](ketheric-thorm.md), [Melodia Thorm](melodia-thorm.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 - Balanced
 - Explorer
@@ -109,9 +109,9 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Explorer Difficulty Stats
 
@@ -161,9 +161,9 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Tactician Difficulty Stats
 
@@ -213,9 +213,9 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Technical
 
@@ -231,7 +231,7 @@ Female
 
 `Skeleton_Hound`
 
-**Squire** is an undead dog in Ketheric Thorm's room on the first floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) during [Act Two](https://bg3.wiki/wiki/Act_Two). Squire takes the form of a filigreed skeleton, as loyal in death as she was in life.
+**Squire** is an undead dog in Ketheric Thorm's room on the first floor of [Moonrise Towers](../locations/moonrise-towers.md) during [Act Two](../quests/acts/act-two.md). Squire takes the form of a filigreed skeleton, as loyal in death as she was in life.
 
 > “ Hm. Hmmm... All right, that's enough. „
 
@@ -241,19 +241,19 @@ Female
 
 ### History
 
-Prior to becoming undead, Squire was the Thorm family dog. She died the same night as [Isobel](https://bg3.wiki/wiki/Isobel) while trying to protect her, an event she now only vaguely remembers. As part of Ketheric's desperate alliance with [Myrkul](https://bg3.wiki/wiki/Myrkul) to restore his lost family, he also revived Squire.
+Prior to becoming undead, Squire was the Thorm family dog. She died the same night as [Isobel](isobel.md) while trying to protect her, an event she now only vaguely remembers. As part of Ketheric's desperate alliance with [Myrkul](myrkul.md) to restore his lost family, he also revived Squire.
 
 ## Involvement
 
 ### Act Two
 
-Squire can initially be seen standing next to [Ketheric](https://bg3.wiki/wiki/Ketheric_Thorm) on his throne before the cutscene, and later found patrolling his bedroom in Moonrise Towers. She can be spoken to with or without [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), and depending on the outcome, she lets the party pass or becomes hostile and attacks.
+Squire can initially be seen standing next to [Ketheric](ketheric-thorm.md) on his throne before the cutscene, and later found patrolling his bedroom in Moonrise Towers. She can be spoken to with or without [Speak with Animals](../spells/level-1/speak-with-animals.md), and depending on the outcome, she lets the party pass or becomes hostile and attacks.
 
-If the party has the [Blessing of Selûne](https://bg3.wiki/wiki/Blessing_of_Sel%C3%BBne) and initiates *any* dialogue with Squire, with or without Speak with Animals, she disappears from Moonrise Towers once the party enters the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) and completes [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong), and does not join Ketheric in the battle on the rooftop.
+If the party has the [Blessing of Selûne](../conditions/blessing-of-selune.md) and initiates *any* dialogue with Squire, with or without Speak with Animals, she disappears from Moonrise Towers once the party enters the [Shadowfell](../locations/shadowfell.md) and completes [Find the Nightsong](../quests/find-the-nightsong.md), and does not join Ketheric in the battle on the rooftop.
 
 #### With Speak with Animals
 
-If the interacting party member received the [Blessing of Selûne](https://bg3.wiki/wiki/Blessing_of_Sel%C3%BBne) and can [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), Squire recognises the scent of Selûnite magic and remarks that the party smells familiar.
+If the interacting party member received the [Blessing of Selûne](../conditions/blessing-of-selune.md) and can [Speak with Animals](../spells/level-1/speak-with-animals.md), Squire recognises the scent of Selûnite magic and remarks that the party smells familiar.
 
 If they let Squire smell them, the undead hound describes the scent with nostalgia, saying that the tower's current odour is 'wrong'. The skeletal dog subsequently inquires into the party's motives. The party can report that they 'only want to stop the Absolute', to which Squire says her loyalties are strictly to Ketheric, not the Absolute, and lets the party pass peacefully.
 
@@ -267,11 +267,11 @@ Alternatively, Squire can be pacified using an ability check:
 
 If Squire is pacified, it is possible to ask to pet her. She accepts, for a few moments, noting that the interacting party member is the first soldier who is brave enough to try.
 
-If the interacting party member carries [Scratch's Ball](https://bg3.wiki/wiki/Scratch%27s_Ball), they can let Squire sniff the ball. She verbally snaps at the party member for being patronising, but wistfully remarks that whichever dog owns the ball seems comfortable and happy.
+If the interacting party member carries [Scratch's Ball](../items/other/scratchs-ball.md), they can let Squire sniff the ball. She verbally snaps at the party member for being patronising, but wistfully remarks that whichever dog owns the ball seems comfortable and happy.
 
 #### Without Speak with Animals
 
-If the interacting party member lacks [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals_(condition)), Squire can still recognise the familiar smell from the [Blessing of Selûne](https://bg3.wiki/wiki/Blessing_of_Sel%C3%BBne), but without the ability to converse, the interacting party member needs to pass an [Animal Handling](https://bg3.wiki/wiki/Animal_Handling), [Performance](https://bg3.wiki/wiki/Performance), or [Intimidation](https://bg3.wiki/wiki/Intimidation) check to avoid hostilities:
+If the interacting party member lacks [Speak with Animals](../conditions/speak-with-animals-condition.md), Squire can still recognise the familiar smell from the [Blessing of Selûne](../conditions/blessing-of-selune.md), but without the ability to converse, the interacting party member needs to pass an [Animal Handling](../core-rules/skills/animal-handling.md), [Performance](../core-rules/skills/performance.md), or [Intimidation](../core-rules/skills/intimidation.md) check to avoid hostilities:
 
 [1]
 
@@ -290,13 +290,13 @@ The party can also reduce the DC requirements from 18 to 14:
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Squire)) (Action)
+[Bite](../features/actions/bite-squire.md) (Action)
 
-Bite with cold, lifeless fangs that [Bone Chill](https://bg3.wiki/wiki/Bone_Chilled) a target.
+Bite with cold, lifeless fangs that [Bone Chill](../conditions/bone-chilled.md) a target.
 
 - Melee: 1.5 m (5 ft)
 
-[Calling for Help](https://bg3.wiki/wiki/Calling_for_Help) (Action)
+[Calling for Help](../features/actions/calling-for-help.md) (Action)
 
 The creature calls out in alarm to alert its allies.
 

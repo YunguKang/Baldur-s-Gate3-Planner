@@ -34,21 +34,21 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -102,7 +102,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -152,7 +152,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -202,7 +202,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -226,7 +226,7 @@ Male
 
 `BG_Commoner_Poor`
 
-**Ricks Garven** is a [human](https://bg3.wiki/wiki/Human) resident in the [Rivington](https://bg3.wiki/wiki/Rivington) refugee camp at X: 44 Y: -105.
+**Ricks Garven** is a [human](../races/human.md) resident in the [Rivington](../locations/rivington.md) refugee camp at X: 44 Y: -105.
 
 > “ We could be next! Incinerated in the name of the Absolute! *It's all happening!* „
 
@@ -234,9 +234,9 @@ Male
 
 ## Involvement
 
-Together with [Saer Grotpoll](https://bg3.wiki/wiki/Grotpoll) and [Mandii Harvestmoon](https://bg3.wiki/wiki/Mandii_Harvestmoon), Ricks protests to [Fist Lochan](https://bg3.wiki/wiki/Lochan) against the Fist’s decision to guard the refugees, calling instead for them to protect the citizens of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) from them.
+Together with [Saer Grotpoll](grotpoll.md) and [Mandii Harvestmoon](mandii-harvestmoon.md), Ricks protests to [Fist Lochan](lochan.md) against the Fist’s decision to guard the refugees, calling instead for them to protect the citizens of [Baldur's Gate](../locations/baldurs-gate.md) from them.
 
-If spoken with, Ricks claims that the refugees are just a cover for agents of the [Absolute](https://bg3.wiki/wiki/Absolute) to infiltrate Baldur's Gate. The party can humorously scare him by exclaiming *"Praise the Absolute".*
+If spoken with, Ricks claims that the refugees are just a cover for agents of the [Absolute](../unsorted/absolute.md) to infiltrate Baldur's Gate. The party can humorously scare him by exclaiming *"Praise the Absolute".*
 
 [1]
 
@@ -250,7 +250,7 @@ If spoken with, Ricks claims that the refugees are just a cover for agents of th
     - [EVIL CLERIC] Then you should butcher the heretics. Here, I'll even help you.
     - [RANGER] The close-minded drivel of someone who's never left the city. Typical.
 
-If the toys in the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn) explode, his dialogue changes to mention he heard the explosion.
+If the toys in the [Requisitioned Barn](../locations/requisitioned-barn.md) explode, his dialogue changes to mention he heard the explosion.
 
 ## Idle banter
 

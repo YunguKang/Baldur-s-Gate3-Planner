@@ -45,11 +45,11 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -57,11 +57,11 @@ Medium
 
 ### Archetype
 
-[Iron Consul of Bane](https://bg3.wiki/wiki/Iron_Consul_of_Bane)
+[Iron Consul of Bane](iron-consul-of-bane.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -119,12 +119,12 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
-- [**Infernal Weapon**](https://bg3.wiki/wiki/Infernal_Weapon)On a hit, this weapon deals an additional 3 [Poison](https://bg3.wiki/wiki/Poison) damage and can possibly [Poison](https://bg3.wiki/wiki/Poisoned_(condition)) its target.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
+- [**Infernal Weapon**](../features/passive/infernal-weapon.md)On a hit, this weapon deals an additional 3 [Poison](../core-rules/damage-types/poison.md) damage and can possibly [Poison](../conditions/poisoned.md) its target.
 
 ## Explorer Difficulty Stats
 
@@ -178,12 +178,12 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
-- [**Infernal Weapon**](https://bg3.wiki/wiki/Infernal_Weapon)On a hit, this weapon deals an additional 3 [Poison](https://bg3.wiki/wiki/Poison) damage and can possibly [Poison](https://bg3.wiki/wiki/Poisoned_(condition)) its target.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
+- [**Infernal Weapon**](../features/passive/infernal-weapon.md)On a hit, this weapon deals an additional 3 [Poison](../core-rules/damage-types/poison.md) damage and can possibly [Poison](../conditions/poisoned.md) its target.
 
 ## Tactician Difficulty Stats
 
@@ -237,13 +237,13 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
-- [**Infernal Weapon**](https://bg3.wiki/wiki/Infernal_Weapon)On a hit, this weapon deals an additional 3 [Poison](https://bg3.wiki/wiki/Poison) damage and can possibly [Poison](https://bg3.wiki/wiki/Poisoned_(condition)) its target.
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
+- [**Infernal Weapon**](../features/passive/infernal-weapon.md)On a hit, this weapon deals an additional 3 [Poison](../core-rules/damage-types/poison.md) damage and can possibly [Poison](../conditions/poisoned.md) its target.
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
 
 ## Technical
 
@@ -267,7 +267,7 @@ Medium
 
 `None`
 
-**Iron Consul Mian** is a cultist of [Bane](https://bg3.wiki/wiki/Bane_(deity)).
+**Iron Consul Mian** is a cultist of [Bane](bane-deity.md).
 
 > “ Respect Lord Gortash, and he will respect you in kind. „
 
@@ -277,37 +277,37 @@ Medium
 
 ### Act Three
 
-Mian is in the audience chamber of [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) at X: -13 Y: 202 after the patriars have been slain.
+Mian is in the audience chamber of [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md) at X: -13 Y: 202 after the patriars have been slain.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Infernal Spear](https://bg3.wiki/wiki/Infernal_Spear)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Infernal Spear](../equipment/weapons/infernal-spear.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Voice of Command](https://bg3.wiki/wiki/Voice_of_Command) (Bonus Action)
+[Voice of Command](../features/actions/voice-of-command.md) (Bonus Action)
 
-Command an ally in the Dark Lord's name, letting them channel [Bane's Wrath](https://bg3.wiki/wiki/Bane%27s_Wrath).
+Command an ally in the Dark Lord's name, letting them channel [Bane's Wrath](../spells/level-4/banes-wrath.md).
 
 - Range: 9 m (30 ft)
 
 Tactician and Honour difficulties only:
 
-[Goading Attack (Melee)](https://bg3.wiki/wiki/Goading_Attack_(Melee)) (Action + Superiority Die) – [Infernal Spear](https://bg3.wiki/wiki/Infernal_Spear)
+[Goading Attack (Melee)](../features/actions/goading-attack-melee.md) (Action + Superiority Die) – [Infernal Spear](../equipment/weapons/infernal-spear.md)
 
-Goad an enemy into attacking only you. It gains [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on attack rolls against anyone but you.*[[See: Bugs](https://bg3.wiki/wiki/Goading_Attack_(Melee)#Bugs)]*
+Goad an enemy into attacking only you. It gains [Disadvantage](../core-rules/advantage.md) on attack rolls against anyone but you.*[[See: Bugs](../features/actions/goading-attack-melee.md)]*
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-Mian has 5 [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to spend on Goading Attacks.
+Mian has 5 [Superiority Die](../features/other/superiority-die.md) to spend on Goading Attacks.
 
 ### Loot
 
-- [Infernal Spear](https://bg3.wiki/wiki/Infernal_Spear)
-- [Leather Helmet](https://bg3.wiki/wiki/Leather_Helmet)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
+- [Infernal Spear](../equipment/weapons/infernal-spear.md)
+- [Leather Helmet](../equipment/headwear/leather-helmet.md)
+- [Plate Armour](../equipment/armour/plate-armour.md)

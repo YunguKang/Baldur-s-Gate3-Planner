@@ -26,7 +26,7 @@ wiki_categories:
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
@@ -36,11 +36,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Rat](https://bg3.wiki/wiki/Rat)
+[Rat](../races/rat.md)
 
 - Balanced
 
@@ -80,7 +80,7 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
 ## Technical
 
@@ -104,15 +104,15 @@ wiki_categories:
 
 `None`
 
-**Rat** is an unnamed [rat](https://bg3.wiki/wiki/Rat) who can be found roaming around [The Hollow](https://bg3.wiki/wiki/The_Hollow) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Rat** is an unnamed [rat](../races/rat.md) who can be found roaming around [The Hollow](../locations/the-hollow.md) in the [Emerald Grove](../locations/emerald-grove.md) during [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-This rat can be found walking back and forth near [Eramas](https://bg3.wiki/wiki/Eramas). If the party speaks to the rat and passes a DC 10 [Animal Handling](https://bg3.wiki/wiki/Animal_Handling) [Check](https://bg3.wiki/wiki/Ability_check) or uses [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), the rat reveals that it chipped its tooth and beckons the party follow it. It leads the party to the storage room where [Pandirna](https://bg3.wiki/wiki/Pandirna) lies paralyzed, and stands next to the Pantry Chest.
+This rat can be found walking back and forth near [Eramas](eramas.md). If the party speaks to the rat and passes a DC 10 [Animal Handling](../core-rules/skills/animal-handling.md) [Check](../core-rules/abilities.md) or uses [Speak with Animals](../spells/level-1/speak-with-animals.md), the rat reveals that it chipped its tooth and beckons the party follow it. It leads the party to the storage room where [Pandirna](pandirna.md) lies paralyzed, and stands next to the Pantry Chest.
 
-If the party takes the [Cabinet Key](https://bg3.wiki/wiki/Cabinet_Key) from the chest and talks to the rat again, it says the evil key is gone and disappears. If the party angers the rat in anyway or fails the Animal Handling check, the rat refuses to interact with the party any further.
+If the party takes the [Cabinet Key](../items/other/cabinet-key.md) from the chest and talks to the rat again, it says the evil key is gone and disappears. If the party angers the rat in anyway or fails the Animal Handling check, the rat refuses to interact with the party any further.
 
 #### Without Speak with Animals
 

@@ -35,25 +35,25 @@ Male
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Tactician
@@ -106,8 +106,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -157,8 +157,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -200,7 +200,7 @@ Male
 
 `EQP_Shortsword_Leather_Torch`
 
-**Harper Yonas** is a [Harper](https://bg3.wiki/wiki/Harper) ranger in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) during [Act Two](https://bg3.wiki/wiki/Act_Two).[1]
+**Harper Yonas** is a [Harper](https://bg3.wiki/wiki/Harper) ranger in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) during [Act Two](../quests/acts/act-two.md).[1]
 
 > “ I can't see anything. Something's wrong. Who's there? Meg? Is that - argh! „
 
@@ -210,21 +210,21 @@ Male
 
 ### Act Two
 
-Yonas can be encountered near the entrance to the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) from the [Grymforge](https://bg3.wiki/wiki/Grymforge) lift as part of a Harper expedition led by [Lassandra](https://bg3.wiki/wiki/Lassandra) which consists of himself, [Karrow](https://bg3.wiki/wiki/Karrow), and [Meygan](https://bg3.wiki/wiki/Meygan). After being ordered to move in, Yonas is struck down and snatched into the darkness by a [Shadow](https://bg3.wiki/wiki/Shadow), and he calls for help. He is quickly killed by the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse) and wanders back into line of sight as a [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)).[2] The blighted Harper sides with the shadows against the party.
+Yonas can be encountered near the entrance to the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) from the [Grymforge](../locations/grymforge.md) lift as part of a Harper expedition led by [Lassandra](lassandra.md) which consists of himself, [Karrow](karrow.md), and [Meygan](meygan.md). After being ordered to move in, Yonas is struck down and snatched into the darkness by a [Shadow](../races/shadow.md), and he calls for help. He is quickly killed by the [Shadow Curse](../lore/shadow-curse.md) and wanders back into line of sight as a [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md).[2] The blighted Harper sides with the shadows against the party.
 
-Once Yonas and the shadows are dispatched, Lassandra speaks with the party and marks a safe location on their map, known as [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn).
+Once Yonas and the shadows are dispatched, Lassandra speaks with the party and marks a safe location on their map, known as [Last Light Inn](../locations/last-light-inn.md).
 
 #### Last Light Inn
 
 Upon arrival at Last Light Inn, Karrow and Meygan move a rocky ledge south of the docks and mourn Yonas. Meygan kneels in front of a shrine, grieving Yonas, while Karrow observes her from a few paces behind. Speaking with Meygan reveals she had developed feelings for Yonas and had wanted to be with him before his untimely demise. It is unclear if Yonas knew this, but the party can tell her that Yonas probably felt the same way. If the party speak with Karrow, he remarks that Yonas was 'green' and inexperienced.
 
-A party member can offer Yonas' [Harper Blade](https://bg3.wiki/wiki/Harper_Blade) to Meygan, who then provides [Gold](https://bg3.wiki/wiki/Gold) in return for this memento.
+A party member can offer Yonas' [Harper Blade](../equipment/weapons/harper-blade.md) to Meygan, who then provides [Gold](../items/other/gold.md) in return for this memento.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -234,13 +234,13 @@ Make a ranged attack with your equipped weapon.
 
 ## Loot
 
-- [Harper Blade](https://bg3.wiki/wiki/Harper_Blade)
-- [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Torch](https://bg3.wiki/wiki/Torch)
+- [Harper Blade](../equipment/weapons/harper-blade.md)
+- [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Torch](../equipment/weapons/torch.md)
 
 ## Notes and references
 
-1. ↑ Yonas, Meygan, Lassandra, and Karrow, are the only level 5 Harpers in [Act Two](https://bg3.wiki/wiki/Act_Two). All other Harpers in Last Light Inn are level 6, except for [Jaheira](https://bg3.wiki/wiki/Jaheira), who is level 8.
-2. ↑ As of [Patch 6](https://bg3.wiki/wiki/Patch_Notes) and after, there is an exploit which allows the party to save him. It involves the use of [Polymorph](https://bg3.wiki/wiki/Polymorph) on Yonas during the encounter, which removes the [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)) condition from him. After that, [Toggle Non-Lethal Attacks](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks) must be used to hit the polymorphed Yonas, which may cause him to revert back to his human form and free him from the curse. There is also a chance that he may die instead from the hit. If successful, Yonas can be found at the entrance of Last Light Inn. However, as he is supposed to die, he cannot be interacted with, and has no additional scripts or dialogue.[*verify*]
-3. ↑ As of [Patch 6](https://bg3.wiki/wiki/Patch_Notes) and after, despite having [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), Yonas is not able to attack twice during his turns.
+1. ↑ Yonas, Meygan, Lassandra, and Karrow, are the only level 5 Harpers in [Act Two](../quests/acts/act-two.md). All other Harpers in Last Light Inn are level 6, except for [Jaheira](jaheira.md), who is level 8.
+2. ↑ As of [Patch 6](../meta/patch-notes.md) and after, there is an exploit which allows the party to save him. It involves the use of [Polymorph](../spells/level-4/polymorph.md) on Yonas during the encounter, which removes the [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md) condition from him. After that, [Toggle Non-Lethal Attacks](../features/passive/toggle-non-lethal-attacks.md) must be used to hit the polymorphed Yonas, which may cause him to revert back to his human form and free him from the curse. There is also a chance that he may die instead from the hit. If successful, Yonas can be found at the entrance of Last Light Inn. However, as he is supposed to die, he cannot be interacted with, and has no additional scripts or dialogue.[*verify*]
+3. ↑ As of [Patch 6](../meta/patch-notes.md) and after, despite having [Extra Attack](../features/passive/extra-attack.md), Yonas is not able to attack twice during his turns.

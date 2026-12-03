@@ -38,21 +38,21 @@ Female
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -106,9 +106,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -158,9 +158,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -210,9 +210,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -228,7 +228,7 @@ Female
 
 `Tiefling_Commoner`
 
-**Kavil** is one of the tiefling refugees seeking shelter at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One). She only appears as a replacement character for [Bex](https://bg3.wiki/wiki/Bex) during the camp celebration if he is dead.
+**Kavil** is one of the tiefling refugees seeking shelter at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md). She only appears as a replacement character for [Bex](bex.md) during the camp celebration if he is dead.
 
 > “ Grab a drink! I'm fairly certain it's all yours anyway. „
 
@@ -238,12 +238,12 @@ Female
 
 ### Act One
 
-Kavil will appear at the [tiefling camp celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration), which happens during a long rest after successfully defeating the goblins threatening the Emerald Grove. She takes the place of Bex if she is dead.
+Kavil will appear at the [tiefling camp celebration](../locations/tiefling-refugee-celebration.md), which happens during a long rest after successfully defeating the goblins threatening the Emerald Grove. She takes the place of Bex if she is dead.
 
-She appears as one of the dead tieflings at the [Goblin Celebration](https://bg3.wiki/wiki/Goblin_Celebration) in case the quest [Raid the Emerald Grove](https://bg3.wiki/wiki/Raid_the_Emerald_Grove) is completed.
+She appears as one of the dead tieflings at the [Goblin Celebration](../locations/goblin-celebration.md) in case the quest [Raid the Emerald Grove](../quests/raid-the-emerald-grove.md) is completed.
 
 ## Related quests
 
-- [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins)
-- [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Defeat the Goblins](../quests/defeat-the-goblins.md)
+- [Rescue the Tieflings](../quests/rescue-the-tieflings.md)
+- [Save the Refugees](../quests/save-the-refugees.md)

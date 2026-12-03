@@ -37,11 +37,11 @@ wiki_categories:
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Grim Visage](https://bg3.wiki/wiki/Grim_Visage)
+[Grim Visage](../races/grim-visage.md)
 
 - Balanced
 - Explorer
@@ -95,13 +95,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shadow Visage**](https://bg3.wiki/wiki/Shadow_Visage_(condition))This visage is floating in shadowy limbo. It cannot be damaged until drawn into combat.
+- [**Shadow Visage**](../conditions/shadow-visage-condition.md)This visage is floating in shadowy limbo. It cannot be damaged until drawn into combat.
 
 ## Features
 
-- [**Accursed Coins**](https://bg3.wiki/wiki/Accursed_Coins)This cursed visage controls part of the coins protecting the [Toll Collector](https://bg3.wiki/wiki/Gerringothe_Thorm).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Accursed Coins**](../features/passive/accursed-coins.md)This cursed visage controls part of the coins protecting the [Toll Collector](gerringothe-thorm.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -151,13 +151,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shadow Visage**](https://bg3.wiki/wiki/Shadow_Visage_(condition))This visage is floating in shadowy limbo. It cannot be damaged until drawn into combat.
+- [**Shadow Visage**](../conditions/shadow-visage-condition.md)This visage is floating in shadowy limbo. It cannot be damaged until drawn into combat.
 
 ## Features
 
-- [**Accursed Coins**](https://bg3.wiki/wiki/Accursed_Coins)This cursed visage controls part of the coins protecting the [Toll Collector](https://bg3.wiki/wiki/Gerringothe_Thorm).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Accursed Coins**](../features/passive/accursed-coins.md)This cursed visage controls part of the coins protecting the [Toll Collector](gerringothe-thorm.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -207,14 +207,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shadow Visage**](https://bg3.wiki/wiki/Shadow_Visage_(condition))This visage is floating in shadowy limbo. It cannot be damaged until drawn into combat.
+- [**Shadow Visage**](../conditions/shadow-visage-condition.md)This visage is floating in shadowy limbo. It cannot be damaged until drawn into combat.
 
 ## Features
 
-- [**Accursed Coins**](https://bg3.wiki/wiki/Accursed_Coins)This cursed visage controls part of the coins protecting the [Toll Collector](https://bg3.wiki/wiki/Gerringothe_Thorm).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Accursed Coins**](../features/passive/accursed-coins.md)This cursed visage controls part of the coins protecting the [Toll Collector](gerringothe-thorm.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Technical
 
@@ -238,7 +238,7 @@ wiki_categories:
 
 `None`
 
-The **Visage of Guilt** is a [Grim Visage](https://bg3.wiki/wiki/Grim_Visage), [non-playable race](https://bg3.wiki/wiki/Non-playable_race) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+The **Visage of Guilt** is a [Grim Visage](../races/grim-visage.md), [non-playable race](https://bg3.wiki/wiki/Non-playable_race) in [Act Two](../quests/acts/act-two.md).
 
 > “ They gave me what they had. Should I have let them leave? „
 
@@ -248,40 +248,40 @@ The **Visage of Guilt** is a [Grim Visage](https://bg3.wiki/wiki/Grim_Visage), [
 
 ### Act Two
 
-The Visage of Guilt is in the [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) alongside its tollmaster [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm). It guards a portion of the [Accursed Coins](https://bg3.wiki/wiki/Accursed_Coins) which provide Gerringothe with her power. Destroying the visage, in turn, removes 100 of her maximum hit points and a piece of her [Coin Armour](https://bg3.wiki/wiki/Coin_Armour). Outside of combat, the visage is protected by [Shadow Visage](https://bg3.wiki/wiki/Shadow_Visage_(condition)), preventing the party from preemptively weakening Gerringothe.
+The Visage of Guilt is in the [Reithwin Tollhouse](../locations/reithwin-tollhouse.md) alongside its tollmaster [Gerringothe Thorm](gerringothe-thorm.md). It guards a portion of the [Accursed Coins](../features/passive/accursed-coins.md) which provide Gerringothe with her power. Destroying the visage, in turn, removes 100 of her maximum hit points and a piece of her [Coin Armour](../features/passive/coin-armour.md). Outside of combat, the visage is protected by [Shadow Visage](../conditions/shadow-visage-condition.md), preventing the party from preemptively weakening Gerringothe.
 
 ## Combat
 
 ### Attacks and actions
 
-[Death Shriek](https://bg3.wiki/wiki/Death_Shriek) (Action)
+[Death Shriek](../features/actions/death-shriek.md) (Action)
 
 Utter a hideous dirge that wounds nearby foes.
 
 - Range: Self
 - AoE: 4 m (13 ft) Radius
 
-[Headbutt](https://bg3.wiki/wiki/Headbutt) (Action)
+[Headbutt](../features/actions/headbutt.md) (Action)
 
 Smash a foe with your head.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - Pushes: 2 m (7 ft)
 
-[Venomous Guilt](https://bg3.wiki/wiki/Venomous_Guilt) (Action)
+[Venomous Guilt](../features/actions/venomous-guilt.md) (Action)
 
-Unleash a roar that wounds and [Poisons](https://bg3.wiki/wiki/Poisoned) nearby foes.
+Unleash a roar that wounds and [Poisons](../conditions/poisoned.md) nearby foes.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - AoE: 4 m (13 ft) Radius
 - Recharge: Per turn
 
 ### Allies
 
-- [Gerringothe Thorm](https://bg3.wiki/wiki/Gerringothe_Thorm)
-- [Visage of Cowardice](https://bg3.wiki/wiki/Visage_of_Cowardice)
-- [Visage of Greed](https://bg3.wiki/wiki/Visage_of_Greed)
-- [Visage of Heartlessness](https://bg3.wiki/wiki/Visage_of_Heartlessness)
-- [Visage of Obedience](https://bg3.wiki/wiki/Visage_of_Obedience)
-- [Visage of Regret](https://bg3.wiki/wiki/Visage_of_Regret)
+- [Gerringothe Thorm](gerringothe-thorm.md)
+- [Visage of Cowardice](visage-of-cowardice.md)
+- [Visage of Greed](visage-of-greed.md)
+- [Visage of Heartlessness](visage-of-heartlessness.md)
+- [Visage of Obedience](visage-of-obedience.md)
+- [Visage of Regret](visage-of-regret.md)

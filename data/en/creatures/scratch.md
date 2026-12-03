@@ -115,7 +115,7 @@ Beast
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Explorer Difficulty Stats
 
@@ -166,7 +166,7 @@ Beast
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Tactician Difficulty Stats
 
@@ -217,7 +217,7 @@ Beast
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Technical
 
@@ -247,7 +247,7 @@ Beast
 
 `FindFamiliar_Dog`
 
-**Scratch** is a dog and a potential [Camp Follower](../characters/camp-followers.md) and [Attached Follower](https://bg3.wiki/wiki/Attached_Follower) encountered in the [Forest](https://bg3.wiki/wiki/Forest) during [Act One](../quests/acts/act-one.md).
+**Scratch** is a dog and a potential [Camp Follower](../characters/camp-followers.md) and [Attached Follower](https://bg3.wiki/wiki/Attached_Follower) encountered in the [Forest](../locations/forest.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Master, friend... I stayed with him until... until I knew he was gone. „
 
@@ -257,7 +257,7 @@ Beast
 
 ### Background
 
-Scratch was [Gomwick's](https://bg3.wiki/wiki/Gomwick) dog while they worked for Sword Coast Couriers. The pair were making a delivery to Baldur's Gate when a group of gnolls attacked them. Gomwick forced Scratch to flee, but then died in the attack. Scratch later returned to find his master and, thinking him merely injured, waited patiently by his side for him to wake.
+Scratch was [Gomwick's](gomwick.md) dog while they worked for Sword Coast Couriers. The pair were making a delivery to Baldur's Gate when a group of gnolls attacked them. Gomwick forced Scratch to flee, but then died in the attack. Scratch later returned to find his master and, thinking him merely injured, waited patiently by his side for him to wake.
 
 ## Recruitment
 
@@ -348,17 +348,17 @@ Getting caught pick-pocketing [Volo](volo.md) in camp in view of Scratch can cau
 
 ### The Owlbear Cub
 
-If the [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub) is recruited, one night, during a long rest, sounds of distress can be heard coming from the cub and Scratch. Hurrying towards the sound, the player character finds Scratch and the owlbear lying together. Without animal speech, the player character can pass an Animal Handling check to discover the two have become friends. Otherwise, Scratch explains that he is comforting the cub, after he had a nightmare of his time in the Goblin Camp. Scratch shares that he used to sleep under Gomwick's coat as a pup, and he thinks Gomwick would be happy that he is travelling with his new master – a little surprised at himself for calling the player character this.
+If the [Owlbear Cub](owlbear-cub.md) is recruited, one night, during a long rest, sounds of distress can be heard coming from the cub and Scratch. Hurrying towards the sound, the player character finds Scratch and the owlbear lying together. Without animal speech, the player character can pass an Animal Handling check to discover the two have become friends. Otherwise, Scratch explains that he is comforting the cub, after he had a nightmare of his time in the Goblin Camp. Scratch shares that he used to sleep under Gomwick's coat as a pup, and he thinks Gomwick would be happy that he is travelling with his new master – a little surprised at himself for calling the player character this.
 
 ### Familiar
 
 While Scratch's Ball is in someone's inventory, they can summon Scratch as a [Familiar](../spells/level-1/find-familiar.md). Scratch can find a variety of hidden items, and with the exception of [Ranger's Companion](../features/actions/rangers-companion.md), is the only creature which can be summoned that is capable of the [Help](../features/actions/help.md) action. Scratch can also remove [Burning](../conditions/burning.md), [Downed](../conditions/downed.md), [Ensnared](../conditions/ensnared-ensnaring-strike.md), [Entangled](../conditions/entangled.md), [Enwebbed](../conditions/enwebbed.md), [Gaping Wounds](../conditions/gaping-wounds.md), [Sleeping](../conditions/sleeping.md), [Off Balance](../conditions/off-balance.md), or [Prone](../conditions/prone.md) from an ally. If his ball is lost in some way other than throwing it into a chasm, Scratch will have a spare at camp.
 
-However, the playful Scratch can disrupt sensitive missions. He is afflicted with [Scratch's Sniff](https://bg3.wiki/wiki/Scratch's_Sniff) around buried chests and runs ahead regardless of traps and enemies (think invisible Timmasks with Range: 18 m (60 ft)), sometimes causing [spectacular consequences](../quests/find-the-mushroom-picker.md). Scratch also fetches most any item dropped or thrown, including boxes blocking vent traps and even [high explosives](https://bg3.wiki/wiki/Runepowder_Vial).
+However, the playful Scratch can disrupt sensitive missions. He is afflicted with [Scratch's Sniff](../conditions/scratchs-sniff.md) around buried chests and runs ahead regardless of traps and enemies (think invisible Timmasks with Range: 18 m (60 ft)), sometimes causing [spectacular consequences](../quests/find-the-mushroom-picker.md). Scratch also fetches most any item dropped or thrown, including boxes blocking vent traps and even [high explosives](../items/consumables/runepowder-vial.md).
 
 ### Act Three
 
-In [Rivington](../locations/rivington.md), the party can visit the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers), the messenger service that employed Gomwick and Scratch. The dog kennels adjoined to the building are overseen by the abusive [Angry Mar'hyah](https://bg3.wiki/wiki/Mar'hyah) and her put-upon assistant [Oyster Boy Dringo](https://bg3.wiki/wiki/Dringo). Talking to Mar'hyah presents the option of summoning Scratch, after which Mar'hyah attempts to take the dog back.
+In [Rivington](../locations/rivington.md), the party can visit the [Sword Coast Couriers](../locations/sword-coast-couriers.md), the messenger service that employed Gomwick and Scratch. The dog kennels adjoined to the building are overseen by the abusive [Angry Mar'hyah](marhyah.md) and her put-upon assistant [Oyster Boy Dringo](dringo.md). Talking to Mar'hyah presents the option of summoning Scratch, after which Mar'hyah attempts to take the dog back.
 
 The party must pass an [Ability Check](../core-rules/abilities.md) in order to keep Scratch. Passing a subsequent ability check banishes Angry Mar'hyah from the game entirely.
 
@@ -368,7 +368,7 @@ Petting Scratch for the first time grants approval from all companions within vi
 
 ## Related literature
 
-- [Post-House Dog's Log](https://bg3.wiki/wiki/Post-House_Dog's_Log)
+- [Post-House Dog's Log](../items/books/post-house-dogs-log.md)
 
 ## Achievements
 

@@ -38,29 +38,29 @@ Female
 
 ### Faction
 
-[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+[Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+[Eldritch Knight](../classes/subclasses/eldritch-knight.md)
 
 - Balanced
 - Tactician
@@ -117,12 +117,12 @@ Female
 
 ## Features
 
-- [**Githborn Psionic Weapon**](https://bg3.wiki/wiki/Githborn_Psionic_Weapon)When wielded by a [githyanki](https://bg3.wiki/wiki/Githyanki) this weapon deals an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](https://bg3.wiki/wiki/Spells), can make a [bonus](https://bg3.wiki/wiki/Bonus_action) weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Perfect Sentry**](https://bg3.wiki/wiki/Perfect_Sentry)Cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Seldom Caught Unawares**](https://bg3.wiki/wiki/Seldom_Caught_Unawares_(%2B2))You gain a +2 bonus to [Initiative rolls](https://bg3.wiki/wiki/Initiative).
+- [**Githborn Psionic Weapon**](../features/passive/githborn-psionic-weapon.md)When wielded by a [githyanki](../races/githyanki.md) this weapon deals an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Perfect Sentry**](../features/passive/perfect-sentry.md)Cannot be [surprised](../conditions/surprised.md).
+- [**Seldom Caught Unawares**](../features/passive/seldom-caught-unawares-plus-2.md)You gain a +2 bonus to [Initiative rolls](../core-rules/initiative.md).
 
 ## Tactician Difficulty Stats
 
@@ -176,15 +176,15 @@ Female
 
 ## Features
 
-- [**Githborn Psionic Weapon**](https://bg3.wiki/wiki/Githborn_Psionic_Weapon)When wielded by a [githyanki](https://bg3.wiki/wiki/Githyanki) this weapon deals an additional 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](https://bg3.wiki/wiki/Spells), can make a [bonus](https://bg3.wiki/wiki/Bonus_action) weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Perfect Sentry**](https://bg3.wiki/wiki/Perfect_Sentry)Cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
-- [**Seldom Caught Unawares**](https://bg3.wiki/wiki/Seldom_Caught_Unawares_(%2B2))You gain a +2 bonus to [Initiative rolls](https://bg3.wiki/wiki/Initiative).
-- [**War Caster: Concentration**](https://bg3.wiki/wiki/War_Caster:_Concentration)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) to maintain [Concentration](https://bg3.wiki/wiki/Concentration) on a spell.
-- [**War Caster: Opportunity Spell**](https://bg3.wiki/wiki/War_Caster:_Opportunity_Spell)You can also use a [reaction](https://bg3.wiki/wiki/Reaction) to cast [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) at a target moving out of melee range.
+- [**Githborn Psionic Weapon**](../features/passive/githborn-psionic-weapon.md)When wielded by a [githyanki](../races/githyanki.md) this weapon deals an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Perfect Sentry**](../features/passive/perfect-sentry.md)Cannot be [surprised](../conditions/surprised.md).
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**Seldom Caught Unawares**](../features/passive/seldom-caught-unawares-plus-2.md)You gain a +2 bonus to [Initiative rolls](../core-rules/initiative.md).
+- [**War Caster: Concentration**](../features/passive/war-caster-concentration.md)You have [Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) to maintain [Concentration](../core-rules/concentration.md) on a spell.
+- [**War Caster: Opportunity Spell**](../features/passive/war-caster-opportunity-spell.md)You can also use a [reaction](../core-rules/resources.md) to cast [Shocking Grasp](../spells/level-0/shocking-grasp.md) at a target moving out of melee range.
 
 ## Technical
 
@@ -208,7 +208,7 @@ Female
 
 `CRE_Supplies_Fancy`
 
-**Kith'rak Therezzyn** is the Kith'rak of [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Kith'rak Therezzyn** is the Kith'rak of [Crèche Y'llek](../locations/creche-yllek.md) in [Act One](../quests/acts/act-one.md).
 
 > “ An istik. In my crèche. You are one of the mercenaries sent to bring the weapon? „
 
@@ -218,96 +218,96 @@ Female
 
 ### Act One
 
-Kith'rak Therezzyn is in the [Captain's Quarters](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Captain's_Quarters) at X: 1409 Y: -765. Despite her high rank, she lacks the confidence of her status when first encountered, as the presence of [Inquisitor W'wargaz](https://bg3.wiki/wiki/W%27wargaz) puts immense pressure on her to find the [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact) that [Vlaakith](https://bg3.wiki/wiki/Vlaakith) is chasing.
+Kith'rak Therezzyn is in the [Captain's Quarters](../locations/creche-yllek.md) at X: 1409 Y: -765. Despite her high rank, she lacks the confidence of her status when first encountered, as the presence of [Inquisitor W'wargaz](wwargaz.md) puts immense pressure on her to find the [Mysterious Artefact](../items/other/mysterious-artefact.md) that [Vlaakith](vlaakith.md) is chasing.
 
-Therezzyn carries the [Gith Shard](https://bg3.wiki/wiki/Gith_Shard) which unlocks the path to the Inquisitor's Chamber. Thus, the party must ultimately retrieve the shard from her to complete several quests.
+Therezzyn carries the [Gith Shard](../items/other/gith-shard.md) which unlocks the path to the Inquisitor's Chamber. Thus, the party must ultimately retrieve the shard from her to complete several quests.
 
-The party can offer to show the artefact to the Kith’rak or hide its presence through a [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check). If the party attempt to give her the artefact, Therezzyn opens the barrier to the Inquisitor's Chamber willingly. If the party withhold the information, the shard can either be acquired through pickpocketing or by killing the captain and looting it off her body.
+The party can offer to show the artefact to the Kith’rak or hide its presence through a [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md). If the party attempt to give her the artefact, Therezzyn opens the barrier to the Inquisitor's Chamber willingly. If the party withhold the information, the shard can either be acquired through pickpocketing or by killing the captain and looting it off her body.
 
 ## Combat
 
 ### Attacks and actions
 
-Therezzyn behaves like a *[Gish](https://bg3.wiki/wiki/Gish)*, or githyanki battlemage, equally adept at spellcasting and swinging a giant sword. Unlike other *Gish,* she wields the [Soulbreaker Greatsword](https://bg3.wiki/wiki/Soulbreaker_Greatsword) instead of a [Githyanki Longsword (+1)](https://bg3.wiki/wiki/Githyanki_Longsword_(%2B1)), and has higher [Intelligence](https://bg3.wiki/wiki/Intelligence).
+Therezzyn behaves like a *[Gish](gish.md)*, or githyanki battlemage, equally adept at spellcasting and swinging a giant sword. Unlike other *Gish,* she wields the [Soulbreaker Greatsword](../equipment/weapons/soulbreaker-greatsword.md) instead of a [Githyanki Longsword (+1)](../equipment/weapons/githyanki-longsword-plus-1.md), and has higher [Intelligence](../core-rules/abilities/intelligence.md).
 
-[Astral Step](https://bg3.wiki/wiki/Astral_Step) (Bonus Action)
+[Astral Step](../features/actions/astral-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Blur](https://bg3.wiki/wiki/Blur) (Action)
+[Blur](../spells/level-2/blur.md) (Action)
 
-Attackers have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against you.
+Attackers have [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against you.
 
 Doesn't affect creatures that don't rely on sight or that can see through illusions.
 
 - Range: Self
 
-[Burning Hands](https://bg3.wiki/wiki/Burning_Hands) (Action + Level 1 Spell Slot)
+[Burning Hands](../spells/level-1/burning-hands.md) (Action + Level 1 Spell Slot)
 
-Each flammable target is hit with 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Each flammable target is hit with 3d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 5 m (17 ft) Cone
 
-[Fear](https://bg3.wiki/wiki/Fear) (Action + Level 3 Spell Slot)
+[Fear](../spells/level-3/fear.md) (Action + Level 3 Spell Slot)
 
-Hostile targets drop everything and become [Fearful](https://bg3.wiki/wiki/Fearful): they have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+Hostile targets drop everything and become [Fearful](../conditions/fearful.md): they have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).
 
-If the target ends their turn where they can't see you, they can make another [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off their fear.
+If the target ends their turn where they can't see you, they can make another [Saving Throw](../core-rules/saving-throws.md) to shake off their fear.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 9 m (30 ft) Cone
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Soulbreaker Greatsword](https://bg3.wiki/wiki/Soulbreaker_Greatsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Soulbreaker Greatsword](../equipment/weapons/soulbreaker-greatsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
-[Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) (Action)
+[Shocking Grasp](../spells/level-0/shocking-grasp.md) (Action)
 
-The target cannot use [Reactions](https://bg3.wiki/wiki/Reaction). This spell has [Advantage](https://bg3.wiki/wiki/Advantage) on creatures with metal [Armour](https://bg3.wiki/wiki/Armour).
+The target cannot use [Reactions](../core-rules/resources.md). This spell has [Advantage](../core-rules/advantage.md) on creatures with metal [Armour](../equipment/armour/armour.md).
 
 - Melee: 1.5 m (5 ft)
 
-[Soulbreaker](https://bg3.wiki/wiki/Soulbreaker) (Action) – [Soulbreaker Greatsword](https://bg3.wiki/wiki/Soulbreaker_Greatsword)
+[Soulbreaker](../features/actions/soulbreaker.md) (Action) – [Soulbreaker Greatsword](../equipment/weapons/soulbreaker-greatsword.md)
 
-Rend the enemy's body and soul, dealing additional [Psychic](https://bg3.wiki/wiki/Psychic) damage equal to your [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus), and possibly [Stun](https://bg3.wiki/wiki/Stunned) them.
+Rend the enemy's body and soul, dealing additional [Psychic](../core-rules/damage-types/psychic.md) damage equal to your [proficiency bonus](../core-rules/proficiency.md), and possibly [Stun](../conditions/stunned.md) them.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Loot
 
-- [Gith Shard](https://bg3.wiki/wiki/Gith_Shard)
-- [Githyanki Half Plate](https://bg3.wiki/wiki/Githyanki_Half_Plate)
-- [Soulbreaker Greatsword](https://bg3.wiki/wiki/Soulbreaker_Greatsword)
+- [Gith Shard](../items/other/gith-shard.md)
+- [Githyanki Half Plate](../equipment/armour/githyanki-half-plate.md)
+- [Soulbreaker Greatsword](../equipment/weapons/soulbreaker-greatsword.md)
 
 ## Related quests
 
-- [Discover the Artefact's Secrets](https://bg3.wiki/wiki/Discover_the_Artefact%27s_Secrets)
-- [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior)
+- [Discover the Artefact's Secrets](../quests/discover-the-artefacts-secrets.md)
+- [The Githyanki Warrior](../quests/the-githyanki-warrior.md)
 
 ## Related literature
 
-- [Confiscated Book](https://bg3.wiki/wiki/Confiscated_Book)
-- [Inquisitor's Prerogative - A Reminder](https://bg3.wiki/wiki/Inquisitor%27s_Prerogative_-_A_Reminder)
-- [Notice to Varsh Ko'kuu](https://bg3.wiki/wiki/Notice_to_Varsh_Ko%27kuu)
+- [Confiscated Book](../items/books/confiscated-book.md)
+- [Inquisitor's Prerogative - A Reminder](../items/other/inquisitors-prerogative-a-reminder.md)
+- [Notice to Varsh Ko'kuu](../items/books/notice-to-varsh-kokuu.md)

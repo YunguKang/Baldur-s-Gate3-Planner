@@ -33,15 +33,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -87,9 +87,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Duelling**](https://bg3.wiki/wiki/Duelling)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Duelling**](../features/passive/duelling.md)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -131,9 +131,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Duelling**](https://bg3.wiki/wiki/Duelling)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Duelling**](../features/passive/duelling.md)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -175,36 +175,36 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Duelling**](https://bg3.wiki/wiki/Duelling)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
-- [**Improved Critical Hit**](https://bg3.wiki/wiki/Improved_Critical_Hit)The number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1. This effect can stack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Duelling**](../features/passive/duelling.md)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
+- [**Improved Critical Hit**](../features/passive/improved-critical-hit.md)The number you need to roll a [Critical Hit](../core-rules/critical-hit.md) while attacking is reduced by 1. This effect can stack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Robust Guardians** are a type of Undead located in the [Apothecary's Cellar](https://bg3.wiki/wiki/Apothecary%27s_Cellar) in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Robust Guardians** are a type of Undead located in the [Apothecary's Cellar](../locations/apothecarys-cellar.md) in the [Blighted Village](../meta/blighted-village.md) during [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Robust Guardians spawn from the caskets in the [Graverobber's Cavern](https://bg3.wiki/wiki/Apothecary%27s_Cellar#Graverobber's_Cave), fighting alongside [Agile Guardians](https://bg3.wiki/wiki/Agile_Guardian). While having more health than the agile undead, the real danger how much damage they can deal. This can be especially hazardous if the [Ornate Mirror's](https://bg3.wiki/wiki/Ornate_Mirror) flaming trap is triggered.
+Robust Guardians spawn from the caskets in the [Graverobber's Cavern](../locations/apothecarys-cellar.md), fighting alongside [Agile Guardians](agile-guardian.md). While having more health than the agile undead, the real danger how much damage they can deal. This can be especially hazardous if the [Ornate Mirror's](../meta/ornate-mirror.md) flaming trap is triggered.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Handaxe](https://bg3.wiki/wiki/Handaxe)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Handaxe](../equipment/weapons/handaxe.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Mace](https://bg3.wiki/wiki/Mace)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Mace](../equipment/weapons/mace.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Shortsword](https://bg3.wiki/wiki/Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Shortsword](../equipment/weapons/shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -212,5 +212,5 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Handaxe](https://bg3.wiki/wiki/Handaxe) or [Mace](https://bg3.wiki/wiki/Mace) or [Shortsword](https://bg3.wiki/wiki/Shortsword)
-- [Scroll of Bone Chill](https://bg3.wiki/wiki/Scroll_of_Bone_Chill)
+- [Handaxe](../equipment/weapons/handaxe.md) or [Mace](../equipment/weapons/mace.md) or [Shortsword](../equipment/weapons/shortsword.md)
+- [Scroll of Bone Chill](../items/consumables/scroll-of-bone-chill.md)

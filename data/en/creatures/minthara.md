@@ -30,7 +30,7 @@ wiki_categories:
 
 # Minthara
 
-| Overview | [Approval](https://bg3.wiki/wiki/Minthara/Approval) | [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval) | [Banter](../characters/banter/minthara-banter.md) | [Location Remarks](https://bg3.wiki/wiki/Minthara/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Minthara/Romance) | [Combat](https://bg3.wiki/wiki/Minthara/Combat) | [Zombie](https://bg3.wiki/wiki/Minthara/Zombie) |
+| Overview | [Approval](../characters/subpages/minthara-approval.md) | [Disapproval](../characters/subpages/minthara-disapproval.md) | [Banter](../characters/banter/minthara-banter.md) | [Location Remarks](../characters/subpages/minthara-location-remarks.md) | [Romance](../characters/subpages/minthara-romance.md) | [Combat](minthara-combat.md) | [Zombie](minthara-zombie.md) |
 |---|---|---|---|---|---|---|---|
 
 ## Nightwarden Minthara
@@ -135,7 +135,7 @@ Ruthless in service of the [Absolute](../unsorted/absolute.md), she commands a c
 
 ### Background
 
-A member of the ancient [House Baenre](https://forgottenrealms.fandom.com/wiki/House_Baenre), Minthara is a [True Soul](../unsorted/absolute.md) in service of the Absolute. She is one of the three leaders of the [Goblin Camp](../locations/goblin-camp.md) in the [Wilderness](https://bg3.wiki/wiki/Wilderness). She and her fellow True Souls, [Priestess Gut](gut.md) and [Dror Ragzlin](dror-ragzlin.md), set up a base of operations in an old Selûnite temple in search of a [Mysterious Artefact](../items/other/mysterious-artefact.md) by order of [Ketheric Thorm](ketheric-thorm.md).[4]
+A member of the ancient [House Baenre](https://forgottenrealms.fandom.com/wiki/House_Baenre), Minthara is a [True Soul](../unsorted/absolute.md) in service of the Absolute. She is one of the three leaders of the [Goblin Camp](../locations/goblin-camp.md) in the [Wilderness](../locations/wilderness.md). She and her fellow True Souls, [Priestess Gut](gut.md) and [Dror Ragzlin](dror-ragzlin.md), set up a base of operations in an old Selûnite temple in search of a [Mysterious Artefact](../items/other/mysterious-artefact.md) by order of [Ketheric Thorm](ketheric-thorm.md).[4]
 
 ### Starting class
 
@@ -143,7 +143,7 @@ Before she is recruited, Minthara is a level 6 paladin with the following [Abili
 
 ### Special features
 
-Minthara's passive [Soul Branding](https://bg3.wiki/wiki/Soul_Branding) allows her to grant herself or an ally an additional 5 m / 17 ft of movement and 2d4 + 1 [Fire](../core-rules/damage-types/fire.md) damage on their next attack. She also bears the [Brand of the Absolute](../features/passive/brand-of-the-absolute.md) and can fully benefit from items with this effect. Furthermore, she has access to the following [illithid powers](../features/illithid-powers/illithid-powers.md):
+Minthara's passive [Soul Branding](../features/actions/soul-branding.md) allows her to grant herself or an ally an additional 5 m / 17 ft of movement and 2d4 + 1 [Fire](../core-rules/damage-types/fire.md) damage on their next attack. She also bears the [Brand of the Absolute](../features/passive/brand-of-the-absolute.md) and can fully benefit from items with this effect. Furthermore, she has access to the following [illithid powers](../features/illithid-powers/illithid-powers.md):
 
 - [Charm](../features/passive/charm.md)
 - [Concentrated Blast](../features/illithid-powers/concentrated-blast.md)
@@ -154,11 +154,11 @@ Minthara's passive [Soul Branding](https://bg3.wiki/wiki/Soul_Branding) allows h
 
 Minthara does not have a personal quest like other companions. However, she is directly involved in other important quests.
 
-As part of the main-quest [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees), the party can decide which side to support in the conflict between the goblins and druids of the grove. If siding with the druids and refugees, Minthara becomes hostile and is an objective of [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins). If siding with the Absolute, she appears as an ally during [Raid the Grove](../quests/raid-the-emerald-grove.md). If the grove remains sealed the day of the raid, she instructs her raiders to kill the party.
+As part of the main-quest [Save the Refugees](../quests/save-the-refugees.md), the party can decide which side to support in the conflict between the goblins and druids of the grove. If siding with the druids and refugees, Minthara becomes hostile and is an objective of [Defeat the Goblins](../quests/defeat-the-goblins.md). If siding with the Absolute, she appears as an ally during [Raid the Grove](../quests/raid-the-emerald-grove.md). If the grove remains sealed the day of the raid, she instructs her raiders to kill the party.
 
-In [Decide Minthara's Fate](https://bg3.wiki/wiki/Decide_Minthara's_Fate), the party can decide what happens to Minthara after her trial at the hands of [Ketheric Thorm](ketheric-thorm.md) and [Disciple Z'rell](zrell.md) at [Moonrise Towers](../locations/moonrise-towers.md).[5].
+In [Decide Minthara's Fate](../quests/decide-mintharas-fate.md), the party can decide what happens to Minthara after her trial at the hands of [Ketheric Thorm](ketheric-thorm.md) and [Disciple Z'rell](zrell.md) at [Moonrise Towers](../locations/moonrise-towers.md).[5].
 
-After recruiting Minthara, she has a personal interest in destroying the Cult of the Absolute and killing [Orin the Red](orin.md) for revenge, therefore completing [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin's_Netherstone). Orin killed Minthara's drow companions and tortured and enslaved her to the Cult of the Absolute through implanting a tadpole in Minthara's brain. The Cult of the Absolute forced Minthara to commit massacres on their enemies.
+After recruiting Minthara, she has a personal interest in destroying the Cult of the Absolute and killing [Orin the Red](orin.md) for revenge, therefore completing [Get Orin's Netherstone](../quests/get-orins-netherstone.md). Orin killed Minthara's drow companions and tortured and enslaved her to the Cult of the Absolute through implanting a tadpole in Minthara's brain. The Cult of the Absolute forced Minthara to commit massacres on their enemies.
 
 ### Recruitment
 
@@ -166,13 +166,13 @@ After recruiting Minthara, she has a personal interest in destroying the Cult of
 
 Although Minthara can be first encountered in [Act One](../quests/acts/act-one.md), she cannot be recruited as a permanent companion before reaching [Moonrise Towers](../locations/moonrise-towers.md) in [Act Two](../quests/acts/act-two.md).[6][7]
 
-If the party side with Minthara during [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees) and raid the grove with her, no additional steps are needed to ensure she appears at Moonrise Towers.
+If the party side with Minthara during [Save the Refugees](../quests/save-the-refugees.md) and raid the grove with her, no additional steps are needed to ensure she appears at Moonrise Towers.
 
 If the party side with the druids, Minthara must be [Knocked Out](../conditions/knocked-out.md) when fought. This can be done in the [Shattered Sanctum](../locations/shattered-sanctum.md) or when defending the grove from the goblin attack.[8]
 
 #### Act Two
 
-If Minthara survives the events of Act One, she can be found at Moonrise Towers facing trial by Ketheric Thorm for failing to find the Mysterious Artefact. Sentenced to death, Minthara is taken to [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) to be tortured until her execution. The party can help her escape and, if invited to camp, she can be recruited to the party.
+If Minthara survives the events of Act One, she can be found at Moonrise Towers facing trial by Ketheric Thorm for failing to find the Mysterious Artefact. Sentenced to death, Minthara is taken to [Moonrise Towers Prison](../locations/moonrise-towers-prison.md) to be tortured until her execution. The party can help her escape and, if invited to camp, she can be recruited to the party.
 
 > “ The drow is unpredictable, uncompromising. I respect her almost as much as I distrust her. „
 
@@ -180,7 +180,7 @@ If Minthara survives the events of Act One, she can be found at Moonrise Towers 
 
 ### Approval
 
-> Main article: [Minthara/Approval](https://bg3.wiki/wiki/Minthara/Approval)
+> Main article: [Minthara/Approval](../characters/subpages/minthara-approval.md)
 
 Minthara approves of displays of power and control, often in the form of violent, if not efficient, solutions to problems. She respects those with the strength to follow their own will, and enjoys cruel irony on occasion.[*verify*]
 
@@ -188,9 +188,9 @@ Minthara dislikes shows of compassion, especially towards those she considers we
 
 ### Romance
 
-> Main article: [Minthara/Romance](https://bg3.wiki/wiki/Minthara/Romance)
+> Main article: [Minthara/Romance](../characters/subpages/minthara-romance.md)
 
-If the player character sides with the Absolutists and successfully raids the [Emerald Grove](../locations/emerald-grove.md), they can have a one-night stand with Minthara while [celebrating](https://bg3.wiki/wiki/Goblin_Celebration) their victory.
+If the player character sides with the Absolutists and successfully raids the [Emerald Grove](../locations/emerald-grove.md), they can have a one-night stand with Minthara while [celebrating](../locations/goblin-celebration.md) their victory.
 
 Should Minthara be saved and recruited, she can be romanced by characters of any gender. Though initially cold, Minthara may eventually reveal some of her deepest fears to her partner, and may also display a more romantic, if not jealous, side of her.
 
@@ -224,7 +224,7 @@ Sometime during her life there, Minthara encountered a [True Soul](../unsorted/a
 
 Minthara gathered her allies to battle the absolutists. Yet, when they arrived at the Moonrise Towers, they were met with a lavish feast and a welcome fit for a house matron. [Ketheric Thorm](ketheric-thorm.md) had been expecting her, and invited her to partake of his feast alongside [Orin the Red](orin.md). He explained that he wished to form an alliance between Moonrise and Menzoberranzan, flattering Minthara and playing to her pride.[20] Lowering her guard, Minthara was unable to react in time as Orin jumped on the table and sliced her men's throats as she approached her. Standing before her, Orin expressed her interest in Minthara, and Ketheric approved, ordering her to be taken to the [Mind Flayer Colony](../locations/mind-flayer-colony.md).[21] There, Minthara was held for some time, helplessly watching as her men were processed for food or turned into thralls. Eventually, Orin returned and placed a tadpole in Minthara's eye, sealing the drow's fate as part of the [Cult of the Absolute](../unsorted/absolute.md).[22]
 
-Under orders of her new [god](the-netherbrain.md), Minthara participated in many massacres carried out by the cult, mostly against religious communities who refused to be converted. She became a zealot, and in time, even began to admire Orin. Orin would manipulate her further, telling her lies of how she was a True Soul, chosen by the Absolute as her greatest weapon.[23] For Minthara, the Absolute was more than just a god, it was everything she ever truly wanted.[23] With a new purpose, Minthara proceeded to the [Wilderness](https://bg3.wiki/wiki/Wilderness) in search of a powerful weapon her new goddess desires, hungry to prove herself.
+Under orders of her new [god](the-netherbrain.md), Minthara participated in many massacres carried out by the cult, mostly against religious communities who refused to be converted. She became a zealot, and in time, even began to admire Orin. Orin would manipulate her further, telling her lies of how she was a True Soul, chosen by the Absolute as her greatest weapon.[23] For Minthara, the Absolute was more than just a god, it was everything she ever truly wanted.[23] With a new purpose, Minthara proceeded to the [Wilderness](../locations/wilderness.md) in search of a powerful weapon her new goddess desires, hungry to prove herself.
 
 ## Involvement
 
@@ -234,27 +234,27 @@ Minthara is first encountered at the [Shattered Sanctum](../locations/shattered-
 
 #### Save the Refugees
 
-Though Minthara does not have a personal quest, she is deeply involved in [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees). The party can kill Minthara as part of the quest [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins). With one of the three goblin leaders dead, [Dror Ragzlin](dror-ragzlin.md) and [Priestess Gut](gut.md) would be next. Killing Minthara is one of the necessary conditions to obtain the [A Headless Horde](../backgrounds/soldier.md) for characters with the [Soldier](../backgrounds/soldier.md) background.[25]
+Though Minthara does not have a personal quest, she is deeply involved in [Save the Refugees](../quests/save-the-refugees.md). The party can kill Minthara as part of the quest [Defeat the Goblins](../quests/defeat-the-goblins.md). With one of the three goblin leaders dead, [Dror Ragzlin](dror-ragzlin.md) and [Priestess Gut](gut.md) would be next. Killing Minthara is one of the necessary conditions to obtain the [A Headless Horde](../backgrounds/soldier.md) for characters with the [Soldier](../backgrounds/soldier.md) background.[25]
 
 #### Raiding the Grove
 
 Alternatively, the party can agree to disclose the grove's location and raid it with the Absolutists, which initiates [Raid the Emerald Grove](../quests/raid-the-emerald-grove.md).[*verify*] Minthara then moves to the inner gates of the Shattered Sanctum and disappears from there after being spoken with. She also disappears if the party venture to another area (i.e. the Worg Pens or the Goblin Camp or using fast travel). Even if she is knocked out before disappearing, the raid still triggers. Dror Ragzlin and Gut can still be killed after Minthara has left without her becoming hostile. The raid on the grove begins after the next [Long Rest](../core-rules/resting.md). Completing the raid causes [Karlach](karlach.md) and [Wyll](wyll.md) to permanently leave the party.
 
-After the grove is destroyed, Minthara and the goblins join the party at their camp to [celebrate](https://bg3.wiki/wiki/Goblin_Celebration) slaughtering the druids, even though they failed to find the weapon the Absolute desired. Minthara also offers a casual night of pleasure with the player character. Rejecting her offer angers her, but carries no negative consequences.
+After the grove is destroyed, Minthara and the goblins join the party at their camp to [celebrate](../locations/goblin-celebration.md) slaughtering the druids, even though they failed to find the weapon the Absolute desired. Minthara also offers a casual night of pleasure with the player character. Rejecting her offer angers her, but carries no negative consequences.
 
-After the celebrations, Minthara urges the party to join the Absolute at [Moonrise Towers](../locations/moonrise-towers.md) in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md). She gives the party her [Spider's Lyre](https://bg3.wiki/wiki/Spider's_Lyre) to summon a guide that helps them through the deadly shadows, and she departs shortly after.
+After the celebrations, Minthara urges the party to join the Absolute at [Moonrise Towers](../locations/moonrise-towers.md) in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md). She gives the party her [Spider's Lyre](../items/other/spiders-lyre.md) to summon a guide that helps them through the deadly shadows, and she departs shortly after.
 
 #### Double-Crossing Minthara
 
-After initiating the raid on the grove, it is possible to double-cross her. To do so, during the raid of the Emerald Grove, the party must side with the tieflings. If the goblin forces are defeated and Minthara is killed or knocked out, then the quests [Rescue the Druid Halsin](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin) and [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins) are completed without having to kill or [knock out](../conditions/knocked-out.md) Dror Ragzlin and Gut.
+After initiating the raid on the grove, it is possible to double-cross her. To do so, during the raid of the Emerald Grove, the party must side with the tieflings. If the goblin forces are defeated and Minthara is killed or knocked out, then the quests [Rescue the Druid Halsin](../quests/rescue-the-druid-halsin.md) and [Defeat the Goblins](../quests/defeat-the-goblins.md) are completed without having to kill or [knock out](../conditions/knocked-out.md) Dror Ragzlin and Gut.
 
 ### Act Two
 
 #### Decide Minthara's Fate
 
-Should Minthara survive Act One, whether friendly or hostile, she can be encountered in [Moonrise Towers](../locations/moonrise-towers.md) on trial by Ketheric Thorm for failing to retrieve the [Mysterious Artefact](../items/other/mysterious-artefact.md). The party can intervene on her behalf, but Ketheric sentences her to death regardless of what is said. This begins the quest [Decide Minthara's Fate](https://bg3.wiki/wiki/Decide_Minthara's_Fate).
+Should Minthara survive Act One, whether friendly or hostile, she can be encountered in [Moonrise Towers](../locations/moonrise-towers.md) on trial by Ketheric Thorm for failing to retrieve the [Mysterious Artefact](../items/other/mysterious-artefact.md). The party can intervene on her behalf, but Ketheric sentences her to death regardless of what is said. This begins the quest [Decide Minthara's Fate](../quests/decide-mintharas-fate.md).
 
-As Minthara is dragged away by the guards, the party can follow and find her at the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), undergoing torture by two [gnome](../races/gnome.md) inquisitors. If both gnomes are killed beforehand, they will be replaced with the human and half-orc Absolutist clerics [Nola](https://bg3.wiki/wiki/Nola) and [Mola](https://bg3.wiki/wiki/Mola). The party can join the questioners in erasing Minthara's mind, turning her into a witless thrall of the Absolute, or help her escape, either by slaying the gnomes or through dialogue. If the [Dark Urge](the-dark-urge-origin.md) erases Minthara's mind themselves, they trigger the [Soulful Lobotomy](../backgrounds/haunted-one.md) inspirational event.
+As Minthara is dragged away by the guards, the party can follow and find her at the [Moonrise Towers Prison](../locations/moonrise-towers-prison.md), undergoing torture by two [gnome](../races/gnome.md) inquisitors. If both gnomes are killed beforehand, they will be replaced with the human and half-orc Absolutist clerics [Nola](nola.md) and [Mola](mola.md). The party can join the questioners in erasing Minthara's mind, turning her into a witless thrall of the Absolute, or help her escape, either by slaying the gnomes or through dialogue. If the [Dark Urge](the-dark-urge-origin.md) erases Minthara's mind themselves, they trigger the [Soulful Lobotomy](../backgrounds/haunted-one.md) inspirational event.
 
 If Minthara is freed, the party must escort her out of the prison, through any combination of stealth, dialogue or violence.[26] Once freed, Minthara can leave or be permitted to join the party, at which point she joins the camp. However, she temporarily leaves the party whenever they venture back to regions in [Act One](../quests/acts/act-one.md).
 
@@ -269,11 +269,11 @@ If the party locate [Isobel](isobel.md) for the Absolutists and allow [Balthazar
 
 ### Act Three
 
-Minthara is one of the possible victims of Orin's kidnapping during [Act Three](../quests/acts/act-three.md) as part of [Rescue Orin's Victim](https://bg3.wiki/wiki/Rescue_Orin's_Victim). If so, once Orin is defeated and Minthara rescued, she comments on the entire ordeal. Additionally, she expresses feeling disheartened after killing her former abuser. Although Orin could only copy the surface characteristics of her victims, Minthara saw herself in Orin's bloodlust and madness, a shattered but possible version of herself had she not broken free from the Absolute's control.
+Minthara is one of the possible victims of Orin's kidnapping during [Act Three](../quests/acts/act-three.md) as part of [Rescue Orin's Victim](../quests/rescue-orins-victim.md). If so, once Orin is defeated and Minthara rescued, she comments on the entire ordeal. Additionally, she expresses feeling disheartened after killing her former abuser. Although Orin could only copy the surface characteristics of her victims, Minthara saw herself in Orin's bloodlust and madness, a shattered but possible version of herself had she not broken free from the Absolute's control.
 
 #### Get Orin's Netherstone
 
-Having been indoctrinated into the [Cult of the Absolute](../unsorted/absolute.md) by Orin herself, Minthara has a personal stake in the quest [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin's_Netherstone).
+Having been indoctrinated into the [Cult of the Absolute](../unsorted/absolute.md) by Orin herself, Minthara has a personal stake in the quest [Get Orin's Netherstone](../quests/get-orins-netherstone.md).
 
 ### Endings
 
@@ -289,9 +289,9 @@ Otherwise, if encouraged to stay in Baldur's Gate, Minthara proclaims Baldur's G
 
 ## Quest rewards
 
-- [Assassin's Touch](../equipment/weapons/assassins-touch.md) - given by Minthara for escorting the goblin [Sazza](https://bg3.wiki/wiki/Sazza) to the Goblin Camp and convincing her to spare her life.
+- [Assassin's Touch](../equipment/weapons/assassins-touch.md) - given by Minthara for escorting the goblin [Sazza](sazza.md) to the Goblin Camp and convincing her to spare her life.
 - [Gift from the Absolute](../items/consumables/gift-from-the-absolute.md) — given by Minthara for siding with the absolutists and raiding the grove.
-- [Spider's Lyre](https://bg3.wiki/wiki/Spider's_Lyre) — given by Minthara after the camp celebration upon successfully raiding the grove, or looted from her if killed or knocked out during Act One.
+- [Spider's Lyre](../items/other/spiders-lyre.md) — given by Minthara after the camp celebration upon successfully raiding the grove, or looted from her if killed or knocked out during Act One.
 
 ## Interactions
 
@@ -315,11 +315,11 @@ As a companion, Minthara has unique interactions and special dialogue with [Vico
 
 ## Combat
 
-> Main article: [Minthara/Combat](https://bg3.wiki/wiki/Minthara/Combat)
+> Main article: [Minthara/Combat](minthara-combat.md)
 
 ## Loot
 
-Minthara possesses the same items as her starting equipment, except for her [underwear](https://bg3.wiki/wiki/Minthara's_Underwear). If knocked unconscious, she neither drops a [Mind Flayer Parasite](../items/consumables/mind-flayer-parasite-specimen.md) nor a supply pack.[27]
+Minthara possesses the same items as her starting equipment, except for her [underwear](../items/other/mintharas-underwear.md). If knocked unconscious, she neither drops a [Mind Flayer Parasite](../items/consumables/mind-flayer-parasite-specimen.md) nor a supply pack.[27]
 
 If all equipment and clothing are looted from her and she is left unconscious, she reappears in Act Two at Moonrise Towers in a new set of camp clothes including camp shoes and underwear.
 
@@ -327,29 +327,29 @@ If all equipment and clothing are looted from her and she is left unconscious, s
 
 If looted:
 
-- [Minthara's At-Ease Clothes](https://bg3.wiki/wiki/Minthara's_At-Ease_Clothes)
-- [Minthara's Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
-- [Minthara's Underwear](https://bg3.wiki/wiki/Minthara's_Underwear)
+- [Minthara's At-Ease Clothes](../items/other/mintharas-at-ease-clothes.md)
+- [Minthara's Tasteful Boots](../items/other/tasteful-boots.md)
+- [Minthara's Underwear](../items/other/mintharas-underwear.md)
 
 If not looted:
 
 - [Alchemy Pouch](../items/other/alchemy-pouch.md)
 - [Boots of Striding](../equipment/footwear/boots-of-striding.md)
-- [Camp Supply Sack](https://bg3.wiki/wiki/Camp_Supply_Sack)
+- [Camp Supply Sack](../items/other/camp-supply-sack.md)
 - [Dagger](../equipment/weapons/dagger.md)
-- [Drow Leather Gloves](https://bg3.wiki/wiki/Drow_Leather_Gloves)
+- [Drow Leather Gloves](../equipment/handwear/drow-leather-gloves.md)
 - [Mace](../equipment/weapons/mace.md)
-- [Minthara's At-Ease Clothes](https://bg3.wiki/wiki/Minthara's_At-Ease_Clothes)
-- [Minthara's Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
-- [Minthara's Underwear](https://bg3.wiki/wiki/Minthara's_Underwear)
-- [Spider's Lyre](https://bg3.wiki/wiki/Spider's_Lyre)
+- [Minthara's At-Ease Clothes](../items/other/mintharas-at-ease-clothes.md)
+- [Minthara's Tasteful Boots](../items/other/tasteful-boots.md)
+- [Minthara's Underwear](../items/other/mintharas-underwear.md)
+- [Spider's Lyre](../items/other/spiders-lyre.md)
 - [Spidersilk Armour](../equipment/armour/spidersilk-armour.md)
-- [Supply Pack](https://bg3.wiki/wiki/Supply_Pack)
+- [Supply Pack](../items/consumables/supply-pack.md)
 - [Xyanyde](../equipment/weapons/xyanyde.md)
 
 ## Idle banter
 
-At the goblin camp, Minthara can be found talking to [Rozzak](https://bg3.wiki/wiki/Rozzak):
+At the goblin camp, Minthara can be found talking to [Rozzak](rozzak.md):
 
 [28]
 
@@ -397,7 +397,7 @@ At the goblin camp, Minthara can be found talking to [Rozzak](https://bg3.wiki/w
 -
   - **Nightwarden Minthara**: The prisoner can keep his tongue - it's Spike's I'll be removing.
 
-At [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), Questioners [Jasin](https://bg3.wiki/wiki/Jasin) and [Sumera](https://bg3.wiki/wiki/Sumera) work to break Minthara's mind.
+At [Moonrise Towers Prison](../locations/moonrise-towers-prison.md), Questioners [Jasin](jasin.md) and [Sumera](sumera.md) work to break Minthara's mind.
 
 [29]
 
@@ -465,42 +465,42 @@ At [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), Quest
 
 ## Related literature
 
-- [Drow's Letter](https://bg3.wiki/wiki/Drow's_Letter)
-- [Love Letter Notes](https://bg3.wiki/wiki/Love_Letter_Notes)
-- [Note to Self](https://bg3.wiki/wiki/Note_to_Self)
-- [Parchment](https://bg3.wiki/wiki/Parchment_(Goblin_Camp))
-- [Unfinished Love Letter](https://bg3.wiki/wiki/Unfinished_Love_Letter)
-- [War Map](https://bg3.wiki/wiki/War_Map)
+- [Drow's Letter](../items/books/drows-letter.md)
+- [Love Letter Notes](../items/books/love-letter-notes.md)
+- [Note to Self](../items/books/note-to-self.md)
+- [Parchment](../items/books/parchment-goblin-camp.md)
+- [Unfinished Love Letter](../items/books/unfinished-love-letter.md)
+- [War Map](../items/books/war-map.md)
 
 ## Related Quests
 
-- [Decide Minthara's Fate](https://bg3.wiki/wiki/Decide_Minthara's_Fate)
-- [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins)
-- [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin's_Netherstone)
-- [Rescue the Druid Halsin](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin)
+- [Decide Minthara's Fate](../quests/decide-mintharas-fate.md)
+- [Defeat the Goblins](../quests/defeat-the-goblins.md)
+- [Get Orin's Netherstone](../quests/get-orins-netherstone.md)
+- [Rescue the Druid Halsin](../quests/rescue-the-druid-halsin.md)
 - [Raid the Grove](../quests/raid-the-emerald-grove.md)
-- [Save the First Druid](https://bg3.wiki/wiki/Save_the_First_Druid)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Save the First Druid](../quests/save-the-first-druid.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Notes and references
 
 [31]
 
 1. ↑ In traditional Drow names, the prefix "Min-" means "lesser", "minor", or "second", while the suffix "-thara" means "glyph", "marker", or "rune". Owen K.C. Stephens, "By Any Other Name: The Drow", *Dragon* 267 (January 2000): 28-31
-2. ↑ Minthara went through some recruitment changes during development and after release. Intended to be recruited only if the grove was destroyed, prior to Patch 5, an exploit could be used to recruit Minthara when siding with the grove. Minthara had to be knocked out temporarily in Act 1, recovering after a long rest. Once the party reached Act 2 and acquired the spells [Polymorph](../spells/level-4/polymorph.md) and [Dominate Beast](../spells/level-4/dominate-beast.md), they had to return to [Shattered Sanctum](../locations/shattered-sanctum.md), turn her into a sheep and dominate her. The party then had to fast-travel back to the Moonrise Towers and then had to move Minthara as a sheep into the throne room, where the judgement continued as if Minthara was alive. After the cutscene she would be transported to the dungeon. The party had to attack her quickly once imprisoned as she would begin to run away otherwise, and then turn invisible and exit combat. Minthara was then part of the interrogation scene and her recruitment could proceed as normal. <br> When Patch 5 was introduced, Minthara could be recruited if she was knocked out *temporarily* at her camp in the Shattered Sanctum, dealing with the rest of the goblin camp without long rests in-between as the game files checked for both conditions in order to trigger her scene at Moonrise Towers. <br> Patch 6 removed the requirement for Minthara being *temporarily* hostile / knocked out. The game no longer checks for that condition. It became possible to recruit Minthara through knocking her out when defending the grove from the goblin attack. However, if Minthara was knocked out in the goblin camp, the quest [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins) had to be finished prior to taking a [Long Rest](../core-rules/resting.md). <br> Since Patch 7, all methods of knocking her out result in a recruitment opportunity.
+2. ↑ Minthara went through some recruitment changes during development and after release. Intended to be recruited only if the grove was destroyed, prior to Patch 5, an exploit could be used to recruit Minthara when siding with the grove. Minthara had to be knocked out temporarily in Act 1, recovering after a long rest. Once the party reached Act 2 and acquired the spells [Polymorph](../spells/level-4/polymorph.md) and [Dominate Beast](../spells/level-4/dominate-beast.md), they had to return to [Shattered Sanctum](../locations/shattered-sanctum.md), turn her into a sheep and dominate her. The party then had to fast-travel back to the Moonrise Towers and then had to move Minthara as a sheep into the throne room, where the judgement continued as if Minthara was alive. After the cutscene she would be transported to the dungeon. The party had to attack her quickly once imprisoned as she would begin to run away otherwise, and then turn invisible and exit combat. Minthara was then part of the interrogation scene and her recruitment could proceed as normal. <br> When Patch 5 was introduced, Minthara could be recruited if she was knocked out *temporarily* at her camp in the Shattered Sanctum, dealing with the rest of the goblin camp without long rests in-between as the game files checked for both conditions in order to trigger her scene at Moonrise Towers. <br> Patch 6 removed the requirement for Minthara being *temporarily* hostile / knocked out. The game no longer checks for that condition. It became possible to recruit Minthara through knocking her out when defending the grove from the goblin attack. However, if Minthara was knocked out in the goblin camp, the quest [Defeat the Goblins](../quests/defeat-the-goblins.md) had to be finished prior to taking a [Long Rest](../core-rules/resting.md). <br> Since Patch 7, all methods of knocking her out result in a recruitment opportunity.
 3. ↑ If the player character is a [Lolth-sworn drow](../races/drow.md), many unique dialogue options are available, one of which includes condemning Minthara and attacking her for abandoning Lolth.
-4. ↑ [Attracting Drow Exiles](https://bg3.wiki/wiki/Attracting_Drow_Exiles) in Kethric Thorm's quarters.
+4. ↑ [Attracting Drow Exiles](../items/books/attracting-drow-exiles.md) in Kethric Thorm's quarters.
 5. ↑ If Minthara is recruited as a companion and returns to Moonrise Towers while Ketheric Thorm is still alive, and she is not near the player character or another tadpole-infected companion, she will be (whether [disguised](../conditions/disguise-self-condition.md) or not) attacked if seen by tower guards or other principal followers of [the Absolute](../unsorted/absolute.md). If other party members are nearby, they may be drawn into the conflict as well. The exact range required to avoid a fight is not yet known, but if avoiding one is desired, it is recommended that companion Minthara remain within sight of a tadpoled party member while in Moonrise Towers.
 6. ↑ If recruited, returning to Act One areas with Minthara in the active party causes her to leave the party. This can be circumvented by casting [Silence](../spells/level-2/silence.md) on her before doing so. Minthara's limitation on travel between Acts and areas may have arisen because it is possible that, during development, she was intended to be a companion earlier than she ended up being for release. *Therefore, travelling to Act One (once recruited in Act Two), while likely an originally intended behaviour for Minthara, was later revised and can now only be accomplished by exploit.* This assertion is supported by the following: • Point one: Minthara refuses to travel to Act One with the party unless silenced immediately prior. Normally, just prior to travel there, Minthara says, "*If you intend to stray from Moonrise while Ketheric still lives, I shall remain at camp, strategising his downfall.*" The player character may respond with, "I have unfinished business to attend to before dealing with Ketrheric", upon which she replies, "*I do not. All that I did before you rescued me was as a puppet of the Absolute - it is behind me. Until Ketheric falls, only vengeance remains.*"<br>• Point two: if the party returns to Act One without Minthara, all unequipped items in her inventory are removed and placed in a backpack in the inventory of the player character.<br>• Point three: Minthara has exploration lines for [Rosymorn Monastery](../locations/rosymorn-monastery.md) and the destruction sequence of the weapon on the rooftop. She also has an exploration line at the [Nautiloid](../locations/nautiloid.md). Additionally, coded into the game's dialogue files are various points in Crèche Y'llek where the player character can gain or lose approval with Minthara, even though she can only be recruited later in Act Two and cannot travel back to Crèche Y'llek without use of an exploit.<br>• Point four: if the party returns to Act One with Minthara, she has no tent at camp.
 7. ↑ There is currently a bug involving Minthara if the party return to Act One.[*verify*] It works as follows: If Minthara is recruited while the player character is [disguised](../spells/level-1/disguise-self.md) and the party venture to an Act One area without Minthara in the active party roster, upon returning to Act Two, at [camp](../locations/campsite.md) Minthara behaves as if being a [merchant](../core-rules/traders.md) who has -45 attitude with the player character. She does not speak with the player character (and therefore cannot rejoin the active party roster) until given enough gold or items of value through the barter window until her attitude is -19 or better (i.e., in the "yellow" area of the approval scale). Once this threshold is passed she can be brought back into the active party and interacted with as normal - and with her normal approval. To avoid this bug, *either* Minthara must be silenced before proceeding to Act One and have her in the active party *or*, upon returning, have the player character speak with her in the same disguise form they were using when she was recruited.
-8. ↑ As long as she is knocked out in the [Shattered Sanctum](../locations/shattered-sanctum.md), it is possible to complete [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins) after several long rests without compromising her recruitment in [Act Two](../quests/acts/act-two.md).
+8. ↑ As long as she is knocked out in the [Shattered Sanctum](../locations/shattered-sanctum.md), it is possible to complete [Defeat the Goblins](../quests/defeat-the-goblins.md) after several long rests without compromising her recruitment in [Act Two](../quests/acts/act-two.md).
 9. ↑ In Act Three, if playing the [Dark Urge](the-dark-urge-origin.md), the player character can reveal they are a Bhaalspawn to Minthara and, via their tadpole, share visions of their grotesque thoughts and deeds with her. After doing so, she remarks in awe, "*Elgg-hor... duk-tak*... slayer. There are many names for you, and all of them inspire dread. You are *exquisite*." If responding with, "So are you", Minthara answers with a grin, "I know."
 10. ↑ If Minthara is recruited and asked about her thoughts on Shadowheart, then asked what she has against [Shar](shar.md), she reveals, *"I have performed a thousand interrogations, squeezing out the most-guarded secrets held in heart, mind and soul. I can tell you this – when the trivial parts have been whittled away and I have sifted out what remains, in most cases a person amounts to nothing at all."*
 11. ↑ If, after the party vanquish [Ketheric Thorm](ketheric-thorm.md) for good, a recruited Minthara is asked about how she first encountered the [Absolute](../unsorted/absolute.md), she relates how a true soul acolyte and their novices visited her in Menzoberranzen, preaching togetherness. After hanging them, she went to investigate [Moonrise Towers](../locations/moonrise-towers.md) with the intent of waging war on the Absolute. If the player character responds with *"Given how we met, it's safe to say you failed"*, Minthara irritably replies, "It is never safe to point out my shortcomings, *iblith.*" Later in the same conversation when Minthara explains how she was captured there, the player charater can point out *"Pride can be a great weakness"*, to which Minthara agrees, *"I recognise my flaws - pride is certainly among them."*
 12. ↑ If Minthara is rescued from Moonrise Towers and joins the party, the player character can speak with her about her paladin vows. If they do and challenge her vows as being hypocritical, Minthara ultimately responds, *"I do not know what will happen to with my vows when I defeat all those who serve the Absolute. I do know that when I take the Absolute's power, I will not lose control of it as our enemies have. I will harness it to create a more perfect world. Any who object to the laws of that world will have no place in it, of course, and I will gladly eradicate them."*
 13. ↑ Various locations, party banter between Minthara and Karlach.
-14. ↑ [Parchment (Goblin Camp)](https://bg3.wiki/wiki/Parchment_(Goblin_Camp))
-15. ↑ [Unfinished Love Letter](https://bg3.wiki/wiki/Unfinished_Love_Letter) by [Klagga](https://bg3.wiki/wiki/Klagga)
+14. ↑ [Parchment (Goblin Camp)](../items/books/parchment-goblin-camp.md)
+15. ↑ [Unfinished Love Letter](../items/books/unfinished-love-letter.md) by [Klagga](klagga.md)
 16. ↑ [Campsite](../locations/campsite.md), line spoken by Minthara to a drow noble player character.<br>*"Like you, I lived in Qu'ellarz'orl, high above the city's sprawl."*
 17. ↑ Prior to Patch 8, Hotfix 31, if Minthara was killed and then spoken with by [Speak with Dead](../spells/level-3/speak-with-dead.md), there were two dialogue lines which revealed that she had a daughter. However, those line came from an old, cut pregnancy subplot that Larian shelved before release and has since confirmed as unused content. On their community Discord and in support‑ticket replies shared by users, Larian staff have said the daughter line is “legacy text that slipped through” and that Minthara does not have a child in the shipped narrative.
 18. ↑ Campsite, lines spoken by Minthara when inquired about her upbringing in Menzoberranzan.<br>*"(...) I survived my first assassination attempt while I still suckled at my mother's breast. (...) When I came of age, she tried to take my life herself, and I gave her fresh scars to match those she earned protecting me."*
@@ -509,11 +509,11 @@ At [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), Quest
 21. ↑ Campsite, lines spoken by Minthara when asked how she came to be indoctrinated.<br>*"Then, quick as lightning, she climbed onto the table, a dagger in each hand, and skipped toward me, slicing the throats out of my men as she passed them. (...)*I want this one*, she said. Ketheric nodded his permission, and I was taken below."*
 22. ↑ [Moonrise Towers](../locations/moonrise-towers.md), lines spoken by Minthara in the throne room after slaying Ketheric Thorm.<br>*"There was no god. Orin held me down in a cocoon of flesh, while a mind flayer forced a parasite into my brain. And she laughed at my fear."*
 23. ↑ 23.0 23.1 Moonrise Towers, lines spoken by Minthara in the throne room after slaying Ketheric Thorm.<br>*"When I first visited Moonrise, I stood before the Absolute in awe. It was more of an idea than an entity. Pure love, total power. Orin was by my side. She told me that god had chosen me to be a True Soul. Blessed and adored."*
-24. ↑ [Drow's Letter](https://bg3.wiki/wiki/Drow's_Letter) by Minthara
+24. ↑ [Drow's Letter](../items/books/drows-letter.md) by Minthara
 25. ↑ To recruit Minthara in Act Two, she must be knocked out instead of killing (see the details below). Doing so in the Shateered Sanctum counts as well to obtain this inspiration.
 26. ↑ Any dialogue in which the party members are challenged for Minthara's presence includes the character to whom she is attached, and any skill checks are performed by that character.
-27. ↑ Prior to Patch #7, [Minthara's Underwear](https://bg3.wiki/wiki/Minthara's_Underwear) could be looted, too. Since Patch #7 this is not possible anymore. However, her Underwear is still shown on her looted body.
+27. ↑ Prior to Patch #7, [Minthara's Underwear](../items/other/mintharas-underwear.md) could be looted, too. Since Patch #7 this is not possible anymore. However, her Underwear is still shown on her looted body.
 28. ↑ 28.0 28.1 28.2 28.3 Dialogue file: [Act1/Goblin/ADs/GOB_DrowCommander_AD_WithChief](https://dialog.moxifer.com/dialog/Act1/Goblin/ADs/GOB_DrowCommander_AD_WithChief.html)
 29. ↑ 29.0 29.1 29.2 29.3 Dialogue file: [Act2/MoonriseTowers/MOO_MintharaFate_AD_Torture](https://dialog.moxifer.com/dialog/Act2/MoonriseTowers/MOO_MintharaFate_AD_Torture.html)
 30. ↑ Dialogue file: [Act2/Epilogue/SCE_Minthara_Dead](https://dialog.moxifer.com/dialog/Act2/Epilogue/SCE_Minthara_Dead.html)
-31. ↑ Minthara is the subject of BG3 themed [Magic The Gathering](https://bg3.wiki/wiki/Magic_The_Gathering) cards
+31. ↑ Minthara is the subject of BG3 themed [Magic The Gathering](../unsorted/magic-the-gathering.md) cards

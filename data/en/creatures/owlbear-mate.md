@@ -21,7 +21,7 @@ uids:
 
 # Owlbear Mate
 
-This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Honour_mode).
+This page is about content exclusive to [Honour mode](../core-rules/difficulty.md).
 
 ## Owlbear Mate
 
@@ -31,7 +31,7 @@ This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Hono
 
 ### Family
 
-[Owlbear](https://bg3.wiki/wiki/Owlbear) (mate)<br>[Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub) (child)
+[Owlbear](owlbear.md) (mate)<br>[Owlbear Cub](owlbear-cub.md) (child)
 
 ## Stats
 
@@ -41,7 +41,7 @@ This page is about content exclusive to [Honour mode](https://bg3.wiki/wiki/Hono
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
@@ -87,9 +87,9 @@ Beast
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Enraged**](https://bg3.wiki/wiki/Multiattack:_Enraged)The owlbear can make a [Multiattack](https://bg3.wiki/wiki/Multiattack_(Owlbear)) while under the effects of [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear%27s_Rage_(condition))
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Enraged**](../features/passive/multiattack-enraged.md)The owlbear can make a [Multiattack](../features/actions/multiattack-owlbear.md) while under the effects of [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear's_Rage_(condition))
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -127,9 +127,9 @@ Beast
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Enraged**](https://bg3.wiki/wiki/Multiattack:_Enraged)The owlbear can make a [Multiattack](https://bg3.wiki/wiki/Multiattack_(Owlbear)) while under the effects of [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear%27s_Rage_(condition))
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Enraged**](../features/passive/multiattack-enraged.md)The owlbear can make a [Multiattack](../features/actions/multiattack-owlbear.md) while under the effects of [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear's_Rage_(condition))
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -167,10 +167,10 @@ Beast
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Enraged**](https://bg3.wiki/wiki/Multiattack:_Enraged)The owlbear can make a [Multiattack](https://bg3.wiki/wiki/Multiattack_(Owlbear)) while under the effects of [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear%27s_Rage_(condition))
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Vengeful Father**](https://bg3.wiki/wiki/Vengeful_Father_(passive_feature))At low health or the death of a family member, this Owlbear becomes [Enraged](https://bg3.wiki/wiki/Owlbear%27s_Rage_(condition)).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Enraged**](../features/passive/multiattack-enraged.md)The owlbear can make a [Multiattack](../features/actions/multiattack-owlbear.md) while under the effects of [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear's_Rage_(condition))
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Vengeful Father**](../features/passive/vengeful-father-passive-feature.md)At low health or the death of a family member, this Owlbear becomes [Enraged](https://bg3.wiki/wiki/Owlbear's_Rage_(condition)).
 
 ## Technical
 
@@ -186,49 +186,49 @@ Beast
 
 `FOR_OwlBear_Daddy`
 
-**Owlbear Mate** is a beast [summoned](https://bg3.wiki/wiki/Summon) by the [Owlbear](https://bg3.wiki/wiki/Owlbear) using [Legendary Action: Call Consort](https://bg3.wiki/wiki/Legendary_Action:_Call_Consort).
+**Owlbear Mate** is a beast [summoned](../disambiguation/summon.md) by the [Owlbear](owlbear.md) using [Legendary Action: Call Consort](../features/passive/legendary-action-call-consort.md).
 
 ## Involvement
 
 ### Act One
 
-The Owlbear Mate spawns in the [Owlbear Nest](https://bg3.wiki/wiki/Owlbear_Nest) on an elevated ledge at X: -358 Y: -104, potentially setting up for a devastating [Crushing Flight](https://bg3.wiki/wiki/Crushing_Flight). The mate's ability kit is identical to that of the Owlbear mother, effectively making the battle twice as difficult when summoned.
+The Owlbear Mate spawns in the [Owlbear Nest](../locations/owlbear-nest.md) on an elevated ledge at X: -358 Y: -104, potentially setting up for a devastating [Crushing Flight](../features/actions/crushing-flight.md). The mate's ability kit is identical to that of the Owlbear mother, effectively making the battle twice as difficult when summoned.
 
 ## Combat
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Owlbear)) (Action)
+[Claws](../features/actions/claws-owlbear.md) (Action)
 
 Lash out with deadly claws and push the target back 1.5 m (5 ft).
 
 - Melee: 1.5 m (5 ft)
 - Pushes: 1.5 m (5 ft)
 
-[Crushing Flight](https://bg3.wiki/wiki/Crushing_Flight) (Bonus Action + Movement Speed)
+[Crushing Flight](../features/actions/crushing-flight.md) (Bonus Action + Movement Speed)
 
-Leap at a target, possibly knocking it [Prone](https://bg3.wiki/wiki/Prone).
+Leap at a target, possibly knocking it [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 21 m (70 ft)
 - Recharge: Per turn
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Owlbear)) (Action)
+[Multiattack](../features/actions/multiattack-owlbear.md) (Action)
 
-Aim multiple attacks at a target. If the second attack hits, the target is pushed back 1.5 m (5 ft) and knocked [Prone](https://bg3.wiki/wiki/Prone).
+Aim multiple attacks at a target. If the second attack hits, the target is pushed back 1.5 m (5 ft) and knocked [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - Pushes: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Vengeful Father](https://bg3.wiki/wiki/Vengeful_Father_(passive_feature))
+[Vengeful Father](../features/passive/vengeful-father-passive-feature.md)
 
-Enter into a [Rage](https://bg3.wiki/wiki/Owlbear%27s_Rage_(Tactician)_(Condition)) after the death of a family member or falling to low Hit Points. Uses [Vengeful Father](https://bg3.wiki/wiki/Vengeful_Father).
+Enter into a [Rage](../conditions/owlbears-rage-tactician.md) after the death of a family member or falling to low Hit Points. Uses [Vengeful Father](../features/actions/vengeful-father.md).
 
 - UID `Interrupt_FOR_Owlbear_Daddy_Rage`
 
 ## See also
 
-- [Owlbear](https://bg3.wiki/wiki/Owlbear)
-- [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub)
+- [Owlbear](owlbear.md)
+- [Owlbear Cub](owlbear-cub.md)

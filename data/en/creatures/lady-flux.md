@@ -126,7 +126,7 @@ Female
 
 ## Features
 
-- [**Adaptable Skullduggery**](https://bg3.wiki/wiki/Adaptable_Skullduggery)This creature can perform a Sneak Attack with any weapon, not only those marked as Finesse.
+- [**Adaptable Skullduggery**](../features/passive/adaptable-skullduggery.md)This creature can perform a Sneak Attack with any weapon, not only those marked as Finesse.
 - [**Brutal Critical**](../features/passive/brutal-critical.md)You've trained to strike swift and true. When you land a [Critical Hit](../core-rules/critical-hit.md), you roll an extra damage die as well as the normal additional critical die.
 - [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
@@ -196,7 +196,7 @@ Female
 
 ## Features
 
-- [**Adaptable Skullduggery**](https://bg3.wiki/wiki/Adaptable_Skullduggery)This creature can perform a Sneak Attack with any weapon, not only those marked as Finesse.
+- [**Adaptable Skullduggery**](../features/passive/adaptable-skullduggery.md)This creature can perform a Sneak Attack with any weapon, not only those marked as Finesse.
 - [**Brutal Critical**](../features/passive/brutal-critical.md)You've trained to strike swift and true. When you land a [Critical Hit](../core-rules/critical-hit.md), you roll an extra damage die as well as the normal additional critical die.
 - [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
@@ -266,7 +266,7 @@ Female
 
 ## Features
 
-- [**Adaptable Skullduggery**](https://bg3.wiki/wiki/Adaptable_Skullduggery)This creature can perform a Sneak Attack with any weapon, not only those marked as Finesse.
+- [**Adaptable Skullduggery**](../features/passive/adaptable-skullduggery.md)This creature can perform a Sneak Attack with any weapon, not only those marked as Finesse.
 - [**Brutal Critical**](../features/passive/brutal-critical.md)You've trained to strike swift and true. When you land a [Critical Hit](../core-rules/critical-hit.md), you roll an extra damage die as well as the normal additional critical die.
 - [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
@@ -312,7 +312,7 @@ Female
 
 ### Act Three
 
-Flux is in the [Guildhall](https://bg3.wiki/wiki/Guildhall) during [Act Three](../quests/acts/act-three.md).
+Flux is in the [Guildhall](../locations/guildhall.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Combat
 
@@ -332,7 +332,7 @@ Make a melee attack with your equipped weapon.
 
 [Rage: Wolf Heart](../features/actions/rage-wolf-heart.md) (Bonus Action + Rage Charge)
 
-Enter a [Rage](https://bg3.wiki/wiki/Rage:_Wolf_Heart_(condition)) so inciting it spurs on you allies.
+Enter a [Rage](../conditions/rage-wolf-heart-condition.md) so inciting it spurs on you allies.
 
 You can use [Inciting Howl](../features/actions/inciting-howl.md), and your allies have [Advantage](../core-rules/advantage.md) on melee [Attack Rolls](../core-rules/attacks.md) against enemies within 2 m (7 ft) of you.
 
@@ -344,7 +344,7 @@ Until your next turn, you have [Advantage](../core-rules/advantage.md) on [Attac
 
 - Range: Normal weapon range
 
-[Versatile Sneak Attack](https://bg3.wiki/wiki/Versatile_Sneak_Attack_(Melee)) (Action) – [Greataxe +1](../equipment/weapons/greataxe-plus-1.md)
+[Versatile Sneak Attack](../features/actions/versatile-sneak-attack-melee.md) (Action) – [Greataxe +1](../equipment/weapons/greataxe-plus-1.md)
 
 Deal extra damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
@@ -360,4 +360,4 @@ Also works if you have an ally within 1.5 m (5 ft) of the target and you don't h
 ## Notes and references
 
 1. ↑ All Nine-Fingers' bodyguards have the [Thief](../classes/subclasses/thief.md) passive feature [Fast Hands](../features/passive/fast-hands.md), even if they are not [rogues](../classes/rogue.md).
-2. ↑ Don't mind the Lady's Court. Just a game we play - figuring how we'll kill you if you cross Nine-Fingers – [Lady Ague](https://bg3.wiki/wiki/Lady_Ague)
+2. ↑ Don't mind the Lady's Court. Just a game we play - figuring how we'll kill you if you cross Nine-Fingers – [Lady Ague](lady-ague.md)

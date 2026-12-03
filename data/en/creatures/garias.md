@@ -36,29 +36,29 @@ Male
 
 ### Faction
 
-[Zhentarim](https://bg3.wiki/wiki/Zhentarim)
+[Zhentarim](../lore/zhentarim.md)
 
 ### Family
 
-[Brem](https://bg3.wiki/wiki/Brem) (older sibling)
+[Brem](brem.md) (older sibling)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Rogue](https://bg3.wiki/wiki/Rogue)
+[Rogue](../classes/rogue.md)
 
 - Balanced
 - Explorer
@@ -116,7 +116,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -170,7 +170,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -224,7 +224,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -248,7 +248,7 @@ Male
 
 `PLA_ZhentHideout_Guard`
 
-**Garias** is a human guard in the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Garias** is a human guard in the [Zhentarim Basement](../locations/zhentarim-basement.md) in [Act One](../quests/acts/act-one.md).
 
 > “ You don't want to keep Zarys waiting, believe me. „
 
@@ -258,33 +258,33 @@ Male
 
 ### Act One
 
-Garias serves as a [Zhentarim](https://bg3.wiki/wiki/Zhentarim) guard in one of their hideouts. [Brem](https://bg3.wiki/wiki/Brem) and Garias periodically chat about art and Brem's "pet artist", [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras). Between the two siblings, Garias seems restless for combat, occasionally complaining about playing "hide-and-seek" instead of battling.
+Garias serves as a [Zhentarim](../lore/zhentarim.md) guard in one of their hideouts. [Brem](brem.md) and Garias periodically chat about art and Brem's "pet artist", [Oskar Fevras](oskar-fevras.md). Between the two siblings, Garias seems restless for combat, occasionally complaining about playing "hide-and-seek" instead of battling.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Sneak Attack (Ranged)](https://bg3.wiki/wiki/Sneak_Attack_(Ranged)) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Sneak Attack (Ranged)](../features/actions/sneak-attack-ranged.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Iron Key (Garias)](https://bg3.wiki/wiki/Iron_Key_(Garias))
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Iron Key (Garias)](../items/other/iron-key-garias.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Shortbow](../equipment/weapons/shortbow.md)
 
 ## Idle banter
 

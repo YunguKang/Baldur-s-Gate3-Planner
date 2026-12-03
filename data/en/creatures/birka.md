@@ -34,29 +34,29 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ### Hometown
 
-[Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp)
+[Goblin Camp](../locations/goblin-camp.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Brawler](https://bg3.wiki/wiki/Goblin_Brawler)
+[Goblin Brawler](goblin-brawler.md)
 
 - Balanced
 - Explorer
@@ -115,8 +115,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -170,8 +170,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -225,9 +225,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -281,9 +281,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -307,19 +307,19 @@ Female
 
 `GOB_Goblin_Generic`
 
-**Brawler Birka** is a goblin stationed in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Brawler Birka** is a goblin stationed in the [Goblin Camp](../locations/goblin-camp.md) in [Act One](../quests/acts/act-one.md).
 
 > “ We're juicing it up. The beast came in here with those robbers. Killed Dink - and Mince, too. „
 
-— Birka, poking the [bear](https://bg3.wiki/wiki/Halsin)
+— Birka, poking the [bear](halsin.md)
 
 ## Involvement
 
 ### Act One
 
-Brawler Birka is in the [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) within the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum), encouraging [One](https://bg3.wiki/wiki/One) and [Three](https://bg3.wiki/wiki/Three) to throw stones at an imprisoned cave bear. With one exception, Birka is doomed to be killed by the bear during a cutscene.
+Brawler Birka is in the [Worg Pens](../locations/worg-pens.md) within the [Shattered Sanctum](../locations/shattered-sanctum.md), encouraging [One](one.md) and [Three](three.md) to throw stones at an imprisoned cave bear. With one exception, Birka is doomed to be killed by the bear during a cutscene.
 
-It is possible to convince Birka to open the cell doors using [Illithid Persuasion](https://bg3.wiki/wiki/Illithid_Persuasion), but the bear initiates combat once freed. The only possible way for Birka to potentially survive is to join the goblins in killing the bear. It is not possible to lure Birka away from the pen by any means, such as committing crimes, vandalism, enchantment, or methods such as [Perform](https://bg3.wiki/wiki/Perform) or [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion).
+It is possible to convince Birka to open the cell doors using [Illithid Persuasion](../features/illithid-powers/illithid-persuasion.md), but the bear initiates combat once freed. The only possible way for Birka to potentially survive is to join the goblins in killing the bear. It is not possible to lure Birka away from the pen by any means, such as committing crimes, vandalism, enchantment, or methods such as [Perform](../disambiguation/perform-disambiguation.md) or [Minor Illusion](../spells/level-0/minor-illusion.md).
 
 If the party initiate combat from a distance without triggering the cutscene, Birka is still killed in a future cutscene by the cave bear once combat reaches the bear's turn.
 
@@ -327,13 +327,13 @@ If the party initiate combat from a distance without triggering the cutscene, Bi
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -341,4 +341,4 @@ Throws a sharp stone at a foe.
 
 ### Loot
 
-- [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+- [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)

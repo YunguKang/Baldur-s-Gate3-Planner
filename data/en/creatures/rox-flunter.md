@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Male
 
 `ST_Alcohol_Valuable`
 
-**Rox Flunter** is a [human](https://bg3.wiki/wiki/Human) civilian near the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Rox Flunter** is a [human](../races/human.md) civilian near the [Grey Harbour Docks](../locations/grey-harbour-docks.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Helm's glory! The finest Marsember Ice Wine, and these Fists want to confiscate it? I doubt their palates would even appreciate it! „
 
@@ -220,9 +220,9 @@ Male
 
 ### Act Three
 
-Rox Flunter and fellow merchant [Cinna Brewcellar](https://bg3.wiki/wiki/Cinna_Brewcellar) are arguing with [Fist Rockbothem](https://bg3.wiki/wiki/Rockbothem) and [Fist Virry](https://bg3.wiki/wiki/Virry), who are confiscating their wines.
+Rox Flunter and fellow merchant [Cinna Brewcellar](cinna-brewcellar.md) are arguing with [Fist Rockbothem](rockbothem.md) and [Fist Virry](virry.md), who are confiscating their wines.
 
-After the destruction of the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry), both Rox and Cinna leave, taking their cart with them.
+After the destruction of the [Steel Watch Foundry](../locations/steel-watch-foundry.md), both Rox and Cinna leave, taking their cart with them.
 
 ## Idle banter
 

@@ -21,7 +21,7 @@ wiki_categories:
 
 # Ansur
 
-| Overview | [Combat](https://bg3.wiki/wiki/Ansur/Combat) |
+| Overview | [Combat](ansur-combat.md) |
 |---|---|
 
 ## Ansur
@@ -38,7 +38,7 @@ Heart of the Gate<br>The Waiting Storm<br>The One Who Roars
 
 ### Family
 
-[Balduran](https://bg3.wiki/wiki/Balduran) (partner)
+[Balduran](../characters/balduran.md) (partner)
 
 ### Hometown
 
@@ -52,7 +52,7 @@ Heart of the Gate<br>The Waiting Storm<br>The One Who Roars
 
 ### Type
 
-[Undead dragon](https://bg3.wiki/wiki/Undead_dragon)
+[Undead dragon](../races/undead-dragon.md)
 
 ### Race
 
@@ -212,7 +212,7 @@ Undead dragon
 
 `None`
 
-**Ansur** is an [undead dragon](https://bg3.wiki/wiki/Undead_dragon) found in [Baldur's Gate 3](../meta/baldurs-gate-3.md). Formerly a [bronze dragon](../lists/list-of-creature-types.md) nicknamed "The Waiting Storm" and the "Heart of the Gate", Ansur was generally thought to be mere legend. Depending on the party's actions, either [Ulder Ravengard](ulder-ravengard.md), [Counsellor Florrick](florrick.md), or [Cordula Eltan](https://bg3.wiki/wiki/Cordula_Eltan) reveals that Ansur is very real, offering the party a book which starts their journey to seek Ansur and its help against the [Absolute](../unsorted/absolute.md).
+**Ansur** is an [undead dragon](../races/undead-dragon.md) found in [Baldur's Gate 3](../meta/baldurs-gate-3.md). Formerly a [bronze dragon](../lists/list-of-creature-types.md) nicknamed "The Waiting Storm" and the "Heart of the Gate", Ansur was generally thought to be mere legend. Depending on the party's actions, either [Ulder Ravengard](ulder-ravengard.md), [Counsellor Florrick](florrick.md), or [Cordula Eltan](cordula-eltan.md) reveals that Ansur is very real, offering the party a book which starts their journey to seek Ansur and its help against the [Absolute](../unsorted/absolute.md).
 
 > “ I am the Heart of the Gate. I am The One Who Roars. „
 
@@ -222,7 +222,7 @@ Undead dragon
 
 ### Act Three
 
-On entering the [Dragon's Sanctum](https://bg3.wiki/wiki/The_Dragon's_Sanctum) after successfully passing the [Wyrmway's](https://bg3.wiki/wiki/The_Wyrmway) trials, the party can stumble upon the rotten carcass of a dragon. If interacted with, the corpse reanimates and initiates dialogue.
+On entering the [Dragon's Sanctum](../locations/the-dragons-sanctum.md) after successfully passing the [Wyrmway's](../locations/the-wyrmway.md) trials, the party can stumble upon the rotten carcass of a dragon. If interacted with, the corpse reanimates and initiates dialogue.
 
 #### Meeting Ansur
 
@@ -230,7 +230,7 @@ As Ansur's spirit awakens, it inhabits the player character interacting with the
 
 As his introduction concludes, the [Astral Prism](../items/other/mysterious-artefact.md) stirs, and Ansur detects the presence of the [Emperor](the-emperor.md) within it. Although he appears to question the party about their purpose, his words are subtly aimed at the Emperor.
 
-Emerging from the Prism, the illithid greets Ansur warmly, remarking on the passage of time since their last encounter. Ansur addresses the Emperor as [Balduran](https://bg3.wiki/wiki/Balduran), prompting a response that the name's resurgence was unexpected, especially from a familiar voice.
+Emerging from the Prism, the illithid greets Ansur warmly, remarking on the passage of time since their last encounter. Ansur addresses the Emperor as [Balduran](../characters/balduran.md), prompting a response that the name's resurgence was unexpected, especially from a familiar voice.
 
 Ansur hints at a deeper connection with Balduran, alluding to their relationship before Balduran's transformation and slaying of Ansur. The deceased dragon taunts the Emperor, suggesting that he has returned with a thrall and ponders the extent of Balduran's downfall. Regardless of the party's response, Ansur flares in anger at the Emperor, accusing him of betrayal despite having given him everything. This crescendos into a confrontation against the reanimated remains of the dead dragon.
 
@@ -255,13 +255,13 @@ The Emperor explains that, at some point, he tried to convince Ansur that this w
 ## Loot
 
 - [Balduran's Giantslayer](../equipment/weapons/baldurans-giantslayer.md)
-- [Dear Ansur](https://bg3.wiki/wiki/Dear_Ansur)
+- [Dear Ansur](../items/books/dear-ansur.md)
 
 ## Related literature
 
-- [The Legend of Ansur](https://bg3.wiki/wiki/The_Legend_of_Ansur)
+- [The Legend of Ansur](../items/books/the-legend-of-ansur.md)
 
 ## Related quests
 
-- [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers)
-- [Wyrmway](https://bg3.wiki/wiki/Wyrmway)
+- [The Blade of Frontiers](../quests/the-blade-of-frontiers.md)
+- [Wyrmway](../quests/wyrmway.md)

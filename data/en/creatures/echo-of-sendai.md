@@ -54,15 +54,15 @@ Medium
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Ghost](https://bg3.wiki/wiki/Ghost)
+[Ghost](../races/ghost.md)
 
 ### Class
 
-[Sorcerer](https://bg3.wiki/wiki/Sorcerer)
+[Sorcerer](../classes/sorcerer.md)
 
 - Balanced
 - Explorer
@@ -124,19 +124,19 @@ Medium
 
 ## Conditions
 
-- [**Bhaalspawn Essence: Sendai**](https://bg3.wiki/wiki/Bhaalspawn_Essence:_Sendai)• When Sendai's ghost dies, Sarevok will have his [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 6.
+- [**Bhaalspawn Essence: Sendai**](../conditions/bhaalspawn-essence-sendai.md)• When Sendai's ghost dies, Sarevok will have his [Armour Class](../core-rules/armour-class.md) increased by 6.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Metamagic: Distant Spell**](https://bg3.wiki/wiki/Metamagic:_Distant_Spell)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Metamagic: Distant Spell**](../features/passive/metamagic-distant-spell.md)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -194,19 +194,19 @@ Medium
 
 ## Conditions
 
-- [**Bhaalspawn Essence: Sendai**](https://bg3.wiki/wiki/Bhaalspawn_Essence:_Sendai)• When Sendai's ghost dies, Sarevok will have his [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 6.
+- [**Bhaalspawn Essence: Sendai**](../conditions/bhaalspawn-essence-sendai.md)• When Sendai's ghost dies, Sarevok will have his [Armour Class](../core-rules/armour-class.md) increased by 6.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Metamagic: Distant Spell**](https://bg3.wiki/wiki/Metamagic:_Distant_Spell)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Metamagic: Distant Spell**](../features/passive/metamagic-distant-spell.md)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -264,19 +264,19 @@ Medium
 
 ## Conditions
 
-- [**Bhaalspawn Essence: Sendai**](https://bg3.wiki/wiki/Bhaalspawn_Essence:_Sendai)• When Sendai's ghost dies, Sarevok will have his [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 6.
+- [**Bhaalspawn Essence: Sendai**](../conditions/bhaalspawn-essence-sendai.md)• When Sendai's ghost dies, Sarevok will have his [Armour Class](../core-rules/armour-class.md) increased by 6.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Metamagic: Distant Spell**](https://bg3.wiki/wiki/Metamagic:_Distant_Spell)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Metamagic: Distant Spell**](../features/passive/metamagic-distant-spell.md)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -292,7 +292,7 @@ Medium
 
 `LOW_Sendai`
 
-The **Echo of Sendai** is a ghost of a drow [Bhaalspawn](https://bg3.wiki/wiki/Bhaalspawn). She was one of the members of the *Five* during the Bhaalspawn crisis.
+The **Echo of Sendai** is a ghost of a drow [Bhaalspawn](../unsorted/bhaalspawn.md). She was one of the members of the *Five* during the Bhaalspawn crisis.
 
 > “ HIS MOST FAITHFUL DEPARTED. „
 
@@ -302,35 +302,35 @@ The **Echo of Sendai** is a ghost of a drow [Bhaalspawn](https://bg3.wiki/wiki/B
 
 ### Backstory
 
-In life, Sendai was once a Bhaalspawn and a member of the Five which was an alliance between five powerful Bhaalspawns formed by [Amelyssan](https://bg3.wiki/wiki/Echo_of_Amelyssan), Bhaal's high priestess, who sought to slaughter their siblings in exchange for power. Like the rest of the Five, she was defeated in her enclave by her sibling and fellow Bhaalspawn, Gorion's Ward.
+In life, Sendai was once a Bhaalspawn and a member of the Five which was an alliance between five powerful Bhaalspawns formed by [Amelyssan](echo-of-amelyssan.md), Bhaal's high priestess, who sought to slaughter their siblings in exchange for power. Like the rest of the Five, she was defeated in her enclave by her sibling and fellow Bhaalspawn, Gorion's Ward.
 
-[Bhaal](https://bg3.wiki/wiki/Bhaal) was [resurrected](https://forgottenrealms.fandom.com/wiki/Bhaal%23Reemergance) a century after Sendai's death. After this [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev) was able to bring her back as an Echo to serve in the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) along with [Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal), [Illasera](https://bg3.wiki/wiki/Echo_of_Illasera) and Amelyssan.
+[Bhaal](bhaal.md) was [resurrected](https://forgottenrealms.fandom.com/wiki/Bhaal%23Reemergance) a century after Sendai's death. After this [Sarevok Anchev](sarevok-anchev.md) was able to bring her back as an Echo to serve in the [Murder Tribunal](../locations/murder-tribunal.md) along with [Abazigal](echo-of-abazigal.md), [Illasera](echo-of-illasera.md) and Amelyssan.
 
 ## Involvement
 
-Sendai is in the Murder Tribunal, where she accompanies [Sarevok](https://bg3.wiki/wiki/Sarevok_Anchev). If the player character refuses to become an Unholy Assassin or performs any hostile actions she becomes hostile. If the player character instead completes [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal) and becomes an Unholy Assassin of Bhaal, she can be questioned to learn more about her history.
+Sendai is in the Murder Tribunal, where she accompanies [Sarevok](sarevok-anchev.md). If the player character refuses to become an Unholy Assassin or performs any hostile actions she becomes hostile. If the player character instead completes [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md) and becomes an Unholy Assassin of Bhaal, she can be questioned to learn more about her history.
 
-If the party chooses to fight the Murder Tribunal and the Echo of Sendai is destroyed before Sarevok, he gains the condition [Absorbed Essence: Sendai](https://bg3.wiki/wiki/Absorbed_Essence:_Sendai). If Sarevok is killed first, the Echo of Sendai gains [Retributive Justice](https://bg3.wiki/wiki/Retributive_Justice_(Sendai)) instead.
+If the party chooses to fight the Murder Tribunal and the Echo of Sendai is destroyed before Sarevok, he gains the condition [Absorbed Essence: Sendai](../conditions/absorbed-essence-sendai.md). If Sarevok is killed first, the Echo of Sendai gains [Retributive Justice](../conditions/retributive-justice-sendai.md) instead.
 
 ## Combat
 
 ### Attacks and actions
 
-[Slow](https://bg3.wiki/wiki/Slow) (Action + Level 3 Spell Slot)
+[Slow](../spells/level-3/slow.md) (Action + Level 3 Spell Slot)
 
 Alter time around up to 6 enemies to Slow them. They won't get far, they can't do much, and they're easier to hit.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Command](https://bg3.wiki/wiki/Command) (Action + Level 1 Spell Slot)
+[Command](../spells/level-1/command.md) (Action + Level 1 Spell Slot)
 
-Command a creature to flee, move closer, freeze, drop to the ground or drop its weapon. The target must succeed on a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) in order to resist the effects.
+Command a creature to flee, move closer, freeze, drop to the ground or drop its weapon. The target must succeed on a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) in order to resist the effects.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
@@ -338,31 +338,31 @@ Fly to a target position
 
 #### After Sarevok dies and Retributive Justice is gained
 
-[Blight](https://bg3.wiki/wiki/Blight) (Action + Level 4 Spell Slot)
+[Blight](../spells/level-4/blight.md) (Action + Level 4 Spell Slot)
 
-Deals 8d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against it.
+Deals 8d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](../core-rules/advantage.md) on the [Saving Throw](../core-rules/saving-throws.md) against it.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Harm](https://bg3.wiki/wiki/Harm) (Action + Level 6 Spell Slot)
+[Harm](../spells/level-6/harm.md) (Action + Level 6 Spell Slot)
 
-Reduce a target's maximum [hit points](https://bg3.wiki/wiki/Hit_points), but never below 1.
+Reduce a target's maximum [hit points](../core-rules/hit-points.md), but never below 1.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Inflict Wounds](https://bg3.wiki/wiki/Inflict_Wounds) (Action + Level 1 Spell Slot)
+[Inflict Wounds](../spells/level-1/inflict-wounds.md) (Action + Level 1 Spell Slot)
 
-Putrefy a creature with [Necrotic](https://bg3.wiki/wiki/Necrotic) energy filling your hands.
+Putrefy a creature with [Necrotic](../core-rules/damage-types/necrotic.md) energy filling your hands.
 
 - Melee: 1.5 m (5 ft)
 
 ## Related Quests
 
-- [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal)
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
+- [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md)
+- [Investigate the Murders](../quests/investigate-the-murders.md)
 
 ## See also
 
-- [List of references to previous Baldur's Gate games](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur%27s_Gate_games)
+- [List of references to previous Baldur's Gate games](../lists/list-of-references-to-previous-baldurs-gate-games.md)

@@ -19,7 +19,7 @@ wiki_categories:
 
 # Malik (zealot)
 
-> "Malik" redirects here. For the iron consul of the same name, see [Malik (iron consul)](https://bg3.wiki/wiki/Malik_(iron_consul)).
+> "Malik" redirects here. For the iron consul of the same name, see [Malik (iron consul)](malik-iron-consul.md).
 
 ## Zealot Malik
 
@@ -59,7 +59,7 @@ Guard
 
 ### Archetype
 
-[Zealot of the Absolute](https://bg3.wiki/wiki/Zealot_of_the_Absolute)
+[Zealot of the Absolute](zealot-of-the-absolute.md)
 
 ### Class
 
@@ -130,7 +130,7 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
@@ -197,7 +197,7 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
@@ -264,7 +264,7 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
@@ -312,13 +312,13 @@ If party members are observed approaching the main entrance to Moonrise Towers f
 
 ##### Minthara's escape
 
-> Main article: [Decide Minthara's Fate](https://bg3.wiki/wiki/Decide_Minthara's_Fate)
+> Main article: [Decide Minthara's Fate](../quests/decide-mintharas-fate.md)
 
-If [Minthara](minthara.md) is freed from the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), the party can lead her out of Moonrise Towers through the main entrance. Passing by Malik and [Merim](merim.md) results in their blocking the party's path, demanding an explanation as to why Minthara is not in her cell. If convinced the party has the authority to escort her out (or that she has been fully subjugated), they are satisfied and the party may leave peacefully;[2] otherwise Malik and Merin become hostile.
+If [Minthara](minthara.md) is freed from the [Moonrise Towers Prison](../locations/moonrise-towers-prison.md), the party can lead her out of Moonrise Towers through the main entrance. Passing by Malik and [Merim](merim.md) results in their blocking the party's path, demanding an explanation as to why Minthara is not in her cell. If convinced the party has the authority to escort her out (or that she has been fully subjugated), they are satisfied and the party may leave peacefully;[2] otherwise Malik and Merin become hostile.
 
 ##### Defending Moonrise Towers
 
-If he is alive when the [Nightsong](aylin.md) is freed and the [Harpers](https://bg3.wiki/wiki/Harpers) launch their assault on Moonrise Towers, Malik is killed during the subsequent battle. His corpse is at the bottom of the stairs of the main door entering Moonrise, at X: -157 Y: -135.
+If he is alive when the [Nightsong](aylin.md) is freed and the [Harpers](../lore/harpers.md) launch their assault on Moonrise Towers, Malik is killed during the subsequent battle. His corpse is at the bottom of the stairs of the main door entering Moonrise, at X: -157 Y: -135.
 
 ## Combat
 
@@ -330,13 +330,13 @@ Your weapon gleams with astral radiance as you strike and possibly mark your tar
 
 - Range: Normal weapon range
 
-[Lay on Hands: Greater Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Greater_Healing) (Action + 2 Lay on Hands Charge)
+[Lay on Hands: Greater Healing](../features/actions/lay-on-hands-greater-healing.md) (Action + 2 Lay on Hands Charge)
 
 Imbue your hands with divine power to heal an ally.
 
 - Melee: 1.5 m (5 ft)
 
-[Lay on Hands: Lesser Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Lesser_Healing) (Action + Lay on Hands Charge)
+[Lay on Hands: Lesser Healing](../features/actions/lay-on-hands-lesser-healing.md) (Action + Lay on Hands Charge)
 
 Imbue your hands with divine power to heal an ally.
 
@@ -354,7 +354,7 @@ Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Throw](../features/actions/throw.md) (Action) – [Caustic Bulb](https://bg3.wiki/wiki/Caustic_Bulb)
+[Throw](../features/actions/throw.md) (Action) – [Caustic Bulb](../items/consumables/caustic-bulb.md)
 
 Throw a character or item from the world or your inventory.
 
@@ -375,7 +375,7 @@ Your melee weapon rings with thunder as you strike, pushing your target 3 m (10 
 
 [Abjure Enemy](../features/actions/abjure-enemy.md) (Action + Channel Oath Charge)
 
-[Frighten](https://bg3.wiki/wiki/Abjure_Enemy:_Frightened) an enemy. They have [Disadvantage](../core-rules/advantage.md) on [ability checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), and they cannot move.
+[Frighten](../conditions/abjure-enemy-frightened.md) an enemy. They have [Disadvantage](../core-rules/advantage.md) on [ability checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), and they cannot move.
 
 Fiends and undead have [Disadvantage](../core-rules/advantage.md) on this [Saving Throw](../core-rules/saving-throws.md).
 
@@ -384,10 +384,10 @@ Fiends and undead have [Disadvantage](../core-rules/advantage.md) on this [Savin
 
 ### Loot
 
-- [Caustic Bulb](https://bg3.wiki/wiki/Caustic_Bulb) (if unused)
+- [Caustic Bulb](../items/consumables/caustic-bulb.md) (if unused)
 - [Halberd](../equipment/weapons/halberd.md)
 - [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
-- [Moonrise Guard's Key](https://bg3.wiki/wiki/Moonrise_Guard's_Key)
+- [Moonrise Guard's Key](../items/other/moonrise-guards-key.md)
 - [Plate Armour](../equipment/armour/plate-armour.md)
 - [Shortbow](../equipment/weapons/shortbow.md)
 

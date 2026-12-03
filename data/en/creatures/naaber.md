@@ -39,7 +39,7 @@ Niiber (father)<br>Nuuber (grandfather)<br>Noober (great-grandfather)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -49,15 +49,15 @@ Adventurer-to-be
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 
@@ -109,7 +109,7 @@ Adventurer-to-be
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -133,7 +133,7 @@ Adventurer-to-be
 
 `Gold_Meager`
 
-**Naaber** is an overly talkative [human](https://bg3.wiki/wiki/Human) who can be found in [Carm's Garms](https://bg3.wiki/wiki/Carm%27s_Garms) at X: 23 Y: 131.
+**Naaber** is an overly talkative [human](../races/human.md) who can be found in [Carm's Garms](../locations/carms-garms.md) at X: 23 Y: 131.
 
 > “ Hello! Hi! Over here! Me! „
 
@@ -154,7 +154,7 @@ The order in which Naaber tries classes is: Fighter; Barbarian; Bard; Cleric; Do
 Naaber hails from a long line of talkative Noobers, who have also appeared in previous *Baldur's Gate* games. Using *Speak with Dead* on Naaber reveals that Noober is his great-grandfather, Nuuber (possibly Nüber) his grandfather and Niiber (possibly Neeber) his father.
 
 - [Noober](https://baldursgate.fandom.com/wiki/Noober) was the first of his kind, an annoyingly talkative man in the town of Nashkel in the first *Baldur's Gate* game. His name is a play on a slang word 'Noob'. He follows the party spamming dialogue windows until either waiting out all of his dialogue lines or killing him. This gives the party a reward of 400 experience.
-- [Neeber](https://baldursgate.fandom.com/wiki/Neeber) appears in *Baldur's Gate II: Shadows of Amn*, in the town of Trademeet. If all his dialogue is exhausted, he gives the party "some rocks that other people threw at him" – that is, five pieces of +2 magical ammunition for [slings](https://bg3.wiki/wiki/Slings).
+- [Neeber](https://baldursgate.fandom.com/wiki/Neeber) appears in *Baldur's Gate II: Shadows of Amn*, in the town of Trademeet. If all his dialogue is exhausted, he gives the party "some rocks that other people threw at him" – that is, five pieces of +2 magical ammunition for [slings](../equipment/other/slings.md).
 - [Nüber](https://baldursgate.fandom.com/wiki/N%C3%BCber) can be met in *Baldur's Gate: Siege of Dragonspear*. If he's allowed to deliver all his lines, the party earns a reward of 1000 experience.
 
 ## Loot
@@ -169,15 +169,15 @@ Naaber has an unmarked quest:
 
 ### Quest rewards
 
-- [Absolute Confidence Amulet](https://bg3.wiki/wiki/Absolute_Confidence_Amulet)
+- [Absolute Confidence Amulet](../equipment/amulets/absolute-confidence-amulet.md)
 
 If the amulet was pickpocketed, he will instead reward:
 
-- [Seemingly Gleaming Ring](https://bg3.wiki/wiki/Seemingly_Gleaming_Ring)
+- [Seemingly Gleaming Ring](../equipment/rings/seemingly-gleaming-ring.md)
 
 ## Related literature
 
-- [Letter from Naaber](https://bg3.wiki/wiki/Letter_from_Naaber)
+- [Letter from Naaber](../items/books/letter-from-naaber.md)
 
 ## Speak with Dead
 
@@ -332,4 +332,4 @@ As Naaber cannot stop talking, Naaber can answer more than the usual 5 questions
 
 ## See also
 
-- [List of references to previous Baldur's Gate games](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur%27s_Gate_games)
+- [List of references to previous Baldur's Gate games](../lists/list-of-references-to-previous-baldurs-gate-games.md)

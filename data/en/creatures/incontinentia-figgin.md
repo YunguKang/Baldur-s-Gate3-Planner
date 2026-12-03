@@ -33,25 +33,25 @@ Female
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Drow](https://bg3.wiki/wiki/Drow)
+[Drow](../races/drow.md)
 
 ### Subrace
 
-[Lolth-sworn drow](https://bg3.wiki/wiki/Lolth-sworn_drow)
+[Lolth-sworn drow](../races/drow.md)
 
 - Balanced
 - Explorer
@@ -105,14 +105,14 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -162,14 +162,14 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -219,14 +219,14 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -242,31 +242,31 @@ Female
 
 `Elf_Drow_Commoner`
 
-**Incontinentia Figgin** is a dead [Drow](https://bg3.wiki/wiki/Drow) whose corpse is in the [Lower City](https://bg3.wiki/wiki/Lower_City) in Act Three.
+**Incontinentia Figgin** is a dead [Drow](../races/drow.md) whose corpse is in the [Lower City](../locations/lower-city.md) in Act Three.
 
 > “ This is supposed to be Sendai, a Bhaalspawn who planned to make war on her brother. But we got to her first. „
 
-— [Jaheira](https://bg3.wiki/wiki/Jaheira), upon exploring the scene
+— [Jaheira](jaheira.md), upon exploring the scene
 
 ## Involvement
 
-Incontinentia Figgin's corpse is in a cave behind the basement of [Lavernica's Home](https://bg3.wiki/wiki/Lavernica%27s_Home).
+Incontinentia Figgin's corpse is in a cave behind the basement of [Lavernica's Home](../locations/lavernicas-home.md).
 
-Incontinentia was killed by [Orin the Red](https://bg3.wiki/wiki/Orin). Her body was used as a component of Orin's "art" as an effigy to [Sendai](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur%27s_Gate_games#Characters_from_Baldur's_Gate_1_and_2_appearing_as_NPCs), a Bhaalspawn defeated more than a century ago, along with six bodies of other female drow ([Abyssal Gavin](https://bg3.wiki/wiki/Abyssal_Gavin), [Annathorn Rose](https://bg3.wiki/wiki/Annathorn_Rose), [Luka Hauntselle](https://bg3.wiki/wiki/Luka_Hauntselle), [Martin Yoglin](https://bg3.wiki/wiki/Martin_Yoglin), [Rupertine Verily](https://bg3.wiki/wiki/Rupertine_Verily), and [Sallyanne Corks](https://bg3.wiki/wiki/Sallyanne_Corks), – all with identical appearance as herself), as well as several duergar, earth elementals, and even a mind flayer.
+Incontinentia was killed by [Orin the Red](orin.md). Her body was used as a component of Orin's "art" as an effigy to [Sendai](../lists/list-of-references-to-previous-baldurs-gate-games.md), a Bhaalspawn defeated more than a century ago, along with six bodies of other female drow ([Abyssal Gavin](abyssal-gavin.md), [Annathorn Rose](annathorn-rose.md), [Luka Hauntselle](luka-hauntselle.md), [Martin Yoglin](martin-yoglin.md), [Rupertine Verily](rupertine-verily.md), and [Sallyanne Corks](sallyanne-corks.md), – all with identical appearance as herself), as well as several duergar, earth elementals, and even a mind flayer.
 
-Incontinentia's corpse can be looted for one of [Dribbles' body parts](https://bg3.wiki/wiki/Find_Dribbles_the_Clown) and the third of [Orin's Ritual Notes](https://bg3.wiki/wiki/Orin%27s_Ritual_Note).
+Incontinentia's corpse can be looted for one of [Dribbles' body parts](../quests/find-dribbles-the-clown.md) and the third of [Orin's Ritual Notes](../items/books/orins-ritual-note.md).
 
 ## Related quests
 
-- [Find Dribbles the Clown](https://bg3.wiki/wiki/Find_Dribbles_the_Clown)
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
+- [Find Dribbles the Clown](../quests/find-dribbles-the-clown.md)
+- [Investigate the Murders](../quests/investigate-the-murders.md)
 
 ## Loot
 
-- [Clown's Severed Leg](https://bg3.wiki/wiki/Clown%27s_Severed_Leg)
-- [Sendai, the Third](https://bg3.wiki/wiki/Sendai,_the_Third)
+- [Clown's Severed Leg](../items/other/clowns-severed-leg.md)
+- [Sendai, the Third](../items/books/sendai-the-third.md)
 
 ## Notes
 
-- Incontinentia's in-game model, as well as models of [Echo of Sendai](https://bg3.wiki/wiki/Echo_of_Sendai) (Sendai's ghost at the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal)) and [Isaan Thibault](https://bg3.wiki/wiki/Isaan_Thibault) (a dead Drow in another corpse scene in the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins)), is designed to copy Sendai's image from the previous Baldur's Gate games.
+- Incontinentia's in-game model, as well as models of [Echo of Sendai](echo-of-sendai.md) (Sendai's ghost at the [Murder Tribunal](../locations/murder-tribunal.md)) and [Isaan Thibault](isaan-thibault.md) (a dead Drow in another corpse scene in the [Undercity Ruins](../locations/undercity-ruins.md)), is designed to copy Sendai's image from the previous Baldur's Gate games.
 - This character's name may be a reference to a scene in Monty Python's *Life of Brian*, in which a Roman noblewoman named Incontinentia Buttocks and her husband Biggus Dickus are mentioned.

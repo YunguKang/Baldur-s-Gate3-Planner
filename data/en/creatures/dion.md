@@ -30,21 +30,21 @@ wiki_categories:
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -102,7 +102,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -156,7 +156,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -210,7 +210,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -234,23 +234,23 @@ wiki_categories:
 
 `BG_Guard`
 
-**Gauntlet Dion** is a [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) killed by a [githyanki](https://bg3.wiki/wiki/Githyanki) patrol along the [Risen Road](https://bg3.wiki/wiki/Risen_Road) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Gauntlet Dion** is a [Flaming Fist](../lore/flaming-fist.md) killed by a [githyanki](../races/githyanki.md) patrol along the [Risen Road](../locations/the-risen-road.md) during [Act One](../quests/acts/act-one.md).
 
 > “ This is y-your last chance! „
 
-— Dion, clearly failing to intimidate [Baretha](https://bg3.wiki/wiki/Baretha)
+— Dion, clearly failing to intimidate [Baretha](baretha.md)
 
 ## Involvement
 
 ### Act One
 
-Dion confronts a githyanki patrol on a bridge near the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) entrance at X: -146 Y: 569. Dion demands the githyanki drop their weapons, but is swiftly rebuked by their leader [Sarth Baretha](https://bg3.wiki/wiki/Baretha) just before [Qudenos](https://bg3.wiki/wiki/Qudenos) flies overhead and incinerates him and the other Flaming Fists using [dragon](https://bg3.wiki/wiki/Dragon) flames; this also destroys the nearby bridge.
+Dion confronts a githyanki patrol on a bridge near the [Mountain Pass](../locations/mountain-pass.md) entrance at X: -146 Y: 569. Dion demands the githyanki drop their weapons, but is swiftly rebuked by their leader [Sarth Baretha](baretha.md) just before [Qudenos](qudenos.md) flies overhead and incinerates him and the other Flaming Fists using [dragon](../races/dragon.md) flames; this also destroys the nearby bridge.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Shortsword](https://bg3.wiki/wiki/Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Shortsword](../equipment/weapons/shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -258,12 +258,12 @@ Make a melee attack with your equipped weapon.
 
 ### Allies
 
-- [Bryanne](https://bg3.wiki/wiki/Bryanne)
-- [Rowan](https://bg3.wiki/wiki/Rowan_(Mountain_Pass))
-- [Wexford](https://bg3.wiki/wiki/Wexford)
+- [Bryanne](bryanne.md)
+- [Rowan](rowan-mountain-pass.md)
+- [Wexford](wexford.md)
 
 ## Notes
 
 - Dion cannot be looted, as he dies during the cutscene and his corpse cannot be found.
-- Killing him during dialogue before the githyanki kills him causes him to disappear, and skips the cutscene altogether, forcing the party into interacting with [Kith'rak Voss](https://bg3.wiki/wiki/Kith%27rak_Voss).
+- Killing him during dialogue before the githyanki kills him causes him to disappear, and skips the cutscene altogether, forcing the party into interacting with [Kith'rak Voss](voss.md).
 - None of the Flaming Fist Mercenary corpses by the destroyed bridge resemble him or any of his squad.

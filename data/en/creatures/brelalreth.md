@@ -34,21 +34,21 @@ Female
 
 ### Faction
 
-[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+[Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Archetype
 
@@ -56,7 +56,7 @@ Female
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -110,9 +110,9 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -162,9 +162,9 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -214,11 +214,11 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 
 ## Technical
 
@@ -242,7 +242,7 @@ Female
 
 `CRE_Gith_Generic`
 
-**Warrior Brelal’reth** is a member of [Inquisitor W'wargaz's](https://bg3.wiki/wiki/W%27wargaz) retinue during [Act One](https://bg3.wiki/wiki/Act_One).
+**Warrior Brelal’reth** is a member of [Inquisitor W'wargaz's](wwargaz.md) retinue during [Act One](../quests/acts/act-one.md).
 
 > “ Speaking with the ch'r'ai is an honour. Do not squander it. „
 
@@ -252,42 +252,42 @@ Female
 
 ### Act One
 
-Brelal’reth stands inside the Inquisitor's Chamber of [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek), near the entrance. She encourages the party to speak with the inquisitor and tells them it is an honour. However, if the interacting party member is githyanki, she reacts more mildly, expressing hope that they have brought good news.
+Brelal’reth stands inside the Inquisitor's Chamber of [Crèche Y'llek](../locations/creche-yllek.md), near the entrance. She encourages the party to speak with the inquisitor and tells them it is an honour. However, if the interacting party member is githyanki, she reacts more mildly, expressing hope that they have brought good news.
 
-She becomes hostile to the party if they refuse to hand over the [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact), or if they have spoken with [Inquisitor W'wargaz](https://bg3.wiki/wiki/W%27wargaz).
+She becomes hostile to the party if they refuse to hand over the [Mysterious Artefact](../items/other/mysterious-artefact.md), or if they have spoken with [Inquisitor W'wargaz](wwargaz.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die) – [Githyanki Greatsword](https://bg3.wiki/wiki/Githyanki_Greatsword)
+[Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md) (Action + Superiority Die) – [Githyanki Greatsword](../equipment/weapons/githyanki-greatsword.md)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Githyanki Psionics: Jump](https://bg3.wiki/wiki/Githyanki_Psionics:_Jump) (Action)
+[Githyanki Psionics: Jump](../spells/level-1/githyanki-psionics-jump.md) (Action)
 
-Triple a creature's [Jumping](https://bg3.wiki/wiki/Jump) distance.
+Triple a creature's [Jumping](../features/actions/jump.md) distance.
 
 - Melee: 1.5 m (5 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Githyanki Greatsword](https://bg3.wiki/wiki/Githyanki_Greatsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Githyanki Greatsword](../equipment/weapons/githyanki-greatsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Second Wind](https://bg3.wiki/wiki/Second_Wind) (Bonus Action)
+[Second Wind](../features/actions/second-wind.md) (Bonus Action)
 
-Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](../core-rules/hit-points.md).
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Loot
 
-- [Githyanki Greatsword](https://bg3.wiki/wiki/Githyanki_Greatsword)
-- [Githyanki Half Plate](https://bg3.wiki/wiki/Githyanki_Half_Plate)
+- [Githyanki Greatsword](../equipment/weapons/githyanki-greatsword.md)
+- [Githyanki Half Plate](../equipment/armour/githyanki-half-plate.md)

@@ -37,15 +37,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -95,7 +95,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -141,7 +141,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -187,7 +187,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -203,7 +203,7 @@ Male
 
 `Human_Commoner`
 
-**Courier Hara** is a [human](https://bg3.wiki/wiki/Human) civilian in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three). He is being detained and "evaluated" by a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher).
+**Courier Hara** is a [human](../races/human.md) civilian in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md). He is being detained and "evaluated" by a [Steel Watcher](../races/steel-watcher.md).
 
 > “ These artist types are always so soft, aren't they? You make one little comment and their egos crumble to dust. „
 
@@ -213,6 +213,6 @@ Male
 
 ### Act Three
 
-Hara is lined up against the wall beside [Burzenberg](https://bg3.wiki/wiki/Burzenberg) and [Moorino](https://bg3.wiki/wiki/Moorino), being scanned for threats by the nearby Steel Watcher and [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) soldiers [Fist Larche](https://bg3.wiki/wiki/Larche), [Fist Nephel](https://bg3.wiki/wiki/Nephel), and [Fist Shargil](https://bg3.wiki/wiki/Shargil).
+Hara is lined up against the wall beside [Burzenberg](burzenberg.md) and [Moorino](moorino.md), being scanned for threats by the nearby Steel Watcher and [Flaming Fist](../lore/flaming-fist.md) soldiers [Fist Larche](larche.md), [Fist Nephel](nephel.md), and [Fist Shargil](shargil.md).
 
-After the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) is destroyed, Hara remains at the same location but wonders why they are still there standing as the Steel Watcher is clearly broken. After a long rest, he disappears from the game along with the other civilians and Flaming Fist soldiers.
+After the [Steel Watch Foundry](../locations/steel-watch-foundry.md) is destroyed, Hara remains at the same location but wonders why they are still there standing as the Steel Watcher is clearly broken. After a long rest, he disappears from the game along with the other civilians and Flaming Fist soldiers.

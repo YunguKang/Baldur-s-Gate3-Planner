@@ -37,11 +37,11 @@ Medium
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Death knight](https://bg3.wiki/wiki/Death_knight)
+[Death knight](../races/death-knight.md)
 
 - Balanced
 - Explorer
@@ -100,17 +100,17 @@ Medium
 
 ## Conditions
 
-- [**Marshal Undead**](https://bg3.wiki/wiki/Marshal_Undead)• An undying magnitude grants the Death Knight and nearby undead [Advantage](https://bg3.wiki/wiki/Advantage) against being [Turned](https://bg3.wiki/wiki/Turned).
-- [**Soul Oath**](https://bg3.wiki/wiki/Soul_Oath)• This creature has sworn a Soul Oath to protect its dark master. Should that master die, this creature will also succumb to death.
+- [**Marshal Undead**](../conditions/marshal-undead.md)• An undying magnitude grants the Death Knight and nearby undead [Advantage](../core-rules/advantage.md) against being [Turned](../conditions/turned.md).
+- [**Soul Oath**](../conditions/soul-oath.md)• This creature has sworn a Soul Oath to protect its dark master. Should that master die, this creature will also succumb to death.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](https://bg3.wiki/wiki/Dexterity) Modifier.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Parry**](../features/passive/parry.md)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Explorer Difficulty Stats
 
@@ -165,17 +165,17 @@ Medium
 
 ## Conditions
 
-- [**Marshal Undead**](https://bg3.wiki/wiki/Marshal_Undead)• An undying magnitude grants the Death Knight and nearby undead [Advantage](https://bg3.wiki/wiki/Advantage) against being [Turned](https://bg3.wiki/wiki/Turned).
-- [**Soul Oath**](https://bg3.wiki/wiki/Soul_Oath)• This creature has sworn a Soul Oath to protect its dark master. Should that master die, this creature will also succumb to death.
+- [**Marshal Undead**](../conditions/marshal-undead.md)• An undying magnitude grants the Death Knight and nearby undead [Advantage](../core-rules/advantage.md) against being [Turned](../conditions/turned.md).
+- [**Soul Oath**](../conditions/soul-oath.md)• This creature has sworn a Soul Oath to protect its dark master. Should that master die, this creature will also succumb to death.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](https://bg3.wiki/wiki/Dexterity) Modifier.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Parry**](../features/passive/parry.md)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Tactician Difficulty Stats
 
@@ -230,17 +230,17 @@ Medium
 
 ## Conditions
 
-- [**Marshal Undead**](https://bg3.wiki/wiki/Marshal_Undead)• An undying magnitude grants the Death Knight and nearby undead [Advantage](https://bg3.wiki/wiki/Advantage) against being [Turned](https://bg3.wiki/wiki/Turned).
-- [**Soul Oath**](https://bg3.wiki/wiki/Soul_Oath)• This creature has sworn a Soul Oath to protect its dark master. Should that master die, this creature will also succumb to death.
+- [**Marshal Undead**](../conditions/marshal-undead.md)• An undying magnitude grants the Death Knight and nearby undead [Advantage](../core-rules/advantage.md) against being [Turned](../conditions/turned.md).
+- [**Soul Oath**](../conditions/soul-oath.md)• This creature has sworn a Soul Oath to protect its dark master. Should that master die, this creature will also succumb to death.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](https://bg3.wiki/wiki/Dexterity) Modifier.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Parry**](../features/passive/parry.md)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Technical
 
@@ -256,34 +256,34 @@ Medium
 
 `LOW_DeathKnight_Weak`
 
-**That Which Lurks** is a [death knight](https://bg3.wiki/wiki/Death_knight) guarding the entrance to the Hall of The [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal), located in [Bhaalist Crypt](https://bg3.wiki/wiki/Bhaalist_Crypt).
+**That Which Lurks** is a [death knight](../races/death-knight.md) guarding the entrance to the Hall of The [Murder Tribunal](../locations/murder-tribunal.md), located in [Bhaalist Crypt](https://bg3.wiki/wiki/Bhaalist_Crypt).
 
 ## Involvement
 
-Together with [That Which Guards](https://bg3.wiki/wiki/That_Which_Guards) and [That Which Watches](https://bg3.wiki/wiki/That_Which_Watches), That Which Lurks stands before the entrance to the main hall of the Murder Tribunal. Conversation with the guardians goes through That Which Guards.
+Together with [That Which Guards](that-which-guards.md) and [That Which Watches](that-which-watches.md), That Which Lurks stands before the entrance to the main hall of the Murder Tribunal. Conversation with the guardians goes through That Which Guards.
 
 ## Combat
 
 ### Attacks and actions
 
-[Wrathful Smite](https://bg3.wiki/wiki/Wrathful_Smite) (Action + Bonus Action + Level 1 Spell Slot) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Wrathful Smite](../spells/level-1/wrathful-smite.md) (Action + Bonus Action + Level 1 Spell Slot) – [Longsword](../equipment/weapons/longsword.md)
 
-Your weapon absorbs your wrath as you strike, possibly [Frightening](https://bg3.wiki/wiki/Frightened) your target.
+Your weapon absorbs your wrath as you strike, possibly [Frightening](../conditions/frightened.md) your target.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Staggering Smite](https://bg3.wiki/wiki/Staggering_Smite) (Action + Bonus Action + Level 4 Spell Slot) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Staggering Smite](../spells/level-4/staggering-smite.md) (Action + Bonus Action + Level 4 Spell Slot) – [Longsword](../equipment/weapons/longsword.md)
 
-Possibly [Stagger](https://bg3.wiki/wiki/Staggering_Smite_(condition)) your target. It can't take reactions and is more likely to miss.
+Possibly [Stagger](../conditions/staggering-smite-condition.md) your target. It can't take reactions and is more likely to miss.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
 ### Notable loot
 
-- [Blackguard's Greaves](https://bg3.wiki/wiki/Blackguard%27s_Greaves)
+- [Blackguard's Greaves](../equipment/footwear/blackguards-greaves.md)
 
 ## Related quests
 
-- [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal)
+- [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md)

@@ -36,37 +36,37 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Healer](https://bg3.wiki/wiki/Flaming_Fist_Healer)
+[Flaming Fist Healer](flaming-fist-healer.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 ### Subclass
 
-[War Domain](https://bg3.wiki/wiki/War_Domain)
+[War Domain](../classes/subclasses/war-domain.md)
 
 - Balanced
 - Explorer
@@ -128,8 +128,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Explorer Difficulty Stats
 
@@ -187,8 +187,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Tactician Difficulty Stats
 
@@ -246,8 +246,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Technical
 
@@ -271,7 +271,7 @@ Male
 
 `None`
 
-**Manip Bakshi** is a [human](https://bg3.wiki/wiki/Human) [cleric](https://bg3.wiki/wiki/Cleric) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He can be found in [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Manip Bakshi** is a [human](../races/human.md) [cleric](../classes/cleric.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). He can be found in [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ You want a bed for the night, find an inn. Unless you'd prefer a nice long rest in the cells. „
 
@@ -283,7 +283,7 @@ Male
 
 Bakshi can be found sleeping in the Flaming Fist barracks within the fortress, resting from his duties.
 
-Upon first time entering the barracks, the party finds [Fist Reynash](https://bg3.wiki/wiki/Reynash) trying to pick the lock on Bakshi’s chest of belongings. Regardless of the player character’s decisions while talking to the thieving Fist, Bakshi wakes up and starts a conversation with the party automatically, asking why they are trespassing.
+Upon first time entering the barracks, the party finds [Fist Reynash](reynash.md) trying to pick the lock on Bakshi’s chest of belongings. Regardless of the player character’s decisions while talking to the thieving Fist, Bakshi wakes up and starts a conversation with the party automatically, asking why they are trespassing.
 
 ### Companion approval and Inspiration
 
@@ -293,10 +293,10 @@ Choosing certain lines in dialogue with Bakshi may not only resolve the confront
 
 -
   - **Bakshi**: What in the Nine bloody Hells is going on? Reynash?
-  - I'm a new recruit, just getting the lay of the fortress. *(Requires successful [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts))* +1 +1 +1 +1 +1 +1 +1 +1 +1 +1
+  - I'm a new recruit, just getting the lay of the fortress. *(Requires successful [Detect Thoughts](../spells/level-2/detect-thoughts.md))* +1 +1 +1 +1 +1 +1 +1 +1 +1 +1
   - *Attack.* -1 -1 -1 +1 -1 +1 -1
 
-Also, the player character may appeal to having caught a thief red-handed (requires DC 15 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) or DC 10 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check), depending on results of talking to [Reynash](https://bg3.wiki/wiki/Reynash) beforehand). Successful roll here allows for additional dialogue options, also bringing approval/disapproval from various companions.
+Also, the player character may appeal to having caught a thief red-handed (requires DC 15 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) or DC 10 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md), depending on results of talking to [Reynash](reynash.md) beforehand). Successful roll here allows for additional dialogue options, also bringing approval/disapproval from various companions.
 
 [1]
 
@@ -312,60 +312,60 @@ Also, the player character may appeal to having caught a thief red-handed (requi
   - Don't be too hard on him. He was scared and missing home. +1 +1 +1 +1
     - *Allow him to escort you out.* +1 +1 +1 +1 +1 +1 +1 +1 +1 +1
 
-Failing a [Persuasion](https://bg3.wiki/wiki/Persuasion) roll leads to Bakshi’s attempt to arrest the player character, which leaves them with only options to consent or to attack the Fist, with same approval / disapproval reactions as described above. Exposing Reynash to Bakshi grants an [Inspirational Event](https://bg3.wiki/wiki/Inspiration) [Court Marshall](https://bg3.wiki/wiki/Soldier#Court_Marshall) for the characters of [Soldier](https://bg3.wiki/wiki/Soldier) background.
+Failing a [Persuasion](../core-rules/skills/persuasion.md) roll leads to Bakshi’s attempt to arrest the player character, which leaves them with only options to consent or to attack the Fist, with same approval / disapproval reactions as described above. Exposing Reynash to Bakshi grants an [Inspirational Event](../core-rules/inspiration.md) [Court Marshall](../backgrounds/soldier.md) for the characters of [Soldier](../backgrounds/soldier.md) background.
 
 ## Combat
 
 ### Attacks and actions
 
-[Aid](https://bg3.wiki/wiki/Aid) (Action + Level 4 Spell Slot)
+[Aid](../spells/level-2/aid.md) (Action + Level 4 Spell Slot)
 
-Bolster your allies with toughness and resolve to heal and increase their [Hit Points](https://bg3.wiki/wiki/Hit_Points) maximum.
+Bolster your allies with toughness and resolve to heal and increase their [Hit Points](../core-rules/hit-points.md) maximum.
 
 - Range: Self
 - AoE: 9 m (30 ft) Radius
 
-[Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions) (Action + Level 2 Spell Slot)
+[Calm Emotions](../spells/level-2/calm-emotions.md) (Action + Level 2 Spell Slot)
 
-[Humanoids](https://bg3.wiki/wiki/Humanoids) can't be [Charmed](https://bg3.wiki/wiki/Charmed), [Frightened](https://bg3.wiki/wiki/Frightened), or become enraged.*[[See: Bugs](https://bg3.wiki/wiki/Calm_Emotions#Bugs)]*
+[Humanoids](https://bg3.wiki/wiki/Humanoids) can't be [Charmed](../conditions/charmed.md), [Frightened](../conditions/frightened.md), or become enraged.*[[See: Bugs](../spells/level-2/calm-emotions.md)]*
 
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
-[Command: Grovel](https://bg3.wiki/wiki/Command:_Grovel) (Action + Level 4 Spell Slot)
+[Command: Grovel](../spells/level-1/command-grovel.md) (Action + Level 4 Spell Slot)
 
-Command a creature to fall [Prone](https://bg3.wiki/wiki/Prone) immediately and do nothing else.
+Command a creature to fall [Prone](../conditions/prone.md) immediately and do nothing else.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Crusader's Mantle](https://bg3.wiki/wiki/Crusader%27s_Mantle) (Action + Level 4 Spell Slot)
+[Crusader's Mantle](../spells/level-3/crusaders-mantle.md) (Action + Level 4 Spell Slot)
 
-Radiate a holy power that emboldens you and nearby allies. Their weapon attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+Radiate a holy power that emboldens you and nearby allies. Their weapon attacks deal an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage.
 
 - Range: Self
 - AoE: 9 m (30 ft) Radius
 
-[Mass Cure Wounds](https://bg3.wiki/wiki/Mass_Cure_Wounds) (Action + Level 5 Spell Slot)
+[Mass Cure Wounds](../spells/level-5/mass-cure-wounds.md) (Action + Level 5 Spell Slot)
 
 Unleash a soothing hum of energy that heals you and nearby allies.
 
 - Range: 18 m (60 ft)
 
-[Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) (Action)
+[Sacred Flame](../spells/level-0/sacred-flame.md) (Action)
 
 Engulf a target in a flame-like radiance.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Bakshi's Chest Key](https://bg3.wiki/wiki/Bakshi%27s_Chest_Key)
+- [Bakshi's Chest Key](../items/other/bakshis-chest-key.md)
 
 ## Related literature
 
-- [Note (Bakshi)](https://bg3.wiki/wiki/Note_(Bakshi))
+- [Note (Bakshi)](../items/books/note-bakshi.md)
 
 ## Notes and references
 

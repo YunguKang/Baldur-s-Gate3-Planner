@@ -48,7 +48,7 @@ Male
 
 ### Family
 
-[Stoney](https://bg3.wiki/wiki/Stoney) (wife)
+[Stoney](stoney.md) (wife)
 
 ## Stats
 
@@ -108,7 +108,7 @@ Male
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).
+- [**Death Burst: Force**](../features/passive/death-burst-force.md)Explodes upon death, dealing 2d6 [force](../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
@@ -152,7 +152,7 @@ Male
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).
+- [**Death Burst: Force**](../features/passive/death-burst-force.md)Explodes upon death, dealing 2d6 [force](../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -181,9 +181,9 @@ Male
 
 ## Involvement
 
-Boney and his wife [Stoney](https://bg3.wiki/wiki/Stoney) run *Stoney and Boney's Bespoke Creations*, with Boney handling sales and Stoney sculpting. Boney is cheerful and very vocal about his absolute adoration for his talented wife.
+Boney and his wife [Stoney](stoney.md) run *Stoney and Boney's Bespoke Creations*, with Boney handling sales and Stoney sculpting. Boney is cheerful and very vocal about his absolute adoration for his talented wife.
 
-The player character can purchase a [statue](https://bg3.wiki/wiki/True_Hero_of_Baldur's_Gate) of themselves for 5000 gold. This statue will remain in camp and grant a permanent [Sweet Stone Features](../conditions/sweet-stone-features.md) to whomever it depicts. The player character can choose through dialogue to have the statue depicting them armed (including their head gear and instrument even if hidden), in their camp clothing, or in the nude. Boney thanks for their purchase and reveals that the funds going towards his and his wife's trip to the [Moonshae Isles](https://forgottenrealms.fandom.com/wiki/Moonshae_Isles).
+The player character can purchase a [statue](true-hero-of-baldurs-gate.md) of themselves for 5000 gold. This statue will remain in camp and grant a permanent [Sweet Stone Features](../conditions/sweet-stone-features.md) to whomever it depicts. The player character can choose through dialogue to have the statue depicting them armed (including their head gear and instrument even if hidden), in their camp clothing, or in the nude. Boney thanks for their purchase and reveals that the funds going towards his and his wife's trip to the [Moonshae Isles](https://forgottenrealms.fandom.com/wiki/Moonshae_Isles).
 
 Ordering a statue may grant one or both of the following inspirations (regardless of which party member would be depicted by the mephit):
 
@@ -207,9 +207,9 @@ As he is a [Mud Mephit](mud-mephit.md), he has the same abilities.
 
 ### Attacks and actions
 
-[Death Burst](https://bg3.wiki/wiki/Death_Burst_(Mud)) (Action)
+[Death Burst](../features/actions/death-burst-mud.md) (Action)
 
-Explode in a burst of sticky mud. It dries instantly on any nearby creatures not made of mud, [Restraining](https://bg3.wiki/wiki/Muddy) and hurting them.
+Explode in a burst of sticky mud. It dries instantly on any nearby creatures not made of mud, [Restraining](../conditions/muddy.md) and hurting them.
 
 - [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
@@ -221,21 +221,21 @@ Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Mud Breath](https://bg3.wiki/wiki/Mud_Breath) (Action)
+[Mud Breath](../features/actions/mud-breath.md) (Action)
 
-Belch viscid mud at a foe to [Restrain](https://bg3.wiki/wiki/Muddy) it.
+Belch viscid mud at a foe to [Restrain](../conditions/muddy.md) it.
 
 - [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Cone
 - Recharge: Per turn
 
-[Mud Fling](https://bg3.wiki/wiki/Mud_Fling) (Action)
+[Mud Fling](../features/actions/mud-fling.md) (Action)
 
 Throw a hunk of mud.
 
 - Range: 14 m (47 ft)
 
-[Punch](https://bg3.wiki/wiki/Punch) (Action)
+[Punch](../features/actions/punch.md) (Action)
 
 Lash out with deadly fists.
 

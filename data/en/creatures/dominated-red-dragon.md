@@ -33,11 +33,11 @@ Githyanki Draconic Cohort
 
 ### Type
 
-[Dragon](https://bg3.wiki/wiki/Dragon)
+[Dragon](../races/dragon.md)
 
 ### Race
 
-[Dragon](https://bg3.wiki/wiki/Dragon)
+[Dragon](../races/dragon.md)
 
 - Balanced
 - Explorer
@@ -83,14 +83,14 @@ Githyanki Draconic Cohort
 
 ## Conditions
 
-- [**Psychically Dominated**](https://bg3.wiki/wiki/Psychically_Dominated)• This dragon is being controlled by the deep, twisting grasp of the Netherbrain's psychic might.
+- [**Psychically Dominated**](../conditions/psychically-dominated.md)• This dragon is being controlled by the deep, twisting grasp of the Netherbrain's psychic might.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Great Wyrm's Scales**](https://bg3.wiki/wiki/Great_Wyrm%27s_Scales)All incoming damage is reduced by 2.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Great Wyrm's Scales**](../features/passive/great-wyrms-scales.md)All incoming damage is reduced by 2.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -132,13 +132,13 @@ Githyanki Draconic Cohort
 
 ## Conditions
 
-- [**Psychically Dominated**](https://bg3.wiki/wiki/Psychically_Dominated)• This dragon is being controlled by the deep, twisting grasp of the Netherbrain's psychic might.
+- [**Psychically Dominated**](../conditions/psychically-dominated.md)• This dragon is being controlled by the deep, twisting grasp of the Netherbrain's psychic might.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -180,15 +180,15 @@ Githyanki Draconic Cohort
 
 ## Conditions
 
-- [**Psychically Dominated**](https://bg3.wiki/wiki/Psychically_Dominated)• This dragon is being controlled by the deep, twisting grasp of the Netherbrain's psychic might.
+- [**Psychically Dominated**](../conditions/psychically-dominated.md)• This dragon is being controlled by the deep, twisting grasp of the Netherbrain's psychic might.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Greater Wyrm's Scales**](https://bg3.wiki/wiki/Greater_Wyrm%27s_Scales)All incoming damage is reduced by 4.
-- [**Legendary Action: Draconic Fury**](https://bg3.wiki/wiki/Legendary_Action:_Draconic_Fury)The dragon can retaliate against an attacker with its breath weapon once per round.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Greater Wyrm's Scales**](../features/passive/greater-wyrms-scales.md)All incoming damage is reduced by 4.
+- [**Legendary Action: Draconic Fury**](../features/passive/legendary-action-draconic-fury.md)The dragon can retaliate against an attacker with its breath weapon once per round.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -204,28 +204,28 @@ Githyanki Draconic Cohort
 
 `Dragon_AdultRed`
 
-A **Dominated Red Dragon** can be encountered [Atop the Netherbrain](https://bg3.wiki/wiki/Confront_the_Elder_Brain#Atop_the_Netherbrain) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+A **Dominated Red Dragon** can be encountered [Atop the Netherbrain](../quests/confront-the-elder-brain.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Overview
 
-Always hostile and psychically enslaved by the [Netherbrain](https://bg3.wiki/wiki/The_Netherbrain), it serves as a major enemy in the [final combat encounter](https://bg3.wiki/wiki/The_Netherbrain/Combat) of the game.
+Always hostile and psychically enslaved by the [Netherbrain](the-netherbrain.md), it serves as a major enemy in the [final combat encounter](the-netherbrain-combat.md) of the game.
 
 ## Combat
 
-The Dominated [Red Dragon](https://bg3.wiki/wiki/Red_Dragon) is a [Githyanki](https://bg3.wiki/wiki/Githyanki) Dragon cohort which has been mind-controlled by the Netherbrain into defending the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus). Befitting a dragon encountered at the very end of the game, its base level and statistics are formidable even for a full-level party.
+The Dominated [Red Dragon](red-dragon.md) is a [Githyanki](../races/githyanki.md) Dragon cohort which has been mind-controlled by the Netherbrain into defending the [Crown of Karsus](../items/other/crown-of-karsus.md). Befitting a dragon encountered at the very end of the game, its base level and statistics are formidable even for a full-level party.
 
 ### Attacks and actions
 
-[Fire Breath](https://bg3.wiki/wiki/Fire_Breath_(Dragons)) (Action)
+[Fire Breath](../features/actions/fire-breath-dragons.md) (Action)
 
 Shoot a bright flame from your fingers that explodes upon contact, torching everything in your vicinity.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 30 m (100 ft)
 - AoE: 6 m (20 ft) Radius
 - Recharge: Per turn
 
-[Fly](https://bg3.wiki/wiki/Fly_(Dragons)) (Bonus Action)
+[Fly](../features/actions/fly-dragons.md) (Bonus Action)
 
 Beat your draconic wings and take flight.
 
@@ -234,16 +234,16 @@ Beat your draconic wings and take flight.
 - Pushes: 3 m (10 ft)
 - Recharge: Per turn
 
-[Frightful Presence](https://bg3.wiki/wiki/Frightful_Presence) (Action)
+[Frightful Presence](../features/actions/frightful-presence.md) (Action)
 
-Exude terror, making your foes [Fearful](https://bg3.wiki/wiki/Fearful).
+Exude terror, making your foes [Fearful](../conditions/fearful.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 16 m (53 ft) Radius
 - Recharge: Per turn
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Red_Dragon)) (Action)
+[Multiattack](../features/actions/multiattack-red-dragon.md) (Action)
 
 Ravage your foes with claws and rotted draconic fangs.
 
@@ -252,10 +252,10 @@ Ravage your foes with claws and rotted draconic fangs.
 
 ### Immunities
 
-- [Burning](https://bg3.wiki/wiki/Burning)
-- [Grappled](https://bg3.wiki/wiki/Grappled_(Tentacle))
-- [Melting](https://bg3.wiki/wiki/Melting)
-- [Prone](https://bg3.wiki/wiki/Prone_(status_group)) conditions, such as [Prone](https://bg3.wiki/wiki/Prone) and [Hideous Laughter](https://bg3.wiki/wiki/Hideous_Laughter)
+- [Burning](../conditions/burning.md)
+- [Grappled](../conditions/grappled-tentacle.md)
+- [Melting](../conditions/melting.md)
+- [Prone](../conditions/technical/prone-status-group.md) conditions, such as [Prone](../conditions/prone.md) and [Hideous Laughter](../conditions/hideous-laughter.md)
 
 ## Achievements
 
@@ -263,4 +263,4 @@ Ravage your foes with claws and rotted draconic fangs.
 
 ## Notes
 
-- If the Dominated Red Dragon lands on any [tentacles](https://bg3.wiki/wiki/Tentacle) after taking flight, it will instantly kill them.
+- If the Dominated Red Dragon lands on any [tentacles](tentacle.md) after taking flight, it will instantly kill them.

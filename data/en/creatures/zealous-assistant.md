@@ -33,15 +33,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Zombie](https://bg3.wiki/wiki/Zombie)
+[Zombie](../races/zombie.md)
 
 - Balanced
 - Explorer
@@ -87,7 +87,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -129,7 +129,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -171,16 +171,16 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
-**Zealous Assistants** are [undead](https://bg3.wiki/wiki/Undead) characters in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Zealous Assistants** are [undead](../races/undead.md) characters in [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
-These undead nurses are the reanimated workers of the [House of Healing](https://bg3.wiki/wiki/House_of_Healing), serving Shar's Scalpel, [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm). They receive his instruction with blind loyalty, willing even to kill him or themselves if so instructed.
+These undead nurses are the reanimated workers of the [House of Healing](../locations/house-of-healing.md), serving Shar's Scalpel, [Malus Thorm](malus-thorm.md). They receive his instruction with blind loyalty, willing even to kill him or themselves if so instructed.
 
-Each nurse has identical statistics, though they can wield different weapons and some have unique functions, such as the receptionist [Sister Sinda](https://bg3.wiki/wiki/Sinda) and trader [Sister Lidwin](https://bg3.wiki/wiki/Anna_Lidwin).
+Each nurse has identical statistics, though they can wield different weapons and some have unique functions, such as the receptionist [Sister Sinda](sinda.md) and trader [Sister Lidwin](anna-lidwin.md).
 
 The in-game names of each nurse follow the convention "Sister [Name]."
 
@@ -188,7 +188,7 @@ The in-game names of each nurse follow the convention "Sister [Name]."
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action)
 
 Make a melee attack with your equipped weapon.
 
@@ -196,25 +196,25 @@ Make a melee attack with your equipped weapon.
 
 The nurses are equipped with one of the following instruments:
 
-- [Artificial Leech (+1)](https://bg3.wiki/wiki/Artificial_Leech_(%2B1))
-- [Bonesaw (+1)](https://bg3.wiki/wiki/Bonesaw_(%2B1))
-- [Syringe (+1)](https://bg3.wiki/wiki/Syringe_(%2B1))
-- [Trepan (+1)](https://bg3.wiki/wiki/Trepan_(%2B1))
+- [Artificial Leech (+1)](../equipment/weapons/artificial-leech-plus-1.md)
+- [Bonesaw (+1)](../equipment/weapons/bonesaw-plus-1.md)
+- [Syringe (+1)](../equipment/weapons/syringe-plus-1.md)
+- [Trepan (+1)](../equipment/weapons/trepan-plus-1.md)
 
-Each attack with one of these weapons deals an additional 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) in the hands of a nurse. With these weapons [weapon actions](https://bg3.wiki/wiki/Weapon_actions) can be used.
+Each attack with one of these weapons deals an additional 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) in the hands of a nurse. With these weapons [weapon actions](../features/actions/weapon-actions.md) can be used.
 
-Also, each of the active nurses carries a bottle of [Karabasan's Gift](https://bg3.wiki/wiki/Karabasan%27s_Gift), though they seem to not use it in the fight.[*verify*]
+Also, each of the active nurses carries a bottle of [Karabasan's Gift](../items/consumables/karabasans-gift.md), though they seem to not use it in the fight.[*verify*]
 
-[Mind Screech](https://bg3.wiki/wiki/Mind_Screech) (Action)
+[Mind Screech](../features/actions/mind-screech.md) (Action)
 
-Wrench at a foe's soul and inflict [Confusion](https://bg3.wiki/wiki/Confused).
+Wrench at a foe's soul and inflict [Confusion](../conditions/confused.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Cone
 - Pushes: 3 m (10 ft)
 - Recharge: Per turn
 
-[Obliging Assistant](https://bg3.wiki/wiki/Obliging_Assistant) (Action)
+[Obliging Assistant](../spells/level-4/obliging-assistant.md) (Action)
 
 Heal The Surgeon.
 
@@ -223,23 +223,23 @@ Heal The Surgeon.
 
 ## Known zealous assistants
 
-- [Sister Anya](https://bg3.wiki/wiki/Anya)
-- [Sister Clara](https://bg3.wiki/wiki/Clara)
-- [Sister Geanne](https://bg3.wiki/wiki/Geanne)
-- [Sister Hunna](https://bg3.wiki/wiki/Hunna)
-- [Sister Inessa](https://bg3.wiki/wiki/Inessa)
-- [Sister Julia](https://bg3.wiki/wiki/Julia)
-- [Sister Patricia](https://bg3.wiki/wiki/Patricia)
-- [Sister Lidwin](https://bg3.wiki/wiki/Anna_Lidwin)
-- [Sister Sinda](https://bg3.wiki/wiki/Sinda)
-- [Sister Vanessa](https://bg3.wiki/wiki/Vanessa)
+- [Sister Anya](anya.md)
+- [Sister Clara](clara.md)
+- [Sister Geanne](geanne.md)
+- [Sister Hunna](hunna.md)
+- [Sister Inessa](inessa.md)
+- [Sister Julia](julia.md)
+- [Sister Patricia](patricia.md)
+- [Sister Lidwin](anna-lidwin.md)
+- [Sister Sinda](sinda.md)
+- [Sister Vanessa](vanessa.md)
 
 ## Related Inspirations
 
-- [Inhumane Trials](https://bg3.wiki/wiki/Guild_Artisan#Inhumane_Trials) ([Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background) - for witnessing nurses' "operation" upon Malus Thorm or killing each other
-- [Under the Knife](https://bg3.wiki/wiki/Haunted_One#Under_the_Knife) ([Haunted One](https://bg3.wiki/wiki/Haunted_One) background) - for witnessing nurses' "operation" upon Malus Thorm
-- [Right Tool for the Job](https://bg3.wiki/wiki/Criminal#Right_Tool_for_the_Job) ([Criminal](https://bg3.wiki/wiki/Criminal) background) - for looting all four Uncommon tools from the nurses (this can be done only if they are killed)
+- [Inhumane Trials](../backgrounds/guild-artisan.md) ([Guild Artisan](../backgrounds/guild-artisan.md) background) - for witnessing nurses' "operation" upon Malus Thorm or killing each other
+- [Under the Knife](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background) - for witnessing nurses' "operation" upon Malus Thorm
+- [Right Tool for the Job](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background) - for looting all four Uncommon tools from the nurses (this can be done only if they are killed)
 
 ## Notes
 
-- Zealous Assistants are immune to [Bleeding](https://bg3.wiki/wiki/Bleeding). Also, unlike other [undead](https://bg3.wiki/wiki/Undead) like [ghasts](https://bg3.wiki/wiki/Ghast), [ghouls](https://bg3.wiki/wiki/Ghoul) and [zombies](https://bg3.wiki/wiki/Zombie), it is possible to [Poison](https://bg3.wiki/wiki/Poisoned_(status_group)) or [Charm](https://bg3.wiki/wiki/Charmed_(status_group)) them.[*verify*]
+- Zealous Assistants are immune to [Bleeding](../conditions/bleeding.md). Also, unlike other [undead](../races/undead.md) like [ghasts](../races/ghast.md), [ghouls](../races/ghoul.md) and [zombies](../races/zombie.md), it is possible to [Poison](../conditions/technical/poisoned-status-group.md) or [Charm](../conditions/technical/charmed-status-group.md) them.[*verify*]

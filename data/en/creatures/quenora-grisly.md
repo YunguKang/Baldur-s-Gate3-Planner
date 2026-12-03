@@ -42,25 +42,25 @@ Female
 
 ### Occupation
 
-Owner of [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid)
+Owner of [The Blushing Mermaid](../locations/the-blushing-mermaid.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Rogue](https://bg3.wiki/wiki/Rogue)
+[Rogue](../classes/rogue.md)
 
 - Balanced
 - Explorer
@@ -114,10 +114,10 @@ Owner of [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid)
 
 ## Features
 
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Padding**](https://bg3.wiki/wiki/Superior_Padding_(-1))Takes -1 bludgeoning damage.
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Padding**](../features/passive/superior-padding-1.md)Takes -1 bludgeoning damage.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Explorer Difficulty Stats
 
@@ -167,10 +167,10 @@ Owner of [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid)
 
 ## Features
 
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Padding**](https://bg3.wiki/wiki/Superior_Padding_(-1))Takes -1 bludgeoning damage.
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Padding**](../features/passive/superior-padding-1.md)Takes -1 bludgeoning damage.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Tactician Difficulty Stats
 
@@ -220,10 +220,10 @@ Owner of [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid)
 
 ## Features
 
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Padding**](https://bg3.wiki/wiki/Superior_Padding_(-1))Takes -1 bludgeoning damage.
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Padding**](../features/passive/superior-padding-1.md)Takes -1 bludgeoning damage.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Technical
 
@@ -247,7 +247,7 @@ Owner of [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid)
 
 `None`
 
-**Captain Grisly**, also known as **Quenora Grisly**, is the owner of the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid). She can be found in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three) and is too hungover to speak to the party, unless they discuss [Vanra](https://bg3.wiki/wiki/Vanra_Bergauz).
+**Captain Grisly**, also known as **Quenora Grisly**, is the owner of the [Blushing Mermaid](../locations/the-blushing-mermaid.md). She can be found in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md) and is too hungover to speak to the party, unless they discuss [Vanra](vanra-bergauz.md).
 
 > “ Well, if it isn't the hag-killer. If you're here to see how I am - don't. My crew has been acting like I'm bloody made from porcelain. I'm this close to kicking in a few teeth - just to show I've still got it. „
 
@@ -257,34 +257,34 @@ Owner of [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid)
 
 ### Act Three
 
-> Main article: [Save Vanra](https://bg3.wiki/wiki/Save_Vanra)
+> Main article: [Save Vanra](../quests/save-vanra.md)
 
-If a party member speaks with Grisly about Vanra's disappearance, she claims that [Lora Bergauz](https://bg3.wiki/wiki/Lora_Bergauz) has gone mad and is dangerous, threatening her customers. She states Vanra is not real, and is a delusion that Lora cooked up. Believing Lora to be a threat, she intends to put a hit out on her, and offers 3000 gold to the party if they are willing to take her out. [Rogues](https://bg3.wiki/wiki/Rogue) can ask for double the amount, to which Grisly agrees.
+If a party member speaks with Grisly about Vanra's disappearance, she claims that [Lora Bergauz](lora-bergauz.md) has gone mad and is dangerous, threatening her customers. She states Vanra is not real, and is a delusion that Lora cooked up. Believing Lora to be a threat, she intends to put a hit out on her, and offers 3000 gold to the party if they are willing to take her out. [Rogues](../classes/rogue.md) can ask for double the amount, to which Grisly agrees.
 
-If, after being given Grisly's offer, the interacting party member chooses the dialogue option *Absolutely not - I refuse to do your dirty work.* then "Grisly" drops the act and reveals herself as [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel), a hag. Grisly's true identity can also be exposed by finding a note in the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid) which contains a report on Old Garlow's, using terms like "Auntie". The note is inside a rosewood desk in the same room as Grisly at X: 123 Y: -93. Afterwards, the party can confront Grisly on the note they found; in doing so she instantly drops the act.
+If, after being given Grisly's offer, the interacting party member chooses the dialogue option *Absolutely not - I refuse to do your dirty work.* then "Grisly" drops the act and reveals herself as [Auntie Ethel](auntie-ethel.md), a hag. Grisly's true identity can also be exposed by finding a note in the [Blushing Mermaid](../locations/the-blushing-mermaid.md) which contains a report on Old Garlow's, using terms like "Auntie". The note is inside a rosewood desk in the same room as Grisly at X: 123 Y: -93. Afterwards, the party can confront Grisly on the note they found; in doing so she instantly drops the act.
 
 ### Save Grisly
 
-The true Grisly can be found in Ethel's lair in the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid), enthralled by a [Whispering Mask](https://bg3.wiki/wiki/Whispering_Mask) accompanied by [Mask of Vengeance](https://bg3.wiki/wiki/Mask_of_Vengeance_(The_Blushing_Mermaid)), [Mask of Terror](https://bg3.wiki/wiki/Mask_of_Terror_(The_Blushing_Mermaid)) and [Mask of Servitude](https://bg3.wiki/wiki/Mask_of_Servitude_(The_Blushing_Mermaid)). While Ethel lives, Grisly is hostile on sight. If the party permanently dispatch Ethel and her [Pearlspore Bells](https://bg3.wiki/wiki/Pearlspore_Bell), Grisly comes to her senses and thanks the party for saving her, granting the [The Returned Cap'n](https://bg3.wiki/wiki/Sage#The_Returned_Cap'n) inspiration to party members with the [Sage](https://bg3.wiki/wiki/Sage) background. Another approach is to knock her out which, unlike pickpocketing, allows a party member to remove the mask from her body, thus dispelling the hostility and she will wake after a long rest. Ethel must be killed before the mask is removed or it will kill Grisly.
+The true Grisly can be found in Ethel's lair in the [Blushing Mermaid](../locations/the-blushing-mermaid.md), enthralled by a [Whispering Mask](../equipment/headwear/whispering-mask.md) accompanied by [Mask of Vengeance](mask-of-vengeance-the-blushing-mermaid.md), [Mask of Terror](mask-of-terror-the-blushing-mermaid.md) and [Mask of Servitude](mask-of-servitude-the-blushing-mermaid.md). While Ethel lives, Grisly is hostile on sight. If the party permanently dispatch Ethel and her [Pearlspore Bells](../world/pearlspore-bell.md), Grisly comes to her senses and thanks the party for saving her, granting the [The Returned Cap'n](../backgrounds/sage.md) inspiration to party members with the [Sage](../backgrounds/sage.md) background. Another approach is to knock her out which, unlike pickpocketing, allows a party member to remove the mask from her body, thus dispelling the hostility and she will wake after a long rest. Ethel must be killed before the mask is removed or it will kill Grisly.
 
-According to a [Ransom Note](https://bg3.wiki/wiki/Ransom_Note), Auntie Ethel blackmailed Grisly into wearing the mask by kidnapping Grisly's beloved [Bosun Gannet](https://bg3.wiki/wiki/Gannet).
+According to a [Ransom Note](../items/books/ransom-note.md), Auntie Ethel blackmailed Grisly into wearing the mask by kidnapping Grisly's beloved [Bosun Gannet](gannet.md).
 
 ### No Ethel
 
-Auntie Ethel does not appear in Act Three if she remained in her lair at the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) and did not abandon it. In this case, the real Captain Grisly is upstairs from the beginning and Vanra is not missing.
+Auntie Ethel does not appear in Act Three if she remained in her lair at the [Sunlit Wetlands](../locations/sunlit-wetlands.md) and did not abandon it. In this case, the real Captain Grisly is upstairs from the beginning and Vanra is not missing.
 
 ## Combat
 
 ### Attacks and actions
 
-[Command](https://bg3.wiki/wiki/Command) (Action + Level 1 Spell Slot) – [Salty Scimitar(rrr)](https://bg3.wiki/wiki/Salty_Scimitar(rrr))
+[Command](../spells/level-1/command.md) (Action + Level 1 Spell Slot) – [Salty Scimitar(rrr)](../equipment/weapons/salty-scimitar-rrr.md)
 
-Command a creature to flee, move closer, freeze, drop to the ground or drop its weapon. The target must succeed on a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) in order to resist the effects.
+Command a creature to flee, move closer, freeze, drop to the ground or drop its weapon. The target must succeed on a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) in order to resist the effects.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -292,20 +292,20 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Counting House Vault nº1 Key](https://bg3.wiki/wiki/Counting_House_Vault_n%C2%BA1_Key)
-- [Salty Scimitar(rrr)](https://bg3.wiki/wiki/Salty_Scimitar(rrr))
+- [Counting House Vault nº1 Key](../items/other/counting-house-vault-no1-key.md)
+- [Salty Scimitar(rrr)](../equipment/weapons/salty-scimitar-rrr.md)
 
 ## Related literature
 
-- [Address Book](https://bg3.wiki/wiki/Address_Book)
-- [Ransom Note](https://bg3.wiki/wiki/Ransom_Note)
+- [Address Book](../items/books/address-book.md)
+- [Ransom Note](../items/books/ransom-note.md)
 
 ## Related quests
 
-- [Avenge the Hag Survivors](https://bg3.wiki/wiki/Avenge_the_Hag_Survivors)
-- [Save Vanra](https://bg3.wiki/wiki/Save_Vanra)
+- [Avenge the Hag Survivors](../quests/avenge-the-hag-survivors.md)
+- [Save Vanra](../quests/save-vanra.md)
 
 ## Notes
 
-- According to a note in the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) address book, some believe Grisly is not her real name. Another note in the same book warns couriers to arrive unarmed. Otherwise, they will likely be killed.
+- According to a note in the [Sword Coast Couriers](../locations/sword-coast-couriers.md) address book, some believe Grisly is not her real name. Another note in the same book warns couriers to arrive unarmed. Otherwise, they will likely be killed.
 - Examining the fake Captain Grisly's character sheet before a conversation starts reveals her as a hag because of the stats.

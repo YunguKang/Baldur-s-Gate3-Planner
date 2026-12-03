@@ -40,33 +40,33 @@ Male
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Family
 
-[Arka](https://bg3.wiki/wiki/Arka) (sibling)
+[Arka](arka.md) (sibling)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -120,13 +120,13 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -176,13 +176,13 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -232,13 +232,13 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -262,7 +262,7 @@ Male
 
 `DEN_Refugee`
 
-**Kanon** was one of the tiefling refugees seeking shelter at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One). He was responsible for opening the gate to the grove but lost his life to a volley of [goblin](https://bg3.wiki/wiki/Goblin) arrows, to his sister [Arka's](https://bg3.wiki/wiki/Arka) dismay. He can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+**Kanon** was one of the tiefling refugees seeking shelter at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md). He was responsible for opening the gate to the grove but lost his life to a volley of [goblin](../races/goblin.md) arrows, to his sister [Arka's](arka.md) dismay. He can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 > “.. killed... arrow... can't... breathe... „
 
@@ -270,19 +270,19 @@ Male
 
 ## Overview
 
-Little is known of Kanon due to his untimely death. However, his surviving sister [Arka](https://bg3.wiki/wiki/Arka) reveals he would disapprove of her killing Sazza. Arka carries [Kanon's Handkerchief](https://bg3.wiki/wiki/Kanon%27s_Handkerchief) with her.
+Little is known of Kanon due to his untimely death. However, his surviving sister [Arka](arka.md) reveals he would disapprove of her killing Sazza. Arka carries [Kanon's Handkerchief](../items/other/kanons-handkerchief.md) with her.
 
-It is also revealed through [Rikka's](https://bg3.wiki/wiki/Rikka) prayer for Kanon that he was her confidant when she felt homesick. Despite never showing it, Rikka believes that he must have felt similarly.
+It is also revealed through [Rikka's](rikka.md) prayer for Kanon that he was her confidant when she felt homesick. Despite never showing it, Rikka believes that he must have felt similarly.
 
 ## Involvement
 
 ### Act One
 
-In Act One, Kanon attempts to open the Emerald Grove's gate for [Aradin](https://bg3.wiki/wiki/Aradin_Beno), [Barth](https://bg3.wiki/wiki/Barth), and [Remira](https://bg3.wiki/wiki/Remira) but is mortally struck by multiple goblin arrows. Shortly after the battle, his corpse is along the ramparts. The party can commune with him using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+In Act One, Kanon attempts to open the Emerald Grove's gate for [Aradin](aradin-beno.md), [Barth](barth.md), and [Remira](remira.md) but is mortally struck by multiple goblin arrows. Shortly after the battle, his corpse is along the ramparts. The party can commune with him using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
-Kanon's corpse is later buried in the grove at X: 175 Y: 445. His [belongings](https://bg3.wiki/wiki/Kanon%27s_Belongings) are nearby.
+Kanon's corpse is later buried in the grove at X: 175 Y: 445. His [belongings](../items/other/kanons-belongings.md) are nearby.
 
-If [Minthara's](https://bg3.wiki/wiki/Minthara) raiding party is defeated at the gate, or if the goblins' leaders are killed, Arka and [Memnos](https://bg3.wiki/wiki/Memnos) move to his grave, with Arka saying he has been avenged, and Memnos mentioning that Kanon would be proud of Arka.
+If [Minthara's](minthara.md) raiding party is defeated at the gate, or if the goblins' leaders are killed, Arka and [Memnos](memnos.md) move to his grave, with Arka saying he has been avenged, and Memnos mentioning that Kanon would be proud of Arka.
 
 ## Speak with Dead
 

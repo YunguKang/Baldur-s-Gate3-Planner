@@ -37,25 +37,25 @@ Male
 
 ### Family
 
-[Skulla](https://bg3.wiki/wiki/Skulla) (mother, deceased)<br>[Vezrol](https://bg3.wiki/wiki/Vezrol) (father, deceased)
+[Skulla](skulla.md) (mother, deceased)<br>[Vezrol](vezrol.md) (father, deceased)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -105,8 +105,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Explorer Difficulty Stats
 
@@ -152,8 +152,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Tactician Difficulty Stats
 
@@ -199,8 +199,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Technical
 
@@ -224,7 +224,7 @@ Male
 
 `None`
 
-**Fevrokis** is a [tiefling](https://bg3.wiki/wiki/Tiefling) child who is distraught after finding the bodies of his dead parents in the Brampton district of the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fevrokis** is a [tiefling](../races/tiefling.md) child who is distraught after finding the bodies of his dead parents in the Brampton district of the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ I'm scared. Why won't they get up? Why... „
 
@@ -234,17 +234,17 @@ Male
 
 ### Act Three
 
-Fevrokis can be encountered beneath an arch near [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) with two local thugs, [Phelgro Dorph](https://bg3.wiki/wiki/Phelgro_Dorph) and [Hari Nodles](https://bg3.wiki/wiki/Hari_Nodles). He was in the Lower City with his parents when he followed a cat and became lost. When he returned to his parents [Skulla](https://bg3.wiki/wiki/Skulla) and [Vezrol](https://bg3.wiki/wiki/Vezrol), he found them both dead, murdered by an unknown assailant.
+Fevrokis can be encountered beneath an arch near [Felogyr's Fireworks](../locations/felogyrs-fireworks.md) with two local thugs, [Phelgro Dorph](phelgro-dorph.md) and [Hari Nodles](hari-nodles.md). He was in the Lower City with his parents when he followed a cat and became lost. When he returned to his parents [Skulla](skulla.md) and [Vezrol](vezrol.md), he found them both dead, murdered by an unknown assailant.
 
 Phelgro Dorph and Hari Nodles are trying to console Fevrokis, who is standing next to his parents' corpses. Hari wants to assume responsibility and help Fevrokis while Phelgro is afraid of the repercussions.
 
-Hari considers temporarily adopting Fevrokis until they can find permanent accommodation. Phelgro suggests bringing him to the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist), but Hari believes that the Fists will hold them responsible for the death of Fevrokis' parents. Instead, Hari suggests bringing the child to the [Guild](https://bg3.wiki/wiki/Guild), but Phelgro believes that the Guild is too busy with city matters to help them.
+Hari considers temporarily adopting Fevrokis until they can find permanent accommodation. Phelgro suggests bringing him to the [Flaming Fist](../lore/flaming-fist.md), but Hari believes that the Fists will hold them responsible for the death of Fevrokis' parents. Instead, Hari suggests bringing the child to the [Guild](../lore/the-guild.md), but Phelgro believes that the Guild is too busy with city matters to help them.
 
 With no other options, Hari attempts to soothe Fevrokis by offering to find someone to "help" his parents and then get him something to eat.
 
-The vignette between Fevrokis, Hari, and Phelgro plays out as ambient dialogue while in the area. However, the party can also speak to them for some one-liners. If [Halsin](https://bg3.wiki/wiki/Halsin) is present, he remarks, *"This city fails those who need its aid the most. No child should be abandoned like this."*
+The vignette between Fevrokis, Hari, and Phelgro plays out as ambient dialogue while in the area. However, the party can also speak to them for some one-liners. If [Halsin](halsin.md) is present, he remarks, *"This city fails those who need its aid the most. No child should be abandoned like this."*
 
-Hari and Phelgro's reactions to the party vary depending on the resolution of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses).
+Hari and Phelgro's reactions to the party vary depending on the resolution of [Stop the Presses](../quests/stop-the-presses.md).
 
 ## Idle banter
 

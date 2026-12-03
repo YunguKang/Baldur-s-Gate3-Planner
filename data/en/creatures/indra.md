@@ -36,21 +36,21 @@ Female
 
 ### Faction
 
-[Zhentarim](https://bg3.wiki/wiki/Zhentarim)
+[Zhentarim](../lore/zhentarim.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Wolf](https://bg3.wiki/wiki/Wolf)
+[Wolf](../races/wolf.md)
 
 - Balanced
 - Explorer
@@ -108,8 +108,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Explorer Difficulty Stats
 
@@ -163,8 +163,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Tactician Difficulty Stats
 
@@ -218,8 +218,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Technical
 
@@ -235,7 +235,7 @@ Female
 
 `Wolf`
 
-**Indra** is one of the wolves in the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Indra** is one of the wolves in the [Zhentarim Basement](../locations/zhentarim-basement.md) in [Act One](../quests/acts/act-one.md).
 
 > “ The dark smells wrong. Not night-dark. Waiting-dark. „
 
@@ -245,13 +245,13 @@ Female
 
 ### Act One
 
-Indra follows [Vol](https://bg3.wiki/wiki/Vol) around the Zhentarim Basement. If interacting via [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), Indra expresses feeling unnerved about a strange smell in the darkness.
+Indra follows [Vol](vol.md) around the Zhentarim Basement. If interacting via [Speak with Animals](../spells/level-1/speak-with-animals.md), Indra expresses feeling unnerved about a strange smell in the darkness.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Wolf)) (Action)
+[Bite](../features/actions/bite-wolf.md) (Action)
 
 Bite a target.
 

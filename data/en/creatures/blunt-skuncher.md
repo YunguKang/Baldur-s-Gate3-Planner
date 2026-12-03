@@ -35,23 +35,23 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 ### Subclass
 
-[Evocation](https://bg3.wiki/wiki/Evocation)
+[Evocation](../lists/evocation.md)
 
 - Balanced
 - Explorer
@@ -109,9 +109,9 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Potent Cantrip**](https://bg3.wiki/wiki/Potent_Cantrip)Enemies succeeding a [saving throw](https://bg3.wiki/wiki/Saving_throw) against a cantrip still take half the damage.
-- [**Sculpt Spells**](https://bg3.wiki/wiki/Sculpt_Spells)Allies automatically succeed Saving Throws against the user's spells.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Potent Cantrip**](../features/passive/potent-cantrip.md)Enemies succeeding a [saving throw](../core-rules/saving-throws.md) against a cantrip still take half the damage.
+- [**Sculpt Spells**](../features/passive/sculpt-spells.md)Allies automatically succeed Saving Throws against the user's spells.
 
 ## Explorer Difficulty Stats
 
@@ -165,9 +165,9 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Potent Cantrip**](https://bg3.wiki/wiki/Potent_Cantrip)Enemies succeeding a [saving throw](https://bg3.wiki/wiki/Saving_throw) against a cantrip still take half the damage.
-- [**Sculpt Spells**](https://bg3.wiki/wiki/Sculpt_Spells)Allies automatically succeed Saving Throws against the user's spells.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Potent Cantrip**](../features/passive/potent-cantrip.md)Enemies succeeding a [saving throw](../core-rules/saving-throws.md) against a cantrip still take half the damage.
+- [**Sculpt Spells**](../features/passive/sculpt-spells.md)Allies automatically succeed Saving Throws against the user's spells.
 
 ## Tactician Difficulty Stats
 
@@ -221,9 +221,9 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Potent Cantrip**](https://bg3.wiki/wiki/Potent_Cantrip)Enemies succeeding a [saving throw](https://bg3.wiki/wiki/Saving_throw) against a cantrip still take half the damage.
-- [**Sculpt Spells**](https://bg3.wiki/wiki/Sculpt_Spells)Allies automatically succeed Saving Throws against the user's spells.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Potent Cantrip**](../features/passive/potent-cantrip.md)Enemies succeeding a [saving throw](../core-rules/saving-throws.md) against a cantrip still take half the damage.
+- [**Sculpt Spells**](../features/passive/sculpt-spells.md)Allies automatically succeed Saving Throws against the user's spells.
 
 ## Technical
 
@@ -251,32 +251,32 @@ Male
 
 ## Involvement
 
-Skuncher is in the middle of an argument with the [Guild](https://bg3.wiki/wiki/Guild) on the [Western Beach](https://bg3.wiki/wiki/Western_Beach) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+Skuncher is in the middle of an argument with the [Guild](../lore/the-guild.md) on the [Western Beach](../locations/western-beach.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
 - Range: 18 m (60 ft)
 
-[Magic Missile](https://bg3.wiki/wiki/Magic_Missile) (Action + Level 1 Spell Slot)
+[Magic Missile](../spells/level-1/magic-missile.md) (Action + Level 1 Spell Slot)
 
-Shoot 3 magical darts, each dealing 1d4 + 1 [Force](https://bg3.wiki/wiki/Force) damage. They always hit their target.
+Shoot 3 magical darts, each dealing 1d4 + 1 [Force](../core-rules/damage-types/force.md) damage. They always hit their target.
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)
 
 ### Allies
 
-- [Caïros](https://bg3.wiki/wiki/Ca%C3%AFros)
-- [Funglesby](https://bg3.wiki/wiki/Funglesby)
-- [Old Flake-Eyes](https://bg3.wiki/wiki/Old_Flake-Eyes)
-- [Shiv Dahlia](https://bg3.wiki/wiki/Shiv_Dahlia)
+- [Caïros](cairos.md)
+- [Funglesby](funglesby.md)
+- [Old Flake-Eyes](old-flake-eyes.md)
+- [Shiv Dahlia](shiv-dahlia.md)

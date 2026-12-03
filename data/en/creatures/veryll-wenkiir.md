@@ -105,7 +105,7 @@ Male
 ## Features
 
 - [**Beast Tamer**](../features/passive/beast-tamer.md)You have cultivated a strong bond with animals. You can cast [Find Familiar](../spells/level-1/find-familiar.md) without expending a [spell slot](../spells/spells.md).
-- [**Drow Weapon Training**](https://bg3.wiki/wiki/Drow_Weapon_Training)Has [proficiency](../core-rules/proficiency.md) with [rapiers](../equipment/other/rapiers.md), [shortswords](../equipment/other/shortswords.md), and [hand crossbows](https://bg3.wiki/wiki/Hand_crossbows).
+- [**Drow Weapon Training**](../features/passive/drow-weapon-training.md)Has [proficiency](../core-rules/proficiency.md) with [rapiers](../equipment/other/rapiers.md), [shortswords](../equipment/other/shortswords.md), and [hand crossbows](https://bg3.wiki/wiki/Hand_crossbows).
 - [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
 - [**Mage Breaker**](../features/passive/mage-breaker.md)You have a history of battling spellcasters. You gain [Proficiency](../core-rules/proficiency.md) in [Arcana](../core-rules/skills/arcana.md) and can cast [True Strike](../spells/level-0/true-strike.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.

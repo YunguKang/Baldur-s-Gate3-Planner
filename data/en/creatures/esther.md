@@ -43,7 +43,7 @@ Female
 
 ### Faction
 
-[Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance)
+[Society of Brilliance](../lore/society-of-brilliance.md)
 
 ## Stats
 
@@ -261,7 +261,7 @@ Female
 
 `CRE_Expeditioner_Magic_Trade`
 
-**Lady Esther** is a member of the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance). She is on the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) during [Act One](../quests/acts/act-one.md).
+**Lady Esther** is a member of the [Society of Brilliance](../lore/society-of-brilliance.md). She is on the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) during [Act One](../quests/acts/act-one.md).
 
 > “ I left your stupid crèche, why are you still chasing me? I don't even want your bloody eggs! <...> Well, not your eggs specifically... „
 
@@ -271,9 +271,9 @@ Female
 
 ### Act One
 
-Esther is an adventurer employed by the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance) to acquire a [githyanki](../races/githyanki.md) egg for a long-term nurturing experiment. Upon meeting Esther, she asks the party to steal an egg from the crèche inside [Rosymorn Monastery](../locations/rosymorn-monastery.md). The interacting party member can convince her to offer an advance payment by passing a DC 21 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md), earning at least 200 gold with no effect on companion approval.
+Esther is an adventurer employed by the [Society of Brilliance](../lore/society-of-brilliance.md) to acquire a [githyanki](../races/githyanki.md) egg for a long-term nurturing experiment. Upon meeting Esther, she asks the party to steal an egg from the crèche inside [Rosymorn Monastery](../locations/rosymorn-monastery.md). The interacting party member can convince her to offer an advance payment by passing a DC 21 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md), earning at least 200 gold with no effect on companion approval.
 
-The party can give Esther an [Owlbear Egg](https://bg3.wiki/wiki/Owlbear_Egg) instead of a githyanki egg. She will suspect its different and question the party, but she can be convinced to accept it.
+The party can give Esther an [Owlbear Egg](../items/consumables/owlbear-egg.md) instead of a githyanki egg. She will suspect its different and question the party, but she can be convinced to accept it.
 
 [1]
 
@@ -286,7 +286,7 @@ If the entire Monastery is destroyed during [Find the Blood of Lathander](../que
 
 ### Act Three
 
-If Esther is given a genuine [Githyanki Egg](https://bg3.wiki/wiki/Githyanki_Egg) in Act One, Esther is dead at the [docks](https://bg3.wiki/wiki/The_Lodge_-_Basement_Docks) of [The Lodge](../locations/the-lodge.md), killed by [Ptaris](https://bg3.wiki/wiki/Ptaris) who hatched from the egg. Several notes are then along the docks which relate how she and her employers subjected Ptaris to an abusive upbringing until he finally killed them in retaliation.
+If Esther is given a genuine [Githyanki Egg](../items/other/githyanki-egg.md) in Act One, Esther is dead at the [docks](https://bg3.wiki/wiki/The_Lodge_-_Basement_Docks) of [The Lodge](../locations/the-lodge.md), killed by [Ptaris](ptaris.md) who hatched from the egg. Several notes are then along the docks which relate how she and her employers subjected Ptaris to an abusive upbringing until he finally killed them in retaliation.
 
 ## Store
 
@@ -294,21 +294,21 @@ If Esther is given a genuine [Githyanki Egg](https://bg3.wiki/wiki/Githyanki_Egg
 
 ### Notable items sold
 
-- [Arrow of Undead Slaying](https://bg3.wiki/wiki/Arrow_of_Undead_Slaying)
+- [Arrow of Undead Slaying](../items/consumables/arrow-of-undead-slaying.md)
 - [Boots of Elemental Momentum](../equipment/footwear/boots-of-elemental-momentum.md)
 - [Cacophony](../equipment/weapons/cacophony.md)
-- [Gloves of Baneful Striking](https://bg3.wiki/wiki/Gloves_of_Baneful_Striking)
-- [Gloves of Cinder and Sizzle](https://bg3.wiki/wiki/Gloves_of_Cinder_and_Sizzle)
+- [Gloves of Baneful Striking](../equipment/handwear/gloves-of-baneful-striking.md)
+- [Gloves of Cinder and Sizzle](../equipment/handwear/gloves-of-cinder-and-sizzle.md)
 - [Hoppy](../equipment/weapons/hoppy.md)
 - [Periapt of Wound Closure](../equipment/amulets/periapt-of-wound-closure.md)
 - [The Graceful Cloth](../equipment/armour/the-graceful-cloth.md)
-- [Winter's Clutches](https://bg3.wiki/wiki/Winter's_Clutches)
+- [Winter's Clutches](../equipment/handwear/winters-clutches.md)
 
 ## Combat
 
 ### Attacks and actions
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die) – [Rapier](../equipment/weapons/rapier.md)
+[Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md) (Action + Superiority Die) – [Rapier](../equipment/weapons/rapier.md)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
@@ -321,14 +321,14 @@ Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (Action + Superiority Die) – [Rapier](../equipment/weapons/rapier.md)
+[Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md) (Action + Superiority Die) – [Rapier](../equipment/weapons/rapier.md)
 
 Possibly [Frighten](../conditions/frightened.md) your target. They'll have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md) and be unable to move.
 
 - [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Pushing Attack (Melee)](https://bg3.wiki/wiki/Pushing_Attack_(Melee)) (Action + Superiority Die) – [Rapier](../equipment/weapons/rapier.md)
+[Pushing Attack (Melee)](../features/actions/pushing-attack-melee.md) (Action + Superiority Die) – [Rapier](../equipment/weapons/rapier.md)
 
 Spend a superiority die to deal an additional 1d8 [Physical](../core-rules/damage.md) damage and possibly push the target back 4.5 m (15 ft).
 
@@ -345,19 +345,19 @@ Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit P
 
 ### Tactics
 
-Esther can be a surprisingly dangerous opponent because of her relatively high dexterity, combined with [Extra Attack](../features/passive/extra-attack.md), [Duelling](../features/passive/duelling.md), and [Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)). She can easily burst down one of the party members if she is not killed quickly, especially if she uses [Action Surge](../features/actions/action-surge.md). Despite this, a full party should be able to easily finish her after her first turn.
+Esther can be a surprisingly dangerous opponent because of her relatively high dexterity, combined with [Extra Attack](../features/passive/extra-attack.md), [Duelling](../features/passive/duelling.md), and [Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md). She can easily burst down one of the party members if she is not killed quickly, especially if she uses [Action Surge](../features/actions/action-surge.md). Despite this, a full party should be able to easily finish her after her first turn.
 
 ### Loot
 
-- [An Opportunity from the Society of Brilliance](https://bg3.wiki/wiki/An_Opportunity_from_the_Society_of_Brilliance)
+- [An Opportunity from the Society of Brilliance](../items/books/an-opportunity-from-the-society-of-brilliance.md)
 - [Basic Poison](../items/consumables/basic-poison.md)
 - [Breastplate](../equipment/armour/breastplate.md)
-- [Open Call for Adventurers on Behalf of the Society](https://bg3.wiki/wiki/Open_Call_for_Adventurers_on_Behalf_of_the_Society)
+- [Open Call for Adventurers on Behalf of the Society](../items/books/open-call-for-adventurers-on-behalf-of-the-society.md)
 - [Rapier](../equipment/weapons/rapier.md)
 
 ## Related literature
 
-- [Correspondence from Lady Esther](https://bg3.wiki/wiki/Correspondence_from_Lady_Esther)
+- [Correspondence from Lady Esther](../items/books/correspondence-from-lady-esther.md)
 
 ## Related quests
 

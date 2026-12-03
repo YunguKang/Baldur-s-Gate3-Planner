@@ -40,7 +40,7 @@ Female
 
 ### Occupation
 
-Owner of [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress)
+Owner of [Sharess' Caress](../locations/sharess-caress.md)
 
 ## Stats
 
@@ -124,7 +124,7 @@ Owner of [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress)
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
 - [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
 - [**Improved Bardic Inspiration**](../features/passive/improved-bardic-inspiration-passive-feature.md)Increases the bonus of [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
@@ -185,7 +185,7 @@ Owner of [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress)
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
 - [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
 - [**Improved Bardic Inspiration**](../features/passive/improved-bardic-inspiration-passive-feature.md)Increases the bonus of [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
@@ -246,7 +246,7 @@ Owner of [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress)
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
 - [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
 - [**Improved Bardic Inspiration**](../features/passive/improved-bardic-inspiration-passive-feature.md)Increases the bonus of [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
@@ -273,7 +273,7 @@ Owner of [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress)
 
 `WYR_SharessCaress_Mamzell`
 
-**Mamzell Amira** is the human proprietor of [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress) in [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act Three](../quests/acts/act-three.md).
+**Mamzell Amira** is the human proprietor of [Sharess' Caress](../locations/sharess-caress.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Welcome to Sharess' Caress, where the only thing that goes down easier than our drinks is our courtesans. „
 
@@ -283,11 +283,11 @@ Owner of [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress)
 
 ### Act Three
 
-Amira is the proprietor of Sharess' Caress in on the bottom floor, near the front entrance. If spoken with, she tells the interacting party member that they look like the type who needs *“a sturdy dwarf, a leather whip. She gives - you receive.”* Regardless of the response, she says that it is a shame, as her 'Stern Librarian' [Ffion Goldgrind](https://bg3.wiki/wiki/Ffion_Goldgrind) is out for the day.
+Amira is the proprietor of Sharess' Caress in on the bottom floor, near the front entrance. If spoken with, she tells the interacting party member that they look like the type who needs *“a sturdy dwarf, a leather whip. She gives - you receive.”* Regardless of the response, she says that it is a shame, as her 'Stern Librarian' [Ffion Goldgrind](ffion-goldgrind.md) is out for the day.
 
-Selecting *“Will this 'Stern Librarian’ of yours be back tomorrow?”* results in Amira admitting she does not know and that Ffion has gone missing. Selecting *“You need help. Let me find Ffion for you.”* has Amira graciously accepting the help. She provides [Sharess' Caress Rooms Key](https://bg3.wiki/wiki/Sharess'_Caress_Rooms_Key), the key to Elminster's Library - Ffion's pleasure room.
+Selecting *“Will this 'Stern Librarian’ of yours be back tomorrow?”* results in Amira admitting she does not know and that Ffion has gone missing. Selecting *“You need help. Let me find Ffion for you.”* has Amira graciously accepting the help. She provides [Sharess' Caress Rooms Key](../items/other/sharess-caress-rooms-key.md), the key to Elminster's Library - Ffion's pleasure room.
 
-After finding out what happened with Ffion, the party can tell Amira *“I found Ffion's corpse. She's been murdered.”* Amira is grateful for the information, but saddened at the loss of coin. Choosing *“I’m* *sure you can spare a little something for me, at least”* results in her offering a free experience with one of the drow twins, [Nym](https://bg3.wiki/wiki/Nym_Orlith) or [Sorn Orlith](https://bg3.wiki/wiki/Sorn_Orlith) as payment (or a discount with both together).
+After finding out what happened with Ffion, the party can tell Amira *“I found Ffion's corpse. She's been murdered.”* Amira is grateful for the information, but saddened at the loss of coin. Choosing *“I’m* *sure you can spare a little something for me, at least”* results in her offering a free experience with one of the drow twins, [Nym](nym-orlith.md) or [Sorn Orlith](sorn-orlith.md) as payment (or a discount with both together).
 
 ## Combat
 
@@ -335,13 +335,13 @@ Insult a creature: it has [Disadvantage](../core-rules/advantage.md) on its next
 
 ### Loot
 
-- [Sharess' Caress Rooms Key](https://bg3.wiki/wiki/Sharess'_Caress_Rooms_Key)
+- [Sharess' Caress Rooms Key](../items/other/sharess-caress-rooms-key.md)
 
 ## Related literature
 
-- [Address Book](https://bg3.wiki/wiki/Address_Book)
-- [Sharess' Caress Finances](https://bg3.wiki/wiki/Sharess'_Caress_Finances)
+- [Address Book](../items/books/address-book.md)
+- [Sharess' Caress Finances](../items/books/sharess-caress-finances.md)
 
 ## Related quests
 
-- [Find the 'Stern Librarian' Ffion](https://bg3.wiki/wiki/Find_the_'Stern_Librarian'_Ffion)
+- [Find the 'Stern Librarian' Ffion](../quests/find-the-stern-librarian-ffion.md)

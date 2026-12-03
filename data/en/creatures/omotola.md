@@ -36,11 +36,11 @@ Female
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -50,15 +50,15 @@ Owner of the [Glitter Gala](https://bg3.wiki/wiki/Glitter_Gala) store
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -112,7 +112,7 @@ Owner of the [Glitter Gala](https://bg3.wiki/wiki/Glitter_Gala) store
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -162,7 +162,7 @@ Owner of the [Glitter Gala](https://bg3.wiki/wiki/Glitter_Gala) store
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -212,7 +212,7 @@ Owner of the [Glitter Gala](https://bg3.wiki/wiki/Glitter_Gala) store
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -232,7 +232,7 @@ Owner of the [Glitter Gala](https://bg3.wiki/wiki/Glitter_Gala) store
 
 `LOW_JewelTrader`
 
-**Omotola** is a [human](https://bg3.wiki/wiki/Human) [trader](https://bg3.wiki/wiki/Trader) who manages [The Glitter Gala](https://bg3.wiki/wiki/The_Glitter_Gala) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Omotola** is a [human](../races/human.md) [trader](../core-rules/traders.md) who manages [The Glitter Gala](../locations/the-glitter-gala.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ My darling, you *need* my gems. They'll brighten even a ghoul like yourself! „
 
@@ -242,9 +242,9 @@ Owner of the [Glitter Gala](https://bg3.wiki/wiki/Glitter_Gala) store
 
 Omotola trades gems and jewelry in her store. Despite Omotola's words about selling some enchanted items, all her stock is non-magical.
 
-Omotola's [Attitude](https://bg3.wiki/wiki/Attitude) towards the party often changes depending on the outcome of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses) quest.
+Omotola's [Attitude](../core-rules/attitude.md) towards the party often changes depending on the outcome of [Stop the Presses](../quests/stop-the-presses.md) quest.
 
-As evidenced by a [Detailed Ledger](https://bg3.wiki/wiki/Detailed_Ledger), a portion of Omotola's business revenue is sourced by [Lord Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash).
+As evidenced by a [Detailed Ledger](../items/books/detailed-ledger.md), a portion of Omotola's business revenue is sourced by [Lord Enver Gortash](enver-gortash.md).
 
 ## Items sold
 
@@ -254,13 +254,13 @@ As evidenced by a [Detailed Ledger](https://bg3.wiki/wiki/Detailed_Ledger), a po
 
 ## Loot
 
-- [Counting House Vault nº6 Key](https://bg3.wiki/wiki/Counting_House_Vault_n%C2%BA6_Key)
-- [The Glitter Gala Stockroom Key](https://bg3.wiki/wiki/The_Glitter_Gala_Stockroom_Key)
+- [Counting House Vault nº6 Key](../items/other/counting-house-vault-no6-key.md)
+- [The Glitter Gala Stockroom Key](../items/other/the-glitter-gala-stockroom-key.md)
 - An assortment of gems
 
 ## Related literature
 
-- [Opportunity to work with a master artisan](https://bg3.wiki/wiki/Opportunity_to_work_with_a_master_artisan)
-- [Precious delivery](https://bg3.wiki/wiki/Precious_delivery)
-- [The Glitter Gala - Glittering Baldur's Gate for over Twenty Years](https://bg3.wiki/wiki/The_Glitter_Gala_-_Glittering_Baldur%27s_Gate_for_over_Twenty_Years)
-- [Your New Ring](https://bg3.wiki/wiki/Your_New_Ring)
+- [Opportunity to work with a master artisan](../items/books/opportunity-to-work-with-a-master-artisan.md)
+- [Precious delivery](../items/books/precious-delivery.md)
+- [The Glitter Gala - Glittering Baldur's Gate for over Twenty Years](../items/books/the-glitter-gala-glittering-baldurs-gate-for-over-twenty-years.md)
+- [Your New Ring](../items/books/your-new-ring.md)

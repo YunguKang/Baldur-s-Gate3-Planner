@@ -27,21 +27,21 @@ Countermeasure: Sorcerer
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 - Balanced
 - Tactician
@@ -90,11 +90,11 @@ Countermeasure: Sorcerer
 
 ## Features
 
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Metamagic: Heightened Spell**](https://bg3.wiki/wiki/Metamagic:_Heightened_Spell)Can use [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to incur [disadvantage](https://bg3.wiki/wiki/Disadvantage) on a spell target's [saving throw](https://bg3.wiki/wiki/Saving_throw).
-- [**Metamagic: Subtle Spell**](https://bg3.wiki/wiki/Metamagic:_Subtle_Spell)You can cast spells while [Silenced](https://bg3.wiki/wiki/Silenced_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Dominance**](https://bg3.wiki/wiki/Psionic_Dominance)When an enemy within 18 m (60 ft) targets you with a spell of a Level that is lower than or equal to your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus), you can use your reaction to nullify the spell.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Metamagic: Heightened Spell**](../features/passive/metamagic-heightened-spell.md)Can use [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to incur [disadvantage](../core-rules/advantage.md) on a spell target's [saving throw](../core-rules/saving-throws.md).
+- [**Metamagic: Subtle Spell**](../features/passive/metamagic-subtle-spell.md)You can cast spells while [Silenced](../conditions/silenced.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Dominance**](../features/illithid-powers/psionic-dominance.md)When an enemy within 18 m (60 ft) targets you with a spell of a Level that is lower than or equal to your [Proficiency Bonus](../core-rules/proficiency.md), you can use your reaction to nullify the spell.
 
 ## Tactician Difficulty Stats
 
@@ -140,11 +140,11 @@ Countermeasure: Sorcerer
 
 ## Features
 
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Metamagic: Heightened Spell**](https://bg3.wiki/wiki/Metamagic:_Heightened_Spell)Can use [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to incur [disadvantage](https://bg3.wiki/wiki/Disadvantage) on a spell target's [saving throw](https://bg3.wiki/wiki/Saving_throw).
-- [**Metamagic: Subtle Spell**](https://bg3.wiki/wiki/Metamagic:_Subtle_Spell)You can cast spells while [Silenced](https://bg3.wiki/wiki/Silenced_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Dominance**](https://bg3.wiki/wiki/Psionic_Dominance)When an enemy within 18 m (60 ft) targets you with a spell of a Level that is lower than or equal to your [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus), you can use your reaction to nullify the spell.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Metamagic: Heightened Spell**](../features/passive/metamagic-heightened-spell.md)Can use [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to incur [disadvantage](../core-rules/advantage.md) on a spell target's [saving throw](../core-rules/saving-throws.md).
+- [**Metamagic: Subtle Spell**](../features/passive/metamagic-subtle-spell.md)You can cast spells while [Silenced](../conditions/silenced.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Dominance**](../features/illithid-powers/psionic-dominance.md)When an enemy within 18 m (60 ft) targets you with a spell of a Level that is lower than or equal to your [Proficiency Bonus](../core-rules/proficiency.md), you can use your reaction to nullify the spell.
 
 ## Technical
 
@@ -160,67 +160,67 @@ Countermeasure: Sorcerer
 
 `KillerReplica_Sorcerer`
 
-**Metamage Persecutor** is a hostile [Countermeasure](https://bg3.wiki/wiki/Countermeasure) Aberration in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Metamage Persecutor** is a hostile [Countermeasure](countermeasure.md) Aberration in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Involvement
 
-The Metamage Persecutor may appear during the final battle [Atop the Netherbrain](https://bg3.wiki/wiki/Confront_the_Elder_Brain#Atop_the_Netherbrain) if the party side with [the Emperor](https://bg3.wiki/wiki/The_Emperor) and a [Sorcerer](https://bg3.wiki/wiki/Sorcerer) is present.
+The Metamage Persecutor may appear during the final battle [Atop the Netherbrain](../quests/confront-the-elder-brain.md) if the party side with [the Emperor](the-emperor.md) and a [Sorcerer](../classes/sorcerer.md) is present.
 
 ## Combat
 
 ### Attacks and actions
 
-[Black Hole](https://bg3.wiki/wiki/Black_Hole) (Action)
+[Black Hole](../features/illithid-powers/black-hole.md) (Action)
 
-Create a point of intense gravity that pulls in all nearby enemies and possibly [Slows](https://bg3.wiki/wiki/Slowed) them.
+Create a point of intense gravity that pulls in all nearby enemies and possibly [Slows](../conditions/slowed.md) them.
 
-Five more black holes can be summoned after this spell's initial casting.*[[See Notes](https://bg3.wiki/wiki/Black_Hole#Notes)]* Afterwards, you must [Short Rest](https://bg3.wiki/wiki/Short_Rest) before casting it again.
+Five more black holes can be summoned after this spell's initial casting.*[[See Notes](../features/illithid-powers/black-hole.md)]* Afterwards, you must [Short Rest](../core-rules/resting.md) before casting it again.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 9 m (30 ft) Radius
 - Pulls: 6 m (20 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Chain Lightning](https://bg3.wiki/wiki/Chain_Lightning) (Action + Level 6 Spell Slot)
+[Chain Lightning](../spells/level-6/chain-lightning.md) (Action + Level 6 Spell Slot)
 
 Strike an enemy with lightning. Three more bolts will leap from the target, electrifying as many as three other enemies within range.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Concentrated Blast](https://bg3.wiki/wiki/Concentrated_Blast) (Action)
+[Concentrated Blast](../features/illithid-powers/concentrated-blast.md) (Action)
 
-You must be [concentrating](https://bg3.wiki/wiki/Concentration) on another spell to cast this. If the target was concentrating, you heal as much as the damage that was dealt to it.
+You must be [concentrating](../core-rules/concentration.md) on another spell to cast this. If the target was concentrating, you heal as much as the damage that was dealt to it.
 
 The spell you were concentrating on will end.
 
 - Range: 9 m (30 ft)
 - Recharge: Per turn
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff +2](https://bg3.wiki/wiki/Quarterstaff_%2B2)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff +2](../equipment/weapons/quarterstaff-plus-2.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Shield](https://bg3.wiki/wiki/Shield_(spell)) (Reaction + Level 1 Spell Slot)
+[Shield](../spells/level-1/shield-spell.md) (Reaction + Level 1 Spell Slot)
 
-When you are about to be hit by an enemy, use your [Reaction](https://bg3.wiki/wiki/Reaction) to increase your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 5. You also take no damage from [Magic Missile](https://bg3.wiki/wiki/Magic_Missile). These effects last until the start of your next turn.
+When you are about to be hit by an enemy, use your [Reaction](../core-rules/resources.md) to increase your [Armour Class](../core-rules/armour-class.md) by 5. You also take no damage from [Magic Missile](../spells/level-1/magic-missile.md). These effects last until the start of your next turn.
 
 - Range: Self
 
-[Slow](https://bg3.wiki/wiki/Slow) (Action + Level 3 Spell Slot)
+[Slow](../spells/level-3/slow.md) (Action + Level 3 Spell Slot)
 
 Alter time around up to 6 enemies to Slow them. They won't get far, they can't do much, and they're easier to hit.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Quarterstaff +2](https://bg3.wiki/wiki/Quarterstaff_%2B2)
+- [Quarterstaff +2](../equipment/weapons/quarterstaff-plus-2.md)
 
 ## Notes
 
-- While the player character can only use [Psionic Dominance](https://bg3.wiki/wiki/Psionic_Dominance) once per long rest, the Metamage Persecutor is able to use it multiple times so long as it has a reaction to spend.
+- While the player character can only use [Psionic Dominance](../features/illithid-powers/psionic-dominance.md) once per long rest, the Metamage Persecutor is able to use it multiple times so long as it has a reaction to spend.

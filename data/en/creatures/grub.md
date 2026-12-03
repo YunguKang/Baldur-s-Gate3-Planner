@@ -32,11 +32,11 @@ wiki_categories:
 
 ### Family
 
-[Yenna](https://bg3.wiki/wiki/Yenna)
+[Yenna](yenna.md)
 
 ### Hometown
 
-[Rivington](https://bg3.wiki/wiki/Rivington)
+[Rivington](../locations/rivington.md)
 
 ## Stats
 
@@ -46,11 +46,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Cat](https://bg3.wiki/wiki/Cat)
+[Cat](../races/cat.md)
 
 - Balanced
 - Explorer
@@ -108,9 +108,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -164,9 +164,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -220,9 +220,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -238,7 +238,7 @@ wiki_categories:
 
 `Cat`
 
-**Grub** is a medium haired red [Cat](https://bg3.wiki/wiki/Cat) with blue eyes in [Rivington](https://bg3.wiki/wiki/Rivington).
+**Grub** is a medium haired red [Cat](../races/cat.md) with blue eyes in [Rivington](../locations/rivington.md).
 
 > “ Don't look at me. „
 
@@ -246,16 +246,16 @@ wiki_categories:
 
 ## Involvement
 
-Grub can be found with his best friend, [Yenna](https://bg3.wiki/wiki/Yenna), in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act 3](https://bg3.wiki/wiki/Act_3). If allowed, Grub and Yenna become [Camp Followers](https://bg3.wiki/wiki/Camp_Followers) and remain at the party's [Camp](https://bg3.wiki/wiki/Camp). Grub is shy and a bit anxious; his trust is only gained by ignoring him. He appears to have some manner of sixth sense regarding the danger Yenna is potentially in, telling the player character that they should be helping her if using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals).
+Grub can be found with his best friend, [Yenna](yenna.md), in [Rivington](../locations/rivington.md) during [Act 3](https://bg3.wiki/wiki/Act_3). If allowed, Grub and Yenna become [Camp Followers](../characters/camp-followers.md) and remain at the party's [Camp](../locations/campsite.md). Grub is shy and a bit anxious; his trust is only gained by ignoring him. He appears to have some manner of sixth sense regarding the danger Yenna is potentially in, telling the player character that they should be helping her if using [Speak with Animals](../spells/level-1/speak-with-animals.md).
 
-If talking to Grub without Speak with Animals, the talking party member must pass an [Animal Handling](https://bg3.wiki/wiki/Animal_Handling) check to discern a little information about Yenna:
+If talking to Grub without Speak with Animals, the talking party member must pass an [Animal Handling](../core-rules/skills/animal-handling.md) check to discern a little information about Yenna:
 
 [1]
 
 - [ANIMAL HANDLING] *You sense this is a reticent cat - gain its trust by ignoring it.* (DC 15)
 - [ANIMAL HANDLING] *Peer into the cat's eyes. Does it know anything about Yenna's mother's fate?* (DC 15)
 
-Grub is killed if [Orin the Red](https://bg3.wiki/wiki/Orin) kidnaps Yenna. This can be prevented by leaving an alternative companion at camp ([Lae'zel](https://bg3.wiki/wiki/Lae%27zel), [Gale](https://bg3.wiki/wiki/Gale), [Halsin](https://bg3.wiki/wiki/Halsin), or [Minthara](https://bg3.wiki/wiki/Minthara)).
+Grub is killed if [Orin the Red](orin.md) kidnaps Yenna. This can be prevented by leaving an alternative companion at camp ([Lae'zel](laezel.md), [Gale](gale.md), [Halsin](halsin.md), or [Minthara](minthara.md)).
 
 If Yenna is killed, Grub dutifully sits by her side and mournfully meows.
 

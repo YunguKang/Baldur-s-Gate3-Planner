@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-orc](https://bg3.wiki/wiki/Half-orc)
+[Half-orc](../races/half-orc.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Male
 
 `BG_Commoner`
 
-**Splatters Doolug** created the murals on the wall east of [Lora's House](https://bg3.wiki/wiki/Lora%27s_House) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Splatters Doolug** created the murals on the wall east of [Lora's House](../locations/loras-house.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ You can't try to please everyone. You've just got to love the process. Easier on some days than others. „
 
@@ -220,7 +220,7 @@ Male
 
 ### Act Three
 
-Splatters Doolug feels a bit defeated due to [Slatey Marven's](https://bg3.wiki/wiki/Slatey_Marven) criticism toward his art. If interacting, the party can offer him positive feedback.
+Splatters Doolug feels a bit defeated due to [Slatey Marven's](slatey-marven.md) criticism toward his art. If interacting, the party can offer him positive feedback.
 
 ## Idle banter
 
@@ -236,7 +236,7 @@ Splatters Doolug feels a bit defeated due to [Slatey Marven's](https://bg3.wiki/
 [1]
 
 -
-  - **Slatey Marven**: Is that supposed to be a [bard](https://bg3.wiki/wiki/Bard) or a [druid](https://bg3.wiki/wiki/Druid)?
+  - **Slatey Marven**: Is that supposed to be a [bard](../classes/bard.md) or a [druid](../classes/druid.md)?
 -
   - **Splatters Doolug**: It's open to interpretation.
 -

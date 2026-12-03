@@ -28,15 +28,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Zombie](https://bg3.wiki/wiki/Zombie)
+[Zombie](../races/zombie.md)
 
 - Balanced
 - Explorer
@@ -90,12 +90,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shadow-Cursed Undead**](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition))Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
+- [**Shadow-Cursed Undead**](../conditions/shadow-cursed-undead-condition.md)Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -145,12 +145,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shadow-Cursed Undead**](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition))Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
+- [**Shadow-Cursed Undead**](../conditions/shadow-cursed-undead-condition.md)Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -200,12 +200,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shadow-Cursed Undead**](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition))Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
+- [**Shadow-Cursed Undead**](../conditions/shadow-cursed-undead-condition.md)Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -317,19 +317,19 @@ wiki_categories:
 
 `SCL_Shadowcursed_Human`
 
-**Shadow-Cursed Flaming Fist** are a type of undead creature which may appear in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) during [Act Two](https://bg3.wiki/wiki/Act_Two). They are Flaming Fist who have been taken by the shadow curse and turned into mindless zombies.
+**Shadow-Cursed Flaming Fist** are a type of undead creature which may appear in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) during [Act Two](../quests/acts/act-two.md). They are Flaming Fist who have been taken by the shadow curse and turned into mindless zombies.
 
 ## Involvement
 
 ### Act Two
 
-Shadow-Cursed Flaming Fists appear once [Halsin](https://bg3.wiki/wiki/Halsin) opens a portal to the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) during [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse). The party must defend the portal while various shadow creatures, including Shadow-Cursed Flaming Fists, attempt to attack it.
+Shadow-Cursed Flaming Fists appear once [Halsin](halsin.md) opens a portal to the [Shadowfell](../locations/shadowfell.md) during [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md). The party must defend the portal while various shadow creatures, including Shadow-Cursed Flaming Fists, attempt to attack it.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greatsword](https://bg3.wiki/wiki/Greatsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatsword](../equipment/weapons/greatsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -337,5 +337,5 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Greatsword](https://bg3.wiki/wiki/Greatsword)
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
+- [Greatsword](../equipment/weapons/greatsword.md)
+- [Chain Mail](../equipment/armour/chain-mail.md)

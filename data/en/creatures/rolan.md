@@ -56,11 +56,11 @@ Male
 
 ### Family
 
-[Cal](https://bg3.wiki/wiki/Cal) (brother)<br>[Lia](https://bg3.wiki/wiki/Lia) (sister)
+[Cal](cal.md) (brother)<br>[Lia](lia.md) (sister)
 
 ### Hometown
 
-[Elturel](https://bg3.wiki/wiki/Elturel)
+[Elturel](../lore/elturel.md)
 
 ## Stats
 
@@ -193,7 +193,7 @@ Male
 
 ## Conditions
 
-- [**Difficulty: Explorer**](https://bg3.wiki/wiki/Difficulty:_Explorer_(allied_NPC))+50% hp, cannot be moved by any external force.
+- [**Difficulty: Explorer**](../conditions/difficulty-explorer-allied-npc.md)+50% hp, cannot be moved by any external force.
 
 ## Features
 
@@ -309,7 +309,7 @@ Male
 
 ### Act One
 
-Rolan is first located in the [Emerald Grove](../locations/emerald-grove.md) arguing with [Cal](https://bg3.wiki/wiki/Cal) and [Lia](https://bg3.wiki/wiki/Lia) on whether they should remain in the Grove to help the tiefling refugees or leave. Rolan believes they have no allegiance or responsibility toward the refugees and should leave for Baldur's Gate for their own safety. Lia fervently argues that they should help the refugees because it is the right thing to do. She accuses him of being selfish, only caring about his apprenticeship to [Lorroakan](lorroakan.md) at Baldur's Gate. A party member can convince them to stay in the Grove or leave.[1]
+Rolan is first located in the [Emerald Grove](../locations/emerald-grove.md) arguing with [Cal](cal.md) and [Lia](lia.md) on whether they should remain in the Grove to help the tiefling refugees or leave. Rolan believes they have no allegiance or responsibility toward the refugees and should leave for Baldur's Gate for their own safety. Lia fervently argues that they should help the refugees because it is the right thing to do. She accuses him of being selfish, only caring about his apprenticeship to [Lorroakan](lorroakan.md) at Baldur's Gate. A party member can convince them to stay in the Grove or leave.[1]
 
 #### Convince to stay
 
@@ -337,9 +337,9 @@ The following options convince the trio to leave.
 
 All other options, or deciding not to interact with them causes them to leave on their own as well.
 
-If the party convinces the trio to stay, they can speak to Rolan again in the [Hollow](../locations/the-hollow.md). He then explains that he has an apprenticeship under [Lorroakan](lorroakan.md). If [Gale](https://bg3.wiki/wiki/Gale) is present, he asks Rolan to introduce them to Lorroakan.
+If the party convinces the trio to stay, they can speak to Rolan again in the [Hollow](../locations/the-hollow.md). He then explains that he has an apprenticeship under [Lorroakan](lorroakan.md). If [Gale](gale.md) is present, he asks Rolan to introduce them to Lorroakan.
 
-If Rolan survives [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins), he attends the [Campsite](../locations/campsite.md) [celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration) and performs a magic show for Cal and Lia.
+If Rolan survives [Defeat the Goblins](../quests/defeat-the-goblins.md), he attends the [Campsite](../locations/campsite.md) [celebration](../locations/tiefling-refugee-celebration.md) and performs a magic show for Cal and Lia.
 
 ## Rolan (Act Two)
 
@@ -362,7 +362,7 @@ If Rolan survives [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins)
 
 ## Conditions
 
-- [**Arcane Inheritor**](https://bg3.wiki/wiki/Arcane_Inheritor)Rolan has taken command of Ramazith's Tower, increasing his level to 11 and granting him a host of new magic powers.
+- [**Arcane Inheritor**](../conditions/arcane-inheritor.md)Rolan has taken command of Ramazith's Tower, increasing his level to 11 and granting him a host of new magic powers.
 
 ## Features
 
@@ -385,7 +385,7 @@ If Rolan survives [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins)
 
 ## Conditions
 
-- [**Arcane Inheritor**](https://bg3.wiki/wiki/Arcane_Inheritor)Rolan has taken command of Ramazith's Tower, increasing his level to 11 and granting him a host of new magic powers.
+- [**Arcane Inheritor**](../conditions/arcane-inheritor.md)Rolan has taken command of Ramazith's Tower, increasing his level to 11 and granting him a host of new magic powers.
 
 ## Features
 
@@ -402,9 +402,9 @@ If Rolan survives [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins)
 
 `LOW_SorcerousSundries_Trade`
 
-If Rolan stays at the grove and survives Act One, he moves to the [Last Light Inn](../locations/last-light-inn.md) where he drowns his sorrows in alcohol. He angrily tells the party that his siblings were taken to [Moonrise Towers](../locations/moonrise-towers.md) as prisoners while he was defending the children of the tiefling refugees during an attack of The Cult of the [Absolute](../unsorted/absolute.md). He is angry with the party because of his perception they are the reason his siblings were endangered and insists on going to find them himself. He then leaves to save his siblings after the party's first fast travel or long rest, starting [Find Rolan in the Shadows](https://bg3.wiki/wiki/Find_Rolan_in_the_Shadows).
+If Rolan stays at the grove and survives Act One, he moves to the [Last Light Inn](../locations/last-light-inn.md) where he drowns his sorrows in alcohol. He angrily tells the party that his siblings were taken to [Moonrise Towers](../locations/moonrise-towers.md) as prisoners while he was defending the children of the tiefling refugees during an attack of The Cult of the [Absolute](../unsorted/absolute.md). He is angry with the party because of his perception they are the reason his siblings were endangered and insists on going to find them himself. He then leaves to save his siblings after the party's first fast travel or long rest, starting [Find Rolan in the Shadows](../quests/find-rolan-in-the-shadows.md).
 
-After departing, he undertakes a rescue mission at the [Ruined Battlefield](../locations/ruined-battlefield.md), on the eastern shore of the river, south of the bridge that leads to the [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse) at X: -54 Y: -111, about to be attacked by [Shadows](shadow-creature.md). At this location, the party can choose to intervene and save him. Doing so grants the inspiration [Saving the Prodigious](../backgrounds/folk-hero.md) to party members with the [Folk Hero](../backgrounds/folk-hero.md) background. If Rolan is not saved before long resting, he is overtaken by the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) and dies.[3]
+After departing, he undertakes a rescue mission at the [Ruined Battlefield](../locations/ruined-battlefield.md), on the eastern shore of the river, south of the bridge that leads to the [Reithwin Tollhouse](../locations/reithwin-tollhouse.md) at X: -54 Y: -111, about to be attacked by [Shadows](shadow-creature.md). At this location, the party can choose to intervene and save him. Doing so grants the inspiration [Saving the Prodigious](../backgrounds/folk-hero.md) to party members with the [Folk Hero](../backgrounds/folk-hero.md) background. If Rolan is not saved before long resting, he is overtaken by the [Shadow Curse](../conditions/shadow-curse-condition.md) and dies.[3]
 
 Saving Lia and Cal *before* finding Rolan at the Last Light Inn results in him already being gone on his futile rescue mission by the time the party arrives at the Inn.
 
@@ -416,11 +416,11 @@ If Rolan is not persuaded to stay at the Grove, he and his siblings do not appea
 
 ### Act Three
 
-If Rolan survives Act Two or leaves the Grove during Act One, he journeys to the [Sorcerous Sundries](../locations/sorcerous-sundries.md) and is at the front desk, in place of [Lorroakan's Projection](https://bg3.wiki/wiki/Lorroakan's_Projection), although his behaviour is stiff and the narrator notes that something seems wrong.
+If Rolan survives Act Two or leaves the Grove during Act One, he journeys to the [Sorcerous Sundries](../locations/sorcerous-sundries.md) and is at the front desk, in place of [Lorroakan's Projection](lorroakans-projection.md), although his behaviour is stiff and the narrator notes that something seems wrong.
 
 #### Confronting Lorroakan
 
-If the Nightsong goes to confront Lorroakan during [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong), Rolan will also go up Ramazith's Tower. Whether Rolan sides with or against his master upon hearing his master's plans for [Dame Aylin](aylin.md) depends on several factors:
+If the Nightsong goes to confront Lorroakan during [Find the Nightsong](../quests/find-the-nightsong.md), Rolan will also go up Ramazith's Tower. Whether Rolan sides with or against his master upon hearing his master's plans for [Dame Aylin](aylin.md) depends on several factors:
 
 - If both his siblings survive Act Two, he sides automatically against Lorroakan.
 - If only one of them survives Act Two, Rolan requires either a DC 20 [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md), DC 18 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md), or DC 15 [Arcana](../core-rules/skills/arcana.md) [Check](../core-rules/abilities.md).
@@ -451,7 +451,7 @@ Lastly, if the party members attack Lorroakan themselves, Rolan instead confront
 
 ## Conditions
 
-- [**Arcane Inheritor**](https://bg3.wiki/wiki/Arcane_Inheritor)Rolan has taken command of Ramazith's Tower, increasing his level to 11 and granting him a host of new magic powers.
+- [**Arcane Inheritor**](../conditions/arcane-inheritor.md)Rolan has taken command of Ramazith's Tower, increasing his level to 11 and granting him a host of new magic powers.
 
 ## Features
 
@@ -474,7 +474,7 @@ Lastly, if the party members attack Lorroakan themselves, Rolan instead confront
 
 ## Conditions
 
-- [**Arcane Inheritor**](https://bg3.wiki/wiki/Arcane_Inheritor)Rolan has taken command of Ramazith's Tower, increasing his level to 11 and granting him a host of new magic powers.
+- [**Arcane Inheritor**](../conditions/arcane-inheritor.md)Rolan has taken command of Ramazith's Tower, increasing his level to 11 and granting him a host of new magic powers.
 
 ## Features
 
@@ -503,16 +503,16 @@ Gather Your Allies
 
 In addition, his spells change:
 
-- [Colour Spray](../spells/level-1/colour-spray.md) → [Rolan's Colour Spray](https://bg3.wiki/wiki/Rolan's_Colour_Spray)
-- [Mage Armour](../spells/level-1/mage-armour.md) → [Rolan's Mage Armour](https://bg3.wiki/wiki/Rolan's_Mage_Armour)
-- [Magic Missile](../spells/level-1/magic-missile.md) → [Rolan's Magic Missile](https://bg3.wiki/wiki/Rolan's_Magic_Missile)
-- [Thunderwave](../spells/level-1/thunderwave.md) → [Rolan's Thunderwave](https://bg3.wiki/wiki/Rolan's_Thunderwave)
+- [Colour Spray](../spells/level-1/colour-spray.md) → [Rolan's Colour Spray](../spells/level-1/rolans-colour-spray.md)
+- [Mage Armour](../spells/level-1/mage-armour.md) → [Rolan's Mage Armour](../spells/level-1/rolans-mage-armour.md)
+- [Magic Missile](../spells/level-1/magic-missile.md) → [Rolan's Magic Missile](../spells/level-1/rolans-magic-missile.md)
+- [Thunderwave](../spells/level-1/thunderwave.md) → [Rolan's Thunderwave](../spells/level-1/rolans-thunderwave.md)
 
 and he gains:
 
-[Rolan's Fireball](https://bg3.wiki/wiki/Rolan's_Fireball) (Action + Level 4 Spell Slot)
+[Rolan's Fireball](../spells/level-4/rolans-fireball.md) (Action + Level 4 Spell Slot)
 
-Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity and [Heating](https://bg3.wiki/wiki/Heat_Metal_(condition)) metal weapons and armour caught in the flames.
+Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity and [Heating](../conditions/heat-metal-condition.md) metal weapons and armour caught in the flames.
 
 If the creature is only wearing metal armour, it always receives Disadvantage.<br>If the creature is still touching the metal, you can use a bonus action on subsequent turns to deal another and force the creature to let go or receive Disadvantage.
 
@@ -528,7 +528,7 @@ Convincing Rolan to leave or stay:
 
 - If Rolan is told they should leave: +1
 
-If [Gale](https://bg3.wiki/wiki/Gale) is present, asking Rolan to introduce them to Lorroakan:
+If [Gale](gale.md) is present, asking Rolan to introduce them to Lorroakan:
 
 - Good idea: powerful acquaintances never hurt. +1 +1
 
@@ -559,7 +559,7 @@ Make a melee attack with your equipped weapon.
 
 Surround an unarmoured creature in a protective magical force. Its [Armour Class](../core-rules/armour-class.md) increases to 13 + its [Dexterity modifier](../core-rules/abilities/dexterity.md).
 
-This effect does not stack with [Unarmoured Defence](https://bg3.wiki/wiki/Unarmoured_Defence).
+This effect does not stack with [Unarmoured Defence](../disambiguation/unarmoured-defence.md).
 
 - Melee: 1.5 m (5 ft)
 
@@ -580,7 +580,7 @@ Release a wave of thunderous force that pushes away all creatures and objects in
 
 ### Loot
 
-- [Letter from Lorroakan (Rolan)](https://bg3.wiki/wiki/Letter_from_Lorroakan_(Rolan))
+- [Letter from Lorroakan (Rolan)](../items/books/letter-from-lorroakan-rolan.md)
 - [Quarterstaff](../equipment/weapons/quarterstaff.md)
 - [Simple Robe](../equipment/armour/simple-robe.md)
 - [Books](../lore/books.md) loot table
@@ -588,18 +588,18 @@ Release a wave of thunderous force that pushes away all creatures and objects in
 
 ## Related literature
 
-- [Letter from Lorroakan (Rolan)](https://bg3.wiki/wiki/Letter_from_Lorroakan_(Rolan))
-- [Rolan's Journal](https://bg3.wiki/wiki/Rolan's_Journal)
+- [Letter from Lorroakan (Rolan)](../items/books/letter-from-lorroakan-rolan.md)
+- [Rolan's Journal](../items/books/rolans-journal.md)
 
 ## Related quests
 
-- [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins)
-- [Find Rolan in the Shadows](https://bg3.wiki/wiki/Find_Rolan_in_the_Shadows)
-- [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong)
+- [Defeat the Goblins](../quests/defeat-the-goblins.md)
+- [Find Rolan in the Shadows](../quests/find-rolan-in-the-shadows.md)
+- [Find the Nightsong](../quests/find-the-nightsong.md)
 - [Gather Your Allies](../quests/gather-your-allies-quest.md)
 - [Raid the Grove](../quests/raid-the-emerald-grove.md)
-- [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Rescue the Tieflings](../quests/rescue-the-tieflings.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Idle banter
 
@@ -665,7 +665,7 @@ Release a wave of thunderous force that pushes away all creatures and objects in
 [4]
 
 -
-  - **Rolan**: We should add the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) to the list.
+  - **Rolan**: We should add the [Elfsong Tavern](../locations/elfsong-tavern.md) to the list.
 -
   - **Lia**: So long as you're paying.
 -
@@ -719,6 +719,6 @@ Rolan's corpse can be communed with using [Speak with Dead](../spells/level-3/sp
 
 1. ↑ If Cal, Lia, and Rolan are convinced to remain in the Grove, the party is granted 15 XP; none is granted if they leave.
 2. ↑ 2.0 2.1 Dialogue file: [Act1/DEN/DEN_Prodigy_Group](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_Prodigy_Group.html)
-3. ↑ If Rolan is made [Temporarily Hostile](https://bg3.wiki/wiki/Temporarily_Hostile) while fighting the Shadows by, for example, accidentally hitting him with an AoE spell, the cutscene in which he leaves for the Last Light Inn does not trigger at the end of the battle, and he disappears permanently.
+3. ↑ If Rolan is made [Temporarily Hostile](../conditions/temporarily-hostile.md) while fighting the Shadows by, for example, accidentally hitting him with an AoE spell, the cutscene in which he leaves for the Last Light Inn does not trigger at the end of the battle, and he disappears permanently.
 4. ↑ 4.0 4.1 4.2 4.3 4.4 4.5 Dialogue file: [Act1/DEN/DEN_Prodigy_AD](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_Prodigy_AD.html)
 5. ↑ Dialogue file: [Act1/DEN/DEN_Prodigy_Dead](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_Prodigy_Dead.html)

@@ -36,21 +36,21 @@ Male
 
 ### Faction
 
-[Church of Shar](https://bg3.wiki/wiki/Shar)
+[Church of Shar](shar.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)[1]
+[Human](../races/human.md)[1]
 
 - Balanced
 - Explorer
@@ -108,11 +108,11 @@ Male
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
 
 ## Explorer Difficulty Stats
 
@@ -166,11 +166,11 @@ Male
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
 
 ## Tactician Difficulty Stats
 
@@ -224,11 +224,11 @@ Male
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
 
 ## Technical
 
@@ -252,7 +252,7 @@ Male
 
 `LOW_Grotto_Sharran`
 
-**Morann** is a follower of [Shar](https://bg3.wiki/wiki/Shar) who guards the door to the Mapping Room in the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). He does not allow the party to open the door without permission.
+**Morann** is a follower of [Shar](shar.md) who guards the door to the Mapping Room in the [House of Grief](../locations/house-of-grief.md) in [Baldur's Gate](../locations/baldurs-gate.md). He does not allow the party to open the door without permission.
 
 > “ You're eager - good. But there is a right order to things - before you can enter, you must agree to the House of Grief's terms - and price. „
 
@@ -260,9 +260,9 @@ Male
 
 ## Involvement
 
-> Main article: [Investigate the House of Grief](https://bg3.wiki/wiki/Investigate_the_House_of_Grief)
+> Main article: [Investigate the House of Grief](../quests/investigate-the-house-of-grief.md)
 
-After talking to him, the party can learn the Mapping Room is just beyond the doors behind him. He does not let the party pass unless they receive permission from [Mirie](https://bg3.wiki/wiki/Mirie) at the front desk. The party can inquire what is further ahead.
+After talking to him, the party can learn the Mapping Room is just beyond the doors behind him. He does not let the party pass unless they receive permission from [Mirie](mirie.md) at the front desk. The party can inquire what is further ahead.
 
 [2]
 
@@ -281,13 +281,13 @@ The party can also try several options to get past him.
 - [INTIMIDATION] I know what this place is. Stand aside, or you soon won't be standing at all. (DC 20) *(If not a Dark Justiciar)*
 - [INTIMIDATION] If you insist on standing on ceremony, soon you won't be standing at all. Got it? (DC 20)
 
-If successful, the party can try and open the locked door, either with the [Grief Key](https://bg3.wiki/wiki/Grief_Key) or by picking the lock (DC 15 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check)) without it being considered trespassing.
+If successful, the party can try and open the locked door, either with the [Grief Key](../items/other/grief-key.md) or by picking the lock (DC 15 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md)) without it being considered trespassing.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Scimitar (Sharran)](https://bg3.wiki/wiki/Scimitar_(Sharran))
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Scimitar (Sharran)](../equipment/weapons/scimitar-sharran.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -295,11 +295,11 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Ring Mail Armour](https://bg3.wiki/wiki/Ring_Mail_Armour)
-- [Scimitar (Sharran)](https://bg3.wiki/wiki/Scimitar_(Sharran))
-- [Shield](https://bg3.wiki/wiki/Shield_(item))
+- [Ring Mail Armour](../equipment/armour/ring-mail-armour.md)
+- [Scimitar (Sharran)](../equipment/weapons/scimitar-sharran.md)
+- [Shield](../equipment/shields/shield-item.md)
 
 ## Notes and references
 
-1. ↑ Morann is listed as a Human in-game, but has the features of a [Dwarf](https://bg3.wiki/wiki/Dwarf).
+1. ↑ Morann is listed as a Human in-game, but has the features of a [Dwarf](../races/dwarf.md).
 2. ↑ 2.0 2.1 Dialogue file: [Act3/LowerCity/LOW_HouseOfGrief_DoorSentry](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_HouseOfGrief_DoorSentry.html)

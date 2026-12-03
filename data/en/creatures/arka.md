@@ -38,33 +38,33 @@ Female
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Family
 
-[Kanon](https://bg3.wiki/wiki/Kanon) (sibling)
+[Kanon](kanon.md) (sibling)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -122,9 +122,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -178,9 +178,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -234,9 +234,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -260,27 +260,27 @@ Female
 
 `DEN_Refugee`
 
-**Arka** is one of the [tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)[1] seeking shelter in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove). She is [Kanon's](https://bg3.wiki/wiki/Kanon) sister and [Memnos'](https://bg3.wiki/wiki/Memnos) close friend, as well as a guard atop the grove's ramparts.
+**Arka** is one of the [tiefling refugees](../lore/tiefling-refugees.md)[1] seeking shelter in the [Emerald Grove](../locations/emerald-grove.md). She is [Kanon's](kanon.md) sister and [Memnos'](memnos.md) close friend, as well as a guard atop the grove's ramparts.
 
 > “ It won't bring the dead back... but that felt good. „
 
-— Arka, after defending against the [goblin raid](https://bg3.wiki/wiki/Raid_the_Emerald_Grove)
+— Arka, after defending against the [goblin raid](../quests/raid-the-emerald-grove.md)
 
 ## Involvement
 
 ### Act One
 
-Arka is initially seen fighting on the Emerald Grove ramparts when the [goblin](https://bg3.wiki/wiki/Goblin) party chase [Aradin](https://bg3.wiki/wiki/Aradin_Beno), [Barth](https://bg3.wiki/wiki/Barth), and [Remira](https://bg3.wiki/wiki/Remira) to the front gates of the Grove. Her brother, [Kanon](https://bg3.wiki/wiki/Kanon), is mortally shot by Goblin arrows while attempting to open the gate. After the conflict ends, she remains at her brother's corpse while her friend [Memnos](https://bg3.wiki/wiki/Memnos) attempts to console her. Regardless of what the player character says or if they leave the area, Arka grabs a nearby crossbow and runs toward the imprisoned goblin [Sazza](https://bg3.wiki/wiki/Sazza) to enact vengeance.
+Arka is initially seen fighting on the Emerald Grove ramparts when the [goblin](../races/goblin.md) party chase [Aradin](aradin-beno.md), [Barth](barth.md), and [Remira](remira.md) to the front gates of the Grove. Her brother, [Kanon](kanon.md), is mortally shot by Goblin arrows while attempting to open the gate. After the conflict ends, she remains at her brother's corpse while her friend [Memnos](memnos.md) attempts to console her. Regardless of what the player character says or if they leave the area, Arka grabs a nearby crossbow and runs toward the imprisoned goblin [Sazza](sazza.md) to enact vengeance.
 
-The party can convince Arka to take or spare Sazza's life. If Arka does not take revenge on Sazza, she moves to Memnos and mourns near Kanon's grave after the defeat of the goblins in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp). If she kills Sazza, her murdered corpse is at X: -44 Y: 408, just east of the Goblin Camp.
+The party can convince Arka to take or spare Sazza's life. If Arka does not take revenge on Sazza, she moves to Memnos and mourns near Kanon's grave after the defeat of the goblins in the [Goblin Camp](../locations/goblin-camp.md). If she kills Sazza, her murdered corpse is at X: -44 Y: 408, just east of the Goblin Camp.
 
-If the party travels to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) before resolving [Kagha's](https://bg3.wiki/wiki/Kagha) ritual, the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)), the tieflings are expelled from the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) and Arka's corpse is among the pile of refugees near the bridge to the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village).
+If the party travels to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) before resolving [Kagha's](kagha.md) ritual, the [Rite of Thorns](../lore/rite-of-thorns-ritual.md), the tieflings are expelled from the [Emerald Grove](../locations/emerald-grove.md) and Arka's corpse is among the pile of refugees near the bridge to the [Blighted Village](../meta/blighted-village.md).
 
-During the assault on the Emerald Grove by [Minthara](https://bg3.wiki/wiki/Minthara) and her raiding party, Arka is among the first line of defence atop the gate, alongside [Asharak](https://bg3.wiki/wiki/Asharak), [Elegis](https://bg3.wiki/wiki/Elegis), and [Zevlor](https://bg3.wiki/wiki/Zevlor).
+During the assault on the Emerald Grove by [Minthara](minthara.md) and her raiding party, Arka is among the first line of defence atop the gate, alongside [Asharak](asharak.md), [Elegis](elegis.md), and [Zevlor](zevlor.md).
 
 If Arka dies during the assault but Memnos survives, he buries Arka next to Kanon's grave, telling her that Kanon will be waiting for her.[2] He also comments that she would not want anyone to mourn her.
 
-If Arka and Memnos survive, or if the goblins' leaders are killed, they both move to Kanon's grave, Arka saying that Kanon has been avenged, and Memnos mentioning that Kanon would be proud of Arka. After the tieflings leave for [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), her body is alone near the bridge to the Blighted Village at X: -44 Y: 408.
+If Arka and Memnos survive, or if the goblins' leaders are killed, they both move to Kanon's grave, Arka saying that Kanon has been avenged, and Memnos mentioning that Kanon would be proud of Arka. After the tieflings leave for [Baldur's Gate](../locations/baldurs-gate.md), her body is alone near the bridge to the Blighted Village at X: -44 Y: 408.
 
 ## Companion approval
 
@@ -303,7 +303,7 @@ The player character can:
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -311,23 +311,23 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Kanon's Handkerchief](https://bg3.wiki/wiki/Kanon%27s_Handkerchief)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)[4]
-- [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+- [Kanon's Handkerchief](../items/other/kanons-handkerchief.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)[4]
+- [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
 ## Related quests
 
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- [Save the Goblin Sazza](https://bg3.wiki/wiki/Save_the_Goblin_Sazza)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
+- [Save the Goblin Sazza](../quests/save-the-goblin-sazza.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Bugs
 
-- Following the [Tiefling Party](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration), Arka's corpse may be found outside the goblin camp regardless of whether the party successfully dissuaded her from seeking revenge against Sazza.
+- Following the [Tiefling Party](../locations/tiefling-refugee-celebration.md), Arka's corpse may be found outside the goblin camp regardless of whether the party successfully dissuaded her from seeking revenge against Sazza.
 
 ## Notes and references
 
 1. ↑ In the game files, Arka is referred to as 'griefling'.
 2. ↑ *"Rest well, Arka. I'm sure Kanon's waiting for you."* - Memnos
 3. ↑ Dialogue file: [Act1/DEN/DEN_CapturedGoblin_GuardsGrieve](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_CapturedGoblin_GuardsGrieve.html)
-4. ↑ Arka visually wears a suit of armour identical in appearance to [Ring Mail Armour +1](https://bg3.wiki/wiki/Ring_Mail_Armour_%2B1).
+4. ↑ Arka visually wears a suit of armour identical in appearance to [Ring Mail Armour +1](../equipment/armour/ring-mail-armour-plus-1.md).

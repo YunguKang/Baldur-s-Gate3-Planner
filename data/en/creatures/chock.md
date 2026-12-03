@@ -34,7 +34,7 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
@@ -44,11 +44,11 @@ Male
 
 ### Type
 
-[Giant](https://bg3.wiki/wiki/Giant)
+[Giant](../races/giant.md)
 
 ### Race
 
-[Ogre](https://bg3.wiki/wiki/Ogre)
+[Ogre](../races/ogre.md)
 
 - Balanced
 - Explorer
@@ -110,10 +110,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -171,10 +171,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -232,10 +232,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -259,7 +259,7 @@ Male
 
 `FOR_SchoolOgre_Dumb`
 
-**Chock** is an ogre in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Chock** is an ogre in the [Blighted Village](../meta/blighted-village.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Ogre kill everyone around! Then ogre eats them! „
 
@@ -269,29 +269,29 @@ Male
 
 ### Act One
 
-> See [Lump the Enlightened](https://bg3.wiki/wiki/Lump) for a detailed guide of this interaction.
+> See [Lump the Enlightened](lump.md) for a detailed guide of this interaction.
 
-Chock is in the ruined schoolhouse of the Blighted Village with his companions [Fank](https://bg3.wiki/wiki/Fank) and [Lump the Enlightened](https://bg3.wiki/wiki/Lump). The trio are gathered around a [Dead Tiefling](https://bg3.wiki/wiki/Dead_Tiefling). If the party approach, the ogres ask the party to show a [Brand of the Absolute](https://bg3.wiki/wiki/Brand_of_the_Absolute) from [Priestess Gut](https://bg3.wiki/wiki/Gut). If the interacting party member is not branded, they must convince the ogres not to attack. On success, the party can also convince the ogres to work for them instead of the Absolute, which leads Lump to relinquish [Lump's War Horn](https://bg3.wiki/wiki/Lump%27s_War_Horn).
+Chock is in the ruined schoolhouse of the Blighted Village with his companions [Fank](fank.md) and [Lump the Enlightened](lump.md). The trio are gathered around a [Dead Tiefling](dead-tiefling.md). If the party approach, the ogres ask the party to show a [Brand of the Absolute](../features/passive/brand-of-the-absolute.md) from [Priestess Gut](gut.md). If the interacting party member is not branded, they must convince the ogres not to attack. On success, the party can also convince the ogres to work for them instead of the Absolute, which leads Lump to relinquish [Lump's War Horn](../items/other/lumps-war-horn.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Gnarled Tree Branch](https://bg3.wiki/wiki/Gnarled_Tree_Branch)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Gnarled Tree Branch](../equipment/weapons/gnarled-tree-branch.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Slam](https://bg3.wiki/wiki/Slam_(Ogre)) (Action)
+[Slam](../features/actions/slam-ogre.md) (Action)
 
-Hit a target and possibly knock it [Prone](https://bg3.wiki/wiki/Prone).
+Hit a target and possibly knock it [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 - Pushes: 2 m (7 ft)
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone_(Ogre)) (Action)
+[Throw Stone](../features/actions/throw-stone-ogre.md) (Action)
 
 Throws a sharp stone at a foe.
 

@@ -20,7 +20,7 @@ wiki_categories:
 
 # Blue Jay
 
-> This article is about the bird named Blue Jay. For birds that are blue jays, see [Bird](https://bg3.wiki/wiki/Bird). For the Transmutation Wizard class action, see [Shapechanger](https://bg3.wiki/wiki/Shapechanger).
+> This article is about the bird named Blue Jay. For birds that are blue jays, see [Bird](../races/bird.md). For the Transmutation Wizard class action, see [Shapechanger](../features/actions/shapechanger.md).
 
 ## Blue Jay
 
@@ -34,7 +34,7 @@ Male
 
 ### Hometown
 
-[Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail)
+[Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md)
 
 ## Stats
 
@@ -44,11 +44,11 @@ Male
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Bird](https://bg3.wiki/wiki/Bird)
+[Bird](../races/bird.md)
 
 - Balanced
 - Explorer
@@ -218,7 +218,7 @@ Male
 
 `BlueJay`
 
-The **Blue Jay** is found on the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) in [Act One](https://bg3.wiki/wiki/Act_One).
+The **Blue Jay** is found on the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Glorious! Feathers bloody *everywhere*, mate! Feels good to be home in *my* nest. „
 
@@ -228,7 +228,7 @@ The **Blue Jay** is found on the [Rosymorn Monastery Trail](https://bg3.wiki/wik
 
 ### Act One
 
-The Blue Jay is a bird of dubious morals which can first be encountered on the road to [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) hovering alongside a small nest which contains a key. He can be spoken to via [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals). When pressed, he coyly admits he stole the nest from *"some poor little tit who wasn't paying attention."*
+The Blue Jay is a bird of dubious morals which can first be encountered on the road to [Rosymorn Monastery](../locations/rosymorn-monastery.md) hovering alongside a small nest which contains a key. He can be spoken to via [Speak with Animals](../spells/level-1/speak-with-animals.md). When pressed, he coyly admits he stole the nest from *"some poor little tit who wasn't paying attention."*
 
 Talking to him about the ethics of stealing nests causes him to mention the eagles on top of of the monastery. He then states that the party do not even need it to catch the *"drunk lizards"*. The party can then try and ascertain what those drunk lizards might be:
 
@@ -244,15 +244,15 @@ The party can also threaten to eat the Blue Jay, scaring him off:
 - It's about to get less fair. You have to leave this nest now, or else.
 - *Attack the whiny bird.*
 
-The Blue Jay attempts to recruit the party to take back "its" nest from the [Giant Eagles](https://bg3.wiki/wiki/Giant_Eagle) atop the monastery roof, which initiates [Reclaim the Blue Jay's Nest](https://bg3.wiki/wiki/Reclaim_the_Blue_Jay%27s_Nest). Upon completion, he reveals the location of a hidden stash on the region map.
+The Blue Jay attempts to recruit the party to take back "its" nest from the [Giant Eagles](https://bg3.wiki/wiki/Giant_Eagle) atop the monastery roof, which initiates [Reclaim the Blue Jay's Nest](../quests/reclaim-the-blue-jays-nest.md). Upon completion, he reveals the location of a hidden stash on the region map.
 
 ## Loot
 
-- [Bluejay corpse](https://bg3.wiki/wiki/Bluejay_corpse)
+- [Bluejay corpse](../items/consumables/bluejay-corpse.md)
 
 ## Related quests
 
-- [Reclaim the Blue Jay's Nest](https://bg3.wiki/wiki/Reclaim_the_Blue_Jay%27s_Nest)
+- [Reclaim the Blue Jay's Nest](../quests/reclaim-the-blue-jays-nest.md)
 
 ## Quotes
 

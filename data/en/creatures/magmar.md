@@ -37,29 +37,29 @@ Male
 
 ### Faction
 
-[Clan Flameshade](https://bg3.wiki/wiki/Clan_Flameshade)
+[Clan Flameshade](../lore/clan-flameshade.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Duergar](https://bg3.wiki/wiki/Duergar)
+[Duergar](../races/dwarf.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -117,12 +117,12 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
 
@@ -176,12 +176,12 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -235,12 +235,12 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -264,7 +264,7 @@ Male
 
 `UND_Duergar_Generic`
 
-**Ward Magmar** is a [Flameshade](https://bg3.wiki/wiki/Clan_Flameshade) duergar in [Grymforge](https://bg3.wiki/wiki/Grymforge) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Ward Magmar** is a [Flameshade](../lore/clan-flameshade.md) duergar in [Grymforge](../locations/grymforge.md) during [Act One](../quests/acts/act-one.md).
 
 > “ You want Nere, you claw him out. My drinking hand's busy. „
 
@@ -274,30 +274,30 @@ Male
 
 ### Act One
 
-Ward Magmar is at X: -606 Y: 384, where he and [Pistle](https://bg3.wiki/wiki/Pistle) guard the elevator leading to the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands). If the party move to access the elevator, Magmar asks whether they have a [Moonlantern](https://bg3.wiki/wiki/Moonlantern). This is the first mentioning of this as a means defence against the deadly effects within that cursed territory in the game. However, if the party insist on using the elevator without a lantern, Magmar is careless with his duties and allows the party passage.
+Ward Magmar is at X: -606 Y: 384, where he and [Pistle](pistle.md) guard the elevator leading to the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md). If the party move to access the elevator, Magmar asks whether they have a [Moonlantern](../equipment/weapons/moonlantern.md). This is the first mentioning of this as a means defence against the deadly effects within that cursed territory in the game. However, if the party insist on using the elevator without a lantern, Magmar is careless with his duties and allows the party passage.
 
-Magmar and Pistle maltreat an enslaved deep gnome named [Skickpit](https://bg3.wiki/wiki/Skickpit), demanding he repeatedly fetch more beer from the barrel at the foot of the stairs.
+Magmar and Pistle maltreat an enslaved deep gnome named [Skickpit](skickpit.md), demanding he repeatedly fetch more beer from the barrel at the foot of the stairs.
 
-If the party free Skickpit, they must deal with Magmar and Pistle by attacking them or annoying them in dialogue. The other option is to tamper the beer in the barrel with poison or toxin. The party can try and speak to the gnome. It takes three or four lines and possibly passing a [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) to convince Skickpit that the party are really going to help. The party can also spike the beer straightaway. Either way, after drinking a pitcher of poisoned beer each, both Magmar and Pistle fall dead.
+If the party free Skickpit, they must deal with Magmar and Pistle by attacking them or annoying them in dialogue. The other option is to tamper the beer in the barrel with poison or toxin. The party can try and speak to the gnome. It takes three or four lines and possibly passing a [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) to convince Skickpit that the party are really going to help. The party can also spike the beer straightaway. Either way, after drinking a pitcher of poisoned beer each, both Magmar and Pistle fall dead.
 
-After both Wards die, Skickpit speaks to the party and asks what he is supposed to do next. If they answer politely, he gifts the party a vial of [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin).
+After both Wards die, Skickpit speaks to the party and asks what he is supposed to do next. If they answer politely, he gifts the party a vial of [Wyvern Toxin](../items/consumables/wyvern-toxin.md).
 
-Magmar is a loyal member of the [Clan Flameshade](https://bg3.wiki/wiki/Clan_Flameshade). Should the party conspire with [Brithvar](https://bg3.wiki/wiki/Brithvar) against [Nere](https://bg3.wiki/wiki/Nere), Magmar joins them against the drow and duergar cult novices. However, he and Pistle are positioned too far from the possible location of the battle with Nere and his allies.
+Magmar is a loyal member of the [Clan Flameshade](../lore/clan-flameshade.md). Should the party conspire with [Brithvar](brithvar.md) against [Nere](nere.md), Magmar joins them against the drow and duergar cult novices. However, he and Pistle are positioned too far from the possible location of the battle with Nere and his allies.
 
 ## Combat
 
 ### Attacks and actions
 
-[Enlarge](https://bg3.wiki/wiki/Enlarge_(duergar)) (Action)
+[Enlarge](../spells/level-0/enlarge-duergar.md) (Action)
 
 Grow in size to become stronger.
 
-You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using [Strength](https://bg3.wiki/wiki/Strength), and weapon attacks deal an additional 1d4 damage.
+You gain [Advantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using [Strength](../core-rules/abilities/strength.md), and weapon attacks deal an additional 1d4 damage.
 
 - Range: Self
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [War Pick](https://bg3.wiki/wiki/War_Pick)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [War Pick](../equipment/weapons/war-pick.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -305,16 +305,16 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Magmar's Record](https://bg3.wiki/wiki/Magmar%27s_Record)
-- [Mug of Beer](https://bg3.wiki/wiki/Mug_of_Beer)
-- [War Pick](https://bg3.wiki/wiki/War_Pick)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Magmar's Record](../items/books/magmars-record.md)
+- [Mug of Beer](../items/consumables/mug-of-beer.md)
+- [War Pick](../equipment/weapons/war-pick.md)
 
 ## Related literature
 
-- [Elder's Journal](https://bg3.wiki/wiki/Elder%27s_Journal)
-- [Magmar's Record](https://bg3.wiki/wiki/Magmar%27s_Record)
-- [Slaver's Inventory](https://bg3.wiki/wiki/Slaver%27s_Inventory)
+- [Elder's Journal](../items/books/elders-journal.md)
+- [Magmar's Record](../items/books/magmars-record.md)
+- [Slaver's Inventory](../items/books/slavers-inventory.md)
 
 ## Bugs
 

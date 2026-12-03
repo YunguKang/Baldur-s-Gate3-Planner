@@ -25,7 +25,7 @@ wiki_categories:
 
 # Aelis Siryasius
 
-> Not to be confused with [Aelis (Fist Recruit)](https://bg3.wiki/wiki/Aelis_(Fist_Recruit))
+> Not to be confused with [Aelis (Fist Recruit)](aelis-fist-recruit.md)
 
 ## Aelis Siryasius
 
@@ -43,7 +43,7 @@ Male
 
 ### Hometown
 
-[Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers), [Baldur's Gate](../locations/baldurs-gate.md)
+[Lower City Sewers](../locations/lower-city-sewers.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
@@ -127,7 +127,7 @@ Male
 
 ## Conditions
 
-- [**Elemental Affinity: Fire Resistance**](https://bg3.wiki/wiki/Elemental_Affinity:_Fire_Resistance)[Resistant](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.
+- [**Elemental Affinity: Fire Resistance**](../conditions/elemental-affinity-fire-resistance.md)[Resistant](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.
 - [**Freedom of Movement**](../conditions/freedom-of-movement-condition.md)The affected creature can neither be slowed by [Difficult Terrain](../conditions/difficult-terrain.md), spells or effects nor be [Paralyzed](../conditions/technical/paralyzed-status-group.md) or [Restrained](../conditions/technical/restrained-status-group.md).
 
 ## Features
@@ -139,7 +139,7 @@ Male
 - [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
 - [**Flaming Shroud**](../features/passive/flaming-shroud.md)Creatures that damage you within 2m (7ft) receive Burning.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -193,7 +193,7 @@ Male
 
 ## Conditions
 
-- [**Elemental Affinity: Fire Resistance**](https://bg3.wiki/wiki/Elemental_Affinity:_Fire_Resistance)[Resistant](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.
+- [**Elemental Affinity: Fire Resistance**](../conditions/elemental-affinity-fire-resistance.md)[Resistant](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.
 - [**Freedom of Movement**](../conditions/freedom-of-movement-condition.md)The affected creature can neither be slowed by [Difficult Terrain](../conditions/difficult-terrain.md), spells or effects nor be [Paralyzed](../conditions/technical/paralyzed-status-group.md) or [Restrained](../conditions/technical/restrained-status-group.md).
 
 ## Features
@@ -205,7 +205,7 @@ Male
 - [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
 - [**Flaming Shroud**](../features/passive/flaming-shroud.md)Creatures that damage you within 2m (7ft) receive Burning.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -259,8 +259,8 @@ Male
 
 ## Conditions
 
-- [**Elemental Affinity: Fire Resistance**](https://bg3.wiki/wiki/Elemental_Affinity:_Fire_Resistance)[Resistant](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.
-- [**Fire Shield: Warm**](https://bg3.wiki/wiki/Fire_Shield:_Warm_(condition))Take only half Cold damage. Melee attackers take 2d8 Fire damage.
+- [**Elemental Affinity: Fire Resistance**](../conditions/elemental-affinity-fire-resistance.md)[Resistant](../core-rules/resistances.md) to [Fire](../core-rules/damage-types/fire.md) damage.
+- [**Fire Shield: Warm**](../conditions/fire-shield-warm-condition.md)Take only half Cold damage. Melee attackers take 2d8 Fire damage.
 - [**Freedom of Movement**](../conditions/freedom-of-movement-condition.md)The affected creature can neither be slowed by [Difficult Terrain](../conditions/difficult-terrain.md), spells or effects nor be [Paralyzed](../conditions/technical/paralyzed-status-group.md) or [Restrained](../conditions/technical/restrained-status-group.md).
 
 ## Features
@@ -274,7 +274,7 @@ Male
 - [**Grim Harvest**](../features/passive/grim-harvest.md)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
 - [**Inured to Undeath**](../features/passive/inured-to-undeath.md)You have steeped yourself so completely in death that you are [Resistant](../core-rules/resistances.md) to Necrotic damage, and moreover your [hit point](../core-rules/hit-points.md) maximum cannot be reduced.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -298,7 +298,7 @@ Male
 
 `None`
 
-**Aelis Siryasius** is in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) of [Baldur's Gate](../locations/baldurs-gate.md) in [Act Three](../quests/acts/act-three.md).
+**Aelis Siryasius** is in the [Lower City Sewers](../locations/lower-city-sewers.md) of [Baldur's Gate](../locations/baldurs-gate.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ This is Sarin's final resting place- and a killing ground for all who would disturb her. „
 
@@ -308,7 +308,7 @@ Male
 
 ### Act Three
 
-Aelis Siryasius inhabits an area surrounded by [Grease Elementals](grease-elemental.md), [Grease Mephits](grease-mephit.md), and [Greaseballs](greaseball.md). Upon approaching Aelis' grease summons, he warns the party to halt and accuses them of working with the [Cult of the Absolute](../unsorted/absolute.md). Over the course of a rambling speech, he reveals he was one of the "three finest thieves in Baldur's Gate" alongside [Bareki](https://bg3.wiki/wiki/Bareki) and [Sarin](https://bg3.wiki/wiki/Sarin) before the trio broke into [Enver Gortash's](enver-gortash.md) office. In doing so, they discovered the secret plot of [The Absolute](../unsorted/absolute.md) and were hunted by Absolutists until they fled into the sewers. They became increasingly paranoid until Sarin believed that Aelis and Bareki "had gone strange" and hid the treasure they stole from Gortash. Convinced she was taken over by the Absolute, Bareki decapitated her and Aelis burned her until only her skeleton remained. Aelis' account of what happened to Sarin hints that Bareki has [Sarin's Skull](https://bg3.wiki/wiki/Sarin's_Skull).
+Aelis Siryasius inhabits an area surrounded by [Grease Elementals](grease-elemental.md), [Grease Mephits](grease-mephit.md), and [Greaseballs](greaseball.md). Upon approaching Aelis' grease summons, he warns the party to halt and accuses them of working with the [Cult of the Absolute](../unsorted/absolute.md). Over the course of a rambling speech, he reveals he was one of the "three finest thieves in Baldur's Gate" alongside [Bareki](bareki.md) and [Sarin](sarin.md) before the trio broke into [Enver Gortash's](enver-gortash.md) office. In doing so, they discovered the secret plot of [The Absolute](../unsorted/absolute.md) and were hunted by Absolutists until they fled into the sewers. They became increasingly paranoid until Sarin believed that Aelis and Bareki "had gone strange" and hid the treasure they stole from Gortash. Convinced she was taken over by the Absolute, Bareki decapitated her and Aelis burned her until only her skeleton remained. Aelis' account of what happened to Sarin hints that Bareki has [Sarin's Skull](../items/other/sarins-skull.md).
 
 Throughout the conversation, Aelis repeatedly addresses a nearby [Grease Elemental](grease-elemental.md) as 'his cousin' and pauses as if he can hear it speaking. He eventually reveals that he summoned his elementals to bear witness to Sarin's funeral and act as fuel for the fire.
 
@@ -319,7 +319,7 @@ This conversation eventually leads to several dialogue options:
 - [DRAGONBORN] My people know this rite - *Ixinloex*, the 'Burning of the Dead'. There can be no bloodshed here.
 - [INTIMIDATION] Your paranoia already killed Sarin. Are you so keen to follow her? (DC 18)
 - [PERSUASION] I'm not a cultist. And I don't think your friend was, either. Your paranoia turned you against one another. (DC 18)
-- [PERSUASION] If you're a thief, then you answer to Nine-Fingers. We're allies. (DC 18) *(If siding with [Nine-Fingers](nine-fingers-keene.md) Keene during [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke))*
+- [PERSUASION] If you're a thief, then you answer to Nine-Fingers. We're allies. (DC 18) *(If siding with [Nine-Fingers](nine-fingers-keene.md) Keene during [Aid the Underduke](../quests/aid-the-underduke.md))*
 - [DECEPTION] You need witnesses- I'm a witness. Just here to pay my respects. (DC 18)
 - [CLERIC] [RELIGION] I'm sworn to a better god than the Absolute. Why not let me say a prayer? (DC 15)
 - *Attack*
@@ -350,7 +350,7 @@ Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Invigorating Flame](https://bg3.wiki/wiki/Invigorating_Flame) (Action + Level 4 Spell Slot)
+[Invigorating Flame](../spells/level-4/invigorating-flame.md) (Action + Level 4 Spell Slot)
 
 Ignite the corpses of nearby grease elementals with revitalising flame, resurrecting them as lava elementals to fight beside you.
 
@@ -392,18 +392,18 @@ Aelis may be difficult to approach due to the grease on the ground, his many all
 ### Loot
 
 - [Cindermoth Cloak](../equipment/cloaks/cindermoth-cloak.md)
-- [Key (Aelis)](https://bg3.wiki/wiki/Key_(Aelis))
+- [Key (Aelis)](../items/other/key-aelis.md)
 - [Quarterstaff +2](../equipment/weapons/quarterstaff-plus-2.md)
-- [Scroll of Fly](https://bg3.wiki/wiki/Scroll_of_Fly)
+- [Scroll of Fly](../items/consumables/scroll-of-fly.md)
 - [Simple Robe](../equipment/armour/simple-robe.md)
 
 ## Related literature
 
-- [Capture Orders](https://bg3.wiki/wiki/Capture_Orders)
-- [Incomplete Journal](https://bg3.wiki/wiki/Incomplete_Journal)
-- [Scorched Book](https://bg3.wiki/wiki/Scorched_Book)
-- [Stained Journal Fragment](https://bg3.wiki/wiki/Stained_Journal_Fragment)
-- [Torn Journal Fragment](https://bg3.wiki/wiki/Torn_Journal_Fragment)
+- [Capture Orders](../items/books/capture-orders.md)
+- [Incomplete Journal](../items/books/incomplete-journal.md)
+- [Scorched Book](../items/books/scorched-book.md)
+- [Stained Journal Fragment](../items/books/stained-journal-fragment.md)
+- [Torn Journal Fragment](../items/books/torn-journal-fragment.md)
 
 ## Speak with Dead
 

@@ -40,25 +40,25 @@ Female
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Faction
 
-[Church of Shar](https://bg3.wiki/wiki/Shar)
+[Church of Shar](shar.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
@@ -116,9 +116,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -168,9 +168,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -220,9 +220,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -242,7 +242,7 @@ Female
 
 `LOW_Grotto_ShadowheartFriend`
 
-**Nocturne**, formerly known as **Rennald**,[1] is a [Tiefling](https://bg3.wiki/wiki/Tiefling) follower of [Shar](https://bg3.wiki/wiki/Shar) and childhood friend of [Shadowheart](https://bg3.wiki/wiki/Shadowheart).
+**Nocturne**, formerly known as **Rennald**,[1] is a [Tiefling](../races/tiefling.md) follower of [Shar](shar.md) and childhood friend of [Shadowheart](shadowheart.md).
 
 > “ You may not remember, but we shared a lot together once. Good times, hard times... I will not turn on you. Even if it angers Lady Shar. „
 
@@ -252,17 +252,17 @@ Female
 
 ### Act Three
 
-If Shadowheart consumes [Noblestalk](https://bg3.wiki/wiki/Noblestalk) while in the [Underdark](https://bg3.wiki/wiki/Underdark), she remembers "a young tiefling boy" with short horns and purple hair who was named Rennald. This starts [A Familiar Face](https://bg3.wiki/wiki/A_Familiar_Face). Upon meeting Nocturne Shadowheart realises that Nocturne is this young tiefling from her recovered memories. Nocturne, a trans woman, goes on to explain how Shadowheart used to be teased about her name - attacked for who she was - which helped Nocturne understand more about herself, and that she was not happy with who she was. Shadowheart's courage to keep fighting gave Nocturne the strength to find herself and eventually change from Rennald to Nocturne.[2]
+If Shadowheart consumes [Noblestalk](../items/other/noblestalk.md) while in the [Underdark](../locations/underdark.md), she remembers "a young tiefling boy" with short horns and purple hair who was named Rennald. This starts [A Familiar Face](../quests/a-familiar-face.md). Upon meeting Nocturne Shadowheart realises that Nocturne is this young tiefling from her recovered memories. Nocturne, a trans woman, goes on to explain how Shadowheart used to be teased about her name - attacked for who she was - which helped Nocturne understand more about herself, and that she was not happy with who she was. Shadowheart's courage to keep fighting gave Nocturne the strength to find herself and eventually change from Rennald to Nocturne.[2]
 
 Nocturne is surprised Shadowheart made it back, as it was speculated within the cloister that the hunt for the artefact was a suicide mission, and further, that it was not Shar's plan but the Mother Superior's alone.
 
 If Shadowheart takes control of the cloister, Nocturne stays on as quartermaster, and tells Shadowheart to come see her later so that they can catch up. Otherwise, she makes plans to go to another enclave, not yet brave enough to leave Shar entirely.
 
-Nocturne acts as quartermaster in the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace), and sells a small selection of items. However, if Shadowheart defies Shar and kills the cultists, once Nocturne is spoken with, she only remains in the cloister until the next long rest, after which she departs and is not seen again.
+Nocturne acts as quartermaster in the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md), and sells a small selection of items. However, if Shadowheart defies Shar and kills the cultists, once Nocturne is spoken with, she only remains in the cloister until the next long rest, after which she departs and is not seen again.
 
 ### Epilogue
 
-During the [Epilogue](https://bg3.wiki/wiki/Epilogue), the player character can ask Shadowheart about Nocturne. If Shadowheart takes over the cloister, she relays that Nocturne is still the quartermaster, and is busy with the rapid growth of the enclave.
+During the [Epilogue](../quests/acts/epilogue.md), the player character can ask Shadowheart about Nocturne. If Shadowheart takes over the cloister, she relays that Nocturne is still the quartermaster, and is busy with the rapid growth of the enclave.
 
 Otherwise, Nocturne acts as an informant to Shadowheart on the plans of some of the Sharran chapters, still a loyal friend to Shadowheart even though her faith and allegiances remain. Shadowheart hopes that Nocturne will turn from Shar in time, ready to support her in that change, but says that it is *"a decision she will have to make for herself"*.[3]
 
@@ -270,14 +270,14 @@ Otherwise, Nocturne acts as an informant to Shadowheart on the plans of some of 
 
 *Corresponds to `LOW_Grotto_ShadowheartFriend`*
 
-- [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin)
-- [Scroll of Otto's Irresistible Dance](https://bg3.wiki/wiki/Scroll_of_Otto%27s_Irresistible_Dance)
-- [Scroll of Seeming](https://bg3.wiki/wiki/Scroll_of_Seeming)
+- [Purple Worm Toxin](../items/consumables/purple-worm-toxin.md)
+- [Scroll of Otto's Irresistible Dance](../items/consumables/scroll-of-ottos-irresistible-dance.md)
+- [Scroll of Seeming](../items/consumables/scroll-of-seeming.md)
 
 ## Related literature
 
-- [Letter from Nocturne](https://bg3.wiki/wiki/Letter_from_Nocturne)
-- [Nocturne's Journal](https://bg3.wiki/wiki/Nocturne%27s_Journal)
+- [Letter from Nocturne](../items/books/letter-from-nocturne.md)
+- [Nocturne's Journal](../items/books/nocturnes-journal.md)
 
 ## Quotes
 
@@ -293,6 +293,6 @@ Otherwise, Nocturne acts as an informant to Shadowheart on the plans of some of 
 
 1. ↑ Nocturne is a character in the game specifically identified as having changed their gender.
 2. ↑ Dialogue with Nocturne and Shadowheart in the cloister.
-3. ↑ Shadowheart's dialogue in the [Epilogue](https://bg3.wiki/wiki/Epilogue).
+3. ↑ Shadowheart's dialogue in the [Epilogue](../quests/acts/epilogue.md).
 4. ↑ Quote source: LOW_SharGrotto_FamiliarFace_OM_Shadowheart_COM
 5. ↑ Quote source: LOW_SharGrotto_FamiliarFace_OM_Shadowheart_AOM_OOM

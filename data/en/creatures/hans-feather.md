@@ -38,15 +38,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -102,9 +102,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -120,21 +120,21 @@ Male
 
 `HalfElf_Commoner`
 
-**Hans Feather**[1] is a [half-elven](https://bg3.wiki/wiki/Half-Elf) guest of [The Guild](https://bg3.wiki/wiki/The_Guild) who is near the bar in the [Guildhall](https://bg3.wiki/wiki/Guildhall) within the [Undercity](https://bg3.wiki/wiki/Undercity).
+**Hans Feather**[1] is a [half-elven](../races/half-elf.md) guest of [The Guild](../lore/the-guild.md) who is near the bar in the [Guildhall](../locations/guildhall.md) within the [Undercity](../locations/undercity.md).
 
-> “ No distractions, mate. [Nine-Fingers](https://bg3.wiki/wiki/Nine-Fingers) has me watching over [Peer Priss](https://bg3.wiki/wiki/Carnelia_Vanthampur) here - wants her friends from Parliament close, with this new duke making moves. „
+> “ No distractions, mate. [Nine-Fingers](nine-fingers-keene.md) has me watching over [Peer Priss](carnelia-vanthampur.md) here - wants her friends from Parliament close, with this new duke making moves. „
 
 — Hans Feather
 
 ## Involvement
 
-He comments on the events happening in the Guildhall but as a visitor, and does not take part in any fight. He keeps an eye on [Carnelia Vanthampur](https://bg3.wiki/wiki/Carnelia_Vanthampur) – a connection in parliament – while [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene) is in charge even though he is more of a monarchist himself.[2]
+He comments on the events happening in the Guildhall but as a visitor, and does not take part in any fight. He keeps an eye on [Carnelia Vanthampur](carnelia-vanthampur.md) – a connection in parliament – while [Nine-Fingers Keene](nine-fingers-keene.md) is in charge even though he is more of a monarchist himself.[2]
 
 ## Related literature
 
-- [Upcoming Knife Fights](https://bg3.wiki/wiki/Upcoming_Knife_Fights)
+- [Upcoming Knife Fights](../items/books/upcoming-knife-fights.md)
 
 ## Notes
 
-1. ↑ Has the nickname 'Leather', see [Upcoming Knife Fights](https://bg3.wiki/wiki/Upcoming_Knife_Fights).
+1. ↑ Has the nickname 'Leather', see [Upcoming Knife Fights](../items/books/upcoming-knife-fights.md).
 2. ↑ *Ain't see much need for Parliament, myself. I'm more of a monarchist - just a little more glamorous, isn't it?*

@@ -39,11 +39,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Chicken](https://bg3.wiki/wiki/Chicken)
+[Chicken](../races/chicken.md)
 
 - Balanced
 - Explorer
@@ -213,7 +213,7 @@ wiki_categories:
 
 `Chicken`
 
-**Dishevelled Chicken** is a beast potentially found in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) in [Act One](https://bg3.wiki/wiki/Act_One). A plaything for the [goblins](https://bg3.wiki/wiki/Goblin), the frightened fowl is constantly chased by [Devout Mezzka](https://bg3.wiki/wiki/Mezzka) or forced to take part in [Krolla's](https://bg3.wiki/wiki/Krolla) chicken chasing games.
+**Dishevelled Chicken** is a beast potentially found in the [Goblin Camp](../locations/goblin-camp.md) in [Act One](../quests/acts/act-one.md). A plaything for the [goblins](../races/goblin.md), the frightened fowl is constantly chased by [Devout Mezzka](mezzka.md) or forced to take part in [Krolla's](krolla.md) chicken chasing games.
 
 > “ Escape?! Escape! „
 
@@ -223,9 +223,9 @@ wiki_categories:
 
 ### Act One
 
-The Dishevelled Chicken only appears in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) if the party has not thoroughly explored other parts of the [Wilderness](https://bg3.wiki/wiki/Wilderness) yet. Long resting after having met the [Owlbear](https://bg3.wiki/wiki/Owlbear), regardless if it survives, as long as the cub is not harmed, sets a series of events in motion which result in the chicken being eaten by the [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub). Consequently, the cub replaces the Chicken.
+The Dishevelled Chicken only appears in the [Goblin Camp](../locations/goblin-camp.md) if the party has not thoroughly explored other parts of the [Wilderness](../locations/wilderness.md) yet. Long resting after having met the [Owlbear](owlbear.md), regardless if it survives, as long as the cub is not harmed, sets a series of events in motion which result in the chicken being eaten by the [Owlbear Cub](owlbear-cub.md). Consequently, the cub replaces the Chicken.
 
-Even if a party member uses [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), the chicken is too distressed to form coherent answers. However, while playing the chicken chasing game, the party member can communicate with it:
+Even if a party member uses [Speak with Animals](../spells/level-1/speak-with-animals.md), the chicken is too distressed to form coherent answers. However, while playing the chicken chasing game, the party member can communicate with it:
 
 [1]
 

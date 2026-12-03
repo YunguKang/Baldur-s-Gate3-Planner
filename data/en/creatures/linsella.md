@@ -262,13 +262,13 @@ Female
 
 ## Overview
 
-Linsella was gifted by the Absolute the ability to "rewrite the lives of her faithful". Her ability enforces the condition [Dominated Will](https://bg3.wiki/wiki/Dominated_Will) on creatures, and allows her to control them.
+Linsella was gifted by the Absolute the ability to "rewrite the lives of her faithful". Her ability enforces the condition [Dominated Will](../conditions/dominated-will.md) on creatures, and allows her to control them.
 
 ## Involvement
 
 ### Act Two
 
-Linsella is in the Moonrise Towers kitchen at X: -116 Y: -178, training ['Barnabus'](barnabus.md), with the other gnolls ['Timothy'](https://bg3.wiki/wiki/'Timothy') and ['Tomelia'](https://bg3.wiki/wiki/'Tomelia') nearby.
+Linsella is in the Moonrise Towers kitchen at X: -116 Y: -178, training ['Barnabus'](barnabus.md), with the other gnolls ['Timothy'](timothy.md) and ['Tomelia'](tomelia.md) nearby.
 
 She offers to demonstrate her domination over the gnolls by forcing 'Barnabus' to dance or pray, during which his primal rage attempts to rebel against her hold.
 
@@ -311,7 +311,7 @@ Alternatively, the player character can reinforce her domination:
 - [OATH OF THE CROWN] *Discipline is crucial. Help her assert her authority.*
 - *Reinforce her efforts with your own.*
 
-Linsella compliments the player character and rewards them with a [Severed Arm](https://bg3.wiki/wiki/Severed_Arm), and the following inspiration is gained:
+Linsella compliments the player character and rewards them with a [Severed Arm](../items/other/severed-arm.md), and the following inspiration is gained:
 
 - [Danse Macabre](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background)
 - [Pied Piper](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background)

@@ -280,13 +280,13 @@ Priest
 
 ### Act Three
 
-Bill is in the temple engaged in a heated debate with [Brother Clements](clements.md). They disagree on [Father Lorgan's](https://bg3.wiki/wiki/Lorgan) harbouring of refugees and its impact on his death. Clements feels that Lorgan was correct in sheltering them, whereas Bill believes the temple should focus inward, rejecting Lorgan's ways.
+Bill is in the temple engaged in a heated debate with [Brother Clements](clements.md). They disagree on [Father Lorgan's](lorgan.md) harbouring of refugees and its impact on his death. Clements feels that Lorgan was correct in sheltering them, whereas Bill believes the temple should focus inward, rejecting Lorgan's ways.
 
 For party members with the [Acolyte](../backgrounds/acolyte.md) background, siding with Clements grants the inspiration [A Scorned Closed Heart](../backgrounds/acolyte.md) while siding with Bill grants the inspiration [A Wounded Open Heart](../backgrounds/acolyte.md) instead.
 
 ### Loot
 
-- [Bill's Chest Key](https://bg3.wiki/wiki/Bill's_Chest_Key)
+- [Bill's Chest Key](../items/other/bills-chest-key.md)
 - [Club](../equipment/weapons/club.md)
 
 ## Companion approval

@@ -122,12 +122,12 @@ Lieutenant of [Ketheric Thorm](ketheric-thorm.md)
 
 ## Features
 
-- [**Absolute's Aegis**](https://bg3.wiki/wiki/Absolute's_Aegis)If the wielder bears the [Absolute's Brand](https://bg3.wiki/wiki/Absolute's_Brand), all damage received from spells is reduced by 1.
+- [**Absolute's Aegis**](../features/passive/absolutes-aegis.md)If the wielder bears the [Absolute's Brand](https://bg3.wiki/wiki/Absolute's_Brand), all damage received from spells is reduced by 1.
 - [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
 - [**Dark One's Blessing**](../features/passive/dark-ones-blessing.md)Whenever you reduce a hostile creature to 0 [Hit Points](../core-rules/hit-points.md), this gift from your patron grants you [Charisma](../core-rules/abilities/charisma.md) modifier + [Warlock](../classes/warlock.md) level [temporary hit points](../core-rules/hit-points.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Psionic Backlash**](../features/illithid-powers/psionic-backlash.md)When an enemy casts a spell, can use a [reaction](../core-rules/resources.md) to deal 1d4 [Psychic](../core-rules/damage-types/psychic.md) per spell level.
-- [**Shield Bash**](https://bg3.wiki/wiki/Shield_Bash)When hit with a melee attack, can use a [reaction](../core-rules/resources.md) to knock the attacker [Prone](../conditions/prone.md) unless they pass a [DEX](../core-rules/abilities/dexterity.md) [saving throw](../core-rules/saving-throws.md).
+- [**Shield Bash**](../features/passive/shield-bash.md)When hit with a melee attack, can use a [reaction](../core-rules/resources.md) to knock the attacker [Prone](../conditions/prone.md) unless they pass a [DEX](../core-rules/abilities/dexterity.md) [saving throw](../core-rules/saving-throws.md).
 
 ## Explorer Difficulty Stats
 
@@ -177,12 +177,12 @@ Lieutenant of [Ketheric Thorm](ketheric-thorm.md)
 
 ## Features
 
-- [**Absolute's Aegis**](https://bg3.wiki/wiki/Absolute's_Aegis)If the wielder bears the [Absolute's Brand](https://bg3.wiki/wiki/Absolute's_Brand), all damage received from spells is reduced by 1.
+- [**Absolute's Aegis**](../features/passive/absolutes-aegis.md)If the wielder bears the [Absolute's Brand](https://bg3.wiki/wiki/Absolute's_Brand), all damage received from spells is reduced by 1.
 - [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
 - [**Dark One's Blessing**](../features/passive/dark-ones-blessing.md)Whenever you reduce a hostile creature to 0 [Hit Points](../core-rules/hit-points.md), this gift from your patron grants you [Charisma](../core-rules/abilities/charisma.md) modifier + [Warlock](../classes/warlock.md) level [temporary hit points](../core-rules/hit-points.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Psionic Backlash**](../features/illithid-powers/psionic-backlash.md)When an enemy casts a spell, can use a [reaction](../core-rules/resources.md) to deal 1d4 [Psychic](../core-rules/damage-types/psychic.md) per spell level.
-- [**Shield Bash**](https://bg3.wiki/wiki/Shield_Bash)When hit with a melee attack, can use a [reaction](../core-rules/resources.md) to knock the attacker [Prone](../conditions/prone.md) unless they pass a [DEX](../core-rules/abilities/dexterity.md) [saving throw](../core-rules/saving-throws.md).
+- [**Shield Bash**](../features/passive/shield-bash.md)When hit with a melee attack, can use a [reaction](../core-rules/resources.md) to knock the attacker [Prone](../conditions/prone.md) unless they pass a [DEX](../core-rules/abilities/dexterity.md) [saving throw](../core-rules/saving-throws.md).
 
 ## Tactician Difficulty Stats
 
@@ -232,12 +232,12 @@ Lieutenant of [Ketheric Thorm](ketheric-thorm.md)
 
 ## Features
 
-- [**Absolute's Aegis**](https://bg3.wiki/wiki/Absolute's_Aegis)If the wielder bears the [Absolute's Brand](https://bg3.wiki/wiki/Absolute's_Brand), all damage received from spells is reduced by 1.
+- [**Absolute's Aegis**](../features/passive/absolutes-aegis.md)If the wielder bears the [Absolute's Brand](https://bg3.wiki/wiki/Absolute's_Brand), all damage received from spells is reduced by 1.
 - [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
 - [**Dark One's Blessing**](../features/passive/dark-ones-blessing.md)Whenever you reduce a hostile creature to 0 [Hit Points](../core-rules/hit-points.md), this gift from your patron grants you [Charisma](../core-rules/abilities/charisma.md) modifier + [Warlock](../classes/warlock.md) level [temporary hit points](../core-rules/hit-points.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Psionic Backlash**](../features/illithid-powers/psionic-backlash.md)When an enemy casts a spell, can use a [reaction](../core-rules/resources.md) to deal 1d4 [Psychic](../core-rules/damage-types/psychic.md) per spell level.
-- [**Shield Bash**](https://bg3.wiki/wiki/Shield_Bash)When hit with a melee attack, can use a [reaction](../core-rules/resources.md) to knock the attacker [Prone](../conditions/prone.md) unless they pass a [DEX](../core-rules/abilities/dexterity.md) [saving throw](../core-rules/saving-throws.md).
+- [**Shield Bash**](../features/passive/shield-bash.md)When hit with a melee attack, can use a [reaction](../core-rules/resources.md) to knock the attacker [Prone](../conditions/prone.md) unless they pass a [DEX](../core-rules/abilities/dexterity.md) [saving throw](../core-rules/saving-throws.md).
 - [**Dark One's Own Luck**](../features/passive/dark-ones-own-luck.md)Call on your patron to change your fate and add a 1d10 to an [Ability Check](../core-rules/abilities.md).
 
 ## Technical
@@ -278,24 +278,24 @@ When first encountered, Z'rell is in the Moonrise audience chamber with [Ketheri
 
 #### Upstairs
 
-There, she orders them to assist the necromancer [Balthazar](balthazar.md) in securing a relic needed by Ketheric, called the [Nightsong](aylin.md). If the party allow Balthazar to seize the Nightsong, then Z'rell offers the follow-up quest [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), tasking the party to assist [Marcus](marcus-falgor.md) with the abduction of [Isobel](isobel.md).
+There, she orders them to assist the necromancer [Balthazar](balthazar.md) in securing a relic needed by Ketheric, called the [Nightsong](aylin.md). If the party allow Balthazar to seize the Nightsong, then Z'rell offers the follow-up quest [Resolve the Abduction](../quests/resolve-the-abduction.md), tasking the party to assist [Marcus](marcus-falgor.md) with the abduction of [Isobel](isobel.md).
 
 #### Unlocking Lann Tarv's secret stash
 
-The trader [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv) has a secret stash of items which can be unlocked by convincing Z'rell to give the party access to it.
+The trader [Lann Tarv](lann-tarv.md) has a secret stash of items which can be unlocked by convincing Z'rell to give the party access to it.
 
 If the dialogue option *"What exactly was this relic he was sent to retrieve?"* does not appear, casting [Detect Thoughts](../spells/level-2/detect-thoughts.md) is recommended. After choosing the conversation option or casting the spell, a DC 14 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) must be passed, followed by a DC 18 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md). If the interacting party member passes both checks, the party can then speak with Lann Tarv to access his secret stash.
 
 #### Assault on Moonrise Towers
 
-If Z'rell is still alive after killing or freeing the Nightsong, she leads the Absolute forces against the party during the assault on Moonrise Towers. She starts the conflict with [Mirror Image](https://bg3.wiki/wiki/Mirror_Image_(condition)) and [Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield:_Chill_(condition)).
+If Z'rell is still alive after killing or freeing the Nightsong, she leads the Absolute forces against the party during the assault on Moonrise Towers. She starts the conflict with [Mirror Image](../conditions/mirror-image-condition.md) and [Fire Shield: Chill](../conditions/fire-shield-chill-condition.md).
 
 #### Romance Reactions
 
 If the player character succeeds a DC 14 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) in distracting Z'rell with thoughts of their romantic partner, she has unique dialogue lines for each.
 
 - If romancing [Astarion](astarion.md): *"My my, your lust for the neck-pricker is succulent. I'd like to take a bite out of him myself."*
-- If romancing [Gale](https://bg3.wiki/wiki/Gale): *"Hmm, you have used the wizard well. But the desperate one who would love such a pathetic man must hunger for greater delights deep down."*
+- If romancing [Gale](gale.md): *"Hmm, you have used the wizard well. But the desperate one who would love such a pathetic man must hunger for greater delights deep down."*
 - If romancing [Karlach](karlach.md): *"You have quite the imagination. But that's all it can ever be with you two, Imagination. The Absolute offers the real."*
 - If romancing [Lae'zel](laezel.md): *"I've never lain with a githyanki. It looks like this one nearly broke you in half. How invigorating."*
 - If romancing [Minthara](minthara.md): *"How curious. I've only ever known Minthara to moan with pleasure when somebody's losing a limb. She must have liked you, such a shame she'll never smile again. But I'll enjoy the memory of this moment."*
@@ -364,16 +364,16 @@ Whenever you successfully evade an attack, one of the duplicates disappears.
 
 ### Loot
 
-- [Absolute's Protector](https://bg3.wiki/wiki/Absolute's_Protector)
+- [Absolute's Protector](../equipment/shields/absolutes-protector.md)
 - [Handaxe +1](../equipment/weapons/handaxe-plus-1.md)
 - [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
-- [Scroll of Fear](https://bg3.wiki/wiki/Scroll_of_Fear)
-- [Scroll of Shatter](https://bg3.wiki/wiki/Scroll_of_Shatter)
+- [Scroll of Fear](../items/consumables/scroll-of-fear.md)
+- [Scroll of Shatter](../items/consumables/scroll-of-shatter.md)
 - [Studded Leather Armour](../equipment/armour/studded-leather-armour.md)
 
 ## Idle banter
 
-Z'rell will have [Bennel](https://bg3.wiki/wiki/Bennel) report to her from time to time:
+Z'rell will have [Bennel](bennel.md) report to her from time to time:
 
 [1]
 
@@ -414,10 +414,10 @@ Z'rell will have [Bennel](https://bg3.wiki/wiki/Bennel) report to her from time 
 
 ## Related literature
 
-- [Beheading the Bitterroots](https://bg3.wiki/wiki/Beheading_the_Bitterroots)
-- [Orcs of the Trielta Hills](https://bg3.wiki/wiki/Orcs_of_the_Trielta_Hills)
-- [Recruiting Gnolls](https://bg3.wiki/wiki/Recruiting_Gnolls)
-- [Taking the Groves Off the Table](https://bg3.wiki/wiki/Taking_the_Groves_Off_the_Table)
+- [Beheading the Bitterroots](../items/books/beheading-the-bitterroots.md)
+- [Orcs of the Trielta Hills](../items/books/orcs-of-the-trielta-hills.md)
+- [Recruiting Gnolls](../items/books/recruiting-gnolls.md)
+- [Taking the Groves Off the Table](../items/books/taking-the-groves-off-the-table.md)
 - [Z'rell's personal reminder](https://bg3.wiki/wiki/Z'rell's_personal_reminder)
 
 ## Notes and references

@@ -30,7 +30,7 @@ wiki_categories:
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ## Stats
 
@@ -40,11 +40,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Rat](https://bg3.wiki/wiki/Rat)
+[Rat](../races/rat.md)
 
 - Balanced
 
@@ -96,7 +96,7 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
 ## Technical
 
@@ -120,7 +120,7 @@ wiki_categories:
 
 `LOW_Prison_Rat`
 
-**Skittle** is a [rat](https://bg3.wiki/wiki/Rat) merchant found inside a cell in [Heapside Prison](https://bg3.wiki/wiki/Heapside_Prison) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Skittle** is a [rat](../races/rat.md) merchant found inside a cell in [Heapside Prison](https://bg3.wiki/wiki/Heapside_Prison) during [Act Three](../quests/acts/act-three.md).
 
 > “ A new client? What a thrill - for you, rat-urally! „
 
@@ -130,13 +130,13 @@ wiki_categories:
 
 ### Act Three
 
-Skittle's cell can be unlocked with the generic key found on [Fist Corlos](https://bg3.wiki/wiki/Corlos), or it can be accessed via a destructible adjacent wall. Skittle can also be spoken to from outside the cell.
+Skittle's cell can be unlocked with the generic key found on [Fist Corlos](corlos.md), or it can be accessed via a destructible adjacent wall. Skittle can also be spoken to from outside the cell.
 
-In order to trade with Skittle, [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) must be used.
+In order to trade with Skittle, [Speak with Animals](../spells/level-1/speak-with-animals.md) must be used.
 
 ## Rat puns
 
-Befitting of a character with [Intelligence](https://bg3.wiki/wiki/Intelligence) 4, they speak almost exclusively in puns. The player can respond in kind.
+Befitting of a character with [Intelligence](../core-rules/abilities/intelligence.md) 4, they speak almost exclusively in puns. The player can respond in kind.
 
 - **Skittle:** "Step up and marvel at the spec-rat-ular wonders on offer!"
 - **Party member:** A mercantile rodent? How rat-ical!
@@ -148,17 +148,17 @@ Befitting of a character with [Intelligence](https://bg3.wiki/wiki/Intelligence)
 
 *Corresponds to `LOW_Prison_Rat`*
 
-- [Elixir of Universal Resistance](https://bg3.wiki/wiki/Elixir_of_Universal_Resistance)
-- [Counting House Safe nº2 Key](https://bg3.wiki/wiki/Counting_House_Safe_n%C2%BA2_Key)
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Oil Flask](https://bg3.wiki/wiki/Oil_Flask)
-- [Scroll of Invisibility](https://bg3.wiki/wiki/Scroll_of_Invisibility)
-- [Scroll of Dimension Door](https://bg3.wiki/wiki/Scroll_of_Dimension_Door)
-- [Scroll of Fireball](https://bg3.wiki/wiki/Scroll_of_Fireball)
-- [Scroll of Knock](https://bg3.wiki/wiki/Scroll_of_Knock)
-- [Scroll of Grease](https://bg3.wiki/wiki/Scroll_of_Grease)
+- [Elixir of Universal Resistance](../items/consumables/elixir-of-universal-resistance.md)
+- [Counting House Safe nº2 Key](../items/other/counting-house-safe-no2-key.md)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Oil Flask](../items/consumables/oil-flask.md)
+- [Scroll of Invisibility](../items/consumables/scroll-of-invisibility.md)
+- [Scroll of Dimension Door](../items/consumables/scroll-of-dimension-door.md)
+- [Scroll of Fireball](../items/consumables/scroll-of-fireball.md)
+- [Scroll of Knock](../items/consumables/scroll-of-knock.md)
+- [Scroll of Grease](../items/consumables/scroll-of-grease.md)
 - [Scroll of Firebolt](https://bg3.wiki/wiki/Scroll_of_Firebolt)
-- [Thieves' Tools](https://bg3.wiki/wiki/Thieves%27_Tools)
+- [Thieves' Tools](../items/consumables/thieves-tools.md)
 
 ## Trivia
 

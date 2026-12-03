@@ -36,25 +36,25 @@ Male
 
 ### Faction
 
-[Church of Gond](https://bg3.wiki/wiki/Church_of_Gond)
+[Church of Gond](gond.md)
 
 ### Family
 
-[Lanpos Biggs](https://bg3.wiki/wiki/Lanpos_Biggs) *(father, dececased)*<br>[Manser Biggs](https://bg3.wiki/wiki/Manser_Biggs) *(father)*<br>[Hastar Biggs](https://bg3.wiki/wiki/Hastar_Biggs) *(brother)*
+[Lanpos Biggs](lanpos-biggs.md) *(father, dececased)*<br>[Manser Biggs](manser-biggs.md) *(father)*<br>[Hastar Biggs](hastar-biggs.md) *(brother)*
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -116,10 +116,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -173,10 +173,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -230,10 +230,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -257,7 +257,7 @@ Male
 
 `None`
 
-**Grindo Biggs** is a [rock gnome](https://bg3.wiki/wiki/Rock_gnome) member of the [Church of Gond](https://bg3.wiki/wiki/Church_of_Gond), found enslaved in the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry).
+**Grindo Biggs** is a [rock gnome](https://bg3.wiki/wiki/Rock_gnome) member of the [Church of Gond](gond.md), found enslaved in the [Steel Watch Foundry](../locations/steel-watch-foundry.md).
 
 > “ About time someone showed up. Did we finally reach your 'dead gondian' quota? Is that why it took so long for anyone to help us? „
 
@@ -267,52 +267,52 @@ Male
 
 ### Act Three
 
-Grindo Biggs can be encountered on the lab floor of the foundry battling [Black Gauntlet of Banes](https://bg3.wiki/wiki/Black_Gauntlet_of_Bane) and [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher). He wears a [Kill Collar](https://bg3.wiki/wiki/Kill_Collar), which must be disabled by deactivating a [Motivator](https://bg3.wiki/wiki/Motivator) held by one of the Black Gauntlets.
+Grindo Biggs can be encountered on the lab floor of the foundry battling [Black Gauntlet of Banes](black-gauntlet-of-bane.md) and [Steel Watchers](../races/steel-watcher.md). He wears a [Kill Collar](../equipment/amulets/kill-collar.md), which must be disabled by deactivating a [Motivator](../items/other/motivator.md) held by one of the Black Gauntlets.
 
-If saving him as part of the quest [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians), he runs out of the lab and gathers with the rest of the Gondians outside of the foundry.
+If saving him as part of the quest [Save the Gondians](../quests/save-the-gondians.md), he runs out of the lab and gathers with the rest of the Gondians outside of the foundry.
 
 ## Combat
 
 ### Attacks and actions
 
-[Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt) (Action + Level 3 Spell Slot)
+[Lightning Bolt](../spells/level-3/lightning-bolt.md) (Action + Level 3 Spell Slot)
 
 Call forth a blast of lightning that hits all creatures in the line of the eruption.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 30 m (100 ft) Line
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) (Action)
+[Shocking Grasp](../spells/level-0/shocking-grasp.md) (Action)
 
-The target cannot use [Reactions](https://bg3.wiki/wiki/Reaction). This spell has [Advantage](https://bg3.wiki/wiki/Advantage) on creatures with metal [Armour](https://bg3.wiki/wiki/Armour).
+The target cannot use [Reactions](../core-rules/resources.md). This spell has [Advantage](../core-rules/advantage.md) on creatures with metal [Armour](../equipment/armour/armour.md).
 
 - Melee: 1.5 m (5 ft)
 
-[Thunderwave](https://bg3.wiki/wiki/Thunderwave) (Action + Level 1 Spell Slot)
+[Thunderwave](../spells/level-1/thunderwave.md) (Action + Level 1 Spell Slot)
 
-Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](../core-rules/damage-types/thunder.md) damage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - AoE: 5 m (17 ft) Cube
 - Pushes: 8 m (27 ft)
 
 ### Loot
 
-- [Destroyed Kill Collar](https://bg3.wiki/wiki/Destroyed_Kill_Collar)
-- [Light Hammer](https://bg3.wiki/wiki/Light_Hammer)
-- [Studded Leather Armour +1](https://bg3.wiki/wiki/Studded_Leather_Armour_%2B1)
+- [Destroyed Kill Collar](../equipment/amulets/destroyed-kill-collar.md)
+- [Light Hammer](../equipment/weapons/light-hammer.md)
+- [Studded Leather Armour +1](../equipment/armour/studded-leather-armour-plus-1.md)
 
 ## Idle banter
 
-Grindo Biggs can be seen having a conversation with [Borri Paver](https://bg3.wiki/wiki/Borri_Paver):
+Grindo Biggs can be seen having a conversation with [Borri Paver](borri-paver.md):
 
 [1]
 
@@ -353,7 +353,7 @@ Grindo Biggs can be seen having a conversation with [Borri Paver](https://bg3.wi
 
 ## Related quests
 
-- [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians)
+- [Save the Gondians](../quests/save-the-gondians.md)
 
 ## Notes and references
 

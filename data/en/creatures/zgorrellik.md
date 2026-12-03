@@ -33,15 +33,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dragonborn](https://bg3.wiki/wiki/Dragonborn)
+[Dragonborn](../races/dragonborn.md)
 
 ### Subrace
 
@@ -91,8 +91,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Explorer Difficulty Stats
 
@@ -134,8 +134,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Tactician Difficulty Stats
 
@@ -177,8 +177,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Technical
 
@@ -194,10 +194,10 @@ Female
 
 `Dragonborn_Commoner`
 
-**Zgorrellik** appears towards the end of [Act Three](https://bg3.wiki/wiki/Act_Three) in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Zgorrellik** appears towards the end of [Act Three](../quests/acts/act-three.md) in the [Lower City](../locations/lower-city.md).
 
 ## Involvement
 
 ### Act Three
 
-Zgorrellik shows up next to the Baldur's Gate waypoint in the [Lower City](https://bg3.wiki/wiki/Lower_City) once the party has collected all three [Netherstones](https://bg3.wiki/wiki/Netherstone). Once the party comes near, she is forcibly transformed into a [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(creature)) using [Ceremorphosis](https://bg3.wiki/wiki/Ceremorphosis) together with [Morrus Pinfeather](https://bg3.wiki/wiki/Morrus_Pinfeather) and [Dubos Clodds](https://bg3.wiki/wiki/Dubos_Clodds).
+Zgorrellik shows up next to the Baldur's Gate waypoint in the [Lower City](../locations/lower-city.md) once the party has collected all three [Netherstones](https://bg3.wiki/wiki/Netherstone). Once the party comes near, she is forcibly transformed into a [Mind Flayer](mind-flayer-creature.md) using [Ceremorphosis](../features/actions/ceremorphosis.md) together with [Morrus Pinfeather](morrus-pinfeather.md) and [Dubos Clodds](dubos-clodds.md).

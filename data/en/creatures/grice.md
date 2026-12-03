@@ -27,33 +27,33 @@ wiki_categories:
 
 ### Faction
 
-[Cult of Bhaal](https://bg3.wiki/wiki/Bhaal)
+[Cult of Bhaal](bhaal.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Invoker of Bhaal](https://bg3.wiki/wiki/Invoker_of_Bhaal)
+[Invoker of Bhaal](invoker-of-bhaal.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 ### Subclass
 
-[Conjuration School](https://bg3.wiki/wiki/Conjuration_School)
+[Conjuration School](../classes/subclasses/conjuration-school.md)
 
 - Balanced
 - Tactician
@@ -110,14 +110,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Spell Sniper**](https://bg3.wiki/wiki/Spell_Sniper)The number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking with a [Spell](https://bg3.wiki/wiki/Spells) is reduced by 1. This effect can stack.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Spell Sniper**](../features/passive/spell-sniper.md)The number you need to roll a [Critical Hit](../core-rules/critical-hit.md) while attacking with a [Spell](../spells/spells.md) is reduced by 1. This effect can stack.
 
 ## Tactician Difficulty Stats
 
@@ -171,15 +171,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Focused Conjuration**](https://bg3.wiki/wiki/Focused_Conjuration)Damage taken while you are [Concentrating](https://bg3.wiki/wiki/Concentration) on a Conjuration spell will not break your [Concentration](https://bg3.wiki/wiki/Concentration).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Spell Sniper**](https://bg3.wiki/wiki/Spell_Sniper)The number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) while attacking with a [Spell](https://bg3.wiki/wiki/Spells) is reduced by 1. This effect can stack.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Focused Conjuration**](../features/passive/focused-conjuration.md)Damage taken while you are [Concentrating](../core-rules/concentration.md) on a Conjuration spell will not break your [Concentration](../core-rules/concentration.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Spell Sniper**](../features/passive/spell-sniper.md)The number you need to roll a [Critical Hit](../core-rules/critical-hit.md) while attacking with a [Spell](../spells/spells.md) is reduced by 1. This effect can stack.
 
 ## Technical
 
@@ -203,74 +203,74 @@ wiki_categories:
 
 `LOW_CountingHouse_BhaalCultist`
 
-**Invoker of Bhaal Grice** is a member of the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal). She is in the High Security Vaults in the [Counting House](https://bg3.wiki/wiki/Counting_House) in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Invoker of Bhaal Grice** is a member of the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal). She is in the High Security Vaults in the [Counting House](../locations/the-counting-house.md) in the [Lower City](../locations/lower-city.md).
 
 ## Involvement
 
 ### Act Three
 
-During the [The High Harper](https://bg3.wiki/wiki/The_High_Harper) quest, the party can go to the [Counting House](https://bg3.wiki/wiki/Counting_House) in hopes of catching up to [Minsc](https://bg3.wiki/wiki/Minsc). Inside the vaults, the party witnesses Minsc emerge from a [Mimic](https://bg3.wiki/wiki/Mimic) and defeat it. 'Jaheira' then appears with a handful of Bhaalists including Grice, and teleports away with Minsc, leaving the cultists to attack the party and the staff.
+During the [The High Harper](../quests/the-high-harper.md) quest, the party can go to the [Counting House](../locations/the-counting-house.md) in hopes of catching up to [Minsc](minsc.md). Inside the vaults, the party witnesses Minsc emerge from a [Mimic](mimic.md) and defeat it. 'Jaheira' then appears with a handful of Bhaalists including Grice, and teleports away with Minsc, leaving the cultists to attack the party and the staff.
 
 ## Combat
 
 ### Attacks and actions
 
-[Benign Transposition: Teleport](https://bg3.wiki/wiki/Benign_Transposition:_Teleport) (Action)
+[Benign Transposition: Teleport](../features/actions/benign-transposition-teleport.md) (Action)
 
 Teleport to a nearby, unoccupied space, or swap places with an ally.
 
 - Range: 9 m (30 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Murderous Cloud of Daggers](https://bg3.wiki/wiki/Murderous_Cloud_of_Daggers) (Action + Level 2 Spell Slot)
+[Murderous Cloud of Daggers](../spells/level-2/murderous-cloud-of-daggers.md) (Action + Level 2 Spell Slot)
 
 Conjure a cloud of spinning daggers that attack anyone inside.
 
 - Range: 18 m (60 ft)
 
-[Ice Knife](https://bg3.wiki/wiki/Ice_Knife) (Action + Level 1 Spell Slot)
+[Ice Knife](../spells/level-1/ice-knife.md) (Action + Level 1 Spell Slot)
 
-Throw a shard of ice that deals 1d10 [Piercing](https://bg3.wiki/wiki/Piercing) damage. It explodes and deals 2d6 [Cold](https://bg3.wiki/wiki/Cold) damage to anyone nearby. It leaves an [Ice](https://bg3.wiki/wiki/Ice) surface. On miss, the shard of ice still explodes.
+Throw a shard of ice that deals 1d10 [Piercing](../core-rules/damage-types/piercing.md) damage. It explodes and deals 2d6 [Cold](../core-rules/damage-types/cold.md) damage to anyone nearby. It leaves an [Ice](../core-rules/surfaces/ice.md) surface. On miss, the shard of ice still explodes.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
-[Slow](https://bg3.wiki/wiki/Slow) (Action + Level 3 Spell Slot)
+[Slow](../spells/level-3/slow.md) (Action + Level 3 Spell Slot)
 
 Alter time around up to 6 enemies to Slow them. They won't get far, they can't do much, and they're easier to hit.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Spear](https://bg3.wiki/wiki/Spear)
-- [Shipment Loss Notice](https://bg3.wiki/wiki/Shipment_Loss_Notice)[1]
-- [Shipment Notice](https://bg3.wiki/wiki/Shipment_Notice)[2]
+- [Spear](../equipment/weapons/spear.md)
+- [Shipment Loss Notice](../items/books/shipment-loss-notice.md)[1]
+- [Shipment Notice](../items/books/shipment-notice.md)[2]
 
 ### Allies
 
-- [Deera](https://bg3.wiki/wiki/Deera)
-- [M'alice](https://bg3.wiki/wiki/M%27alice)
-- [Onilla](https://bg3.wiki/wiki/Onilla)
-- [Shrev](https://bg3.wiki/wiki/Shrev)
-- [Skoan](https://bg3.wiki/wiki/Skoan)
-- [Vagga](https://bg3.wiki/wiki/Vagga)
+- [Deera](deera.md)
+- [M'alice](malice.md)
+- [Onilla](onilla.md)
+- [Shrev](shrev.md)
+- [Skoan](skoan.md)
+- [Vagga](vagga.md)
 
 ## Related quests
 
-- [The High Harper](https://bg3.wiki/wiki/The_High_Harper)
+- [The High Harper](../quests/the-high-harper.md)
 
 ## Notes and references
 
-1. ↑ This item can only be looted from Grice if the Stone Lord's crew are defeated on the [Western Beach](https://bg3.wiki/wiki/Western_Beach) in [Rivington](https://bg3.wiki/wiki/Rivington).
-2. ↑ This item can only be looted from Grice if the Stone Lord's crew defeat the [Guild](https://bg3.wiki/wiki/Guild) there and a long rest is taken.
+1. ↑ This item can only be looted from Grice if the Stone Lord's crew are defeated on the [Western Beach](../locations/western-beach.md) in [Rivington](../locations/rivington.md).
+2. ↑ This item can only be looted from Grice if the Stone Lord's crew defeat the [Guild](../lore/the-guild.md) there and a long rest is taken.

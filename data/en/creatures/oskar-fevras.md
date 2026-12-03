@@ -169,7 +169,7 @@ Male
 
 ## Conditions
 
-- [**Difficulty: Explorer**](https://bg3.wiki/wiki/Difficulty:_Explorer_(allied_NPC))+50% hp, cannot be moved by any external force.
+- [**Difficulty: Explorer**](../conditions/difficulty-explorer-allied-npc.md)+50% hp, cannot be moved by any external force.
 
 ## Features
 
@@ -253,7 +253,7 @@ Male
 
 `Humanoid_Melee`
 
-**Oskar Fevras**[1] is a [human](../races/human.md) and well known painter in the city of *[Baldur's Gate](../locations/baldurs-gate.md)*, who is being trafficked by the [Zhentarim](https://bg3.wiki/wiki/Zhentarim).
+**Oskar Fevras**[1] is a [human](../races/human.md) and well known painter in the city of *[Baldur's Gate](../locations/baldurs-gate.md)*, who is being trafficked by the [Zhentarim](../lore/zhentarim.md).
 
 > “ Look - there's no need for this. Free me now and I'll see that my patron rewards you! „
 
@@ -265,7 +265,7 @@ Male
 
 #### The Zhentarim Hideout
 
-Oskar can be first encountered in the [Zhentarim Basement](../locations/zhentarim-basement.md), where he is being held captive for ransom or sale by [Brem](https://bg3.wiki/wiki/Brem) due to his skill and renown as a painter.[2] The party can attempt to purchase him as a slave, persuade Brem to release him, or kill all the Zhentarim in order to free him. This starts the quest [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist).
+Oskar can be first encountered in the [Zhentarim Basement](../locations/zhentarim-basement.md), where he is being held captive for ransom or sale by [Brem](brem.md) due to his skill and renown as a painter.[2] The party can attempt to purchase him as a slave, persuade Brem to release him, or kill all the Zhentarim in order to free him. This starts the quest [Free the Artist](../quests/free-the-artist.md).
 
 If the interacting party member purchases Oskar and speaks with him as if he was bought to be a slave, he runs away. If they purchase Oskar and then free him, he asks for money to use along his way home. It is *not necessary* to pay the additional 200 gold "for the road" when freeing Oskar for him to show up in [Act Three](../quests/acts/act-three.md) and continue the questline.
 
@@ -274,29 +274,29 @@ Convincing Brem to set Oskar loose may grant one or both of the following inspir
 - [An Artist in Need](../backgrounds/guild-artisan.md) ([Guild Artisan](../backgrounds/guild-artisan.md) background)
 - [The Price of Ink](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background)
 
-If the party successfully dealt with Brem about Oskar (regardless of actually paying any money), they can call Oskar their slave when giving him the news. If they do this twice, the artist runs away, and the quest [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist) is marked complete prematurely. However, if Oskar successfully leaves the basement, in [Act Three](../quests/acts/act-three.md) he can be found in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate), and his questline can be continued without updating the quest as if he was not insulted after freeing (with all due rewards and XP for the party).
+If the party successfully dealt with Brem about Oskar (regardless of actually paying any money), they can call Oskar their slave when giving him the news. If they do this twice, the artist runs away, and the quest [Free the Artist](../quests/free-the-artist.md) is marked complete prematurely. However, if Oskar successfully leaves the basement, in [Act Three](../quests/acts/act-three.md) he can be found in [Lady Jannath's Estate](../locations/lady-jannaths-estate.md), and his questline can be continued without updating the quest as if he was not insulted after freeing (with all due rewards and XP for the party).
 
 ### Act Two
 
-A bug can occur when the quest is ended, saying *"We left Oskar with the Zhentarim"*, when entering the [Shadowfell](https://bg3.wiki/wiki/Shadowfell).[*verify*]
+A bug can occur when the quest is ended, saying *"We left Oskar with the Zhentarim"*, when entering the [Shadowfell](../locations/shadowfell.md).[*verify*]
 
 ### Act Three
 
 #### Lady Jannath's Estate
 
-If Oskar is freed by the party in [Act One](../quests/acts/act-one.md), he returns home to [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate) in the Lower City, Baldur's Gate.
+If Oskar is freed by the party in [Act One](../quests/acts/act-one.md), he returns home to [Lady Jannath's Estate](../locations/lady-jannaths-estate.md) in the Lower City, Baldur's Gate.
 
-Upon entering Lady Jannath's Estate, the party can discover that Oskar is possessed by a ghost and the whole estate is haunted. After a brief fight with some [Poltergeists](poltergeist.md), Oskar falls unconscious and [Lady Jannath](https://bg3.wiki/wiki/Fireliia_Jannath) explains that he became possessed after their recent marriage. She then directs them upstairs to Oskar's atelier, where he had spent most of his time before the possession.
+Upon entering Lady Jannath's Estate, the party can discover that Oskar is possessed by a ghost and the whole estate is haunted. After a brief fight with some [Poltergeists](poltergeist.md), Oskar falls unconscious and [Lady Jannath](fireliia-jannath.md) explains that he became possessed after their recent marriage. She then directs them upstairs to Oskar's atelier, where he had spent most of his time before the possession.
 
-In the atelier, the party can discover a possessed painting and the [Letter to Oskar Fevras](https://bg3.wiki/wiki/Letter_to_Oskar_Fevras) which directs them to [Mystic Carrion](mystic-carrion.md) at [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion). Once they acquire the [Torch of Revocation](../equipment/weapons/torch-of-revocation.md) from him, they can return to burn the possessed painting and release the [Echo of a Lost Love](https://bg3.wiki/wiki/Echo_of_a_Lost_Love) imprisoned within. The ghost rushes downstairs, knocking Lady Jannath unconscious and threatening to drag Oskar back to the afterlife with her. She reveals her name is Kerri Evenfield, a former girlfriend of Oskar's, and that he made a deal with Mystic Carrion to bring her back from the afterlife to figure out whether it was his fault she committed suicide.
+In the atelier, the party can discover a possessed painting and the [Letter to Oskar Fevras](../items/books/letter-to-oskar-fevras.md) which directs them to [Mystic Carrion](mystic-carrion.md) at [Philgrave's Mansion](../locations/philgraves-mansion.md). Once they acquire the [Torch of Revocation](../equipment/weapons/torch-of-revocation.md) from him, they can return to burn the possessed painting and release the [Echo of a Lost Love](echo-of-a-lost-love.md) imprisoned within. The ghost rushes downstairs, knocking Lady Jannath unconscious and threatening to drag Oskar back to the afterlife with her. She reveals her name is Kerri Evenfield, a former girlfriend of Oskar's, and that he made a deal with Mystic Carrion to bring her back from the afterlife to figure out whether it was his fault she committed suicide.
 
 The interacting party member can choose to either allow Kerri to drag Oskar into the afterlife, pass a DC 15 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) or DC 15 [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md) to get her to stand down, or defeat her in combat. If one of the dialogue checks is successful, they can either choose to let her return to the afterlife without answering Oskar's question or pass a DC 15 [Persuasion](../core-rules/skills/persuasion.md), [Intimidation](../core-rules/skills/intimidation.md), or [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md) to reveal the truth: she was only a fling and nothing more. If the party convinced Kerri to leave, or defeated her and Oskar survived the fight, characters with the [Entertainer](../backgrounds/entertainer.md) background are awarded with the [The Throes of Love](../backgrounds/entertainer.md) inspiration.
 
-If the party save Oskar's life and Lady Jannath does not break up with him as a result, he offers to paint a [Personal Portrait](https://bg3.wiki/wiki/Personal_Portrait) of a party member in his atelier. The subject of the painting is determined by the party member starting the conversation. It is possible to obtain multiple paintings by talking to Oskar with different party members. Obtaining the portrait grants the [Painted Hero](../backgrounds/folk-hero.md) inspiration to the characters with the [Folk Hero](../backgrounds/folk-hero.md) background.
+If the party save Oskar's life and Lady Jannath does not break up with him as a result, he offers to paint a [Personal Portrait](../items/other/personal-portrait.md) of a party member in his atelier. The subject of the painting is determined by the party member starting the conversation. It is possible to obtain multiple paintings by talking to Oskar with different party members. Obtaining the portrait grants the [Painted Hero](../backgrounds/folk-hero.md) inspiration to the characters with the [Folk Hero](../backgrounds/folk-hero.md) background.
 
 #### The Guildhall
 
-If he is not freed in Act One, Oskar moves to the [Guildhall](https://bg3.wiki/wiki/Guildhall) after persuading the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) that he is more valuable when not kept in captivity, and now makes a living as a forger of paintings. He seems to have accepted his new life but is still quite unhappy about the party abandoning him in Act One. The party can buy an expensive, forged painting from Oskar, albeit at a high price due to a significant attitude penalty. Alternately, if the party never encountered Oskar in Act One, there is no attitude penalty.
+If he is not freed in Act One, Oskar moves to the [Guildhall](../locations/guildhall.md) after persuading the [Zhentarim](../lore/zhentarim.md) that he is more valuable when not kept in captivity, and now makes a living as a forger of paintings. He seems to have accepted his new life but is still quite unhappy about the party abandoning him in Act One. The party can buy an expensive, forged painting from Oskar, albeit at a high price due to a significant attitude penalty. Alternately, if the party never encountered Oskar in Act One, there is no attitude penalty.
 
 ## Combat
 
@@ -327,7 +327,7 @@ At the end of each turn, the affected creature can make a [Wisdom](../core-rules
 
 [Hypnotic Pattern](../spells/level-3/hypnotic-pattern.md) (Action + Level 3 Spell Slot)
 
-[Hypnotise](https://bg3.wiki/wiki/Hypnotised) creatures that can see the pattern. They cannot attack you. They cannot move nor act.
+[Hypnotise](../conditions/hypnotised.md) creatures that can see the pattern. They cannot attack you. They cannot move nor act.
 
 This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
@@ -384,21 +384,21 @@ Oskar has [Speak with Dead](../spells/level-3/speak-with-dead.md) dialogue if he
 
 ## Related literature
 
-- [For The Discerning Eyes of Oskar Fevras ONLY](https://bg3.wiki/wiki/For_The_Discerning_Eyes_of_Oskar_Fevras_ONLY)
-- [For the Eyes Of Lady Jannath ONLY](https://bg3.wiki/wiki/For_the_Eyes_Of_Lady_Jannath_ONLY)
-- [Lady Jannath's Journal](https://bg3.wiki/wiki/Lady_Jannath's_Journal)
-- [Letter to Oskar Fevras](https://bg3.wiki/wiki/Letter_to_Oskar_Fevras)
-- [Masters of the Painterly Arts](https://bg3.wiki/wiki/Masters_of_the_Painterly_Arts)
-- [Simple Letter](https://bg3.wiki/wiki/Simple_Letter)
-- [To Oskar Fevras](https://bg3.wiki/wiki/To_Oskar_Fevras)
-- [Unsent Letter (Oskar Fevras)](https://bg3.wiki/wiki/Unsent_Letter_(Oskar_Fevras))
+- [For The Discerning Eyes of Oskar Fevras ONLY](../items/books/for-the-discerning-eyes-of-oskar-fevras-only.md)
+- [For the Eyes Of Lady Jannath ONLY](../items/books/for-the-eyes-of-lady-jannath-only.md)
+- [Lady Jannath's Journal](../items/books/lady-jannaths-journal.md)
+- [Letter to Oskar Fevras](../items/books/letter-to-oskar-fevras.md)
+- [Masters of the Painterly Arts](../items/books/masters-of-the-painterly-arts.md)
+- [Simple Letter](../items/books/simple-letter.md)
+- [To Oskar Fevras](../items/books/to-oskar-fevras.md)
+- [Unsent Letter (Oskar Fevras)](../items/books/unsent-letter-oskar-fevras.md)
 
 ## Related quests
 
-- [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist)
+- [Free the Artist](../quests/free-the-artist.md)
 
 ## Notes and references
 
 1. ↑ Prior to Patch 8, Oskar's last name was inconsistently spelled in-game; the character itself is named "Fevras", while some items in game referred to him as "Fervas".
-2. ↑ According to [Regarding Portrait Production](https://bg3.wiki/wiki/Regarding_Portrait_Production) Oskar is the painter of the original [Heroic Portrait of Gortash](https://bg3.wiki/wiki/Heroic_Portrait_of_Gortash).
+2. ↑ According to [Regarding Portrait Production](../items/books/regarding-portrait-production.md) Oskar is the painter of the original [Heroic Portrait of Gortash](../items/other/heroic-portrait-of-gortash.md).
 3. ↑ Dialogue file: [Act1/Plains/PLA_ZhentDungeon_DoubtingArtist_Dead](https://dialog.moxifer.com/dialog/Act1/Plains/PLA_ZhentDungeon_DoubtingArtist_Dead.html)

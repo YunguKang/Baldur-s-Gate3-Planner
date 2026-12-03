@@ -30,11 +30,11 @@ wiki_categories:
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Hook horror](https://bg3.wiki/wiki/Hook_horror)
+[Hook horror](../races/hook-horror.md)
 
 - Balanced
 - Explorer
@@ -88,10 +88,10 @@ wiki_categories:
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Prone**](https://bg3.wiki/wiki/Multiattack:_Prone_(Hook_Horror))Can [multiattack](https://bg3.wiki/wiki/Multiattack_(Hook_Horror)) targets that are [prone](https://bg3.wiki/wiki/Prone_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Prone**](../features/passive/multiattack-prone-hook-horror.md)Can [multiattack](../features/actions/multiattack-hook-horror.md) targets that are [prone](../conditions/prone.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -141,10 +141,10 @@ wiki_categories:
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Prone**](https://bg3.wiki/wiki/Multiattack:_Prone_(Hook_Horror))Can [multiattack](https://bg3.wiki/wiki/Multiattack_(Hook_Horror)) targets that are [prone](https://bg3.wiki/wiki/Prone_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Prone**](../features/passive/multiattack-prone-hook-horror.md)Can [multiattack](../features/actions/multiattack-hook-horror.md) targets that are [prone](../conditions/prone.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -194,10 +194,10 @@ wiki_categories:
 
 ## Features
 
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Prone**](https://bg3.wiki/wiki/Multiattack:_Prone_(Hook_Horror))Can [multiattack](https://bg3.wiki/wiki/Multiattack_(Hook_Horror)) targets that are [prone](https://bg3.wiki/wiki/Prone_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Prone**](../features/passive/multiattack-prone-hook-horror.md)Can [multiattack](../features/actions/multiattack-hook-horror.md) targets that are [prone](../conditions/prone.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -217,52 +217,52 @@ wiki_categories:
 
 `Monster_HookHorror`
 
-**Hook Horrors** are a type of [monstrosity](https://bg3.wiki/wiki/Monstrosity) creature in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. They dwell in the [Underdark](https://bg3.wiki/wiki/Underdark) and can leap great distances, ravaging prone targets.
+**Hook Horrors** are a type of [monstrosity](monstrosity.md) creature in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They dwell in the [Underdark](../locations/underdark.md) and can leap great distances, ravaging prone targets.
 
 ## Involvement
 
 ### Act One
 
-Several Hook Horrors are in the area around the Sussur Tree known as the [Dread Hollow](https://bg3.wiki/wiki/Dread_Hollow), which is part of the [Underdark](https://bg3.wiki/wiki/Underdark).
+Several Hook Horrors are in the area around the Sussur Tree known as the [Dread Hollow](../locations/dread-hollow.md), which is part of the [Underdark](../locations/underdark.md).
 
 ### Act Two
 
-A pair is inside the [Oubliette](https://bg3.wiki/wiki/Oubliette) underneath [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).
+A pair is inside the [Oubliette](../locations/oubliette.md) underneath [Moonrise Towers](../locations/moonrise-towers.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Echoes in the Dark](https://bg3.wiki/wiki/Echoes_in_the_Dark) (Action)
+[Echoes in the Dark](../features/actions/echoes-in-the-dark.md) (Action)
 
 The creature cries out in alarm to alert its allies.
 
 - Recharge: Per combat
 
-[Hook](https://bg3.wiki/wiki/Hook_(class_action)) (Action)
+[Hook](../features/actions/hook-class-action.md) (Action)
 
-Lash out at a target to push it back 2 m (7 ft) and possibly make it [Bleed](https://bg3.wiki/wiki/Bleeding).
+Lash out at a target to push it back 2 m (7 ft) and possibly make it [Bleed](../conditions/bleeding.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - Pushes: 2 m (7 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Hook_Horror)) (Action)
+[Multiattack](../features/actions/multiattack-hook-horror.md) (Action)
 
-Aim two attacks at a [Prone](https://bg3.wiki/wiki/Prone) target and possibly make it [Bleed](https://bg3.wiki/wiki/Bleeding).
+Aim two attacks at a [Prone](../conditions/prone.md) target and possibly make it [Bleed](../conditions/bleeding.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 - Recharge: Per turn
 
-[Pounce](https://bg3.wiki/wiki/Pounce_(Hook_Horror)) (Bonus Action + Movement Speed)
+[Pounce](../features/actions/pounce-hook-horror.md) (Bonus Action + Movement Speed)
 
-Leap at a target, possibly knocking it [Prone](https://bg3.wiki/wiki/Prone).
+Leap at a target, possibly knocking it [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
 ### Loot
 
-- [Hook](https://bg3.wiki/wiki/Hook)
+- [Hook](../items/other/hook.md)

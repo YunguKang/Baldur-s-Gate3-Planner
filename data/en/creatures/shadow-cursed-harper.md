@@ -25,15 +25,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf) / [Halfling](https://bg3.wiki/wiki/Halfling) / [Human](https://bg3.wiki/wiki/Human)
+[Elf](../races/elf.md) / [Halfling](../races/halfling.md) / [Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -87,12 +87,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shadow-Cursed Undead**](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition))Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
+- [**Shadow-Cursed Undead**](../conditions/shadow-cursed-undead-condition.md)Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -142,12 +142,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shadow-Cursed Undead**](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition))Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
+- [**Shadow-Cursed Undead**](../conditions/shadow-cursed-undead-condition.md)Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -197,12 +197,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shadow-Cursed Undead**](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition))Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
+- [**Shadow-Cursed Undead**](../conditions/shadow-cursed-undead-condition.md)Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -292,25 +292,25 @@ wiki_categories:
 
 `SCL_Shadowcursed_Human`
 
-**Shadow-Cursed Harpers** are [Harpers](https://bg3.wiki/wiki/Harper) who have been taken by the shadow curse and turned into mindless creatures. They can be found in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Shadow-Cursed Harpers** are [Harpers](https://bg3.wiki/wiki/Harper) who have been taken by the shadow curse and turned into mindless creatures. They can be found in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) during [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
 ### Act Two
 
-Shadow-Cursed Harpers appear once [Halsin](https://bg3.wiki/wiki/Halsin) opens a portal to the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) during [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse). They are accompanied by [Shadows](https://bg3.wiki/wiki/Shadow_(creature)) and attack on sight. The party must defend the portal while various shadow creatures, including Shadow-Cursed Harpers, attempt to attack it.
+Shadow-Cursed Harpers appear once [Halsin](halsin.md) opens a portal to the [Shadowfell](../locations/shadowfell.md) during [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md). They are accompanied by [Shadows](shadow-creature.md) and attack on sight. The party must defend the portal while various shadow creatures, including Shadow-Cursed Harpers, attempt to attack it.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Spear](https://bg3.wiki/wiki/Spear)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Spear](../equipment/weapons/spear.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -318,9 +318,9 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Spear](https://bg3.wiki/wiki/Spear) or [Greatsword](https://bg3.wiki/wiki/Greatsword) or [Mace](https://bg3.wiki/wiki/Mace) or [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow) or [Longbow](https://bg3.wiki/wiki/Longbow)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail) or [Leather Armour](https://bg3.wiki/wiki/Leather_Armour) or [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour)
-- [Putrefied Tumour](https://bg3.wiki/wiki/Putrefied_Tumour)
+- [Spear](../equipment/weapons/spear.md) or [Greatsword](../equipment/weapons/greatsword.md) or [Mace](../equipment/weapons/mace.md) or [Light Crossbow](../equipment/weapons/light-crossbow.md) or [Longbow](../equipment/weapons/longbow.md)
+- [Scale Mail](../equipment/armour/scale-mail.md) or [Leather Armour](../equipment/armour/leather-armour.md) or [Studded Leather Armour](../equipment/armour/studded-leather-armour.md)
+- [Putrefied Tumour](../items/other/putrefied-tumour.md)
 
 ## Notes
 

@@ -34,21 +34,21 @@ Female
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -144,7 +144,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -190,7 +190,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -214,7 +214,7 @@ Female
 
 `BG_Commoner`
 
-**Mandii Harvestmoon** is a [human](https://bg3.wiki/wiki/Human) resident in the [Rivington](https://bg3.wiki/wiki/Rivington) refugee camp at X: 42 Y: -102. She is protesting the lack of security around the refugee camp.
+**Mandii Harvestmoon** is a [human](../races/human.md) resident in the [Rivington](../locations/rivington.md) refugee camp at X: 42 Y: -102. She is protesting the lack of security around the refugee camp.
 
 > “ Between you and me, I don't think there are enough Flaming Fist here for these refugees. „
 
@@ -222,9 +222,9 @@ Female
 
 ## Involvement
 
-Together with [Saer Grotpoll](https://bg3.wiki/wiki/Grotpoll) and [Ricks Garven](https://bg3.wiki/wiki/Ricks_Garven), Mandii protests to [Fist Lochan](https://bg3.wiki/wiki/Lochan) against the Fist’s decision to guard the refugees, calling instead for them to protect the citizens of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) from them.
+Together with [Saer Grotpoll](grotpoll.md) and [Ricks Garven](ricks-garven.md), Mandii protests to [Fist Lochan](lochan.md) against the Fist’s decision to guard the refugees, calling instead for them to protect the citizens of [Baldur's Gate](../locations/baldurs-gate.md) from them.
 
-If spoken to, Mandii complains that there are not enough [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) soldiers around and instead calls for more [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher). If the toys in the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn) exploded her dialogue changes. She then mentions she heard the explosion.
+If spoken to, Mandii complains that there are not enough [Flaming Fist](../lore/flaming-fist.md) soldiers around and instead calls for more [Steel Watchers](../races/steel-watcher.md). If the toys in the [Requisitioned Barn](../locations/requisitioned-barn.md) exploded her dialogue changes. She then mentions she heard the explosion.
 
 ## Idle banter
 

@@ -36,21 +36,21 @@ Male
 
 ### Faction
 
-[Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+[Circus of the Last Days](../locations/circus-of-the-last-days.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -106,9 +106,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -128,7 +128,7 @@ Male
 
 `WYR_Circus_GenericPerformer`
 
-**Roustabout Vix** is a [High Half-Elf](https://bg3.wiki/wiki/High_Half-Elf) found in the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington). He is sleeping in the off-limits dressing room area, unless combat starts – after which he will wander around.
+**Roustabout Vix** is a [High Half-Elf](../races/half-elf.md) found in the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md). He is sleeping in the off-limits dressing room area, unless combat starts – after which he will wander around.
 
 > “ Urgh - why did you *wake* me? Bloody hells - I was up half the night grooming Buddy for the show. Blighter bit me. „
 
@@ -136,4 +136,4 @@ Male
 
 ## Involvement
 
-If he is woken up, he scolds the party because he spent all night grooming [Bitey Buddy](https://bg3.wiki/wiki/Bitey_Buddy) and needed to catch up on sleep. If spoken with after combat, he wonders aloud how [Lucretious](https://bg3.wiki/wiki/Lucretious) could have let [Dribbles](https://bg3.wiki/wiki/Dribbles) be murdered.
+If he is woken up, he scolds the party because he spent all night grooming [Bitey Buddy](bitey-buddy.md) and needed to catch up on sleep. If spoken with after combat, he wonders aloud how [Lucretious](lucretious.md) could have let [Dribbles](dribbles.md) be murdered.

@@ -38,7 +38,7 @@ Male
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Family
 
@@ -46,33 +46,33 @@ Cate (daughter)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
-Owner of [Chromatic Scale](https://bg3.wiki/wiki/Chromatic_Scale)
+Owner of [Chromatic Scale](../locations/chromatic-scale.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dragonborn](https://bg3.wiki/wiki/Dragonborn)
+[Dragonborn](../races/dragonborn.md)
 
 ### Subrace
 
-[Red Dragonborn](https://bg3.wiki/wiki/Dragonborn#Red_dragonborn)
+[Red Dragonborn](../races/dragonborn.md)
 
 ### Class
 
-[Bard](https://bg3.wiki/wiki/Bard)
+[Bard](../classes/bard.md)
 
 - Balanced
 - Explorer
@@ -122,8 +122,8 @@ Owner of [Chromatic Scale](https://bg3.wiki/wiki/Chromatic_Scale)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Explorer Difficulty Stats
 
@@ -169,8 +169,8 @@ Owner of [Chromatic Scale](https://bg3.wiki/wiki/Chromatic_Scale)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Tactician Difficulty Stats
 
@@ -216,8 +216,8 @@ Owner of [Chromatic Scale](https://bg3.wiki/wiki/Chromatic_Scale)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Technical
 
@@ -237,7 +237,7 @@ Owner of [Chromatic Scale](https://bg3.wiki/wiki/Chromatic_Scale)
 
 `LOW_MusicTrader`
 
-**Thomas C. Quirkilious** is a [dragonborn](https://bg3.wiki/wiki/Dragonborn) [trader](https://bg3.wiki/wiki/Trader) and owner of the [Chromatic Scale](https://bg3.wiki/wiki/Chromatic_Scale) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Thomas C. Quirkilious** is a [dragonborn](../races/dragonborn.md) [trader](../core-rules/traders.md) and owner of the [Chromatic Scale](../locations/chromatic-scale.md) in [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ A customer! Come, dokal. You look like someone who knows their way around a lute. Or perhaps you enjoy the drums? Flute? No - LYRE! „
 
@@ -249,23 +249,23 @@ Owner of [Chromatic Scale](https://bg3.wiki/wiki/Chromatic_Scale)
 
 Thomas sells uniquely named musical instruments. These are functionally identical to the common musical instruments available throughout the game, though they cost significantly more.
 
-Thomas' [attitude](https://bg3.wiki/wiki/Attitude) towards the party often changes depending on the outcome of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses).
+Thomas' [attitude](../core-rules/attitude.md) towards the party often changes depending on the outcome of [Stop the Presses](../quests/stop-the-presses.md).
 
 ## Store
 
 *Corresponds to `LOW_MusicTrader`*
 
-- [Dostrealt's Piccolo](https://bg3.wiki/wiki/Dostrealt%27s_Piccolo)
-- [Falataeric Cli Lyre](https://bg3.wiki/wiki/Falataeric_Cli_Lyre)
-- [Glimmergad's Selgaunt Fiddle](https://bg3.wiki/wiki/Glimmergad%27s_Selgaunt_Fiddle)
-- [Kiam Goda's Kilat Drum](https://bg3.wiki/wiki/Kiam_Goda%27s_Kilat_Drum)
-- [Stolyarof's Table Lute](https://bg3.wiki/wiki/Stolyarof%27s_Table_Lute)
+- [Dostrealt's Piccolo](../equipment/other/dostrealts-piccolo.md)
+- [Falataeric Cli Lyre](../equipment/other/falataeric-cli-lyre.md)
+- [Glimmergad's Selgaunt Fiddle](../equipment/other/glimmergads-selgaunt-fiddle.md)
+- [Kiam Goda's Kilat Drum](../equipment/other/kiam-godas-kilat-drum.md)
+- [Stolyarof's Table Lute](../equipment/other/stolyarofs-table-lute.md)
 
 ## Loot
 
-- [Omotola's stockroom key](https://bg3.wiki/wiki/Omotola%27s_stockroom_key)
+- [Omotola's stockroom key](../items/other/omotolas-stockroom-key.md)
 
 ## Related literature
 
-- [You need to hear this](https://bg3.wiki/wiki/You_need_to_hear_this)
-- [I Miss You!](https://bg3.wiki/wiki/I_Miss_You!)
+- [You need to hear this](../items/books/you-need-to-hear-this.md)
+- [I Miss You!](../items/books/i-miss-you.md)

@@ -37,25 +37,25 @@ Female
 
 ### Family
 
-[Monifa Diallo](https://bg3.wiki/wiki/Monifa_Diallo) *(mother)*
+[Monifa Diallo](monifa-diallo.md) *(mother)*
 
 ### Hometown
 
-[Rivington](https://bg3.wiki/wiki/Rivington)
+[Rivington](../locations/rivington.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -97,7 +97,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -135,7 +135,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -173,7 +173,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -189,7 +189,7 @@ Female
 
 `Human_Child`
 
-**Kimmy** is a [human](https://bg3.wiki/wiki/Human) child resident of [Rivington](https://bg3.wiki/wiki/Rivington) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Kimmy** is a [human](../races/human.md) child resident of [Rivington](../locations/rivington.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Mummy keeps talking about some 'army', but she won't tell me anything about it! I'm not a *baby.* „
 
@@ -199,7 +199,7 @@ Female
 
 ### Act Three
 
-Kimmy is with her mother [Monifa Diallo](https://bg3.wiki/wiki/Monifa_Diallo) and [Ha-yoon Kim](https://bg3.wiki/wiki/Ha-yoon_Kim) just outside the well across from the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple). While Monifa is talking to Ha-yoon Kim about [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher), Kimmy simply wants to go home.
+Kimmy is with her mother [Monifa Diallo](monifa-diallo.md) and [Ha-yoon Kim](ha-yoon-kim.md) just outside the well across from the [Open Hand Temple](../locations/open-hand-temple.md). While Monifa is talking to Ha-yoon Kim about [Steel Watchers](../races/steel-watcher.md), Kimmy simply wants to go home.
 
 ## Idle banter
 

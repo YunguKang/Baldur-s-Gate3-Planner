@@ -31,15 +31,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 ### Race
 
-[Lava elemental](https://bg3.wiki/wiki/Lava_elemental)
+[Lava elemental](../races/lava-elemental.md)
 
 - Balanced
 - Explorer
@@ -97,13 +97,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Magmatic Disturbance**](https://bg3.wiki/wiki/Magmatic_Disturbance)Nearby lava bubbles and explodes for 2d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
-- [**Magmatic Regeneration**](https://bg3.wiki/wiki/Magmatic_Regeneration)Regain 20d6 hit points when starting a turn in Lava.
+- [**Magmatic Disturbance**](../conditions/magmatic-disturbance.md)Nearby lava bubbles and explodes for 2d6 [Fire](../core-rules/damage-types/fire.md) damage.
+- [**Magmatic Regeneration**](../conditions/magmatic-regeneration.md)Regain 20d6 hit points when starting a turn in Lava.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
 
@@ -157,13 +157,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Magmatic Disturbance**](https://bg3.wiki/wiki/Magmatic_Disturbance)Nearby lava bubbles and explodes for 2d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
-- [**Magmatic Regeneration**](https://bg3.wiki/wiki/Magmatic_Regeneration)Regain 20d6 hit points when starting a turn in Lava.
+- [**Magmatic Disturbance**](../conditions/magmatic-disturbance.md)Nearby lava bubbles and explodes for 2d6 [Fire](../core-rules/damage-types/fire.md) damage.
+- [**Magmatic Regeneration**](../conditions/magmatic-regeneration.md)Regain 20d6 hit points when starting a turn in Lava.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -217,13 +217,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Magmatic Disturbance**](https://bg3.wiki/wiki/Magmatic_Disturbance)Nearby lava bubbles and explodes for 2d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
-- [**Magmatic Regeneration**](https://bg3.wiki/wiki/Magmatic_Regeneration)Regain 20d6 hit points when starting a turn in Lava.
+- [**Magmatic Disturbance**](../conditions/magmatic-disturbance.md)Nearby lava bubbles and explodes for 2d6 [Fire](../core-rules/damage-types/fire.md) damage.
+- [**Magmatic Regeneration**](../conditions/magmatic-regeneration.md)Regain 20d6 hit points when starting a turn in Lava.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -239,35 +239,35 @@ wiki_categories:
 
 `Elemental_Lava`
 
-The **Lava Elemental** is an [elemental](https://bg3.wiki/wiki/Elemental) creature in Baldur's Gate 3. The presence of lava elementals disturbs nearby lava, and they heal while standing in it.
+The **Lava Elemental** is an [elemental](../races/elemental.md) creature in Baldur's Gate 3. The presence of lava elementals disturbs nearby lava, and they heal while standing in it.
 
 ## Involvement
 
 ### Act One
 
-A Lava Elemental wanders within the lava lake near the [Abandoned Refuge](https://bg3.wiki/wiki/Abandoned_Refuge) in [Grymforge](https://bg3.wiki/wiki/Grymforge).
+A Lava Elemental wanders within the lava lake near the [Abandoned Refuge](../locations/abandoned-refuge.md) in [Grymforge](../locations/grymforge.md).
 
 ### Act Three
 
-A Lava Elemental can be found on display in [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries). In the sewers of Baldur's Gate, [Aelis Siryasius](https://bg3.wiki/wiki/Aelis_Siryasius) can also create a Lava Elemental from the bodies of defeated [Grease Elementals](https://bg3.wiki/wiki/Grease_Elemental).
+A Lava Elemental can be found on display in [Sorcerous Sundries](../locations/sorcerous-sundries.md). In the sewers of Baldur's Gate, [Aelis Siryasius](aelis-siryasius.md) can also create a Lava Elemental from the bodies of defeated [Grease Elementals](grease-elemental.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Create Lava](https://bg3.wiki/wiki/Create_Lava) (Bonus Action)
+[Create Lava](../features/actions/create-lava.md) (Bonus Action)
 
-Draw on the Plane of Fire to melt the ground and create a small [Lava](https://bg3.wiki/wiki/Lava) surface under you.
+Draw on the Plane of Fire to melt the ground and create a small [Lava](../core-rules/surfaces/lava.md) surface under you.
 
 - Range: Self
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Lava_Elemental)) (Action)
+[Multiattack](../features/actions/multiattack-lava-elemental.md) (Action)
 
 Aim multiple attacks at a target.
 
 - Melee: 1.5 m (5 ft)
 
-[Slam](https://bg3.wiki/wiki/Slam_(Lava_Elemental)) (Action)
+[Slam](../features/actions/slam-lava-elemental.md) (Action)
 
 Hit a target with your bare fists.
 
@@ -276,22 +276,22 @@ Hit a target with your bare fists.
 
 ### Immunities
 
-- [Bleeding](https://bg3.wiki/wiki/Bleeding)
-- [Burning](https://bg3.wiki/wiki/Burning)
-- [Chest Trauma](https://bg3.wiki/wiki/Chest_Trauma)
-- [Difficult Terrain: Lava](https://bg3.wiki/wiki/Difficult_Terrain:_Lava)
-- [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds)
-- [Knocked Out](https://bg3.wiki/wiki/Knocked_Out)
-- [Melting](https://bg3.wiki/wiki/Melting)
-- [Paralysed](https://bg3.wiki/wiki/Paralysed)
-- [Petrified](https://bg3.wiki/wiki/Petrified)
-- [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)) conditions, such as [Poisoned](https://bg3.wiki/wiki/Poisoned) and [Nauseous](https://bg3.wiki/wiki/Nauseous)
+- [Bleeding](../conditions/bleeding.md)
+- [Burning](../conditions/burning.md)
+- [Chest Trauma](../conditions/chest-trauma.md)
+- [Difficult Terrain: Lava](../conditions/difficult-terrain-lava.md)
+- [Gaping Wounds](../conditions/gaping-wounds.md)
+- [Knocked Out](../conditions/knocked-out.md)
+- [Melting](../conditions/melting.md)
+- [Paralysed](../conditions/paralysed.md)
+- [Petrified](../conditions/petrified.md)
+- [Poisoned](../conditions/technical/poisoned-status-group.md) conditions, such as [Poisoned](../conditions/poisoned.md) and [Nauseous](../conditions/nauseous.md)
 
 ## Loot
 
-- [Heart-Shaped Rock](https://bg3.wiki/wiki/Heart-Shaped_Rock)
+- [Heart-Shaped Rock](../items/other/heart-shaped-rock.md)
 - [Gemstones](https://bg3.wiki/wiki/Gemstones)
 
 ## Notes
 
-- Killing the Lava Elemental in Grymforge grants the inspiration [The Floor Is Lava](https://bg3.wiki/wiki/Outlander#The_Floor_Is_Lava) to party members with the [Outlander](https://bg3.wiki/wiki/Outlander) background.
+- Killing the Lava Elemental in Grymforge grants the inspiration [The Floor Is Lava](../backgrounds/outlander.md) to party members with the [Outlander](../backgrounds/outlander.md) background.

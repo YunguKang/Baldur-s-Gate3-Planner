@@ -37,21 +37,21 @@ Female
 
 ### Faction
 
-[The Gur](https://bg3.wiki/wiki/Gur)
+[The Gur](../lore/gur.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -105,9 +105,9 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of Mirages**](https://bg3.wiki/wiki/Scar_of_Mirages)This character's attacks may apply Confused if its hit points are less than 90%.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of Mirages**](../features/passive/scar-of-mirages.md)This character's attacks may apply Confused if its hit points are less than 90%.
 
 ## Explorer Difficulty Stats
 
@@ -157,9 +157,9 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of Mirages**](https://bg3.wiki/wiki/Scar_of_Mirages)This character's attacks may apply Confused if its hit points are less than 90%.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of Mirages**](../features/passive/scar-of-mirages.md)This character's attacks may apply Confused if its hit points are less than 90%.
 
 ## Tactician Difficulty Stats
 
@@ -209,9 +209,9 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of Mirages**](https://bg3.wiki/wiki/Scar_of_Mirages)This character's attacks may apply Confused if its hit points are less than 90%.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of Mirages**](../features/passive/scar-of-mirages.md)This character's attacks may apply Confused if its hit points are less than 90%.
 
 ## Technical
 
@@ -235,7 +235,7 @@ Female
 
 `Wyr_GurHunter`
 
-**Cassivora Dophir** is one of the [Gur](https://bg3.wiki/wiki/Gur), the [human](https://bg3.wiki/wiki/Human) nomadic tribe. She is in the [Gur Camp](https://bg3.wiki/wiki/Gur_Camp) in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act 3](https://bg3.wiki/wiki/Act_3).
+**Cassivora Dophir** is one of the [Gur](../lore/gur.md), the [human](../races/human.md) nomadic tribe. She is in the [Gur Camp](../locations/gur-camp.md) in [Rivington](../locations/rivington.md) in [Act 3](https://bg3.wiki/wiki/Act_3).
 
 > “ We are begging help from you? An outsider? „
 
@@ -245,19 +245,19 @@ Female
 
 ### Act Three
 
-Cassivora Dophir is in the Gur Camp attending a funeral along with her peers for the fallen from a recent offensive on Cazador's palace. Cassivora with her fellow Gur, all members of a group of monster hunters lead by [Ulma](https://bg3.wiki/wiki/Ulma), are looking for their children, who have been kidnapped by [Cazador's](https://bg3.wiki/wiki/Cazador_Szarr) spawn. The nomads have camped in Rivington, and are trying to mount a rescue or seek revenge.
+Cassivora Dophir is in the Gur Camp attending a funeral along with her peers for the fallen from a recent offensive on Cazador's palace. Cassivora with her fellow Gur, all members of a group of monster hunters lead by [Ulma](ulma.md), are looking for their children, who have been kidnapped by [Cazador's](cazador-szarr.md) spawn. The nomads have camped in Rivington, and are trying to mount a rescue or seek revenge.
 
 Ulma asks the party to help defeat Cazador and discover the fate of their abducted children.
 
-Once Cazador is defeated, Cassivora along with Ulma and the other Gur move near the waypoint in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon). She attacks the party if the ritual held in the dungeon is completed.
+Once Cazador is defeated, Cassivora along with Ulma and the other Gur move near the waypoint in [Cazador's Dungeon](../locations/cazadors-dungeon.md). She attacks the party if the ritual held in the dungeon is completed.
 
-If [Astarion](https://bg3.wiki/wiki/Astarion) was turned in to [Gandrel](https://bg3.wiki/wiki/Gandrel) in [Act One](https://bg3.wiki/wiki/Act_One) and kidnapped, then in [Act Three](https://bg3.wiki/wiki/Act_Three) Dominica and all of her fellow Gur (except Gandrel) are dead.
+If [Astarion](astarion.md) was turned in to [Gandrel](gandrel.md) in [Act One](../quests/acts/act-one.md) and kidnapped, then in [Act Three](../quests/acts/act-three.md) Dominica and all of her fellow Gur (except Gandrel) are dead.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Scimitar](https://bg3.wiki/wiki/Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Scimitar](../equipment/weapons/scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -265,12 +265,12 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Scimitar](https://bg3.wiki/wiki/Scimitar) - 2x
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Scimitar](../equipment/weapons/scimitar.md) - 2x
 
 ## Idle banter
 
-A group of [Gur](https://bg3.wiki/wiki/Gur) hunters discuss dealing with [Cazador's](https://bg3.wiki/wiki/Cazador) spawns.
+A group of [Gur](../lore/gur.md) hunters discuss dealing with [Cazador's](cazador-szarr.md) spawns.
 
 [1]
 
@@ -304,8 +304,8 @@ A group of [Gur](https://bg3.wiki/wiki/Gur) hunters discuss dealing with [Cazado
 
 ## Related quests
 
-- [Investigate Cazador's Palace](https://bg3.wiki/wiki/Investigate_Cazador%27s_Palace)
-- [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+- [Investigate Cazador's Palace](../quests/investigate-cazadors-palace.md)
+- [The Pale Elf](../quests/the-pale-elf.md)
 
 ## Notes and references
 

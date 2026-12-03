@@ -29,15 +29,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Mind flayer](https://bg3.wiki/wiki/Mind_flayer)
+[Mind flayer](../races/mind-flayer.md)
 
 - Balanced
 - Explorer
@@ -87,12 +87,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -138,12 +138,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -189,13 +189,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Charm**](https://bg3.wiki/wiki/Charm)Can [charm](https://bg3.wiki/wiki/Charmed_(condition)) an attacking enemy, preventing further attacks until their next turn.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Charm**](../features/passive/charm.md)Can [charm](../conditions/charmed.md) an attacking enemy, preventing further attacks until their next turn.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -211,19 +211,19 @@ wiki_categories:
 
 `MindFlayer_Weak`
 
-**Dead Mind Flayer** can be found in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Dead Mind Flayer** can be found in the [Goblin Camp](../locations/goblin-camp.md) during [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-The dead mind flayer can be encountered in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) during [Dror Ragzlin's](https://bg3.wiki/wiki/Dror_Ragzlin) questioning. Aiding Ragzlin to interrogate the corpse without rising the hobgoblin's suspicions earns the [Devil's Advocate](https://bg3.wiki/wiki/Charlatan#Devil's_Advocate) for characters with [Charlatan](https://bg3.wiki/wiki/Charlatan) background.
+The dead mind flayer can be encountered in the [Shattered Sanctum](../locations/shattered-sanctum.md) during [Dror Ragzlin's](dror-ragzlin.md) questioning. Aiding Ragzlin to interrogate the corpse without rising the hobgoblin's suspicions earns the [Devil's Advocate](../backgrounds/charlatan.md) for characters with [Charlatan](../backgrounds/charlatan.md) background.
 
-If Ragzlin is killed before he casts [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on the corpse, the party can instead question the mind flayer. Upon casting the spell, the player character immediately recognises the mind flayer as responsible for abducting them and implanting their parasite.
+If Ragzlin is killed before he casts [Speak with Dead](../spells/level-3/speak-with-dead.md) on the corpse, the party can instead question the mind flayer. Upon casting the spell, the player character immediately recognises the mind flayer as responsible for abducting them and implanting their parasite.
 
 ## Speak with Dead
 
-The dead mind flayer can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+The dead mind flayer can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 

@@ -82,9 +82,9 @@ wiki_categories:
 
 ## Features
 
-- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
+- [**Blazing Hide**](../features/passive/blazing-hide.md)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
+- [**Gold Plating**](../features/passive/gold-plating.md)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -131,9 +131,9 @@ wiki_categories:
 
 ## Features
 
-- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
+- [**Blazing Hide**](../features/passive/blazing-hide.md)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
+- [**Gold Plating**](../features/passive/gold-plating.md)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
@@ -180,9 +180,9 @@ wiki_categories:
 
 ## Features
 
-- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
+- [**Blazing Hide**](../features/passive/blazing-hide.md)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
+- [**Gold Plating**](../features/passive/gold-plating.md)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -213,19 +213,19 @@ wiki_categories:
 
 ### Act Three
 
-Gilded Hellsboars are summoned by [Helsik](helsik.md) in the [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) if she is attacked by the party. In the presence of Helsik they have the [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)) condition, which can be removed by killing Helsik.
+Gilded Hellsboars are summoned by [Helsik](helsik.md) in the [Devil's Fee](../locations/devils-fee.md) if she is attacked by the party. In the presence of Helsik they have the [Infectious Greed](../conditions/infectious-greed-condition.md) condition, which can be removed by killing Helsik.
 
 ## Combat
 
 ### Attacks and actions
 
-[Rush](https://bg3.wiki/wiki/Rush_(Hellsboar)) (Action)
+[Rush](../features/actions/rush-hellsboar.md) (Action)
 
 Charge forward and attack all enemies and objects in the way.
 
 - Range: 9 m (30 ft)
 
-[Tusk Attack](https://bg3.wiki/wiki/Tusk_Attack_(Gilded_Hellsboar)) (Action)
+[Tusk Attack](../features/actions/tusk-attack-gilded-hellsboar.md) (Action)
 
 Gore a target
 

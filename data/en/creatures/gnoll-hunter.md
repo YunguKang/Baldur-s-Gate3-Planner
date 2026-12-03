@@ -26,15 +26,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnoll](https://bg3.wiki/wiki/Gnoll)
+[Gnoll](../races/gnoll.md)
 
 - Balanced
 - Explorer
@@ -84,9 +84,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](https://bg3.wiki/wiki/Downed_(condition)) a creature with a melee attack, can use a [bonus action](https://bg3.wiki/wiki/Bonus_action) to move up to half its [movement speed](https://bg3.wiki/wiki/Movement_speed) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Rampage**](../features/passive/rampage.md)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](../features/actions/bite-gnoll.md).
 
 ## Explorer Difficulty Stats
 
@@ -132,9 +132,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](https://bg3.wiki/wiki/Downed_(condition)) a creature with a melee attack, can use a [bonus action](https://bg3.wiki/wiki/Bonus_action) to move up to half its [movement speed](https://bg3.wiki/wiki/Movement_speed) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Rampage**](../features/passive/rampage.md)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](../features/actions/bite-gnoll.md).
 
 ## Tactician Difficulty Stats
 
@@ -180,9 +180,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Rampage**](https://bg3.wiki/wiki/Rampage)When [downing](https://bg3.wiki/wiki/Downed_(condition)) a creature with a melee attack, can use a [bonus action](https://bg3.wiki/wiki/Bonus_action) to move up to half its [movement speed](https://bg3.wiki/wiki/Movement_speed) and [bite](https://bg3.wiki/wiki/Bite_(Gnoll)).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Rampage**](../features/passive/rampage.md)When [downing](../conditions/downed.md) a creature with a melee attack, can use a [bonus action](../core-rules/resources.md) to move up to half its [movement speed](../core-rules/resources.md) and [bite](../features/actions/bite-gnoll.md).
 
 ## Technical
 
@@ -206,7 +206,7 @@ wiki_categories:
 
 `Monster_Gnoll`
 
-**Gnoll Hunters** are enemies in [Act One](https://bg3.wiki/wiki/Act_One). They are feral hyena-like humanoids which slaughter indiscriminately in an attempt to quell the insatiable hunger instilled by their demonic creator, [Yeenoghu](https://bg3.wiki/wiki/Yeenoghu).
+**Gnoll Hunters** are enemies in [Act One](../quests/acts/act-one.md). They are feral hyena-like humanoids which slaughter indiscriminately in an attempt to quell the insatiable hunger instilled by their demonic creator, [Yeenoghu](yeenoghu.md).
 
 Cunning and fierce trackers among gnolls, they are the most common type of their kind.
 
@@ -214,48 +214,48 @@ Cunning and fierce trackers among gnolls, they are the most common type of their
 
 ### Attacks and actions
 
-[Brace (Ranged)](https://bg3.wiki/wiki/Brace_(Ranged)) (Movement Speed)
+[Brace (Ranged)](../features/actions/brace-ranged.md) (Movement Speed)
 
-Spend 6 m (20 ft) of your [movement](https://bg3.wiki/wiki/Movement_Speed). For the rest of your turn, roll ranged damage twice and use the highest result.
+Spend 6 m (20 ft) of your [movement](../core-rules/resources.md). For the rest of your turn, roll ranged damage twice and use the highest result.
 
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Hamstring Shot](https://bg3.wiki/wiki/Hamstring_Shot) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Hamstring Shot](../features/actions/hamstring-shot.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
-Shoot an enemy in the thigh and possibly reduce their [movement speed](https://bg3.wiki/wiki/Movement_speed) by 50%.
+Shoot an enemy in the thigh and possibly reduce their [movement speed](../core-rules/resources.md) by 50%.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Ranged)) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Multiattack](../features/actions/multiattack-ranged.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Aim three attacks at a target.
 
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Seething Fury](https://bg3.wiki/wiki/Seething_Fury) (Bonus Action)
+[Seething Fury](../features/actions/seething-fury.md) (Bonus Action)
 
 Let the rage build within you. Once it overflows, you'll be able to attack multiple times per turn.
 
 - Range: Self
 - Recharge: Per combat
 
-- This evolves into [Festering Frenzy](https://bg3.wiki/wiki/Festering_Frenzy), which grants [Frenzied Fury](https://bg3.wiki/wiki/Frenzied_Fury_(condition)) and allows the gnoll to attack three times per turn.
+- This evolves into [Festering Frenzy](../conditions/festering-frenzy.md), which grants [Frenzied Fury](../conditions/frenzied-fury-condition.md) and allows the gnoll to attack three times per turn.
 
 ### Notable loot
 
-- [Hyena Ear](https://bg3.wiki/wiki/Hyena_Ear)
+- [Hyena Ear](../items/other/hyena-ear.md)
 
 ## Known gnoll hunters
 
-- ['Barnabus'](https://bg3.wiki/wiki/%27Barnabus%27)
-- ['Timothy'](https://bg3.wiki/wiki/%27Timothy%27)
-- ['Tomelia'](https://bg3.wiki/wiki/%27Tomelia%27)
+- ['Barnabus'](barnabus.md)
+- ['Timothy'](timothy.md)
+- ['Tomelia'](tomelia.md)

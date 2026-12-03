@@ -40,19 +40,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Drow](https://bg3.wiki/wiki/Drow)
+[Drow](../races/drow.md)
 
 ### Subrace
 
-[Lolth-sworn drow](https://bg3.wiki/wiki/Lolth-sworn_drow)
+[Lolth-sworn drow](../races/drow.md)
 
 - Balanced
 - Tactician
@@ -101,14 +101,14 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -154,14 +154,14 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -185,7 +185,7 @@ Male
 
 `UND_FairyRings_DeadBody`
 
-**Dead Drow** is in the torchstalk gulch area of the [Underdark](https://bg3.wiki/wiki/Underdark) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Dead Drow** is in the torchstalk gulch area of the [Underdark](../locations/underdark.md) during [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
@@ -195,17 +195,17 @@ The dead drow was climbing the mushrooms to the secret fairy rings. He threw his
 
 ## Loot
 
-- [Hide-Bound Journal](https://bg3.wiki/wiki/Hide-Bound_Journal)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+- [Hide-Bound Journal](../items/books/hide-bound-journal.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
 ## Related literature
 
-- [Hide-Bound Journal](https://bg3.wiki/wiki/Hide-Bound_Journal)
+- [Hide-Bound Journal](../items/books/hide-bound-journal.md)
 
 ## Speak with Dead
 
-The dead drow can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+The dead drow can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 

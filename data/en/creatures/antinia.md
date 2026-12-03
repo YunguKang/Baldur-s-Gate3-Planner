@@ -17,7 +17,7 @@ wiki_categories:
 
 # Antinia
 
-> Not to be confused with [Antinnia](https://bg3.wiki/wiki/Antinnia)
+> Not to be confused with [Antinnia](antinnia.md)
 
 ## Antinia the Goon
 
@@ -37,19 +37,19 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -107,10 +107,10 @@ Female
 
 ## Features
 
-- [**Dual Wielder**](https://bg3.wiki/wiki/Dual_Wielder)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](https://bg3.wiki/wiki/Two-Handed).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Two-Weapon Fighting**](https://bg3.wiki/wiki/Two-Weapon_Fighting)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to the damage of the attack.
+- [**Dual Wielder**](../features/passive/dual-wielder.md)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](../equipment/weapon-properties/two-handed.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Two-Weapon Fighting**](../features/passive/two-weapon-fighting.md)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](../core-rules/abilities.md) to the damage of the attack.
 
 ## Explorer Difficulty Stats
 
@@ -164,10 +164,10 @@ Female
 
 ## Features
 
-- [**Dual Wielder**](https://bg3.wiki/wiki/Dual_Wielder)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](https://bg3.wiki/wiki/Two-Handed).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Two-Weapon Fighting**](https://bg3.wiki/wiki/Two-Weapon_Fighting)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to the damage of the attack.
+- [**Dual Wielder**](../features/passive/dual-wielder.md)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](../equipment/weapon-properties/two-handed.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Two-Weapon Fighting**](../features/passive/two-weapon-fighting.md)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](../core-rules/abilities.md) to the damage of the attack.
 
 ## Tactician Difficulty Stats
 
@@ -221,10 +221,10 @@ Female
 
 ## Features
 
-- [**Dual Wielder**](https://bg3.wiki/wiki/Dual_Wielder)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](https://bg3.wiki/wiki/Two-Handed).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Two-Weapon Fighting**](https://bg3.wiki/wiki/Two-Weapon_Fighting)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to the damage of the attack.
+- [**Dual Wielder**](../features/passive/dual-wielder.md)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](../equipment/weapon-properties/two-handed.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Two-Weapon Fighting**](../features/passive/two-weapon-fighting.md)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](../core-rules/abilities.md) to the damage of the attack.
 
 ## Technical
 
@@ -248,7 +248,7 @@ Female
 
 `BG_Bandit`
 
-**Antinia the Goon** is a [Human](https://bg3.wiki/wiki/Human) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). She is near the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks), as part of [Churg Elvek's](https://bg3.wiki/wiki/Churg_Elvek) mob, ready to bring [Volo](https://bg3.wiki/wiki/Volo) to "justice".
+**Antinia the Goon** is a [Human](../races/human.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md). She is near the [Grey Harbour Docks](../locations/grey-harbour-docks.md), as part of [Churg Elvek's](churg-elvek.md) mob, ready to bring [Volo](volo.md) to "justice".
 
 > “ Either watch, or leave. „
 
@@ -258,19 +258,19 @@ Female
 
 ### Act Three
 
-When approaching the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry), the party can come across Churg Elvek and his mob, as well as Volo, who is tied up to some [Smokepowder Barrels](https://bg3.wiki/wiki/Smokepowder_Barrel). Upon approaching, a cutscene plays out, where Churg accusses Volo of harmful lies, conspiracies and fear mongering. The party can opt to intervene or draw their weapons after which Churg and his mob attack.
+When approaching the [Steel Watch Foundry](../locations/steel-watch-foundry.md), the party can come across Churg Elvek and his mob, as well as Volo, who is tied up to some [Smokepowder Barrels](../items/consumables/smokepowder-barrel.md). Upon approaching, a cutscene plays out, where Churg accusses Volo of harmful lies, conspiracies and fear mongering. The party can opt to intervene or draw their weapons after which Churg and his mob attack.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Handaxe](https://bg3.wiki/wiki/Handaxe)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Handaxe](../equipment/weapons/handaxe.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Off-Hand Attack (Melee)](https://bg3.wiki/wiki/Off-Hand_Attack_(Melee)) (Bonus Action) – [Handaxe](https://bg3.wiki/wiki/Handaxe)
+[Off-Hand Attack (Melee)](../features/actions/off-hand-attack-melee.md) (Bonus Action) – [Handaxe](../equipment/weapons/handaxe.md)
 
 Make a melee attack with your off-hand weapon.
 
@@ -278,15 +278,15 @@ Make a melee attack with your off-hand weapon.
 
 ### Loot
 
-- [Handaxe](https://bg3.wiki/wiki/Handaxe) - 2x
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
-- [Torch](https://bg3.wiki/wiki/Torch)
+- [Handaxe](../equipment/weapons/handaxe.md) - 2x
+- [Plate Armour](../equipment/armour/plate-armour.md)
+- [Torch](../equipment/weapons/torch.md)
 
 ### Allies
 
-- [Bully Gal Vharranne](https://bg3.wiki/wiki/Vharranne)
-- [Churg Elvek](https://bg3.wiki/wiki/Churg_Elvek)
-- [Dart Dirtwood](https://bg3.wiki/wiki/Dart_Dirtwood)
-- [Imprudence](https://bg3.wiki/wiki/Imprudence)
-- [Nobster](https://bg3.wiki/wiki/Nobster)
-- [Ruffian Ormo](https://bg3.wiki/wiki/Ormo)
+- [Bully Gal Vharranne](vharranne.md)
+- [Churg Elvek](churg-elvek.md)
+- [Dart Dirtwood](dart-dirtwood.md)
+- [Imprudence](imprudence.md)
+- [Nobster](nobster.md)
+- [Ruffian Ormo](ormo.md)

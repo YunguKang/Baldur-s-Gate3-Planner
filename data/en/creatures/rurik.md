@@ -24,7 +24,7 @@ wiki_categories:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-| [Cut Content](https://bg3.wiki/wiki/Cut_and_unimplemented_content) | [Backgrounds](https://bg3.wiki/wiki/Backgrounds/Cut_content) | [Spells](https://bg3.wiki/wiki/Spells/Cut_content) | [Helia](https://bg3.wiki/wiki/Helia) | [Nerela](https://bg3.wiki/wiki/Nerela) | [Nightsong](https://bg3.wiki/wiki/Aylin/Cut_content) | [Rugan](https://bg3.wiki/wiki/Rugan/Cut_content) | Rurik | [Shadowheart](https://bg3.wiki/wiki/Shadowheart/Cut_content) |
+| [Cut Content](../meta/cut-and-unimplemented-content.md) | [Backgrounds](../meta/backgrounds-cut-content.md) | [Spells](../meta/spells-cut-content.md) | [Helia](helia.md) | [Nerela](nerela.md) | [Nightsong](aylin-cut-content.md) | [Rugan](../meta/rugan-cut-content.md) | Rurik | [Shadowheart](shadowheart-cut-content.md) |
 |---|---|---|---|---|---|---|---|---|
 
 ## Rurik
@@ -41,27 +41,27 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Class
 
-[Rogue](https://bg3.wiki/wiki/Rogue)
+[Rogue](../classes/rogue.md)
 
 ### Subclass
 
-[Thief](https://bg3.wiki/wiki/Thief)
+[Thief](../classes/subclasses/thief.md)
 
 - Balanced
 
@@ -105,11 +105,11 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Fast Hands**](https://bg3.wiki/wiki/Fast_Hands)Gain an extra [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Second-Story Work: Falling**](https://bg3.wiki/wiki/Second-Story_Work:_Falling)You've mastered the art of falling and gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Falling damage](https://bg3.wiki/wiki/Falling_damage).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Second-Story Work: Falling**](../features/passive/second-story-work-falling.md)You've mastered the art of falling and gain [Resistance](../core-rules/resistances.md) to [Falling damage](../core-rules/falling-damage.md).
 
 ## Technical
 
@@ -133,10 +133,10 @@ Male
 
 `DEN_Refugee`
 
-**Rurik** was a [Dwarf](https://bg3.wiki/wiki/Dwarf) [Rogue](https://bg3.wiki/wiki/Rogue) located outside the [Risen Road Toll House](https://bg3.wiki/wiki/The_Risen_Road#Toll_House), in [Early Access](https://bg3.wiki/wiki/Early_Access).
+**Rurik** was a [Dwarf](../races/dwarf.md) [Rogue](../classes/rogue.md) located outside the [Risen Road Toll House](../locations/the-risen-road.md), in [Early Access](../meta/early-access.md).
 
 ## Involvement
 
-Rurik was one of [Anders'](https://bg3.wiki/wiki/Anders) companions in the [Risen Road Toll House](https://bg3.wiki/wiki/The_Risen_Road#Toll_House), who are hunting Karlach.
+Rurik was one of [Anders'](anders.md) companions in the [Risen Road Toll House](../locations/the-risen-road.md), who are hunting Karlach.
 
-If the party entered combat with Anders, Rurik would join the fight and defend him. Rurik was a [Thief](https://bg3.wiki/wiki/Thief) Rogue and carried a [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb) with him.
+If the party entered combat with Anders, Rurik would join the fight and defend him. Rurik was a [Thief](../classes/subclasses/thief.md) Rogue and carried a [Smokepowder Bomb](../items/consumables/smokepowder-bomb.md) with him.

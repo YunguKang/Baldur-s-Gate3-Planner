@@ -56,7 +56,7 @@ Female
 
 ### Faction
 
-[Zhentarim](https://bg3.wiki/wiki/Zhentarim)
+[Zhentarim](../lore/zhentarim.md)
 
 ## Stats
 
@@ -137,7 +137,7 @@ Female
 ## Features
 
 - [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
 - [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
 - [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
@@ -195,7 +195,7 @@ Female
 ## Features
 
 - [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
 - [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
 - [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
@@ -253,7 +253,7 @@ Female
 ## Features
 
 - [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
 - [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
 - [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
@@ -280,7 +280,7 @@ Female
 
 `GOB_Quartermaster`
 
-**Roah Moonglow** is a halfling [Trader](../core-rules/traders.md) and member of the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) who first appears in the [Shattered Sanctum](../locations/shattered-sanctum.md) within the [Goblin Camp](../locations/goblin-camp.md).
+**Roah Moonglow** is a halfling [Trader](../core-rules/traders.md) and member of the [Zhentarim](../lore/zhentarim.md) who first appears in the [Shattered Sanctum](../locations/shattered-sanctum.md) within the [Goblin Camp](../locations/goblin-camp.md).
 
 > “ Hm. Are you, by any chance, the bad smell that followed me up from the sewer? „
 
@@ -292,11 +292,11 @@ Female
 
 Roah is an unscrupulous trader who has come to the goblin camp with the intention of buying goblin prisoners as slaves and selling Smokepowder. She is disappointed that the goblins are no longer willing to sell their prisoners, since they are now sending them to [Moonrise Towers](../locations/moonrise-towers.md). She is more than willing to trade with the party, if they have coin.
 
-Roah is west of the central chamber of the [Shattered Sanctum](../locations/shattered-sanctum.md) at X: 275 Y: -29, and is accompanied by her bodyguards, [Erna](https://bg3.wiki/wiki/Erna) and [Yerle](https://bg3.wiki/wiki/Yerle).
+Roah is west of the central chamber of the [Shattered Sanctum](../locations/shattered-sanctum.md) at X: 275 Y: -29, and is accompanied by her bodyguards, [Erna](erna.md) and [Yerle](yerle.md).
 
-If the party recognizes Roah as a member of the Zhentarim, and [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment) has already been completed, it is possible to bring this up with her and receive the same "friend of the family" discount [Brem](https://bg3.wiki/wiki/Brem) provides after that quest.
+If the party recognizes Roah as a member of the Zhentarim, and [Find the Missing Shipment](../quests/find-the-missing-shipment.md) has already been completed, it is possible to bring this up with her and receive the same "friend of the family" discount [Brem](brem.md) provides after that quest.
 
-However, if the party attacked and killed everyone in the [Zhentarim Basement](../locations/zhentarim-basement.md), regardless of whether they have completed [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment) they instead have the option of bringing up the killings in conversation with Roah. If they do, Roah reacts (understandably) negatively and allows the character one last opportunity to trade with her. Subsequent attempts to trade are rebuffed with a threat of reprisals by the Zhentarim, although other party members may still trade with her normally.
+However, if the party attacked and killed everyone in the [Zhentarim Basement](../locations/zhentarim-basement.md), regardless of whether they have completed [Find the Missing Shipment](../quests/find-the-missing-shipment.md) they instead have the option of bringing up the killings in conversation with Roah. If they do, Roah reacts (understandably) negatively and allows the character one last opportunity to trade with her. Subsequent attempts to trade are rebuffed with a threat of reprisals by the Zhentarim, although other party members may still trade with her normally.
 
 If Roah is killed in [Act One](../quests/acts/act-one.md), the party misses out on purchasing items from her shop in [Act Two](../quests/acts/act-two.md).
 
@@ -556,11 +556,11 @@ Lucretia of the Zhentarim
 - [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
 - [**Reliable Talent**](../features/passive/reliable-talent.md)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](../core-rules/abilities.md) you are [Proficient](../core-rules/proficiency.md) with, the lowest result you can roll on the die is 10.
 
-If Roah survives to [Act Three](../quests/acts/act-three.md) she moves to the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern) of the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) and is making a deal with ['Jaheira'](https://bg3.wiki/wiki/Jaheira_(doppelganger)), after the party has first encountered [Minsc](minsc.md) in [The Counting House](../locations/the-counting-house.md). Although she is part of the ensuing battle, she flees from the sewers if not immediately killed.
+If Roah survives to [Act Three](../quests/acts/act-three.md) she moves to the [Abandoned Cistern](../locations/abandoned-cistern.md) of the [Lower City Sewers](../locations/lower-city-sewers.md) and is making a deal with ['Jaheira'](jaheira-doppelganger.md), after the party has first encountered [Minsc](minsc.md) in [The Counting House](../locations/the-counting-house.md). Although she is part of the ensuing battle, she flees from the sewers if not immediately killed.
 
 It is possible to trade with Roah during the Minsc dialogue preceeding the fight. Depending on the party's future choices, it might be the last opportunity to acquire her items. If she is killed, the 10,000 gold pilfered from the Bank Vault is in her inventory.
 
-At the [Guildhall](https://bg3.wiki/wiki/Guildhall), Roah and her Zhentarim attempt to stage a coup to replace [Nine-Fingers Keene](nine-fingers-keene.md) as leader of the Guild. After the battle, if Roah survives this conflict, she moves into the former Guild Master's office and resumes being a trader with her existing inventory. After she has assumed her new office, the first time Roah is spoken to, the party can cross her by taking over the Guild, which results in her and the surviving Zhentarim becoming hostile.
+At the [Guildhall](../locations/guildhall.md), Roah and her Zhentarim attempt to stage a coup to replace [Nine-Fingers Keene](nine-fingers-keene.md) as leader of the Guild. After the battle, if Roah survives this conflict, she moves into the former Guild Master's office and resumes being a trader with her existing inventory. After she has assumed her new office, the first time Roah is spoken to, the party can cross her by taking over the Guild, which results in her and the surviving Zhentarim becoming hostile.
 
 If Roah is dead, or dies prior to Act Three, she is replaced by [Friol](friol.md).
 
@@ -589,7 +589,7 @@ In [Moonrise Towers](../locations/moonrise-towers.md), Roah sells these new item
 
 - [Armour of Devotion](../equipment/armour/armour-of-devotion.md)
 - [Drakethroat Glaive](../equipment/weapons/drakethroat-glaive.md)
-- [Gloves of Crushing](https://bg3.wiki/wiki/Gloves_of_Crushing)
+- [Gloves of Crushing](../equipment/handwear/gloves-of-crushing.md)
 - [Marksmanship Hat](../equipment/headwear/marksmanship-hat.md)
 - [Ne'er Misser](../equipment/weapons/neer-misser.md)
 - [Poisoner's Ring](../equipment/rings/poisoners-ring.md)
@@ -653,14 +653,14 @@ Insult a creature: it has [Disadvantage](../core-rules/advantage.md) on its next
 
 ### Loot
 
-- [Intricate Key](https://bg3.wiki/wiki/Intricate_Key)
-- [Scroll of Fire Bolt](https://bg3.wiki/wiki/Scroll_of_Fire_Bolt)
-- [Scroll of Ray of Frost](https://bg3.wiki/wiki/Scroll_of_Ray_of_Frost)
-- [Temple Trader's Key](https://bg3.wiki/wiki/Temple_Trader's_Key)
+- [Intricate Key](../items/other/intricate-key.md)
+- [Scroll of Fire Bolt](../items/consumables/scroll-of-fire-bolt.md)
+- [Scroll of Ray of Frost](../items/consumables/scroll-of-ray-of-frost.md)
+- [Temple Trader's Key](../items/other/temple-traders-key.md)
 
 ## Idle banter
 
-Roah is occassionally approached by [Klagga](https://bg3.wiki/wiki/Klagga) in [Act One](../quests/acts/act-one.md)
+Roah is occassionally approached by [Klagga](klagga.md) in [Act One](../quests/acts/act-one.md)
 
 [1]
 
@@ -700,20 +700,20 @@ Inside Moonrise Towers, Roah has idle exchanges with her guards.
 [2]
 
 -
-  - **Erna**: [That bugbear](https://bg3.wiki/wiki/Lann_Tarv) keeps looking over, I'll feed him his own loincloth.
+  - **Erna**: [That bugbear](lann-tarv.md) keeps looking over, I'll feed him his own loincloth.
 -
   - **Roah Moonglow**: These are our allies, Erna. I'll handle the diplomacy, you just keep looking pretty.
 
 ## Related Literature
 
-- [Keep an Eye on Rugan](https://bg3.wiki/wiki/Keep_an_Eye_on_Rugan)
-- [Observation Notes](https://bg3.wiki/wiki/Observation_Notes)
-- [Postmaster Shipment Enquiry](https://bg3.wiki/wiki/Postmaster_Shipment_Enquiry)
+- [Keep an Eye on Rugan](../items/books/keep-an-eye-on-rugan.md)
+- [Observation Notes](../items/books/observation-notes.md)
+- [Postmaster Shipment Enquiry](../items/books/postmaster-shipment-enquiry.md)
 
 ## Related Quests
 
-- [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke)
-- [Return Rakath's Gold](https://bg3.wiki/wiki/Return_Rakath's_Gold)
+- [Aid the Underduke](../quests/aid-the-underduke.md)
+- [Return Rakath's Gold](../quests/return-rakaths-gold.md)
 - [The High Harper](../quests/the-high-harper.md)
 
 ## Notes and references

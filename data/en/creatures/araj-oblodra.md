@@ -130,7 +130,7 @@ House Oblodra of Menzoberranzan (defunct)
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Explorer Difficulty Stats
@@ -188,7 +188,7 @@ House Oblodra of Menzoberranzan (defunct)
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Tactician Difficulty Stats
@@ -246,7 +246,7 @@ House Oblodra of Menzoberranzan (defunct)
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Technical
@@ -275,7 +275,7 @@ House Oblodra of Menzoberranzan (defunct)
 
 > “ It is said all House Oblodra perished when our estate was cast into the Clawrift. I am its last living daughter. Now the abyssal gulch in the heart of Menzoberranzan where our House was thrown is but an amusement. „
 
-— Araj Oblodra, in [Glory to the House of Oblodra](https://bg3.wiki/wiki/Glory_to_the_House_of_Oblodra)
+— Araj Oblodra, in [Glory to the House of Oblodra](../items/books/glory-to-the-house-of-oblodra.md)
 
 ## Overview
 
@@ -285,7 +285,7 @@ While Araj at first feigns the part of a studious researcher and alchemist, she 
 
 ### History
 
-Araj Oblodra is a daughter of the now-defunct [House Oblodra](https://forgottenrealms.fandom.com/wiki/House_Oblodra). [Over a century ago](https://bg3.wiki/wiki/Timeline), an alliance of rival drow in the city of [Menzoberranzan](https://forgottenrealms.fandom.com/wiki/Menzoberranzan) destroyed her House, due to their association with psionics and [mind flayers](https://bg3.wiki/wiki/Mind_flayers) before and during the [Time of Troubles](https://forgottenrealms.fandom.com/wiki/Time_of_Troubles), among many other crimes.[2]
+Araj Oblodra is a daughter of the now-defunct [House Oblodra](https://forgottenrealms.fandom.com/wiki/House_Oblodra). [Over a century ago](../lore/timeline.md), an alliance of rival drow in the city of [Menzoberranzan](https://forgottenrealms.fandom.com/wiki/Menzoberranzan) destroyed her House, due to their association with psionics and [mind flayers](https://bg3.wiki/wiki/Mind_flayers) before and during the [Time of Troubles](https://forgottenrealms.fandom.com/wiki/Time_of_Troubles), among many other crimes.[2]
 
 Few survived the House's destruction and, as Araj believes herself to be the last remaining daughter of Oblodra, she yearns to reinstate the House to its former glory.
 
@@ -315,7 +315,7 @@ Each character can give blood only once, incurring 1d3 damage in the process. As
 
 Unlike normal elixirs, Araj's blood-draw elixir effects are *not* replaced when a character consumes a second elixir. The half-elven version is not a true elixir at all, as it does not impart a long-lasting condition, but is instead a single-use healing consumable.
 
-However, after consuming a blood-draw elixir and taking a long rest, the character receives the condition [Blood-draw Sickness](https://bg3.wiki/wiki/Blood-draw_Sickness), which causes a -1 to all dice rolls until another long rest.
+However, after consuming a blood-draw elixir and taking a long rest, the character receives the condition [Blood-draw Sickness](../conditions/blood-draw-sickness.md), which causes a -1 to all dice rolls until another long rest.
 
 Upon first speaking with Araj (and if Astarion is not in the party)
 
@@ -353,7 +353,7 @@ If Araj speaks with Astarion, she excitedly asks that he bite her, so she may st
 
 Astarion is loath to do so and, if asked, privately notes to the player character there is something deeply wrong with Araj's blood.
 
-If the player character's approval with Astarion is high enough (in some conversation options where he is presented with a choice in the matter) or if he is told to do so anyway - despite his objections, Astarion gives in to Araj's desires. However, he literally retches after doing so and feels used, resulting in [-3 disapproval](https://bg3.wiki/wiki/Astarion/approval#Act_Two_2) and a camp scene which impacts a [romance](https://bg3.wiki/wiki/Astarion/Romance) between him and the player character, if one exists.
+If the player character's approval with Astarion is high enough (in some conversation options where he is presented with a choice in the matter) or if he is told to do so anyway - despite his objections, Astarion gives in to Araj's desires. However, he literally retches after doing so and feels used, resulting in [-3 disapproval](https://bg3.wiki/wiki/Astarion/approval#Act_Two_2) and a camp scene which impacts a [romance](../characters/subpages/astarion-romance.md) between him and the player character, if one exists.
 
 There are no other consequences to Astarion obliging the request, regardless of how foul Araj's blood seems to be.
 
@@ -380,15 +380,15 @@ Araj can act as a trader in Act Three as well, primarily retaining her inventory
 
 #### Mysterious Potion
 
-When talking to Araj again inside the shop, she encourages the player character to drink her newly brewed [potion](https://bg3.wiki/wiki/Mysterious_Potion): Formula Gruna. Most companions (except Minthara and Minsc) urge the player character not to drink it. If the player character refuses to drink, Araj does not become hostile at this stage, but does not act as a trader until they agree.
+When talking to Araj again inside the shop, she encourages the player character to drink her newly brewed [potion](../items/consumables/mysterious-potion.md): Formula Gruna. Most companions (except Minthara and Minsc) urge the player character not to drink it. If the player character refuses to drink, Araj does not become hostile at this stage, but does not act as a trader until they agree.
 
 Once the interacting party member accepts the potion, Araj is impatient to see the results. She interjects if they move to leave the shop without imbibing the potion. If refused or her formula is destroyed, she turns hostile. However, if the interacting party member leaves without Araj noticing and speaks with her later, she does not become hostile,[*verify*] as subsequent dialogue options do not mention outright refusal, which is what causes her to attack.
 
-Drinking the potion deals 1d4 [Slashing](../core-rules/damage-types/slashing.md) damage to the character and triggers a small explosion around them. The imbibing character then gains the permanent [Unstable Blood](../features/passive/unstable-blood.md) feature, causing them to bleed [Unstable Blood](https://bg3.wiki/wiki/Unstable_Blood_(surface)) surfaces when they are hurt. When these surfaces are exposed to flame, they explode and turn into [Fire](../core-rules/surfaces/fire-surface.md) surfaces. If the party succeeds in leaving the shop without Araj noticing, any character can drink her potion, immediately exploding afterwards and gaining the unstable blood feature.
+Drinking the potion deals 1d4 [Slashing](../core-rules/damage-types/slashing.md) damage to the character and triggers a small explosion around them. The imbibing character then gains the permanent [Unstable Blood](../features/passive/unstable-blood.md) feature, causing them to bleed [Unstable Blood](../core-rules/surfaces/unstable-blood-surface.md) surfaces when they are hurt. When these surfaces are exposed to flame, they explode and turn into [Fire](../core-rules/surfaces/fire-surface.md) surfaces. If the party succeeds in leaving the shop without Araj noticing, any character can drink her potion, immediately exploding afterwards and gaining the unstable blood feature.
 
 When Araj is spoken with next, she is excited with the results, having no qualms at putting the character's life to risk. She giddily deems the character the world's first *"detonative exsanguinator"*. She then offers to provide another explosive in exchange for a nominal fee: another blood donation.
 
-Agreeing to donate blood again causes the character to take 2 damage, but gain a [Sanguine Explosive](https://bg3.wiki/wiki/Sanguine_Explosive). As with the previous refusal, she becomes hostile if denied her request to donate more blood.
+Agreeing to donate blood again causes the character to take 2 damage, but gain a [Sanguine Explosive](../items/consumables/sanguine-explosive.md). As with the previous refusal, she becomes hostile if denied her request to donate more blood.
 
 Donating blood to Araj in [Act Three](../quests/acts/act-three.md) awards the [Innovations in Volatility](../backgrounds/soldier.md) inspiration to party members with the [Soldier](../backgrounds/soldier.md) background.
 
@@ -396,15 +396,15 @@ Thereafter, Araj acts as a trader and additionally can accept one blood donation
 
 #### Crimson Draughts
 
-Araj's shop [Crimson Draughts](../locations/crimson-draughts.md) is her apothecary in Lower City – seemingly for some time before the events of the game. Araj has been operating what appears to be a legitimate business selling potions to infirm citizens. However, [a note found inside](https://bg3.wiki/wiki/HELP) Crimson Draughts' mailbox reveals the drow alchemist has been swapping some orders with her own tinctures, causing horrific injuries.
+Araj's shop [Crimson Draughts](../locations/crimson-draughts.md) is her apothecary in Lower City – seemingly for some time before the events of the game. Araj has been operating what appears to be a legitimate business selling potions to infirm citizens. However, [a note found inside](../items/books/help-2.md) Crimson Draughts' mailbox reveals the drow alchemist has been swapping some orders with her own tinctures, causing horrific injuries.
 
-Downstairs, untouched by the explosions, [Glory to the House of Oblodra](https://bg3.wiki/wiki/Glory_to_the_House_of_Oblodra) reveals the true purpose of her research: she intends to resurrect an army of the dead and reinstate the defunct House Oblodra. And, if rebuffed, to use explosives to kill all in the Drow city of [Menzoberranzan](https://forgottenrealms.fandom.com/wiki/Menzoberranzan) and rule as queen over an undead populace.
+Downstairs, untouched by the explosions, [Glory to the House of Oblodra](../items/books/glory-to-the-house-of-oblodra.md) reveals the true purpose of her research: she intends to resurrect an army of the dead and reinstate the defunct House Oblodra. And, if rebuffed, to use explosives to kill all in the Drow city of [Menzoberranzan](https://forgottenrealms.fandom.com/wiki/Menzoberranzan) and rule as queen over an undead populace.
 
-Whether through [lockpicking](../core-rules/skills/sleight-of-hand.md) or using the [key](https://bg3.wiki/wiki/Crimson_Draughts'_Hatch_Key) nearby, venturing into the shop's basement reveals Araj's small laboratory. Makeshift cells contain the remains of less-than-voluntary participants, with humans and beasts chained to the wall or mutilated. The butchered corpse of a [Spectator](spectator.md) is near her research table. However, the laboratory also contains multiple [alchemical](../core-rules/alchemy.md) ingredients, including rare ones.
+Whether through [lockpicking](../core-rules/skills/sleight-of-hand.md) or using the [key](../items/other/crimson-draughts-hatch-key.md) nearby, venturing into the shop's basement reveals Araj's small laboratory. Makeshift cells contain the remains of less-than-voluntary participants, with humans and beasts chained to the wall or mutilated. The butchered corpse of a [Spectator](spectator.md) is near her research table. However, the laboratory also contains multiple [alchemical](../core-rules/alchemy.md) ingredients, including rare ones.
 
 ### Epilogue
 
-If the player character donates blood in Moonrise Towers and the Lower City, drinks the [Mysterious Potion](https://bg3.wiki/wiki/Mysterious_Potion) and donates blood again, Araj then leaves a [note](https://bg3.wiki/wiki/Letter_from_Araj) in the [Chest of Grateful Words](https://bg3.wiki/wiki/Chest_of_Grateful_Words) during the [Epilogue](https://bg3.wiki/wiki/Epilogue). She reveals she has begun the process of, quite literally, "resurrecting the glorious House Oblodra."
+If the player character donates blood in Moonrise Towers and the Lower City, drinks the [Mysterious Potion](../items/consumables/mysterious-potion.md) and donates blood again, Araj then leaves a [note](../items/books/letter-from-araj.md) in the [Chest of Grateful Words](../items/other/chest-of-grateful-words.md) during the [Epilogue](../quests/acts/epilogue.md). She reveals she has begun the process of, quite literally, "resurrecting the glorious House Oblodra."
 
 ## Notable items sold
 
@@ -499,16 +499,16 @@ You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the tar
 - [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
 - [Leather Armour](../equipment/armour/leather-armour.md)
 - [Potion of Invisibility](../items/consumables/potion-of-invisibility.md)
-- [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb)
+- [Smokepowder Bomb](../items/consumables/smokepowder-bomb.md)
 
 ## Related literature
 
-- [A Breakthrough at Last](https://bg3.wiki/wiki/A_Breakthrough_at_Last)
-- [Enver... Is your blood sweet?](https://bg3.wiki/wiki/Enver..._Is_your_blood_sweet%3F)
-- [Glory to the House of Oblodra](https://bg3.wiki/wiki/Glory_to_the_House_of_Oblodra)
-- [HELP](https://bg3.wiki/wiki/HELP)
-- [Letter from Araj](https://bg3.wiki/wiki/Letter_from_Araj)
-- [Open Investigation](https://bg3.wiki/wiki/Open_Investigation)
+- [A Breakthrough at Last](../items/books/a-breakthrough-at-last.md)
+- [Enver... Is your blood sweet?](../items/books/enver-is-your-blood-sweet.md)
+- [Glory to the House of Oblodra](../items/books/glory-to-the-house-of-oblodra.md)
+- [HELP](../items/books/help-2.md)
+- [Letter from Araj](../items/books/letter-from-araj.md)
+- [Open Investigation](../items/books/open-investigation.md)
 
 ## Notes and references
 
@@ -517,7 +517,7 @@ You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the tar
 3. ↑ Dialogue file: [Act2/MoonriseTowers/MOO_InfernalVendor](https://dialog.moxifer.com/dialog/Act2/MoonriseTowers/MOO_InfernalVendor.html)
 4. ↑ If Astarion is in the party upon first speaking with Araj, the conversation option for the History check does not appear (unless a drow character is the first to speak) and, by extension, Araj does not additionally offer gold in exchange for blood, unless her secret is uncovered in subsequent conversation.
 5. ↑ Although none of the [hirelings](../core-rules/hirelings.md) are infected with Illithid tadpoles, they are nonetheless able to donate blood and receive both gold and an elixir for their [racial](../races/races.md) type.
-6. ↑ [A Breakthrough at Last](https://bg3.wiki/wiki/A_Breakthrough_at_Last).
+6. ↑ [A Breakthrough at Last](../items/books/a-breakthrough-at-last.md).
 7. ↑ Araj is referred to as an "Infernal Merchant" and demon in the games files.
 8. ↑ As of Hotfix 21, in Moonrise Towers, Araj does not become hostile if she catches a party member pickpocketing.
 9. ↑ Dialogue file: [Companions/Origin_Moments/MOO_InfernalVendor_OM_Astarion_COM](https://dialog.moxifer.com/dialog/Companions/Origin_Moments/MOO_InfernalVendor_OM_Astarion_COM.html)

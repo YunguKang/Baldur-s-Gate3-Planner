@@ -38,7 +38,7 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
@@ -56,7 +56,7 @@ Female
 
 ### Archetype
 
-[Flaming Fist Guisarmier](https://bg3.wiki/wiki/Flaming_Fist_Guisarmier)
+[Flaming Fist Guisarmier](flaming-fist-guisarmier.md)
 
 ### Class
 
@@ -126,7 +126,7 @@ Female
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
 
 ## Explorer Difficulty Stats
 
@@ -184,7 +184,7 @@ Female
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
 
 ## Tactician Difficulty Stats
 
@@ -242,7 +242,7 @@ Female
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
 
 ## Technical
 
@@ -266,7 +266,7 @@ Female
 
 `PLA_Tavern_Paladin`
 
-**Yeva** is a [human](../races/human.md) [fighter](../classes/fighter.md) and a Gauntlet of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). She can be encountered in [Act One](../quests/acts/act-one.md) and [Act Two](../quests/acts/act-two.md) of the game.
+**Yeva** is a [human](../races/human.md) [fighter](../classes/fighter.md) and a Gauntlet of the [Flaming Fist](../lore/flaming-fist.md). She can be encountered in [Act One](../quests/acts/act-one.md) and [Act Two](../quests/acts/act-two.md) of the game.
 
 ## Involvement
 
@@ -276,13 +276,13 @@ Female
 
 — Yeva
 
-Yeva can be first encountered in [Act One](../quests/acts/act-one.md), on the [Risen Road](../locations/the-risen-road.md), struggling to get inside the burning building of the [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) inn together with her subordinates [Fist Recruit Aelis](https://bg3.wiki/wiki/Aelis_(Fist_Recruit)), [Fist Recruit Ito](https://bg3.wiki/wiki/Ito), [Fist Recruit Pavel](https://bg3.wiki/wiki/Pavel) and [Fist Recruit Tristan](https://bg3.wiki/wiki/Tristan). [Gauntlet Dain](https://bg3.wiki/wiki/Dain) and [Fist Recruit Ephren](https://bg3.wiki/wiki/Ephren) are also present but do not take part in the rescue activity. As the inn burns after being razed by a horde of [goblins](../races/goblin.md) and [drow](../races/drow.md), Yeva attempts to push through the blocked main door to no avail. If spoken to, she explains they are trying to save [Duke Ravengard](ulder-ravengard.md), who might still be trapped inside. If [Wyll](wyll.md) is in the party (or played as an origin), he recognizes the name at once, but Yeva does not react, dedicated to current task.
+Yeva can be first encountered in [Act One](../quests/acts/act-one.md), on the [Risen Road](../locations/the-risen-road.md), struggling to get inside the burning building of the [Waukeen's Rest](../locations/waukeens-rest.md) inn together with her subordinates [Fist Recruit Aelis](aelis-fist-recruit.md), [Fist Recruit Ito](ito.md), [Fist Recruit Pavel](pavel.md) and [Fist Recruit Tristan](tristan.md). [Gauntlet Dain](dain.md) and [Fist Recruit Ephren](ephren.md) are also present but do not take part in the rescue activity. As the inn burns after being razed by a horde of [goblins](../races/goblin.md) and [drow](../races/drow.md), Yeva attempts to push through the blocked main door to no avail. If spoken to, she explains they are trying to save [Duke Ravengard](ulder-ravengard.md), who might still be trapped inside. If [Wyll](wyll.md) is in the party (or played as an origin), he recognizes the name at once, but Yeva does not react, dedicated to current task.
 
 A party member can step in and aid the Fists by crushing the door with a DC 10 [Strength](../core-rules/abilities/strength.md) [Check](../core-rules/abilities.md). Obeying Yeva's order grants the [Chain of Command](../backgrounds/soldier.md) inspiration to characters with [Soldier](../backgrounds/soldier.md) background. If successful, Yeva and other members of the squad run to the second floor, where Florrick can be heard shouting for help.
 
-If freed, Florrick, along with Yeva and her Fists, immediately descends and goes outside. Florrick then announces to the Fists that Grand Duke Ravengard has been taken by the drow westward, and personally orders Yeva to report to the Manip (likely [Shuurga](https://bg3.wiki/wiki/Shuurga) or [Vidor](https://bg3.wiki/wiki/Vidor)) for reinforcements.
+If freed, Florrick, along with Yeva and her Fists, immediately descends and goes outside. Florrick then announces to the Fists that Grand Duke Ravengard has been taken by the drow westward, and personally orders Yeva to report to the Manip (likely [Shuurga](shuurga.md) or [Vidor](vidor.md)) for reinforcements.
 
-Upon receiving their orders, Yeva, along with her subordinates and [Gauntlet Dain](https://bg3.wiki/wiki/Dain), run to begin the task assigned, away from the inn. Yeva is the only one of them who may be encountered in the game later.
+Upon receiving their orders, Yeva, along with her subordinates and [Gauntlet Dain](dain.md), run to begin the task assigned, away from the inn. Yeva is the only one of them who may be encountered in the game later.
 
 ### Act Two
 
@@ -290,15 +290,15 @@ Upon receiving their orders, Yeva, along with her subordinates and [Gauntlet Dai
 
 — Yeva, if freed from the mind flayer pod
 
-Near the end of the [Act Two](../quests/acts/act-two.md), Yeva can be met again in the [Mind Flayer Colony](../locations/mind-flayer-colony.md), imprisoned in a [pod](https://bg3.wiki/wiki/Mind_Flayer_Pod) within the [Tadpoling Centre](https://bg3.wiki/wiki/Tadpoling_Centre). Upon interacting with the Neural Apparatus controlling the pods, it is revealed that Yeva has been captured and consigned to future transformation and – along with [Zevlor](zevlor.md) and [Manip Shuurga](https://bg3.wiki/wiki/Shuurga) – has been imprisoned in one of several pods around the room.
+Near the end of the [Act Two](../quests/acts/act-two.md), Yeva can be met again in the [Mind Flayer Colony](../locations/mind-flayer-colony.md), imprisoned in a [pod](../world/mind-flayer-pod.md) within the [Tadpoling Centre](../locations/tadpoling-centre.md). Upon interacting with the Neural Apparatus controlling the pods, it is revealed that Yeva has been captured and consigned to future transformation and – along with [Zevlor](zevlor.md) and [Manip Shuurga](shuurga.md) – has been imprisoned in one of several pods around the room.
 
-Choosing to release Yeva and other pod captives immediately leads to a battle with several victims already transformed into [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)) and all [Intellect Devourers](intellect-devourer.md) that spot the fight. If she survives, Yeva thanks the party and explains that she and her squad were defeated in their attempt to rescue Ulder Ravengard. She also confirms that the Duke was still human, alive and unbowed when she last saw him. Yeva then presumably escapes the colony with Zevlor and Shuurga, and is never seen again.
+Choosing to release Yeva and other pod captives immediately leads to a battle with several victims already transformed into [Mind Flayers](mind-flayer-creature.md) and all [Intellect Devourers](intellect-devourer.md) that spot the fight. If she survives, Yeva thanks the party and explains that she and her squad were defeated in their attempt to rescue Ulder Ravengard. She also confirms that the Duke was still human, alive and unbowed when she last saw him. Yeva then presumably escapes the colony with Zevlor and Shuurga, and is never seen again.
 
 ## Combat
 
 ### Attacks and actions
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die) – [Svartlebee's Woundseeker](../equipment/weapons/svartlebees-woundseeker.md)
+[Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md) (Action + Superiority Die) – [Svartlebee's Woundseeker](../equipment/weapons/svartlebees-woundseeker.md)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
@@ -312,7 +312,7 @@ Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (Action + Superiority Die) – [Svartlebee's Woundseeker](../equipment/weapons/svartlebees-woundseeker.md)
+[Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md) (Action + Superiority Die) – [Svartlebee's Woundseeker](../equipment/weapons/svartlebees-woundseeker.md)
 
 Possibly [Frighten](../conditions/frightened.md) your target. They'll have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md) and be unable to move.
 
@@ -320,13 +320,13 @@ Possibly [Frighten](../conditions/frightened.md) your target. They'll have [Disa
 - Range: Normal weapon range
 - Recharge: Per combat
 
-[Riposte](https://bg3.wiki/wiki/Riposte) (Reaction + Superiority Die) – [Svartlebee's Woundseeker](../equipment/weapons/svartlebees-woundseeker.md)
+[Riposte](../features/actions/riposte.md) (Reaction + Superiority Die) – [Svartlebee's Woundseeker](../equipment/weapons/svartlebees-woundseeker.md)
 
 Retaliate with a formidable strike when a creature misses you with a melee attack.
 
 - Range: 2 m (7 ft)
 
-[Trip Attack (Melee)](https://bg3.wiki/wiki/Trip_Attack_(Melee)) (Action + Superiority Die) – [Svartlebee's Woundseeker](../equipment/weapons/svartlebees-woundseeker.md)
+[Trip Attack (Melee)](../features/actions/trip-attack-melee.md) (Action + Superiority Die) – [Svartlebee's Woundseeker](../equipment/weapons/svartlebees-woundseeker.md)
 
 A powerful attack that possibly knocks the target [Prone](../conditions/prone.md).
 
@@ -342,7 +342,7 @@ A powerful attack that possibly knocks the target [Prone](../conditions/prone.md
 
 ## Related quests
 
-- [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke)
+- [Rescue the Grand Duke](../quests/rescue-the-grand-duke.md)
 
 ## Notes
 

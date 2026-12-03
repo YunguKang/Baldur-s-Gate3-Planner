@@ -34,95 +34,95 @@ Bitch Queen<br>Queen of the Depths<br>Wavemother
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
-**Umberlee**, also known as the *Bitch Queen* or the *Wavemother*, is the cruel and capricious [goddess](https://bg3.wiki/wiki/Deities) of the seas. Umberlee cannot be selected as a deity by player character [Clerics](https://bg3.wiki/wiki/Cleric). Her domain is [Tempest](https://bg3.wiki/wiki/Tempest).
+**Umberlee**, also known as the *Bitch Queen* or the *Wavemother*, is the cruel and capricious [goddess](../lore/deities.md) of the seas. Umberlee cannot be selected as a deity by player character [Clerics](../classes/cleric.md). Her domain is [Tempest](https://bg3.wiki/wiki/Tempest).
 
 > “ And we all row! With the spray upon our necks, And we all row! With the spray upon our backs And we all row! With the sea beneath our feet, And the Bitch Queen stays the storm. „
 
-— [Shanties for the Bitch Queen](https://bg3.wiki/wiki/Shanties_for_the_Bitch_Queen)
+— [Shanties for the Bitch Queen](../items/books/shanties-for-the-bitch-queen.md)
 
 ## Overview
 
-Although seafarers regularly make offerings in her name, worship alone does not guarantee safety. Umberlee is the patron deity of [Kuo-toa](https://bg3.wiki/wiki/Kuo-toa) and [Sahuagin](https://bg3.wiki/wiki/Sahuagin), and the latter in particular are thought to carry out her will.
+Although seafarers regularly make offerings in her name, worship alone does not guarantee safety. Umberlee is the patron deity of [Kuo-toa](../races/kuo-toa.md) and [Sahuagin](sahuagin.md), and the latter in particular are thought to carry out her will.
 
-Umberlee is worshipped in the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House) in the city of Baldur's Gate. This temple is headed by [Allandra Grey](https://bg3.wiki/wiki/Allandra_Grey).
+Umberlee is worshipped in the [Water Queen's House](../locations/water-queens-house.md) in the city of Baldur's Gate. This temple is headed by [Allandra Grey](allandra-grey.md).
 
 ## Ranks of the Church of Umberlee
 
 From highest to lowest the ranks are
 
-- [Flood Tide](https://bg3.wiki/wiki/Allandra_Grey)
-- [Savage Seawind](https://bg3.wiki/wiki/Savage_Seawind)
-- [Dark Breaker](https://bg3.wiki/wiki/Dark_Breaker)
-- [Untaken](https://bg3.wiki/wiki/Untaken)
+- [Flood Tide](allandra-grey.md)
+- [Savage Seawind](savage-seawind.md)
+- [Dark Breaker](dark-breaker.md)
+- [Untaken](untaken.md)
 
 ## Related items
 
-- [Allandra's Whelm](https://bg3.wiki/wiki/Allandra%27s_Whelm) *(unobtainable)*
-- [Trident of the Waves](https://bg3.wiki/wiki/Trident_of_the_Waves)
-- [Wavemother's Boots](https://bg3.wiki/wiki/Wavemother%27s_Boots) *(unobtainable)*
-- [Wavemother's Cloak](https://bg3.wiki/wiki/Wavemother%27s_Cloak)
-- [Wavemother's Robe](https://bg3.wiki/wiki/Wavemother%27s_Robe)
-- [Wavemother's Sickle](https://bg3.wiki/wiki/Wavemother%27s_Sickle)
+- [Allandra's Whelm](../equipment/weapons/allandras-whelm.md) *(unobtainable)*
+- [Trident of the Waves](../equipment/weapons/trident-of-the-waves.md)
+- [Wavemother's Boots](../equipment/footwear/wavemothers-boots.md) *(unobtainable)*
+- [Wavemother's Cloak](../equipment/cloaks/wavemothers-cloak.md)
+- [Wavemother's Robe](../equipment/armour/wavemothers-robe.md)
+- [Wavemother's Sickle](../equipment/weapons/wavemothers-sickle.md)
 
 ## Related literature
 
-- [A Future (To Vilmina)](https://bg3.wiki/wiki/A_Future_(To_Vilmina))
-- [A Memory (To Vilmina)](https://bg3.wiki/wiki/A_Memory_(To_Vilmina))
-- [Acquisitions](https://bg3.wiki/wiki/Acquisitions)
-- [Ceremonial Practices for Initiate Umberlants](https://bg3.wiki/wiki/Ceremonial_Practices_for_Initiate_Umberlants)
-- [Counting the Conchs](https://bg3.wiki/wiki/Counting_the_Conchs)
-- [Night-Night, Pirate Ship](https://bg3.wiki/wiki/Night-Night,_Pirate_Ship)
-- [Sacred Shark Recipes](https://bg3.wiki/wiki/Sacred_Shark_Recipes)
-- [Shanties for the Bitch Queen](https://bg3.wiki/wiki/Shanties_for_the_Bitch_Queen)
-- [Submersible Memorandum](https://bg3.wiki/wiki/Submersible_Memorandum)
-- [Supplications to Umberlee](https://bg3.wiki/wiki/Supplications_to_Umberlee)
-- [The Sea Queen's Wrath](https://bg3.wiki/wiki/The_Sea_Queen%27s_Wrath)
+- [A Future (To Vilmina)](../items/books/a-future-to-vilmina.md)
+- [A Memory (To Vilmina)](../items/books/a-memory-to-vilmina.md)
+- [Acquisitions](../items/books/acquisitions.md)
+- [Ceremonial Practices for Initiate Umberlants](../items/books/ceremonial-practices-for-initiate-umberlants.md)
+- [Counting the Conchs](../items/books/counting-the-conchs.md)
+- [Night-Night, Pirate Ship](../items/books/night-night-pirate-ship.md)
+- [Sacred Shark Recipes](../items/books/sacred-shark-recipes.md)
+- [Shanties for the Bitch Queen](../items/books/shanties-for-the-bitch-queen.md)
+- [Submersible Memorandum](../items/books/submersible-memorandum.md)
+- [Supplications to Umberlee](../items/books/supplications-to-umberlee.md)
+- [The Sea Queen's Wrath](../items/books/the-sea-queens-wrath.md)
 
 ## Related characters
 
-- [Allandra Grey](https://bg3.wiki/wiki/Allandra_Grey)
-- [Avgarioletta](https://bg3.wiki/wiki/Avgarioletta)
-- [Captain Foharell](https://bg3.wiki/wiki/Foharell)
-- [Captain Goldwake](https://bg3.wiki/wiki/Goldwake)
-- [Dilgar Sneese](https://bg3.wiki/wiki/Dilgar_Sneese)
-- [Diomira Trellis](https://bg3.wiki/wiki/Diomira_Trellis)
-- [Doctor Fairwise](https://bg3.wiki/wiki/Fairwise)
-- [Drubella](https://bg3.wiki/wiki/Drubella)
-- [Elonia](https://bg3.wiki/wiki/Elonia)
-- [Fitzy Relma](https://bg3.wiki/wiki/Fitzy_Relma)
-- [Flan Hawser](https://bg3.wiki/wiki/Flan_Hawser)
-- [Gira](https://bg3.wiki/wiki/Gira)
-- [Glone](https://bg3.wiki/wiki/Glone)
-- [Holli Dylford](https://bg3.wiki/wiki/Holli_Dylford)
-- [Mikki Kori](https://bg3.wiki/wiki/Mikki_Kori)
-- [Norya Baker](https://bg3.wiki/wiki/Norya_Baker)
-- [Ohara Ohira](https://bg3.wiki/wiki/Ohara_Ohira)
-- [Padulla](https://bg3.wiki/wiki/Padulla)
-- [Raheni](https://bg3.wiki/wiki/Raheni)
-- [Sherrill](https://bg3.wiki/wiki/Sherrill)
-- [Star Stolitti](https://bg3.wiki/wiki/Star_Stolitti)
-- [Tinsy Ralpp](https://bg3.wiki/wiki/Tinsy_Ralpp)
-- [Vilmina](https://bg3.wiki/wiki/Vilmina)
-- [Zastreya](https://bg3.wiki/wiki/Zastreya)
+- [Allandra Grey](allandra-grey.md)
+- [Avgarioletta](avgarioletta.md)
+- [Captain Foharell](foharell.md)
+- [Captain Goldwake](goldwake.md)
+- [Dilgar Sneese](dilgar-sneese.md)
+- [Diomira Trellis](diomira-trellis.md)
+- [Doctor Fairwise](fairwise.md)
+- [Drubella](drubella.md)
+- [Elonia](elonia.md)
+- [Fitzy Relma](fitzy-relma.md)
+- [Flan Hawser](flan-hawser.md)
+- [Gira](gira.md)
+- [Glone](glone.md)
+- [Holli Dylford](holli-dylford.md)
+- [Mikki Kori](mikki-kori.md)
+- [Norya Baker](norya-baker.md)
+- [Ohara Ohira](ohara-ohira.md)
+- [Padulla](padulla.md)
+- [Raheni](raheni.md)
+- [Sherrill](sherrill.md)
+- [Star Stolitti](star-stolitti.md)
+- [Tinsy Ralpp](tinsy-ralpp.md)
+- [Vilmina](vilmina.md)
+- [Zastreya](zastreya.md)
 
 ## Related creatures
 
-- [Sahuagin](https://bg3.wiki/wiki/Sahuagin)
-- [Sahuagin Champion](https://bg3.wiki/wiki/Sahuagin_Champion)
-- [Sahuagin Hunter](https://bg3.wiki/wiki/Sahuagin_Hunter)
+- [Sahuagin](sahuagin.md)
+- [Sahuagin Champion](sahuagin-champion.md)
+- [Sahuagin Hunter](sahuagin-hunter.md)
 
 ## Related locations
 
-- [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House)
+- [Water Queen's House](../locations/water-queens-house.md)
 
 ## Related quests
 
-- [Avenge the Drowned](https://bg3.wiki/wiki/Avenge_the_Drowned)
+- [Avenge the Drowned](../quests/avenge-the-drowned.md)
 
 ## Quotes
 
 > “ Queen Umberlee, the sea Herself, I dash myself upon the rocks of your favour, Let me drink the brine of your glory deep into my lungs, Turn my skull to shell, my ribs to reef, To earn your blessing, And to spare me the wrath of your sahuagin. „
 
-— [Supplications to Umberlee](https://bg3.wiki/wiki/Supplications_to_Umberlee)
+— [Supplications to Umberlee](../items/books/supplications-to-umberlee.md)

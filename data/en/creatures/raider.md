@@ -28,23 +28,23 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Battle Master](https://bg3.wiki/wiki/Battle_Master)
+[Battle Master](../classes/subclasses/battle-master.md)
 
 - Balanced
 - Explorer
@@ -90,10 +90,10 @@ wiki_categories:
 
 ## Features
 
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Crossbow Expert: Wounding**](https://bg3.wiki/wiki/Crossbow_Expert:_Wounding)Your [Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Crossbow Expert: Wounding**](../features/passive/crossbow-expert-wounding.md)Your [Piercing Shot](../features/actions/piercing-shot.md) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -135,10 +135,10 @@ wiki_categories:
 
 ## Features
 
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Crossbow Expert: Wounding**](https://bg3.wiki/wiki/Crossbow_Expert:_Wounding)Your [Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Crossbow Expert: Wounding**](../features/passive/crossbow-expert-wounding.md)Your [Piercing Shot](../features/actions/piercing-shot.md) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -180,12 +180,12 @@ wiki_categories:
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Crossbow Expert: Wounding**](https://bg3.wiki/wiki/Crossbow_Expert:_Wounding)Your [Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Crossbow Expert: Wounding**](../features/passive/crossbow-expert-wounding.md)Your [Piercing Shot](../features/actions/piercing-shot.md) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 
 ## Technical
 
@@ -193,11 +193,11 @@ wiki_categories:
 
 `Githyanki_Raider`
 
-**Githyanki raiders** are a [class-like](https://bg3.wiki/wiki/Class) archetype of [githyanki](https://bg3.wiki/wiki/Githyanki) characters encountered throughout *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).*
+**Githyanki raiders** are a [class-like](../classes/classes.md) archetype of [githyanki](../races/githyanki.md) characters encountered throughout *[Baldur's Gate 3](../meta/baldurs-gate-3.md).*
 
 ## Involvement
 
-Raiders are [Dexterity](https://bg3.wiki/wiki/Dexterity)-based [Battle Master](https://bg3.wiki/wiki/Battle_Master) [Fighters](https://bg3.wiki/wiki/Fighter).
+Raiders are [Dexterity](../core-rules/abilities/dexterity.md)-based [Battle Master](../classes/subclasses/battle-master.md) [Fighters](../classes/fighter.md).
 
 They are foot soldiers, who specialise in wielding crossbows. Raiders are equally deadly at close quarters and long distances.
 
@@ -205,14 +205,14 @@ They are foot soldiers, who specialise in wielding crossbows. Raiders are equall
 
 ### Attacks and actions
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Githyanki Crossbow](https://bg3.wiki/wiki/Githyanki_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Githyanki Crossbow](../equipment/weapons/githyanki-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -220,47 +220,47 @@ Make a ranged attack with your equipped weapon.
 
 #### Manoeuvres
 
-Githyanki Raiders can spend up to four [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) on [manoeuvres](https://bg3.wiki/wiki/Manoeuvres):
+Githyanki Raiders can spend up to four [Superiority Die](../features/other/superiority-die.md) on [manoeuvres](../features/other/manoeuvres.md):
 
-[Rally](https://bg3.wiki/wiki/Rally) (Bonus Action + Superiority Die)
+[Rally](../features/actions/rally.md) (Bonus Action + Superiority Die)
 
-Expend a superiority die to bolster the resolve of a friendly creature. It gains an additional 8 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+Expend a superiority die to bolster the resolve of a friendly creature. It gains an additional 8 [temporary hit points](../core-rules/hit-points.md).
 
 - Range: 18 m (60 ft)
 
-[Trip Attack (Ranged)](https://bg3.wiki/wiki/Trip_Attack_(Ranged)) (Action + Superiority Die)
+[Trip Attack (Ranged)](../features/actions/trip-attack-ranged.md) (Action + Superiority Die)
 
-A powerful shot that possibly knocks the target [Prone](https://bg3.wiki/wiki/Prone).
+A powerful shot that possibly knocks the target [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
 ## Named raiders
 
 ### Crèche Y'llek
 
-- [Add'ath](https://bg3.wiki/wiki/Add%27ath)
-- [Ahu'u'rag](https://bg3.wiki/wiki/Ahu%27u%27rag)
-- [Chy'raagh](https://bg3.wiki/wiki/Chy%27raagh)
-- [G'r'ath](https://bg3.wiki/wiki/G%27r%27ath)
-- [Helag](https://bg3.wiki/wiki/Helag)
-- [Jy'ir](https://bg3.wiki/wiki/Jy%27ir)
-- [Kyrr'a'ath](https://bg3.wiki/wiki/Kyrr%27a%27ath)
-- [Ra'gur](https://bg3.wiki/wiki/Ra%27gur)
-- [Un'n](https://bg3.wiki/wiki/Un%27n)
-- [Zar'an](https://bg3.wiki/wiki/Zar%27an)
+- [Add'ath](addath.md)
+- [Ahu'u'rag](ahuurag.md)
+- [Chy'raagh](chyraagh.md)
+- [G'r'ath](grath.md)
+- [Helag](helag.md)
+- [Jy'ir](jyir.md)
+- [Kyrr'a'ath](kyrraath.md)
+- [Ra'gur](ragur.md)
+- [Un'n](unn.md)
+- [Zar'an](zaran.md)
 
 ### Knights of the Shield Hideout (Reinforcements)
 
-- [Kharyk](https://bg3.wiki/wiki/Kharyk)
-- [Zeddi'in](https://bg3.wiki/wiki/Zeddi%27in)
-- [Zerentha](https://bg3.wiki/wiki/Zerentha)
+- [Kharyk](kharyk.md)
+- [Zeddi'in](zeddiin.md)
+- [Zerentha](zerentha.md)
 
 ### Mountain Pass
 
-- [Chost](https://bg3.wiki/wiki/Chost)
-- [Zastri](https://bg3.wiki/wiki/Zastri)
+- [Chost](chost.md)
+- [Zastri](zastri.md)
 
 ### Other
 
-- [Voss' Raider](https://bg3.wiki/wiki/Voss%27_Raider)
+- [Voss' Raider](voss-raider.md)

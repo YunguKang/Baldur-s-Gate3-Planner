@@ -36,21 +36,21 @@ Society of Brilliance
 
 ### Faction
 
-[Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance)
+[Society of Brilliance](../lore/society-of-brilliance.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -58,11 +58,11 @@ Society of Brilliance
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 ### Subclass
 
-[Necromancy School](https://bg3.wiki/wiki/Necromancy_School)
+[Necromancy School](../classes/subclasses/necromancy-school.md)
 
 - Balanced
 - Explorer
@@ -120,12 +120,12 @@ Society of Brilliance
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Grim Harvest**](https://bg3.wiki/wiki/Grim_Harvest)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Grim Harvest**](../features/passive/grim-harvest.md)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
 
@@ -179,12 +179,12 @@ Society of Brilliance
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Grim Harvest**](https://bg3.wiki/wiki/Grim_Harvest)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Grim Harvest**](../features/passive/grim-harvest.md)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -238,12 +238,12 @@ Society of Brilliance
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Grim Harvest**](https://bg3.wiki/wiki/Grim_Harvest)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Grim Harvest**](../features/passive/grim-harvest.md)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -259,7 +259,7 @@ Society of Brilliance
 
 `LOW_TheLodge_Doctor`
 
-**Doctor Moorcombe** is a [deep gnome](https://bg3.wiki/wiki/Deep_gnome) [wizard](https://bg3.wiki/wiki/Wizard) and member of the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance).
+**Doctor Moorcombe** is a [deep gnome](https://bg3.wiki/wiki/Deep_gnome) [wizard](../classes/wizard.md) and member of the [Society of Brilliance](../lore/society-of-brilliance.md).
 
 > “ I miss them, those myconid spores. Don't feel quite right without them. Probably shouldn't have inhaled them all so quickly. Eh? „
 
@@ -267,51 +267,51 @@ Society of Brilliance
 
 ## Involvement
 
-Moorcombe is in [The Lodge](https://bg3.wiki/wiki/The_Lodge) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Moorcombe is in [The Lodge](../locations/the-lodge.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Insect Plague](https://bg3.wiki/wiki/Insect_Plague) (Action + Level 5 Spell Slot)
+[Insect Plague](../spells/level-5/insect-plague.md) (Action + Level 5 Spell Slot)
 
-Locusts attack everyone within range, make the area [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), and impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Perception](https://bg3.wiki/wiki/Perception) [Checks](https://bg3.wiki/wiki/Ability_Check).
+Locusts attack everyone within range, make the area [Difficult Terrain](../conditions/difficult-terrain.md), and impose [Disadvantage](../core-rules/advantage.md) on [Perception](../core-rules/skills/perception.md) [Checks](../core-rules/abilities.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) (Action + Level 1 Spell Slot)
+[Ray of Sickness](../spells/level-1/ray-of-sickness.md) (Action + Level 1 Spell Slot)
 
-Possibly [Poisons](https://bg3.wiki/wiki/Poisoned) the target.
+Possibly [Poisons](../conditions/poisoned.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Shatter](https://bg3.wiki/wiki/Shatter) (Action + Level 2 Spell Slot)
+[Shatter](../spells/level-2/shatter.md) (Action + Level 2 Spell Slot)
 
 Damages all nearby creatures and objects.
 
-Creatures made of inorganic material such as stone have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on their [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Creatures made of inorganic material such as stone have [Disadvantage](../core-rules/advantage.md) on their [Saving Throw](../core-rules/saving-throws.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 3 m (10 ft) Radius
 
-[Sleep](https://bg3.wiki/wiki/Sleep) (Action + Level 1 Spell Slot)
+[Sleep](../spells/level-1/sleep.md) (Action + Level 1 Spell Slot)
 
-Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](https://bg3.wiki/wiki/Hit_Points).
+Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](../core-rules/hit-points.md).
 
 - Range: 18 m (60 ft)
 
 ### Notable loot
 
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
-- [Robe](https://bg3.wiki/wiki/Robe)
-- [Timmask Spores (ingredient)](https://bg3.wiki/wiki/Timmask_Spores_(ingredient))
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
+- [Robe](../equipment/armour/robe.md)
+- [Timmask Spores (ingredient)](../items/other/timmask-spores-ingredient.md)

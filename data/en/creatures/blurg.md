@@ -45,7 +45,7 @@ Male
 
 ### Faction
 
-[Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance)
+[Society of Brilliance](../lore/society-of-brilliance.md)
 
 ## Stats
 
@@ -123,7 +123,7 @@ Male
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Martial Advantage**](../features/passive/martial-advantage.md)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -180,7 +180,7 @@ Male
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Martial Advantage**](../features/passive/martial-advantage.md)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
@@ -237,7 +237,7 @@ Male
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Martial Advantage**](../features/passive/martial-advantage.md)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -262,7 +262,7 @@ Male
 
 `UND_SocietyOfBrilliance_Hobgoblin`
 
-**Blurg** is a friendly [hobgoblin](../races/hobgoblin.md) [trader](../core-rules/traders.md). Alongside [Omeluum](omeluum.md), he is a member of the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance) studying the flora and fauna of the [Underdark](../locations/underdark.md).[1]
+**Blurg** is a friendly [hobgoblin](../races/hobgoblin.md) [trader](../core-rules/traders.md). Alongside [Omeluum](omeluum.md), he is a member of the [Society of Brilliance](../lore/society-of-brilliance.md) studying the flora and fauna of the [Underdark](../locations/underdark.md).[1]
 
 > “ The duergar are back! Run, little mushrooms! „
 
@@ -272,13 +272,13 @@ Male
 
 ### Act One
 
-Blurg is first located in the [Ebonlake Grotto](../unsorted/ebonlake-grotto.md) at X: 111 Y: -89. If the party tells him about their tadpole, he contacts Omeluum and the pair attempt to learn more information about it. He also shares details about the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance) along with his scholarly insights on the [Myconid colony](../unsorted/ebonlake-grotto.md) and the [Underdark](../locations/underdark.md).
+Blurg is first located in the [Ebonlake Grotto](../locations/ebonlake-grotto.md) at X: 111 Y: -89. If the party tells him about their tadpole, he contacts Omeluum and the pair attempt to learn more information about it. He also shares details about the [Society of Brilliance](../lore/society-of-brilliance.md) along with his scholarly insights on the [Myconid colony](../locations/ebonlake-grotto.md) and the [Underdark](../locations/underdark.md).
 
 ### Act Three
 
 Blurg moves to the [Society of Brilliance Lodge](https://bg3.wiki/wiki/Society_of_Brilliance_Lodge) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md). If the party did not meet [Omeluum](omeluum.md) during Act One, Blurg mentions his associate chose to remain in the Underdark.
 
-Otherwise, the two have traveled together to tell the Society of Brilliance about their findings. If Blurg is spoken to after both travelled together, Blurg expresses his worry that Omeluum has been gone for too long, and asks the party to find it; this starts the quest [Retrieve Omeluum](https://bg3.wiki/wiki/Retrieve_Omeluum).
+Otherwise, the two have traveled together to tell the Society of Brilliance about their findings. If Blurg is spoken to after both travelled together, Blurg expresses his worry that Omeluum has been gone for too long, and asks the party to find it; this starts the quest [Retrieve Omeluum](../quests/retrieve-omeluum.md).
 
 ## Shop
 
@@ -356,7 +356,7 @@ Link yourself to a target with a bolt of lightning. Deal an additional 1d12 [Lig
 
 ## Idle banter
 
-Blurg and Omeluum occasionally chat while at [Ebonlake Grotto](../unsorted/ebonlake-grotto.md) in [Act One](../quests/acts/act-one.md).
+Blurg and Omeluum occasionally chat while at [Ebonlake Grotto](../locations/ebonlake-grotto.md) in [Act One](../quests/acts/act-one.md).
 
 [3]
 
@@ -413,12 +413,12 @@ Blurg and Omeluum catch up with each other at the [Lodge](https://bg3.wiki/wiki/
 ## Related quests
 
 - [Help Omeluum investigate the parasite](../quests/help-omeluum-investigate-the-parasite.md)
-- [Retrieve Omeluum](https://bg3.wiki/wiki/Retrieve_Omeluum)
+- [Retrieve Omeluum](../quests/retrieve-omeluum.md)
 
 ## Related literature
 
-- [A Note of Thanks](https://bg3.wiki/wiki/A_Note_of_Thanks)
-- [Meticulous Notes](https://bg3.wiki/wiki/Meticulous_Notes)
+- [A Note of Thanks](../items/books/a-note-of-thanks.md)
+- [Meticulous Notes](../items/books/meticulous-notes.md)
 
 ## Notes and references
 

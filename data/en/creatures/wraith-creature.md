@@ -38,15 +38,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Wraith](https://bg3.wiki/wiki/Wraith)
+[Wraith](../races/wraith.md)
 
 - Balanced
 - Explorer
@@ -92,11 +92,11 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Extinguishing Malice**](https://bg3.wiki/wiki/Extinguishing_Malice)Nearby lights are extinguished in the presence of this creature's roiling darkness.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Extinguishing Malice**](../features/passive/extinguishing-malice.md)Nearby lights are extinguished in the presence of this creature's roiling darkness.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -138,11 +138,11 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Extinguishing Malice**](https://bg3.wiki/wiki/Extinguishing_Malice)Nearby lights are extinguished in the presence of this creature's roiling darkness.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Extinguishing Malice**](../features/passive/extinguishing-malice.md)Nearby lights are extinguished in the presence of this creature's roiling darkness.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -184,11 +184,11 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Extinguishing Malice**](https://bg3.wiki/wiki/Extinguishing_Malice)Nearby lights are extinguished in the presence of this creature's roiling darkness.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Extinguishing Malice**](../features/passive/extinguishing-malice.md)Nearby lights are extinguished in the presence of this creature's roiling darkness.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -204,7 +204,7 @@ wiki_categories:
 
 `Wraith`
 
-**Wraiths** are [undead](https://bg3.wiki/wiki/Undead) creatures encountered in [Act Two](https://bg3.wiki/wiki/Act_Two). They are visually similar to [Shadows](https://bg3.wiki/wiki/Shadow), but stronger.
+**Wraiths** are [undead](../races/undead.md) creatures encountered in [Act Two](../quests/acts/act-two.md). They are visually similar to [Shadows](../races/shadow.md), but stronger.
 
 ## Involvement
 
@@ -214,20 +214,20 @@ Various hostile Wraiths are encountered in Act Two as a common enemy type.
 
 ### Attacks and actions
 
-[Life Drain](https://bg3.wiki/wiki/Life_Drain) (Action)
+[Life Drain](../features/actions/life-drain.md) (Action)
 
 Possibly drain a target's hit points by 2d8. The target dies if its hit points are reduced to 0.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Necrotic Claws](https://bg3.wiki/wiki/Necrotic_Claws_(Shadow)) (Action)
+[Necrotic Claws](../features/actions/necrotic-claws-shadow.md) (Action)
 
 Lash out with cursed claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Umbral Ally](https://bg3.wiki/wiki/Umbral_Ally) (Bonus Action)
+[Umbral Ally](../spells/level-3/umbral-ally.md) (Bonus Action)
 
 Transform a nearby corpse into a shadow that fights by your side.
 
@@ -235,5 +235,5 @@ Transform a nearby corpse into a shadow that fights by your side.
 
 ## See also
 
-- [Daddy](https://bg3.wiki/wiki/Daddy)
-- [Mummy (wraith)](https://bg3.wiki/wiki/Mummy_(wraith))
+- [Daddy](daddy.md)
+- [Mummy (wraith)](mummy-wraith.md)

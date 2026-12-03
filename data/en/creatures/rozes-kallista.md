@@ -36,25 +36,25 @@ Female
 
 ### Family
 
-[Leucis Kallista](https://bg3.wiki/wiki/Leucis_Kallista) *(husband)*<br>[Iados Kallista](https://bg3.wiki/wiki/Iados_Kallista) *(son)*<br>[Nemi Kallista](https://bg3.wiki/wiki/Nemi_Kallista) *(daughter)*
+[Leucis Kallista](leucis-kallista.md) *(husband)*<br>[Iados Kallista](iados-kallista.md) *(son)*<br>[Nemi Kallista](nemi-kallista.md) *(daughter)*
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -96,9 +96,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -136,9 +136,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -176,9 +176,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -202,7 +202,7 @@ Female
 
 `None`
 
-**Rozes Kallista** is a [tiefling](https://bg3.wiki/wiki/Tiefling) refugee. She is begging for food with her family outside the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Rozes Kallista** is a [tiefling](../races/tiefling.md) refugee. She is begging for food with her family outside the [Open Hand Temple](../locations/open-hand-temple.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ The priests will open the temple up again, you'll see! They're good people - holy people. „
 
@@ -212,14 +212,14 @@ Female
 
 ### Act Three
 
-Rozes is just outside the temple with her husband [Leucis Kallista](https://bg3.wiki/wiki/Leucis_Kallista), and children [Iados Kallista](https://bg3.wiki/wiki/Iados_Kallista) and [Nemi Kallista](https://bg3.wiki/wiki/Nemi_Kallista). The temple has closed to the public due to the recent murder of [Father Lorgan](https://bg3.wiki/wiki/Lorgan). Rozes is hopeful that one of the priests will eventually come outside to donate food to them, as her whole family is very hungry.
+Rozes is just outside the temple with her husband [Leucis Kallista](leucis-kallista.md), and children [Iados Kallista](iados-kallista.md) and [Nemi Kallista](nemi-kallista.md). The temple has closed to the public due to the recent murder of [Father Lorgan](lorgan.md). Rozes is hopeful that one of the priests will eventually come outside to donate food to them, as her whole family is very hungry.
 
 ## Idle banter
 
 [1]
 
 -
-  - **Rozes Kallista**: Please, in the name of [the Crying One](https://bg3.wiki/wiki/Ilmater), have mercy.
+  - **Rozes Kallista**: Please, in the name of [the Crying One](ilmater.md), have mercy.
 
 [1]
 

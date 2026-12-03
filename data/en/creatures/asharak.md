@@ -38,33 +38,33 @@ Male
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Battle Master](https://bg3.wiki/wiki/Battle_Master)
+[Battle Master](../classes/subclasses/battle-master.md)
 
 - Balanced
 - Explorer
@@ -122,9 +122,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -178,9 +178,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -234,9 +234,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -260,7 +260,7 @@ Male
 
 `DEN_Refugee`
 
-**Asharak** is one of the tiefling refugees seeking shelter at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One). He is a combat and weapons trainer for the children.
+**Asharak** is one of the tiefling refugees seeking shelter at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md). He is a combat and weapons trainer for the children.
 
 > “ Remember: you have teeth and claws! Use them. „
 
@@ -270,36 +270,36 @@ Male
 
 ### Act One
 
-Asharak is in the training area of [The Hollow](https://bg3.wiki/wiki/The_Hollow) inside the Emerald Grove, training [Ide](https://bg3.wiki/wiki/Ide), [Gan](https://bg3.wiki/wiki/Gan), and [Umi](https://bg3.wiki/wiki/Umi) to fight near [Wyll](https://bg3.wiki/wiki/Wyll). Asharak asks the player character to inspire the children to fight.
+Asharak is in the training area of [The Hollow](../locations/the-hollow.md) inside the Emerald Grove, training [Ide](ide.md), [Gan](gan.md), and [Umi](umi.md) to fight near [Wyll](wyll.md). Asharak asks the player character to inspire the children to fight.
 
-If [Zevlor](https://bg3.wiki/wiki/Zevlor) dies during Act One, Asharak is one of his possible replacements.
+If [Zevlor](zevlor.md) dies during Act One, Asharak is one of his possible replacements.
 
-If the party travel to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) before resolving [Kagha's](https://bg3.wiki/wiki/Kagha) ritual the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)), the tieflings are expelled from the Emerald Grove and Asharak's corpse is among the pile of refugees near the bridge to the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village).
+If the party travel to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) before resolving [Kagha's](kagha.md) ritual the [Rite of Thorns](../lore/rite-of-thorns-ritual.md), the tieflings are expelled from the Emerald Grove and Asharak's corpse is among the pile of refugees near the bridge to the [Blighted Village](../meta/blighted-village.md).
 
-In the event that [Minthara](https://bg3.wiki/wiki/Minthara) and her raiding party is primed to assault the Emerald Grove, Asharak is among the first line of defence atop the gate, alongside [Arka](https://bg3.wiki/wiki/Arka), [Elegis](https://bg3.wiki/wiki/Elegis), and Zevlor.
+In the event that [Minthara](minthara.md) and her raiding party is primed to assault the Emerald Grove, Asharak is among the first line of defence atop the gate, alongside [Arka](arka.md), [Elegis](elegis.md), and Zevlor.
 
 ### Act Two
 
-If Asharak survives the events at Emerald Grove, his murdered body is in the Shadow-Cursed Lands at X: -9 Y: 54 among the tiefling refugees who did not make it to [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). [Alfira's](https://bg3.wiki/wiki/Alfira) testimony reveals that he was caring for the children when the fighting stopped, and was tortured by the [Absolutists](https://bg3.wiki/wiki/Cult_of_the_Absolute) with the removal of his tongue and eyes before he was eventually killed or succumbed to his wounds.
+If Asharak survives the events at Emerald Grove, his murdered body is in the Shadow-Cursed Lands at X: -9 Y: 54 among the tiefling refugees who did not make it to [Last Light Inn](../locations/last-light-inn.md). [Alfira's](alfira.md) testimony reveals that he was caring for the children when the fighting stopped, and was tortured by the [Absolutists](../unsorted/absolute.md) with the removal of his tongue and eyes before he was eventually killed or succumbed to his wounds.
 
 ## Combat
 
 ### Attacks and actions
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die) – [Greatsword](https://bg3.wiki/wiki/Greatsword)
+[Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md) (Action + Superiority Die) – [Greatsword](../equipment/weapons/greatsword.md)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greatsword](https://bg3.wiki/wiki/Greatsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatsword](../equipment/weapons/greatsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -307,12 +307,12 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Greatsword](https://bg3.wiki/wiki/Greatsword)
-- [Longbow](https://bg3.wiki/wiki/Longbow)
+- [Greatsword](../equipment/weapons/greatsword.md)
+- [Longbow](../equipment/weapons/longbow.md)
 
 ## Companion approval
 
-Interaction: Player talks to Asharak after talking to [Wyll](https://bg3.wiki/wiki/Wyll) in The Hollow:
+Interaction: Player talks to Asharak after talking to [Wyll](wyll.md) in The Hollow:
 
 - Bad news, children: you're all going to die. +1 +1 -1 -1 -1
 
@@ -320,8 +320,8 @@ Interaction: Player talks to Asharak after talking to [Wyll](https://bg3.wiki/wi
 
 ## Related quests
 
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Idle banter
 

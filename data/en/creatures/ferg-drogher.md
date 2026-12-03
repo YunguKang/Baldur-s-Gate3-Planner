@@ -37,7 +37,7 @@ Male
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Faction
 
@@ -47,15 +47,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -109,7 +109,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -159,7 +159,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -209,7 +209,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -233,7 +233,7 @@ Male
 
 `WYR_SharranInformer_Basic`
 
-**Ferg Drogher** is a [human](https://bg3.wiki/wiki/Human) [trader](https://bg3.wiki/wiki/Trader) encountered in [Act Three](https://bg3.wiki/wiki/Act_Three). He is an opportunist looking to make gold off the crisis in [Rivington](https://bg3.wiki/wiki/Rivington), buying heirlooms from desperate refugees in need of gold and selling their goods elsewhere with his shadowy supplier.
+**Ferg Drogher** is a [human](../races/human.md) [trader](../core-rules/traders.md) encountered in [Act Three](../quests/acts/act-three.md). He is an opportunist looking to make gold off the crisis in [Rivington](../locations/rivington.md), buying heirlooms from desperate refugees in need of gold and selling their goods elsewhere with his shadowy supplier.
 
 > “ Alas, you cannot eat grandmother's ashes, nor can you easily trade a golden candelabra for a bowl of soup. That is where I come in - liquidity. Their heirlooms, for my gold. „
 
@@ -241,54 +241,54 @@ Male
 
 ## Involvement
 
-Ferg is at X: 45 Y: -95 when the party enters the refugee camp in [Rivington](https://bg3.wiki/wiki/Rivington). Though posing as an unscrupulous trader on the surface, Ferg is actually a Sharran lookout standing watch for [Shadowheart's](https://bg3.wiki/wiki/Shadowheart) return. The party's interactions with him are entirely dependent on whether Shadowheart is nearby at the time, and whether or not she rejected [Shar](https://bg3.wiki/wiki/Shar) in [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar).
+Ferg is at X: 45 Y: -95 when the party enters the refugee camp in [Rivington](../locations/rivington.md). Though posing as an unscrupulous trader on the surface, Ferg is actually a Sharran lookout standing watch for [Shadowheart's](shadowheart.md) return. The party's interactions with him are entirely dependent on whether Shadowheart is nearby at the time, and whether or not she rejected [Shar](shar.md) in [The Chosen of Shar](../quests/the-chosen-of-shar.md).
 
 If Shadowheart is nearby, he beckons to the party when they come close.
 
-- If Shadowheart embraced Shar, he states that he has been waiting for her return and provides directions to the House of Grief. He hints at brewing unrest within the cloister, foreshadowing the upcoming fight with [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir) the Mother Superior.
-- If Shadowheart rejected Shar, he threatens her and provides the same directions to the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) for her to receive punishment. When this dialogue finishes, he walks away forever, locking the party out of his trade goods.
+- If Shadowheart embraced Shar, he states that he has been waiting for her return and provides directions to the House of Grief. He hints at brewing unrest within the cloister, foreshadowing the upcoming fight with [Viconia DeVir](viconia-devir.md) the Mother Superior.
+- If Shadowheart rejected Shar, he threatens her and provides the same directions to the [House of Grief](../locations/house-of-grief.md) for her to receive punishment. When this dialogue finishes, he walks away forever, locking the party out of his trade goods.
 
-If Shadowheart was given the [Noblestalk](https://bg3.wiki/wiki/Noblestalk), then she may ask about [Rennald](https://bg3.wiki/wiki/Nocturne), the child she saw in her memories. Ferg replies that Rennald is no more, and that he will leave the rest for Shadowheart to figure out.
+If Shadowheart was given the [Noblestalk](../items/other/noblestalk.md), then she may ask about [Rennald](nocturne.md), the child she saw in her memories. Ferg replies that Rennald is no more, and that he will leave the rest for Shadowheart to figure out.
 
 ### Special stock
 
-Ferg has a special stock of goods. He can be convinced to sell it with a [Persuasion](https://bg3.wiki/wiki/Persuasion) check if Shadowheart is not nearby. If Shadowheart embraced Shar, having her near bypasses this check. The party can also bypass this check by using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on the [Refugee Corpse](https://bg3.wiki/wiki/Garrett) on the cliffs of northeastern Rivington and learning about the [Gemless Ring](https://bg3.wiki/wiki/Gemless_Ring).
+Ferg has a special stock of goods. He can be convinced to sell it with a [Persuasion](../core-rules/skills/persuasion.md) check if Shadowheart is not nearby. If Shadowheart embraced Shar, having her near bypasses this check. The party can also bypass this check by using [Speak with Dead](../spells/level-3/speak-with-dead.md) on the [Refugee Corpse](garrett.md) on the cliffs of northeastern Rivington and learning about the [Gemless Ring](../items/other/gemless-ring.md).
 
 ## Notable items sold
 
 *Corresponds to `WYR_SharranInformer_Basic`*
 
-- [Cold Snap](https://bg3.wiki/wiki/Cold_Snap)
-- [Dwarven Thrower](https://bg3.wiki/wiki/Dwarven_Thrower)
-- [Hellrider Longbow](https://bg3.wiki/wiki/Hellrider_Longbow)
+- [Cold Snap](../equipment/weapons/cold-snap.md)
+- [Dwarven Thrower](../equipment/weapons/dwarven-thrower.md)
+- [Hellrider Longbow](../equipment/weapons/hellrider-longbow.md)
 
 ### Special stock
 
 *Corresponds to `WYR_SharranInformer_Extended`*
 
-- [Nymph Cloak](https://bg3.wiki/wiki/Nymph_Cloak)
-- [Robe of Supreme Defences](https://bg3.wiki/wiki/Robe_of_Supreme_Defences)
-- [Sethan](https://bg3.wiki/wiki/Sethan)
+- [Nymph Cloak](../equipment/cloaks/nymph-cloak.md)
+- [Robe of Supreme Defences](../equipment/armour/robe-of-supreme-defences.md)
+- [Sethan](../equipment/weapons/sethan.md)
 
 ## Combat
 
 ### Attacks and abiltiies
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die) – [Shortsword](https://bg3.wiki/wiki/Shortsword)
+[Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md) (Action + Superiority Die) – [Shortsword](../equipment/weapons/shortsword.md)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (Action + Superiority Die) – [Shortsword](https://bg3.wiki/wiki/Shortsword)
+[Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md) (Action + Superiority Die) – [Shortsword](../equipment/weapons/shortsword.md)
 
-Possibly [Frighten](https://bg3.wiki/wiki/Frightened) your target. They'll have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and be unable to move.
+Possibly [Frighten](../conditions/frightened.md) your target. They'll have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md) and be unable to move.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Shortsword](https://bg3.wiki/wiki/Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Shortsword](../equipment/weapons/shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -296,14 +296,14 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Ringless Gem](https://bg3.wiki/wiki/Ringless_Gem)
-- [Scroll of Confusion](https://bg3.wiki/wiki/Scroll_of_Confusion)
-- [Scroll of Darkness](https://bg3.wiki/wiki/Scroll_of_Darkness)
-- [Shortsword](https://bg3.wiki/wiki/Shortsword) - 2x
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Ringless Gem](../items/other/ringless-gem.md)
+- [Scroll of Confusion](../items/consumables/scroll-of-confusion.md)
+- [Scroll of Darkness](../items/consumables/scroll-of-darkness.md)
+- [Shortsword](../equipment/weapons/shortsword.md) - 2x
 
 ## Notes and references
 
 - Although Ferg Drogher can be a fully functional merchant, he is not marked as such on the minimap. It is unclear if this is a bug, or possibly intended, as the ability to trade with him depends on story choices Shadowheart made beforehand.
-- If Ferg is [Knocked Out](https://bg3.wiki/wiki/Knocked_Out) and the party long rests, he cannot be spoken with later, though he can still be stolen from.
-- If [stolen](https://bg3.wiki/wiki/Sleight_of_hand) from, Ferg quickly runs away and briefly disappears during the period in which traders normally search for the offending larcenist; he returns soon afterwards.
+- If Ferg is [Knocked Out](../conditions/knocked-out.md) and the party long rests, he cannot be spoken with later, though he can still be stolen from.
+- If [stolen](../core-rules/skills/sleight-of-hand.md) from, Ferg quickly runs away and briefly disappears during the period in which traders normally search for the offending larcenist; he returns soon afterwards.

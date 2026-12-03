@@ -89,7 +89,7 @@ wiki_categories:
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
 ## Explorer Difficulty Stats
 
@@ -132,7 +132,7 @@ wiki_categories:
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
 **Earth Myrmidons** are a type of [Elemental](../lists/list-of-creature-types.md) creature that can be transformed into via [Combat Wild Shape](../features/actions/combat-wild-shape.md), or summoned with the spell [Conjure Elemental](../spells/level-5/conjure-elemental.md).
 
@@ -144,13 +144,13 @@ Earth Myrmidons are created by conjuring and bonding elemental earth into ritual
 
 ### Attacks and actions
 
-[Grounded Thunder Strike](https://bg3.wiki/wiki/Grounded_Thunder_Strike) (Action)
+[Grounded Thunder Strike](../features/actions/grounded-thunder-strike.md) (Action)
 
 Wallop a foe with a fist of stone and thunder, potentially knocking them [Prone](../conditions/prone.md).
 
 - Melee: 1.5 m (5 ft)
 
-[Sludgy Sling](https://bg3.wiki/wiki/Sludgy_Sling) (Action)
+[Sludgy Sling](../features/actions/sludgy-sling.md) (Action)
 
 Overwhelm creatures with painfully heavy sludge, miring the area around yourself in thick mud.
 
@@ -158,7 +158,7 @@ Overwhelm creatures with painfully heavy sludge, miring the area around yourself
 - Range: Self
 - AoE: 3 m (10 ft) Radius
 
-[Burrow](https://bg3.wiki/wiki/Burrow_(Earth_Myrmidon)) (Bonus Action + Movement Speed)
+[Burrow](../features/actions/burrow-earth-myrmidon.md) (Bonus Action + Movement Speed)
 
 Let the ground swallow you up, only for you to re-emerge in a terrific burst of earth, damaging nearby foes.
 
@@ -166,13 +166,13 @@ Let the ground swallow you up, only for you to re-emerge in a terrific burst of 
 - Range: 12 m (40 ft)
 - AoE: 3 m (10 ft) Radius
 
-[Muck to Metal](https://bg3.wiki/wiki/Muck_to_Metal) (Movement Speed)
+[Muck to Metal](../features/actions/muck-to-metal.md) (Movement Speed)
 
 Harden your slippery body into a substance like steel, increasing your [Armour Class](../core-rules/armour-class.md) by 2.
 
 - Range: Self
 
-[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)
+[Elemental Warp](../features/actions/elemental-warp.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 

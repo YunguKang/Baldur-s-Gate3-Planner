@@ -43,7 +43,7 @@ Female
 
 ### Occupation
 
-Warden of [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison)
+Warden of [Moonrise Towers Prison](../locations/moonrise-towers-prison.md)
 
 ## Stats
 
@@ -266,7 +266,7 @@ Warden of [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison)
 
 `MOO_PrisonWarden`
 
-**The Warden** is at [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) during [Act Two](../quests/acts/act-two.md), where she presides as warden.
+**The Warden** is at [Moonrise Towers Prison](../locations/moonrise-towers-prison.md) during [Act Two](../quests/acts/act-two.md), where she presides as warden.
 
 > “ Ha... hahaha. The Absolute shines upon me. She tests me - then She gifts me you. I will now rip you apart - in her name. „
 
@@ -278,7 +278,7 @@ Warden of [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison)
 
 #### Moonrise Towers Prison
 
-The Warden can be spoken with at her post in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison). She alternates between remaining inside her room, patrolling to the ominous fleshy hole in the ground, or speaking to [Wulbren](wulbren-bongle.md).
+The Warden can be spoken with at her post in [Moonrise Towers Prison](../locations/moonrise-towers-prison.md). She alternates between remaining inside her room, patrolling to the ominous fleshy hole in the ground, or speaking to [Wulbren](wulbren-bongle.md).
 
 A party member can attempt to obtain her permission to speak to the prisoners with a variety of class and skill-specific [Ability checks](../core-rules/abilities.md). No matter the choice, she suggests some light bribery may convince her to turn a blind eye, only to ultimately rebuff the interacting player character regardless of whether they bribe her. If paid, [rogues](../classes/rogue.md) have the option of complimenting her extortion skills and party members with the [Noble](../backgrounds/noble.md) background receive the [Can't Bribe 'Em All](../backgrounds/noble.md) inspiration.
 
@@ -286,7 +286,7 @@ If the player character is the [Dark Urge](the-dark-urge-origin.md), the Warden 
 
 #### Defending Moonrise Towers
 
-If the [Nightsong](aylin.md) is freed and the [Harpers](https://bg3.wiki/wiki/Harpers) assault Moonrise Towers, the Warden becomes hostile and moves to the throne room on the ground floor.
+If the [Nightsong](aylin.md) is freed and the [Harpers](../lore/harpers.md) assault Moonrise Towers, the Warden becomes hostile and moves to the throne room on the ground floor.
 
 ## Combat
 
@@ -314,7 +314,7 @@ Shoot a volley of thorns. The thorns deal weapon damage to the target and then e
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Infernal Legacy: Hellish Rebuke](https://bg3.wiki/wiki/Infernal_Legacy:_Hellish_Rebuke) (Reaction)
+[Infernal Legacy: Hellish Rebuke](../spells/level-1/infernal-legacy-hellish-rebuke.md) (Reaction)
 
 React to your next attacker with flames that deal 3d10 [Fire](../core-rules/damage-types/fire.md) damage.
 
@@ -335,10 +335,10 @@ After the arrow hits, smaller bolts snake out from the target towards nearby cre
 - [Half Plate Armour](../equipment/armour/half-plate-armour.md)
 - [Heavy Crossbow +1](../equipment/weapons/heavy-crossbow-plus-1.md)
 - [Longsword](../equipment/weapons/longsword.md)
-- [Moonrise Guard's Key](https://bg3.wiki/wiki/Moonrise_Guard's_Key)
-- [Prison Key (Moonrise)](https://bg3.wiki/wiki/Prison_Key_(Moonrise))
+- [Moonrise Guard's Key](../items/other/moonrise-guards-key.md)
+- [Prison Key (Moonrise)](../items/other/prison-key-moonrise.md)
 - [Spellcrux Amulet](../equipment/amulets/spellcrux-amulet.md)
 
 ## Related literature
 
-- [Moonrise Towers Prisoner Log](https://bg3.wiki/wiki/Moonrise_Towers_Prisoner_Log)
+- [Moonrise Towers Prisoner Log](../items/books/moonrise-towers-prisoner-log.md)

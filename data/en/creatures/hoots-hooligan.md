@@ -32,29 +32,29 @@ wiki_categories:
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
-Bartender at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
+Bartender at [Sharess' Caress](../locations/sharess-caress.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -112,8 +112,8 @@ Bartender at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -167,8 +167,8 @@ Bartender at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -222,8 +222,8 @@ Bartender at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -247,7 +247,7 @@ Bartender at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 `WYR_Flophouse_GuestTrader`
 
-**Hoots Hooligan** is a [human](https://bg3.wiki/wiki/Human) bartender at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Hoots Hooligan** is a [human](../races/human.md) bartender at [Sharess' Caress](../locations/sharess-caress.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Press your belly to the bar, chum. „
 
@@ -257,21 +257,21 @@ Bartender at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 ### Act Three
 
-Hoots Hooligan sells a variety of alcoholic beverages. She tells the party that her most recent invention, [Hoots' Hooch](https://bg3.wiki/wiki/Hoots%27_Hooch), can *"beef them up"* or *"sharpen their tongue"*, or it could drop anyone in the blink of an eye. A party member can choose to take their chances at which point Hoots offers a taste for free, granting the following inspiration:
+Hoots Hooligan sells a variety of alcoholic beverages. She tells the party that her most recent invention, [Hoots' Hooch](../items/consumables/hoots-hooch.md), can *"beef them up"* or *"sharpen their tongue"*, or it could drop anyone in the blink of an eye. A party member can choose to take their chances at which point Hoots offers a taste for free, granting the following inspiration:
 
-- [Alternative Vocations](https://bg3.wiki/wiki/Guild_Artisan#Alternative_Vocations) ([Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) backgrounds)
-- [Giving a Private Performance](https://bg3.wiki/wiki/Entertainer#Giving_a_Private_Performance) ([Entertainer](https://bg3.wiki/wiki/Entertainer) backgrounds)
+- [Alternative Vocations](../backgrounds/guild-artisan.md) ([Guild Artisan](../backgrounds/guild-artisan.md) backgrounds)
+- [Giving a Private Performance](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) backgrounds)
 
-The effect of drinking the hootch is randomized. If the effect is [Hoots' Hooch: Blackout](https://bg3.wiki/wiki/Hoots%27_Hooch:_Blackout), the imbiber wakes up inside [Wyrm's Rock Prison](https://bg3.wiki/wiki/Wyrm%27s_Rock_Prison).
+The effect of drinking the hootch is randomized. If the effect is [Hoots' Hooch: Blackout](../conditions/hoots-hooch-blackout.md), the imbiber wakes up inside [Wyrm's Rock Prison](../locations/wyrms-rock-prison.md).
 
-[Korrilla](https://bg3.wiki/wiki/Korrilla_Hearthflame) is at the bar. She occasionally chats with Hoots about her master [Raphael](https://bg3.wiki/wiki/Raphael).
+[Korrilla](korrilla-hearthflame.md) is at the bar. She occasionally chats with Hoots about her master [Raphael](raphael.md).
 
 ## Store
 
 *Corresponds to `WYR_SharessCaress_Bartender_Trade`*
 
-- [Amulet of the Drunkard](https://bg3.wiki/wiki/Amulet_of_the_Drunkard)
-- [Hoots' Hooch](https://bg3.wiki/wiki/Hoots%27_Hooch)
+- [Amulet of the Drunkard](../equipment/amulets/amulet-of-the-drunkard.md)
+- [Hoots' Hooch](../items/consumables/hoots-hooch.md)
 
 ## Idle banter
 
@@ -280,16 +280,16 @@ The effect of drinking the hootch is randomized. If the effect is [Hoots' Hooch:
 -
   - **Korrilla**: PHEW! A blast straight to the heart, was that one.
 -
-  - **Hoots Hooligan**: You know, I was an [artificer](https://bg3.wiki/wiki/Artificer) in another life.
+  - **Hoots Hooligan**: You know, I was an [artificer](../lore/artificer.md) in another life.
 -
   - **Korrilla**: Much better to make drinks - you're a true talent.
 
 [1]
 
 -
-  - **Korrilla**: Hoots, please, just make the drinks. I'm not telling you about [Raphael's](https://bg3.wiki/wiki/Raphael) sex life.
+  - **Korrilla**: Hoots, please, just make the drinks. I'm not telling you about [Raphael's](raphael.md) sex life.
 -
-  - **Hoots Hooligan**: Someone with all the power of the [Nine Hells](https://bg3.wiki/wiki/Nine_Hells)... He must have brought so many to their knees...
+  - **Hoots Hooligan**: Someone with all the power of the [Nine Hells](../locations/nine-hells.md)... He must have brought so many to their knees...
 -
   - **Korrilla**: I promise, you do *not* want to know.
 
@@ -300,12 +300,12 @@ The effect of drinking the hootch is randomized. If the effect is [Hoots' Hooch:
 -
   - **Korrilla**: Oh, I don't think this kind of establishment is *quite* to his taste.
 -
-  - **Hoots Hooligan**: Our [Nym](https://bg3.wiki/wiki/Nym_Orlith) is rather refined, but I suppose not nearly enough for him.
+  - **Hoots Hooligan**: Our [Nym](nym-orlith.md) is rather refined, but I suppose not nearly enough for him.
 
 ## Related literature
 
-- [Pending Tab: Investigator Valeria](https://bg3.wiki/wiki/Pending_Tab:_Investigator_Valeria)
-- [Scroll (Hoots Hooligan dossier)](https://bg3.wiki/wiki/Scroll_(Hoots_Hooligan_dossier))
+- [Pending Tab: Investigator Valeria](../items/books/pending-tab-investigator-valeria.md)
+- [Scroll (Hoots Hooligan dossier)](../items/books/scroll-hoots-hooligan-dossier.md)
 
 ## Notes and references
 

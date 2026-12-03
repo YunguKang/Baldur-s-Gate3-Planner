@@ -17,7 +17,7 @@ wiki_categories:
 
 # Displacer Beast (illusion)
 
-> This article is about the illusion creature. For the original beast creature, see [Displacer Beast (creature)](https://bg3.wiki/wiki/Displacer_Beast_(creature)). For the race, see [Displacer beast](https://bg3.wiki/wiki/Displacer_beast).
+> This article is about the illusion creature. For the original beast creature, see [Displacer Beast (creature)](displacer-beast-creature.md). For the race, see [Displacer beast](../races/displacer-beast.md).
 
 ## Displacer Beast
 
@@ -76,8 +76,8 @@ Beast
 
 ## Features
 
-- [**Opportune Predator**](https://bg3.wiki/wiki/Opportune_Predator)When an entity enters your attack range, you can strike them.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Opportune Predator**](../features/passive/opportune-predator.md)When an entity enters your attack range, you can strike them.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
 ## Technical
 
@@ -93,7 +93,7 @@ Beast
 
 `DisplacerBeast_Illusion`
 
-**Displacer beast illusions** are an illusion created by a [displacer beast](https://bg3.wiki/wiki/Displacer_beast) using the ability [Displace](https://bg3.wiki/wiki/Displace_(Displacer_Beast)) or [Illusory Copy](https://bg3.wiki/wiki/Illusory_Copy).
+**Displacer beast illusions** are an illusion created by a [displacer beast](../races/displacer-beast.md) using the ability [Displace](../features/actions/displace-displacer-beast.md) or [Illusory Copy](../features/actions/illusory-copy.md).
 
 ## Combat
 
@@ -101,7 +101,7 @@ Displacer beast illusions last for three turns, are immobile, and cannot be cont
 
 ### Attacks and actions
 
-[Tentacle Whip](https://bg3.wiki/wiki/Tentacle_Whip_(Displacer_Beast)) (Action)
+[Tentacle Whip](../features/actions/tentacle-whip-displacer-beast.md) (Action)
 
 Lash out with a sleek, spinous tentacle.
 

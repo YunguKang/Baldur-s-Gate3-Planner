@@ -36,25 +36,25 @@ Female
 
 ### Family
 
-[Kimmy](https://bg3.wiki/wiki/Kimmy) *(daughter)*
+[Kimmy](kimmy.md) *(daughter)*
 
 ### Hometown
 
-[Rivington](https://bg3.wiki/wiki/Rivington)
+[Rivington](../locations/rivington.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -96,7 +96,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -134,7 +134,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -172,7 +172,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -188,7 +188,7 @@ Female
 
 `Human_Commoner`
 
-**Monifa Diallo** is a [human](https://bg3.wiki/wiki/Human) mother who worries about the incoming army of the [Absolute](https://bg3.wiki/wiki/Absolute) in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Monifa Diallo** is a [human](../races/human.md) mother who worries about the incoming army of the [Absolute](../unsorted/absolute.md) in [Rivington](../locations/rivington.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ The cult could raze this place to the ground and those upper city folks wouldn't even *blink.* „
 
@@ -198,7 +198,7 @@ Female
 
 ### Act Three
 
-Monifa is with her daughter [Kimmy](https://bg3.wiki/wiki/Kimmy) and fellow mother [Ha-yoon Kim](https://bg3.wiki/wiki/Ha-yoon_Kim) just outside the well across from the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple). Monifa fears the Steel Watchers will protect the upper classes and leave Rivington’s residents to their own devices. Ha-yoon Kim attempts to reassure her that the Steel Watchers or the Flaming Fist will protect them, but Monifa says she is ready to leave.
+Monifa is with her daughter [Kimmy](kimmy.md) and fellow mother [Ha-yoon Kim](ha-yoon-kim.md) just outside the well across from the [Open Hand Temple](../locations/open-hand-temple.md). Monifa fears the Steel Watchers will protect the upper classes and leave Rivington’s residents to their own devices. Ha-yoon Kim attempts to reassure her that the Steel Watchers or the Flaming Fist will protect them, but Monifa says she is ready to leave.
 
 ## Idle banter
 

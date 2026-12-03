@@ -42,7 +42,7 @@ Female
 
 ### Hometown
 
-[Elturel](https://bg3.wiki/wiki/Elturel)
+[Elturel](../lore/elturel.md)
 
 ## Stats
 
@@ -284,9 +284,9 @@ Nadira credits her mother for her ability to see through [Fiends](../races/fiend
 
 ### Act One
 
-Nadira is on top of a hill east of the entrance to the Emerald Grove, where a [Bugbear Assassin](bugbear-assassin.md) is stalking her. Nadira's survival is [time sensitive](../unsorted/time-sensitive-activities.md). If the party approaches her without intervening or resolves [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins) without approaching her first, the Bugbear Assassin kills her, and her corpse can be looted for the Soul Coin.
+Nadira is on top of a hill east of the entrance to the Emerald Grove, where a [Bugbear Assassin](bugbear-assassin.md) is stalking her. Nadira's survival is [time sensitive](../quests/time-sensitive-activities.md). If the party approaches her without intervening or resolves [Defeat the Goblins](../quests/defeat-the-goblins.md) without approaching her first, the Bugbear Assassin kills her, and her corpse can be looted for the Soul Coin.
 
-If the party intervene and kill the Bugbear Assassin quickly enough, they can speak with Nadira. Although the party saved her life, she accuses them of being hires from [Avernus](https://bg3.wiki/wiki/Avernus), sent to retrieve her [Soul Coin](../items/other/soul-coin.md). The interacting party member can then try to convince her to hand it over.
+If the party intervene and kill the Bugbear Assassin quickly enough, they can speak with Nadira. Although the party saved her life, she accuses them of being hires from [Avernus](../locations/avernus.md), sent to retrieve her [Soul Coin](../items/other/soul-coin.md). The interacting party member can then try to convince her to hand it over.
 
 [3]
 
@@ -313,7 +313,7 @@ If [Karlach](karlach.md) speaks with Nadira, these two dialogue options cause Na
 - I'm Karlach. If you've spent any time in Avernus, you might've heard of me.
 - I ran away from Zariel's service the first chance I got. I'm making a new life now.
 
-Peering through Nadira's telescope shows a glimpse of a [red dragon](red-dragon.md), possibly [Qudenos](https://bg3.wiki/wiki/Qudenos), circling near the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass). The telescope can be rotated left or right, bringing into focus the [Nautiloid Wreck](https://bg3.wiki/wiki/Nautiloid_Wreck) or [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest), respectively.
+Peering through Nadira's telescope shows a glimpse of a [red dragon](red-dragon.md), possibly [Qudenos](qudenos.md), circling near the [Mountain Pass](../locations/mountain-pass.md). The telescope can be rotated left or right, bringing into focus the [Nautiloid Wreck](https://bg3.wiki/wiki/Nautiloid_Wreck) or [Waukeen's Rest](../locations/waukeens-rest.md), respectively.
 
 ## Companion approval
 
@@ -323,7 +323,7 @@ Convincing Nadira to hand over the Soul Coin: +1 +1
 
 ### Attacks and actions
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -342,7 +342,7 @@ Hit a target with your bare fists.
 ## Related quests
 
 - [Raid the Grove](../quests/raid-the-emerald-grove.md)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Notes and references
 

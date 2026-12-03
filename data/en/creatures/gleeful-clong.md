@@ -35,7 +35,7 @@ Male
 
 ### Faction
 
-[Rivington Rats](https://bg3.wiki/wiki/Rivington_Rats), [The Guild](../lore/the-guild.md)
+[Rivington Rats](../lore/rivington-rats.md), [The Guild](../lore/the-guild.md)
 
 ## Stats
 
@@ -277,7 +277,7 @@ Male
 
 `BG_Bandit`
 
-**Gleeful Clong** is a member of [Zenovia's](zenovia-dawg.md) gang and member of [The Guild](../lore/the-guild.md). He is outside [Arfur Gregorio's](https://bg3.wiki/wiki/Arfur_Gregorio) mansion in [Rivington](../locations/rivington.md).
+**Gleeful Clong** is a member of [Zenovia's](zenovia-dawg.md) gang and member of [The Guild](../lore/the-guild.md). He is outside [Arfur Gregorio's](arfur-gregorio.md) mansion in [Rivington](../locations/rivington.md).
 
 > “ I'm not paid to talk. „
 
@@ -285,7 +285,7 @@ Male
 
 ## Involvement
 
-Gleeful Clong and the rest of [Zenovia's](zenovia-dawg.md) gang were paid by [Arfur Gregorio](https://bg3.wiki/wiki/Arfur_Gregorio) only to bring him safely home, but he now demands that they also evict the refugees who are currently squatting in his mansion. Zenovia reminds him that she and her group were only paid to act as caravan guards and anything more will cost extra. If Arfur is antagonized, or the intimidation of him fails, he calls on Zenovia to remove the refugees by force. If the party intervenes, a fight can break out and Gleeful Clong then becomes hostile.
+Gleeful Clong and the rest of [Zenovia's](zenovia-dawg.md) gang were paid by [Arfur Gregorio](arfur-gregorio.md) only to bring him safely home, but he now demands that they also evict the refugees who are currently squatting in his mansion. Zenovia reminds him that she and her group were only paid to act as caravan guards and anything more will cost extra. If Arfur is antagonized, or the intimidation of him fails, he calls on Zenovia to remove the refugees by force. If the party intervenes, a fight can break out and Gleeful Clong then becomes hostile.
 
 ## Combat
 
@@ -301,7 +301,7 @@ The damage of weapons with the [Thrown](../equipment/weapon-properties/thrown.md
 
 You also deal additional damage based on your [Strength](../core-rules/abilities/strength.md).
 
-Available only when [Frenzied](https://bg3.wiki/wiki/Frenzied).
+Available only when [Frenzied](../conditions/frenzied.md).
 
 - Range: 18 m (60 ft)
 
@@ -309,14 +309,14 @@ Available only when [Frenzied](https://bg3.wiki/wiki/Frenzied).
 
 As a bonus action, make a melee attack with your equipped weapon.
 
-Will cause a stack of [Frenzied Strain](https://bg3.wiki/wiki/Frenzied_Strain) on the barbarian.
+Will cause a stack of [Frenzied Strain](../conditions/frenzied-strain.md) on the barbarian.
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
 [Frenzy](../features/actions/frenzy.md) (Bonus Action + Rage Charge)
 
-Your [Rage](../conditions/rage-condition.md) turns into a frenzy! You gain [Frenzied Strike](../features/actions/frenzied-strike.md) and [Enraged Throw](../features/actions/enraged-throw.md). You can also make an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon_(Bonus_Action)) attack as a bonus action.
+Your [Rage](../conditions/rage-condition.md) turns into a frenzy! You gain [Frenzied Strike](../features/actions/frenzied-strike.md) and [Enraged Throw](../features/actions/enraged-throw.md). You can also make an [Improvised Melee Weapon](../features/actions/improvised-melee-weapon-bonus-action.md) attack as a bonus action.
 
 Deal 2 extra damage with melee and improvised weapons, and throwing. Gain [Resistance](../core-rules/resistances.md) to physical damage, and [Advantage](../core-rules/advantage.md) on Strength [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
@@ -336,8 +336,8 @@ Until your next turn, you have [Advantage](../core-rules/advantage.md) on [Attac
 
 ### Allies
 
-- [Dimples Backster](https://bg3.wiki/wiki/Dimples_Backster)
-- [Scarpers](https://bg3.wiki/wiki/Scarpers)
+- [Dimples Backster](dimples-backster.md)
+- [Scarpers](scarpers.md)
 - [Zenovia Dawg](zenovia-dawg.md)
 
 ### Loot

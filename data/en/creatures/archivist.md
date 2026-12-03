@@ -37,25 +37,25 @@ Male
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Hometown
 
-[House of Hope](https://bg3.wiki/wiki/House_of_Hope)
+[House of Hope](../locations/house-of-hope.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
@@ -113,9 +113,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -165,9 +165,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -217,9 +217,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -243,19 +243,19 @@ Male
 
 `None`
 
-The **Archivist** is a [tiefling](https://bg3.wiki/wiki/Tiefling) who watches over [Raphael's](https://bg3.wiki/wiki/Raphael) precious collection in the Archives of the [House of Hope](https://bg3.wiki/wiki/House_of_Hope).
+The **Archivist** is a [tiefling](../races/tiefling.md) who watches over [Raphael's](raphael.md) precious collection in the Archives of the [House of Hope](../locations/house-of-hope.md).
 
 > “ I shall take your preposterous request into consideration. Submitting the necessary paperwork will take no more than six infernal cycles, amounting to thirty-seven of your mortal years. „
 
-— Archivist, about editing the player character's [Soul-Sworn Contract](https://bg3.wiki/wiki/Soul-Sworn_Contract)
+— Archivist, about editing the player character's [Soul-Sworn Contract](../world/soul-sworn-contract.md)
 
 ## Involvement
 
 ### Act Three
 
-Before entering the Archives, [Hope](https://bg3.wiki/wiki/Hope) warns the party about the Archivist. She says the party must exploit his weakness to get by. She says he fears authority figures, like [Verillius Receptor](https://bg3.wiki/wiki/Verillius_Receptor), a High Inquisitor of [Zariel](https://bg3.wiki/wiki/Zariel) who has official permission to audit Raphael's collection. Verillius' true form is so ghastly and mind-scarring that she takes on guises when she comes to visit.
+Before entering the Archives, [Hope](hope.md) warns the party about the Archivist. She says the party must exploit his weakness to get by. She says he fears authority figures, like [Verillius Receptor](verillius-receptor.md), a High Inquisitor of [Zariel](zariel.md) who has official permission to audit Raphael's collection. Verillius' true form is so ghastly and mind-scarring that she takes on guises when she comes to visit.
 
-The party can exploit this by pretending to be that guise or simply demanding to see the [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer) / [Soul-Sworn Contract](https://bg3.wiki/wiki/Soul-Sworn_Contract):
+The party can exploit this by pretending to be that guise or simply demanding to see the [Orphic Hammer](../equipment/weapons/orphic-hammer.md) / [Soul-Sworn Contract](../world/soul-sworn-contract.md):
 
 [1]
 
@@ -271,14 +271,14 @@ The party can exploit this by pretending to be that guise or simply demanding to
 - [DETECT THOUGHTS] [WISDOM] *Access the schedule by reading his thoughts.* (DC 10)
   - [DECEPTION] I am Verillius Receptor, Zariel's High Inquisitor. (DC 15) *(also if told name by Hope)*
 
-Passing the [Deception](https://bg3.wiki/wiki/Deception), [Intimidation](https://bg3.wiki/wiki/Intimidation), or [Persuasion](https://bg3.wiki/wiki/Persuasion) check results in the Archivist fully believing the ruse. Unfortunately, he cannot provide access, as each is surrounded by an impervious sphere. The sphere requires a magic code that only Raphael has. Instead, he advises that the party wait in the Boudoir until Raphael has returned. The Archivist relinquishes the pass to the Boudoir and mentions to the party that the resident can give them the password. Finally, he can also be pickpocketed for the pass.
+Passing the [Deception](../core-rules/skills/deception.md), [Intimidation](../core-rules/skills/intimidation.md), or [Persuasion](../core-rules/skills/persuasion.md) check results in the Archivist fully believing the ruse. Unfortunately, he cannot provide access, as each is surrounded by an impervious sphere. The sphere requires a magic code that only Raphael has. Instead, he advises that the party wait in the Boudoir until Raphael has returned. The Archivist relinquishes the pass to the Boudoir and mentions to the party that the resident can give them the password. Finally, he can also be pickpocketed for the pass.
 
-Attacking the Archivist, even if killing / knocking him out from a single strike and far from any witnesses, instantly nullifies the cover of the [Debtor's Attire](https://bg3.wiki/wiki/Debtor%27s_Attire) and raises the alarm.
+Attacking the Archivist, even if killing / knocking him out from a single strike and far from any witnesses, instantly nullifies the cover of the [Debtor's Attire](../items/other/debtors-attire.md) and raises the alarm.
 
 ## Items
 
-- [Boudoir Invitation](https://bg3.wiki/wiki/Boudoir_Invitation)
-- [Security Breach](https://bg3.wiki/wiki/Security_Breach)
+- [Boudoir Invitation](../items/books/boudoir-invitation.md)
+- [Security Breach](../items/books/security-breach.md)
 
 ## Speak with Dead
 
@@ -310,7 +310,7 @@ Attacking the Archivist, even if killing / knocking him out from a single strike
 
 ## Related literature
 
-- [A List of Essential Personnel](https://bg3.wiki/wiki/A_List_of_Essential_Personnel)
+- [A List of Essential Personnel](../items/books/a-list-of-essential-personnel.md)
 
 ## Notes and references
 

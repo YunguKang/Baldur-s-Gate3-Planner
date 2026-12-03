@@ -37,7 +37,7 @@ Female
 
 ### Faction
 
-[Shadow Druids](https://bg3.wiki/wiki/Shadow_Druids)
+[Shadow Druids](../lore/shadow-druids.md)
 
 ## Stats
 
@@ -204,7 +204,7 @@ Female
 
 ### Personality
 
-Olodan is a prominent member of the [Shadow Druids](https://bg3.wiki/wiki/Shadow_Druids) and is conspiring with [Kagha](kagha.md) to overtake the Emerald Grove in the name of their violent order. As a cold-hearted fanatic to the ideals of the Shadow Druids, Olodan views others as 'untouchables'. She does not share the same ideals on harmony as the druids of [Silvanus' Grove](https://bg3.wiki/wiki/Silvanus'_Grove), and has no qualms in using underhanded methods to achieve her goals. In pursuing the Shadow Druids goal of taking control of the Grove, she beguiles Kagha into adopting violent views on protecting nature and convinces her to unleash the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)) to seal off the Grove.
+Olodan is a prominent member of the [Shadow Druids](../lore/shadow-druids.md) and is conspiring with [Kagha](kagha.md) to overtake the Emerald Grove in the name of their violent order. As a cold-hearted fanatic to the ideals of the Shadow Druids, Olodan views others as 'untouchables'. She does not share the same ideals on harmony as the druids of [Silvanus' Grove](https://bg3.wiki/wiki/Silvanus'_Grove), and has no qualms in using underhanded methods to achieve her goals. In pursuing the Shadow Druids goal of taking control of the Grove, she beguiles Kagha into adopting violent views on protecting nature and convinces her to unleash the [Rite of Thorns](../lore/rite-of-thorns-ritual.md) to seal off the Grove.
 
 Cruel as she is, she shows compassion towards Kagha if their plot is exposed and is open about their intentions. However, even if the party allows the shadow druids to overtake the Grove, she does not spare them for exposing her plot. If Kagha turns against her, Olodan displays bitterness at the acting Archdruid's last moment reversal.
 
@@ -212,9 +212,9 @@ Cruel as she is, she shows compassion towards Kagha if their plot is exposed and
 
 ### Act One
 
-Olodan is in the [Inner Sanctum](../locations/inner-sanctum.md) with her fellow Shadow Druids [Pinta](https://bg3.wiki/wiki/Pinta) and [Wren](https://bg3.wiki/wiki/Wren), all of whom are [Wild Shaped](../features/actions/wild-shape.md) as rats. If the party interacts with them using [Speak with Animals](../spells/level-1/speak-with-animals.md), they remain silent and non-threatening.
+Olodan is in the [Inner Sanctum](../locations/inner-sanctum.md) with her fellow Shadow Druids [Pinta](pinta.md) and [Wren](wren.md), all of whom are [Wild Shaped](../features/actions/wild-shape.md) as rats. If the party interacts with them using [Speak with Animals](../spells/level-1/speak-with-animals.md), they remain silent and non-threatening.
 
-When enough evidence of Kagha's schemes are revealed, Olodan and her druids reveal themselves and admit to their plans. She orders Kagha to join them in killing the party and taking over the druid circle. Unless Kagha is persuaded otherwise, she joins [Marcoryl](https://bg3.wiki/wiki/Marcoryl) and [Loic](https://bg3.wiki/wiki/Loic) against the party.
+When enough evidence of Kagha's schemes are revealed, Olodan and her druids reveal themselves and admit to their plans. She orders Kagha to join them in killing the party and taking over the druid circle. Unless Kagha is persuaded otherwise, she joins [Marcoryl](marcoryl.md) and [Loic](loic.md) against the party.
 
 ## Combat
 
@@ -227,7 +227,7 @@ Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-
 - [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Multiattack (Shadow Druid)](https://bg3.wiki/wiki/Multiattack_(Shadow_Druid)) – [Shortbow](../equipment/weapons/shortbow.md)
+[Multiattack (Shadow Druid)](../features/actions/multiattack-shadow-druid.md) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make an additional ranged attack with your equipped weapon.
 
@@ -250,8 +250,8 @@ When your beast form drops to 0 [hit points](../core-rules/hit-points.md), you r
 
 ### Allies
 
-- [Pinta](https://bg3.wiki/wiki/Pinta)
-- [Wren](https://bg3.wiki/wiki/Wren)
+- [Pinta](pinta.md)
+- [Wren](wren.md)
 
 ### Loot
 
@@ -263,9 +263,9 @@ When your beast form drops to 0 [hit points](../core-rules/hit-points.md), you r
 
 ## Related literature
 
-- [Half-Torn Note](https://bg3.wiki/wiki/Half-Torn_Note)
-- [Letter to Kagha](https://bg3.wiki/wiki/Letter_to_Kagha)
+- [Half-Torn Note](../items/books/half-torn-note.md)
+- [Letter to Kagha](../items/books/letter-to-kagha.md)
 
 ## Related quests
 
-- [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha)
+- [Investigate Kagha](../quests/investigate-kagha.md)

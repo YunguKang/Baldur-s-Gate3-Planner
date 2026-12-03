@@ -41,7 +41,7 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ### Occupation
 
@@ -51,27 +51,27 @@ Barn Guardian
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Battle Master](https://bg3.wiki/wiki/Battle_Master)
+[Battle Master](../classes/subclasses/battle-master.md)
 
 - Balanced
 - Explorer
@@ -129,13 +129,13 @@ Barn Guardian
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Explorer Difficulty Stats
 
@@ -189,13 +189,13 @@ Barn Guardian
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Tactician Difficulty Stats
 
@@ -249,13 +249,13 @@ Barn Guardian
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Technical
 
@@ -279,7 +279,7 @@ Barn Guardian
 
 `BG_Guard`
 
-**Manip Nestor** is a [dwarven](https://bg3.wiki/wiki/Dwarf) fighter and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act Three](https://bg3.wiki/wiki/Act_Three).[1]
+**Manip Nestor** is a [dwarven](../races/dwarf.md) fighter and a member of the [Flaming Fist](../lore/flaming-fist.md) in [Rivington](../locations/rivington.md) in [Act Three](../quests/acts/act-three.md).[1]
 
 > “ You - turn around and toddle your way right back out of here. Everything in this barn has been donated for the refugees - not you. „
 
@@ -287,11 +287,11 @@ Barn Guardian
 
 ## Involvement
 
-Nestor is the chief of the Flaming Fist squad, guarding the goods donated to the benefit of refugees, put into storage inside the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn). His subordinates are [Fist Broadhorn](https://bg3.wiki/wiki/Broadhorn), [Fist Lochan](https://bg3.wiki/wiki/Lochan), [Fist Madigan](https://bg3.wiki/wiki/Madigan), [Fist Poole](https://bg3.wiki/wiki/Poole), [Fist Rowan](https://bg3.wiki/wiki/Rowan_(Requisitioned_Barn)), and [Fist Varone](https://bg3.wiki/wiki/Varone).
+Nestor is the chief of the Flaming Fist squad, guarding the goods donated to the benefit of refugees, put into storage inside the [Requisitioned Barn](../locations/requisitioned-barn.md). His subordinates are [Fist Broadhorn](broadhorn.md), [Fist Lochan](lochan.md), [Fist Madigan](madigan.md), [Fist Poole](poole.md), [Fist Rowan](rowan-requisitioned-barn.md), and [Fist Varone](varone.md).
 
-Nestor accepts donations of gold (500) or supplies (40) for refugees. Also, the party can donate any amount of various items. To this end, Nestor has a dialogue option to engage in trade, despite not carrying any [inventory](https://bg3.wiki/wiki/Traders).
+Nestor accepts donations of gold (500) or supplies (40) for refugees. Also, the party can donate any amount of various items. To this end, Nestor has a dialogue option to engage in trade, despite not carrying any [inventory](../core-rules/traders.md).
 
-Interacting with Manip Nestor plays a vital part in resolving the [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys) quest. To check and find dangerous donations, the party should negotiate with Nestor to gain passage into the barn, which would otherwise be considered [trespassing](https://bg3.wiki/wiki/Crime). If they are spotted inside the barn by any Fist guard, explanations of searching for wrong-stuffed toys are not taken seriously, and the party is taken to Nestor anyway.
+Interacting with Manip Nestor plays a vital part in resolving the [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md) quest. To check and find dangerous donations, the party should negotiate with Nestor to gain passage into the barn, which would otherwise be considered [trespassing](../core-rules/crime.md). If they are spotted inside the barn by any Fist guard, explanations of searching for wrong-stuffed toys are not taken seriously, and the party is taken to Nestor anyway.
 
 The interacting party member can use various options to gain access into the barn:
 
@@ -327,44 +327,44 @@ When a party member first speaks to Nestor, he asks for donations instead of reg
 - *Donate some gold.*[4] -1 +1 +2 +1 -1 -1 +1 +1
 - *I'll take a donation, please.* +1 +1
 
-Interacting with Nestor invokes the following [Inspirational Events](https://bg3.wiki/wiki/Inspiration):
+Interacting with Nestor invokes the following [Inspirational Events](../core-rules/inspiration.md):
 
-- [Alms for the Unfortunate](https://bg3.wiki/wiki/Noble#Alms_for_the_Unfortunate) ([Noble](https://bg3.wiki/wiki/Noble) background) - for donating either money or food (any amount)
-- [Food for the Soul](https://bg3.wiki/wiki/Acolyte#Food_for_the_Soul) ([Acolyte](https://bg3.wiki/wiki/Acolyte) background) - food only (at least 40 [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies))[5]
-- [Gifts of the Wilds](https://bg3.wiki/wiki/Outlander#Gifts_of_the_Wilds) ([Outlander](https://bg3.wiki/wiki/Outlander) background) - food only (any amount)
-- [Sharing the Spoils](https://bg3.wiki/wiki/Soldier#Sharing_the_Spoils) ([Soldier](https://bg3.wiki/wiki/Soldier) background) - either money or food (any amount)
-- [Spare What You Can](https://bg3.wiki/wiki/Urchin#Spare_What_You_Can) ([Urchin](https://bg3.wiki/wiki/Urchin) background) - either money or food (any amount)
-- [Never Trust an Honest Person](https://bg3.wiki/wiki/Charlatan#Never_Trust_an_Honest_Person) ([Charlatan](https://bg3.wiki/wiki/Charlatan) background) - if passing a [Deception](https://bg3.wiki/wiki/Deception) check to explain the party's presence in the barn.
+- [Alms for the Unfortunate](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background) - for donating either money or food (any amount)
+- [Food for the Soul](../backgrounds/acolyte.md) ([Acolyte](../backgrounds/acolyte.md) background) - food only (at least 40 [Camp Supplies](../items/consumables/camp-supplies.md))[5]
+- [Gifts of the Wilds](../backgrounds/outlander.md) ([Outlander](../backgrounds/outlander.md) background) - food only (any amount)
+- [Sharing the Spoils](../backgrounds/soldier.md) ([Soldier](../backgrounds/soldier.md) background) - either money or food (any amount)
+- [Spare What You Can](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background) - either money or food (any amount)
+- [Never Trust an Honest Person](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background) - if passing a [Deception](../core-rules/skills/deception.md) check to explain the party's presence in the barn.
 
-All these inspirations are available to obtain *only before* Nestor sees the crate with explosive toys during the [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys) quest.
+All these inspirations are available to obtain *only before* Nestor sees the crate with explosive toys during the [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md) quest.
 
 ## Combat
 
 ### Attacks and actions
 
-Nestor has four [superiority die](https://bg3.wiki/wiki/Superiority_Die) to spend on abilities.
+Nestor has four [superiority die](../features/other/superiority-die.md) to spend on abilities.
 
-[Goading Attack (Melee)](https://bg3.wiki/wiki/Goading_Attack_(Melee)) (Action + Superiority Die) – [Greataxe +2](https://bg3.wiki/wiki/Greataxe_%2B2)
+[Goading Attack (Melee)](../features/actions/goading-attack-melee.md) (Action + Superiority Die) – [Greataxe +2](../equipment/weapons/greataxe-plus-2.md)
 
-Goad an enemy into attacking only you. It gains [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on attack rolls against anyone but you.*[[See: Bugs](https://bg3.wiki/wiki/Goading_Attack_(Melee)#Bugs)]*
+Goad an enemy into attacking only you. It gains [Disadvantage](../core-rules/advantage.md) on attack rolls against anyone but you.*[[See: Bugs](../features/actions/goading-attack-melee.md)]*
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greataxe +2](https://bg3.wiki/wiki/Greataxe_%2B2)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greataxe +2](../equipment/weapons/greataxe-plus-2.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (Action + Superiority Die) – [Greataxe +2](https://bg3.wiki/wiki/Greataxe_%2B2)
+[Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md) (Action + Superiority Die) – [Greataxe +2](../equipment/weapons/greataxe-plus-2.md)
 
-Possibly [Frighten](https://bg3.wiki/wiki/Frightened) your target. They'll have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and be unable to move.
+Possibly [Frighten](../conditions/frightened.md) your target. They'll have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md) and be unable to move.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Riposte](https://bg3.wiki/wiki/Riposte) (Reaction + Superiority Die) – [Greataxe +2](https://bg3.wiki/wiki/Greataxe_%2B2)
+[Riposte](../features/actions/riposte.md) (Reaction + Superiority Die) – [Greataxe +2](../equipment/weapons/greataxe-plus-2.md)
 
 Retaliate with a formidable strike when a creature misses you with a melee attack.
 
@@ -372,17 +372,17 @@ Retaliate with a formidable strike when a creature misses you with a melee attac
 
 ### Loot
 
-- [Greataxe +2](https://bg3.wiki/wiki/Greataxe_%2B2)
-- [Half Plate Armour](https://bg3.wiki/wiki/Half_Plate_Armour)
+- [Greataxe +2](../equipment/weapons/greataxe-plus-2.md)
+- [Half Plate Armour](../equipment/armour/half-plate-armour.md)
 
 ## Related literature
 
-- [Address Book](https://bg3.wiki/wiki/Address_Book)
-- [Nestor's Warning](https://bg3.wiki/wiki/Nestor%27s_Warning)
+- [Address Book](../items/books/address-book.md)
+- [Nestor's Warning](../items/books/nestors-warning.md)
 
 ## Related quests
 
-- [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys)
+- [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md)
 
 ## Idle banter
 
@@ -399,9 +399,9 @@ Retaliate with a formidable strike when a creature misses you with a melee attac
 
 ## Notes and references
 
-1. ↑ According to the Sword Coast Courier's [Address Book](https://bg3.wiki/wiki/Address_Book), Nestor was recently reassigned to Rivington, and was previously housed in the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks).
+1. ↑ According to the Sword Coast Courier's [Address Book](../items/books/address-book.md), Nestor was recently reassigned to Rivington, and was previously housed in the [Basilisk Gate Barracks](../locations/basilisk-gate-barracks.md).
 2. ↑ 2.0 2.1 2.2 Dialogue file: [Act3/Wyrm/WYR_RefugeeCamp_FlamingFistManip](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_RefugeeCamp_FlamingFistManip.html)
-3. ↑ This is a [reference](https://bg3.wiki/wiki/Cultural_references#Divinity_series) to [Larian's](https://bg3.wiki/wiki/Larian_Studios) Divinity Series; specifically Micheil Ross's pig of the same name in Divinity: Original Sin 2.
+3. ↑ This is a [reference](../lore/cultural-references.md) to [Larian's](../meta/larian-studios.md) Divinity Series; specifically Micheil Ross's pig of the same name in Divinity: Original Sin 2.
 4. ↑ Donating supplies or any items does not grant any approval.
-5. ↑ Despite the formulation, donating at least 40 [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) is enough to earn inspiration on Tactician and Honour difficulty levels.
+5. ↑ Despite the formulation, donating at least 40 [Camp Supplies](../items/consumables/camp-supplies.md) is enough to earn inspiration on Tactician and Honour difficulty levels.
 6. ↑ Dialogue file: [Act3/Wyrm/WYR_RefugeeCamp_AD_ManipAndFist005](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_RefugeeCamp_AD_ManipAndFist005.html)

@@ -37,15 +37,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Kuo-toa](https://bg3.wiki/wiki/Kuo-toa)
+[Kuo-toa](../races/kuo-toa.md)
 
 - Balanced
 - Explorer
@@ -91,14 +91,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(condition))Chance to apply [Bleeding](https://bg3.wiki/wiki/Bleeding) to targets.
+- [**BOOOAL's Faithful**](../conditions/boooals-faithful-condition.md)Chance to apply [Bleeding](../conditions/bleeding.md) to targets.
 
 ## Features
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(passive_feature))Chance to apply Bleeding to targets.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**BOOOAL's Faithful**](../features/passive/boooals-faithful-passive-feature.md)Chance to apply Bleeding to targets.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -140,14 +140,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(condition))Chance to apply [Bleeding](https://bg3.wiki/wiki/Bleeding) to targets.
+- [**BOOOAL's Faithful**](../conditions/boooals-faithful-condition.md)Chance to apply [Bleeding](../conditions/bleeding.md) to targets.
 
 ## Features
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(passive_feature))Chance to apply Bleeding to targets.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**BOOOAL's Faithful**](../features/passive/boooals-faithful-passive-feature.md)Chance to apply Bleeding to targets.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -189,41 +189,41 @@ wiki_categories:
 
 ## Conditions
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(condition))Chance to apply [Bleeding](https://bg3.wiki/wiki/Bleeding) to targets.
+- [**BOOOAL's Faithful**](../conditions/boooals-faithful-condition.md)Chance to apply [Bleeding](../conditions/bleeding.md) to targets.
 
 ## Features
 
-- [**BOOOAL's Faithful**](https://bg3.wiki/wiki/BOOOAL%27s_Faithful_(passive_feature))Chance to apply Bleeding to targets.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**BOOOAL's Faithful**](../features/passive/boooals-faithful-passive-feature.md)Chance to apply Bleeding to targets.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
-**Kuo-Toa Hunter** is a [kuo-toa](https://bg3.wiki/wiki/Kuo-toa) in the [Festering Cove](https://bg3.wiki/wiki/Festering_Cove) of the [Underdark](https://bg3.wiki/wiki/Underdark) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Kuo-Toa Hunter** is a [kuo-toa](../races/kuo-toa.md) in the [Festering Cove](../locations/the-festering-cove.md) of the [Underdark](../locations/underdark.md) in [Act One](../quests/acts/act-one.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Net](https://bg3.wiki/wiki/Net) (Action)
+[Net](../features/actions/net.md) (Action)
 
-Throw a net to [Ensnare](https://bg3.wiki/wiki/Ensnared_(Net)) your target.
+Throw a net to [Ensnare](../conditions/ensnared-net.md) your target.
 
-[Helping](https://bg3.wiki/wiki/Help) the target frees them from the net.
+[Helping](../features/actions/help.md) the target frees them from the net.
 
 - Range: 8 m (27 ft)
 - Recharge: Per combat
 
-[Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) (Action) – [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+[Piercing Shot](../features/actions/piercing-shot.md) (Action) – [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
-Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds) which cause extra damage on attacks.
+Deal regular damage and possibly inflict [Gaping Wounds](../conditions/gaping-wounds.md) which cause extra damage on attacks.
 
-[Undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs) can't receive Gaping Wounds.
+[Undead](../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs) can't receive Gaping Wounds.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -231,4 +231,4 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+- [Light Crossbow](../equipment/weapons/light-crossbow.md)

@@ -43,19 +43,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Night Blade](https://bg3.wiki/wiki/Night_Blade)
+[Night Blade](night-blade.md)
 
 - Balanced
 - Explorer
@@ -113,12 +113,12 @@ Male
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -172,12 +172,12 @@ Male
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -231,12 +231,12 @@ Male
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -252,7 +252,7 @@ Male
 
 `Human_Cultist_Bhaal_NightBlade`
 
-**Bhaal Cultist Bloodmopper** is a human [Night Blade](https://bg3.wiki/wiki/Night_Blade).
+**Bhaal Cultist Bloodmopper** is a human [Night Blade](night-blade.md).
 
 > “ Sarevok... Purged at last. I do not see why the Dread Lord kept such a fossil around so long. „
 
@@ -260,13 +260,13 @@ Male
 
 ## Involvement
 
-Bloodmopper is found in the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) in the [Undercity](https://bg3.wiki/wiki/Undercity) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Bloodmopper is found in the [Bhaal Temple](../locations/bhaal-temple.md) in the [Undercity](../locations/undercity.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -274,7 +274,7 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger) - 3x
+- [Dagger](../equipment/weapons/dagger.md) - 3x
 
 ## Idle banter
 
@@ -283,7 +283,7 @@ Make a melee attack with your equipped weapon.
 -
   - **Horriss**: Tell me then - what is the point of murder if not to eat it whole?
 -
-  - **Bloodmopper**: You make it a spectacle for [Lord Bhaal](https://bg3.wiki/wiki/Bhaal).
+  - **Bloodmopper**: You make it a spectacle for [Lord Bhaal](bhaal.md).
 -
   - **Horriss**: The sacrement of murder is to be devoured, *savoured*.
 -
@@ -296,7 +296,7 @@ Make a melee attack with your equipped weapon.
 -
   - **Horriss**: What more could there be?
 -
-  - **Bloodmopper**: Look upon this altar. [Orin's](https://bg3.wiki/wiki/Orin) handiwork - do you now see the *art* here?
+  - **Bloodmopper**: Look upon this altar. [Orin's](orin.md) handiwork - do you now see the *art* here?
 -
   - **Horriss**: You show me this corpse, I see meat. Well-butchered, to be sure, but meat nonetheless.
 

@@ -22,7 +22,7 @@ wiki_categories:
 
 # Dror Ragzlin/Zombie
 
-| [Overview](https://bg3.wiki/wiki/Dror_Ragzlin) | Zombie |
+| [Overview](dror-ragzlin.md) | Zombie |
 |---|---|
 
 ## Zombie Dror Ragzlin
@@ -34,19 +34,19 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Zombie](https://bg3.wiki/wiki/Zombie)
+[Zombie](../races/zombie.md)
 
 ### Class
 
-[Barbarian](https://bg3.wiki/wiki/Barbarian)
+[Barbarian](../classes/barbarian.md)
 
 - Balanced
 
@@ -94,17 +94,17 @@ wiki_categories:
 
 ## Conditions
 
-- [**Reconfigured: Undead**](https://bg3.wiki/wiki/Reconfigured:_Undead)• The foulest stench is in the air...
+- [**Reconfigured: Undead**](../conditions/reconfigured-undead.md)• The foulest stench is in the air...
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](https://bg3.wiki/wiki/Physical) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Martial Advantage**](../features/passive/martial-advantage.md)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Technical
 
@@ -120,15 +120,15 @@ wiki_categories:
 
 `Zombie`
 
-**Zombie Dror Ragzlin** is Dror Ragzlin who died during [Act One](https://bg3.wiki/wiki/Act_One) and is now transformed into a [Zombie](https://bg3.wiki/wiki/Zombie).
+**Zombie Dror Ragzlin** is Dror Ragzlin who died during [Act One](../quests/acts/act-one.md) and is now transformed into a [Zombie](../races/zombie.md).
 
 ## Involvement
 
-Dror Ragzlin was resurrected by [Balthazar](https://bg3.wiki/wiki/Balthazar) to serve the [Absolute](https://bg3.wiki/wiki/Absolute) as a mindless Zombie. He is at the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) if the party is captured by Balthazar for his experiments.
+Dror Ragzlin was resurrected by [Balthazar](balthazar.md) to serve the [Absolute](../unsorted/absolute.md) as a mindless Zombie. He is at the [Mind Flayer Colony](../locations/mind-flayer-colony.md) if the party is captured by Balthazar for his experiments.
 
 ## Attacks and actions
 
-[Slam](https://bg3.wiki/wiki/Slam_(Zombie)) (Action)
+[Slam](../features/actions/slam-zombie.md) (Action)
 
 Hit a target with your bare fists.
 

@@ -31,21 +31,21 @@ wiki_categories:
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -95,7 +95,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -141,7 +141,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -187,7 +187,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -211,7 +211,7 @@ wiki_categories:
 
 `None`
 
-**Emen** is a [human](https://bg3.wiki/wiki/Human) child in the Steeps district of the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Emen** is a [human](../races/human.md) child in the Steeps district of the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Stupid Conall, throwing my ba... - Sorry. Mam said I shouldn't talk to strangers. „
 
@@ -221,7 +221,7 @@ wiki_categories:
 
 ### Act Three
 
-Emen is playing in the [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) with his friend [Conall](https://bg3.wiki/wiki/Conall). He and Conall were happily playing ball in the park, until Conall threw it far aside, right into the fountain bowl. Now both kids are arguing about which one of them should go and bring it back.
+Emen is playing in the [Bloomridge Park](../locations/bloomridge-park.md) with his friend [Conall](conall.md). He and Conall were happily playing ball in the park, until Conall threw it far aside, right into the fountain bowl. Now both kids are arguing about which one of them should go and bring it back.
 
 If spoken with, Emen complains his friend threw the ball into the water and does not want to fetch it. However, he does not ask the party to do it instead of Conall. The party may take the ball themselves and return it to the boys, but if they do this, they risk stepping into an ambush set up by the Bhaal cultists.
 

@@ -89,9 +89,9 @@ wiki_categories:
 
 ## Features
 
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
 ## Explorer Difficulty Stats
 
@@ -133,9 +133,9 @@ wiki_categories:
 
 ## Features
 
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
 **Water Myrmidons** are a type of [Elemental](../races/elemental.md) creature that can be transformed into via [Combat Wild Shape](../features/actions/combat-wild-shape.md), or summoned with the spell [Conjure Elemental](../spells/level-5/conjure-elemental.md).
 
@@ -159,14 +159,14 @@ Pierce a creature with your frost-rimed trident and [Chill](../conditions/chille
 
 - Melee: 1.5 m (5 ft)
 
-[Explosive Icicle](https://bg3.wiki/wiki/Explosive_Icicle) (Action)
+[Explosive Icicle](../features/actions/explosive-icicle.md) (Action)
 
 Hurl three tridents forged of glistening ice that pierce targets and create ice surfaces on impact.
 
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Healing Vapours](https://bg3.wiki/wiki/Healing_Vapours) (Action)
+[Healing Vapours](../features/actions/healing-vapours.md) (Action)
 
 Exude water vapour with your general elemental dampness, healing nearby creatures for 2d8 [Hit Points](../core-rules/hit-points.md).
 
@@ -175,7 +175,7 @@ If you are [Poisoned](../conditions/poisoned.md), the water is tainted, and inst
 - Range: Self
 - AoE: 9 m (30 ft) Radius
 
-[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)
+[Elemental Warp](../features/actions/elemental-warp.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 

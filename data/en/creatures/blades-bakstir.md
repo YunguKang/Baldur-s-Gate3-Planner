@@ -39,21 +39,21 @@ Male
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -109,9 +109,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -127,7 +127,7 @@ Male
 
 `Halfling_Commoner`
 
-**Blades Bakstir** is a halfling member of [The Guild](https://bg3.wiki/wiki/The_Guild). He is in the [Guildhall](https://bg3.wiki/wiki/Guildhall) within the [Undercity](https://bg3.wiki/wiki/Undercity).
+**Blades Bakstir** is a halfling member of [The Guild](../lore/the-guild.md). He is in the [Guildhall](../locations/guildhall.md) within the [Undercity](../locations/undercity.md).
 
 > “ You'd think this Stone Lord ruled some layer of Hell, the way everyone's going on about him. „
 
@@ -135,4 +135,4 @@ Male
 
 ## Involvement
 
-Blades Bakstir is standing at a corner in the [Guildhall](https://bg3.wiki/wiki/Guildhall) at X: -49 Y: 739 during [Act Three](https://bg3.wiki/wiki/Act_Three). He forms a group together with [Bad Twin Bubbins](https://bg3.wiki/wiki/Bad_Twin_Bubbins) and [Three-Piece](https://bg3.wiki/wiki/Three-Piece). He comments on various events happening within the Guildhall but does not take part in any combat.
+Blades Bakstir is standing at a corner in the [Guildhall](../locations/guildhall.md) at X: -49 Y: 739 during [Act Three](../quests/acts/act-three.md). He forms a group together with [Bad Twin Bubbins](bad-twin-bubbins.md) and [Three-Piece](three-piece.md). He comments on various events happening within the Guildhall but does not take part in any combat.

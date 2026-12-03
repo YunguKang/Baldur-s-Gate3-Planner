@@ -56,7 +56,7 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
@@ -406,7 +406,7 @@ Female
 
 - [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
-**Counsellor Florrick** is an [elven](../races/elf.md) [wizard](../classes/wizard.md) and advisor to the Archduke. Her loyalty to [Grand Duke Ravengard](ulder-ravengard.md) is beyond question. Steady as [Tyr's](tyr.md) heartbeat, as upstanding as the Sword Mountains,[1] Florrick plays a notable role in the politics brewing within [Baldur's Gate](../locations/baldurs-gate.md), mainly through the questline [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke).
+**Counsellor Florrick** is an [elven](../races/elf.md) [wizard](../classes/wizard.md) and advisor to the Archduke. Her loyalty to [Grand Duke Ravengard](ulder-ravengard.md) is beyond question. Steady as [Tyr's](tyr.md) heartbeat, as upstanding as the Sword Mountains,[1] Florrick plays a notable role in the politics brewing within [Baldur's Gate](../locations/baldurs-gate.md), mainly through the questline [Rescue the Grand Duke](../quests/rescue-the-grand-duke.md).
 
 > “ A scorched throat, a few hairs singed off. Nothing a bit of time and fresh air can't cure. „
 
@@ -422,11 +422,11 @@ Florrick is professional and dutiful in her role as a leading member of Baldur's
 
 ### Act One
 
-**Florrick** can first be encountered at [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) on the [Risen Road](../locations/the-risen-road.md) leading west towards the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass). Upon the party's arrival, the place is on fire after an attack by goblins and drow serving the [Cult of the Absolute](../unsorted/absolute.md). Trapped on the second floor in the east-most room of the inn, Florrick can be rescued from the blaze. Saving her from the burning inn is one of the ways to obtain the inspiration [Rescued from the Flames](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background).
+**Florrick** can first be encountered at [Waukeen's Rest](../locations/waukeens-rest.md) on the [Risen Road](../locations/the-risen-road.md) leading west towards the [Mountain Pass](../locations/mountain-pass.md). Upon the party's arrival, the place is on fire after an attack by goblins and drow serving the [Cult of the Absolute](../unsorted/absolute.md). Trapped on the second floor in the east-most room of the inn, Florrick can be rescued from the blaze. Saving her from the burning inn is one of the ways to obtain the inspiration [Rescued from the Flames](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background).
 
-Once saved, Florrick informs the party of [Duke Ulder Ravengard's](ulder-ravengard.md) recent kidnapping by the cultists, assuming they took him west to [Moonrise Towers](../locations/moonrise-towers.md). This starts [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke). Agreeing to help her grants the inspiration [Protector of the Duke](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background). She urges the party to help in saving the Duke, more so if [Wyll](wyll.md) is present. Upon recognizing him, she inadvertently reveals that he is Ulder Ravengard's son. Upon rewarding the party for saving her, she departs from Waukeen's Rest, taking the (remaining) [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) soldiers with her to personally lead the mission to find the missing Duke.
+Once saved, Florrick informs the party of [Duke Ulder Ravengard's](ulder-ravengard.md) recent kidnapping by the cultists, assuming they took him west to [Moonrise Towers](../locations/moonrise-towers.md). This starts [Rescue the Grand Duke](../quests/rescue-the-grand-duke.md). Agreeing to help her grants the inspiration [Protector of the Duke](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background). She urges the party to help in saving the Duke, more so if [Wyll](wyll.md) is present. Upon recognizing him, she inadvertently reveals that he is Ulder Ravengard's son. Upon rewarding the party for saving her, she departs from Waukeen's Rest, taking the (remaining) [Flaming Fist](../lore/flaming-fist.md) soldiers with her to personally lead the mission to find the missing Duke.
 
-If Florrick is not rescued from the fire in time, she dies and is removed from the game, making it impossible to obtain [Florrick's Cohort](https://bg3.wiki/wiki/Florrick's_Cohort) as an ally in the final battle, although the [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke) quest can still be obtained in Act Three.
+If Florrick is not rescued from the fire in time, she dies and is removed from the game, making it impossible to obtain [Florrick's Cohort](../features/actions/florricks-cohort.md) as an ally in the final battle, although the [Rescue the Grand Duke](../quests/rescue-the-grand-duke.md) quest can still be obtained in Act Three.
 
 ### Act Two
 
@@ -438,18 +438,18 @@ Once the party reach [Moonrise Towers](../locations/moonrise-towers.md), Florric
 
 ### Act Three
 
-In Act Three, Florrick is moved to [Wyrm's Rock Prison](https://bg3.wiki/wiki/Wyrm's_Rock_Prison), resigned as she awaits execution after being found guilty of crimes against the city of Baldur's Gate by none other than Ulder Ravengard. If the party decide to rescue her, she is reinvigorated, pledges her aid in the final battle and [Florrick's Cohort](https://bg3.wiki/wiki/Florrick's_Cohort) becomes one of the allies the party can call upon. Saving Florrick grants one or both of the following inspirations:
+In Act Three, Florrick is moved to [Wyrm's Rock Prison](../locations/wyrms-rock-prison.md), resigned as she awaits execution after being found guilty of crimes against the city of Baldur's Gate by none other than Ulder Ravengard. If the party decide to rescue her, she is reinvigorated, pledges her aid in the final battle and [Florrick's Cohort](../features/actions/florricks-cohort.md) becomes one of the allies the party can call upon. Saving Florrick grants one or both of the following inspirations:
 
 - [Diplomatic Rescue](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background)
 - [Wrongly Convicted](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background)
 
-If Florrick is not rescued within five long rests after [Free Counsellor Florrick](https://bg3.wiki/wiki/Free_Counsellor_Florrick) starts, she is executed by hanging and her body remains suspended from the gallows at the Basilisk Gate.
+If Florrick is not rescued within five long rests after [Free Counsellor Florrick](../quests/free-counsellor-florrick.md) starts, she is executed by hanging and her body remains suspended from the gallows at the Basilisk Gate.
 
-If Wyll breaks his pact with [Mizora](mizora.md) during [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers) and forsakes his father, Florrick approaches Wyll and the party while they are in Baldur's Gate, with the intent to avenge Ravengard. A fight can be avoided by passing a DC 18 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) or a DC 15 [History](../core-rules/skills/history.md) [Check](../core-rules/abilities.md). If she is convinced, and presuming Ravengard is dead, Florrick gives Wyll [The Legend of Ansur](https://bg3.wiki/wiki/The_Legend_of_Ansur)[2] and directs the party to the next step of his personal quest. If all attempts to reason with Florrick fail, she and her retinue of Flaming Fists become hostile. In this case, the book must be acquired by other means.
+If Wyll breaks his pact with [Mizora](mizora.md) during [The Blade of Frontiers](../quests/the-blade-of-frontiers.md) and forsakes his father, Florrick approaches Wyll and the party while they are in Baldur's Gate, with the intent to avenge Ravengard. A fight can be avoided by passing a DC 18 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) or a DC 15 [History](../core-rules/skills/history.md) [Check](../core-rules/abilities.md). If she is convinced, and presuming Ravengard is dead, Florrick gives Wyll [The Legend of Ansur](../items/books/the-legend-of-ansur.md)[2] and directs the party to the next step of his personal quest. If all attempts to reason with Florrick fail, she and her retinue of Flaming Fists become hostile. In this case, the book must be acquired by other means.
 
 ### Epilogue
 
-If [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers) is completed, and [Wyll](wyll.md) chooses to ascend politically as the next Grand Duke of Baldur's Gate, he mentions during the epilogue party that Florrick is now the Grand Duke of the Crossing, The Face of Devotion.[3] If Ulder Ravengard is dead, Wyll entrusts the command of the Flaming Fist to Florrick, and mentions that she has pardoned most Fists, having said *"With a few exceptions, Florrick's pardoned every last Fist."*.[4]
+If [The Blade of Frontiers](../quests/the-blade-of-frontiers.md) is completed, and [Wyll](wyll.md) chooses to ascend politically as the next Grand Duke of Baldur's Gate, he mentions during the epilogue party that Florrick is now the Grand Duke of the Crossing, The Face of Devotion.[3] If Ulder Ravengard is dead, Wyll entrusts the command of the Flaming Fist to Florrick, and mentions that she has pardoned most Fists, having said *"With a few exceptions, Florrick's pardoned every last Fist."*.[4]
 
 ## Combat
 
@@ -457,7 +457,7 @@ If [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers) is com
 
 [Hypnotic Pattern](../spells/level-3/hypnotic-pattern.md) (Action + Level 3 Spell Slot)
 
-[Hypnotise](https://bg3.wiki/wiki/Hypnotised) creatures that can see the pattern. They cannot attack you. They cannot move nor act.
+[Hypnotise](../conditions/hypnotised.md) creatures that can see the pattern. They cannot attack you. They cannot move nor act.
 
 This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
@@ -469,7 +469,7 @@ This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
 Surround an unarmoured creature in a protective magical force. Its [Armour Class](../core-rules/armour-class.md) increases to 13 + its [Dexterity modifier](../core-rules/abilities/dexterity.md).
 
-This effect does not stack with [Unarmoured Defence](https://bg3.wiki/wiki/Unarmoured_Defence).
+This effect does not stack with [Unarmoured Defence](../disambiguation/unarmoured-defence.md).
 
 - Melee: 1.5 m (5 ft)
 
@@ -526,32 +526,32 @@ The dancer has [Disadvantage](../core-rules/advantage.md) on Attack Rolls and [D
 
 #### Act Three
 
-- [Pollo the Muscle](https://bg3.wiki/wiki/Pollo_the_Muscle)
-- [Wanda Tullermoor](https://bg3.wiki/wiki/Wanda_Tullermoor)
+- [Pollo the Muscle](pollo-the-muscle.md)
+- [Wanda Tullermoor](wanda-tullermoor.md)
 
 ### Loot
 
 - [Potion of Greater Healing](../items/consumables/potion-of-greater-healing.md) - if not consumed during combat
 - [Potion of Healing](../items/consumables/potion-of-healing.md) 2x - if not consumed during combat
-- [Pouch](https://bg3.wiki/wiki/Pouch) - Act 3
+- [Pouch](../items/other/pouch.md) - Act 3
 - [Quarterstaff](../equipment/weapons/quarterstaff.md) - Act 1
 - [Simple Robe](../equipment/armour/simple-robe.md)
 
 ## Related quests
 
-- [Free Counsellor Florrick](https://bg3.wiki/wiki/Free_Counsellor_Florrick)
+- [Free Counsellor Florrick](../quests/free-counsellor-florrick.md)
 - [Gather Your Allies](../quests/gather-your-allies-quest.md)
-- [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke)
-- [The Grand Duke](https://bg3.wiki/wiki/The_Grand_Duke)
+- [Rescue the Grand Duke](../quests/rescue-the-grand-duke.md)
+- [The Grand Duke](../quests/the-grand-duke.md)
 
 ## Related literature
 
-- [Counsellor Florrick's Sentence](https://bg3.wiki/wiki/Counsellor_Florrick's_Sentence)
-- [Execution Notice](https://bg3.wiki/wiki/Execution_Notice)
-- [Florrick's Demotion Notice](https://bg3.wiki/wiki/Florrick's_Demotion_Notice), a demotion decree signed by Grand Duke Ravengard in witness of [Enver Gortash](enver-gortash.md)
-- [Letter from Counsellor Florrick](https://bg3.wiki/wiki/Letter_from_Counsellor_Florrick), a notice and a warning from Florrick to those still searching for [Grand Duke Ravengard](ulder-ravengard.md)
-- [Letter from Florrick](https://bg3.wiki/wiki/Letter_from_Florrick)
-- [Prison Log](https://bg3.wiki/wiki/Prison_Log)
+- [Counsellor Florrick's Sentence](../items/books/counsellor-florricks-sentence.md)
+- [Execution Notice](../items/books/execution-notice.md)
+- [Florrick's Demotion Notice](../items/books/florricks-demotion-notice.md), a demotion decree signed by Grand Duke Ravengard in witness of [Enver Gortash](enver-gortash.md)
+- [Letter from Counsellor Florrick](../items/books/letter-from-counsellor-florrick.md), a notice and a warning from Florrick to those still searching for [Grand Duke Ravengard](ulder-ravengard.md)
+- [Letter from Florrick](../items/books/letter-from-florrick.md)
+- [Prison Log](../items/books/prison-log.md)
 
 ## Notes and references
 

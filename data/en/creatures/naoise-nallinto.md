@@ -35,29 +35,29 @@ Female
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
-Courtesan at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
+Courtesan at [Sharess' Caress](../locations/sharess-caress.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
-[Wood elf](https://bg3.wiki/wiki/Wood_elf)
+[Wood elf](../races/elf.md)
 
 - Balanced
 
@@ -109,9 +109,9 @@ Courtesan at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -135,7 +135,7 @@ Courtesan at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 `None`
 
-**Naoise Nallinto**[1] is a [Wood Elf](https://bg3.wiki/wiki/Wood_Elf) courtesan working at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing).
+**Naoise Nallinto**[1] is a [Wood Elf](../races/elf.md) courtesan working at [Sharess' Caress](../locations/sharess-caress.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md).
 
 > “ But no tale did justice to its ethereal beauty. It floats like a butterfly, its blood shimmers like silver. „
 
@@ -145,11 +145,11 @@ Courtesan at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 ### Act Three
 
-Naoise is on the third floor of the building in her room [Nymph's Grotto](https://bg3.wiki/wiki/Sharess%27_Caress#Sharess'_Caress_Upper_Floor) at X: 23 Y: 85. The party can first learn about her when entering Sharess' Caress and talking with [Mamzell Amira](https://bg3.wiki/wiki/Amira); she mentions that they have a *"nymph"*, but she is currently busy with a client.
+Naoise is on the third floor of the building in her room [Nymph's Grotto](../locations/sharess-caress.md) at X: 23 Y: 85. The party can first learn about her when entering Sharess' Caress and talking with [Mamzell Amira](amira.md); she mentions that they have a *"nymph"*, but she is currently busy with a client.
 
-Upon entering the room **Nymph's Grotto** a cutscene begins. The player character and Naoise's client [Fist Jara](https://bg3.wiki/wiki/Jara) have a moment of tadpole connection. Jara announces that she recognizes the player character, as the [Absolute](https://bg3.wiki/wiki/Absolute) has shown her. Regardless of the player character's response, it triggers her transformation into a [Mind Flayer (creature)](https://bg3.wiki/wiki/Mind_Flayer_(creature)) and a fight begins.
+Upon entering the room **Nymph's Grotto** a cutscene begins. The player character and Naoise's client [Fist Jara](jara.md) have a moment of tadpole connection. Jara announces that she recognizes the player character, as the [Absolute](../unsorted/absolute.md) has shown her. Regardless of the player character's response, it triggers her transformation into a [Mind Flayer (creature)](mind-flayer-creature.md) and a fight begins.
 
-Afterwards, when talking with Naoise, she expresses admiration of the mind flayer's beauty. Succeeding a passive DC 10 [Insight](https://bg3.wiki/wiki/Insight) [Check](https://bg3.wiki/wiki/Ability_check) grants additional dialogue choices, allowing the interacting party member to comment on her arousal towards the mind flayer:
+Afterwards, when talking with Naoise, she expresses admiration of the mind flayer's beauty. Succeeding a passive DC 10 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) grants additional dialogue choices, allowing the interacting party member to comment on her arousal towards the mind flayer:
 
 [2]
 
@@ -158,23 +158,23 @@ Afterwards, when talking with Naoise, she expresses admiration of the mind flaye
 - [WIZARD] You know illithid are *literally* incapable of desiring you back?
 - [WARLOCK] I'm not one to judge, but desiring an extraplanar being like *that* is peculiar.
 
-This opens up an option to the experience of her [rapture](https://bg3.wiki/wiki/Rapture). If the Insight check is failed, or if the player character declines, Naoise awards them with the [Superior Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Superior_Elixir_of_Arcane_Cultivation)[*verify*]
+This opens up an option to the experience of her [rapture](../conditions/rapture.md). If the Insight check is failed, or if the player character declines, Naoise awards them with the [Superior Elixir of Arcane Cultivation](../items/consumables/superior-elixir-of-arcane-cultivation.md)[*verify*]
 
 Accepting Naoise's proposition may grant one or more of the following inspirations:
 
-- [Alternative Vocations](https://bg3.wiki/wiki/Guild_Artisan#Alternative_Vocations) ([Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background) - if it was not earned while interacting with other certain NPCs in Sharess' Caress
-- [Exsanguinated Ecstacy](https://bg3.wiki/wiki/Haunted_One#Exsanguinated_Ecstacy) ([Haunted One](https://bg3.wiki/wiki/Haunted_One) background)
-- [Giving a Private Performance](https://bg3.wiki/wiki/Entertainer#Giving_a_Private_Performance) ([Entertainer](https://bg3.wiki/wiki/Entertainer) background) - if it was not earned while interacting with other certain NPCs in Sharess' Caress
+- [Alternative Vocations](../backgrounds/guild-artisan.md) ([Guild Artisan](../backgrounds/guild-artisan.md) background) - if it was not earned while interacting with other certain NPCs in Sharess' Caress
+- [Exsanguinated Ecstacy](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background)
+- [Giving a Private Performance](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background) - if it was not earned while interacting with other certain NPCs in Sharess' Caress
 
 ## Rewards
 
 Default reward:
 
-- [Superior Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Superior_Elixir_of_Arcane_Cultivation)
+- [Superior Elixir of Arcane Cultivation](../items/consumables/superior-elixir-of-arcane-cultivation.md)
 
 If rapture is experienced:
 
-- [Rapture](https://bg3.wiki/wiki/Rapture), a temporary passive buff
+- [Rapture](../conditions/rapture.md), a temporary passive buff
 
 ## Notes and references
 

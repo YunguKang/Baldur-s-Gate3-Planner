@@ -37,29 +37,29 @@ Male
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -113,10 +113,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -166,10 +166,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -219,10 +219,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -246,7 +246,7 @@ Male
 
 `Gold_Pocket_Random`
 
-**Harper Teebs** is a [Harper](https://bg3.wiki/wiki/Harper) who patrols the southern side of the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) docks during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Harper Teebs** is a [Harper](https://bg3.wiki/wiki/Harper) who patrols the southern side of the [Last Light Inn](../locations/last-light-inn.md) docks during [Act Two](../quests/acts/act-two.md).
 
 > “ Nice to see the dark's spitting out more than shadows. Welcome. „
 
@@ -258,33 +258,33 @@ Male
 
 #### Last Light Inn
 
-Teebs is at the Last Light Inn, where he is patrolling the southern side route of the docks area, with [Naysa](https://bg3.wiki/wiki/Naysa) patrolling in the opposite direction.
+Teebs is at the Last Light Inn, where he is patrolling the southern side route of the docks area, with [Naysa](naysa.md) patrolling in the opposite direction.
 
 #### Resolve the Abduction
 
-When [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) attacks the inn and attempts to kidnap [Isobel](https://bg3.wiki/wiki/Isobel) during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), Teebs more often than not fails his saving throw and is [Impaled](https://bg3.wiki/wiki/Impaled) for the remainder of the battle. If Isobel is not saved, Teebs and everyone in the inn turn into [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)), save for [Jaheira](https://bg3.wiki/wiki/Jaheira).
+When [Marcus](marcus-falgor.md) attacks the inn and attempts to kidnap [Isobel](isobel.md) during [Resolve the Abduction](../quests/resolve-the-abduction.md), Teebs more often than not fails his saving throw and is [Impaled](../conditions/impaled.md) for the remainder of the battle. If Isobel is not saved, Teebs and everyone in the inn turn into [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md), save for [Jaheira](jaheira.md).
 
 #### Assault Moonrise Towers
 
-If Isobel is saved at the Last Light Inn, and the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for Moonrise, Teebs follows Jaheira to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). However, Teebs is killed during the fight against [Absolute](https://bg3.wiki/wiki/Absolute) forces before the party arrive. His corpse is in Moonrise Towers, down the staircase leading down from the entrance, in front of [Disciple Z'rell](https://bg3.wiki/wiki/Z%27rell).
+If Isobel is saved at the Last Light Inn, and the [Nightsong](aylin.md) is freed from her cage and heads for Moonrise, Teebs follows Jaheira to [Moonrise Towers](../locations/moonrise-towers.md). However, Teebs is killed during the fight against [Absolute](../unsorted/absolute.md) forces before the party arrive. His corpse is in Moonrise Towers, down the staircase leading down from the entrance, in front of [Disciple Z'rell](zrell.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Spear](https://bg3.wiki/wiki/Spear)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Spear](../equipment/weapons/spear.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb)
+[Throw](../features/actions/throw.md) (Action) – [Smokepowder Bomb](../items/consumables/smokepowder-bomb.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
@@ -292,17 +292,17 @@ The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property i
 
 ### Loot
 
-- [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing) (if unused)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)[2]
-- [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb) (if unused)
-- [Spear](https://bg3.wiki/wiki/Spear)
+- [Potion of Healing](../items/consumables/potion-of-healing.md) (if unused)
+- [Scale Mail](../equipment/armour/scale-mail.md)[2]
+- [Smokepowder Bomb](../items/consumables/smokepowder-bomb.md) (if unused)
+- [Spear](../equipment/weapons/spear.md)
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
 
 ## Notes and references
 
-1. ↑ As of [Patch 6](https://bg3.wiki/wiki/Patch_Notes) and after, despite having [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), Teebs is not able to attack twice during his turns.
-2. ↑ Teebs wears a set of armor identical to the [Scale Mail](https://bg3.wiki/wiki/Scale_Mail) armor set, but with the shoulder pads from the [Scale Mail +2](https://bg3.wiki/wiki/Scale_Mail_%2B2) set.
+1. ↑ As of [Patch 6](../meta/patch-notes.md) and after, despite having [Extra Attack](../features/passive/extra-attack.md), Teebs is not able to attack twice during his turns.
+2. ↑ Teebs wears a set of armor identical to the [Scale Mail](../equipment/armour/scale-mail.md) armor set, but with the shoulder pads from the [Scale Mail +2](../equipment/armour/scale-mail-plus-2.md) set.

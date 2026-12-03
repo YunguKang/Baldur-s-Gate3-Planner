@@ -31,25 +31,25 @@ wiki_categories:
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -99,7 +99,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -145,7 +145,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -191,7 +191,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -215,21 +215,21 @@ wiki_categories:
 
 `LOW_Streets_MyCabbage_Trader`
 
-**Geezer Loryss** is a cabbage vendor in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Geezer Loryss** is a cabbage vendor in [Act Three](../quests/acts/act-three.md).
 
 > “ You're one of those monastic types! Stay clear of my cabbages! Your sort have done enough damage as is. „
 
-— Loryss, when speaking to a [Monk](https://bg3.wiki/wiki/Monk) for the first time
+— Loryss, when speaking to a [Monk](../classes/monk.md) for the first time
 
 ## Involvement
 
 ### Act Three
 
-Loryss can be encountered beside the eastern wall of [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) in the [Lower City](https://bg3.wiki/wiki/Lower_City) next to an overturned crate of [Spoiled Cabbage](https://bg3.wiki/wiki/Spoiled_Cabbage).
+Loryss can be encountered beside the eastern wall of [Sorcerous Sundries](../locations/sorcerous-sundries.md) in the [Lower City](../locations/lower-city.md) next to an overturned crate of [Spoiled Cabbage](../items/other/spoiled-cabbage.md).
 
 ## Notes
 
-- Loryss is a direct [reference](https://bg3.wiki/wiki/Cultural_references) to the Cabbage Merchant from *Avatar: The Last Airbender*, whose cabbage cart was constantly overturned or destroyed by the show's main protagonist and other characters.
+- Loryss is a direct [reference](../lore/cultural-references.md) to the Cabbage Merchant from *Avatar: The Last Airbender*, whose cabbage cart was constantly overturned or destroyed by the show's main protagonist and other characters.
 - His internal name is `S_LOW_MyCabbages_Vendor`.
-- If a [Monk](https://bg3.wiki/wiki/Monk) character talks to Loryss, he has a special line where he recognizes *"that stoic stance, calming presence"*.
-- Loryss has a trader table (`LOW_Streets_MyCabbage_Trader`) attached to his character which consists entirely of [Cabbage](https://bg3.wiki/wiki/Cabbage) but he cannot be traded with in-game.
+- If a [Monk](../classes/monk.md) character talks to Loryss, he has a special line where he recognizes *"that stoic stance, calming presence"*.
+- Loryss has a trader table (`LOW_Streets_MyCabbage_Trader`) attached to his character which consists entirely of [Cabbage](../items/consumables/cabbage.md) but he cannot be traded with in-game.

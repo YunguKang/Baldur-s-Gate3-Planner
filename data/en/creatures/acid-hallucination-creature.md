@@ -22,21 +22,21 @@ wiki_categories:
 
 # Acid Hallucination (creature)
 
-> This article is about the creature. For the action which summons it, see [Acid Hallucination](https://bg3.wiki/wiki/Acid_Hallucination).
+> This article is about the creature. For the action which summons it, see [Acid Hallucination](../features/actions/acid-hallucination.md).
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 ### Race
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 - Balanced
 - Explorer
@@ -86,12 +86,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Acid Resistance Aura**](https://bg3.wiki/wiki/Acid_Resistance_Aura)• The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](https://bg3.wiki/wiki/Resistance) to [Acid](https://bg3.wiki/wiki/Acid) damage.
+- [**Acid Resistance Aura**](../conditions/acid-resistance-aura.md)• The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](../core-rules/resistances.md) to [Acid](../core-rules/damage-types/acid.md) damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dreamlike Aura: Acid**](https://bg3.wiki/wiki/Dreamlike_Aura:_Acid)Staying close to this creature grants [Resistance](https://bg3.wiki/wiki/Resistance) to [Acid](https://bg3.wiki/wiki/Acid) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dreamlike Aura: Acid**](../features/passive/dreamlike-aura-acid.md)Staying close to this creature grants [Resistance](../core-rules/resistances.md) to [Acid](../core-rules/damage-types/acid.md) damage.
 
 ## Explorer Difficulty Stats
 
@@ -137,12 +137,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Acid Resistance Aura**](https://bg3.wiki/wiki/Acid_Resistance_Aura)• The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](https://bg3.wiki/wiki/Resistance) to [Acid](https://bg3.wiki/wiki/Acid) damage.
+- [**Acid Resistance Aura**](../conditions/acid-resistance-aura.md)• The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](../core-rules/resistances.md) to [Acid](../core-rules/damage-types/acid.md) damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dreamlike Aura: Acid**](https://bg3.wiki/wiki/Dreamlike_Aura:_Acid)Staying close to this creature grants [Resistance](https://bg3.wiki/wiki/Resistance) to [Acid](https://bg3.wiki/wiki/Acid) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dreamlike Aura: Acid**](../features/passive/dreamlike-aura-acid.md)Staying close to this creature grants [Resistance](../core-rules/resistances.md) to [Acid](../core-rules/damage-types/acid.md) damage.
 
 ## Tactician Difficulty Stats
 
@@ -188,14 +188,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Acid Resistance Aura**](https://bg3.wiki/wiki/Acid_Resistance_Aura)• The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](https://bg3.wiki/wiki/Resistance) to [Acid](https://bg3.wiki/wiki/Acid) damage.
+- [**Acid Resistance Aura**](../conditions/acid-resistance-aura.md)• The fantastical powers of this hallucinatory imp give all nearby creatures [Resistance](../core-rules/resistances.md) to [Acid](../core-rules/damage-types/acid.md) damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dreamlike Aura: Acid**](https://bg3.wiki/wiki/Dreamlike_Aura:_Acid)Staying close to this creature grants [Resistance](https://bg3.wiki/wiki/Resistance) to [Acid](https://bg3.wiki/wiki/Acid) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dreamlike Aura: Acid**](../features/passive/dreamlike-aura-acid.md)Staying close to this creature grants [Resistance](../core-rules/resistances.md) to [Acid](../core-rules/damage-types/acid.md) damage.
 
-**Acid Hallucinations** are [fiend](https://bg3.wiki/wiki/Fiend) creatures summoned by [Thisobald Thorm](https://bg3.wiki/wiki/Thisobald_Thorm) if fought in [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Acid Hallucinations** are [fiend](../races/fiend.md) creatures summoned by [Thisobald Thorm](thisobald-thorm.md) if fought in [The Waning Moon](../locations/the-waning-moon.md) during [Act Two](../quests/acts/act-two.md).
 
 ## Combat
 
@@ -203,7 +203,7 @@ Thisobald may summon one of five elemental hallucinations after performing an el
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Imp)) (Action)
+[Claws](../features/actions/claws-imp.md) (Action)
 
 Lash out with deadly claws.
 

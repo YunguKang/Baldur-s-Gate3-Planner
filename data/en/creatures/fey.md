@@ -27,7 +27,7 @@ Fey creatures are often shaped like humanoid or natural creatures, but with a ma
 
 ### Blink dog
 
-> Main articles: [Blink dog](https://bg3.wiki/wiki/Blink_dog) and [Blink dog](https://forgottenrealms.fandom.com/wiki/Blink_dog) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Blink dog](../races/blink-dog.md) and [Blink dog](https://forgottenrealms.fandom.com/wiki/Blink_dog) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ The flickering, unpredictable magic of the faerie realm courses through the blink dog - allowing it to flit in and out of this plane to avoid harm. „
 
@@ -37,7 +37,7 @@ Blink dogs are intelligent and yet mysterious canines that possess the ability t
 
 **Blink dogs in Baldur's Gate 3**
 
-- [Bitey Buddy](https://bg3.wiki/wiki/Bitey_Buddy)
+- [Bitey Buddy](bitey-buddy.md)
 
 ### Hag
 
@@ -76,9 +76,9 @@ Redcaps are evil, vicious creatures resembling elder gnomes. They are known for 
 **Redcaps in Baldur's Gate 3**
 
 - [BOOOAL](boooal.md)
-- [Redcap Blood Sage](https://bg3.wiki/wiki/Redcap_Blood_Sage)
-- [Redcap Boatswain](https://bg3.wiki/wiki/Redcap_Boatswain)
-- [Redcap Mystic Cannoneer](https://bg3.wiki/wiki/Redcap_Mystic_Cannoneer)
+- [Redcap Blood Sage](redcap-blood-sage.md)
+- [Redcap Boatswain](redcap-boatswain.md)
+- [Redcap Mystic Cannoneer](redcap-mystic-cannoneer.md)
 
 ### Other fey
 

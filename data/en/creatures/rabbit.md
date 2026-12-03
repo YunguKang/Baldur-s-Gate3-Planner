@@ -96,8 +96,8 @@ wiki_categories:
 
 ## Involvement
 
-Rabbits are a mammals, found across [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn). They are valued for their meat.
+Rabbits are a mammals, found across [Faerûn](../locations/faerun.md). They are valued for their meat.
 
 ### Act Two
 
-Only two rabbits are known inside the game, the bodies of both are near a hanging bridge which connects the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) to [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md). They are at X: -130 Y: -157 and X: -140 Y: -155.
+Only two rabbits are known inside the game, the bodies of both are near a hanging bridge which connects the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) to [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md). They are at X: -130 Y: -157 and X: -140 Y: -155.

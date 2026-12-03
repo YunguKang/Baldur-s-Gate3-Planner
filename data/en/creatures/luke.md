@@ -31,19 +31,19 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Monk](https://bg3.wiki/wiki/Monk)
+[Monk](../classes/monk.md)
 
 - Balanced
 - Tactician
@@ -104,25 +104,25 @@ wiki_categories:
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Deflect Missiles**](https://bg3.wiki/wiki/Deflect_Missiles)Use your reaction to reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [Modifier](https://bg3.wiki/wiki/Modifier) + your monk level.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Ki-Empowered Strikes**](https://bg3.wiki/wiki/Ki-Empowered_Strikes)Your unarmed attacks count as magical for the purpose of overcoming enemies' Resistance and Immunity to non-magical damage.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Martial Arts: Bonus Unarmed Strike**](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike)After making an attack with a melee [Monk weapon](https://bg3.wiki/wiki/Monk_weapon) or while unarmed, you can make another unarmed attack as a bonus action.
-- [**Martial Arts: Deft Strikes**](https://bg3.wiki/wiki/Martial_Arts:_Deft_Strikes)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, unless their normal damage is higher.
-- [**Martial Arts: Dextrous Attacks**](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks)Attacks with [Monk weapons](https://bg3.wiki/wiki/Monk#Monk_weapons) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
-- [**Murder Hungry**](https://bg3.wiki/wiki/Murder_Hungry)Each time you kill a creature, gain 1 charge of Unstoppable.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Slow Fall**](https://bg3.wiki/wiki/Slow_Fall)When you fall, you can use your reaction to gain [Resistance](https://bg3.wiki/wiki/Resistance) to Falling damage.
-- [**Stillness of Mind**](https://bg3.wiki/wiki/Stillness_of_Mind_(passive_feature))If [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)), automatically cast [Stillness of Mind](https://bg3.wiki/wiki/Stillness_of_Mind) to remove them.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(monk))Your reflexes are as effective as any [armour](https://bg3.wiki/wiki/Armour). While not wearing armour, you add your [Wisdom Modifier](https://bg3.wiki/wiki/Wisdom#Wisdom_Modifier_Chart) to your [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- [**Unarmoured Movement**](https://bg3.wiki/wiki/Unarmoured_Movement)Your movement speed increases by 3 m (10 ft) while you are not wearing armour or using a shield.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Deflect Missiles**](../features/passive/deflect-missiles.md)Use your reaction to reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [Modifier](../core-rules/abilities.md) + your monk level.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Ki-Empowered Strikes**](../features/passive/ki-empowered-strikes.md)Your unarmed attacks count as magical for the purpose of overcoming enemies' Resistance and Immunity to non-magical damage.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Martial Arts: Bonus Unarmed Strike**](../features/passive/martial-arts-bonus-unarmed-strike.md)After making an attack with a melee [Monk weapon](../classes/monk.md) or while unarmed, you can make another unarmed attack as a bonus action.
+- [**Martial Arts: Deft Strikes**](../features/passive/martial-arts-deft-strikes.md)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage, unless their normal damage is higher.
+- [**Martial Arts: Dextrous Attacks**](../features/passive/martial-arts-dextrous-attacks.md)Attacks with [Monk weapons](../classes/monk.md) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
+- [**Murder Hungry**](../features/passive/murder-hungry.md)Each time you kill a creature, gain 1 charge of Unstoppable.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Slow Fall**](../features/passive/slow-fall.md)When you fall, you can use your reaction to gain [Resistance](../core-rules/resistances.md) to Falling damage.
+- [**Stillness of Mind**](../features/passive/stillness-of-mind-passive-feature.md)If [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md), automatically cast [Stillness of Mind](../features/actions/stillness-of-mind.md) to remove them.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-monk.md)Your reflexes are as effective as any [armour](../equipment/armour/armour.md). While not wearing armour, you add your [Wisdom Modifier](../core-rules/abilities/wisdom.md) to your [Armour Class](../core-rules/armour-class.md).
+- [**Unarmoured Movement**](../features/passive/unarmoured-movement.md)Your movement speed increases by 3 m (10 ft) while you are not wearing armour or using a shield.
 
 ## Tactician Difficulty Stats
 
@@ -180,29 +180,29 @@ wiki_categories:
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Unstoppable**](https://bg3.wiki/wiki/Unstoppable)Reduces damage of the next instance to 1 and consumes one charge of Unstoppable. Cannot be moved by external forces.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Unstoppable**](../conditions/unstoppable.md)Reduces damage of the next instance to 1 and consumes one charge of Unstoppable. Cannot be moved by external forces.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Deflect Missiles**](https://bg3.wiki/wiki/Deflect_Missiles)Use your reaction to reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [Modifier](https://bg3.wiki/wiki/Modifier) + your monk level.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Ki-Empowered Strikes**](https://bg3.wiki/wiki/Ki-Empowered_Strikes)Your unarmed attacks count as magical for the purpose of overcoming enemies' Resistance and Immunity to non-magical damage.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Martial Arts: Bonus Unarmed Strike**](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike)After making an attack with a melee [Monk weapon](https://bg3.wiki/wiki/Monk_weapon) or while unarmed, you can make another unarmed attack as a bonus action.
-- [**Martial Arts: Deft Strikes**](https://bg3.wiki/wiki/Martial_Arts:_Deft_Strikes)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, unless their normal damage is higher.
-- [**Martial Arts: Dextrous Attacks**](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks)Attacks with [Monk weapons](https://bg3.wiki/wiki/Monk#Monk_weapons) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
-- [**Murder Hungry**](https://bg3.wiki/wiki/Murder_Hungry)Each time you kill a creature, gain 1 charge of Unstoppable.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sentinel: Opportunity Advantage**](https://bg3.wiki/wiki/Sentinel:_Opportunity_Advantage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
-- [**Sentinel: Snare**](https://bg3.wiki/wiki/Sentinel:_Snare)When you hit a creature with an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), it can no longer move for the rest of its turn.
-- [**Sentinel: Vengeance**](https://bg3.wiki/wiki/Sentinel:_Vengeance)When an enemy within melee range attacks an ally, you can use a [Reaction](https://bg3.wiki/wiki/Reaction) to make a weapon attack against that enemy.
-- [**Slow Fall**](https://bg3.wiki/wiki/Slow_Fall)When you fall, you can use your reaction to gain [Resistance](https://bg3.wiki/wiki/Resistance) to Falling damage.
-- [**Stillness of Mind**](https://bg3.wiki/wiki/Stillness_of_Mind_(passive_feature))If [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)), automatically cast [Stillness of Mind](https://bg3.wiki/wiki/Stillness_of_Mind) to remove them.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(monk))Your reflexes are as effective as any [armour](https://bg3.wiki/wiki/Armour). While not wearing armour, you add your [Wisdom Modifier](https://bg3.wiki/wiki/Wisdom#Wisdom_Modifier_Chart) to your [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- [**Unarmoured Movement**](https://bg3.wiki/wiki/Unarmoured_Movement)Your movement speed increases by 3 m (10 ft) while you are not wearing armour or using a shield.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Deflect Missiles**](../features/passive/deflect-missiles.md)Use your reaction to reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [Modifier](../core-rules/abilities.md) + your monk level.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Ki-Empowered Strikes**](../features/passive/ki-empowered-strikes.md)Your unarmed attacks count as magical for the purpose of overcoming enemies' Resistance and Immunity to non-magical damage.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Martial Arts: Bonus Unarmed Strike**](../features/passive/martial-arts-bonus-unarmed-strike.md)After making an attack with a melee [Monk weapon](../classes/monk.md) or while unarmed, you can make another unarmed attack as a bonus action.
+- [**Martial Arts: Deft Strikes**](../features/passive/martial-arts-deft-strikes.md)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage, unless their normal damage is higher.
+- [**Martial Arts: Dextrous Attacks**](../features/passive/martial-arts-dextrous-attacks.md)Attacks with [Monk weapons](../classes/monk.md) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
+- [**Murder Hungry**](../features/passive/murder-hungry.md)Each time you kill a creature, gain 1 charge of Unstoppable.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sentinel: Opportunity Advantage**](../features/passive/sentinel-opportunity-advantage.md)You have [Advantage](../core-rules/advantage.md) on [Opportunity Attacks](../features/passive/opportunity-attack.md).
+- [**Sentinel: Snare**](../features/passive/sentinel-snare.md)When you hit a creature with an [Opportunity Attack](../features/passive/opportunity-attack.md), it can no longer move for the rest of its turn.
+- [**Sentinel: Vengeance**](../features/passive/sentinel-vengeance.md)When an enemy within melee range attacks an ally, you can use a [Reaction](../core-rules/resources.md) to make a weapon attack against that enemy.
+- [**Slow Fall**](../features/passive/slow-fall.md)When you fall, you can use your reaction to gain [Resistance](../core-rules/resistances.md) to Falling damage.
+- [**Stillness of Mind**](../features/passive/stillness-of-mind-passive-feature.md)If [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md), automatically cast [Stillness of Mind](../features/actions/stillness-of-mind.md) to remove them.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-monk.md)Your reflexes are as effective as any [armour](../equipment/armour/armour.md). While not wearing armour, you add your [Wisdom Modifier](../core-rules/abilities/wisdom.md) to your [Armour Class](../core-rules/armour-class.md).
+- [**Unarmoured Movement**](../features/passive/unarmoured-movement.md)Your movement speed increases by 3 m (10 ft) while you are not wearing armour or using a shield.
 
 ## Technical
 
@@ -222,26 +222,26 @@ wiki_categories:
 
 ## Involvement
 
-Luke joins the fight once the party approaches him. If the party is on top of or close to the bridge leading over the chasm he attempts to [Shove](https://bg3.wiki/wiki/Shove) them off of it.
+Luke joins the fight once the party approaches him. If the party is on top of or close to the bridge leading over the chasm he attempts to [Shove](../features/actions/shove.md) them off of it.
 
-If defeated he drops [Bonespike Gloves](https://bg3.wiki/wiki/Bonespike_Gloves). To obtain them, he must be defeated *and* looted before completing the trial led by [Farslayer of Bhaal Ghislev](https://bg3.wiki/wiki/Ghislev), as his corpse will despawn upon Ghislev's defeat. Escaping the trial by running away does not complete it. He is located on the roof of a ruined building near the stone bridge across the chasm at X: -138 Y: 995.
+If defeated he drops [Bonespike Gloves](../equipment/handwear/bonespike-gloves.md). To obtain them, he must be defeated *and* looted before completing the trial led by [Farslayer of Bhaal Ghislev](ghislev.md), as his corpse will despawn upon Ghislev's defeat. Escaping the trial by running away does not complete it. He is located on the roof of a ruined building near the stone bridge across the chasm at X: -138 Y: 995.
 
 ## Combat
 
 ### Attacks and actions
 
-[Throat Punch](https://bg3.wiki/wiki/Throat_Punch) (Action + Ki Point)
+[Throat Punch](../features/actions/throat-punch.md) (Action + Ki Point)
 
-Throw a ki-empowered punch to a foe's throat, wounding and possibly [Dazing](https://bg3.wiki/wiki/Dazed) them, knocking them [Prone](https://bg3.wiki/wiki/Prone), and [Silencing](https://bg3.wiki/wiki/Silenced) them.
+Throw a ki-empowered punch to a foe's throat, wounding and possibly [Dazing](../conditions/dazed.md) them, knocking them [Prone](../conditions/prone.md), and [Silencing](../conditions/silenced.md) them.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
 ### Loot
 
-- [Bonespike Gloves](https://bg3.wiki/wiki/Bonespike_Gloves) — must be looted before completing the trial, as Luke's corpse despawns upon Ghislev's death.
+- [Bonespike Gloves](../equipment/handwear/bonespike-gloves.md) — must be looted before completing the trial, as Luke's corpse despawns upon Ghislev's death.
 
 ## Related Literature
 
-- [Strangledeath Manifesto](https://bg3.wiki/wiki/Strangledeath_Manifesto)
-- [Strangler Loses Again](https://bg3.wiki/wiki/Strangler_Loses_Again)
+- [Strangledeath Manifesto](../items/books/strangledeath-manifesto.md)
+- [Strangler Loses Again](../items/books/strangler-loses-again.md)

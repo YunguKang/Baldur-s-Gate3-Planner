@@ -44,19 +44,19 @@ Unnamed wife *(deceased)*
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold dwarf](https://bg3.wiki/wiki/Gold_dwarf)
+[Gold dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Unnamed wife *(deceased)*
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -136,7 +136,7 @@ Unnamed wife *(deceased)*
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -174,7 +174,7 @@ Unnamed wife *(deceased)*
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -190,7 +190,7 @@ Unnamed wife *(deceased)*
 
 `Dwarf_Commoner`
 
-**Belron Strongstep** is a [dwarven](https://bg3.wiki/wiki/Dwarven) refugee in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Belron Strongstep** is a [dwarven](https://bg3.wiki/wiki/Dwarven) refugee in [Rivington](../locations/rivington.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ If you're looking to enter the city, I hope your pockets are loaded. Bastards are charging a fortune „
 
@@ -200,7 +200,7 @@ Unnamed wife *(deceased)*
 
 ### Act Three
 
-Belron is just outside the entrance to the [Rivington General](https://bg3.wiki/wiki/Rivington_General) with [Arne Jacobson](https://bg3.wiki/wiki/Arne_Jacobson). He is attempting to comfort Arne after the two were rejected from entering [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) at the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) because they did not have enough gold. Belron suggests pawning his deceased wife's ring or trying a different city.
+Belron is just outside the entrance to the [Rivington General](../locations/rivington-general.md) with [Arne Jacobson](arne-jacobson.md). He is attempting to comfort Arne after the two were rejected from entering [Baldur's Gate](../locations/baldurs-gate.md) at the [South Span Checkpoint](../locations/south-span-checkpoint.md) because they did not have enough gold. Belron suggests pawning his deceased wife's ring or trying a different city.
 
 ## Idle banter
 

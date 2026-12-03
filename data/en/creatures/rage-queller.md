@@ -26,21 +26,21 @@ Countermeasure: Barbarian
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 - Balanced
 - Tactician
@@ -89,19 +89,19 @@ Countermeasure: Barbarian
 
 ## Conditions
 
-- [**Fire Shield: Chill**](https://bg3.wiki/wiki/Fire_Shield:_Chill_(condition))Sheds light and has Resistance to Fire damage. Deals 2d8 [Cold](https://bg3.wiki/wiki/Cold) damage to anyone who hits with a melee attack.
+- [**Fire Shield: Chill**](../conditions/fire-shield-chill-condition.md)Sheds light and has Resistance to Fire damage. Deals 2d8 [Cold](../core-rules/damage-types/cold.md) damage to anyone who hits with a melee attack.
 
 ## Features
 
-- [**Brutal Critical**](https://bg3.wiki/wiki/Brutal_Critical)You've trained to strike swift and true. When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), you roll an extra damage die as well as the normal additional critical die.
-- [**Charm**](https://bg3.wiki/wiki/Charm)Can [charm](https://bg3.wiki/wiki/Charmed_(condition)) an attacking enemy, preventing further attacks until their next turn.
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Feral Instinct**](https://bg3.wiki/wiki/Feral_Instinct)You gain a +3 to Initiative and can't be Surprised.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Relentless Rage**](https://bg3.wiki/wiki/Relentless_Rage)Once per [Short Rest](https://bg3.wiki/wiki/Short_Rest), if you drop to 0 hit points while [Enraged](https://bg3.wiki/wiki/Rage_(condition)), you regain 1 [Hit Point](https://bg3.wiki/wiki/Hit_points) instead of being [Downed](https://bg3.wiki/wiki/Downed_(condition)).
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Brutal Critical**](../features/passive/brutal-critical.md)You've trained to strike swift and true. When you land a [Critical Hit](../core-rules/critical-hit.md), you roll an extra damage die as well as the normal additional critical die.
+- [**Charm**](../features/passive/charm.md)Can [charm](../conditions/charmed.md) an attacking enemy, preventing further attacks until their next turn.
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Relentless Rage**](../features/passive/relentless-rage.md)Once per [Short Rest](../core-rules/resting.md), if you drop to 0 hit points while [Enraged](../conditions/rage-condition.md), you regain 1 [Hit Point](../core-rules/hit-points.md) instead of being [Downed](../conditions/downed.md).
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Tactician Difficulty Stats
 
@@ -147,19 +147,19 @@ Countermeasure: Barbarian
 
 ## Conditions
 
-- [**Fire Shield: Chill**](https://bg3.wiki/wiki/Fire_Shield:_Chill_(condition))Sheds light and has Resistance to Fire damage. Deals 2d8 [Cold](https://bg3.wiki/wiki/Cold) damage to anyone who hits with a melee attack.
+- [**Fire Shield: Chill**](../conditions/fire-shield-chill-condition.md)Sheds light and has Resistance to Fire damage. Deals 2d8 [Cold](../core-rules/damage-types/cold.md) damage to anyone who hits with a melee attack.
 
 ## Features
 
-- [**Brutal Critical**](https://bg3.wiki/wiki/Brutal_Critical)You've trained to strike swift and true. When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), you roll an extra damage die as well as the normal additional critical die.
-- [**Charm**](https://bg3.wiki/wiki/Charm)Can [charm](https://bg3.wiki/wiki/Charmed_(condition)) an attacking enemy, preventing further attacks until their next turn.
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Feral Instinct**](https://bg3.wiki/wiki/Feral_Instinct)You gain a +3 to Initiative and can't be Surprised.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Relentless Rage**](https://bg3.wiki/wiki/Relentless_Rage)Once per [Short Rest](https://bg3.wiki/wiki/Short_Rest), if you drop to 0 hit points while [Enraged](https://bg3.wiki/wiki/Rage_(condition)), you regain 1 [Hit Point](https://bg3.wiki/wiki/Hit_points) instead of being [Downed](https://bg3.wiki/wiki/Downed_(condition)).
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Brutal Critical**](../features/passive/brutal-critical.md)You've trained to strike swift and true. When you land a [Critical Hit](../core-rules/critical-hit.md), you roll an extra damage die as well as the normal additional critical die.
+- [**Charm**](../features/passive/charm.md)Can [charm](../conditions/charmed.md) an attacking enemy, preventing further attacks until their next turn.
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Relentless Rage**](../features/passive/relentless-rage.md)Once per [Short Rest](../core-rules/resting.md), if you drop to 0 hit points while [Enraged](../conditions/rage-condition.md), you regain 1 [Hit Point](../core-rules/hit-points.md) instead of being [Downed](../conditions/downed.md).
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Technical
 
@@ -175,37 +175,37 @@ Countermeasure: Barbarian
 
 `KillerReplica_Barbarian`
 
-**Rage Queller** is a hostile [Countermeasure](https://bg3.wiki/wiki/Countermeasure) Aberration in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Rage Queller** is a hostile [Countermeasure](countermeasure.md) Aberration in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Involvement
 
-The Rage Queller may appear during the final battle [Atop the Netherbrain](https://bg3.wiki/wiki/Confront_the_Elder_Brain#Atop_the_Netherbrain) if the party sides with the [Emperor](https://bg3.wiki/wiki/Emperor) and a [Barbarian](https://bg3.wiki/wiki/Barbarian) is present.
+The Rage Queller may appear during the final battle [Atop the Netherbrain](../quests/confront-the-elder-brain.md) if the party sides with the [Emperor](the-emperor.md) and a [Barbarian](../classes/barbarian.md) is present.
 
 ## Combat
 
 ### Attacks and actions
 
-[Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions) (Action)
+[Calm Emotions](../spells/level-2/calm-emotions.md) (Action)
 
-[Humanoids](https://bg3.wiki/wiki/Humanoids) can't be [Charmed](https://bg3.wiki/wiki/Charmed), [Frightened](https://bg3.wiki/wiki/Frightened), or become enraged.*[[See: Bugs](https://bg3.wiki/wiki/Calm_Emotions#Bugs)]*
+[Humanoids](https://bg3.wiki/wiki/Humanoids) can't be [Charmed](../conditions/charmed.md), [Frightened](../conditions/frightened.md), or become enraged.*[[See: Bugs](../spells/level-2/calm-emotions.md)]*
 
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greataxe +2](https://bg3.wiki/wiki/Greataxe_%2B2)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greataxe +2](../equipment/weapons/greataxe-plus-2.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Staggering Smite](https://bg3.wiki/wiki/Staggering_Smite) (Action + Bonus Action)
+[Staggering Smite](../spells/level-4/staggering-smite.md) (Action + Bonus Action)
 
-Possibly [Stagger](https://bg3.wiki/wiki/Staggering_Smite_(condition)) your target. It can't take reactions and is more likely to miss.
+Possibly [Stagger](../conditions/staggering-smite-condition.md) your target. It can't take reactions and is more likely to miss.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
 ## Loot
 
-- [Elixir of the Colossus](https://bg3.wiki/wiki/Elixir_of_the_Colossus)
-- [Greataxe +2](https://bg3.wiki/wiki/Greataxe_%2B2)
+- [Elixir of the Colossus](../items/consumables/elixir-of-the-colossus.md)
+- [Greataxe +2](../equipment/weapons/greataxe-plus-2.md)

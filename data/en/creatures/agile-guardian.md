@@ -202,7 +202,7 @@ wiki_categories:
 
 ### Act One
 
-Agile Guardians spawn from the caskets in the [Graverobber's Cavern](../locations/apothecarys-cellar.md), fighting alongside [Robust Guardians](https://bg3.wiki/wiki/Robust_Guardian). Befitting of their name, they have extra movement speed and focus on reaching other caskets to wake up more undead. This can be especially hazardous if the [Ornate Mirror's](https://bg3.wiki/wiki/Ornate_Mirror) flaming trap is triggered.
+Agile Guardians spawn from the caskets in the [Graverobber's Cavern](../locations/apothecarys-cellar.md), fighting alongside [Robust Guardians](robust-guardian.md). Befitting of their name, they have extra movement speed and focus on reaching other caskets to wake up more undead. This can be especially hazardous if the [Ornate Mirror's](../meta/ornate-mirror.md) flaming trap is triggered.
 
 ## Combat
 

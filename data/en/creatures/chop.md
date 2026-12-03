@@ -34,21 +34,21 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Bugbear](https://bg3.wiki/wiki/Bugbear)
+[Bugbear](../races/bugbear.md)
 
 - Balanced
 - Explorer
@@ -98,10 +98,10 @@ Male
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -147,10 +147,10 @@ Male
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -196,11 +196,11 @@ Male
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Savage Attacker**](https://bg3.wiki/wiki/Savage_Attacker)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
 
 ## Technical
 
@@ -224,19 +224,19 @@ Male
 
 `COL_Morgue_Butcher`
 
-**Chop** is a [Bugbear](https://bg3.wiki/wiki/Bugbear) in the Morgue of the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) beneath [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: 663 Y: -74.
+**Chop** is a [Bugbear](../races/bugbear.md) in the Morgue of the [Mind Flayer Colony](../locations/mind-flayer-colony.md) beneath [Moonrise Towers](../locations/moonrise-towers.md) at X: 663 Y: -74.
 
 > “ Little. Kitty. Dances. To another song. Same. Song. As you? „
 
-— Chop, speaking to the player about [Us](https://bg3.wiki/wiki/Us)
+— Chop, speaking to the player about [Us](us.md)
 
 ## Involvement
 
-Chop butchers humanoids to create [Intellect Devourers](https://bg3.wiki/wiki/Intellect_Devourer). If a party member speaks with him they can find out that something has been done to his mind to make him more subservient and obedient – at great cost to his intellect;[1] he seems distinctly unhappy with the situation. If they ask him *"Why don't I send you to join all these creatures you butchered?"* he responds with: *"Yes. Yes. Please."* Despite his apparent desire for death, he fights against the party when attacked, possibly due to his apparent inability to ignore or contradict his instructions. When killed, he remarks with his dying breath that he is now *"free at last"*.
+Chop butchers humanoids to create [Intellect Devourers](intellect-devourer.md). If a party member speaks with him they can find out that something has been done to his mind to make him more subservient and obedient – at great cost to his intellect;[1] he seems distinctly unhappy with the situation. If they ask him *"Why don't I send you to join all these creatures you butchered?"* he responds with: *"Yes. Yes. Please."* Despite his apparent desire for death, he fights against the party when attacked, possibly due to his apparent inability to ignore or contradict his instructions. When killed, he remarks with his dying breath that he is now *"free at last"*.
 
-The exact nature of his affliction is unknown; he is not directly controlled by a [Mind Flayer Parasite](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen), as he does not drop one upon his death.
+The exact nature of his affliction is unknown; he is not directly controlled by a [Mind Flayer Parasite](../items/consumables/mind-flayer-parasite-specimen.md), as he does not drop one upon his death.
 
-Chop keeps [Us](https://bg3.wiki/wiki/Us) locked in a cage, but can be convinced to give the key to the party.
+Chop keeps [Us](us.md) locked in a cage, but can be convinced to give the key to the party.
 
 [2]
 
@@ -246,19 +246,19 @@ Chop keeps [Us](https://bg3.wiki/wiki/Us) locked in a cage, but can be convinced
   - [PERSUASION] I'll take the creature with me. It won't disrupt the hivemind anymore. (DC 14)
   - [INTIMIDATION] Free the creature or I'll kill you and every one of your creations. (DC 18)
 
-If a party member attempts to lockpick the cage in Chop's line of sight, he initiates a dialogue wherein the party can, again, attempt to convince Chop to give them the key. Alternatively, they can pickpocket the key from him or take the key from his corpse. Regardless of method, freeing Us result in receiving [Summon Us](https://bg3.wiki/wiki/Summon_Us).
+If a party member attempts to lockpick the cage in Chop's line of sight, he initiates a dialogue wherein the party can, again, attempt to convince Chop to give them the key. Alternatively, they can pickpocket the key from him or take the key from his corpse. Regardless of method, freeing Us result in receiving [Summon Us](../items/other/summon-us.md).
 
-If the party venture down in the [Oubliette](https://bg3.wiki/wiki/Oubliette), Chop can be heard talking to himself through the walls.
+If the party venture down in the [Oubliette](../locations/oubliette.md), Chop can be heard talking to himself through the walls.
 
 ## Loot
 
-- [Morgue Cage Key](https://bg3.wiki/wiki/Morgue_Cage_Key) - opens cage containing [Us](https://bg3.wiki/wiki/Us)
+- [Morgue Cage Key](../items/other/morgue-cage-key.md) - opens cage containing [Us](us.md)
 
 ## Related items
 
-- [Summon Us](https://bg3.wiki/wiki/Summon_Us)
+- [Summon Us](../items/other/summon-us.md)
 
 ## Notes and references
 
-1. ↑ In the [Dark Elf Trilogy](https://forgottenrealms.fandom.com/wiki/The_Dark_Elf_Trilogy), the main character also encounters a [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(creature)) colony. The Mind Flayers there keep a wide assortment of slaves under powerful psychic control and brainwashing; it is possible this is what has affected Chop.
+1. ↑ In the [Dark Elf Trilogy](https://forgottenrealms.fandom.com/wiki/The_Dark_Elf_Trilogy), the main character also encounters a [Mind Flayer](mind-flayer-creature.md) colony. The Mind Flayers there keep a wide assortment of slaves under powerful psychic control and brainwashing; it is possible this is what has affected Chop.
 2. ↑ Dialogue file: [Act2/Colony/COL_Kitchen_Butcher](https://dialog.moxifer.com/dialog/Act2/Colony/COL_Kitchen_Butcher.html)

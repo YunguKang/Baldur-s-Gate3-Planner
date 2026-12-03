@@ -28,15 +28,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 - Balanced
 - Explorer
@@ -82,8 +82,8 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 
 ## Explorer Difficulty Stats
 
@@ -125,8 +125,8 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 
 ## Tactician Difficulty Stats
 
@@ -168,8 +168,8 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 
 ## Technical
 
@@ -177,31 +177,31 @@ wiki_categories:
 
 `Githyanki_Gishra_Caster`
 
-**Zephyr Gish'ra** or **Ember Gish'ra** are a [class-like](https://bg3.wiki/wiki/Class) archetype of [githyanki](https://bg3.wiki/wiki/Githyanki) characters encountered throughout *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Zephyr Gish'ra** or **Ember Gish'ra** are a [class-like](../classes/classes.md) archetype of [githyanki](../races/githyanki.md) characters encountered throughout *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Involvement
 
-Zephyr and Ember Gish'ra are [Way of the Four Elements](https://bg3.wiki/wiki/Way_of_the_Four_Elements) [Monks](https://bg3.wiki/wiki/Monk).
+Zephyr and Ember Gish'ra are [Way of the Four Elements](../classes/subclasses/way-of-the-four-elements.md) [Monks](../classes/monk.md).
 
-They only appear during the attack on the Astral Prism in [Act Three](https://bg3.wiki/wiki/Act_Three) and come in two varieties, one that uses [Fire](https://bg3.wiki/wiki/Fire) (Ember) and the other that uses Wind/Air (Zephyr).
+They only appear during the attack on the Astral Prism in [Act Three](../quests/acts/act-three.md) and come in two varieties, one that uses [Fire](../core-rules/damage-types/fire.md) (Ember) and the other that uses Wind/Air (Zephyr).
 
 ## Combat
 
 ### Attacks and actions
 
-[Flurry of Blows](https://bg3.wiki/wiki/Flurry_of_Blows) (Bonus Action + Ki Point)
+[Flurry of Blows](../features/actions/flurry-of-blows.md) (Bonus Action + Ki Point)
 
 Punch twice in quick succession.
 
 - Melee: 1.5 m (5 ft)
 
-[Step of the Wind: Dash](https://bg3.wiki/wiki/Step_of_the_Wind:_Dash) (Bonus Action + Ki Point)
+[Step of the Wind: Dash](../features/actions/step-of-the-wind-dash.md) (Bonus Action + Ki Point)
 
-Double your movement speed. Jump no longer requires a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+Double your movement speed. Jump no longer requires a [Bonus Action](../core-rules/resources.md).
 
 - Range: Self
 
-[Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike_(Monk)) (Bonus Action)
+[Unarmed Strike](../features/actions/unarmed-strike-monk.md) (Bonus Action)
 
 Swiftly strike an enemy as a bonus action.
 
@@ -209,27 +209,27 @@ Swiftly strike an enemy as a bonus action.
 
 ### Ember Gish'ra
 
-[Embrace of the Inferno](https://bg3.wiki/wiki/Embrace_of_the_Inferno) (Action + 3 Ki Point)
+[Embrace of the Inferno](../features/actions/embrace-of-the-inferno.md) (Action + 3 Ki Point)
 
-Expel the fire burning through your veins as 3 flaming rays. Each ray deals 2d6 [Fire](https://bg3.wiki/wiki/Fire).
+Expel the fire burning through your veins as 3 flaming rays. Each ray deals 2d6 [Fire](../core-rules/damage-types/fire.md).
 
 - Range: 18 m (60 ft)
 
-[Flames of the Phoenix](https://bg3.wiki/wiki/Flames_of_the_Phoenix) (Action + 4 Ki Point)
+[Flames of the Phoenix](../features/actions/flames-of-the-phoenix.md) (Action + 4 Ki Point)
 
 Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 4 m (13 ft) Radius
 
 ### Zephyr Gish'ra
 
-[Fist of Unbroken Air](https://bg3.wiki/wiki/Fist_of_Unbroken_Air) (Action + 2 Ki Point)
+[Fist of Unbroken Air](../features/actions/fist-of-unbroken-air.md) (Action + 2 Ki Point)
 
-Push the target back 6 m (20 ft) and knock it [Prone](https://bg3.wiki/wiki/Prone).
+Push the target back 6 m (20 ft) and knock it [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 - Pushes: 6 m (20 ft)
 
@@ -237,11 +237,11 @@ Push the target back 6 m (20 ft) and knock it [Prone](https://bg3.wiki/wiki/Pron
 
 ### Ember
 
-- [M'i'hayk](https://bg3.wiki/wiki/M%27i%27hayk)
-- [Mir'ic](https://bg3.wiki/wiki/Mir%27ic)
+- [M'i'hayk](mihayk.md)
+- [Mir'ic](miric.md)
 
 ### Zephyr
 
-- [Hr'ack'la](https://bg3.wiki/wiki/Hr%27ack%27la)
-- [Jyd'i'](https://bg3.wiki/wiki/Jyd%27i%27)
-- [Verik](https://bg3.wiki/wiki/Verik)
+- [Hr'ack'la](hrackla.md)
+- [Jyd'i'](jydi.md)
+- [Verik](verik.md)

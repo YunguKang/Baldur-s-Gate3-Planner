@@ -27,15 +27,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Kuo-toa](https://bg3.wiki/wiki/Kuo-toa)
+[Kuo-toa](../races/kuo-toa.md)
 
 - Balanced
 - Explorer
@@ -81,17 +81,17 @@ wiki_categories:
 
 ## Conditions
 
-- [**Drenched**](https://bg3.wiki/wiki/Drenched)Your melee attacks inflict [Wet](https://bg3.wiki/wiki/Wet) on the target.
-- [**Shadow-Cursed Undead**](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition))Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
+- [**Drenched**](../conditions/drenched.md)Your melee attacks inflict [Wet](../conditions/wet.md) on the target.
+- [**Shadow-Cursed Undead**](../conditions/shadow-cursed-undead-condition.md)Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
 
 ## Features
 
-- [**Shocking Sting**](https://bg3.wiki/wiki/Shocking_Sting)Applies [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp_(condition)) on a hit.
-- [**Throwing: Lightning Damage**](https://bg3.wiki/wiki/Throwing:_Lightning_Damage)When launched at a target, deal an additional 1d4 [Lightning](https://bg3.wiki/wiki/Lightning) damage.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Electrocution Immunity**](https://bg3.wiki/wiki/Electrocution_Immunity)Years of ambushing ships during lightning storms means that this creature cannot be [Electrocuted](https://bg3.wiki/wiki/Electrocuted_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Shocking Sting**](../features/passive/shocking-sting.md)Applies [Shocking Grasp](../conditions/shocking-grasp-condition.md) on a hit.
+- [**Throwing: Lightning Damage**](../features/passive/throwing-lightning-damage.md)When launched at a target, deal an additional 1d4 [Lightning](../core-rules/damage-types/lightning.md) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Electrocution Immunity**](../features/passive/electrocution-immunity.md)Years of ambushing ships during lightning storms means that this creature cannot be [Electrocuted](../conditions/electrocuted.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -133,17 +133,17 @@ wiki_categories:
 
 ## Conditions
 
-- [**Drenched**](https://bg3.wiki/wiki/Drenched)Your melee attacks inflict [Wet](https://bg3.wiki/wiki/Wet) on the target.
-- [**Shadow-Cursed Undead**](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition))Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
+- [**Drenched**](../conditions/drenched.md)Your melee attacks inflict [Wet](../conditions/wet.md) on the target.
+- [**Shadow-Cursed Undead**](../conditions/shadow-cursed-undead-condition.md)Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
 
 ## Features
 
-- [**Shocking Sting**](https://bg3.wiki/wiki/Shocking_Sting)Applies [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp_(condition)) on a hit.
-- [**Throwing: Lightning Damage**](https://bg3.wiki/wiki/Throwing:_Lightning_Damage)When launched at a target, deal an additional 1d4 [Lightning](https://bg3.wiki/wiki/Lightning) damage.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Electrocution Immunity**](https://bg3.wiki/wiki/Electrocution_Immunity)Years of ambushing ships during lightning storms means that this creature cannot be [Electrocuted](https://bg3.wiki/wiki/Electrocuted_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Shocking Sting**](../features/passive/shocking-sting.md)Applies [Shocking Grasp](../conditions/shocking-grasp-condition.md) on a hit.
+- [**Throwing: Lightning Damage**](../features/passive/throwing-lightning-damage.md)When launched at a target, deal an additional 1d4 [Lightning](../core-rules/damage-types/lightning.md) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Electrocution Immunity**](../features/passive/electrocution-immunity.md)Years of ambushing ships during lightning storms means that this creature cannot be [Electrocuted](../conditions/electrocuted.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -185,18 +185,18 @@ wiki_categories:
 
 ## Conditions
 
-- [**Drenched**](https://bg3.wiki/wiki/Drenched)Your melee attacks inflict [Wet](https://bg3.wiki/wiki/Wet) on the target.
-- [**Shadow-Cursed Undead**](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition))Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
+- [**Drenched**](../conditions/drenched.md)Your melee attacks inflict [Wet](../conditions/wet.md) on the target.
+- [**Shadow-Cursed Undead**](../conditions/shadow-cursed-undead-condition.md)Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
 
 ## Features
 
-- [**Shocking Sting**](https://bg3.wiki/wiki/Shocking_Sting)Applies [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp_(condition)) on a hit.
-- [**Throwing: Lightning Damage**](https://bg3.wiki/wiki/Throwing:_Lightning_Damage)When launched at a target, deal an additional 1d4 [Lightning](https://bg3.wiki/wiki/Lightning) damage.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Electrocution Immunity**](https://bg3.wiki/wiki/Electrocution_Immunity)Years of ambushing ships during lightning storms means that this creature cannot be [Electrocuted](https://bg3.wiki/wiki/Electrocuted_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Rend With White Lightning**](https://bg3.wiki/wiki/Rend_With_White_Lightning)Successful weapon attacks deal an additional 1d8 [Lightning](https://bg3.wiki/wiki/Lightning).
+- [**Shocking Sting**](../features/passive/shocking-sting.md)Applies [Shocking Grasp](../conditions/shocking-grasp-condition.md) on a hit.
+- [**Throwing: Lightning Damage**](../features/passive/throwing-lightning-damage.md)When launched at a target, deal an additional 1d4 [Lightning](../core-rules/damage-types/lightning.md) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Electrocution Immunity**](../features/passive/electrocution-immunity.md)Years of ambushing ships during lightning storms means that this creature cannot be [Electrocuted](../conditions/electrocuted.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Rend With White Lightning**](../features/passive/rend-with-white-lightning.md)Successful weapon attacks deal an additional 1d8 [Lightning](../core-rules/damage-types/lightning.md).
 
 ## Technical
 
@@ -242,37 +242,37 @@ wiki_categories:
 
 `SCL_CursedKuoToa_Champion`
 
-**Cursed Kuo-Toa Chief** is a [Kuo-toa](https://bg3.wiki/wiki/Kuo-toa) creature in [Act Two](https://bg3.wiki/wiki/Act_Two). It is in the abandoned fishing shack north of the [House of Healing](https://bg3.wiki/wiki/House_of_Healing).
+**Cursed Kuo-Toa Chief** is a [Kuo-toa](../races/kuo-toa.md) creature in [Act Two](../quests/acts/act-two.md). It is in the abandoned fishing shack north of the [House of Healing](../locations/house-of-healing.md).
 
 ## Involvement
 
 ### Act Two
 
-A Cursed Kuo-Toa Chief leads an [Ambush](https://bg3.wiki/wiki/Ambushing) of [Cursed Kuo-Toa](https://bg3.wiki/wiki/Cursed_Kuo-Toa) along the northern coastline of [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town). It is continuously affected by [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)), reducing it to a shadow of its former glory, and [Drenched](https://bg3.wiki/wiki/Drenched), rendering its opponents soaking [wet](https://bg3.wiki/wiki/Wet) with each attack.
+A Cursed Kuo-Toa Chief leads an [Ambush](../conditions/ambushing.md) of [Cursed Kuo-Toa](https://bg3.wiki/wiki/Cursed_Kuo-Toa) along the northern coastline of [Reithwin Town](../locations/reithwin-town.md). It is continuously affected by [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md), reducing it to a shadow of its former glory, and [Drenched](../conditions/drenched.md), rendering its opponents soaking [wet](../conditions/wet.md) with each attack.
 
 On Tactician and higher difficulty levels, two Kuo-Toa Chiefs are encountered instead of one, with one chief being uncloaked.
 
-Upon death, the creature's type and race revert to [Humanoid](https://bg3.wiki/wiki/Humanoid) [Kuo-toa](https://bg3.wiki/wiki/Kuo-toa) as the shadow curse leaves their body.
+Upon death, the creature's type and race revert to [Humanoid](../races/humanoid.md) [Kuo-toa](../races/kuo-toa.md) as the shadow curse leaves their body.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Lightning Jabber](https://bg3.wiki/wiki/Lightning_Jabber)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Lightning Jabber](../equipment/weapons/lightning-jabber.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Net](https://bg3.wiki/wiki/Net) (Action)
+[Net](../features/actions/net.md) (Action)
 
-Throw a net to [Ensnare](https://bg3.wiki/wiki/Ensnared_(Net)) your target.
+Throw a net to [Ensnare](../conditions/ensnared-net.md) your target.
 
-[Helping](https://bg3.wiki/wiki/Help) the target frees them from the net.
+[Helping](../features/actions/help.md) the target frees them from the net.
 
 - Range: 8 m (27 ft)
 - Recharge: Per combat
 
 ### Notable loot
 
-- [Lightning Jabber](https://bg3.wiki/wiki/Lightning_Jabber)
+- [Lightning Jabber](../equipment/weapons/lightning-jabber.md)

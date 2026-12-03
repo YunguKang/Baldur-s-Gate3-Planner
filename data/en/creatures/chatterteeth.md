@@ -29,15 +29,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -95,13 +95,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Talkative**](https://bg3.wiki/wiki/Talkative)Despite its lack of lips this creature can cast spells that have a verbal component.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Talkative**](../features/passive/talkative.md)Despite its lack of lips this creature can cast spells that have a verbal component.
 
 ## Explorer Difficulty Stats
 
@@ -155,13 +155,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Talkative**](https://bg3.wiki/wiki/Talkative)Despite its lack of lips this creature can cast spells that have a verbal component.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Talkative**](../features/passive/talkative.md)Despite its lack of lips this creature can cast spells that have a verbal component.
 
 ## Tactician Difficulty Stats
 
@@ -215,13 +215,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Talkative**](https://bg3.wiki/wiki/Talkative)Despite its lack of lips this creature can cast spells that have a verbal component.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Talkative**](../features/passive/talkative.md)Despite its lack of lips this creature can cast spells that have a verbal component.
 
 ## Technical
 
@@ -245,54 +245,54 @@ wiki_categories:
 
 `None`
 
-**Chatterteeth** is an Undead [Skeleton](https://bg3.wiki/wiki/Skeleton) in the service of [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr).
+**Chatterteeth** is an Undead [Skeleton](../races/skeleton.md) in the service of [Cazador Szarr](cazador-szarr.md).
 
 ## Involvement
 
 ### Act Three
 
-Chatterteeth must be fought alongside Cazador in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon).
+Chatterteeth must be fought alongside Cazador in [Cazador's Dungeon](../locations/cazadors-dungeon.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Eyebite: Asleep](https://bg3.wiki/wiki/Eyebite:_Asleep) (Action + Level 6 Spell Slot)
+[Eyebite: Asleep](../spells/level-6/eyebite-asleep.md) (Action + Level 6 Spell Slot)
 
-Put a creature to [sleep](https://bg3.wiki/wiki/Sleeping).
+Put a creature to [sleep](../conditions/sleeping.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Eyebite: Panicked](https://bg3.wiki/wiki/Eyebite:_Panicked) (Action + Level 6 Spell Slot)
+[Eyebite: Panicked](../spells/level-6/eyebite-panicked.md) (Action + Level 6 Spell Slot)
 
-Strike [Fear](https://bg3.wiki/wiki/Fearful) deep into a creature's heart.
+Strike [Fear](../conditions/fearful.md) deep into a creature's heart.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Fear](https://bg3.wiki/wiki/Fear) (Action + Level 3 Spell Slot)
+[Fear](../spells/level-3/fear.md) (Action + Level 3 Spell Slot)
 
-Hostile targets drop everything and become [Fearful](https://bg3.wiki/wiki/Fearful): they have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+Hostile targets drop everything and become [Fearful](../conditions/fearful.md): they have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).
 
-If the target ends their turn where they can't see you, they can make another [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off their fear.
+If the target ends their turn where they can't see you, they can make another [Saving Throw](../core-rules/saving-throws.md) to shake off their fear.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 9 m (30 ft) Cone
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)

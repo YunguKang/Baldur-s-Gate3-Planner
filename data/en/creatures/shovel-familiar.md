@@ -181,7 +181,7 @@ Instead of using the scroll to summon Shovel and begin dialogue, the scroll can 
 
 ### Obtaining the spell through dialogue immediately
 
-To obtain Shovel through dialogue normally, the scroll must be cast by a character with no levels in [Shadow Magic](../classes/subclasses/shadow-magic.md), [Storm Sorcery](../classes/subclasses/storm-sorcery.md), or [Wild Magic](https://bg3.wiki/wiki/Wild_Magic) sorcerer, because this locks the party out of the correct dialogue tree. If the scroll is cast by a Draconic Bloodline sorcerer or a dragonborn, Shovel must not be deceived; the other dialogue choices redirect to the normal dialogue tree.
+To obtain Shovel through dialogue normally, the scroll must be cast by a character with no levels in [Shadow Magic](../classes/subclasses/shadow-magic.md), [Storm Sorcery](../classes/subclasses/storm-sorcery.md), or [Wild Magic](../disambiguation/wild-magic.md) sorcerer, because this locks the party out of the correct dialogue tree. If the scroll is cast by a Draconic Bloodline sorcerer or a dragonborn, Shovel must not be deceived; the other dialogue choices redirect to the normal dialogue tree.
 
 The crucial dialogue option that leads to the correct outcome is to ask about Shovel's name, then tell her not to change it:
 
@@ -196,11 +196,11 @@ After the end of that dialogue, any warlock, wizard, or sorcerer must speak with
 
 ### Obtaining the spell through dialogue after leaving the Wilderness
 
-Alternatively, if a wizard, warlock, or sorcerer of any subclass first summons Shovel anywhere outside of the [Wilderness](https://bg3.wiki/wiki/Wilderness), such as in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) or on the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail), they are always guaranteed to acquire her summoning spell. Outside of the Wilderness, she has a different, shortened dialogue tree which does not include discussion of her old master or her usual class-specific lines for a sorcerer, and always grants Find Familiar: Cheeky Quasit, even if her name is changed.
+Alternatively, if a wizard, warlock, or sorcerer of any subclass first summons Shovel anywhere outside of the [Wilderness](../locations/wilderness.md), such as in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) or on the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md), they are always guaranteed to acquire her summoning spell. Outside of the Wilderness, she has a different, shortened dialogue tree which does not include discussion of her old master or her usual class-specific lines for a sorcerer, and always grants Find Familiar: Cheeky Quasit, even if her name is changed.
 
 ## History
 
-Shovel was owned by the necromancer [Ilyn Toth](https://bg3.wiki/wiki/Ilyn_Toth), who was a cruel and neglectful master. He often verbally and physically abused her and forgot to feed her. Despite this, Shovel enjoyed working with her former master.[4]
+Shovel was owned by the necromancer [Ilyn Toth](../characters/ilyn-toth.md), who was a cruel and neglectful master. He often verbally and physically abused her and forgot to feed her. Despite this, Shovel enjoyed working with her former master.[4]
 
 ## Combat
 
@@ -212,17 +212,17 @@ Similar to other [Find Familiar](../spells/level-1/find-familiar.md) summons, Sh
 
 Unlike ordinary summoned quasits, Shovel has her own unique lines when taking actions. Like all familiars, Shovel can drink [elixirs](../items/consumables/elixirs.md), but increasing her [Strength](../core-rules/abilities/strength.md) does not help her outside of increasing jump distance, as her attacks *always* use her [Dexterity](../core-rules/abilities/dexterity.md).
 
-[Claws](https://bg3.wiki/wiki/Claws_(Quasit)) (Action)
+[Claws](../features/actions/claws-quasit.md) (Action)
 
 Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Invisibility](https://bg3.wiki/wiki/Invisibility_(Quasit)) (Action)
+[Invisibility](../features/actions/invisibility-quasit.md) (Action)
 
 Become Invisible.
 
-[Scare](https://bg3.wiki/wiki/Scare) (Action)
+[Scare](../features/actions/scare.md) (Action)
 
 Lash at a creature to [Frighten](../conditions/frightened.md) it.
 

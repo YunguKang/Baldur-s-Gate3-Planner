@@ -29,15 +29,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Fey](https://bg3.wiki/wiki/Fey)
+[Fey](fey.md)
 
 ### Race
 
-[Blink dog](https://bg3.wiki/wiki/Blink_dog)
+[Blink dog](../races/blink-dog.md)
 
 - Balanced
 - Explorer
@@ -95,12 +95,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Barkskin**](https://bg3.wiki/wiki/Barkskin_(condition))• [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased to 16.
+- [**Barkskin**](../conditions/barkskin-condition.md)• [Armour Class](../core-rules/armour-class.md) increased to 16.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -154,12 +154,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Barkskin**](https://bg3.wiki/wiki/Barkskin_(condition))• [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased to 16.
+- [**Barkskin**](../conditions/barkskin-condition.md)• [Armour Class](../core-rules/armour-class.md) increased to 16.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -213,12 +213,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Barkskin**](https://bg3.wiki/wiki/Barkskin_(condition))• [Armour Class](https://bg3.wiki/wiki/Armour_Class) increased to 16.
+- [**Barkskin**](../conditions/barkskin-condition.md)• [Armour Class](../core-rules/armour-class.md) increased to 16.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -234,38 +234,38 @@ wiki_categories:
 
 `WYR_Dribbles_FeyMastiff`
 
-**Bitey Buddy** is the [blink dog](https://bg3.wiki/wiki/Blink_dog) companion of [Dribbles the Clown](https://bg3.wiki/wiki/Dribbles), found at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Bitey Buddy** is the [blink dog](../races/blink-dog.md) companion of [Dribbles the Clown](dribbles.md), found at the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-Bitey Buddy can be encountered at the Circus of the Last Days during Dribbles' performance, standing next to the clown. During the cutscene, Dribbles and his dog suddenly attack, along with a group of [doppelgangers](https://bg3.wiki/wiki/Doppelganger). In keeping with the dog pun told by Dribbles, Bitey Buddy has [Barkskin](https://bg3.wiki/wiki/Barkskin_(condition)).
+Bitey Buddy can be encountered at the Circus of the Last Days during Dribbles' performance, standing next to the clown. During the cutscene, Dribbles and his dog suddenly attack, along with a group of [doppelgangers](../races/doppelganger.md). In keeping with the dog pun told by Dribbles, Bitey Buddy has [Barkskin](../conditions/barkskin-condition.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Dire_Wolf)) (Action)
+[Bite](../features/actions/bite-dire-wolf.md) (Action)
 
 Bite a target.
 
 - Melee: 1.5 m (5 ft)
 
-[Blink](https://bg3.wiki/wiki/Blink_(class_action)) (Bonus Action)
+[Blink](../features/actions/blink-class-action.md) (Bonus Action)
 
-Teleport up to 12 m (40 ft) and [Ambush](https://bg3.wiki/wiki/Ambushed) your next target.
+Teleport up to 12 m (40 ft) and [Ambush](../conditions/ambushed.md) your next target.
 
 - Range: 12 m (40 ft)
 
-[Menacing Howl](https://bg3.wiki/wiki/Menacing_Howl) (Action)
+[Menacing Howl](../features/actions/menacing-howl.md) (Action)
 
-Unleash a bellowing roar that can [Menace](https://bg3.wiki/wiki/Menaced) nearby foes.
+Unleash a bellowing roar that can [Menace](../conditions/menaced.md) nearby foes.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - AoE: 10 m (33 ft) Radius
 
 ## Related quests
 
-- [Find Dribbles the Clown](https://bg3.wiki/wiki/Find_Dribbles_the_Clown)
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
+- [Find Dribbles the Clown](../quests/find-dribbles-the-clown.md)
+- [Investigate the Murders](../quests/investigate-the-murders.md)

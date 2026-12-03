@@ -30,15 +30,15 @@ wiki_categories:
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Redcap](https://bg3.wiki/wiki/Redcap)
+[Redcap](../races/redcap.md)
 
 - Balanced
 - Explorer
@@ -88,8 +88,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -135,8 +135,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -182,9 +182,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**War Caster: Concentration**](https://bg3.wiki/wiki/War_Caster:_Concentration)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) to maintain [Concentration](https://bg3.wiki/wiki/Concentration) on a spell.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**War Caster: Concentration**](../features/passive/war-caster-concentration.md)You have [Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) to maintain [Concentration](../core-rules/concentration.md) on a spell.
 
 ## Technical
 
@@ -208,47 +208,47 @@ wiki_categories:
 
 `HAG_Redcap`
 
-**Redcap Blood Sages** are a type of [Fey](https://bg3.wiki/wiki/List_of_Creature_Types#Fey) creature in the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Redcap Blood Sages** are a type of [Fey](../lists/list-of-creature-types.md) creature in the [Sunlit Wetlands](../locations/sunlit-wetlands.md) during [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Redcap blood sages serve [Ethel](https://bg3.wiki/wiki/Auntie_Ethel). Born of bloodlust, these creatures keep their caps steeped in blood to survive. They initially appear as sheep to the party but become hostile if the party engages Ethel in combat.
+Redcap blood sages serve [Ethel](auntie-ethel.md). Born of bloodlust, these creatures keep their caps steeped in blood to survive. They initially appear as sheep to the party but become hostile if the party engages Ethel in combat.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bloodlust](https://bg3.wiki/wiki/Bloodlust) (Action)
+[Bloodlust](../features/actions/bloodlust.md) (Action)
 
 The redcap's bloodthirsty cries fill one of its allies with bloodlust. It heals when it kills a creature and can attack three times.
 
 - Range: 12 m (40 ft)
 - Recharge: Once per combat
 
-[Hold Person](https://bg3.wiki/wiki/Hold_Person) (Action + Level 2 Spell Slot)
+[Hold Person](../spells/level-2/hold-person.md) (Action + Level 2 Spell Slot)
 
-Hold a humanoid enemy still. They can't move, act, or react. Attacks from within 3 m (10 ft) are always [Critical Hits](https://bg3.wiki/wiki/Critical_Hit).
+Hold a humanoid enemy still. They can't move, act, or react. Attacks from within 3 m (10 ft) are always [Critical Hits](../core-rules/critical-hit.md).
 
-At the end of each turn, the affected creature can make a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to end this condition.
+At the end of each turn, the affected creature can make a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) to end this condition.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Open Wounds](https://bg3.wiki/wiki/Open_Wounds) (Action)
+[Open Wounds](../features/actions/open-wounds.md) (Action)
 
-Rend a creature's flesh and make them [Bleed](https://bg3.wiki/wiki/Bleeding).
+Rend a creature's flesh and make them [Bleed](../conditions/bleeding.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Tactics
 
-Blood sages favor distance in combat, preferring spells to support their kind. They focus applying Bloodlust to [redcaps](https://bg3.wiki/wiki/Redcap_(creature)) so they can use [Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) before following up with [Open Wounds](https://bg3.wiki/wiki/Open_Wounds) to provide more of an advantage to their allies. Otherwise, they use [Hold Person](https://bg3.wiki/wiki/Hold_Person) to leave an enemy helpless to attack.
+Blood sages favor distance in combat, preferring spells to support their kind. They focus applying Bloodlust to [redcaps](redcap-creature.md) so they can use [Multiattack](../features/actions/multiattack-redcap.md) before following up with [Open Wounds](../features/actions/open-wounds.md) to provide more of an advantage to their allies. Otherwise, they use [Hold Person](../spells/level-2/hold-person.md) to leave an enemy helpless to attack.
 
-Despite their spells, they are weak in a direct fight because they lack weapons. It is recommended to close the distance and focus on attacking them to break their [Concentration](https://bg3.wiki/wiki/Concentration) with Bloodlust or Hold Person. If a party member is struck with Open Wounds, a simple healing spell or potion removes the [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)) condition.
+Despite their spells, they are weak in a direct fight because they lack weapons. It is recommended to close the distance and focus on attacking them to break their [Concentration](../core-rules/concentration.md) with Bloodlust or Hold Person. If a party member is struck with Open Wounds, a simple healing spell or potion removes the [Bleeding](../conditions/bleeding.md) condition.
 
 ## Notes
 
-- On [Tactician](https://bg3.wiki/wiki/Tactician) difficulty, blood sages receive a +3 boost to [Wisdom](https://bg3.wiki/wiki/Wisdom) and [War Caster: Concentration](https://bg3.wiki/wiki/War_Caster:_Concentration), greatly increasing their spell difficulty and ability to maintain concentration.
+- On [Tactician](../core-rules/difficulty.md) difficulty, blood sages receive a +3 boost to [Wisdom](../core-rules/abilities/wisdom.md) and [War Caster: Concentration](../features/passive/war-caster-concentration.md), greatly increasing their spell difficulty and ability to maintain concentration.

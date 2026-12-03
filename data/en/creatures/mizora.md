@@ -127,11 +127,11 @@ Female
 
 ## Conditions
 
-- [**Zariel's Protection**](https://bg3.wiki/wiki/Zariel's_Protection)• When attacked, Mizora will disappear to the Hells and return after a minute.
+- [**Zariel's Protection**](../conditions/zariels-protection.md)• When attacked, Mizora will disappear to the Hells and return after a minute.
 
 ## Features
 
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
 - [**Metamagic: Distant Spell**](../features/passive/metamagic-distant-spell.md)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
 - [**Metamagic: Extended Spell**](../features/passive/metamagic-extended-spell.md)Can use a [sorcery point](https://bg3.wiki/wiki/Sorcery_point) to increase the duration of a spell's effects.
 - [**Metamagic: Heightened Spell**](../features/passive/metamagic-heightened-spell.md)Can use [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to incur [disadvantage](../core-rules/advantage.md) on a spell target's [saving throw](../core-rules/saving-throws.md).
@@ -187,11 +187,11 @@ Female
 
 ## Conditions
 
-- [**Zariel's Protection**](https://bg3.wiki/wiki/Zariel's_Protection)• When attacked, Mizora will disappear to the Hells and return after a minute.
+- [**Zariel's Protection**](../conditions/zariels-protection.md)• When attacked, Mizora will disappear to the Hells and return after a minute.
 
 ## Features
 
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
 - [**Metamagic: Distant Spell**](../features/passive/metamagic-distant-spell.md)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
 - [**Metamagic: Extended Spell**](../features/passive/metamagic-extended-spell.md)Can use a [sorcery point](https://bg3.wiki/wiki/Sorcery_point) to increase the duration of a spell's effects.
 - [**Metamagic: Heightened Spell**](../features/passive/metamagic-heightened-spell.md)Can use [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to incur [disadvantage](../core-rules/advantage.md) on a spell target's [saving throw](../core-rules/saving-throws.md).
@@ -289,7 +289,7 @@ Mizora:
 - Can have a one-night stand with the lead player character
 - Essentially functions as a [Sorcerer](../classes/sorcerer.md) in combat
 - Does not engage in combat *against* the party but on their side; for example – in case combat starts in [camp](../locations/campsite.md) against [Devas](deva.md), who are spawned by the [curse](../conditions/castigated-by-divinity.md) a party member gets for robbing [Stormshore Tabernacle](../locations/stormshore-tabernacle.md), Mizora joins the fray on the side of the party
-- Is essentially unkillable thanks to [Zariel's Protection](https://bg3.wiki/wiki/Zariel's_Protection), a condition awarded on account of her high importance to Zariel as an infernal asset[2]
+- Is essentially unkillable thanks to [Zariel's Protection](../conditions/zariels-protection.md), a condition awarded on account of her high importance to Zariel as an infernal asset[2]
 
 ## Description
 
@@ -323,7 +323,7 @@ Ultimately, she has an important part to play during the battle against the [Abs
 
 When he was seventeen, Wyll encountered [Tiamat](../lore/deities.md) cultists in the outskirts of Baldur's Gate, ready to summon the tyrannical dragon goddess to the plane. Eager to stop them, but young and powerless against many armed cultists, Wyll's desperation attracted Mizora who offered him a solution: her powers in exchange for servitude. Wyll did not hesitate, and together they made quick work of the cult. However, young Ravengard soon realized the cost of dealing with devils, as one of the many clauses of the pact prevented him from disclosing what happened that night.
 
-When his father, [Ulder Ravengard](ulder-ravengard.md), returned from [Elturel](https://bg3.wiki/wiki/Elturel) to find his son accompanied by a devil, he demanded an explanation, yet Wyll's tongue was unable to explain what happened, and the scene of the ordeal was conveniently cleaned up. With cold disappointment, his father cast him out from the city, forever exiled to the frontiers.
+When his father, [Ulder Ravengard](ulder-ravengard.md), returned from [Elturel](../lore/elturel.md) to find his son accompanied by a devil, he demanded an explanation, yet Wyll's tongue was unable to explain what happened, and the scene of the ordeal was conveniently cleaned up. With cold disappointment, his father cast him out from the city, forever exiled to the frontiers.
 
 At the end of Act Two, Mizora lifts Wyll's inability to speak about their pact, allowing him to explain himself to the player character as they progress through his story. He reveals everything to the player character once they encounter Ulder Ravengard again at [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md).
 
@@ -348,7 +348,7 @@ As Wyll's patron, Mizora is encountered a few times throughout the game.
 
 #### Campsite
 
-Though alluded to earlier in conversation with [Wyll](wyll.md), Mizora's first appearance is upon the conclusion of the first part of [his quest](https://bg3.wiki/wiki/The_Blade_of_Frontiers) to hunt [Karlach](karlach.md). Whether successful or not, Mizora appears at the campsite and introduces herself.
+Though alluded to earlier in conversation with [Wyll](wyll.md), Mizora's first appearance is upon the conclusion of the first part of [his quest](../quests/the-blade-of-frontiers.md) to hunt [Karlach](karlach.md). Whether successful or not, Mizora appears at the campsite and introduces herself.
 
 If Karlach is killed, Mizora is pleased and rewards Wyll with the [Infernal Robe](../equipment/armour/infernal-robe.md). If she is spared, however, she reminds Wyll the terms of their pact and argues that Karlach does indeed fit the description of *heartless*. Should Wyll insist on not killing the tiefling, Mizora takes it as a breach of the pact, transforming him into a devil as punishment.[7]
 
@@ -392,7 +392,7 @@ Mizora appears once more during Act Three, provided she is saved from the Mind F
 
 #### Campsite
 
-After the next long rest, Mizora appears, accompanied by two infernal arbiters, [Cirrus](https://bg3.wiki/wiki/Cirrus) and [Feena](https://bg3.wiki/wiki/Feena). Wyll immediately knows something is amiss as their presence can mean only one thing: they are present as legal witnesses. If Duke Ravengard remains alive, Mizora explains that she knows where Wyll's father is being kept and might be inclined to share the information, but asks for a sacrifice in return. Wyll is then presented with a seemingly impossible choice: break the pact immediately, but sacrifice his father to his fate, or remain forever bound to Mizora in exchange for his father's freedom.
+After the next long rest, Mizora appears, accompanied by two infernal arbiters, [Cirrus](cirrus.md) and [Feena](feena.md). Wyll immediately knows something is amiss as their presence can mean only one thing: they are present as legal witnesses. If Duke Ravengard remains alive, Mizora explains that she knows where Wyll's father is being kept and might be inclined to share the information, but asks for a sacrifice in return. Wyll is then presented with a seemingly impossible choice: break the pact immediately, but sacrifice his father to his fate, or remain forever bound to Mizora in exchange for his father's freedom.
 
 > “ I did not know Duke Ravengard that well – but I'm sure he would not want his son to become slave to Zariel for his sake. „
 
@@ -402,11 +402,11 @@ Otherwise, if Duke Ravengard is dead, Mizora presents a different yet similarly 
 
 Mizora is pleased with whatever choice Wyll makes, though she shows some genuine surprise and respect should Wyll choose his own personal freedom over his father's life. Whatever the choice and situation, Mizora remains in camp as a [camp follower](../characters/camp-followers.md) if for no other reason than her own amusement, allowing the party to talk to her and learn more about Wyll's patron. This also makes her available as an ally against the Absolute as part of the quest [Gather Your Allies](../quests/gather-your-allies-quest.md).[8]
 
-Mizora causes trouble once more for Wyll and the party if [Counsellor Florrick](florrick.md) survives her ordeals, is rescued from [Wyrm's Rock Prison](https://bg3.wiki/wiki/Wyrm's_Rock_Prison) and Wyll chooses to sacrifice his father. Mizora then whispers lies to Florrick's ears, causing the latter to confront Wyll and the party, accusing him of hypocrisy and attempting to usurp his father's place in Baldur's Gate governance. Whatever the outcome of the situation, the party can confront Mizora about it, where she deflects, denies and dismisses their concerns by replying that she was merely helping Wyll get ahead in life.
+Mizora causes trouble once more for Wyll and the party if [Counsellor Florrick](florrick.md) survives her ordeals, is rescued from [Wyrm's Rock Prison](../locations/wyrms-rock-prison.md) and Wyll chooses to sacrifice his father. Mizora then whispers lies to Florrick's ears, causing the latter to confront Wyll and the party, accusing him of hypocrisy and attempting to usurp his father's place in Baldur's Gate governance. Whatever the outcome of the situation, the party can confront Mizora about it, where she deflects, denies and dismisses their concerns by replying that she was merely helping Wyll get ahead in life.
 
 #### Iron Throne
 
-Duke Ravengard can be found in the [Iron Throne](../locations/iron-throne.md), an underwater fortress used by Gortash and his Banites. The party can attempt to break him out. However, if Wyll sacrificed him to Mizora in exchange for his freedom, Mizora appears, forces the duke to kneel before her and summons a cluster of [Combustion Belly Spiderlings](https://bg3.wiki/wiki/Combustion_Belly_Spiderling) to finish the job. Mizora then explains she is merely ensuring the deal goes through as pacted between them.
+Duke Ravengard can be found in the [Iron Throne](../locations/iron-throne.md), an underwater fortress used by Gortash and his Banites. The party can attempt to break him out. However, if Wyll sacrificed him to Mizora in exchange for his freedom, Mizora appears, forces the duke to kneel before her and summons a cluster of [Combustion Belly Spiderlings](combustion-belly-spiderling.md) to finish the job. Mizora then explains she is merely ensuring the deal goes through as pacted between them.
 
 If the party declines to, or does not successfully intervene, the spiderlings approach Duke Ravengard and explode, killing him in the process. The party can, however, save him by using [Help](../features/actions/help.md) to break him out of his stupor and transport him to the submersible, or heal the Duke. If the duke survives the spiders and escapes with the party, Wyll and his father have a long overdue reunion. Wyll can then speak to Mizora, who is displeased with the outcome but does not punish Wyll for outfoxing her.
 
@@ -431,8 +431,8 @@ The player character can engage in a one-night stand with Mizora during Act Thre
 5. Upon interacting with Mizora, when the exclamation mark [!] appears above her head at camp, the player character must accept her proposal in that dialogue. The choice cannot be deferred; declining permanently closes the romance path, while accepting triggers her romance scene during that same long rest.
 6. Mizora's offer must be issued and accepted before any of the following events occur, which serve as hard cutoffs:
   - Resolving the Iron Throne mission or destroying the [Steel Watch Foundry](../locations/steel-watch-foundry.md): completing either (destroying the Foundry kills the Duke) updates Mizora's camp dialogue to address Ravengard's fate (`END_Mizora_Camp_PostIronThrone`), locking out her offer.
-  - Killing Gortash or Ravengard in Wyrm's Rock Fortress: killing Gortash here still results in Ravengard's death, changing Mizora's camp dialogue and locking out her offer. Brief fights, utility spells (like [Command: Drop](https://bg3.wiki/wiki/Command:_Drop)), or fleeing will not prevent her offer as long as both survive.
-  - Crossing the [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool): passing this point of no return disables camp rests and their queued cutscenes.
+  - Killing Gortash or Ravengard in Wyrm's Rock Fortress: killing Gortash here still results in Ravengard's death, changing Mizora's camp dialogue and locking out her offer. Brief fights, utility spells (like [Command: Drop](../spells/level-1/command-drop.md)), or fleeing will not prevent her offer as long as both survive.
+  - Crossing the [Morphic Pool](../locations/morphic-pool.md): passing this point of no return disables camp rests and their queued cutscenes.
 
 ### Mizora's offer
 
@@ -448,7 +448,7 @@ If confronted by Wyll, -5 (and up to an additional -17 if he is in the current p
 
 If the player character is in a relationship with a companion, they may end the relationship.[10]
 
-- — [Gale](https://bg3.wiki/wiki/Gale), [Lae'zel](laezel.md), [Minthara](minthara.md), and [Wyll](wyll.md) end the relationship
+- — [Gale](gale.md), [Lae'zel](laezel.md), [Minthara](minthara.md), and [Wyll](wyll.md) end the relationship
 - — [Vampire Ascendant](../features/passive/vampire-ascendant.md) [Astarion](astarion.md), [Halsin](halsin.md) and [Shadowheart](shadowheart.md) do not end the relationship
 - — [Vampire Spawn](https://bg3.wiki/wiki/Vampire_Spawn) [Astarion](astarion.md) and [Karlach](karlach.md) do not necessarily end the relationship, but certain dialogue choices result in a break-up
 
@@ -458,7 +458,7 @@ If the player character is in a relationship with a companion, they may end the 
 
 ## Combat
 
-Due to [Zariel's Protection](https://bg3.wiki/wiki/Zariel's_Protection), Mizora is unkillable and a combat encounter is not possible with her. Any damage she takes is reduced to 0 and she immediately disappears. Bleed-over-time effects result in Mizora disappearing and then reappearing when the effect ends. The party can antagonize her without any negative consequences, however as she never truly dies or fights back.
+Due to [Zariel's Protection](../conditions/zariels-protection.md), Mizora is unkillable and a combat encounter is not possible with her. Any damage she takes is reduced to 0 and she immediately disappears. Bleed-over-time effects result in Mizora disappearing and then reappearing when the effect ends. The party can antagonize her without any negative consequences, however as she never truly dies or fights back.
 
 ### Spells and abilities
 
@@ -546,7 +546,7 @@ Target yourself or an ally to become [Hastened](../conditions/hastened-condition
 
 [Hold Monster](../spells/level-5/hold-monster.md) (Action + Level 5 Spell Slot)
 
-[Paralyse](https://bg3.wiki/wiki/Hold_Monster_(condition)) a creature. It can't [move](../core-rules/resources.md), [act](../core-rules/resources.md), or [react](../core-rules/reactions.md). Attacks from within 3 m (10 ft) are always [critical hits](../core-rules/critical-hit.md).
+[Paralyse](../conditions/hold-monster-condition.md) a creature. It can't [move](../core-rules/resources.md), [act](../core-rules/resources.md), or [react](../core-rules/reactions.md). Attacks from within 3 m (10 ft) are always [critical hits](../core-rules/critical-hit.md).
 
 - [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
@@ -565,10 +565,10 @@ Mizora can neither be killed nor looted.
 
 ## Related quests
 
-- [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke)
-- [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers)
-  - [Hunt the Devil](https://bg3.wiki/wiki/Hunt_the_Devil)
-  - [The Grand Duke](https://bg3.wiki/wiki/The_Grand_Duke)
+- [Rescue the Grand Duke](../quests/rescue-the-grand-duke.md)
+- [The Blade of Frontiers](../quests/the-blade-of-frontiers.md)
+  - [Hunt the Devil](../quests/hunt-the-devil.md)
+  - [The Grand Duke](../quests/the-grand-duke.md)
 
 ## Related quest rewards
 
@@ -577,8 +577,8 @@ Mizora can neither be killed nor looted.
 
 ## Related literature
 
-- [Letter from Mizora](https://bg3.wiki/wiki/Letter_from_Mizora)
-- [Letter from Ulder Ravengard](https://bg3.wiki/wiki/Letter_from_Ulder_Ravengard)
+- [Letter from Mizora](../items/books/letter-from-mizora.md)
+- [Letter from Ulder Ravengard](../items/books/letter-from-ulder-ravengard.md)
 
 ## Achievements
 

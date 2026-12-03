@@ -35,25 +35,25 @@ Male
 
 ### Faction
 
-[Church of Gond](https://bg3.wiki/wiki/Church_of_Gond)
+[Church of Gond](gond.md)
 
 ### Family
 
-[Bala Ofran](https://bg3.wiki/wiki/Bala_Ofran) *(sister)*<br>[Deedle Ofran](https://bg3.wiki/wiki/Deedle_Ofran) *(sister)*
+[Bala Ofran](bala-ofran.md) *(sister)*<br>[Deedle Ofran](deedle-ofran.md) *(sister)*
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -115,10 +115,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -172,10 +172,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -229,10 +229,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -256,7 +256,7 @@ Male
 
 `None`
 
-**Genshu Ofran** is a [rock gnome](https://bg3.wiki/wiki/Rock_gnome) member of the [Church of Gond](https://bg3.wiki/wiki/Church_of_Gond). He is enslaved in the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry).
+**Genshu Ofran** is a [rock gnome](https://bg3.wiki/wiki/Rock_gnome) member of the [Church of Gond](gond.md). He is enslaved in the [Steel Watch Foundry](../locations/steel-watch-foundry.md).
 
 > “ I won't let any Banites pass me - I swear it. „
 
@@ -266,52 +266,52 @@ Male
 
 ### Act Three
 
-Genshu Ofran is on the lab floor of the foundry battling [Black Gauntlet of Banes](https://bg3.wiki/wiki/Black_Gauntlet_of_Bane) and [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher). He wears a [Kill Collar](https://bg3.wiki/wiki/Kill_Collar), which must be disabled by deactivating a [Motivator](https://bg3.wiki/wiki/Motivator) held by one of the Black Gauntlets.
+Genshu Ofran is on the lab floor of the foundry battling [Black Gauntlet of Banes](black-gauntlet-of-bane.md) and [Steel Watchers](../races/steel-watcher.md). He wears a [Kill Collar](../equipment/amulets/kill-collar.md), which must be disabled by deactivating a [Motivator](../items/other/motivator.md) held by one of the Black Gauntlets.
 
-If Genshu is saved as part of the quest [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians), he runs out of the lab and gathers with the rest of the Gondians outside of the foundry.
+If Genshu is saved as part of the quest [Save the Gondians](../quests/save-the-gondians.md), he runs out of the lab and gathers with the rest of the Gondians outside of the foundry.
 
 ## Combat
 
 ### Attacks and actions
 
-[Acid Splash](https://bg3.wiki/wiki/Acid_Splash) (Action)
+[Acid Splash](../spells/level-0/acid-splash.md) (Action)
 
 Throw a bubble of acid that damages each creature it hits.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action) – [Light Hammer](https://bg3.wiki/wiki/Light_Hammer)
+[Concussive Smash](../features/actions/concussive-smash.md) (Action) – [Light Hammer](../equipment/weapons/light-hammer.md)
 
-Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed) them.
+Hit an enemy with all your might to deal damage and possibly [Daze](../conditions/dazed.md) them.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Grease](https://bg3.wiki/wiki/Grease) (Action + Level 1 Spell Slot)
+[Grease](../spells/level-1/grease.md) (Action + Level 1 Spell Slot)
 
-Cover the ground in flammable grease. It becomes [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) and creatures within can fall [Prone](https://bg3.wiki/wiki/Prone).
+Cover the ground in flammable grease. It becomes [Difficult Terrain](../conditions/difficult-terrain.md) and creatures within can fall [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Light Hammer](https://bg3.wiki/wiki/Light_Hammer)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Light Hammer](../equipment/weapons/light-hammer.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow) (Action + Level 2 Spell Slot)
+[Melf's Acid Arrow](../spells/level-2/melfs-acid-arrow.md) (Action + Level 2 Spell Slot)
 
-Shoot a green arrow that bursts in a spray of acid. Deals 4d4 [Acid](https://bg3.wiki/wiki/Acid) damage immediately and 2d4 [Acid](https://bg3.wiki/wiki/Acid) damage at the end of the target's next turn.
+Shoot a green arrow that bursts in a spray of acid. Deals 4d4 [Acid](../core-rules/damage-types/acid.md) damage immediately and 2d4 [Acid](../core-rules/damage-types/acid.md) damage at the end of the target's next turn.
 
 If the spell misses, the target still takes half the initial damage, but no damage at the end of its next turn.
 
 - Range: 18 m (60 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
@@ -319,10 +319,10 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 ### Loot
 
-- [Destroyed Kill Collar](https://bg3.wiki/wiki/Destroyed_Kill_Collar)
-- [Light Hammer](https://bg3.wiki/wiki/Light_Hammer)
-- [Studded Leather Armour +1](https://bg3.wiki/wiki/Studded_Leather_Armour_%2B1)
+- [Destroyed Kill Collar](../equipment/amulets/destroyed-kill-collar.md)
+- [Light Hammer](../equipment/weapons/light-hammer.md)
+- [Studded Leather Armour +1](../equipment/armour/studded-leather-armour-plus-1.md)
 
 ## Related quests
 
-- [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians)
+- [Save the Gondians](../quests/save-the-gondians.md)

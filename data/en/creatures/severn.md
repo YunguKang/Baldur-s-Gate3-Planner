@@ -38,7 +38,7 @@ Male
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ### Occupation
 
@@ -48,15 +48,15 @@ Bartender
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Bugbear](https://bg3.wiki/wiki/Bugbear)
+[Bugbear](../races/bugbear.md)
 
 - Balanced
 - Explorer
@@ -110,9 +110,9 @@ Bartender
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -162,9 +162,9 @@ Bartender
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -214,10 +214,10 @@ Bartender
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Savage Attacker**](https://bg3.wiki/wiki/Savage_Attacker)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
 
 ## Technical
 
@@ -237,9 +237,9 @@ Bartender
 
 `LOW_Guildhall_Bartender`
 
-**Severn** is the [Guildhall](https://bg3.wiki/wiki/Guildhall) bartender in the [Undercity](https://bg3.wiki/wiki/Undercity) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Severn** is the [Guildhall](../locations/guildhall.md) bartender in the [Undercity](../locations/undercity.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
-> “ Before you ask, I ain't got none o' that [plum prosecco](https://bg3.wiki/wiki/Plum_Prosecco). Now, what can I get you, newcomer? „
+> “ Before you ask, I ain't got none o' that [plum prosecco](../lore/plum-prosecco.md). Now, what can I get you, newcomer? „
 
 — Severn, really wishes people would stop ordering prosecco
 
@@ -251,24 +251,24 @@ He can be found in the Guildhall during [Act 3](https://bg3.wiki/wiki/Act_3), wh
 
 #### Break-up with Cheeky Nora
 
-If [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras) was not saved from [Brem](https://bg3.wiki/wiki/Brem) in [Act One](https://bg3.wiki/wiki/Act_One), [Cheeky Nora](https://bg3.wiki/wiki/Cheeky_Nora) can be found in the Guildhall. Speaking with her reveals that she had a relationship with Severn, that he broke if off (claiming [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene) "forbade our love"), that Nora is somewhat in denial, and that she is eager to win him back. She asks the party to discover why Severn ended their relationship, as she believes his explanation to be pretextual.
+If [Oskar Fevras](oskar-fevras.md) was not saved from [Brem](brem.md) in [Act One](../quests/acts/act-one.md), [Cheeky Nora](cheeky-nora.md) can be found in the Guildhall. Speaking with her reveals that she had a relationship with Severn, that he broke if off (claiming [Nine-Fingers Keene](nine-fingers-keene.md) "forbade our love"), that Nora is somewhat in denial, and that she is eager to win him back. She asks the party to discover why Severn ended their relationship, as she believes his explanation to be pretextual.
 
-If asked, Severn tells the party that he is not interested in Nora's sexual proclivities, insinuating that her interest in him was fetishistic. He says specifically that Nora is a *"M. F. - the M stands for Monster. Let's just say I ain't that type."* The party can attempt to convince Nora to move on after which she rewards the party with a [Peridot Ring](https://bg3.wiki/wiki/Peridot_Ring).
+If asked, Severn tells the party that he is not interested in Nora's sexual proclivities, insinuating that her interest in him was fetishistic. He says specifically that Nora is a *"M. F. - the M stands for Monster. Let's just say I ain't that type."* The party can attempt to convince Nora to move on after which she rewards the party with a [Peridot Ring](../equipment/rings/peridot-ring.md).
 
 ## Store
 
 *Corresponds to `LOW_Guildhall_Bartender`*
 
-- [Dream Mist](https://bg3.wiki/wiki/Dream_Mist)
-- [Drunken Cloth](https://bg3.wiki/wiki/Drunken_Cloth)
-- [Essence of Ether](https://bg3.wiki/wiki/Essence_of_Ether)
-- [Silkroot](https://bg3.wiki/wiki/Silkroot)
-- [Terazul](https://bg3.wiki/wiki/Terazul)
-- Various [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies)
+- [Dream Mist](../items/consumables/dream-mist.md)
+- [Drunken Cloth](../equipment/armour/drunken-cloth.md)
+- [Essence of Ether](../items/consumables/essence-of-ether.md)
+- [Silkroot](../items/consumables/silkroot.md)
+- [Terazul](../items/consumables/terazul.md)
+- Various [Camp Supplies](../items/consumables/camp-supplies.md)
 
 ## Loot
 
-- [Severn's Sewer Key](https://bg3.wiki/wiki/Severn%27s_Sewer_Key)
+- [Severn's Sewer Key](../items/other/severns-sewer-key.md)
 
 ## Notes
 

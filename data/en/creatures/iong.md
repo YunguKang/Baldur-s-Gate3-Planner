@@ -36,21 +36,21 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -104,7 +104,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -154,7 +154,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -204,7 +204,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -224,7 +224,7 @@ Male
 
 `MOO_Cultist`
 
-**Pilgrim Iong** is a human in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Pilgrim Iong** is a human in [Moonrise Towers](../locations/moonrise-towers.md) in [Act Two](../quests/acts/act-two.md).
 
 > “ Back of the line. I'll be the first of us to swear to the General. „
 
@@ -234,7 +234,7 @@ Male
 
 ### Act Two
 
-Iong is in the main hall of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -163 Y: -176. He is part a group of new [Absolutist](https://bg3.wiki/wiki/Absolute) pilgrims, consisting of him and [Farimorn](https://bg3.wiki/wiki/Farimorn), [Nalira](https://bg3.wiki/wiki/Nalira), [Sul](https://bg3.wiki/wiki/Sul_(pilgrim)) and [Taima](https://bg3.wiki/wiki/Taima). They are observed by [Belub](https://bg3.wiki/wiki/Belub), who shows contempt for the pilgrims, and remarks on their lack of skills and usefulness. The party can either convince Belub to keep the pilgrims, or tell him to get rid of them.
+Iong is in the main hall of [Moonrise Towers](../locations/moonrise-towers.md) at X: -163 Y: -176. He is part a group of new [Absolutist](../unsorted/absolute.md) pilgrims, consisting of him and [Farimorn](farimorn.md), [Nalira](nalira.md), [Sul](sul-pilgrim.md) and [Taima](taima.md). They are observed by [Belub](belub.md), who shows contempt for the pilgrims, and remarks on their lack of skills and usefulness. The party can either convince Belub to keep the pilgrims, or tell him to get rid of them.
 
 [1]
 
@@ -284,4 +284,4 @@ The first two options result in Belub sending them to the war camp west of [Reit
 
 ## Bugs
 
-- If the party go to camp between defeating the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute) members at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and entering the rooftop, they may find Talli fighting against [Farimorn](https://bg3.wiki/wiki/Farimorn) and the other pilgrims of the Absolute Iong, [Nalira](https://bg3.wiki/wiki/Nalira), [Sul](https://bg3.wiki/wiki/Sul_(pilgrim)), and [Taima](https://bg3.wiki/wiki/Taima). It is not necessary to long rest at camp for this to occur; [Reported by several Steam users](https://steamcommunity.com/app/1086940/discussions/0/3819669231701481446/).
+- If the party go to camp between defeating the [Cult of the Absolute](../unsorted/absolute.md) members at [Moonrise Towers](../locations/moonrise-towers.md) and entering the rooftop, they may find Talli fighting against [Farimorn](farimorn.md) and the other pilgrims of the Absolute Iong, [Nalira](nalira.md), [Sul](sul-pilgrim.md), and [Taima](taima.md). It is not necessary to long rest at camp for this to occur; [Reported by several Steam users](https://steamcommunity.com/app/1086940/discussions/0/3819669231701481446/).

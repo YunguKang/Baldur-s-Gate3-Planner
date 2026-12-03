@@ -48,11 +48,11 @@ Astral Plane
 
 ### Type
 
-[Red Dragon](https://bg3.wiki/wiki/Red_Dragon)
+[Red Dragon](red-dragon.md)
 
 ### Race
 
-[Dragon](https://bg3.wiki/wiki/Dragon)
+[Dragon](../races/dragon.md)
 
 - Balanced
 - Explorer
@@ -106,15 +106,15 @@ Astral Plane
 
 ## Conditions
 
-- [**Legendary Resistance: Incapacitation**](https://bg3.wiki/wiki/Legendary_Resistance:_Incapacitation)+10 to next [saving throw](https://bg3.wiki/wiki/Saving_throw) against any incapacitating condition. Can be used thrice.
-- [**Legendary Action: Draconic Fury**](https://bg3.wiki/wiki/Legendary_Action:_Draconic_Fury_(condition))Will use [Fire Breath](https://bg3.wiki/wiki/Fire_Breath_(Dragons)) on the next attacker.
+- [**Legendary Resistance: Incapacitation**](../conditions/legendary-resistance-incapacitation.md)+10 to next [saving throw](../core-rules/saving-throws.md) against any incapacitating condition. Can be used thrice.
+- [**Legendary Action: Draconic Fury**](../conditions/legendary-action-draconic-fury-condition.md)Will use [Fire Breath](../features/actions/fire-breath-dragons.md) on the next attacker.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Great Wyrm's Scales**](https://bg3.wiki/wiki/Great_Wyrm%27s_Scales)All incoming damage is reduced by 2.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Great Wyrm's Scales**](../features/passive/great-wyrms-scales.md)All incoming damage is reduced by 2.
 
 ## Explorer Difficulty Stats
 
@@ -164,14 +164,14 @@ Astral Plane
 
 ## Conditions
 
-- [**Legendary Resistance: Incapacitation**](https://bg3.wiki/wiki/Legendary_Resistance:_Incapacitation)+10 to next [saving throw](https://bg3.wiki/wiki/Saving_throw) against any incapacitating condition. Can be used thrice.
-- [**Legendary Action: Draconic Fury**](https://bg3.wiki/wiki/Legendary_Action:_Draconic_Fury_(condition))Will use [Fire Breath](https://bg3.wiki/wiki/Fire_Breath_(Dragons)) on the next attacker.
+- [**Legendary Resistance: Incapacitation**](../conditions/legendary-resistance-incapacitation.md)+10 to next [saving throw](../core-rules/saving-throws.md) against any incapacitating condition. Can be used thrice.
+- [**Legendary Action: Draconic Fury**](../conditions/legendary-action-draconic-fury-condition.md)Will use [Fire Breath](../features/actions/fire-breath-dragons.md) on the next attacker.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -221,16 +221,16 @@ Astral Plane
 
 ## Conditions
 
-- [**Legendary Resistance: Incapacitation**](https://bg3.wiki/wiki/Legendary_Resistance:_Incapacitation)+10 to next [saving throw](https://bg3.wiki/wiki/Saving_throw) against any incapacitating condition. Can be used thrice.
-- [**Legendary Action: Draconic Fury**](https://bg3.wiki/wiki/Legendary_Action:_Draconic_Fury_(condition))Will use [Fire Breath](https://bg3.wiki/wiki/Fire_Breath_(Dragons)) on the next attacker.
+- [**Legendary Resistance: Incapacitation**](../conditions/legendary-resistance-incapacitation.md)+10 to next [saving throw](../core-rules/saving-throws.md) against any incapacitating condition. Can be used thrice.
+- [**Legendary Action: Draconic Fury**](../conditions/legendary-action-draconic-fury-condition.md)Will use [Fire Breath](../features/actions/fire-breath-dragons.md) on the next attacker.
 
 ## Features
 
-- [**Legendary Action: Draconic Fury**](https://bg3.wiki/wiki/Legendary_Action:_Draconic_Fury)The dragon can retaliate against an attacker with its breath weapon once per round.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Greater Wyrm's Scales**](https://bg3.wiki/wiki/Greater_Wyrm%27s_Scales)All incoming damage is reduced by 4.
+- [**Legendary Action: Draconic Fury**](../features/passive/legendary-action-draconic-fury.md)The dragon can retaliate against an attacker with its breath weapon once per round.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Greater Wyrm's Scales**](../features/passive/greater-wyrms-scales.md)All incoming damage is reduced by 4.
 
 ## Technical
 
@@ -265,7 +265,7 @@ Astral Plane
 
 `LOW_VossSewers_Red_Dragonborn_Qdenos`
 
-**Qudenos** is a [red dragon](https://bg3.wiki/wiki/List_of_creature_types#Dragon) who can be first encountered at the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass). He serves [Kith'rak Voss](https://bg3.wiki/wiki/Voss), a legendary [Githyanki](https://bg3.wiki/wiki/Githyanki) knight in search of the [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact).
+**Qudenos** is a [red dragon](../lists/list-of-creature-types.md) who can be first encountered at the [Mountain Pass](../locations/mountain-pass.md). He serves [Kith'rak Voss](voss.md), a legendary [Githyanki](../races/githyanki.md) knight in search of the [Mysterious Artefact](../items/other/mysterious-artefact.md).
 
 > “ It is to the people that I'm loyal - not to the lich Vlaakith, a corpse in gith clothing. „
 
@@ -273,23 +273,23 @@ Astral Plane
 
 ## Overview
 
-Qudenos is a red dragon who has lived for many centuries, bearing the weight of uncounted battles. Under a pact with the goddess [Tiamat](https://bg3.wiki/wiki/Deities#Tiamat), he serves as mount and companion to Kith'rak Voss.
+Qudenos is a red dragon who has lived for many centuries, bearing the weight of uncounted battles. Under a pact with the goddess [Tiamat](../lore/deities.md), he serves as mount and companion to Kith'rak Voss.
 
 ## Involvement
 
 ### Act One
 
-Qudenos can first be spotted flying around the Mountain Pass in his dragon form, when a party member uses the telescope at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove).
+Qudenos can first be spotted flying around the Mountain Pass in his dragon form, when a party member uses the telescope at the [Emerald Grove](../locations/emerald-grove.md).
 
-Upon reaching the pass, he flies overhead carrying Kith'rak Voss on his way to meet [Sarth Baretha](https://bg3.wiki/wiki/Baretha) and her fellow githyanki. The sight of Qudenos causes party members to become frightened unless they pass a saving throw. After speaking to Voss at the mountain pass, he and Qudenos fly off together.
+Upon reaching the pass, he flies overhead carrying Kith'rak Voss on his way to meet [Sarth Baretha](baretha.md) and her fellow githyanki. The sight of Qudenos causes party members to become frightened unless they pass a saving throw. After speaking to Voss at the mountain pass, he and Qudenos fly off together.
 
 ### Act Three
 
-Qudenos, this time in his humanoid form as a dragonborn, and Voss can both be met later in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers), if Voss is alive and the quest [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior) is in progress.
+Qudenos, this time in his humanoid form as a dragonborn, and Voss can both be met later in the [Lower City Sewers](../locations/lower-city-sewers.md), if Voss is alive and the quest [The Githyanki Warrior](../quests/the-githyanki-warrior.md) is in progress.
 
-While speaking to Qudenos, he reveals that he is one among many red dragon rebels, loyal to the githyanki people but not to [Vlaakith](https://bg3.wiki/wiki/Vlaakith). After freeing Orpheus, Qudenos plans to carry Voss into battle to defeat Vlaakith.
+While speaking to Qudenos, he reveals that he is one among many red dragon rebels, loyal to the githyanki people but not to [Vlaakith](vlaakith.md). After freeing Orpheus, Qudenos plans to carry Voss into battle to defeat Vlaakith.
 
-If attacked, Qudenos and Voss teleport away at their turn. However, even if Qudenos is killed before managing to teleport away, he can still be a potential ally in [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies#Kith'rak_Voss) during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain).
+If attacked, Qudenos and Voss teleport away at their turn. However, even if Qudenos is killed before managing to teleport away, he can still be a potential ally in [Gather Your Allies](../quests/gather-your-allies-quest.md) during [Confront the Elder Brain](../quests/confront-the-elder-brain.md).
 
 ## Idle banter
 
@@ -298,7 +298,7 @@ Qudenos has an idle conversation with Voss inside the Lower City Sewers in Act T
 [1]
 
 -
-  - **Qudenos**: Even with [Prince Orpheus](https://bg3.wiki/wiki/Orpheus) to guide us, we are too small in number to defeat [Vlaakith](https://bg3.wiki/wiki/Vlaakith) alone.
+  - **Qudenos**: Even with [Prince Orpheus](orpheus.md) to guide us, we are too small in number to defeat [Vlaakith](vlaakith.md) alone.
 -
   - **Kith'rak Voss**: We will not be alone, Qudenos.
 -
@@ -336,7 +336,7 @@ Qudenos has an idle conversation with Voss inside the Lower City Sewers in Act T
 
 ## Related Quests
 
-- [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior)
+- [The Githyanki Warrior](../quests/the-githyanki-warrior.md)
 
 ## Notes and references
 

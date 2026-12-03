@@ -37,25 +37,25 @@ Male
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ### Hometown
 
-[Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+[Emerald Grove](../locations/emerald-grove.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -63,7 +63,7 @@ Male
 
 ### Class
 
-[Druid](https://bg3.wiki/wiki/Druid) (Novice}
+[Druid](../classes/druid.md) (Novice}
 
 - Balanced
 - Explorer
@@ -125,9 +125,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -185,9 +185,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -245,9 +245,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -271,7 +271,7 @@ Male
 
 `DEN_DruidServant`
 
-**Marcoryl** is a druid of the Emerald Grove in [Act One](https://bg3.wiki/wiki/Act_One). He dislikes visitors and is very concerned for the Grove's safety.
+**Marcoryl** is a druid of the Emerald Grove in [Act One](../quests/acts/act-one.md). He dislikes visitors and is very concerned for the Grove's safety.
 
 > “ By Silvanus - another outsider. Should you have an ounce of sense, you will leave. Immediately. „
 
@@ -281,69 +281,69 @@ Male
 
 ### Act One
 
-Marcoryl regularly patrols the [Servants' Quarters](https://bg3.wiki/wiki/Servants%27_Quarters) in the [Inner Sanctum](https://bg3.wiki/wiki/Inner_Sanctum). Of all the druids in the Grove, Marcoryl is the most isolationist, believing the [tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees) should be removed and the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)) be performed. If [Kagha](https://bg3.wiki/wiki/Kagha) tries to make amends in [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha), Marcoryl continues to endorse sealing off the Grove. Despite this, if Kagha stops the Rite, he joins the party in fighting the [Shadow Druids](https://bg3.wiki/wiki/Shadow_Druids).
+Marcoryl regularly patrols the [Servants' Quarters](https://bg3.wiki/wiki/Servants'_Quarters) in the [Inner Sanctum](../locations/inner-sanctum.md). Of all the druids in the Grove, Marcoryl is the most isolationist, believing the [tiefling refugees](../lore/tiefling-refugees.md) should be removed and the [Rite of Thorns](../lore/rite-of-thorns-ritual.md) be performed. If [Kagha](kagha.md) tries to make amends in [Investigate Kagha](../quests/investigate-kagha.md), Marcoryl continues to endorse sealing off the Grove. Despite this, if Kagha stops the Rite, he joins the party in fighting the [Shadow Druids](../lore/shadow-druids.md).
 
-Marcoryl and [Loic](https://bg3.wiki/wiki/Loic) often discuss the ethics of violence. Their idle banter varies according to the outcomes of [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha), [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove), and [Save Arabella](https://bg3.wiki/wiki/Save_Arabella).
+Marcoryl and [Loic](loic.md) often discuss the ethics of violence. Their idle banter varies according to the outcomes of [Investigate Kagha](../quests/investigate-kagha.md), [Raid the Grove](../quests/raid-the-emerald-grove.md), and [Save Arabella](../quests/save-arabella.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) (Action + Level 1 Spell Slot)
+[Cure Wounds](../spells/level-1/cure-wounds.md) (Action + Level 1 Spell Slot)
 
 Heal a creature you can touch.
 
 - Melee: 1.5 m (5 ft)
 
-[Healing Word](https://bg3.wiki/wiki/Healing_Word) (Bonus Action + Level 1 Spell Slot)
+[Healing Word](../spells/level-1/healing-word.md) (Bonus Action + Level 1 Spell Slot)
 
 Heal a creature you can see.
 
 - Range: 18 m (60 ft)
 
-[Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) (Action + Level 2 Spell Slot)
+[Lesser Restoration](../spells/level-2/lesser-restoration.md) (Action + Level 2 Spell Slot)
 
-Cure a creature from [Diseased](https://bg3.wiki/wiki/Diseased_(status_group)), [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)), [Paralysis](https://bg3.wiki/wiki/Paralysed), or [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)).
+Cure a creature from [Diseased](../conditions/technical/diseased-status-group.md), [Poisoned](../conditions/technical/poisoned-status-group.md), [Paralysis](../conditions/paralysed.md), or [Blinded](../conditions/technical/blinded-status-group.md).
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Club](https://bg3.wiki/wiki/Club)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Club](../equipment/weapons/club.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Shillelagh](https://bg3.wiki/wiki/Shillelagh) (Bonus Action)
+[Shillelagh](../spells/level-0/shillelagh.md) (Bonus Action)
 
 Quarterstaff or Club Required.
 
-Your [staff](https://bg3.wiki/wiki/Quarterstaves) or [club](https://bg3.wiki/wiki/Clubs) becomes magical: it deals 1d8 + [Spellcasting modifier](https://bg3.wiki/wiki/Spellcasting_modifier) [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, and uses your [Spellcasting Ability](https://bg3.wiki/wiki/Spellcasting_modifier) for [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+Your [staff](../equipment/other/quarterstaves.md) or [club](../equipment/other/clubs.md) becomes magical: it deals 1d8 + [Spellcasting modifier](../spells/spells.md) [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage, and uses your [Spellcasting Ability](../spells/spells.md) for [Attack Rolls](../core-rules/attacks.md).
 
 - Range: Self
 
 ### Loot
 
-- [Club](https://bg3.wiki/wiki/Club)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Shield](https://bg3.wiki/wiki/Shield_(item))
+- [Club](../equipment/weapons/club.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Shield](../equipment/shields/shield-item.md)
 
 ## Idle banter
 
 [1]
 
 -
-  - **Marcoryl**: Ridiculous. We just let her run off! *(If [Kagha](https://bg3.wiki/wiki/Kagha) spares [Arabella](https://bg3.wiki/wiki/Arabella))*
+  - **Marcoryl**: Ridiculous. We just let her run off! *(If [Kagha](kagha.md) spares [Arabella](arabella.md))*
 -
   - **Loic**: She's a child.
 -
-  - **Marcoryl**: A *[devil](https://bg3.wiki/wiki/Tiefling)* child. One who tried to steal from us.
+  - **Marcoryl**: A *[devil](../races/tiefling.md)* child. One who tried to steal from us.
 -
   - **Loic**: Yet she failed - that's what matters.
 
 [1]
 
 -
-  - **Loic**: This will all be over, the [ritual](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)) is almost finished.
+  - **Loic**: This will all be over, the [ritual](../lore/rite-of-thorns-ritual.md) is almost finished.
 -
   - **Marcoryl**: What if they try to steal from us? Again?
 -

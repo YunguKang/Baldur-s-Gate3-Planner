@@ -42,33 +42,33 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Healer](https://bg3.wiki/wiki/Flaming_Fist_Healer)
+[Flaming Fist Healer](flaming-fist-healer.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 ### Subclass
 
-[War Domain](https://bg3.wiki/wiki/War_Domain)
+[War Domain](../classes/subclasses/war-domain.md)
 
 - Balanced
 - Explorer
@@ -130,8 +130,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Explorer Difficulty Stats
 
@@ -189,8 +189,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Tactician Difficulty Stats
 
@@ -248,8 +248,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Technical
 
@@ -273,7 +273,7 @@ Female
 
 `BG_Guard`
 
-**Gauntlet Edwynna**[1] is a [human](https://bg3.wiki/wiki/Human) [cleric](https://bg3.wiki/wiki/Cleric) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). She guards the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) between [Rivington](https://bg3.wiki/wiki/Rivington) and [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Gauntlet Edwynna**[1] is a [human](../races/human.md) [cleric](../classes/cleric.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). She guards the [South Span Checkpoint](../locations/south-span-checkpoint.md) between [Rivington](../locations/rivington.md) and [Wyrm's Crossing](../locations/wyrms-crossing.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Right. Article 30.1.5 of the Council's Decree on Extraordinary Wartime Measures. I am confiscating that. The city thanks you for your contribution. „
 
@@ -283,7 +283,7 @@ Female
 
 ### Act Three
 
-Edwynna leads the squad guarding the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint). She must be spoken with to use the gate entrance to Wyrm's Crossing.[2] If a party member tries to enter Wyrm's Crossing through the checkpoint, the nearby guards direct them to Edwynna for passage.
+Edwynna leads the squad guarding the [South Span Checkpoint](../locations/south-span-checkpoint.md). She must be spoken with to use the gate entrance to Wyrm's Crossing.[2] If a party member tries to enter Wyrm's Crossing through the checkpoint, the nearby guards direct them to Edwynna for passage.
 
 Edwynna explains that refugees are not allowed to enter the city, but lets the party through with a 200 gold "fee" as a proof that they have the means to support themselves. She then asks for the player character's name and business in the city:
 
@@ -310,13 +310,13 @@ Edwynna explains that refugees are not allowed to enter the city, but lets the p
 - [OATHBREAKER] [PALADIN] [DECEPTION] An immutable oath compels me to enter this city. (DC 10)
 - [WARLOCK] [DECEPTION] I'm just here to purchase an eldritch tome of immense magical power. (DC 10)
 
-Regardless of the option chosen, if the party does not attack they must submit to the nearby [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher), who performs a scan of the party, granting the [New Normal](https://bg3.wiki/wiki/Sage#New_Normal) to party members with the [Sage](https://bg3.wiki/wiki/Sage) background. If any [Scrying Eyes](https://bg3.wiki/wiki/Scrying_Eye_(creature)) have witnessed the party commit crimes against the [Absolute](https://bg3.wiki/wiki/Absolute), the interacting party member (usually the player character) must submit to arrest or attack.
+Regardless of the option chosen, if the party does not attack they must submit to the nearby [Steel Watcher](../races/steel-watcher.md), who performs a scan of the party, granting the [New Normal](../backgrounds/sage.md) to party members with the [Sage](../backgrounds/sage.md) background. If any [Scrying Eyes](scrying-eye-creature.md) have witnessed the party commit crimes against the [Absolute](../unsorted/absolute.md), the interacting party member (usually the player character) must submit to arrest or attack.
 
-If the party successfully completed [Rescue Wulbren](https://bg3.wiki/wiki/Rescue_Wulbren), then regardless of what dialogue is chosen, two [Ironhand Gnomes](https://bg3.wiki/wiki/Clan_Ironhand), [Nimble](https://bg3.wiki/wiki/Nimble) and [Laridda](https://bg3.wiki/wiki/Laridda), appear, throw a [Flashblinder](https://bg3.wiki/wiki/Flashblinder) bomb, and then escape to [Angleiron's Cellar](https://bg3.wiki/wiki/Angleiron%27s_Cellar). The [blinded](https://bg3.wiki/wiki/Blinded) guards can then be bypassed.
+If the party successfully completed [Rescue Wulbren](../quests/rescue-wulbren.md), then regardless of what dialogue is chosen, two [Ironhand Gnomes](../lore/clan-ironhand.md), [Nimble](nimble.md) and [Laridda](laridda.md), appear, throw a [Flashblinder](../items/consumables/flashblinder.md) bomb, and then escape to [Angleiron's Cellar](../locations/rivington-general.md). The [blinded](../conditions/blinded.md) guards can then be bypassed.
 
-If the party cannot benefit from the gnomes' help and consents to be arrested, they are immediately moved to a cell in [Wyrm's Rock Prison](https://bg3.wiki/wiki/Wyrm%27s_Rock_Prison), where they can use various ways to escape. Any means of doing so imposes the [Fugitive](https://bg3.wiki/wiki/Fugitive) condition for 20 turns. After that, the party can freely explore the Wyrm's Rock Fortress and Wyrm's Crossing: the guards will treat them as other citizens eligible to cross the checkpoint in any direction.
+If the party cannot benefit from the gnomes' help and consents to be arrested, they are immediately moved to a cell in [Wyrm's Rock Prison](../locations/wyrms-rock-prison.md), where they can use various ways to escape. Any means of doing so imposes the [Fugitive](../conditions/fugitive.md) condition for 20 turns. After that, the party can freely explore the Wyrm's Rock Fortress and Wyrm's Crossing: the guards will treat them as other citizens eligible to cross the checkpoint in any direction.
 
-If the interacting player character uses the dialogue line about the urgent message for Ravengard (which appears only if having the [Urgent Report for Duke Ravengard](https://bg3.wiki/wiki/Urgent_Report_for_Duke_Ravengard) in any party member's inventory), this grants the [Multipass](https://bg3.wiki/wiki/Noble#Multipass) inspiration to characters with the [Noble](https://bg3.wiki/wiki/Noble) background. The report can then be used again when entering the [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress). Using this option does not allow to bypass scanning by the Steel Watcher afterwards.
+If the interacting player character uses the dialogue line about the urgent message for Ravengard (which appears only if having the [Urgent Report for Duke Ravengard](../items/books/urgent-report-for-duke-ravengard.md) in any party member's inventory), this grants the [Multipass](../backgrounds/noble.md) inspiration to characters with the [Noble](../backgrounds/noble.md) background. The report can then be used again when entering the [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md). Using this option does not allow to bypass scanning by the Steel Watcher afterwards.
 
 ## Companion approval
 
@@ -331,68 +331,68 @@ Choosing certain options while speaking with Edwynna and further while being sca
 
 ### Attacks and actions
 
-[Aid](https://bg3.wiki/wiki/Aid) (Action + Level 4 Spell Slot)
+[Aid](../spells/level-2/aid.md) (Action + Level 4 Spell Slot)
 
-Bolster your allies with toughness and resolve to heal and increase their [Hit Points](https://bg3.wiki/wiki/Hit_Points) maximum.
+Bolster your allies with toughness and resolve to heal and increase their [Hit Points](../core-rules/hit-points.md) maximum.
 
 - Range: Self
 - AoE: 9 m (30 ft) Radius
 
-[Calm Emotions](https://bg3.wiki/wiki/Calm_Emotions) (Action + Level 2 Spell Slot)
+[Calm Emotions](../spells/level-2/calm-emotions.md) (Action + Level 2 Spell Slot)
 
-[Humanoids](https://bg3.wiki/wiki/Humanoids) can't be [Charmed](https://bg3.wiki/wiki/Charmed), [Frightened](https://bg3.wiki/wiki/Frightened), or become enraged.*[[See: Bugs](https://bg3.wiki/wiki/Calm_Emotions#Bugs)]*
+[Humanoids](https://bg3.wiki/wiki/Humanoids) can't be [Charmed](../conditions/charmed.md), [Frightened](../conditions/frightened.md), or become enraged.*[[See: Bugs](../spells/level-2/calm-emotions.md)]*
 
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
-[Command: Grovel](https://bg3.wiki/wiki/Command:_Grovel) (Action + Level 4 Spell Slot)
+[Command: Grovel](../spells/level-1/command-grovel.md) (Action + Level 4 Spell Slot)
 
-Command a creature to fall [Prone](https://bg3.wiki/wiki/Prone) immediately and do nothing else.
+Command a creature to fall [Prone](../conditions/prone.md) immediately and do nothing else.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Crusader's Mantle](https://bg3.wiki/wiki/Crusader%27s_Mantle) (Action + Level 4 Spell Slot)
+[Crusader's Mantle](../spells/level-3/crusaders-mantle.md) (Action + Level 4 Spell Slot)
 
-Radiate a holy power that emboldens you and nearby allies. Their weapon attacks deal an additional 1d4 [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+Radiate a holy power that emboldens you and nearby allies. Their weapon attacks deal an additional 1d4 [Radiant](../core-rules/damage-types/radiant.md) damage.
 
 - Range: Self
 - AoE: 9 m (30 ft) Radius
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Warhammer +2](https://bg3.wiki/wiki/Warhammer_%2B2)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Warhammer +2](../equipment/weapons/warhammer-plus-2.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Mass Cure Wounds](https://bg3.wiki/wiki/Mass_Cure_Wounds) (Action + Level 5 Spell Slot)
+[Mass Cure Wounds](../spells/level-5/mass-cure-wounds.md) (Action + Level 5 Spell Slot)
 
 Unleash a soothing hum of energy that heals you and nearby allies.
 
 - Range: 18 m (60 ft)
 
-[Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) (Action)
+[Sacred Flame](../spells/level-0/sacred-flame.md) (Action)
 
 Engulf a target in a flame-like radiance.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Metal Shield](https://bg3.wiki/wiki/Metal_Shield)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
-- [Warhammer +2](https://bg3.wiki/wiki/Warhammer_%2B2)
+- [Metal Shield](../equipment/shields/metal-shield.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
+- [Warhammer +2](../equipment/weapons/warhammer-plus-2.md)
 
 ## Related literature
 
-- [Flaming Fist New Recruit Booklet](https://bg3.wiki/wiki/Flaming_Fist_New_Recruit_Booklet)
-- [Florrick's Demotion Notice](https://bg3.wiki/wiki/Florrick%27s_Demotion_Notice)
-- [Scroll (Edwynna dossier)](https://bg3.wiki/wiki/Scroll_(Edwynna_dossier))
+- [Flaming Fist New Recruit Booklet](../items/books/flaming-fist-new-recruit-booklet.md)
+- [Florrick's Demotion Notice](../items/books/florricks-demotion-notice.md)
+- [Scroll (Edwynna dossier)](../items/books/scroll-edwynna-dossier.md)
 
 ## Notes and references
 
-1. ↑ Edwynna Wallace per [Florrick's Demotion Notice](https://bg3.wiki/wiki/Florrick%27s_Demotion_Notice)
-2. ↑ It is not necessary to enter Wyrm's Crossing through the checkpoint; the eastern side of the crossing can be climbed and then entered near [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress). Once Wyrm's Crossing has been entered, the guards allow the party to pass regardless of method of entry.
+1. ↑ Edwynna Wallace per [Florrick's Demotion Notice](../items/books/florricks-demotion-notice.md)
+2. ↑ It is not necessary to enter Wyrm's Crossing through the checkpoint; the eastern side of the crossing can be climbed and then entered near [Sharess' Caress](../locations/sharess-caress.md). Once Wyrm's Crossing has been entered, the guards allow the party to pass regardless of method of entry.
 3. ↑ Dialogue file: [Act3/Wyrm/WYR_South_Primary](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_South_Primary.html)
-4. ↑ All options that grant any approval/disapproval while speaking with Edwynna and the Steel Watcher have points envisioned for [Minsc](https://bg3.wiki/wiki/Minsc), too. However, this dialogue occurs only for the first time when the party crosses the threshold between Rivington and Wyrm's Crossing, therefore, the points for Minsc cannot be gained. As such, they are not enlisted here.
+4. ↑ All options that grant any approval/disapproval while speaking with Edwynna and the Steel Watcher have points envisioned for [Minsc](minsc.md), too. However, this dialogue occurs only for the first time when the party crosses the threshold between Rivington and Wyrm's Crossing, therefore, the points for Minsc cannot be gained. As such, they are not enlisted here.

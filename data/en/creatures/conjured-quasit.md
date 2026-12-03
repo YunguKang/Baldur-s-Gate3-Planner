@@ -27,7 +27,7 @@ wiki_categories:
 
 # Conjured Quasit
 
-> See also: [List of summoned familiars](https://bg3.wiki/wiki/List_of_summoned_familiars)
+> See also: [List of summoned familiars](../lists/list-of-summoned-familiars.md)
 
 ## Conjured Quasit
 
@@ -38,15 +38,15 @@ wiki_categories:
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 ### Race
 
-[Quasit](https://bg3.wiki/wiki/Quasit)
+[Quasit](quasit.md)
 
 - Balanced
 - Explorer
@@ -91,8 +91,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -134,29 +134,29 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-The **Conjured Quasit** is a [quasit](https://bg3.wiki/wiki/Quasit) familiar that can be summoned via the [Find Familiar: Quasit](https://bg3.wiki/wiki/Find_Familiar:_Quasit) cantrip.
+The **Conjured Quasit** is a [quasit](quasit.md) familiar that can be summoned via the [Find Familiar: Quasit](../spells/level-1/find-familiar-quasit.md) cantrip.
 
 ## Combat
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Quasit)) (Action)
+[Claws](../features/actions/claws-quasit.md) (Action)
 
 Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Invisibility](https://bg3.wiki/wiki/Invisibility_(Quasit)) (Action)
+[Invisibility](../features/actions/invisibility-quasit.md) (Action)
 
 Become Invisible.
 
-[Scare](https://bg3.wiki/wiki/Scare) (Action)
+[Scare](../features/actions/scare.md) (Action)
 
-Lash at a creature to [Frighten](https://bg3.wiki/wiki/Frightened) it.
+Lash at a creature to [Frighten](../conditions/frightened.md) it.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 6 m (20 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)

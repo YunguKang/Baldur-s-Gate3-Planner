@@ -39,7 +39,7 @@ wiki_categories:
 
 ### Race
 
-[Vengeful imp](https://bg3.wiki/wiki/Vengeful_imp)
+[Vengeful imp](../races/vengeful-imp.md)
 
 - Balanced
 - Explorer
@@ -89,14 +89,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
+- [**Fleeting Protection**](../conditions/fleeting-protection.md)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
 
 ## Features
 
 - [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -143,14 +143,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
+- [**Fleeting Protection**](../conditions/fleeting-protection.md)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
 
 ## Features
 
 - [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
@@ -197,14 +197,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
+- [**Fleeting Protection**](../conditions/fleeting-protection.md)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
 
 ## Features
 
 - [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Repelling Blast**](../features/passive/repelling-blast.md)[Eldritch Blast](../spells/level-0/eldritch-blast.md) can push away a creature up to 4.5 m (15 ft).
 
@@ -234,7 +234,7 @@ wiki_categories:
 
 ## Involvement
 
-Five Vengeful Imps can be found guarding the House of Hope prison where [Hope](hope.md) is imprisoned. Additionally, Raphael's [Eternal Debtors](https://bg3.wiki/wiki/Eternal_Debtor) can turn into Vengeful Imps upon death or when using [Forever Indebted](https://bg3.wiki/wiki/Forever_Indebted), though they may turn into [Vengeful Merregons](vengeful-merregon.md) or [Vengeful Boars](vengeful-boar-creature.md) instead.
+Five Vengeful Imps can be found guarding the House of Hope prison where [Hope](hope.md) is imprisoned. Additionally, Raphael's [Eternal Debtors](eternal-debtor.md) can turn into Vengeful Imps upon death or when using [Forever Indebted](../features/actions/forever-indebted.md), though they may turn into [Vengeful Merregons](vengeful-merregon.md) or [Vengeful Boars](vengeful-boar-creature.md) instead.
 
 ## Combat
 
@@ -251,7 +251,7 @@ Conjure a beam of crackling energy. Deals 1d10 [Force](../core-rules/damage-type
 
 Vengeful Imps cast Eldritch Blast at 5th level with two beams.
 
-[Claws](https://bg3.wiki/wiki/Claws_(Imp)) (Action)
+[Claws](../features/actions/claws-imp.md) (Action)
 
 Lash out with deadly claws.
 

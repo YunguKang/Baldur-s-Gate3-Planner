@@ -39,33 +39,33 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Archetype
 
-[Flaming Fist Archer](https://bg3.wiki/wiki/Flaming_Fist_Archer)
+[Flaming Fist Archer](flaming-fist-archer.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Tactician
@@ -122,12 +122,12 @@ Female
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -181,12 +181,12 @@ Female
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -202,7 +202,7 @@ Female
 
 `FlamingFist_Dwarf_Ranger`
 
-**Fist Magnolia** is a [dwarven](https://bg3.wiki/wiki/Dwarf) [ranger](https://bg3.wiki/wiki/Ranger) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). She can be found in [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist Magnolia** is a [dwarven](../races/dwarf.md) [ranger](../classes/ranger.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). She can be found in [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Keep walking. Can't help you. „
 
@@ -210,30 +210,30 @@ Female
 
 ## Involvement
 
-Magnolia is standing watch on the bridge at the [Upper City Gate Checkpoint](https://bg3.wiki/wiki/Upper_City_Gate_Checkpoint). She watches over the queue of residents trying to make their way into the [Upper City](https://bg3.wiki/wiki/Upper_City).
+Magnolia is standing watch on the bridge at the [Upper City Gate Checkpoint](../locations/upper-city-gate-checkpoint.md). She watches over the queue of residents trying to make their way into the [Upper City](../locations/upper-city.md).
 
-Having received orders to not let anyone into the Upper City, Magnolia and her fellows: [Fist Grassley](https://bg3.wiki/wiki/Grassley), [Fist Wizard Hartlebury](https://bg3.wiki/wiki/Hartlebury), [Fist Nudelmann](https://bg3.wiki/wiki/Nudelmann) and [Fist Qirahe](https://bg3.wiki/wiki/Qirahe), accompanied by a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature)), are trying to keep the queue orderly and prevent anyone from entering. If spoken to, Magnolia, just as most other guards in the cordon, takes the player character for a citizen who tries to make their way through the gate ahead of the queue.
+Having received orders to not let anyone into the Upper City, Magnolia and her fellows: [Fist Grassley](grassley.md), [Fist Wizard Hartlebury](hartlebury.md), [Fist Nudelmann](nudelmann.md) and [Fist Qirahe](qirahe.md), accompanied by a [Steel Watcher](steel-watcher-creature.md), are trying to keep the queue orderly and prevent anyone from entering. If spoken to, Magnolia, just as most other guards in the cordon, takes the player character for a citizen who tries to make their way through the gate ahead of the queue.
 
-If the party return to the city after acquiring all [Netherstones](https://bg3.wiki/wiki/Netherstone), three infected refugees near the queue transform into [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)) and attack the bypassers. Magnolia is [Surprised](https://bg3.wiki/wiki/Surprised), but fights alongside the party. Once the Mind Flayers are dead, she and all the Fists around run away to warn their superiors, before completely vanishing from the game once far enough.
+If the party return to the city after acquiring all [Netherstones](https://bg3.wiki/wiki/Netherstone), three infected refugees near the queue transform into [Mind Flayers](mind-flayer-creature.md) and attack the bypassers. Magnolia is [Surprised](../conditions/surprised.md), but fights alongside the party. Once the Mind Flayers are dead, she and all the Fists around run away to warn their superiors, before completely vanishing from the game once far enough.
 
 ## Combat
 
 ### Attacks and abilities
 
-[Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) (Action + Bonus Action + Level 1 Spell Slot)
+[Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Volley](https://bg3.wiki/wiki/Volley) (Action)
+[Volley](../features/actions/volley.md) (Action)
 
 Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
@@ -242,5 +242,5 @@ Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
 ### Loot
 
-- [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)

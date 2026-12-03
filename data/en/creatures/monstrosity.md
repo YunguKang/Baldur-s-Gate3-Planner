@@ -57,7 +57,7 @@ Drider are former [drow](../races/drow.md) that have been warped and disfigured 
 
 **Drider in Baldur's Gate 3**
 
-- [Kar'niss](https://bg3.wiki/wiki/Kar'niss)
+- [Kar'niss](karniss.md)
 
 ### Ettercap
 
@@ -112,22 +112,22 @@ Phase spiders are related to normal giant spiders, however they have a different
 **Phase Spiders in Baldur's Gate 3**
 
 - [Phase Spider Matriarch](phase-spider-matriarch.md)
-- [Phase Spiderling](https://bg3.wiki/wiki/Phase_Spiderling)
+- [Phase Spiderling](phase-spiderling.md)
 
 ### Shadow Mastiff
 
-> Main articles: [Shadow mastiff](https://bg3.wiki/wiki/Shadow_mastiff) and [Shadow mastiff](https://forgottenrealms.fandom.com/wiki/Shadow_mastiff) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Shadow mastiff](../races/shadow-mastiff.md) and [Shadow mastiff](https://forgottenrealms.fandom.com/wiki/Shadow_mastiff) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ Often moving as a pack, these hounds of the Shadowfell slink from shadow to shadow, always on the hunt. „
 
 — In-game racial description
 
-Shadow mastiffs are dark, shadowy canines that typically live in the [Shadowfell](https://bg3.wiki/wiki/Shadowfell). They typically hunt prey from the shadows, and are clever enough to attack in packs, and even remove light sources.
+Shadow mastiffs are dark, shadowy canines that typically live in the [Shadowfell](../locations/shadowfell.md). They typically hunt prey from the shadows, and are clever enough to attack in packs, and even remove light sources.
 
 **Shadow mastiffs in Baldur's Gate 3**
 
-- [Doggy](https://bg3.wiki/wiki/Doggy)
-- [Shadow Mastiff Alpha](https://bg3.wiki/wiki/Shadow_Mastiff_Alpha)
+- [Doggy](doggy.md)
+- [Shadow Mastiff Alpha](shadow-mastiff-alpha.md)
 
 ### Tressym
 
@@ -141,7 +141,7 @@ Tressym are small cat-like creatures with wings. They are often intelligent, and
 
 **Tressyms in Baldur's Gate 3**
 
-- [Tara](https://bg3.wiki/wiki/Tara)
+- [Tara](tara.md)
 
 ### Other monstrosities
 
@@ -152,11 +152,11 @@ Tressym are small cat-like creatures with wings. They are often intelligent, and
 
 ## Related items
 
-- [Arrow of Monstrosity Slaying](https://bg3.wiki/wiki/Arrow_of_Monstrosity_Slaying) - consumable arrow that deals double damage against monstrosity targets
+- [Arrow of Monstrosity Slaying](../items/consumables/arrow-of-monstrosity-slaying.md) - consumable arrow that deals double damage against monstrosity targets
 - [Gandrel's Aspiration](../equipment/weapons/gandrels-aspiration.md) - Advantage on attack rolls against monstrosities
 - [Hunting Shortbow](../equipment/weapons/hunting-shortbow.md) - Advantage on attack rolls against monstrosities
 - [Monster Slayer Glaive](../equipment/weapons/monster-slayer-glaive.md) - grants an extra 1d4 to attack rolls and damage rolls against monstrosities
 
 ## Related spells and abilities
 
-- [Animating Spores](https://bg3.wiki/wiki/Animating_Spores) - can only be used on monstrosities, [humanoids](../races/humanoid.md), or beasts
+- [Animating Spores](../features/actions/animating-spores.md) - can only be used on monstrosities, [humanoids](../races/humanoid.md), or beasts

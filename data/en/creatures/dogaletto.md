@@ -42,19 +42,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Night Blade](https://bg3.wiki/wiki/Night_Blade)
+[Night Blade](night-blade.md)
 
 - Balanced
 - Explorer
@@ -112,12 +112,12 @@ Male
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -171,12 +171,12 @@ Male
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -230,12 +230,12 @@ Male
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -251,7 +251,7 @@ Male
 
 `Human_Cultist_Bhaal_NightBlade`
 
-**Night Blade Dogaletto** is a human [Night Blade](https://bg3.wiki/wiki/Night_Blade) found in the [Undercity](https://bg3.wiki/wiki/Undercity) outside the [Guildhall](https://bg3.wiki/wiki/Guildhall) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Night Blade Dogaletto** is a human [Night Blade](night-blade.md) found in the [Undercity](../locations/undercity.md) outside the [Guildhall](../locations/guildhall.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ What you must have done to win Bhaal's blessings from Lady Orin... I quiver to think of such violence. „
 
@@ -259,13 +259,13 @@ Male
 
 ## Involvement
 
-Dogaletto can be found alongside [Blythe](https://bg3.wiki/wiki/Blythe), [Kryss](https://bg3.wiki/wiki/Kryss), and [Phylle](https://bg3.wiki/wiki/Phylle) attacking refugees. If the player character has made a deal with [Orin](https://bg3.wiki/wiki/Orin), they are not immediately hostile.
+Dogaletto can be found alongside [Blythe](blythe.md), [Kryss](kryss.md), and [Phylle](phylle.md) attacking refugees. If the player character has made a deal with [Orin](orin.md), they are not immediately hostile.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -273,4 +273,4 @@ Make a ranged attack with your equipped weapon.
 
 ### Notable loot
 
-- [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+- [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)

@@ -30,11 +30,11 @@ wiki_categories:
 
 ### Type
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 ### Race
 
-[Mephit](https://bg3.wiki/wiki/Mephit)
+[Mephit](../races/mephit.md)
 
 - Balanced
 - Explorer
@@ -80,9 +80,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](https://bg3.wiki/wiki/Force) damage to all creatures within 2 m (7 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Death Burst: Force**](../features/passive/death-burst-force.md)Explodes upon death, dealing 2d6 [force](../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -124,9 +124,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](https://bg3.wiki/wiki/Force) damage to all creatures within 2 m (7 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Death Burst: Force**](../features/passive/death-burst-force.md)Explodes upon death, dealing 2d6 [force](../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -168,9 +168,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](https://bg3.wiki/wiki/Force) damage to all creatures within 2 m (7 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Death Burst: Force**](../features/passive/death-burst-force.md)Explodes upon death, dealing 2d6 [force](../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -190,45 +190,45 @@ wiki_categories:
 
 `Monster_Mephit_Mud`
 
-**Ancient Mud Mephits** are a type of [Elemental](https://bg3.wiki/wiki/List_of_Creature_Types#Elemental) creature from the Elemental Planes. Curious and impish, they are also mischievous and territorial. They often work with other elemental or natural beings.
+**Ancient Mud Mephits** are a type of [Elemental](../lists/list-of-creature-types.md) creature from the Elemental Planes. Curious and impish, they are also mischievous and territorial. They often work with other elemental or natural beings.
 
 ## Involvement
 
 ### Act One
 
-Ancient mud mephits are in the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) during [Act One](https://bg3.wiki/wiki/Act_One). They patrol the secluded island of the [Decrepit Sanctuary](https://bg3.wiki/wiki/Decrepit_Sanctuary) with [Wood Woads](https://bg3.wiki/wiki/Wood_Woad).
+Ancient mud mephits are in the [Sunlit Wetlands](../locations/sunlit-wetlands.md) during [Act One](../quests/acts/act-one.md). They patrol the secluded island of the [Decrepit Sanctuary](https://bg3.wiki/wiki/Decrepit_Sanctuary) with [Wood Woads](wood-woad.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Mud Breath](https://bg3.wiki/wiki/Mud_Breath) (Action)
+[Mud Breath](../features/actions/mud-breath.md) (Action)
 
-Belch viscid mud at a foe to [Restrain](https://bg3.wiki/wiki/Muddy) it.
+Belch viscid mud at a foe to [Restrain](../conditions/muddy.md) it.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Cone
 - Recharge: Per turn
 
-[Mud Fling](https://bg3.wiki/wiki/Mud_Fling) (Action)
+[Mud Fling](../features/actions/mud-fling.md) (Action)
 
 Throw a hunk of mud.
 
 - Range: 14 m (47 ft)
 
-[Punch](https://bg3.wiki/wiki/Punch) (Action)
+[Punch](../features/actions/punch.md) (Action)
 
 Lash out with deadly fists.
 
 - Melee: 1.5 m (5 ft)
 
-[Summon Mephit (Mud)](https://bg3.wiki/wiki/Summon_Mephit_(Mud)) (Action + Level 1 Spell Slot)
+[Summon Mephit (Mud)](../features/actions/summon-mephit-mud.md) (Action + Level 1 Spell Slot)
 
 Shape a mound of mud into a new mud mephit.
 
@@ -237,16 +237,16 @@ Shape a mound of mud into a new mud mephit.
 
 #### Mud Patch
 
-- When slain, leaves a mud patch in a AoE: 1 m (3 ft) Radius that counts as [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
+- When slain, leaves a mud patch in a AoE: 1 m (3 ft) Radius that counts as [Difficult Terrain](../conditions/difficult-terrain.md).
 
 ### Notable loot
 
-- [Mud Mephit Wing](https://bg3.wiki/wiki/Mud_Mephit_Wing)
+- [Mud Mephit Wing](../items/other/mud-mephit-wing.md)
 
 ## Tactics
 
-If left unchecked, ancient mud mephits can build a small army using [Summon Mephit](https://bg3.wiki/wiki/Summon_Mephit). Attacking them at close range is a dire prospect, as they can swiftly kite melee strikers by [flying](https://bg3.wiki/wiki/Fly_(class_action)). Upon death, their [Death Burst](https://bg3.wiki/wiki/Death_Burst) damages attackers and slows them with mud patches.
+If left unchecked, ancient mud mephits can build a small army using [Summon Mephit](../disambiguation/summon-mephit.md). Attacking them at close range is a dire prospect, as they can swiftly kite melee strikers by [flying](../features/actions/fly-class-action.md). Upon death, their [Death Burst](../features/passive/death-burst.md) damages attackers and slows them with mud patches.
 
-It is recommended to attack them from a distance with high-damage burst skills like [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) or [Sneak Attack (Ranged)](https://bg3.wiki/wiki/Sneak_Attack_(Ranged)) before they summon minions. Clumping mephits together can also cause a Death Burst chain reaction that kills one and weakens others using an area-of-effect ability.
+It is recommended to attack them from a distance with high-damage burst skills like [Scorching Ray](../spells/level-2/scorching-ray.md) or [Sneak Attack (Ranged)](../features/actions/sneak-attack-ranged.md) before they summon minions. Clumping mephits together can also cause a Death Burst chain reaction that kills one and weakens others using an area-of-effect ability.
 
 Defeating these creatures with [Non-Lethal Attacks](https://bg3.wiki/wiki/Non-Lethal_Attacks) prevents their death burst.

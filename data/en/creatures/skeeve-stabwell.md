@@ -38,21 +38,21 @@ Male
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -106,8 +106,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -157,8 +157,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -208,8 +208,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -225,50 +225,50 @@ Male
 
 `LOW_Undercellar_Entrance_Human_Melee`
 
-**Skeeve Stabwell** is a human member of [The Guild](https://bg3.wiki/wiki/The_Guild)
+**Skeeve Stabwell** is a human member of [The Guild](../lore/the-guild.md)
 
 ## Involvement
 
-Skeeve guards the [Guildhall](https://bg3.wiki/wiki/Guildhall) entrance in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Skeeve guards the [Guildhall](../locations/guildhall.md) entrance in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Rapier](https://bg3.wiki/wiki/Rapier)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Rapier](../equipment/weapons/rapier.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee)) (Action)
+[Sneak Attack (Melee)](../features/actions/sneak-attack-melee.md) (Action)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
 ### Loot
 
-- [Rapier](https://bg3.wiki/wiki/Rapier)
-- [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour)
+- [Rapier](../equipment/weapons/rapier.md)
+- [Studded Leather Armour](../equipment/armour/studded-leather-armour.md)
 
 ### Allies
 
-- [Don't-Call-Me-Runt](https://bg3.wiki/wiki/Don%27t-Call-Me-Runt)
-- [Sledge Pettifeet](https://bg3.wiki/wiki/Sledge_Pettifeet)
-- [Sparks Musgravel](https://bg3.wiki/wiki/Sparks_Musgravel)
-- [Terse Torvalt](https://bg3.wiki/wiki/Terse_Torvalt)
-- [Tusgront](https://bg3.wiki/wiki/Tusgront)
+- [Don't-Call-Me-Runt](dont-call-me-runt.md)
+- [Sledge Pettifeet](sledge-pettifeet.md)
+- [Sparks Musgravel](sparks-musgravel.md)
+- [Terse Torvalt](terse-torvalt.md)
+- [Tusgront](tusgront.md)
 
 ## Idle banter
 
 [1]
 
 -
-  - **Terse Torvalt**: Look at that cloud. Looks just like a [hollyphant](https://bg3.wiki/wiki/Hollyphant), that does.
+  - **Terse Torvalt**: Look at that cloud. Looks just like a [hollyphant](../races/hollyphant.md), that does.
 -
   - **Sledge Pettifeet**: You're supposed to be looking out for us, not the bloody skies.
 -

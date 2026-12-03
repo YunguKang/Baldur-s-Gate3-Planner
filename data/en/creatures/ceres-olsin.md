@@ -34,25 +34,25 @@ Female
 
 ### Faction
 
-[Church of Gond](https://bg3.wiki/wiki/Church_of_Gond)
+[Church of Gond](gond.md)
 
 ### Family
 
-[Frell Olsin](https://bg3.wiki/wiki/Frell_Olsin) *(husband)*
+[Frell Olsin](frell-olsin.md) *(husband)*
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -105,7 +105,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -155,11 +155,11 @@ Female
 
 ## Conditions
 
-- [**Difficulty: Explorer**](https://bg3.wiki/wiki/Difficulty:_Explorer_(allied_NPC))+50% hp, cannot be moved by any external force.
+- [**Difficulty: Explorer**](../conditions/difficulty-explorer-allied-npc.md)+50% hp, cannot be moved by any external force.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -183,9 +183,9 @@ Female
 
 `None`
 
-**Ceres Olsin** is a [human](https://bg3.wiki/wiki/Human) member of the [Church of Gond](https://bg3.wiki/wiki/Gond), held hostage at the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) by [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash).
+**Ceres Olsin** is a [human](../races/human.md) member of the [Church of Gond](gond.md), held hostage at the [Iron Throne](../locations/iron-throne.md) by [Enver Gortash](enver-gortash.md).
 
-> “ By Gond I'm glad you showed up... Hopefully [Frell's](https://bg3.wiki/wiki/Frell_Olsin) not too worried about me. „
+> “ By Gond I'm glad you showed up... Hopefully [Frell's](frell-olsin.md) not too worried about me. „
 
 — Ceres Olsin
 
@@ -193,24 +193,24 @@ Female
 
 ### Act Three
 
-If the patry enters the Iron Throne, [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) remotely triggers explosions which soon collapse the building. Ceres is trapped in the northern-most cell of the two western cells, alongside [Ogro Nettles](https://bg3.wiki/wiki/Ogro_Nettles) and [Zumbo Pumbo](https://bg3.wiki/wiki/Zumbo_Pumbo). If freed, she dashes towards the [Submersible](https://bg3.wiki/wiki/Submersible) to escape.
+If the patry enters the Iron Throne, [Enver Gortash](enver-gortash.md) remotely triggers explosions which soon collapse the building. Ceres is trapped in the northern-most cell of the two western cells, alongside [Ogro Nettles](ogro-nettles.md) and [Zumbo Pumbo](zumbo-pumbo.md). If freed, she dashes towards the [Submersible](../locations/submersible.md) to escape.
 
 ## Combat
 
 ### Attacks and actions
 
-The only action Ceres uses on any turn is [Dash](https://bg3.wiki/wiki/Dash), with the help of the [Glimpse of Freedom](https://bg3.wiki/wiki/Glimpse_of_Freedom) condition which is applied when the cage is opened.
+The only action Ceres uses on any turn is [Dash](../features/actions/dash.md), with the help of the [Glimpse of Freedom](../conditions/glimpse-of-freedom.md) condition which is applied when the cage is opened.
 
-[Dash](https://bg3.wiki/wiki/Dash) (Action)
+[Dash](../features/actions/dash.md) (Action)
 
-Cover more distance this turn: double your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [Movement Speed](../core-rules/resources.md).
 
 - Range: Self
 
 ### Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Related quests
 
-- [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians)
+- [Save the Gondians](../quests/save-the-gondians.md)

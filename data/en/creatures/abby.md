@@ -39,23 +39,23 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Barbarian](https://bg3.wiki/wiki/Barbarian)
+[Barbarian](../classes/barbarian.md)
 
 ### Subclass
 
-[Berserker](https://bg3.wiki/wiki/Berserker)
+[Berserker](../classes/subclasses/berserker.md)
 
 - Balanced
 - Explorer
@@ -117,13 +117,13 @@ Female
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Propelling Strike**](https://bg3.wiki/wiki/Propelling_Strike)On a hit, push the target 4.5 m (15 ft) away from you.
-- [**Rage Becomes Frenzy**](https://bg3.wiki/wiki/Rage_Becomes_Frenzy)Your bloodthirst transforms your rage, making it stronger.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Propelling Strike**](../features/passive/propelling-strike.md)On a hit, push the target 4.5 m (15 ft) away from you.
+- [**Rage Becomes Frenzy**](../features/passive/rage-becomes-frenzy.md)Your bloodthirst transforms your rage, making it stronger.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Explorer Difficulty Stats
 
@@ -181,13 +181,13 @@ Female
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Propelling Strike**](https://bg3.wiki/wiki/Propelling_Strike)On a hit, push the target 4.5 m (15 ft) away from you.
-- [**Rage Becomes Frenzy**](https://bg3.wiki/wiki/Rage_Becomes_Frenzy)Your bloodthirst transforms your rage, making it stronger.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Propelling Strike**](../features/passive/propelling-strike.md)On a hit, push the target 4.5 m (15 ft) away from you.
+- [**Rage Becomes Frenzy**](../features/passive/rage-becomes-frenzy.md)Your bloodthirst transforms your rage, making it stronger.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Tactician Difficulty Stats
 
@@ -245,13 +245,13 @@ Female
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Propelling Strike**](https://bg3.wiki/wiki/Propelling_Strike)On a hit, push the target 4.5 m (15 ft) away from you.
-- [**Rage Becomes Frenzy**](https://bg3.wiki/wiki/Rage_Becomes_Frenzy)Your bloodthirst transforms your rage, making it stronger.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Propelling Strike**](../features/passive/propelling-strike.md)On a hit, push the target 4.5 m (15 ft) away from you.
+- [**Rage Becomes Frenzy**](../features/passive/rage-becomes-frenzy.md)Your bloodthirst transforms your rage, making it stronger.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Technical
 
@@ -267,61 +267,61 @@ Female
 
 `LOW_Chasm_Mangle`
 
-**Manglin' Abby** is a human cultist barbarian in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Manglin' Abby** is a human cultist barbarian in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-Abby joins the attack on the party during the battle with [Farslayer of Bhaal Ghislev](https://bg3.wiki/wiki/Ghislev). She appears from the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) entrance on the other side of the nearby bridge in the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins). Using her passive feature [Propelling Strike](https://bg3.wiki/wiki/Propelling_Strike), she attempts to push targets into the chasm.
+Abby joins the attack on the party during the battle with [Farslayer of Bhaal Ghislev](ghislev.md). She appears from the [Bhaal Temple](../locations/bhaal-temple.md) entrance on the other side of the nearby bridge in the [Undercity Ruins](../locations/undercity-ruins.md). Using her passive feature [Propelling Strike](../features/passive/propelling-strike.md), she attempts to push targets into the chasm.
 
 ## Combat
 
 ### Attacks and actions
 
-[Enraged Throw](https://bg3.wiki/wiki/Enraged_Throw) (Bonus Action)
+[Enraged Throw](../features/actions/enraged-throw.md) (Bonus Action)
 
-Pick up an item or creature and throw it at a target, dealing additional damage and knocking it [Prone](https://bg3.wiki/wiki/Prone).
+Pick up an item or creature and throw it at a target, dealing additional damage and knocking it [Prone](../conditions/prone.md).
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects the additional damage and how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects the additional damage and how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [Thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [Thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
-You also deal additional damage based on your [Strength](https://bg3.wiki/wiki/Strength).
+You also deal additional damage based on your [Strength](../core-rules/abilities/strength.md).
 
-Available only when [Frenzied](https://bg3.wiki/wiki/Frenzied).
+Available only when [Frenzied](../conditions/frenzied.md).
 
 - Range: 18 m (60 ft)
 
-[Frenzied Strike](https://bg3.wiki/wiki/Frenzied_Strike) (Bonus Action) – [Greataxe](https://bg3.wiki/wiki/Greataxe)
+[Frenzied Strike](../features/actions/frenzied-strike.md) (Bonus Action) – [Greataxe](../equipment/weapons/greataxe.md)
 
 As a bonus action, make a melee attack with your equipped weapon.
 
-Will cause a stack of [Frenzied Strain](https://bg3.wiki/wiki/Frenzied_Strain) on the barbarian.
+Will cause a stack of [Frenzied Strain](../conditions/frenzied-strain.md) on the barbarian.
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
-[Frenzy](https://bg3.wiki/wiki/Frenzy) (Bonus Action + Rage Charge)
+[Frenzy](../features/actions/frenzy.md) (Bonus Action + Rage Charge)
 
-Your [Rage](https://bg3.wiki/wiki/Rage_(condition)) turns into a frenzy! You gain [Frenzied Strike](https://bg3.wiki/wiki/Frenzied_Strike) and [Enraged Throw](https://bg3.wiki/wiki/Enraged_Throw). You can also make an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon_(Bonus_Action)) attack as a bonus action.
+Your [Rage](../conditions/rage-condition.md) turns into a frenzy! You gain [Frenzied Strike](../features/actions/frenzied-strike.md) and [Enraged Throw](../features/actions/enraged-throw.md). You can also make an [Improvised Melee Weapon](../features/actions/improvised-melee-weapon-bonus-action.md) attack as a bonus action.
 
-Deal 2 extra damage with melee and improvised weapons, and throwing. Gain [Resistance](https://bg3.wiki/wiki/Resistance) to physical damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+Deal 2 extra damage with melee and improvised weapons, and throwing. Gain [Resistance](../core-rules/resistances.md) to physical damage, and [Advantage](../core-rules/advantage.md) on Strength [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 - Range: Self
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greataxe](https://bg3.wiki/wiki/Greataxe)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greataxe](../equipment/weapons/greataxe.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack) (Action)
+[Reckless Attack](../features/actions/reckless-attack.md) (Action)
 
-Until your next turn, you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), but enemies also have advantage on attack rolls against you.
+Until your next turn, you have [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md), but enemies also have advantage on attack rolls against you.
 
 - Range: Normal weapon range
 
 ## Related quests
 
-- [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin%27s_Netherstone)
+- [Get Orin's Netherstone](../quests/get-orins-netherstone.md)

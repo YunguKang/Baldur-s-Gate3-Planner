@@ -34,33 +34,33 @@ Female
 
 ### Faction
 
-[Hellriders](https://bg3.wiki/wiki/Hellriders)
+[Hellriders](../lore/hellriders.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 ### Subclass
 
-[Light Domain](https://bg3.wiki/wiki/Light_Domain)
+[Light Domain](../classes/subclasses/light-domain.md)
 
 - Balanced
 - Explorer
@@ -122,14 +122,14 @@ Female
 
 ## Conditions
 
-- [**Freedom of Movement**](https://bg3.wiki/wiki/Freedom_of_Movement_(condition))The affected creature can neither be slowed by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), spells or effects nor be [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)) or [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)).
+- [**Freedom of Movement**](../conditions/freedom-of-movement-condition.md)The affected creature can neither be slowed by [Difficult Terrain](../conditions/difficult-terrain.md), spells or effects nor be [Paralyzed](../conditions/technical/paralyzed-status-group.md) or [Restrained](../conditions/technical/restrained-status-group.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Superior Plate**](https://bg3.wiki/wiki/Superior_Plate_(-1))You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Superior Plate**](../features/passive/superior-plate-1.md)You take 1 less [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -187,14 +187,14 @@ Female
 
 ## Conditions
 
-- [**Freedom of Movement**](https://bg3.wiki/wiki/Freedom_of_Movement_(condition))The affected creature can neither be slowed by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), spells or effects nor be [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)) or [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)).
+- [**Freedom of Movement**](../conditions/freedom-of-movement-condition.md)The affected creature can neither be slowed by [Difficult Terrain](../conditions/difficult-terrain.md), spells or effects nor be [Paralyzed](../conditions/technical/paralyzed-status-group.md) or [Restrained](../conditions/technical/restrained-status-group.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Superior Plate**](https://bg3.wiki/wiki/Superior_Plate_(-1))You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Superior Plate**](../features/passive/superior-plate-1.md)You take 1 less [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -252,14 +252,14 @@ Female
 
 ## Conditions
 
-- [**Freedom of Movement**](https://bg3.wiki/wiki/Freedom_of_Movement_(condition))The affected creature can neither be slowed by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), spells or effects nor be [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)) or [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)).
+- [**Freedom of Movement**](../conditions/freedom-of-movement-condition.md)The affected creature can neither be slowed by [Difficult Terrain](../conditions/difficult-terrain.md), spells or effects nor be [Paralyzed](../conditions/technical/paralyzed-status-group.md) or [Restrained](../conditions/technical/restrained-status-group.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Superior Plate**](https://bg3.wiki/wiki/Superior_Plate_(-1))You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Superior Plate**](../features/passive/superior-plate-1.md)You take 1 less [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -275,68 +275,68 @@ Female
 
 `END_Hellrider_Cleric`
 
-The **Hellrider Cleric** is a summonable ally during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain), if [Zevlor](https://bg3.wiki/wiki/Zevlor) survives [Act One](https://bg3.wiki/wiki/Act_One) and [Act Two](https://bg3.wiki/wiki/Act_Two).
+The **Hellrider Cleric** is a summonable ally during [Confront the Elder Brain](../quests/confront-the-elder-brain.md), if [Zevlor](zevlor.md) survives [Act One](../quests/acts/act-one.md) and [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
-The Hellrider Cleric is possibly an exile from [Elturel](https://forgottenrealms.fandom.com/wiki/Elturel) that was discarded by the city following their descent into [Avernus](https://bg3.wiki/wiki/Avernus), due to her [tiefling](https://bg3.wiki/wiki/Tiefling) heritage, and despite her service as a Hellrider.[1]
+The Hellrider Cleric is possibly an exile from [Elturel](https://forgottenrealms.fandom.com/wiki/Elturel) that was discarded by the city following their descent into [Avernus](../locations/avernus.md), due to her [tiefling](../races/tiefling.md) heritage, and despite her service as a Hellrider.[1]
 
-The Hellrider Cleric can be summoned with the [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) variant [Hellrider Platoon](https://bg3.wiki/wiki/Hellrider_Platoon) if [Zevlor](https://bg3.wiki/wiki/Zevlor) has been rescued throughout both [Act One](https://bg3.wiki/wiki/Act_One) and [Act Two](https://bg3.wiki/wiki/Act_Two), and joins the party as an ally in [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies).
+The Hellrider Cleric can be summoned with the [Gather Your Allies](../features/actions/gather-your-allies-class-action.md) variant [Hellrider Platoon](../features/actions/hellrider-platoon.md) if [Zevlor](zevlor.md) has been rescued throughout both [Act One](../quests/acts/act-one.md) and [Act Two](../quests/acts/act-two.md), and joins the party as an ally in [Gather Your Allies](../quests/gather-your-allies-quest.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) (Action + Level 1 Spell Slot)
+[Cure Wounds](../spells/level-1/cure-wounds.md) (Action + Level 1 Spell Slot)
 
 Heal a creature you can touch.
 
 - Melee: 1.5 m (5 ft)
 
-[Flame Strike](https://bg3.wiki/wiki/Flame_Strike) (Action + Level 5 Spell Slot)
+[Flame Strike](../spells/level-5/flame-strike.md) (Action + Level 5 Spell Slot)
 
 Make a pillar of divine fire roar down from the heavens like the wrath of affronted angels.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 3 m (10 ft) Radius
 
-[Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) (Action + Level 2 Spell Slot)
+[Lesser Restoration](../spells/level-2/lesser-restoration.md) (Action + Level 2 Spell Slot)
 
-Cure a creature from [Diseased](https://bg3.wiki/wiki/Diseased_(status_group)), [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)), [Paralysis](https://bg3.wiki/wiki/Paralysed), or [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)).
+Cure a creature from [Diseased](../conditions/technical/diseased-status-group.md), [Poisoned](../conditions/technical/poisoned-status-group.md), [Paralysis](../conditions/paralysed.md), or [Blinded](../conditions/technical/blinded-status-group.md).
 
 - Melee: 1.5 m (5 ft)
 
-[Mass Healing Word](https://bg3.wiki/wiki/Mass_Healing_Word) (Bonus Action + Level 3 Spell Slot)
+[Mass Healing Word](../spells/level-3/mass-healing-word.md) (Bonus Action + Level 3 Spell Slot)
 
 Heal your nearby allies.
 
 - Range: Self
 - AoE: 18 m (60 ft) Radius
 
-[Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) (Action)
+[Sacred Flame](../spells/level-0/sacred-flame.md) (Action)
 
 Engulf a target in a flame-like radiance.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Radiance of the Dawn](https://bg3.wiki/wiki/Radiance_of_the_Dawn) (Action + Channel Divinity Charge)
+[Radiance of the Dawn](../features/actions/radiance-of-the-dawn.md) (Action + Channel Divinity Charge)
 
 The sun's divine power dispels any magical darkness.
 
 Doesn't affect creatures that have total cover from you.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - AoE: 9 m (30 ft) Radius
 
 ### Loot
 
-- [Mace +1](https://bg3.wiki/wiki/Mace_%2B1)
-- [Half Plate Armour +1](https://bg3.wiki/wiki/Half_Plate_Armour_%2B1)
-- [Helmet](https://bg3.wiki/wiki/Helmet)
-- [Shield +1](https://bg3.wiki/wiki/Shield_%2B1)
+- [Mace +1](../equipment/weapons/mace-plus-1.md)
+- [Half Plate Armour +1](../equipment/armour/half-plate-armour-plus-1.md)
+- [Helmet](../equipment/headwear/helmet.md)
+- [Shield +1](../equipment/shields/shield-plus-1.md)
 
 ## References
 
-1. ↑ [Letter from Zevlor](https://bg3.wiki/wiki/Letter_from_Zevlor)
+1. ↑ [Letter from Zevlor](../items/books/letter-from-zevlor.md)

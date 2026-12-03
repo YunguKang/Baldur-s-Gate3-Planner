@@ -34,21 +34,21 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -214,7 +214,7 @@ Male
 
 `BG_Commoner_Poor`
 
-'**Logs' Odoolan** is a citizen punching [Strange Beggar Lumbar](https://bg3.wiki/wiki/Lumbar) in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+'**Logs' Odoolan** is a citizen punching [Strange Beggar Lumbar](lumbar.md) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ I paid him, fair and square. Everyone's happy. So keep your nose out. „
 
@@ -224,7 +224,7 @@ Male
 
 ### Act Three
 
-Odoolan is in the alley way next to the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks) punching Lumbar. After he leaves, a party member can talk with Lumbar, who tells them that he lets others punch him for a small gold fee.
+Odoolan is in the alley way next to the [Basilisk Gate Barracks](../locations/basilisk-gate-barracks.md) punching Lumbar. After he leaves, a party member can talk with Lumbar, who tells them that he lets others punch him for a small gold fee.
 
 ## Idle banter
 

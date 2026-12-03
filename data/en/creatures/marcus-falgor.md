@@ -21,7 +21,7 @@ wiki_categories:
 
 # Marcus Falgor
 
-> Not to be confused with [Marcus (dead fisher)](https://bg3.wiki/wiki/Marcus_(dead_fisher))
+> Not to be confused with [Marcus (dead fisher)](marcus-dead-fisher.md)
 
 ## Fist Marcus
 
@@ -118,7 +118,7 @@ Male
 
 ## Features
 
-- [**Dark Devotion**](https://bg3.wiki/wiki/Dark_Devotion)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md).
+- [**Dark Devotion**](../features/passive/dark-devotion.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md).
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
 - [**Great Weapon Master: Bonus Attack**](../features/passive/great-weapon-master-bonus-attack.md)Upon landing a [crit](../core-rules/critical-hit.md) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](../core-rules/resources.md).
@@ -177,7 +177,7 @@ Male
 
 ## Features
 
-- [**Dark Devotion**](https://bg3.wiki/wiki/Dark_Devotion)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md).
+- [**Dark Devotion**](../features/passive/dark-devotion.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md).
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
 - [**Great Weapon Master: Bonus Attack**](../features/passive/great-weapon-master-bonus-attack.md)Upon landing a [crit](../core-rules/critical-hit.md) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](../core-rules/resources.md).
@@ -236,7 +236,7 @@ Male
 
 ## Features
 
-- [**Dark Devotion**](https://bg3.wiki/wiki/Dark_Devotion)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md).
+- [**Dark Devotion**](../features/passive/dark-devotion.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md).
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
 - [**Great Weapon Master: Bonus Attack**](../features/passive/great-weapon-master-bonus-attack.md)Upon landing a [crit](../core-rules/critical-hit.md) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](../core-rules/resources.md).
@@ -288,7 +288,7 @@ Male
 
 `BG_Guard`
 
-**Fist Marcus** is a former member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist), now turned into an elite agent of the [Cult of the Absolute](../unsorted/absolute.md) during [Act Two](../quests/acts/act-two.md).
+**Fist Marcus** is a former member of the [Flaming Fist](../lore/flaming-fist.md), now turned into an elite agent of the [Cult of the Absolute](../unsorted/absolute.md) during [Act Two](../quests/acts/act-two.md).
 
 > “ General Ketheric wants her alive - at any cost! „
 
@@ -309,12 +309,12 @@ If Marcus was not killed earlier, he appears when the party first speaks with Is
 The party must make a critical choice here:
 
 - If you revealed to Jaheira your [Mysterious Artefact](../items/other/mysterious-artefact.md), Marcus will praise you for your deception, which you get an option to tell him the truth and, if he believes you, you will get to fight him alone.
-- Fight against Marcus and his [Winged Horrors](https://bg3.wiki/wiki/Winged_Horror), who focus on taking down Isobel.
-- Turn against Isobel, making Marcus and the Winged Horrors allies. The rest of the inn is not initially hostile. However, siding with Marcus causes Jaheira and the [Harpers](https://bg3.wiki/wiki/Harpers) to become hostile to the party. Siding with Marcus also grants the [Tadpole Solidarity](../backgrounds/charlatan.md) inspiration to party members with the [Charlatan](../backgrounds/charlatan.md) background.
+- Fight against Marcus and his [Winged Horrors](winged-horror.md), who focus on taking down Isobel.
+- Turn against Isobel, making Marcus and the Winged Horrors allies. The rest of the inn is not initially hostile. However, siding with Marcus causes Jaheira and the [Harpers](../lore/harpers.md) to become hostile to the party. Siding with Marcus also grants the [Tadpole Solidarity](../backgrounds/charlatan.md) inspiration to party members with the [Charlatan](../backgrounds/charlatan.md) background.
 
-If Isobel is not saved, her barrier protecting the Last Light Inn fades, and the [Shadow Curse](../lore/shadow-curse.md) enters the location. Everyone except Jaheira and the party either dies or become [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)). This causes multiple questlines to end prematurely, and causes the party to permanently lose access to the traders [Dammon](dammon.md), [Mattis](https://bg3.wiki/wiki/Mattis) and [Talli](https://bg3.wiki/wiki/Talli).
+If Isobel is not saved, her barrier protecting the Last Light Inn fades, and the [Shadow Curse](../lore/shadow-curse.md) enters the location. Everyone except Jaheira and the party either dies or become [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md). This causes multiple questlines to end prematurely, and causes the party to permanently lose access to the traders [Dammon](dammon.md), [Mattis](mattis.md) and [Talli](talli.md).
 
-Marcus' corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md). When asked if he left anything valuable behind, he answers with *"Outside the inn... buried near graveyard... she found out..."*. Moving to the graveyard adjacent to Last Light Inn, a [Flaming Fist's](https://bg3.wiki/wiki/Flaming_Fist) corpse is directly east of the open graves at X: -3 Y: 215, where the [Shield of Scorching Reprisal](https://bg3.wiki/wiki/Shield_of_Scorching_Reprisal) can be looted. The dead [gnome's](../races/gnome.md) corpse implies that the Flaming Fist discovered Marcus's treachery, but was killed by him before she could warn the rest of the Fists and Harpers. A successful DC 18 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) is needed to detect the rubble,[1] and a character with at least 15 Strength[*verify*] is required to smash the rubble to find the body.
+Marcus' corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md). When asked if he left anything valuable behind, he answers with *"Outside the inn... buried near graveyard... she found out..."*. Moving to the graveyard adjacent to Last Light Inn, a [Flaming Fist's](../lore/flaming-fist.md) corpse is directly east of the open graves at X: -3 Y: 215, where the [Shield of Scorching Reprisal](../equipment/shields/shield-of-scorching-reprisal.md) can be looted. The dead [gnome's](../races/gnome.md) corpse implies that the Flaming Fist discovered Marcus's treachery, but was killed by him before she could warn the rest of the Fists and Harpers. A successful DC 18 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) is needed to detect the rubble,[1] and a character with at least 15 Strength[*verify*] is required to smash the rubble to find the body.
 
 If Marcus is killed while attempting to kidnap Isobel, his body is later moved to the grass, north of the Last Light Inn, seemingly dumped there unceremoniously during the cleanup after the attack.
 
@@ -340,7 +340,7 @@ Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Vampiric Shout](https://bg3.wiki/wiki/Vampiric_Shout) (Bonus Action)
+[Vampiric Shout](../features/actions/vampiric-shout.md) (Bonus Action)
 
 Vent a malevolent shout, wound nearby foes and healing yourself provided they're neither [Constructs](https://bg3.wiki/wiki/Constructs) or [Undead](../races/undead.md).
 
@@ -350,7 +350,7 @@ Vent a malevolent shout, wound nearby foes and healing yourself provided they're
 ### Allies
 
 - [Crawling Claw](crawling-claw-creature.md) - 13x (if fought in Last Light Inn's courtyard)
-- [Winged Horror](https://bg3.wiki/wiki/Winged_Horror) - 6x (if fought in Isobel's room)
+- [Winged Horror](winged-horror.md) - 6x (if fought in Isobel's room)
 
 ### Loot
 
@@ -361,19 +361,19 @@ Vent a malevolent shout, wound nearby foes and healing yourself provided they're
 
 ### Encounter details
 
-Marcus is an aggressive great weapon fighter, who in the case of the encounter at the [Last Light Inn](../locations/last-light-inn.md) focuses on trying to knock out Isobel. The fight can end very quickly if he and the [Winged Horrors](https://bg3.wiki/wiki/Winged_Horror) act first on [Initiative](../core-rules/initiative.md). He can attack up to 3 times a turn due to his [Extra Attack](../features/passive/extra-attack.md) and the bonus attack gained through his [Great Weapon Master](../feats/feats.md) passive.
+Marcus is an aggressive great weapon fighter, who in the case of the encounter at the [Last Light Inn](../locations/last-light-inn.md) focuses on trying to knock out Isobel. The fight can end very quickly if he and the [Winged Horrors](winged-horror.md) act first on [Initiative](../core-rules/initiative.md). He can attack up to 3 times a turn due to his [Extra Attack](../features/passive/extra-attack.md) and the bonus attack gained through his [Great Weapon Master](../feats/feats.md) passive.
 
-Three of the Winged Horrors engage Jaheira and the Harpers in combat on the first floor, while the other three land on the upper floor and race to Isobel's room to help Marcus. Their [Claws (Ghoul)](https://bg3.wiki/wiki/Claws_(Ghoul)) can paralyse Isobel or party members, making all attacks against them critically hit.
+Three of the Winged Horrors engage Jaheira and the Harpers in combat on the first floor, while the other three land on the upper floor and race to Isobel's room to help Marcus. Their [Claws (Ghoul)](../features/actions/claws-ghoul.md) can paralyse Isobel or party members, making all attacks against them critically hit.
 
 Isobel can be defeated and carried off by either Marcus or the Winged Horrors, so she must be kept alive until all enemies are vanquished.
 
-Jaheira may occasionally kill other Harpers or tiefling refugees by casting [Ice Storm](../spells/level-4/ice-storm.md), ruining the party's chances of getting the [Leave No One Behind](https://bg3.wiki/wiki/Leave_No_One_Behind) achievement.
+Jaheira may occasionally kill other Harpers or tiefling refugees by casting [Ice Storm](../spells/level-4/ice-storm.md), ruining the party's chances of getting the [Leave No One Behind](../meta/leave-no-one-behind.md) achievement.
 
 ### Tactics
 
-The key to defeating Marcus is preparation. During the conversation with him, the party can position themselves around the room to avoid being caught up in his [Vampiric Shout](https://bg3.wiki/wiki/Vampiric_Shout), and a [cleric](../classes/cleric.md) who is not part of the conversation can also cast [Sanctuary](../spells/level-1/sanctuary.md) and / or [Warding Bond](../spells/level-2/warding-bond.md) on Isobel to protect her during Marcus's first turn.[2] Marcus's high initiative means that he likely acts first but the party members can use [Alert](../features/passive/alert.md), [Dread Ambusher](../features/passive/dread-ambusher.md), [Soulbreaker Greatsword](../equipment/weapons/soulbreaker-greatsword.md), [Sentinel Shield](../equipment/shields/sentinel-shield.md), or [Elixir of Vigilance](../items/consumables/elixir-of-vigilance.md) to increase their initiative rolls.
+The key to defeating Marcus is preparation. During the conversation with him, the party can position themselves around the room to avoid being caught up in his [Vampiric Shout](../features/actions/vampiric-shout.md), and a [cleric](../classes/cleric.md) who is not part of the conversation can also cast [Sanctuary](../spells/level-1/sanctuary.md) and / or [Warding Bond](../spells/level-2/warding-bond.md) on Isobel to protect her during Marcus's first turn.[2] Marcus's high initiative means that he likely acts first but the party members can use [Alert](../features/passive/alert.md), [Dread Ambusher](../features/passive/dread-ambusher.md), [Soulbreaker Greatsword](../equipment/weapons/soulbreaker-greatsword.md), [Sentinel Shield](../equipment/shields/sentinel-shield.md), or [Elixir of Vigilance](../items/consumables/elixir-of-vigilance.md) to increase their initiative rolls.
 
-An easy approach to defeating him is to use [Banishment](../spells/level-4/banishment.md) to put him out of the fight, saving Isobel from his wrath and allowing the group to clear out the [Winged Horrors](https://bg3.wiki/wiki/Winged_Horror). By the time the spell ends, he will be no match against the full party and the inn's defenders.
+An easy approach to defeating him is to use [Banishment](../spells/level-4/banishment.md) to put him out of the fight, saving Isobel from his wrath and allowing the group to clear out the [Winged Horrors](winged-horror.md). By the time the spell ends, he will be no match against the full party and the inn's defenders.
 
 Alternatively, adding barrels and other objects to block the entrances confuses the enemies and limits how many of them must be fought at the same time. While some enemies attack the blockades to gain access, using explosive barrels with torches or other effects can trick enemies into damaging themselves. The party can also use [Arcane Lock](../spells/level-2/arcane-lock.md) to lock all doors before beginning the conversation with Isobel.
 

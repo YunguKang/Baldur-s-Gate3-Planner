@@ -32,7 +32,7 @@ wiki_categories:
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -42,15 +42,15 @@ Livestock
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 - Balanced
 - Tactician
@@ -161,7 +161,7 @@ Livestock
 
 `Pig`
 
-**Pig** is a [beast](https://bg3.wiki/wiki/Beast) in [Act Three](https://bg3.wiki/wiki/Act_Three) and non-playable race. He resides in the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn) in [Rivington](https://bg3.wiki/wiki/Rivington). He can be spoken to using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals).
+**Pig** is a [beast](beast.md) in [Act Three](../quests/acts/act-three.md) and non-playable race. He resides in the [Requisitioned Barn](../locations/requisitioned-barn.md) in [Rivington](../locations/rivington.md). He can be spoken to using [Speak with Animals](../spells/level-1/speak-with-animals.md).
 
 > “ I say, terribly decent of you to come over and exchange pleasantries. „
 
@@ -171,4 +171,4 @@ Livestock
 
 Pig is uncommonly dignified and polite, with the party even being able to comment on how impressive he is. Pig thanks the party for noticing, adding that he has spent ample time growing his bristles out.
 
-Speaking to him and asking about people coming and going into the barn provides a hint for [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys).
+Speaking to him and asking about people coming and going into the barn provides a hint for [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md).

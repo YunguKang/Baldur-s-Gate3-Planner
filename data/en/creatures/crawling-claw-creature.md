@@ -35,7 +35,7 @@ Tiny
 
 ### Race
 
-[Crawling claw](https://bg3.wiki/wiki/Crawling_claw)
+[Crawling claw](../races/crawling-claw.md)
 
 - Balanced
 - Explorer
@@ -156,7 +156,7 @@ Tiny
 ## Features
 
 - [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
-- [**Necrotic Claws**](https://bg3.wiki/wiki/Necrotic_Claws)Your attacks deal an extra 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- [**Necrotic Claws**](../features/passive/necrotic-claws.md)Your attacks deal an extra 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -183,17 +183,17 @@ Tiny
 
 ### Act Two
 
-[Marcus Falgor](marcus-falgor.md) summons a horde of crawling claws to cover his escape from the [Last Light Inn](../locations/last-light-inn.md) if the party urges [Jaheira](jaheira.md) to test him with her mind flayer parasite in a jar. This scenario is only possible if [Mol](https://bg3.wiki/wiki/Mol) dies in Act One and is thus unable to vouch for the party.
+[Marcus Falgor](marcus-falgor.md) summons a horde of crawling claws to cover his escape from the [Last Light Inn](../locations/last-light-inn.md) if the party urges [Jaheira](jaheira.md) to test him with her mind flayer parasite in a jar. This scenario is only possible if [Mol](mol.md) dies in Act One and is thus unable to vouch for the party.
 
 ### Act Three
 
-Nine Crawling Claws can be found in the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair). If the party approaches, they attack, attempting to swarm the party.
+Nine Crawling Claws can be found in the [Ancient Lair](../locations/ancient-lair.md). If the party approaches, they attack, attempting to swarm the party.
 
 ## Combat
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Crawling_Claw)) (Action)
+[Claws](../features/actions/claws-crawling-claw.md) (Action)
 
 Lash out with deadly claws.
 

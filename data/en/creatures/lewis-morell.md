@@ -34,7 +34,7 @@ wiki_categories:
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
@@ -44,19 +44,19 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Zealot of the Absolute](https://bg3.wiki/wiki/Zealot_of_the_Absolute)
+[Zealot of the Absolute](zealot-of-the-absolute.md)
 
 ### Class
 
-[Paladin](https://bg3.wiki/wiki/Paladin)
+[Paladin](../classes/paladin.md)
 
 - Balanced
 - Explorer
@@ -111,15 +111,15 @@ Medium
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Relentless Avenger**](https://bg3.wiki/wiki/Relentless_Avenger)If you hit an enemy with an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), your [movement speed](https://bg3.wiki/wiki/Movement_Speed) increases by 4.5 m (15 ft) on your next turn.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Relentless Avenger**](../features/passive/relentless-avenger.md)If you hit an enemy with an [Opportunity Attack](../features/passive/opportunity-attack.md), your [movement speed](../core-rules/resources.md) increases by 4.5 m (15 ft) on your next turn.
 
 ## Explorer Difficulty Stats
 
@@ -170,15 +170,15 @@ Medium
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Relentless Avenger**](https://bg3.wiki/wiki/Relentless_Avenger)If you hit an enemy with an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), your [movement speed](https://bg3.wiki/wiki/Movement_Speed) increases by 4.5 m (15 ft) on your next turn.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Relentless Avenger**](../features/passive/relentless-avenger.md)If you hit an enemy with an [Opportunity Attack](../features/passive/opportunity-attack.md), your [movement speed](../core-rules/resources.md) increases by 4.5 m (15 ft) on your next turn.
 
 ## Tactician Difficulty Stats
 
@@ -229,15 +229,15 @@ Medium
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Relentless Avenger**](https://bg3.wiki/wiki/Relentless_Avenger)If you hit an enemy with an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), your [movement speed](https://bg3.wiki/wiki/Movement_Speed) increases by 4.5 m (15 ft) on your next turn.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Relentless Avenger**](../features/passive/relentless-avenger.md)If you hit an enemy with an [Opportunity Attack](../features/passive/opportunity-attack.md), your [movement speed](../core-rules/resources.md) increases by 4.5 m (15 ft) on your next turn.
 
 ## Technical
 
@@ -261,15 +261,15 @@ Medium
 
 `MOO_Cultist`
 
-**Lewis Morell**, named in-game as **Dead Cultist**, is an [Absolutist cultist](https://bg3.wiki/wiki/Cult_of_the_Absolute) and [paladin](https://bg3.wiki/wiki/Paladin) who can be found slain on the steps leading into High Hall.
+**Lewis Morell**, named in-game as **Dead Cultist**, is an [Absolutist cultist](../unsorted/absolute.md) and [paladin](../classes/paladin.md) who can be found slain on the steps leading into High Hall.
 
 ## Involvement
 
-Killed by remnants of the [City Watch](https://bg3.wiki/wiki/Watcher_Guardian), Lewis is one of two corpses in the area found at X: 254 Y: 76 which can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead), the other one being [Halfar](https://bg3.wiki/wiki/Halfar).
+Killed by remnants of the [City Watch](watcher-guardian.md), Lewis is one of two corpses in the area found at X: 254 Y: 76 which can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md), the other one being [Halfar](halfar.md).
 
-Lewis Morell was once a worker in Baldur's Gate, but under the impression that the [Steel Watch](https://bg3.wiki/wiki/Steel_Watcher) was to potentially replace his job, he was soon brought into the fold of the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute), either forcibly or of his own volition.[1]
+Lewis Morell was once a worker in Baldur's Gate, but under the impression that the [Steel Watch](../races/steel-watcher.md) was to potentially replace his job, he was soon brought into the fold of the [Cult of the Absolute](../unsorted/absolute.md), either forcibly or of his own volition.[1]
 
-As a cultist within the Absolute army, Lewis Morell was part of a large force assaulting the [High Hall](https://bg3.wiki/wiki/High_Hall) from the depths of the [Upper City Sewers](https://bg3.wiki/wiki/Upper_City_Sewers). During the ensuing battle against the [City Watch](https://bg3.wiki/wiki/Watcher_Guardian), the cultists defeated and forced the remnants of the City Watch into fleeing the area, at the cost of high casualties — Lewis Morell included.
+As a cultist within the Absolute army, Lewis Morell was part of a large force assaulting the [High Hall](../locations/high-hall.md) from the depths of the [Upper City Sewers](https://bg3.wiki/wiki/Upper_City_Sewers). During the ensuing battle against the [City Watch](watcher-guardian.md), the cultists defeated and forced the remnants of the City Watch into fleeing the area, at the cost of high casualties — Lewis Morell included.
 
 ## Speak with Dead
 
@@ -329,12 +329,12 @@ As a cultist within the Absolute army, Lewis Morell was part of a large force as
 
 ## Loot
 
-- [Halberd](https://bg3.wiki/wiki/Halberd)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
+- [Halberd](../equipment/weapons/halberd.md)
+- [Plate Armour](../equipment/armour/plate-armour.md)
+- [Shortbow](../equipment/weapons/shortbow.md)
 
 ## Notes and references
 
-1. ↑ It's not clear as to how Lewis Morell joined the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute) as his dialogue mention both personal motivations to abandon Baldur's Gate, his loyalty to the Absolute, and his hopes that the party fails in their endeavors, but also that his adherence to the cult was nevertheless not by choice.
+1. ↑ It's not clear as to how Lewis Morell joined the [Cult of the Absolute](../unsorted/absolute.md) as his dialogue mention both personal motivations to abandon Baldur's Gate, his loyalty to the Absolute, and his hopes that the party fails in their endeavors, but also that his adherence to the cult was nevertheless not by choice.
 2. ↑ Dialogue file: [Act3/EndGame/END_GatherYourAllies_AbsolutistSpeakWithDead](https://dialog.moxifer.com/dialog/Act3/EndGame/END_GatherYourAllies_AbsolutistSpeakWithDead.html)
 3. ↑ According to developer's notes, it's likely that Lewis Morell's dialogue was meant to let curious players know that leading a frontal assault into High Hall would be dangerous, and to give them a subtle hint as to the whereabouts of a [secret underground passage used by the Absolutists](https://bg3.wiki/wiki/Upper_City_Sewers).

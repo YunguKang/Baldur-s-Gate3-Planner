@@ -35,29 +35,29 @@ Male
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ### Hometown
 
-[Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+[Emerald Grove](../locations/emerald-grove.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Druid](https://bg3.wiki/wiki/Druid)
+[Druid](../classes/druid.md)
 
 - Balanced
 - Explorer
@@ -119,7 +119,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -177,7 +177,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -235,7 +235,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -259,47 +259,47 @@ Male
 
 `DEN_DruidServant`
 
-**Karrik** is a human druid in the Circle of the Emerald Grove in [Act One](https://bg3.wiki/wiki/Act_One).
+**Karrik** is a human druid in the Circle of the Emerald Grove in [Act One](../quests/acts/act-one.md).
 
 > “ Defende nos ab imminentibus aequilibrio tuo. „
 
-— Karrik, chanting the spell part of the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual))
+— Karrik, chanting the spell part of the [Rite of Thorns](../lore/rite-of-thorns-ritual.md)
 
 ## Involvement
 
 ### Act One
 
-Karrik is at the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) performing the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)). If the party complete [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha), he condemns [Kagha](https://bg3.wiki/wiki/Kagha) for lying and endangering the Grove. If the party save the Grove, Karrik claims [Silvanus](https://bg3.wiki/wiki/Silvanus) taught the druids a lesson by allowing an outsider to save them.
+Karrik is at the [Sacred Pool](../locations/sacred-pool.md) performing the [Rite of Thorns](../lore/rite-of-thorns-ritual.md). If the party complete [Investigate Kagha](../quests/investigate-kagha.md), he condemns [Kagha](kagha.md) for lying and endangering the Grove. If the party save the Grove, Karrik claims [Silvanus](silvanus.md) taught the druids a lesson by allowing an outsider to save them.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Poison Spray](https://bg3.wiki/wiki/Poison_Spray) (Action)
+[Poison Spray](../spells/level-0/poison-spray.md) (Action)
 
-Project a puff of noxious gas, dealing 1d12 [Poison](https://bg3.wiki/wiki/Poison) to a target.
+Project a puff of noxious gas, dealing 1d12 [Poison](../core-rules/damage-types/poison.md) to a target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 
-[Produce Flame](https://bg3.wiki/wiki/Produce_Flame) (Action)
+[Produce Flame](../spells/level-0/produce-flame.md) (Action)
 
-A flame in your hand sheds a light in a 9 m (30 ft) radius and deals 1d8 [Fire](https://bg3.wiki/wiki/Fire) damage when thrown.
+A flame in your hand sheds a light in a 9 m (30 ft) radius and deals 1d8 [Fire](../core-rules/damage-types/fire.md) damage when thrown.
 
-Throwing the flame immediately after you conjure it does not cost an [Action](https://bg3.wiki/wiki/Resources#Action). Extinguishing or throwing it on subsequent turns costs an action. The throw has a range of 9 m (30 ft).
+Throwing the flame immediately after you conjure it does not cost an [Action](../core-rules/resources.md). Extinguishing or throwing it on subsequent turns costs an action. The throw has a range of 9 m (30 ft).
 
 - Range: Self
 
-[Wild Shape: Bear](https://bg3.wiki/wiki/Wild_Shape:_Bear) (Bonus Action + Wild Shape Charge)
+[Wild Shape: Bear](../features/actions/wild-shape-bear.md) (Bonus Action + Wild Shape Charge)
 
-Assume the shape of a polar bear that can [Goad](https://bg3.wiki/wiki/Goading_Roar) enemies into attacking it. The polar bear has a starting health of 30 [hit points](https://bg3.wiki/wiki/Hit_points) that increases every two druid levels.
+Assume the shape of a polar bear that can [Goad](../features/actions/goading-roar.md) enemies into attacking it. The polar bear has a starting health of 30 [hit points](../core-rules/hit-points.md) that increases every two druid levels.
 
-While in animal shape, you can't talk or cast spells. You take on the attribution of your beast form - excluding your [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) scores.
+While in animal shape, you can't talk or cast spells. You take on the attribution of your beast form - excluding your [Intelligence](../core-rules/abilities/intelligence.md), [Wisdom](../core-rules/abilities/wisdom.md), and [Charisma](../core-rules/abilities/charisma.md) scores.
 
-When your beast form drops to 0 [hit points](https://bg3.wiki/wiki/Hit_points), you revert to your normal form.
+When your beast form drops to 0 [hit points](../core-rules/hit-points.md), you revert to your normal form.

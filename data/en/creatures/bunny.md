@@ -34,21 +34,21 @@ Female
 
 ### Family
 
-[Dharin Brislen](https://bg3.wiki/wiki/Dharin_Brislen) (father)<br>[Leepak Brislen](https://bg3.wiki/wiki/Leepak_Brislen) (mother)<br>[Blossom](https://bg3.wiki/wiki/Blossom) (sister)
+[Dharin Brislen](dharin-brislen.md) (father)<br>[Leepak Brislen](leepak-brislen.md) (mother)<br>[Blossom](blossom.md) (sister)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -144,7 +144,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -190,7 +190,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -214,18 +214,18 @@ Female
 
 `BG_Child`
 
-**Bunny** is a human child waiting for her parents to arrange passage out of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Bunny** is a human child waiting for her parents to arrange passage out of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Papa says I have to be strong to help mama. I don't know if I can be that strong... but I'll try. „
 
-— Bunny, on the prospect of being separated from her [father](https://bg3.wiki/wiki/Dharin_Brislen)
+— Bunny, on the prospect of being separated from her [father](dharin-brislen.md)
 
 ## Involvement
 
 ### Act Three
 
-Bunny is on the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) alongside her family, with her [mother](https://bg3.wiki/wiki/Leepak_Brislen) and [father](https://bg3.wiki/wiki/Dharin_Brislen) attempting to buy passage to smuggle them out of the city from [Captain Sleam](https://bg3.wiki/wiki/Sleam). Unfortunately, the family is short of money, being able to pay only for three places aboard.
+Bunny is on the [Grey Harbour Docks](../locations/grey-harbour-docks.md) alongside her family, with her [mother](leepak-brislen.md) and [father](dharin-brislen.md) attempting to buy passage to smuggle them out of the city from [Captain Sleam](sleam.md). Unfortunately, the family is short of money, being able to pay only for three places aboard.
 
-The party can help the family by convincing Captain Sleam to take them all or by paying her the sum the Brislens are lacking. Helping the family by any means gains approval from [Gale](https://bg3.wiki/wiki/Gale), [Halsin](https://bg3.wiki/wiki/Halsin), [Karlach](https://bg3.wiki/wiki/Karlach), [Shadowheart](https://bg3.wiki/wiki/Shadowheart), and [Wyll](https://bg3.wiki/wiki/Wyll).
+The party can help the family by convincing Captain Sleam to take them all or by paying her the sum the Brislens are lacking. Helping the family by any means gains approval from [Gale](gale.md), [Halsin](halsin.md), [Karlach](karlach.md), [Shadowheart](shadowheart.md), and [Wyll](wyll.md).
 
-Bunny's [attitude](https://bg3.wiki/wiki/Attitude) towards the party often changes depending on the outcome of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses).
+Bunny's [attitude](../core-rules/attitude.md) towards the party often changes depending on the outcome of [Stop the Presses](../quests/stop-the-presses.md).

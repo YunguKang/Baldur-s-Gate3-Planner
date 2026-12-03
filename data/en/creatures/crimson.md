@@ -36,21 +36,21 @@ Male
 
 ### Faction
 
-[Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+[Circus of the Last Days](../locations/circus-of-the-last-days.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Dilophosaurus](https://bg3.wiki/wiki/Dilophosaurus)
+[Dilophosaurus](dilophosaurus.md)
 
 - Balanced
 - Explorer
@@ -112,7 +112,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -170,7 +170,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -228,7 +228,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -244,7 +244,7 @@ Male
 
 `Dilophosaurus`
 
-**Crimson** is a [beast](https://bg3.wiki/wiki/Beast) [NPC](https://bg3.wiki/wiki/NPC) found in [Act Three](https://bg3.wiki/wiki/Act_Three). Crimson is kept in a cage at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days), in [Rivington](https://bg3.wiki/wiki/Rivington).
+**Crimson** is a [beast](beast.md) [NPC](../core-rules/non-player-characters.md) found in [Act Three](../quests/acts/act-three.md). Crimson is kept in a cage at the [Circus of the Last Days](../locations/circus-of-the-last-days.md), in [Rivington](../locations/rivington.md).
 
 > “ The HUNGER. My stomach SCREAMS. Press your FLESH through BARS. A hand. A HEAD. BLOOD. *Meat.* „
 
@@ -254,18 +254,18 @@ Male
 
 When spoken to, Crimson is ravenous, and being driven mad by his hunger.
 
-If using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), the party can immediately discern his bloodlust is due to being starved for food. If Crimson is interacted with without Speak with Animals, the interacting party member must be a Ranger or Druid and pass an [Animal Handling](https://bg3.wiki/wiki/Animal_Handling) check:
+If using [Speak with Animals](../spells/level-1/speak-with-animals.md), the party can immediately discern his bloodlust is due to being starved for food. If Crimson is interacted with without Speak with Animals, the interacting party member must be a Ranger or Druid and pass an [Animal Handling](../core-rules/skills/animal-handling.md) check:
 
 [1]
 
 - [RANGER] [DRUID] [ANIMAL HANDLING] *Mimic the beast's body language to get a closer look.* (DC 15)
 - [RANGER] [DRUID] [ANIMAL HANDLING] *Examine the animal.* (DC 15)
 
-Following this, the character can then calm Crimson with a gift of meat, earning the [Primary Needs](https://bg3.wiki/wiki/Outlander#Primary_Needs) for [Outlander](https://bg3.wiki/wiki/Outlander) backgrounds. Any kind of meat will suffice; some can be found in the Temple Kitchen in the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple).
+Following this, the character can then calm Crimson with a gift of meat, earning the [Primary Needs](../backgrounds/outlander.md) for [Outlander](../backgrounds/outlander.md) backgrounds. Any kind of meat will suffice; some can be found in the Temple Kitchen in the [Open Hand Temple](../locations/open-hand-temple.md).
 
-Otherwise, the party can lockpick Crimson's cage (or open it with a key stolen either from beast keepers [Keren](https://bg3.wiki/wiki/Keren) or [Ryland](https://bg3.wiki/wiki/Ryland)) without feeding him. Together with freeing [Shadow-Whiskers](https://bg3.wiki/wiki/Shadow-Whiskers), in the cage next to him, this grants another inspiration [Running Wild](https://bg3.wiki/wiki/Outlander#Running_Wild), also to Outlander characters.[2]
+Otherwise, the party can lockpick Crimson's cage (or open it with a key stolen either from beast keepers [Keren](keren.md) or [Ryland](ryland.md)) without feeding him. Together with freeing [Shadow-Whiskers](shadow-whiskers.md), in the cage next to him, this grants another inspiration [Running Wild](../backgrounds/outlander.md), also to Outlander characters.[2]
 
-Crimson is released from his cage and attacks the party during the fight with [Dribbles the Clown](https://bg3.wiki/wiki/Dribbles). If fed beforehand, he is too busy eating and does not participate in the fight. Afterwards, Crimson thanks the party, explaining that the [Doppelgangers](https://bg3.wiki/wiki/Doppelganger) starved him and then provoked him with bloody rags, whereas the true circus employees always treated him like family.
+Crimson is released from his cage and attacks the party during the fight with [Dribbles the Clown](dribbles.md). If fed beforehand, he is too busy eating and does not participate in the fight. Afterwards, Crimson thanks the party, explaining that the [Doppelgangers](../races/doppelganger.md) starved him and then provoked him with bloody rags, whereas the true circus employees always treated him like family.
 
 He considers himself friends with Shadow-Whiskers, and sympathizes with her pain. He also can tell the party that the real Dribbles, unlike the impostor, cared for them both.
 
@@ -275,27 +275,27 @@ If the animal handlers are attacked before approaching Dribbles, they unlock the
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Dilophosaurus)) (Action)
+[Bite](../features/actions/bite-dilophosaurus.md) (Action)
 
 Bite a target.
 
 - Melee: 1.5 m (5 ft)
 
-[Corrosive Spit](https://bg3.wiki/wiki/Corrosive_Spit) (Action)
+[Corrosive Spit](../features/actions/corrosive-spit.md) (Action)
 
-Spray a target with corrosive fluids that slowly melt away its [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+Spray a target with corrosive fluids that slowly melt away its [Armour Class](../core-rules/armour-class.md).
 
 The target's Armour Class decreases by 1 per turn, to a maximum penalty of -5. Water removes the spit and its effects.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Pounce](https://bg3.wiki/wiki/Pounce_(Dilophosaurus)) (Bonus Action + Movement Speed)
+[Pounce](../features/actions/pounce-dilophosaurus.md) (Bonus Action + Movement Speed)
 
-Leap at a target to bite it and potentially knock it [Prone](https://bg3.wiki/wiki/Prone).
+Leap at a target to bite it and potentially knock it [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
-- Range: [Jump](https://bg3.wiki/wiki/Jump) range
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
+- Range: [Jump](../features/actions/jump.md) range
 
 ## Notes and references
 

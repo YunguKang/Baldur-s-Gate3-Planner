@@ -36,25 +36,25 @@ Male
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ### Hometown
 
-[Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+[Emerald Grove](../locations/emerald-grove.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Wolf](https://bg3.wiki/wiki/Wolf)
+[Wolf](../races/wolf.md)
 
 - Balanced
 - Explorer
@@ -104,8 +104,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Explorer Difficulty Stats
 
@@ -151,8 +151,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Tactician Difficulty Stats
 
@@ -198,8 +198,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Technical
 
@@ -215,7 +215,7 @@ Male
 
 `Wolf`
 
-**Silver** is a wolf in the Circle of the Emerald Grove during [Act One](https://bg3.wiki/wiki/Act_One).
+**Silver** is a wolf in the Circle of the Emerald Grove during [Act One](../quests/acts/act-one.md).
 
 > “ Another stranger come to vex me. What will you do? Hunt me? Grab my tail? Shout until my head hurts? „
 
@@ -225,7 +225,7 @@ Male
 
 ### Act One
 
-Silver is usually in the [Inner Sanctum](https://bg3.wiki/wiki/Inner_Sanctum) of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove). He[1] follows [Rath](https://bg3.wiki/wiki/Rath),[2] including into battle against the other druids.
+Silver is usually in the [Inner Sanctum](../locations/inner-sanctum.md) of the [Emerald Grove](../locations/emerald-grove.md). He[1] follows [Rath](rath.md),[2] including into battle against the other druids.
 
 #### Without Speak with Animals
 
@@ -250,7 +250,7 @@ If approached successfully:
 
 #### With Speak with Animals
 
-Alternatively, the party member can use [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals):
+Alternatively, the party member can use [Speak with Animals](../spells/level-1/speak-with-animals.md):
 
 [3]
 
@@ -266,7 +266,7 @@ The last two options of either method will successfully calm Silver, resulting i
 
 ## Related literature
 
-- [Grimy Report](https://bg3.wiki/wiki/Grimy_Report)
+- [Grimy Report](../items/books/grimy-report.md)
 
 ## Notes and references
 

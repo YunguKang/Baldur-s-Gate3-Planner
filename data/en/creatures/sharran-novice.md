@@ -35,7 +35,7 @@ wiki_categories:
 
 ### Faction
 
-[Church of Shar](https://bg3.wiki/wiki/Shar)
+[Church of Shar](shar.md)
 
 ## Stats
 
@@ -49,7 +49,7 @@ Humanoid
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -99,10 +99,10 @@ Humanoid
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
 
 ## Explorer Difficulty Stats
 
@@ -148,10 +148,10 @@ Humanoid
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
 
 ## Tactician Difficulty Stats
 
@@ -197,14 +197,14 @@ Humanoid
 
 ## Conditions
 
-- [**Radiant Retort**](https://bg3.wiki/wiki/Radiant_Retort_(condition))Whenever you take [Radiant](https://bg3.wiki/wiki/Radiant) damage, reflect it back at your attacker twofold as [Force](https://bg3.wiki/wiki/Force) damage.
+- [**Radiant Retort**](../conditions/radiant-retort-condition.md)Whenever you take [Radiant](../core-rules/damage-types/radiant.md) damage, reflect it back at your attacker twofold as [Force](../core-rules/damage-types/force.md) damage.
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
 
 ## Technical
 
@@ -242,25 +242,25 @@ Humanoid
 
 `LOW_HouseOfGrief_Cultist_Melee_Halfling`
 
-**Sharran Novice** is the title given to initiate followers of [Shar](https://bg3.wiki/wiki/Shar).
+**Sharran Novice** is the title given to initiate followers of [Shar](shar.md).
 
 | “ | *First you took apples from stalls, then gold from purses. Once, you even lifted a necklace right off a matron's throat. The other novices were in awe of you.* | „ |
 |---|---|---|
-|  | — **Shadowheart [regaining memories](https://bg3.wiki/wiki/Mirror_of_Loss) of her time as a Sharran novice** |  |
+|  | — **Shadowheart [regaining memories](../meta/mirror-of-loss.md) of her time as a Sharran novice** |  |
 
 ## Involvement
 
-Eight Sharran novices are in the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) during the encounter with [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir). If the party sides with Viconia or if [Shadowheart](https://bg3.wiki/wiki/Shadowheart) takes command of the cloister, the party gains the Sharrans as allies during the final fight. This grants the ability [Nightbringer's Shadow Adepts](https://bg3.wiki/wiki/Nightbringer%27s_Shadow_Adepts) which summons two Sharran novices and two [Sharran Fidelians](https://bg3.wiki/wiki/Sharran_Fidelian) during the [final confrontation](https://bg3.wiki/wiki/Confront_the_Elder_Brain).
+Eight Sharran novices are in the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md) during the encounter with [Viconia DeVir](viconia-devir.md). If the party sides with Viconia or if [Shadowheart](shadowheart.md) takes command of the cloister, the party gains the Sharrans as allies during the final fight. This grants the ability [Nightbringer's Shadow Adepts](../features/actions/nightbringers-shadow-adepts.md) which summons two Sharran novices and two [Sharran Fidelians](sharran-fidelian.md) during the [final confrontation](../quests/confront-the-elder-brain.md).
 
 ## Combat
 
-Sharran novices are basic, low-level fighters who cannot use any actions beside the standard set of [Dash](https://bg3.wiki/wiki/Dash), [Jump](https://bg3.wiki/wiki/Jump), and [Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack). However, they can still be dangerous due to their passive [Shadow Ambush](https://bg3.wiki/wiki/Shadow_Ambush) combined with [Sharran Fidelians](https://bg3.wiki/wiki/Sharran_Fidelian) casting [Darkness](https://bg3.wiki/wiki/Darkness) on the party.
+Sharran novices are basic, low-level fighters who cannot use any actions beside the standard set of [Dash](../features/actions/dash.md), [Jump](../features/actions/jump.md), and [Main Hand Attack](../features/actions/main-hand-attack.md). However, they can still be dangerous due to their passive [Shadow Ambush](../features/passive/shadow-ambush.md) combined with [Sharran Fidelians](sharran-fidelian.md) casting [Darkness](../spells/level-2/darkness.md) on the party.
 
-The novices summoned with [Nightbringer's Shadow Adepts](https://bg3.wiki/wiki/Nightbringer%27s_Shadow_Adepts) are permanently [blessed](https://bg3.wiki/wiki/Bless_(condition)), have [Protection from Energy: Fire](https://bg3.wiki/wiki/Protection_from_Energy:_Fire_(condition)), and [Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good_(condition)).
+The novices summoned with [Nightbringer's Shadow Adepts](../features/actions/nightbringers-shadow-adepts.md) are permanently [blessed](../conditions/bless-condition.md), have [Protection from Energy: Fire](../conditions/protection-from-energy-fire-condition.md), and [Protection from Evil and Good](../conditions/protection-from-evil-and-good-condition.md).
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Mace](https://bg3.wiki/wiki/Mace)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Mace](../equipment/weapons/mace.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -268,28 +268,28 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Mace](https://bg3.wiki/wiki/Mace)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Mace](../equipment/weapons/mace.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Known Sharran novices
 
-- [Griefguard Afara](https://bg3.wiki/wiki/Afara)
-- [Griefguard Wilbur](https://bg3.wiki/wiki/Wilbur)
-- [Sharran Novice Bluenail](https://bg3.wiki/wiki/Bluenail)
-- [Sharran Novice Dohna](https://bg3.wiki/wiki/Dohna)
-- [Sharran Novice Dollay](https://bg3.wiki/wiki/Dollay)
-- [Sharran Novice Garrigan](https://bg3.wiki/wiki/Garrigan)
-- [Sharran Novice Greymask](https://bg3.wiki/wiki/Greymask)
-- [Sharran Novice Humboldt](https://bg3.wiki/wiki/Humboldt)
-- [Sharran Novice Monteith](https://bg3.wiki/wiki/Monteith)
-- [Sharran Novice Tylda](https://bg3.wiki/wiki/Tylda)
+- [Griefguard Afara](afara.md)
+- [Griefguard Wilbur](wilbur.md)
+- [Sharran Novice Bluenail](bluenail.md)
+- [Sharran Novice Dohna](dohna.md)
+- [Sharran Novice Dollay](dollay.md)
+- [Sharran Novice Garrigan](garrigan.md)
+- [Sharran Novice Greymask](greymask.md)
+- [Sharran Novice Humboldt](humboldt.md)
+- [Sharran Novice Monteith](monteith.md)
+- [Sharran Novice Tylda](tylda.md)
 
 ## Related quests
 
-- [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain)
-- [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness)
-- [Investigate the House of Grief](https://bg3.wiki/wiki/Investigate_the_House_of_Grief)
+- [Confront the Elder Brain](../quests/confront-the-elder-brain.md)
+- [Daughter of Darkness](../quests/daughter-of-darkness.md)
+- [Investigate the House of Grief](../quests/investigate-the-house-of-grief.md)
 
 ## Related literature
 
-- [Dear Mam](https://bg3.wiki/wiki/Dear_Mam) - A letter by one of the novices to her mother describing her experiences as a novice within the cloister.
+- [Dear Mam](../items/books/dear-mam.md) - A letter by one of the novices to her mother describing her experiences as a novice within the cloister.

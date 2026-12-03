@@ -38,7 +38,7 @@ Female
 
 ### Faction
 
-[Zhentarim](https://bg3.wiki/wiki/Zhentarim)
+[Zhentarim](../lore/zhentarim.md)
 
 ## Stats
 
@@ -244,7 +244,7 @@ Female
 
 ### Act One
 
-When the party meet Zarys she is overseeing the destruction of the hideout to hide the Zhentarim presence from the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) after the events at [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest). The party must earn Zarys' approval to purchase, pickpocket, or loot certain items from [Brem](https://bg3.wiki/wiki/Brem). Upon first entering the hideout, **Zarys** threatens to kill them:[1]
+When the party meet Zarys she is overseeing the destruction of the hideout to hide the Zhentarim presence from the [Flaming Fist](../lore/flaming-fist.md) after the events at [Waukeen's Rest](../locations/waukeens-rest.md). The party must earn Zarys' approval to purchase, pickpocket, or loot certain items from [Brem](brem.md). Upon first entering the hideout, **Zarys** threatens to kill them:[1]
 
 [2]
 
@@ -269,19 +269,19 @@ The party must pass one of the above checks to convince her to offer passage. Th
   - [BARBARIAN] [INTIMIDATION] I want you to know the face of your killer. Or you can let me in. (DC 15)
   - [PERSUASION] I truly don't want to fight - just to trade. (DC 15)
 
-Otherwise, all [Zhentarim](https://bg3.wiki/wiki/Zhentarim) in the base become hostile and all traps are activated. If the party succeed, Zarys orders her crew to disarm the traps so the party can approach.
+Otherwise, all [Zhentarim](../lore/zhentarim.md) in the base become hostile and all traps are activated. If the party succeed, Zarys orders her crew to disarm the traps so the party can approach.
 
 If the party convinces Zarys to let them in (or if she allows them to enter deliberately), characters with [Charlatan](../backgrounds/charlatan.md) background earn [The Importance of Networking](../backgrounds/charlatan.md) inspiration.
 
-If a fight is avoided, Zarys remarks that not many people can talk their way into a Zhentarim hideout and that she has a job for them: to [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment). If the party complete this quest – or have already done so – Zarys treats them very differently depending on how it is (or was) done.
+If a fight is avoided, Zarys remarks that not many people can talk their way into a Zhentarim hideout and that she has a job for them: to [Find the Missing Shipment](../quests/find-the-missing-shipment.md). If the party complete this quest – or have already done so – Zarys treats them very differently depending on how it is (or was) done.
 
 ### Saving Rugan
 
-If the party saved Rugan and Olly but did not take the [Caravan Strongbox](https://bg3.wiki/wiki/Caravan_Strongbox) from them, then these two return it to Zarys themselves. Zarys thanks the party for their assistance and rewards them with [Harold](../equipment/weapons/harold.md), gold, and access to special items in Brem's shop.
+If the party saved Rugan and Olly but did not take the [Caravan Strongbox](../items/other/caravan-strongbox.md) from them, then these two return it to Zarys themselves. Zarys thanks the party for their assistance and rewards them with [Harold](../equipment/weapons/harold.md), gold, and access to special items in Brem's shop.
 
 ### Returning the unopened Strongbox after Rugan's death
 
-If the party recovered the Caravan Strongbox after [Rugan](rugan.md) and [Olly](https://bg3.wiki/wiki/Olly) were killed, then the party can give it to Zarys. She is overjoyed and rewards the party with Harold, either 125 or 250 gold, and access to special items in Brem's shop.
+If the party recovered the Caravan Strongbox after [Rugan](rugan.md) and [Olly](olly.md) were killed, then the party can give it to Zarys. She is overjoyed and rewards the party with Harold, either 125 or 250 gold, and access to special items in Brem's shop.
 
 - **NOTE:** Even if the party killed Rugan and Olly, they do not have to pass a Deception check to lie about this to Zarys.
 
@@ -289,13 +289,13 @@ If the party recovered the Caravan Strongbox after [Rugan](rugan.md) and [Olly](
 
 If the party persuaded Rugan to give them the Caravan Strongbox, then they walk into a unique scene in the hideout where the Zhentarim have killed Olly and are torturing Rugan for losing the shipment. Zarys demands that the party execute Rugan. If the party kill him, then Zarys rewards them with access to Brem's special stock but does not give them Harold.
 
-If the party do anything other than kill Rugan, then Zarys and the rest of her crew immediately turn hostile. If they ignite the [Smokepowder Barrels](https://bg3.wiki/wiki/Smokepowder_Barrel) lying around the base then they can potentially kill the entire party in a single turn.
+If the party do anything other than kill Rugan, then Zarys and the rest of her crew immediately turn hostile. If they ignite the [Smokepowder Barrels](../items/consumables/smokepowder-barrel.md) lying around the base then they can potentially kill the entire party in a single turn.
 
 Returning the unopened cargo to Zarys, or agreeing to deliver it to Baldur's Gate (in case of it being stolen, taken from Rugan's cave, or bargaining with him), grants the [Friend of the Family](../backgrounds/criminal.md) inspiration to characters with the [Criminal](../backgrounds/criminal.md) background.
 
 ### Returning the Iron Flask
 
-If the party already opened the Caravan Strongbox and instead give Zarys the [Iron Flask](https://bg3.wiki/wiki/Iron_Flask), she exclaims that the buyer will kill them all for opening the package and then immediately attacks the party alongside the rest of the Zhentarim.
+If the party already opened the Caravan Strongbox and instead give Zarys the [Iron Flask](../items/consumables/iron-flask.md), she exclaims that the buyer will kill them all for opening the package and then immediately attacks the party alongside the rest of the Zhentarim.
 
 ## Combat
 
@@ -360,7 +360,7 @@ The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md
 
 - [Alchemist's Fire](../items/consumables/alchemists-fire.md) (if unused)
 - [Arrow of Acid](../items/consumables/arrow-of-acid.md) (if unused)
-- [Caravan Strongbox](https://bg3.wiki/wiki/Caravan_Strongbox) (if given back to her)[3][4]
+- [Caravan Strongbox](../items/other/caravan-strongbox.md) (if given back to her)[3][4]
 - [Dagger](../equipment/weapons/dagger.md) - 2x
 - [Drow Poison](../items/consumables/drow-poison.md)
 - [Leather Armour](../equipment/armour/leather-armour.md)
@@ -368,12 +368,12 @@ The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md
 
 ## Related literature
 
-- [Postmaster Shipment Enquiry](https://bg3.wiki/wiki/Postmaster_Shipment_Enquiry)
-- [Zhentarim Note](https://bg3.wiki/wiki/Zhentarim_Note)
+- [Postmaster Shipment Enquiry](../items/books/postmaster-shipment-enquiry.md)
+- [Zhentarim Note](../items/books/zhentarim-note.md)
 
 ## Related quests
 
-- [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment)
+- [Find the Missing Shipment](../quests/find-the-missing-shipment.md)
 
 ## Speak with Dead
 
@@ -403,7 +403,7 @@ Zarys can be communed with using [Speak with Dead](../spells/level-3/speak-with-
     - **Zarys**: [Goblins](../races/goblin.md)... raided... kidnapped a duke...
     - What duke?
       -
-        - **Zarys**: [Ravengard](ulder-ravengard.md)... leader of [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)... bad for... business...
+        - **Zarys**: [Ravengard](ulder-ravengard.md)... leader of [Flaming Fist](../lore/flaming-fist.md)... bad for... business...
 
 - Where do these tunnels lead?
   -
@@ -417,6 +417,6 @@ Zarys can be communed with using [Speak with Dead](../spells/level-3/speak-with-
 
 1. ↑ 1.0 1.1 [Disguise Self](../spells/level-1/disguise-self.md) does not unlock the githyanki option since the game checks for the `REALLY_GITHYANKI` tag rather than the `GITHYANKI` tag.
 2. ↑ 2.0 2.1 Dialogue file: [Act1/Plains/PLA_ZhentDungeon_Zhent02_Stage1](https://dialog.moxifer.com/dialog/Act1/Plains/PLA_ZhentDungeon_Zhent02_Stage1.html)
-3. ↑ A simple way to acquire the [Iron Flask](https://bg3.wiki/wiki/Iron_Flask) inside the strongbox and the magic items from Brem's special stock, is to give Zarys the box, buy the items from Brem, and then either kill Zarys or steal it back from her. Given her position at the top of a cliff, she can be easily [shoved](../features/actions/shove.md) or [thrown](../features/actions/throw.md) off before igniting a [Smokepowder Barrel](https://bg3.wiki/wiki/Smokepowder_Barrel) to blow up most of the Zhentarim.
-4. ↑ If the party want this item, it may be advisable to acquire it before leaving the hideout for the first time, as it has been reported that something – perhaps [long resting](../core-rules/resting.md) or [fast travelling](https://bg3.wiki/wiki/Ancient_Sigil_Circle) – can cause the Caravan Strongbox to disappear from Zarys' inventory.
+3. ↑ A simple way to acquire the [Iron Flask](../items/consumables/iron-flask.md) inside the strongbox and the magic items from Brem's special stock, is to give Zarys the box, buy the items from Brem, and then either kill Zarys or steal it back from her. Given her position at the top of a cliff, she can be easily [shoved](../features/actions/shove.md) or [thrown](../features/actions/throw.md) off before igniting a [Smokepowder Barrel](../items/consumables/smokepowder-barrel.md) to blow up most of the Zhentarim.
+4. ↑ If the party want this item, it may be advisable to acquire it before leaving the hideout for the first time, as it has been reported that something – perhaps [long resting](../core-rules/resting.md) or [fast travelling](../core-rules/ancient-sigil-circle.md) – can cause the Caravan Strongbox to disappear from Zarys' inventory.
 5. ↑ Dialogue file: [Act1/Plains/PLA_ZhentDungeon_Zhent02_Dead](https://dialog.moxifer.com/dialog/Act1/Plains/PLA_ZhentDungeon_Zhent02_Dead.html)

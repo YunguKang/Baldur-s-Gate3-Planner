@@ -35,7 +35,7 @@ wiki_categories:
 
 # Danis
 
-| Overview | [Zombie](https://bg3.wiki/wiki/Danis/Zombie) |
+| Overview | [Zombie](danis-zombie.md) |
 |---|---|
 
 ## Danis
@@ -54,29 +54,29 @@ Male
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Family
 
-[Bex](https://bg3.wiki/wiki/Bex) (wife)
+[Bex](bex.md) (wife)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -130,9 +130,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -182,9 +182,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -234,9 +234,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -308,37 +308,37 @@ Male
 
 +2
 
-**Danis** is one of the tiefling refugees seeking shelter at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One). He is married to [Bex](https://bg3.wiki/wiki/Bex).
+**Danis** is one of the tiefling refugees seeking shelter at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md). He is married to [Bex](bex.md).
 
 > “ We made it through Hell - twice! I know now that as long as Danis and I stick together, we can do anything. „
 
-— [Bex](https://bg3.wiki/wiki/Bex) on Danis
+— [Bex](bex.md) on Danis
 
 ## Involvement
 
 ### Act One
 
-Danis is usually with Bex at X: 165 Y: 550. If a party member interacts with him, he shares some of his hopes and dreams for [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). Before arriving at the Grove, he was employed by his father-in-law as a caravan but quit on his third day.
+Danis is usually with Bex at X: 165 Y: 550. If a party member interacts with him, he shares some of his hopes and dreams for [Baldur's Gate](../locations/baldurs-gate.md). Before arriving at the Grove, he was employed by his father-in-law as a caravan but quit on his third day.
 
-If the party decides to [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove), Danis hides in the [Secluded Chamber](https://bg3.wiki/wiki/Secluded_Chamber) with other tieflings. If he survives [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins), he and Bex join the [celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration) at the party's [Campsite](https://bg3.wiki/wiki/Campsite).
+If the party decides to [Raid the Grove](../quests/raid-the-emerald-grove.md), Danis hides in the [Secluded Chamber](../locations/the-hollow.md) with other tieflings. If he survives [Defeat the Goblins](../quests/defeat-the-goblins.md), he and Bex join the [celebration](../locations/tiefling-refugee-celebration.md) at the party's [Campsite](../locations/campsite.md).
 
-If the party travels to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) before resolving [Kagha's](https://bg3.wiki/wiki/Kagha) ritual the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)), the tieflings are expelled from the Grove and Danis' corpse is among the pile of refugees near the bridge to the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village).
+If the party travels to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) before resolving [Kagha's](kagha.md) ritual the [Rite of Thorns](../lore/rite-of-thorns-ritual.md), the tieflings are expelled from the Grove and Danis' corpse is among the pile of refugees near the bridge to the [Blighted Village](../meta/blighted-village.md).
 
 ### Act Two
 
-If Danis survives Act One, Bex reveals to the party at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) that Danis was captured. He can be rescued as part of [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings).
+If Danis survives Act One, Bex reveals to the party at the [Last Light Inn](../locations/last-light-inn.md) that Danis was captured. He can be rescued as part of [Rescue the Tieflings](../quests/rescue-the-tieflings.md).
 
-If Danis is not freed from [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) before dealing with the [Nightsong](https://bg3.wiki/wiki/Aylin), his corpse is disposed of in the [Oubliette](https://bg3.wiki/wiki/Oubliette) with those of all the other prisoners.
+If Danis is not freed from [Moonrise Towers](../locations/moonrise-towers.md) before dealing with the [Nightsong](aylin.md), his corpse is disposed of in the [Oubliette](../locations/oubliette.md) with those of all the other prisoners.
 
 ### Act Three
 
-If he is rescued in [Act Two](https://bg3.wiki/wiki/Act_Two), Danis moves with the other refugees to [Rivington](https://bg3.wiki/wiki/Rivington) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn).
+If he is rescued in [Act Two](../quests/acts/act-two.md), Danis moves with the other refugees to [Rivington](../locations/rivington.md) near the [Requisitioned Barn](../locations/requisitioned-barn.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike) (Action)
+[Unarmed Strike](../features/actions/unarmed-strike.md) (Action)
 
 Hit a target with your bare fists.
 
@@ -387,9 +387,9 @@ During the assault on the Emerald Grove, Danis chats with Bex, Ikaron, and Okta:
 
 ## Related quests
 
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
+- [Rescue the Tieflings](../quests/rescue-the-tieflings.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Notes and references
 

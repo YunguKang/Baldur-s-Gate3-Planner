@@ -35,29 +35,29 @@ Female
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers), [Jaheira's Family](https://bg3.wiki/wiki/Jaheira%27s_Family)
+[Harpers](../lore/harpers.md), [Jaheira's Family](../lore/jaheiras-family.md)
 
 ### Family
 
-[Jaheira](https://bg3.wiki/wiki/Jaheira) (adoptive mother)<br>[Jord](https://bg3.wiki/wiki/Jord) (adoptive brother)<br>[Tate](https://bg3.wiki/wiki/Tate) (adoptive brother)<br>[Rion](https://bg3.wiki/wiki/Rion) (adoptive sister)<br>[Jhessem](https://bg3.wiki/wiki/Jhessem) (adoptive sister)
+[Jaheira](jaheira.md) (adoptive mother)<br>[Jord](jord.md) (adoptive brother)<br>[Tate](tate.md) (adoptive brother)<br>[Rion](rion.md) (adoptive sister)<br>[Jhessem](jhessem.md) (adoptive sister)
 
 ### Hometown
 
-[Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Elerrathin's Home](../locations/elerrathins-home.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -99,7 +99,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -137,7 +137,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -175,7 +175,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -199,7 +199,7 @@ Female
 
 `BG_Child`
 
-**Fig** is a [human](https://bg3.wiki/wiki/Human) child in the [Lower City](https://bg3.wiki/wiki/Lower_City) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Fig** is a [human](../races/human.md) child in the [Lower City](../locations/lower-city.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 > “ Stand on your liver! „
 
@@ -209,11 +209,11 @@ Female
 
 ### Act Three
 
-Fig is [Jaheira's](https://bg3.wiki/wiki/Jaheira) adoptive child[2] and lives in what is now [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home) along with Jaheira's other children. She acts as the home's 'guard', stopping and questioning any new visitors and spends her day practising her swordsmanship against a dummy.
+Fig is [Jaheira's](jaheira.md) adoptive child[2] and lives in what is now [Elerrathin's Home](../locations/elerrathins-home.md) along with Jaheira's other children. She acts as the home's 'guard', stopping and questioning any new visitors and spends her day practising her swordsmanship against a dummy.
 
 ## Idle banter
 
-If Jaheira enters the home, [Rion](https://bg3.wiki/wiki/Rion) and Fig exchange words over her arrival.
+If Jaheira enters the home, [Rion](rion.md) and Fig exchange words over her arrival.
 
 [3]
 
@@ -242,10 +242,10 @@ If Jaheira enters the home, [Rion](https://bg3.wiki/wiki/Rion) and Fig exchange 
 
 ## Related Literature
 
-- [Battle Plans](https://bg3.wiki/wiki/Battle_Plans)
+- [Battle Plans](../items/books/battle-plans.md)
 
 ## Notes and references
 
-1. ↑ This greeting is available only if [Minsc](https://bg3.wiki/wiki/Minsc) is in the party. The context devnote to it says *"Trying and failing to say "Stand and deliver", one of Minsc's well-known BG lines"*. Minsc corrects her but also says he likes her variant, as it better fits a true berserker.
+1. ↑ This greeting is available only if [Minsc](minsc.md) is in the party. The context devnote to it says *"Trying and failing to say "Stand and deliver", one of Minsc's well-known BG lines"*. Minsc corrects her but also says he likes her variant, as it better fits a true berserker.
 2. ↑ One of the dialogue files (Act3/LowerCity/LOW_JaheirasHouse_AD_Granddaughter) describes Fig as Jaheira's granddaughter. However, dialogues in the game make it clear that she is considered her youngest daughter.
 3. ↑ 3.0 3.1 3.2 Dialogue file: [Act3/LowerCity/LOW_JaheirasHouse_AD_FigAndRion](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_JaheirasHouse_AD_FigAndRion.html)

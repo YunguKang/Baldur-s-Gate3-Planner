@@ -29,11 +29,11 @@ wiki_categories:
 
 ### Family
 
-[Blarson Throaks](https://bg3.wiki/wiki/Blarson_Throaks) *(husband)*<br>[Gasper Throaks](https://bg3.wiki/wiki/Gasper_Throaks) *(son)*
+[Blarson Throaks](blarson-throaks.md) *(husband)*<br>[Gasper Throaks](gasper-throaks.md) *(son)*
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -43,15 +43,15 @@ Tailor
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -105,7 +105,7 @@ Tailor
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -155,7 +155,7 @@ Tailor
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -205,7 +205,7 @@ Tailor
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -229,9 +229,9 @@ Tailor
 
 `None`
 
-**Clovia Throaks** is a tailor in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) and the wife of [Blarson Throaks](https://bg3.wiki/wiki/Blarson_Throaks).
+**Clovia Throaks** is a tailor in [Baldur's Gate](../locations/baldurs-gate.md) and the wife of [Blarson Throaks](blarson-throaks.md).
 
-> “ Good thing I introduced him to darling [Tamia Holzt](https://bg3.wiki/wiki/Tamia_Holzt). She straightened [Gasper](https://bg3.wiki/wiki/Gasper_Throaks) out, found him a place in the [Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry). „
+> “ Good thing I introduced him to darling [Tamia Holzt](tamia-holzt.md). She straightened [Gasper](gasper-throaks.md) out, found him a place in the [Foundry](../locations/steel-watch-foundry.md). „
 
 — Clovia Throaks, on her son's new career
 
@@ -239,13 +239,13 @@ Tailor
 
 ### Act Three
 
-Clovia and her husband Blarson Throaks can be encountered drinking in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern), celebrating their son [Gasper Throaks](https://bg3.wiki/wiki/Gasper_Throaks) getting a job working security at the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry).
+Clovia and her husband Blarson Throaks can be encountered drinking in the [Elfsong Tavern](../locations/elfsong-tavern.md), celebrating their son [Gasper Throaks](gasper-throaks.md) getting a job working security at the [Steel Watch Foundry](../locations/steel-watch-foundry.md).
 
-When approached she mentions how happy they are that their son Gasper has finally found a 'proper' job. She states she introduced him to the 'darling' [Tamia Holzt](https://bg3.wiki/wiki/Tamia_Holzt), and was glad she did as she straightened Gasper out.
+When approached she mentions how happy they are that their son Gasper has finally found a 'proper' job. She states she introduced him to the 'darling' [Tamia Holzt](tamia-holzt.md), and was glad she did as she straightened Gasper out.
 
 If a party member then asks her if she and Tamia are close, she reveals to Blarson that she's leaving him for Tamia and selling their business "Throaks for Cloaks".
 
 ## Related literature
 
-- [Congratulations, Son!](https://bg3.wiki/wiki/Congratulations,_Son!)
-- [Got the Shivering Fantods](https://bg3.wiki/wiki/Got_the_Shivering_Fantods)
+- [Congratulations, Son!](../items/books/congratulations-son.md)
+- [Got the Shivering Fantods](../items/books/got-the-shivering-fantods.md)

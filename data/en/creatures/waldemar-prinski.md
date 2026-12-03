@@ -36,19 +36,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Fist of Bane](https://bg3.wiki/wiki/Fist_of_Bane)
+[Fist of Bane](fist-of-bane.md)
 
 - Balanced
 - Explorer
@@ -98,13 +98,13 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Explorer Difficulty Stats
 
@@ -150,13 +150,13 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Tactician Difficulty Stats
 
@@ -202,13 +202,13 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Technical
 
@@ -232,28 +232,28 @@ Male
 
 `None`
 
-**Waldemar Prinski** is a [human](https://bg3.wiki/wiki/Human) cultist of [Bane](https://bg3.wiki/wiki/Bane_(deity)).
+**Waldemar Prinski** is a [human](../races/human.md) cultist of [Bane](bane-deity.md).
 
 ## Involvement
 
 ### Act Three
 
-Waldemar's corpse is in the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) during [Act Three](https://bg3.wiki/wiki/Act_Three). He was primarily responsible for creating the [Motivators](https://bg3.wiki/wiki/Motivator) to enslave the [Gondians](https://bg3.wiki/wiki/Gondians) in the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry).
+Waldemar's corpse is in the [Iron Throne](../locations/iron-throne.md) during [Act Three](../quests/acts/act-three.md). He was primarily responsible for creating the [Motivators](../items/other/motivator.md) to enslave the [Gondians](https://bg3.wiki/wiki/Gondians) in the [Steel Watch Foundry](../locations/steel-watch-foundry.md).
 
 ## History
 
-Prinski worked heavily with [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) in creating the Motivators to control the Gondians, and was instrumental in creating the Iron Throne alongside a rogue member of the Church of [Umberlee](https://bg3.wiki/wiki/Umberlee), Dark Breaker [Antiope](https://bg3.wiki/wiki/Antiope) who handled and controlled the [Sahuagin](https://bg3.wiki/wiki/Sahuagin). At some point, he likely ran afoul of Gortash, as his corpse is now in the Iron Throne. He may have also been killed by the devil Karaktakus mentioned in his note.
+Prinski worked heavily with [Enver Gortash](enver-gortash.md) in creating the Motivators to control the Gondians, and was instrumental in creating the Iron Throne alongside a rogue member of the Church of [Umberlee](umberlee.md), Dark Breaker [Antiope](https://bg3.wiki/wiki/Antiope) who handled and controlled the [Sahuagin](sahuagin.md). At some point, he likely ran afoul of Gortash, as his corpse is now in the Iron Throne. He may have also been killed by the devil Karaktakus mentioned in his note.
 
 ## Loot
 
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
-- [Mace +1](https://bg3.wiki/wiki/Mace_%2B1)
-- [Missive to Prinski](https://bg3.wiki/wiki/Missive_to_Prinski)
-- [Shield](https://bg3.wiki/wiki/Shield_(item))
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
+- [Mace +1](../equipment/weapons/mace-plus-1.md)
+- [Missive to Prinski](../items/books/missive-to-prinski.md)
+- [Shield](../equipment/shields/shield-item.md)
 
 ## Related literature
 
-- [Aquatic Labour](https://bg3.wiki/wiki/Aquatic_Labour)
-- [Kill Switch Protocol](https://bg3.wiki/wiki/Kill_Switch_Protocol)
-- [Regarding the Gondian Gnomes](https://bg3.wiki/wiki/Regarding_the_Gondian_Gnomes)
+- [Aquatic Labour](../items/books/aquatic-labour.md)
+- [Kill Switch Protocol](../items/books/kill-switch-protocol.md)
+- [Regarding the Gondian Gnomes](../items/books/regarding-the-gondian-gnomes.md)

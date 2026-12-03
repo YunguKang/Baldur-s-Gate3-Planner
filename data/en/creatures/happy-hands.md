@@ -38,21 +38,21 @@ Male
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -106,7 +106,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -156,7 +156,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -206,7 +206,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -230,7 +230,7 @@ Male
 
 `None`
 
-**Happy Hands** is a member of the [Guild](https://bg3.wiki/wiki/Guild).
+**Happy Hands** is a member of the [Guild](../lore/the-guild.md).
 
 > “ Don't bug me, I'm making plans. Big plans, see? „
 
@@ -238,11 +238,11 @@ Male
 
 ## Involvement
 
-Happy is part of Fetcher's Brats within the [Guild](https://bg3.wiki/wiki/Guild). He is inside the [Guildhall](https://bg3.wiki/wiki/Guildhall) at X: -13 Y: 754.
+Happy is part of Fetcher's Brats within the [Guild](../lore/the-guild.md). He is inside the [Guildhall](../locations/guildhall.md) at X: -13 Y: 754.
 
 ## Idle banter
 
-[Li'l Fezmor](https://bg3.wiki/wiki/Li%27l_Fezmor) occasionally chats with Happy Hands if she is present instead of Mol:
+[Li'l Fezmor](lil-fezmor.md) occasionally chats with Happy Hands if she is present instead of Mol:
 
 [1]
 

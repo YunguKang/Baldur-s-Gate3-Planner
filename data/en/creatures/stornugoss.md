@@ -43,15 +43,15 @@ Healer
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 - Balanced
 - Explorer
@@ -109,8 +109,8 @@ Healer
 
 ## Features
 
-- [**Aberration Hunter**](https://bg3.wiki/wiki/Aberration_Hunter)A [githyanki](https://bg3.wiki/wiki/Githyanki) wearing this amulet has [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). [Aberrations](https://bg3.wiki/wiki/Aberration) also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against them.*[[See: Bugs](https://bg3.wiki/wiki/Aberration_Hunter#Bugs)]*
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Aberration Hunter**](../features/passive/aberration-hunter.md)A [githyanki](../races/githyanki.md) wearing this amulet has [Advantage](../core-rules/advantage.md) on Intelligence [Saving Throws](../core-rules/saving-throws.md). [Aberrations](../races/aberration.md) also have [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against them.*[[See: Bugs](../features/passive/aberration-hunter.md)]*
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -164,8 +164,8 @@ Healer
 
 ## Features
 
-- [**Aberration Hunter**](https://bg3.wiki/wiki/Aberration_Hunter)A [githyanki](https://bg3.wiki/wiki/Githyanki) wearing this amulet has [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). [Aberrations](https://bg3.wiki/wiki/Aberration) also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against them.*[[See: Bugs](https://bg3.wiki/wiki/Aberration_Hunter#Bugs)]*
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Aberration Hunter**](../features/passive/aberration-hunter.md)A [githyanki](../races/githyanki.md) wearing this amulet has [Advantage](../core-rules/advantage.md) on Intelligence [Saving Throws](../core-rules/saving-throws.md). [Aberrations](../races/aberration.md) also have [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against them.*[[See: Bugs](../features/passive/aberration-hunter.md)]*
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -219,13 +219,13 @@ Healer
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Aberration Hunter**](https://bg3.wiki/wiki/Aberration_Hunter)A [githyanki](https://bg3.wiki/wiki/Githyanki) wearing this amulet has [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence [Saving Throws](https://bg3.wiki/wiki/Saving_Throw). [Aberrations](https://bg3.wiki/wiki/Aberration) also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against them.*[[See: Bugs](https://bg3.wiki/wiki/Aberration_Hunter#Bugs)]*
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
+- [**Aberration Hunter**](../features/passive/aberration-hunter.md)A [githyanki](../races/githyanki.md) wearing this amulet has [Advantage](../core-rules/advantage.md) on Intelligence [Saving Throws](../core-rules/saving-throws.md). [Aberrations](../races/aberration.md) also have [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against them.*[[See: Bugs](../features/passive/aberration-hunter.md)]*
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 
 ## Technical
 
@@ -249,7 +249,7 @@ Healer
 
 `CRE_Supplies_Gith_NPC`
 
-**Ghustil Stornugoss** is the principal healer of [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Ghustil Stornugoss** is the principal healer of [Crèche Y'llek](../locations/creche-yllek.md) during [Act One](../quests/acts/act-one.md).
 
 > “ That's it, you're almost there. The zaith'isk never fails. „
 
@@ -259,9 +259,9 @@ Healer
 
 ### Act One
 
-> Main article: [Find the Githyanki Crèche](https://bg3.wiki/wiki/Find_the_Githyanki_Cr%C3%A8che)
+> Main article: [Find the Githyanki Crèche](../quests/find-the-githyanki-creche.md)
 
-Stornugoss is in the [Doctor's Office](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Doctor's_Office) of the crèche at X: 1286 Y: -800. She is initially friendly to the party, but may become hostile if provoked. If the party seek treatment via the [Zaith'isk](https://bg3.wiki/wiki/Zaith%27isk), Stornugoss oversees the 'process' of this treatment, and is the focus of another conversation which occurs after it concludes. During this conversation, the selected responses may cause Stornugoss to become hostile.
+Stornugoss is in the [Doctor's Office](../locations/creche-yllek.md) of the crèche at X: 1286 Y: -800. She is initially friendly to the party, but may become hostile if provoked. If the party seek treatment via the [Zaith'isk](../world/zaithisk.md), Stornugoss oversees the 'process' of this treatment, and is the focus of another conversation which occurs after it concludes. During this conversation, the selected responses may cause Stornugoss to become hostile.
 
 Following the Zaith'isk treatment sequence, if Stornugoss leaves the Infirmary after ending the conversation, she tries to lock the door behind her. After doing this, and after a period of time has passed, a combat encounter begins with Stornugoss and several other githyanki soldiers attacking the party.
 
@@ -271,73 +271,73 @@ If Stornugoss becomes hostile and starts a combat encounter, the entire crèche 
 
 ### Attacks and actions
 
-[Ancient Grudges](https://bg3.wiki/wiki/Ancient_Grudges) (Bonus Action) – [Aberration Hunters' Amulet](https://bg3.wiki/wiki/Aberration_Hunters%27_Amulet)
+[Ancient Grudges](../features/actions/ancient-grudges.md) (Bonus Action) – [Aberration Hunters' Amulet](../equipment/amulets/aberration-hunters-amulet.md)
 
-Touch your amulet to subsume a sliver of the knowledge of the gith. You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against [aberrations](https://bg3.wiki/wiki/List_of_Creature_Types#Aberration).
+Touch your amulet to subsume a sliver of the knowledge of the gith. You gain [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against [aberrations](../lists/list-of-creature-types.md).
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Astral Step](https://bg3.wiki/wiki/Astral_Step) (Bonus Action)
+[Astral Step](../features/actions/astral-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Counterspell](https://bg3.wiki/wiki/Counterspell) (Reaction + Level 3 Spell Slot)
+[Counterspell](../spells/level-3/counterspell.md) (Reaction + Level 3 Spell Slot)
 
 Try to stop a spell being cast.
 
-If it is higher level than the spell slot you used to Counterspell, you must make a [check](https://bg3.wiki/wiki/Ability_Check) using your spellcasting ability*[[See: Bugs](https://bg3.wiki/wiki/Counterspell#Bugs)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
+If it is higher level than the spell slot you used to Counterspell, you must make a [check](../core-rules/abilities.md) using your spellcasting ability*[[See: Bugs](../spells/level-3/counterspell.md)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-[Healing Word](https://bg3.wiki/wiki/Healing_Word) (Bonus Action + Level 1 Spell Slot)
+[Healing Word](../spells/level-1/healing-word.md) (Bonus Action + Level 1 Spell Slot)
 
 Heal a creature you can see.
 
 - Range: 18 m (60 ft)
 
-[Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration) (Action + Level 2 Spell Slot)
+[Lesser Restoration](../spells/level-2/lesser-restoration.md) (Action + Level 2 Spell Slot)
 
-Cure a creature from [Diseased](https://bg3.wiki/wiki/Diseased_(status_group)), [Poisoned](https://bg3.wiki/wiki/Poisoned_(status_group)), [Paralysis](https://bg3.wiki/wiki/Paralysed), or [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)).
+Cure a creature from [Diseased](../conditions/technical/diseased-status-group.md), [Poisoned](../conditions/technical/poisoned-status-group.md), [Paralysis](../conditions/paralysed.md), or [Blinded](../conditions/technical/blinded-status-group.md).
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Githyanki Shortsword](https://bg3.wiki/wiki/Githyanki_Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Githyanki Shortsword](../equipment/weapons/githyanki-shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
-[Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) (Action + Level 1 Spell Slot)
+[Ray of Sickness](../spells/level-1/ray-of-sickness.md) (Action + Level 1 Spell Slot)
 
-Possibly [Poisons](https://bg3.wiki/wiki/Poisoned) the target.
+Possibly [Poisons](../conditions/poisoned.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Aberration Hunters' Amulet](https://bg3.wiki/wiki/Aberration_Hunters%27_Amulet)
-- [Githyanki Shortsword](https://bg3.wiki/wiki/Githyanki_Shortsword)
-- [Infirmary Key](https://bg3.wiki/wiki/Infirmary_Key)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Aberration Hunters' Amulet](../equipment/amulets/aberration-hunters-amulet.md)
+- [Githyanki Shortsword](../equipment/weapons/githyanki-shortsword.md)
+- [Infirmary Key](../items/other/infirmary-key.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)
 
 ## Related literature
 
-- [Ghustil Stornugoss' Research Notes](https://bg3.wiki/wiki/Ghustil_Stornugoss%27_Research_Notes)
-- [Infirmary Records](https://bg3.wiki/wiki/Infirmary_Records)
+- [Ghustil Stornugoss' Research Notes](../items/books/ghustil-stornugoss-research-notes.md)
+- [Infirmary Records](../items/books/infirmary-records.md)

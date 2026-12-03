@@ -23,7 +23,7 @@ wiki_categories:
 
 # Gerringothe Thorm
 
-| Overview | [Combat](https://bg3.wiki/wiki/Gerringothe_Thorm/Combat) |
+| Overview | [Combat](gerringothe-thorm-combat.md) |
 |---|---|
 
 ## Gerringothe Thorm
@@ -47,7 +47,7 @@ Female
 
 ### Hometown
 
-[Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town)
+[Reithwin Town](../locations/reithwin-town.md)
 
 ## Stats
 
@@ -85,7 +85,7 @@ Female
 
 `TWN_TollCollector_Treasure`
 
-**Gerringothe Thorm** is a unique intelligent Undead, the toll-master of the [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse).
+**Gerringothe Thorm** is a unique intelligent Undead, the toll-master of the [Reithwin Tollhouse](../locations/reithwin-tollhouse.md).
 
 > “ I REQUIRE GOLD. „
 
@@ -103,7 +103,7 @@ Her greed is not limited to just her mannerisms; she also wields powerful abilit
 
 When approached, Gerringothe quickly demands gold from the party. Besides attacking, the party can toss her some gold, though she demands more. When asked for a clear price, she demands all of the party's gold. However, if given anything short of 5,000 gold – not including any the party has already given her – Gerringothe claims she was given too little and attacks.
 
-If paid at least 5,000 gold – aside from any the party has already given her – Gerringothe gives the party the [Signed Trade Visa](https://bg3.wiki/wiki/Signed_Trade_Visa) which can be used to cast the unique and powerful one-use spell: [Flesh to Gold](../spells/level-6/flesh-to-gold.md). This peaceful resolution also earns the same experience as if defeating her and all her Visage minions.
+If paid at least 5,000 gold – aside from any the party has already given her – Gerringothe gives the party the [Signed Trade Visa](../items/consumables/signed-trade-visa.md) which can be used to cast the unique and powerful one-use spell: [Flesh to Gold](../spells/level-6/flesh-to-gold.md). This peaceful resolution also earns the same experience as if defeating her and all her Visage minions.
 
 ### Dialogue
 
@@ -144,7 +144,7 @@ Optionally, the player character can attempt to use [Deception](../core-rules/sk
   - [PERSUASION] You've done a great job here. Really set the standard. But I'll take it from here. (DC 21)
   - [INTIMIDATION] You dare to question their decision? Leave this place at once! (DC 21)
 
-If the player character is a [Paladin](../classes/paladin.md) or [Druid](../classes/druid.md), OR they have found and read [Gerringothe's Logbook](https://bg3.wiki/wiki/Gerringothe's_Logbook) (located in the basement), they can accuse her of corruption using [Intimidation](../core-rules/skills/intimidation.md):
+If the player character is a [Paladin](../classes/paladin.md) or [Druid](../classes/druid.md), OR they have found and read [Gerringothe's Logbook](../items/books/gerringothes-logbook.md) (located in the basement), they can accuse her of corruption using [Intimidation](../core-rules/skills/intimidation.md):
 
 [2]
 
@@ -178,7 +178,7 @@ The following inspirations are tied directly to the encounter with Gerringothe:
 - [Takes One to Know One](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background) - for uncovering Gerringothe Thorm's true form.
 - [Taxes? Never Heard of 'Em](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background) - for defeating Gerringothe without paying her a single coin. This actually implies fighting her, as those single coins tossed to her to unlock the persuading options are also counted.
 
-*For details on fighting Gerringothe, see the [Combat](https://bg3.wiki/wiki/Gerringothe_Thorm/Combat) subsection of the article.*
+*For details on fighting Gerringothe, see the [Combat](gerringothe-thorm-combat.md) subsection of the article.*
 
 Also, the following inspirations can be earned, if they were not obtained earlier in the game:
 
@@ -190,7 +190,7 @@ Finally, talking to Gerringothe Thorm, revealing her story and defeating her is 
 - [Familicide](../backgrounds/soldier.md) ([Soldier](../backgrounds/soldier.md) background) - for killing all prominent members of the Thorm family, except Ketheric.
 - [Power Corrupts... Absolutely](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background) - *same as above*.
 - [Thorm Family Secrets](../backgrounds/sage.md) ([Sage](../backgrounds/sage.md) background) - for discovering the fate of each of said members.
-- [Town of Shadows](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background) - for discovering the fate of each of said members plus [Morfred](https://bg3.wiki/wiki/Infernal_Mason), the head of Mason's Guild.
+- [Town of Shadows](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background) - for discovering the fate of each of said members plus [Morfred](infernal-mason.md), the head of Mason's Guild.
 
 #### Achievement
 
@@ -200,7 +200,7 @@ Using certain tactics when fighting Gerringothe allows to unlock the following g
 
 ## Combat
 
-> Main article: [Gerringothe Thorm/Combat](https://bg3.wiki/wiki/Gerringothe_Thorm/Combat)
+> Main article: [Gerringothe Thorm/Combat](gerringothe-thorm-combat.md)
 
 ### Loot
 
@@ -211,13 +211,13 @@ Using certain tactics when fighting Gerringothe allows to unlock the following g
 
 ## Related literature
 
-- [BAN LIST](https://bg3.wiki/wiki/BAN_LIST), Gerringothe is listed as banned from the Waning Moon distillery
-- [Gerringothe's Logbook](https://bg3.wiki/wiki/Gerringothe's_Logbook)
-- [Heavy Book](https://bg3.wiki/wiki/Heavy_Book), a teller is surprised when Gerringothe appreciates something besides "the cold clink of gold."
-- [Inspector's Memo](https://bg3.wiki/wiki/Inspector's_Memo)
-- [Scribbled Note (Last Light Inn)](https://bg3.wiki/wiki/Scribbled_Note_(Last_Light_Inn)), a traveller during Ketheric's Shar-following days notices something is awry
-- [Tollhouse Ledger (Reithwin)](https://bg3.wiki/wiki/Tollhouse_Ledger_(Reithwin)), a dwindling record of traders passing through the town
-- [Unsigned Trade Visa](https://bg3.wiki/wiki/Unsigned_Trade_Visa)
+- [BAN LIST](../items/books/ban-list.md), Gerringothe is listed as banned from the Waning Moon distillery
+- [Gerringothe's Logbook](../items/books/gerringothes-logbook.md)
+- [Heavy Book](../items/books/heavy-book.md), a teller is surprised when Gerringothe appreciates something besides "the cold clink of gold."
+- [Inspector's Memo](../items/books/inspectors-memo.md)
+- [Scribbled Note (Last Light Inn)](../items/books/scribbled-note-last-light-inn.md), a traveller during Ketheric's Shar-following days notices something is awry
+- [Tollhouse Ledger (Reithwin)](../items/books/tollhouse-ledger-reithwin.md), a dwindling record of traders passing through the town
+- [Unsigned Trade Visa](../items/books/unsigned-trade-visa.md)
 
 ## Notes and references
 

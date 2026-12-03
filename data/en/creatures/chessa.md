@@ -41,21 +41,21 @@ Female
 
 ### Faction
 
-[Gur](https://bg3.wiki/wiki/Gur)
+[Gur](../lore/gur.md)
 
 ### Family
 
-[Gandrel](https://bg3.wiki/wiki/Gandrel) *(father)*<br>[Kass](https://bg3.wiki/wiki/Kass) *(sister)*
+[Gandrel](gandrel.md) *(father)*<br>[Kass](kass.md) *(sister)*
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
@@ -117,13 +117,13 @@ Female
 
 ## Conditions
 
-- [**Eternally Bound**](https://bg3.wiki/wiki/Eternally_Bound)Immune to all damage
+- [**Eternally Bound**](../conditions/eternally-bound.md)Immune to all damage
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Explorer Difficulty Stats
 
@@ -177,13 +177,13 @@ Female
 
 ## Conditions
 
-- [**Eternally Bound**](https://bg3.wiki/wiki/Eternally_Bound)Immune to all damage
+- [**Eternally Bound**](../conditions/eternally-bound.md)Immune to all damage
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Tactician Difficulty Stats
 
@@ -237,13 +237,13 @@ Female
 
 ## Conditions
 
-- [**Eternally Bound**](https://bg3.wiki/wiki/Eternally_Bound)Immune to all damage
+- [**Eternally Bound**](../conditions/eternally-bound.md)Immune to all damage
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Technical
 
@@ -267,7 +267,7 @@ Female
 
 `None`
 
-**Chessa** is an Undead Vampire Spawn who is imprisoned in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon). She is one of the children recently kidnapped from the [Gur](https://bg3.wiki/wiki/Gur) by [Astarion](https://bg3.wiki/wiki/Astarion) and forcibly turned into a vampire spawn.
+**Chessa** is an Undead Vampire Spawn who is imprisoned in [Cazador's Dungeon](../locations/cazadors-dungeon.md). She is one of the children recently kidnapped from the [Gur](../lore/gur.md) by [Astarion](astarion.md) and forcibly turned into a vampire spawn.
 
 > “ I'm sorry. It's the hunger... If you were to free us... there's no knowing what we'll do. „
 
@@ -277,7 +277,7 @@ Female
 
 ### Act Three
 
-As the party members progress through [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon), they can pass a prison containing Vampire spawn of varying ages, including [Sebastian](https://bg3.wiki/wiki/Sebastian). When spoken to, Chessa comments she smells fresh flesh, and tells herself to snap out of it as the urges from being a vampire spawn begin to take hold. She then asks the party to have mercy and put her and the other children down, as the hunger is becoming too much.
+As the party members progress through [Cazador's Dungeon](../locations/cazadors-dungeon.md), they can pass a prison containing Vampire spawn of varying ages, including [Sebastian](sebastian.md). When spoken to, Chessa comments she smells fresh flesh, and tells herself to snap out of it as the urges from being a vampire spawn begin to take hold. She then asks the party to have mercy and put her and the other children down, as the hunger is becoming too much.
 
 If playing as Astarion, Chessa reacts strongly to his presence as he is the one who captured her and brought her and the other children to Cazador. Astarion can tell Chessa he will free her, but she is still suspicious and asks why. Astarion can then convince her by passing a check:
 
@@ -294,37 +294,37 @@ If playing as Astarion, Chessa reacts strongly to his presence as he is the one 
 
 Passing the check causes her to reveal that Cazador's staff unlocks the doors if the party did not already know. Otherwise, non-Astarion player characters can simply ask Chessa how to free the children, which results in her providing the information readily.
 
-If [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr) is defeated, Astarion can consume the souls of all vampire spawn or free them, the former resulting in Chessa's immediate death. If Chessa is freed, she can later be seen in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) with her father [Gandrel](https://bg3.wiki/wiki/Gandrel).
+If [Cazador Szarr](cazador-szarr.md) is defeated, Astarion can consume the souls of all vampire spawn or free them, the former resulting in Chessa's immediate death. If Chessa is freed, she can later be seen in the [Lower City Sewers](../locations/lower-city-sewers.md) with her father [Gandrel](gandrel.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Vampire_Spawn)) (Action)
+[Bite](../features/actions/bite-vampire-spawn.md) (Action)
 
-Sink your fangs into a target and [Sap](https://bg3.wiki/wiki/Blood-Sapped) its blood.
+Sink your fangs into a target and [Sap](../conditions/blood-sapped.md) its blood.
 
 Subsequent attacks that sap blood will further reduce the target's maximum hit points.
 
 - Melee: 1.5 m (5 ft)
 
-[Claws](https://bg3.wiki/wiki/Claws_(action)) (Action)
+[Claws](../features/actions/claws-action.md) (Action)
 
 Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Vampire_Spawn)) (Action)
+[Multiattack](../features/actions/multiattack-vampire-spawn.md) (Action)
 
-Aim multiple attacks at a target. Each attack deals 2d4 [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+Aim multiple attacks at a target. Each attack deals 2d4 [Slashing](../core-rules/damage-types/slashing.md) damage.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
 ## Related quests
 
-- [Call of the Blood](https://bg3.wiki/wiki/Call_of_the_Blood)
-- [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+- [Call of the Blood](../quests/call-of-the-blood.md)
+- [The Pale Elf](../quests/the-pale-elf.md)
 
 ## Idle banter
 
@@ -337,7 +337,7 @@ Aim multiple attacks at a target. Each attack deals 2d4 [Slashing](https://bg3.w
 -
   - **Vanja**: But I'm *really* hungry. It hurts.
 -
-  - **Chessa**: I know. Just - just try to hold on, all right? [My father](https://bg3.wiki/wiki/Gandrel) will come soon.
+  - **Chessa**: I know. Just - just try to hold on, all right? [My father](gandrel.md) will come soon.
 
 [2]
 

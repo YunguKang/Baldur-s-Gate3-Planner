@@ -29,11 +29,11 @@ wiki_categories:
 
 ### Family
 
-[Clovia Throaks](https://bg3.wiki/wiki/Clovia_Throaks) *(husband)*<br>[Gasper Throaks](https://bg3.wiki/wiki/Gasper_Throaks) *(son)*
+[Clovia Throaks](clovia-throaks.md) *(husband)*<br>[Gasper Throaks](gasper-throaks.md) *(son)*
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -43,15 +43,15 @@ Tailor
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -105,7 +105,7 @@ Tailor
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -155,7 +155,7 @@ Tailor
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -205,7 +205,7 @@ Tailor
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -229,9 +229,9 @@ Tailor
 
 `BG_Commoner`
 
-**Blarson Throaks** is a tailor in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) and the husband of [Clovia Throaks](https://bg3.wiki/wiki/Clovia_Throaks).
+**Blarson Throaks** is a tailor in [Baldur's Gate](../locations/baldurs-gate.md) and the husband of [Clovia Throaks](clovia-throaks.md).
 
-> “ It's [Clo's](https://bg3.wiki/wiki/Clovia_Throaks) favourite, [plum prosecco](https://bg3.wiki/wiki/Plum_Prosecco). I'd rather drink almost anything else, frankly. „
+> “ It's [Clo's](clovia-throaks.md) favourite, [plum prosecco](../lore/plum-prosecco.md). I'd rather drink almost anything else, frankly. „
 
 — Blarson Throaks
 
@@ -239,12 +239,12 @@ Tailor
 
 ### Act Three
 
-Blarson can be encountered drinking with his wife Clovia in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern), celebrating their son [Gasper Throaks](https://bg3.wiki/wiki/Gasper_Throaks) getting a job working security at the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry).
+Blarson can be encountered drinking with his wife Clovia in the [Elfsong Tavern](../locations/elfsong-tavern.md), celebrating their son [Gasper Throaks](gasper-throaks.md) getting a job working security at the [Steel Watch Foundry](../locations/steel-watch-foundry.md).
 
 When approached in the tavern, where Clovia mentions how happy they are that their son Gasper has finally found a 'proper' job. Blarson wishes that he could have taken over the family tailoring business, but Clovia remarks that he never had the patience for it.
 
-Since Gasper liked to hang out around the [Guildhall](https://bg3.wiki/wiki/Guildhall), Blarson feared him becoming a criminal so he was nevertheless glad that Clovia introduced Gasper to [Tamia Holzt](https://bg3.wiki/wiki/Tamia_Holzt), who straightened him out and gave him the job at the foundry.
+Since Gasper liked to hang out around the [Guildhall](../locations/guildhall.md), Blarson feared him becoming a criminal so he was nevertheless glad that Clovia introduced Gasper to [Tamia Holzt](tamia-holzt.md), who straightened him out and gave him the job at the foundry.
 
 ## Related literature
 
-- [Congratulations, Son!](https://bg3.wiki/wiki/Congratulations,_Son!)
+- [Congratulations, Son!](../items/books/congratulations-son.md)

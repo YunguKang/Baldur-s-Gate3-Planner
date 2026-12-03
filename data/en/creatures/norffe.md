@@ -39,21 +39,21 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -106,7 +106,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -156,7 +156,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -180,62 +180,62 @@ Male
 
 `Gold_Pocket_Random`
 
-**Chymist Norffe** is a [human](https://bg3.wiki/wiki/Human) who can be encountered in the [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) workshop in the [Lower City](https://bg3.wiki/wiki/Lower_City) of the [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), in [Act Three](https://bg3.wiki/wiki/Act_Three) of the game, while following through the quest [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys).
+**Chymist Norffe** is a [human](../races/human.md) who can be encountered in the [Felogyr's Fireworks](../locations/felogyrs-fireworks.md) workshop in the [Lower City](../locations/lower-city.md) of the [Baldur's Gate](../locations/baldurs-gate.md), in [Act Three](../quests/acts/act-three.md) of the game, while following through the quest [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md).
 
 ## Involvement
 
 ### Act Three
 
-Chymist Norffe can be found on the second floor of [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks). He is an assistant of [Tomboldt the Pallid](https://bg3.wiki/wiki/Tomboldt_the_Pallid), the head of the secret explosives' production that hides behind the veneer of the pyrotechnics shop.
+Chymist Norffe can be found on the second floor of [Felogyr's Fireworks](../locations/felogyrs-fireworks.md). He is an assistant of [Tomboldt the Pallid](tomboldt-the-pallid.md), the head of the secret explosives' production that hides behind the veneer of the pyrotechnics shop.
 
-Norffe works in the main laboratory, guarded by [Fist of Bane Hyrriet](https://bg3.wiki/wiki/Hyrriet) and [Fist of Bane Volgu Drak](https://bg3.wiki/wiki/Volgu_Drak).
+Norffe works in the main laboratory, guarded by [Fist of Bane Hyrriet](hyrriet.md) and [Fist of Bane Volgu Drak](volgu-drak.md).
 
-As the second floor of Felogyr's Fireworks is considered a restricted area, Chymist Norffe, along with other laboratory workers and guards, becomes hostile immediately upon seeing any party member there, or if he is spoken with. Also he joins the fight as soon as he notices any commotion, siding with other followers of [Bane](https://bg3.wiki/wiki/Bane_(deity)).
+As the second floor of Felogyr's Fireworks is considered a restricted area, Chymist Norffe, along with other laboratory workers and guards, becomes hostile immediately upon seeing any party member there, or if he is spoken with. Also he joins the fight as soon as he notices any commotion, siding with other followers of [Bane](bane-deity.md).
 
 ## Related quests
 
-- [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys)
+- [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md)
 
 ## Combat
 
 ### Attacks and actions
 
-[Acid Splash](https://bg3.wiki/wiki/Acid_Splash) (Action)
+[Acid Splash](../spells/level-0/acid-splash.md) (Action)
 
 Throw a bubble of acid that damages each creature it hits.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow) (Action + Level 2 Spell Slot)
+[Melf's Acid Arrow](../spells/level-2/melfs-acid-arrow.md) (Action + Level 2 Spell Slot)
 
-Shoot a green arrow that bursts in a spray of acid. Deals 4d4 [Acid](https://bg3.wiki/wiki/Acid) damage immediately and 2d4 [Acid](https://bg3.wiki/wiki/Acid) damage at the end of the target's next turn.
+Shoot a green arrow that bursts in a spray of acid. Deals 4d4 [Acid](../core-rules/damage-types/acid.md) damage immediately and 2d4 [Acid](../core-rules/damage-types/acid.md) damage at the end of the target's next turn.
 
 If the spell misses, the target still takes half the initial damage, but no damage at the end of its next turn.
 
 - Range: 18 m (60 ft)
 
-[Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) (Action + Level 1 Spell Slot)
+[Ray of Sickness](../spells/level-1/ray-of-sickness.md) (Action + Level 1 Spell Slot)
 
-Possibly [Poisons](https://bg3.wiki/wiki/Poisoned) the target.
+Possibly [Poisons](../conditions/poisoned.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
+- [Dagger](../equipment/weapons/dagger.md)
 
 ## Idle banter
 
-Norffe will occasionally chat with [Limeburn Sphagwood](https://bg3.wiki/wiki/Limeburn_Sphagwood) while working:
+Norffe will occasionally chat with [Limeburn Sphagwood](limeburn-sphagwood.md) while working:
 
 [1]
 

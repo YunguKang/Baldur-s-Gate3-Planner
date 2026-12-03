@@ -27,7 +27,7 @@ wiki_categories:
 
 # Ketheric Thorm
 
-| Overview | [Combat](https://bg3.wiki/wiki/Ketheric_Thorm/Combat) |
+| Overview | [Combat](ketheric-thorm-combat.md) |
 |---|---|
 
 ## Ketheric Thorm
@@ -46,11 +46,11 @@ Male
 
 ### Family
 
-[Melodia Thorm](https://bg3.wiki/wiki/Melodia_Thorm) (wife, deceased)<br>[Malus Thorm](malus-thorm.md) (uncle)[2]<br>[Gerringothe Thorm](gerringothe-thorm.md)[3]<br>[Thisobald Thorm](thisobald-thorm.md)[4]<br>[Isobel Thorm](isobel.md) (daughter)
+[Melodia Thorm](melodia-thorm.md) (wife, deceased)<br>[Malus Thorm](malus-thorm.md) (uncle)[2]<br>[Gerringothe Thorm](gerringothe-thorm.md)[3]<br>[Thisobald Thorm](thisobald-thorm.md)[4]<br>[Isobel Thorm](isobel.md) (daughter)
 
 ### Hometown
 
-[Moonrise Towers](../locations/moonrise-towers.md)<br>[Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) (former)
+[Moonrise Towers](../locations/moonrise-towers.md)<br>[Reithwin Town](../locations/reithwin-town.md) (former)
 
 ## Stats
 
@@ -76,7 +76,7 @@ Male
 
 ### Deity
 
-[Selûne](selune.md) / [Shar](shar.md) / [Myrkul](https://bg3.wiki/wiki/Myrkul)
+[Selûne](selune.md) / [Shar](shar.md) / [Myrkul](myrkul.md)
 
 ## Technical
 
@@ -128,7 +128,7 @@ Male
 
 `SCL_Ketheric`
 
-General **Ketheric Thorm**[5] is an [Undead](../races/undead.md) with elven ancestry and appearance,[1] the Chosen of [Myrkul](https://bg3.wiki/wiki/Myrkul), and one of the leaders of the enigmatic [Cult of the Absolute](../unsorted/absolute.md). He serves as one of the main antagonists in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
+General **Ketheric Thorm**[5] is an [Undead](../races/undead.md) with elven ancestry and appearance,[1] the Chosen of [Myrkul](myrkul.md), and one of the leaders of the enigmatic [Cult of the Absolute](../unsorted/absolute.md). He serves as one of the main antagonists in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Our darling will live again. What kind of man would I be if I didn't raze the world entire for her sake? „
 
@@ -136,13 +136,13 @@ General **Ketheric Thorm**[5] is an [Undead](../races/undead.md) with elven ance
 
 ## Overview
 
-Once the governor of [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town), personal tragedy, loss and grief drove him down the path of darkness and violence, the eventual result of which was his defeat in battle a century ago by the combined forces of the [Harpers](https://bg3.wiki/wiki/Harpers) and druids of the [Emerald Grove](../locations/emerald-grove.md). Now, risen from the grave to lead the Absolute's forces as their general, he seeks to destroy [Baldur's Gate](../locations/baldurs-gate.md), spread the cult of the Absolute, and have his daughter [Isobel](isobel.md) with him once again.
+Once the governor of [Reithwin Town](../locations/reithwin-town.md), personal tragedy, loss and grief drove him down the path of darkness and violence, the eventual result of which was his defeat in battle a century ago by the combined forces of the [Harpers](../lore/harpers.md) and druids of the [Emerald Grove](../locations/emerald-grove.md). Now, risen from the grave to lead the Absolute's forces as their general, he seeks to destroy [Baldur's Gate](../locations/baldurs-gate.md), spread the cult of the Absolute, and have his daughter [Isobel](isobel.md) with him once again.
 
 ### Background
 
 Risen from the grave a hundred years after the events that led to his downfall, Ketheric Thorm serves as the main antagonist of [Act Two](../quests/acts/act-two.md) of the game, after being introduced during [Act One](../quests/acts/act-one.md) through dialogue and in-game notes first. As the party members search for ways to cure their tadpole situation, many clues point towards [Moonrise Towers](../locations/moonrise-towers.md) and Ketheric himself and the party eventually must bring him down in order to rid the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) from its [curse](../lore/shadow-curse.md).
 
-By exploring Moonrise Towers, through subsequent battle with him, and later exploring the [Illithid colony](../locations/mind-flayer-colony.md) under the stronghold, an elaborate conspiracy behind the tadpoles in the party members's heads is unveiled. Ketheric's alliance with [Enver Gortash](enver-gortash.md) and [Orin the Red](orin.md) is also exposed, along with his plans to secure all three [Netherstones](https://bg3.wiki/wiki/Netherstone) for himself.[6] Also, during the fight against him it is revealed that it was [Myrkul](https://bg3.wiki/wiki/Myrkul) who brought Ketheric back from the dead.
+By exploring Moonrise Towers, through subsequent battle with him, and later exploring the [Illithid colony](../locations/mind-flayer-colony.md) under the stronghold, an elaborate conspiracy behind the tadpoles in the party members's heads is unveiled. Ketheric's alliance with [Enver Gortash](enver-gortash.md) and [Orin the Red](orin.md) is also exposed, along with his plans to secure all three [Netherstones](https://bg3.wiki/wiki/Netherstone) for himself.[6] Also, during the fight against him it is revealed that it was [Myrkul](myrkul.md) who brought Ketheric back from the dead.
 
 ### Gameplay
 
@@ -151,7 +151,7 @@ By exploring Moonrise Towers, through subsequent battle with him, and later expl
 - Fighting him is required in order to obtain his Netherstone and proceed with the story.
 - In combat, he is most similar to an [Oathbreaker](../classes/subclasses/oathbreaker.md) [paladin](../classes/paladin.md),[7] able to cast a form of Smite with his attacks, as well as having access to Aura spells and able to raise Undead minions.
 - Despite his status as a boss, Ketheric can still be disarmed, knocked prone or affected by other types of weapon abilities.
-- True to his skill as a general, Ketheric commands his allies to focus their attacks on targets he deems especially troublesome via [Deadly Orders](https://bg3.wiki/wiki/Deadly_Orders).
+- True to his skill as a general, Ketheric commands his allies to focus their attacks on targets he deems especially troublesome via [Deadly Orders](../features/actions/deadly-orders.md).
 - The outcome of the quests relating to the [Nightsong](aylin.md), as well as dialogue checks, can influence the encounters with him.
 
 ## Description
@@ -160,19 +160,19 @@ By exploring Moonrise Towers, through subsequent battle with him, and later expl
 
 Ketheric has a severe, weathered look - his face marked by age and a permanent scowl. He wears a plain circlet adorned with the skull of Myrkul, and a richly detailed suit of armor which clearly identifies him as the Chosen of the Lord of Bones. His Netherstone rests securely in an ornate golden cage on his chest armour. Ketheric's straight gray hair is tucked neatly behind his slightly pointed ears. A thick, full beard connects to his hair, which suggests he has only partly elven ancestry (according to the Forgotten Realms lore elves, unlike half-elves, cannot grow facial hair).[8]
 
-Despite this, in the first vision imposed upon the party by the [Absolute](the-netherbrain.md) near the [Goblin Camp](../locations/goblin-camp.md), the Narrator calls him "a mighty elf" among the Chosen Three. The [Elder Rothé](https://bg3.wiki/wiki/Elder_Roth%C3%A9) in [Grymforge](../locations/grymforge.md), if spoken to via [Speak with Animals](../spells/level-1/speak-with-animals.md), also describes him in the same words. Companions' comments on murals surrounding Isobel's grave inside the Thorm Mausoleum (where the key points of Ketheric's story are depicted), too, refer to him as an elf.
+Despite this, in the first vision imposed upon the party by the [Absolute](the-netherbrain.md) near the [Goblin Camp](../locations/goblin-camp.md), the Narrator calls him "a mighty elf" among the Chosen Three. The [Elder Rothé](elder-rothe.md) in [Grymforge](../locations/grymforge.md), if spoken to via [Speak with Animals](../spells/level-1/speak-with-animals.md), also describes him in the same words. Companions' comments on murals surrounding Isobel's grave inside the Thorm Mausoleum (where the key points of Ketheric's story are depicted), too, refer to him as an elf.
 
 Presumably, Ketheric was first planned to be an Elf but was later changed to half-elf, and the (likely) erroneous mentionings as an elf are oversights by the developers.[9]
 
 ### Personality
 
-Though best described as a man tormented and utterly transformed by grief[10], his daughter [Isobel](isobel.md) speaks of a loving, doting father while she was growing up, one who had the admiration of his subjects for being just and fair, full of love for his [wife](https://bg3.wiki/wiki/Melodia_Thorm) who he adored more than anyone else. Tragedy, however, would turn him into a bitter, wrathful man, willing to cleanse Reithwin from any Selûnites to spite the [Moonmaiden](selune.md) for abandoning him.
+Though best described as a man tormented and utterly transformed by grief[10], his daughter [Isobel](isobel.md) speaks of a loving, doting father while she was growing up, one who had the admiration of his subjects for being just and fair, full of love for his [wife](melodia-thorm.md) who he adored more than anyone else. Tragedy, however, would turn him into a bitter, wrathful man, willing to cleanse Reithwin from any Selûnites to spite the [Moonmaiden](selune.md) for abandoning him.
 
 Whatever the man he once was, the Ketheric the party encounters is a callous one, evident by his dismissal of [Minthara](minthara.md) and the goblins, ordering their torture and execution for failing him. Though courteous when needed, he will quickly condemn the party to death should they defy his orders. Above all, however, he is ruthless and relentless [11] in his pursuits, willing to burn the entire world just to be reunited with his daughter.[12]
 
-Though his loss and anguish moved him to change his patron god twice in search of relief, he proved to be an ardent believer of each while serving them: for Selûne, he built Moonrise Towers in her honour, for [Shar](shar.md), he built a [grand temple](../locations/gauntlet-of-shar.md) under town in her name and for [Myrkul](https://bg3.wiki/wiki/Myrkul), he amassed a great army ready to raze Baldur's Gate to the ground.
+Though his loss and anguish moved him to change his patron god twice in search of relief, he proved to be an ardent believer of each while serving them: for Selûne, he built Moonrise Towers in her honour, for [Shar](shar.md), he built a [grand temple](../locations/gauntlet-of-shar.md) under town in her name and for [Myrkul](myrkul.md), he amassed a great army ready to raze Baldur's Gate to the ground.
 
-Through it all, he kept [a note from Isobel](https://bg3.wiki/wiki/Crumpled_Note) close to him, showing that deep down a small part of him still remembers the man he once was.
+Through it all, he kept [a note from Isobel](../items/books/crumpled-note.md) close to him, showing that deep down a small part of him still remembers the man he once was.
 
 ## History
 
@@ -182,7 +182,7 @@ Through it all, he kept [a note from Isobel](https://bg3.wiki/wiki/Crumpled_Note
 
 ### Governor of Reithwin
 
-A devout worshipper of [Selûne](selune.md), Thorm lived with his wife [Melodia](https://bg3.wiki/wiki/Melodia_Thorm) and daughter [Isobel](isobel.md) near the [town of Reithwin](https://bg3.wiki/wiki/Reithwin_Town) as governor of the region. Such was his devotion to the Moonmaiden that he would commission a local mason, [Morfred](https://bg3.wiki/wiki/Infernal_Mason), to construct a grand bastion in her honour: [Moonrise Towers](../locations/moonrise-towers.md).
+A devout worshipper of [Selûne](selune.md), Thorm lived with his wife [Melodia](melodia-thorm.md) and daughter [Isobel](isobel.md) near the [town of Reithwin](../locations/reithwin-town.md) as governor of the region. Such was his devotion to the Moonmaiden that he would commission a local mason, [Morfred](infernal-mason.md), to construct a grand bastion in her honour: [Moonrise Towers](../locations/moonrise-towers.md).
 
 Yet disaster struck the Thorm family when Melodia passed away, leaving Ketheric to raise their daughter alone.[13] With a child in his care, Ketheric persevered, and though doubts plagued his mind, he kept the Selûnite ways. As Isobel grew older, their happy years had a sour note: he disapproved of a budding relationship between his daughter and an immortal [Aasimar](../races/aasimar.md) visiting the town, [Dame Aylin](aylin.md), daughter of Selûne.
 
@@ -192,15 +192,15 @@ The conflict would be cut short, however, as tragedy would befall Ketheric once 
 
 Grief-stricken and unable to cope with his loss, Ketheric Thorm renounced the worship of the [Moonmaiden](selune.md) and turned to [Shar](shar.md), the Lady of Loss.[15][16]
 
-Moonrise Towers, once a bastion of Light, turned into a symbol of darkness and grief; Thorm systematically erased all Selûnite trace of the town, forcing all believers of the Moonmaiden to convert to Shar, flee, or die.[17] Those who remained devout to Selûne did so in secret, arranging a [fledgling resistance](https://bg3.wiki/wiki/Investigate_the_Sel%C3%BBnite_Resistance) even as Sharran spies began to infiltrate their gathering places.[18]
+Moonrise Towers, once a bastion of Light, turned into a symbol of darkness and grief; Thorm systematically erased all Selûnite trace of the town, forcing all believers of the Moonmaiden to convert to Shar, flee, or die.[17] Those who remained devout to Selûne did so in secret, arranging a [fledgling resistance](../quests/investigate-the-selunite-resistance.md) even as Sharran spies began to infiltrate their gathering places.[18]
 
 In Ketheric's downward spiral into darkness, Shar compelled him to build an army of Dark Justiciars beneath his home town in order to cleanse the world of Light. Ketheric lured Isobel's lover, Aylin, whom he had once quarreled with under [Selûne](selune.md), and trapped her in a prison. He had the immortal demigod serve as a perpetual sacrifice for Dark Justiciar initiates – a design of his closest confidante, the necromancer [Balthazar](balthazar.md).[19][20]
 
-As terror gripped the town he had previously served so faithfully, the [Harpers](https://bg3.wiki/wiki/Harpers), a loose organization that roots out villainy, saw that Ketheric had committed "Murder, Slavery, and Desecration of Temples Most Holy." They began to seek an alliance to end his reign.[21]
+As terror gripped the town he had previously served so faithfully, the [Harpers](../lore/harpers.md), a loose organization that roots out villainy, saw that Ketheric had committed "Murder, Slavery, and Desecration of Temples Most Holy." They began to seek an alliance to end his reign.[21]
 
-Reithwin soon became the site of a wintertime battle between Ketheric's army and the combined forces of the [Harpers](https://bg3.wiki/wiki/Harpers) and [druids](../classes/druid.md) of the [Emerald Enclave](https://forgottenrealms.fandom.com/wiki/Emerald_Enclave).[22] Ketheric's Justiciars repelled the combined forces, and the Harpers [unsuccessfully attempted surrender](https://bg3.wiki/wiki/Letter_of_Surrender). [23] All the while a [devil's bargain](https://bg3.wiki/wiki/Mason's_Log) was struck with [Raphael](https://bg3.wiki/wiki/Raphael) beneath the town by the Selûnite-in-secret [Morfred](https://bg3.wiki/wiki/Infernal_Mason) as well as [Yurgir](https://bg3.wiki/wiki/Yurgir) and his [merregons](https://bg3.wiki/wiki/Merregon_Legionnaire); they then worked to annihilate Ketheric's Dark Justiciar army.
+Reithwin soon became the site of a wintertime battle between Ketheric's army and the combined forces of the [Harpers](../lore/harpers.md) and [druids](../classes/druid.md) of the [Emerald Enclave](https://forgottenrealms.fandom.com/wiki/Emerald_Enclave).[22] Ketheric's Justiciars repelled the combined forces, and the Harpers [unsuccessfully attempted surrender](../items/books/letter-of-surrender.md). [23] All the while a [devil's bargain](../items/books/masons-log.md) was struck with [Raphael](raphael.md) beneath the town by the Selûnite-in-secret [Morfred](infernal-mason.md) as well as [Yurgir](yurgir.md) and his [merregons](merregon-legionnaire.md); they then worked to annihilate Ketheric's Dark Justiciar army.
 
-In the end, the Sharran army was defeated, [virtually all Dark Justiciars were slain](https://bg3.wiki/wiki/Break_Yurgir's_Contract), and finally Ketheric himself perished [24]. And yet, before the final blow was struck and his defeat was sealed, he unleashed a [Shadow Curse](../lore/shadow-curse.md) upon the land - a curse that would persist long after his demise, afflicting all battle survivors and any remaining inhabitants who did not flee. His body was later buried in the [Thorm Mausoleum](https://bg3.wiki/wiki/Thorm_Mausoleum).
+In the end, the Sharran army was defeated, [virtually all Dark Justiciars were slain](../quests/break-yurgirs-contract.md), and finally Ketheric himself perished [24]. And yet, before the final blow was struck and his defeat was sealed, he unleashed a [Shadow Curse](../lore/shadow-curse.md) upon the land - a curse that would persist long after his demise, afflicting all battle survivors and any remaining inhabitants who did not flee. His body was later buried in the [Thorm Mausoleum](https://bg3.wiki/wiki/Thorm_Mausoleum).
 
 ### Chosen of Myrkul
 
@@ -208,13 +208,13 @@ In the end, the Sharran army was defeated, [virtually all Dark Justiciars were s
 
 — Ketheric Thorm
 
-More than a hundred years later, Thorm would be brought back from the dead by [Myrkul](https://bg3.wiki/wiki/Myrkul) as General Ketheric Thorm. The God of Death tasked the general to form an alliance with the apostles of the other two of the [Dead Three](https://bg3.wiki/wiki/Dead_Three) and bring death to the world, offering in payment the resurrection of Ketheric's daughter Isobel.
+More than a hundred years later, Thorm would be brought back from the dead by [Myrkul](myrkul.md) as General Ketheric Thorm. The God of Death tasked the general to form an alliance with the apostles of the other two of the [Dead Three](../lore/deities/dead-three.md) and bring death to the world, offering in payment the resurrection of Ketheric's daughter Isobel.
 
 After reviving his daughter with help of Balthazar, Ketheric's plan at a family reunion failed: when the revived Isobel saw his broken visage, she fled into the darkness, protected by her goddess Selûne. The town had been ravaged by Ketheric's death rattle, the Shadow Curse. Looming over the town for a century, all within had either died outright from it or been twisted into horrific monsters.
 
 Undeterred, empowered by Myrkul, and granted immortality by the Nightsong, Ketheric began amassing an army of followers of the [Absolute](../unsorted/absolute.md) in order to march to Baldur's Gate and sow destruction.
 
-Tasked with the recovery of the mysterious artifact, the only object capable of thwarting the [Dead Three's](https://bg3.wiki/wiki/Dead_Three) plans, he ultimately fails and falls at the hands of the party.[25]
+Tasked with the recovery of the mysterious artifact, the only object capable of thwarting the [Dead Three's](../lore/deities/dead-three.md) plans, he ultimately fails and falls at the hands of the party.[25]
 
 ## Involvement
 
@@ -242,7 +242,7 @@ Minthara
 
 if any of them are still alive. Should Minthara be alive, he sends her to the dungeons to be punished, before ordering for the goblins to be killed.
 
-Outraged, [Drenn](https://bg3.wiki/wiki/Drenn) insults Ketheric, snatches a [halberd](../equipment/weapons/halberd.md) from a guard, and hurls it into Ketheric's chest. The immortal general rips the weapon from his chest and drops it in front of Drenn, challenging and daring her to "try again". Drenn strikes him in the neck, to no avail, and he smashes Drenn's spine with his bare hands, killing her. Ketheric then leaves the hall, instructing Z'rell to leave the fate of the remaining goblins to the player character's "particular creative genius."
+Outraged, [Drenn](drenn.md) insults Ketheric, snatches a [halberd](../equipment/weapons/halberd.md) from a guard, and hurls it into Ketheric's chest. The immortal general rips the weapon from his chest and drops it in front of Drenn, challenging and daring her to "try again". Drenn strikes him in the neck, to no avail, and he smashes Drenn's spine with his bare hands, killing her. Ketheric then leaves the hall, instructing Z'rell to leave the fate of the remaining goblins to the player character's "particular creative genius."
 
 Ketheric moves to the rooftop of Moonrise Towers with orders not to disturb him under any circumstances. Although the party can visit him before the finale by sneaking into the rooftop, he is - if spoken with here - furious they did not wait as instructed and turns hostile. Remaining immortal at this point, he cannot be defeated.
 
@@ -252,7 +252,7 @@ While speaking to characters such as [Jaheira](jaheira.md), [Z'rell](zrell.md), 
 
 After killing or saving [Aylin](aylin.md), the party must confront Ketheric during the assault on [Moonrise Towers](../locations/moonrise-towers.md). This grants the [Top of the Ladder](../backgrounds/noble.md) inspiration to party members with the [Noble](../backgrounds/noble.md) background.
 
-The party have the opportunity to make Ketheric see reason, by invoking [Melodia's memory](https://bg3.wiki/wiki/Letter_to_Ketheric), or [intimidating](../core-rules/skills/intimidation.md) him into submission[26]. Doing so grants the [Eclipse of the Heart](../backgrounds/entertainer.md) inspiration to party members with the [Entertainer](../backgrounds/entertainer.md) background.
+The party have the opportunity to make Ketheric see reason, by invoking [Melodia's memory](../items/books/letter-to-ketheric.md), or [intimidating](../core-rules/skills/intimidation.md) him into submission[26]. Doing so grants the [Eclipse of the Heart](../backgrounds/entertainer.md) inspiration to party members with the [Entertainer](../backgrounds/entertainer.md) background.
 
 Whether or not Aylin is alive to interrupt the conversation, Ketheric concludes he has come too far to stop now and attacks the party upon discovering they have been in possession of the [Prism](../items/other/mysterious-artefact.md) all along.
 
@@ -260,100 +260,100 @@ Once his health drops below 40%, Ketheric flees down into the [Mind Flayer Colon
 
 If, however, the party chose to let Balthazar take Aylin in the Shadowfell and helped abduct Isobel, the fight at the top of the tower is skipped. Should Isobel be dead, he recounts his life story, and his sacrifices, blaming the party for her death, but not punishing them, as he wishes to keep up the façade of the Absolute's judgement. The party is instead taken prisoner in the Mind Flayer Colony, where Balthazar is tasked with transforming them into zombies and retrieving the Artefact. It is then necessary to break out of the pods and defeat Balthazar to continue.
 
-Eventually, the party find Ketheric having a conversation with [Enver Gortash](enver-gortash.md) and [Orin the Red](orin.md), revealing the true form of the Absolute. Gortash and Orin depart for Baldur's Gate, leaving Ketheric behind to deal with the party. Once he is defeated, the last portion of the fight will begin, this time against the [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul).
+Eventually, the party find Ketheric having a conversation with [Enver Gortash](enver-gortash.md) and [Orin the Red](orin.md), revealing the true form of the Absolute. Gortash and Orin depart for Baldur's Gate, leaving Ketheric behind to deal with the party. Once he is defeated, the last portion of the fight will begin, this time against the [Apostle of Myrkul](apostle-of-myrkul.md).
 
-If the party succeeds the persuasion check against Ketheric Thorm, he then yields the fight but instead of accepting redemption, he succumbs to despair at the last moment when the [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul) presence is felt. He ultimately commits suicide and thus skips his part in the fight. [Aylin](aylin.md) is still caged after this.
+If the party succeeds the persuasion check against Ketheric Thorm, he then yields the fight but instead of accepting redemption, he succumbs to despair at the last moment when the [Apostle of Myrkul](apostle-of-myrkul.md) presence is felt. He ultimately commits suicide and thus skips his part in the fight. [Aylin](aylin.md) is still caged after this.
 
-If asking Ketheric to repent by passing multiple Persuasion and / or Intimidation checks, both atop Moonrise Towers *and* in the Mind Flayer Colony, then the *first half* of his fight in the Mind Flayer Colony is skipped as he gives himself to Myrkul. Once the Apostle of Myrkul is defeated, Ketheric returns to humanoid form and mutters his daughter's name one last time before collapsing dead. After his death, [his Netherstone](https://bg3.wiki/wiki/Ketheric's_Netherstone) is taken from his corpse by the party. The inspiration [Lesser of the Three](../backgrounds/haunted-one.md) is granted to party members with the [Haunted One](../backgrounds/haunted-one.md) background for killing the Apostle of Myrkul.
+If asking Ketheric to repent by passing multiple Persuasion and / or Intimidation checks, both atop Moonrise Towers *and* in the Mind Flayer Colony, then the *first half* of his fight in the Mind Flayer Colony is skipped as he gives himself to Myrkul. Once the Apostle of Myrkul is defeated, Ketheric returns to humanoid form and mutters his daughter's name one last time before collapsing dead. After his death, [his Netherstone](../items/other/ketherics-netherstone.md) is taken from his corpse by the party. The inspiration [Lesser of the Three](../backgrounds/haunted-one.md) is granted to party members with the [Haunted One](../backgrounds/haunted-one.md) background for killing the Apostle of Myrkul.
 
 ## Combat
 
-> Main article: [Ketheric Thorm/Combat](https://bg3.wiki/wiki/Ketheric_Thorm/Combat)
+> Main article: [Ketheric Thorm/Combat](ketheric-thorm-combat.md)
 
 Ketheric serves as the main antagonist of Act 2 of the game and must be fought thrice in it. His defeat marks the end of the act and allows the party to proceed to their next and final destination: Baldur's Gate.
 
 ### Loot
 
-- [Crumpled Note](https://bg3.wiki/wiki/Crumpled_Note)
+- [Crumpled Note](../items/books/crumpled-note.md)
 - [Flail of Myrkul](../equipment/weapons/flail-of-myrkul.md) [27]
-- [Ketheric's Netherstone](https://bg3.wiki/wiki/Ketheric's_Netherstone)
-- [Ketheric's Shield](https://bg3.wiki/wiki/Ketheric's_Shield)
+- [Ketheric's Netherstone](../items/other/ketherics-netherstone.md)
+- [Ketheric's Shield](../equipment/shields/ketherics-shield.md)
 - [Ketheric's Warhammer](../equipment/weapons/ketherics-warhammer.md)
 - [Reaper's Embrace](../equipment/armour/reapers-embrace.md)
-- [Supply Pack](https://bg3.wiki/wiki/Supply_Pack)
+- [Supply Pack](../items/consumables/supply-pack.md)
 
 ## Related Quests
 
 - [Capture Isobel the Selûnite Cleric](../quests/capture-isobel-the-selunite-cleric.md)
-- [Decide Minthara's Fate](https://bg3.wiki/wiki/Decide_Minthara's_Fate)
-- [Defeat Ketheric Thorm](https://bg3.wiki/wiki/Defeat_Ketheric_Thorm)
+- [Decide Minthara's Fate](../quests/decide-mintharas-fate.md)
+- [Defeat Ketheric Thorm](../quests/defeat-ketheric-thorm.md)
 - [Find Ketheric Thorm's Relic](../quests/find-ketheric-thorms-relic.md)
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
 
 ## Related literature
 
 ### Act 1
 
-- [Druid Notebook](https://bg3.wiki/wiki/Druid_Notebook)
-- [Personal Account](https://bg3.wiki/wiki/Personal_Account)
-- [Scroll of Evidence](https://bg3.wiki/wiki/Scroll_of_Evidence)[28]
-- [Undelivered Letter](https://bg3.wiki/wiki/Undelivered_Letter)
+- [Druid Notebook](../items/books/druid-notebook.md)
+- [Personal Account](../items/other/personal-account.md)
+- [Scroll of Evidence](../items/books/scroll-of-evidence.md)[28]
+- [Undelivered Letter](../items/books/undelivered-letter.md)
 
 ### Act 2
 
-- [Beheading the Bitterroots](https://bg3.wiki/wiki/Beheading_the_Bitterroots)
-- [Damaged Journal](https://bg3.wiki/wiki/Damaged_Journal)
-- [Dark Justiciar's Journal](https://bg3.wiki/wiki/Dark_Justiciar's_Journal)
-- [Graveyard Diary](https://bg3.wiki/wiki/Graveyard_Diary)[29]
-- [Halfred's Note](https://bg3.wiki/wiki/Halfred's_Note)
-- [Innkeeper's Journal](https://bg3.wiki/wiki/Innkeeper's_Journal)[30]
-- [Journal Log of True Soul Korliss](https://bg3.wiki/wiki/Journal_Log_of_True_Soul_Korliss)
-- [Letter of Surrender](https://bg3.wiki/wiki/Letter_of_Surrender)
-- [Letter to Ketheric](https://bg3.wiki/wiki/Letter_to_Ketheric)[31]
-- [Madeline's Ledger](https://bg3.wiki/wiki/Madeline's_Ledger)
-- [Mason's Log](https://bg3.wiki/wiki/Mason's_Log)[32]
-- [Missive from Gortash](https://bg3.wiki/wiki/Missive_from_Gortash)[33]
-- [Notice (Malus Thorm)](https://bg3.wiki/wiki/Notice_(Malus_Thorm))
-- [Olam's Journal](https://bg3.wiki/wiki/Olam's_Journal)[34]
-- [Prisoner's Journal](https://bg3.wiki/wiki/Prisoner's_Journal)
-- [Recruiting Gnolls](https://bg3.wiki/wiki/Recruiting_Gnolls)
-- [Sharran Registry](https://bg3.wiki/wiki/Sharran_Registry)
-- [Stained Book (Thorm Mausoleum)](https://bg3.wiki/wiki/Stained_Book_(Thorm_Mausoleum))
-- [Suelto's Ethics of War](https://bg3.wiki/wiki/Suelto's_Ethics_of_War)[35]
+- [Beheading the Bitterroots](../items/books/beheading-the-bitterroots.md)
+- [Damaged Journal](../items/books/damaged-journal.md)
+- [Dark Justiciar's Journal](../items/books/dark-justiciars-journal.md)
+- [Graveyard Diary](../items/books/graveyard-diary.md)[29]
+- [Halfred's Note](../items/books/halfreds-note.md)
+- [Innkeeper's Journal](../items/books/innkeepers-journal.md)[30]
+- [Journal Log of True Soul Korliss](../items/books/journal-log-of-true-soul-korliss.md)
+- [Letter of Surrender](../items/books/letter-of-surrender.md)
+- [Letter to Ketheric](../items/books/letter-to-ketheric.md)[31]
+- [Madeline's Ledger](../items/books/madelines-ledger.md)
+- [Mason's Log](../items/books/masons-log.md)[32]
+- [Missive from Gortash](../items/books/missive-from-gortash.md)[33]
+- [Notice (Malus Thorm)](../items/books/notice-malus-thorm.md)
+- [Olam's Journal](../items/books/olams-journal.md)[34]
+- [Prisoner's Journal](../items/books/prisoners-journal.md)
+- [Recruiting Gnolls](../items/books/recruiting-gnolls.md)
+- [Sharran Registry](../items/books/sharran-registry.md)
+- [Stained Book (Thorm Mausoleum)](../items/books/stained-book-thorm-mausoleum.md)
+- [Suelto's Ethics of War](../items/books/sueltos-ethics-of-war.md)[35]
 
 ### Act 3
 
-- [Journal of Enver Gortash](https://bg3.wiki/wiki/Journal_of_Enver_Gortash)
-- [Ornate Letter](https://bg3.wiki/wiki/Ornate_Letter)[36]
+- [Journal of Enver Gortash](../items/books/journal-of-enver-gortash.md)
+- [Ornate Letter](../items/books/ornate-letter.md)[36]
 
 ### Books by Ketheric Thorm
 
-- [Attracting Drow Exiles](https://bg3.wiki/wiki/Attracting_Drow_Exiles)
-- [Charred Prayer Book](https://bg3.wiki/wiki/Charred_Prayer_Book)
-- [Diary of Ketheric Thorm, Vol 1](https://bg3.wiki/wiki/Diary_of_Ketheric_Thorm,_Vol_1)
-- [Diary of Ketheric Thorm, Vol 2](https://bg3.wiki/wiki/Diary_of_Ketheric_Thorm,_Vol_2)
-- [Diary of Ketheric Thorm, Vol 3](https://bg3.wiki/wiki/Diary_of_Ketheric_Thorm,_Vol_3)
-- [Elder Brain Domination](https://bg3.wiki/wiki/Elder_Brain_Domination)
-- [Your Kind of Curiosity](https://bg3.wiki/wiki/Your_Kind_of_Curiosity)
+- [Attracting Drow Exiles](../items/books/attracting-drow-exiles.md)
+- [Charred Prayer Book](../items/books/charred-prayer-book.md)
+- [Diary of Ketheric Thorm, Vol 1](../items/books/diary-of-ketheric-thorm-vol-1.md)
+- [Diary of Ketheric Thorm, Vol 2](../items/books/diary-of-ketheric-thorm-vol-2.md)
+- [Diary of Ketheric Thorm, Vol 3](../items/books/diary-of-ketheric-thorm-vol-3.md)
+- [Elder Brain Domination](../items/books/elder-brain-domination.md)
+- [Your Kind of Curiosity](../items/books/your-kind-of-curiosity.md)
 
 ### Notes by Ketheric Thorm
 
-- [Cargo Shipment](https://bg3.wiki/wiki/Cargo_Shipment)
-- [Invasion Plans for Baldur's Gate (Moonrise Towers)](https://bg3.wiki/wiki/Invasion_Plans_for_Baldur's_Gate_(Moonrise_Towers))
-- [Invasion Plans for Elturgard (Moonrise Towers)](https://bg3.wiki/wiki/Invasion_Plans_for_Elturgard_(Moonrise_Towers))
-- [Invasion Plans for the Sword Coast (Moonrise Towers)](https://bg3.wiki/wiki/Invasion_Plans_for_the_Sword_Coast_(Moonrise_Towers))
-- [Missive from Ketheric](https://bg3.wiki/wiki/Missive_from_Ketheric)
-- [Missive From Moonrise](https://bg3.wiki/wiki/Missive_From_Moonrise)
-- [Ornate Letter](https://bg3.wiki/wiki/Ornate_Letter)
-- [Old Letter](https://bg3.wiki/wiki/Old_Letter)
-- [Tablet Fragment (1)](https://bg3.wiki/wiki/Tablet_Fragment_(1))
-- [Tablet Fragment (2)](https://bg3.wiki/wiki/Tablet_Fragment_(2))
-- [Tablet Fragment (3)](https://bg3.wiki/wiki/Tablet_Fragment_(3))
-- [Taking the Groves Off the Table](https://bg3.wiki/wiki/Taking_the_Groves_Off_the_Table)
-- [The Price of Pride](https://bg3.wiki/wiki/The_Price_of_Pride)
-- [Unsent Letter (Ketheric Thorm)](https://bg3.wiki/wiki/Unsent_Letter_(Ketheric_Thorm))
+- [Cargo Shipment](../items/books/cargo-shipment.md)
+- [Invasion Plans for Baldur's Gate (Moonrise Towers)](../items/books/invasion-plans-for-baldurs-gate-moonrise-towers.md)
+- [Invasion Plans for Elturgard (Moonrise Towers)](../items/books/invasion-plans-for-elturgard-moonrise-towers.md)
+- [Invasion Plans for the Sword Coast (Moonrise Towers)](../items/books/invasion-plans-for-the-sword-coast-moonrise-towers.md)
+- [Missive from Ketheric](../items/books/missive-from-ketheric.md)
+- [Missive From Moonrise](../items/books/missive-from-moonrise.md)
+- [Ornate Letter](../items/books/ornate-letter.md)
+- [Old Letter](../items/books/old-letter.md)
+- [Tablet Fragment (1)](../items/other/tablet-fragment-1.md)
+- [Tablet Fragment (2)](../items/other/tablet-fragment-2.md)
+- [Tablet Fragment (3)](../items/other/tablet-fragment-3.md)
+- [Taking the Groves Off the Table](../items/books/taking-the-groves-off-the-table.md)
+- [The Price of Pride](../items/books/the-price-of-pride.md)
+- [Unsent Letter (Ketheric Thorm)](../items/books/unsent-letter-ketheric-thorm.md)
 
 ## Achievements
 
@@ -362,31 +362,31 @@ Ketheric serves as the main antagonist of Act 2 of the game and must be fought t
 ## Notes and references
 
 1. ↑ 1.0 1.1 It is not exactly clear whether Ketheric Thorm is an undead Elf or Half-Elf. See the Appearance section.
-2. ↑ A [Tissue and Organ Register](https://bg3.wiki/wiki/Tissue_and_Organ_Register) written by [Malus Thorm](malus-thorm.md) found in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing) refers to Ketheric as nephew, thus it can be safely inferred that Malus is indeed his uncle.
+2. ↑ A [Tissue and Organ Register](../items/books/tissue-and-organ-register.md) written by [Malus Thorm](malus-thorm.md) found in the [House of Healing](../locations/house-of-healing.md) refers to Ketheric as nephew, thus it can be safely inferred that Malus is indeed his uncle.
 3. ↑ It is unclear what degree of kinship Ketheric and [Gerringothe](gerringothe-thorm.md) share. She is probably his aunt given Malus’s relation. However, notes and narration mention that Ketheric dug up many of his ancestors’ tombs, which could indicate that she is a far older relative if she was revived through necromancy.
-4. ↑ Ketheric's kinship with [Thisobald](thisobald-thorm.md) is unclear. Though Thisobald calls Ketheric *"Father"* and introduces himself as *"Son of Thorm"*, neither Ketheric nor Isobel acknowledge him in dialogue or otherwise. In [The Waning Moon: Consignments](https://bg3.wiki/wiki/The_Waning_Moon:_Consignments), Thisobald calls him *"Father Ketheric"*, which makes it more likely that Thisobald is referring to Ketheric as a principal figure of [Shar](shar.md) rather than a literal parent, similar to how [Shadowheart](shadowheart.md) refers to [Viconia DeVir](viconia-devir.md) as *"Mother"*. Another possibility, given that Ketheric and [Balthazar](balthazar.md) desecrated the Thorm mausoleum and resurrected Isobel, is that Thisobald is another resurrected relative and uses *"Father"* not in the paternal sense, but as in *"creator"*.
+4. ↑ Ketheric's kinship with [Thisobald](thisobald-thorm.md) is unclear. Though Thisobald calls Ketheric *"Father"* and introduces himself as *"Son of Thorm"*, neither Ketheric nor Isobel acknowledge him in dialogue or otherwise. In [The Waning Moon: Consignments](../items/books/the-waning-moon-consignments.md), Thisobald calls him *"Father Ketheric"*, which makes it more likely that Thisobald is referring to Ketheric as a principal figure of [Shar](shar.md) rather than a literal parent, similar to how [Shadowheart](shadowheart.md) refers to [Viconia DeVir](viconia-devir.md) as *"Mother"*. Another possibility, given that Ketheric and [Balthazar](balthazar.md) desecrated the Thorm mausoleum and resurrected Isobel, is that Thisobald is another resurrected relative and uses *"Father"* not in the paternal sense, but as in *"creator"*.
 5. ↑ Though voiced by J.K. Simmons, Ketheric was mo-capped by other actors, Neil Newbon amongst them.
-6. ↑ [Elder Brain Domination](https://bg3.wiki/wiki/Elder_Brain_Domination) found underneath the floorboards by the bed in Ketheric Thorm's quarters.
-7. ↑ Ketheric is referred to as [Shar's](shar.md) loyal [paladin](../classes/paladin.md) in the [Sharran Registry](https://bg3.wiki/wiki/Sharran_Registry) and [Scroll of Evidence](https://bg3.wiki/wiki/Scroll_of_Evidence).
+6. ↑ [Elder Brain Domination](../items/books/elder-brain-domination.md) found underneath the floorboards by the bed in Ketheric Thorm's quarters.
+7. ↑ Ketheric is referred to as [Shar's](shar.md) loyal [paladin](../classes/paladin.md) in the [Sharran Registry](../items/books/sharran-registry.md) and [Scroll of Evidence](../items/books/scroll-of-evidence.md).
 8. ↑ It is presumably for this reason that [Cazador Szarr's](cazador-szarr.md) early access facial hair was removed before launch
 9. ↑ In the Early Access version of the game, Ketheric had no beard and a more "elvish" appearance. In current game files he is tagged as a High Half‑Elf through `"InheritsFrom": "HalfElves_Male_High_NotMessingAround"` in his entry `MOO_Ketheric`. This tag was never contradicted by gamedev staff in any interviews or comments in various discussions.
-10. ↑ [Graveyard Diary](https://bg3.wiki/wiki/Graveyard_Diary), and the diaries of Ketheric Thorm: volumes [1](https://bg3.wiki/wiki/Diary_of_Ketheric_Thorm,_Vol_1), [2](https://bg3.wiki/wiki/Diary_of_Ketheric_Thorm,_Vol_2), and [3](https://bg3.wiki/wiki/Diary_of_Ketheric_Thorm,_Vol_3).
-11. ↑ [Suelto's Ethics of War](https://bg3.wiki/wiki/Suelto's_Ethics_of_War) on the floor near a makeshift shrine to Myrkul in Kethric Thorm's quarters.
-12. ↑ [Diary of Ketheric Thorm, Vol 3](https://bg3.wiki/wiki/Diary_of_Ketheric_Thorm,_Vol_3)
-13. ↑ [Letter to Ketheric](https://bg3.wiki/wiki/Letter_to_Ketheric)
-14. ↑ [Mason's Log](https://bg3.wiki/wiki/Mason's_Log)
-15. ↑ [Diary of Ketheric Thorm, Vol 1](https://bg3.wiki/wiki/Diary_of_Ketheric_Thorm,_Vol_1)
-16. ↑ [Tablet Fragment (3)](https://bg3.wiki/wiki/Tablet_Fragment_(3))
-17. ↑ From a [Shadow Vestige](https://bg3.wiki/wiki/Shadow_Vestige#Reithwin_Town): "An older man turns his head away in shame. His neighbors would not renounce Selûne - now they hang in the town square."
-18. ↑ [Investigation Notes](https://bg3.wiki/wiki/Investigation_Notes)
-19. ↑ [Ornate Letter](https://bg3.wiki/wiki/Ornate_Letter)
-20. ↑ [Teachings of Loss: Dark Justiciar](https://bg3.wiki/wiki/Teachings_of_Loss:_Dark_Justiciar)
-21. ↑ [Scroll of Evidence](https://bg3.wiki/wiki/Scroll_of_Evidence)
-22. ↑ [The Price of Pride](https://bg3.wiki/wiki/The_Price_of_Pride)
-23. ↑ [Harper's Testimonial](https://bg3.wiki/wiki/Harper's_Testimonial)
-24. ↑ Ketheric's first death, and the timeline of his immortality, isn't explained in the game. He survived a poisoning by the Harpers, and [Thisobald wrote](https://bg3.wiki/wiki/The_Waning_Moon:_Consignments) that it was because Ketheric was immortal. If that's true, it's not clear how he later was able to be killed.
-25. ↑ [Missive from Gortash](https://bg3.wiki/wiki/Missive_from_Gortash)
-26. ↑ If in possession of Melodia's [Letter to Ketheric](https://bg3.wiki/wiki/Letter_to_Ketheric) the skill check to persuade Ketheric to stand down is DC 10. Otherwise, intimidating him into submission is DC 30.
+10. ↑ [Graveyard Diary](../items/books/graveyard-diary.md), and the diaries of Ketheric Thorm: volumes [1](../items/books/diary-of-ketheric-thorm-vol-1.md), [2](../items/books/diary-of-ketheric-thorm-vol-2.md), and [3](../items/books/diary-of-ketheric-thorm-vol-3.md).
+11. ↑ [Suelto's Ethics of War](../items/books/sueltos-ethics-of-war.md) on the floor near a makeshift shrine to Myrkul in Kethric Thorm's quarters.
+12. ↑ [Diary of Ketheric Thorm, Vol 3](../items/books/diary-of-ketheric-thorm-vol-3.md)
+13. ↑ [Letter to Ketheric](../items/books/letter-to-ketheric.md)
+14. ↑ [Mason's Log](../items/books/masons-log.md)
+15. ↑ [Diary of Ketheric Thorm, Vol 1](../items/books/diary-of-ketheric-thorm-vol-1.md)
+16. ↑ [Tablet Fragment (3)](../items/other/tablet-fragment-3.md)
+17. ↑ From a [Shadow Vestige](../world/shadow-vestige.md): "An older man turns his head away in shame. His neighbors would not renounce Selûne - now they hang in the town square."
+18. ↑ [Investigation Notes](../items/books/investigation-notes.md)
+19. ↑ [Ornate Letter](../items/books/ornate-letter.md)
+20. ↑ [Teachings of Loss: Dark Justiciar](../items/books/teachings-of-loss-dark-justiciar.md)
+21. ↑ [Scroll of Evidence](../items/books/scroll-of-evidence.md)
+22. ↑ [The Price of Pride](../items/books/the-price-of-pride.md)
+23. ↑ [Harper's Testimonial](../items/books/harpers-testimonial.md)
+24. ↑ Ketheric's first death, and the timeline of his immortality, isn't explained in the game. He survived a poisoning by the Harpers, and [Thisobald wrote](../items/books/the-waning-moon-consignments.md) that it was because Ketheric was immortal. If that's true, it's not clear how he later was able to be killed.
+25. ↑ [Missive from Gortash](../items/books/missive-from-gortash.md)
+26. ↑ If in possession of Melodia's [Letter to Ketheric](../items/books/letter-to-ketheric.md) the skill check to persuade Ketheric to stand down is DC 10. Otherwise, intimidating him into submission is DC 30.
 27. ↑ Available only if disarmed during the first encounter atop Moonrise Towers.
 28. ↑ This note contains the results of a Harper investigation, and the genesis of the plans to attack Ketheric with the Emerald Enclave.
 29. ↑ In this diary a disillusioned Reithwin citizen hopes for Ketheric's death on the eve of the Harpers' attack.

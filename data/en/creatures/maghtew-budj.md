@@ -40,25 +40,25 @@ Male
 
 ### Family
 
-[Kressa Bonedaughter](https://bg3.wiki/wiki/Kressa_Bonedaughter) (wife)
+[Kressa Bonedaughter](kressa-bonedaughter.md) (wife)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -116,9 +116,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -172,9 +172,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -228,9 +228,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -254,7 +254,7 @@ Male
 
 `COL_Barracks_SkullLasher`
 
-**Maghtew Budj** is a member of the [Followers of the Absolute](https://bg3.wiki/wiki/Followers_of_the_Absolute). He is in the sanctum north of the Barracks in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony).
+**Maghtew Budj** is a member of the [Followers of the Absolute](https://bg3.wiki/wiki/Followers_of_the_Absolute). He is in the sanctum north of the Barracks in the [Mind Flayer Colony](../locations/mind-flayer-colony.md).
 
 > “ Your bones be blessed. „
 
@@ -262,54 +262,54 @@ Male
 
 ## Involvement
 
-Maghtew is being rallied by his wife [Kressa Bonedaughter](https://bg3.wiki/wiki/Kressa_Bonedaughter) along with his fellow cultists [Hairy Henry](https://bg3.wiki/wiki/Hairy_Henry) and [Ironfinger](https://bg3.wiki/wiki/Ironfinger). If a party member approaches, Kressa casts [Myrkul's Gift](https://bg3.wiki/wiki/Myrkul%27s_Gift), which gives her and the other cultists 10 temporary hit points.
+Maghtew is being rallied by his wife [Kressa Bonedaughter](kressa-bonedaughter.md) along with his fellow cultists [Hairy Henry](hairy-henry.md) and [Ironfinger](ironfinger.md). If a party member approaches, Kressa casts [Myrkul's Gift](../conditions/myrkuls-gift.md), which gives her and the other cultists 10 temporary hit points.
 
 If left alone, he moves to his room in the north-eastern part of the barracks, greeting the party with *"May death claim you soon"* and *"Your bones be blessed"* if spoken to.
 
-A journal he penned is in his room. It reveals he is Kressa Bonedaughter's husband and that they were formerly country surgeons from [Nashkel](https://forgottenrealms.fandom.com/wiki/Nashkel). It details how, after joining the [Cult of Myrkul](https://bg3.wiki/wiki/Myrkul), Kressa became obsessed with her tadpole research as well as a ['pet'](https://bg3.wiki/wiki/The_Dark_Urge) she used for her experiments - and how all of this estranged him from his wife. He attempted to bring her back to her senses by telling [Balthazar](https://bg3.wiki/wiki/Balthazar) of this 'pet'. While this resulted in Balthazar shipping it to the [Nautiloid](https://bg3.wiki/wiki/Nautiloid), it only entrenched her desire for a thrall of her own.
+A journal he penned is in his room. It reveals he is Kressa Bonedaughter's husband and that they were formerly country surgeons from [Nashkel](https://forgottenrealms.fandom.com/wiki/Nashkel). It details how, after joining the [Cult of Myrkul](myrkul.md), Kressa became obsessed with her tadpole research as well as a ['pet'](the-dark-urge-origin.md) she used for her experiments - and how all of this estranged him from his wife. He attempted to bring her back to her senses by telling [Balthazar](balthazar.md) of this 'pet'. While this resulted in Balthazar shipping it to the [Nautiloid](../locations/nautiloid.md), it only entrenched her desire for a thrall of her own.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Flail of Myrkul](https://bg3.wiki/wiki/Flail_of_Myrkul)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Flail of Myrkul](../equipment/weapons/flail-of-myrkul.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) (Action + Level 1 Spell Slot)
+[Ray of Sickness](../spells/level-1/ray-of-sickness.md) (Action + Level 1 Spell Slot)
 
-Possibly [Poisons](https://bg3.wiki/wiki/Poisoned) the target.
+Possibly [Poisons](../conditions/poisoned.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Shield](https://bg3.wiki/wiki/Shield_(spell)) (Reaction + Level 1 Spell Slot)
+[Shield](../spells/level-1/shield-spell.md) (Reaction + Level 1 Spell Slot)
 
-When you are about to be hit by an enemy, use your [Reaction](https://bg3.wiki/wiki/Reaction) to increase your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 5. You also take no damage from [Magic Missile](https://bg3.wiki/wiki/Magic_Missile). These effects last until the start of your next turn.
+When you are about to be hit by an enemy, use your [Reaction](../core-rules/resources.md) to increase your [Armour Class](../core-rules/armour-class.md) by 5. You also take no damage from [Magic Missile](../spells/level-1/magic-missile.md). These effects last until the start of your next turn.
 
 - Range: Self
 
 ### Allies
 
-- [Hairy Henry](https://bg3.wiki/wiki/Hairy_Henry)
-- [Ironfinger](https://bg3.wiki/wiki/Ironfinger)
-- [Kressa Bonedaughter](https://bg3.wiki/wiki/Kressa_Bonedaughter)
+- [Hairy Henry](hairy-henry.md)
+- [Ironfinger](ironfinger.md)
+- [Kressa Bonedaughter](kressa-bonedaughter.md)
 
 ### Loot
 
-- [Flail of Myrkul](https://bg3.wiki/wiki/Flail_of_Myrkul)
+- [Flail of Myrkul](../equipment/weapons/flail-of-myrkul.md)
 
 ## Related literature
 
-- [Journal of Magthew Budj](https://bg3.wiki/wiki/Journal_of_Magthew_Budj)
+- [Journal of Magthew Budj](../items/books/journal-of-magthew-budj.md)
 
 ## Notes
 

@@ -41,15 +41,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -103,7 +103,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -153,7 +153,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -203,13 +203,13 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Wrenfrew the Barker** is a [human](https://bg3.wiki/wiki/Human) noble. He flees the [High Hall](https://bg3.wiki/wiki/High_Hall) upon entering.
+**Wrenfrew the Barker** is a [human](../races/human.md) noble. He flees the [High Hall](../locations/high-hall.md) upon entering.
 
 ## Involvement
 
-Wrenfrew the Barker is a human nobleman who flees the [High Hall](https://bg3.wiki/wiki/High_Hall) when the party approaches the main stairs. He runs downstairs together with six other nameless civilians. It often happens that they run through the fire, burning them alive. Although he has a specific name, Wrenfrew has no special interactions, dialogue or idle banter.[1]
+Wrenfrew the Barker is a human nobleman who flees the [High Hall](../locations/high-hall.md) when the party approaches the main stairs. He runs downstairs together with six other nameless civilians. It often happens that they run through the fire, burning them alive. Although he has a specific name, Wrenfrew has no special interactions, dialogue or idle banter.[1]
 
 ## Notes
 

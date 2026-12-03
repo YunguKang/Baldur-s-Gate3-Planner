@@ -36,21 +36,21 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-orc](https://bg3.wiki/wiki/Half-orc)
+[Half-orc](../races/half-orc.md)
 
 - Balanced
 - Explorer
@@ -104,7 +104,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -154,7 +154,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -204,7 +204,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -220,7 +220,7 @@ Male
 
 `HalfOrc_Commoner`
 
-**Tender Henk** is the owner of [The Singing Lute](https://bg3.wiki/wiki/The_Singing_Lute), a restaurant in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Tender Henk** is the owner of [The Singing Lute](../locations/the-singing-lute.md), a restaurant in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ *Jableeda.* „
 
@@ -230,11 +230,11 @@ Male
 
 ### Act Three
 
-Tender stands behind the counter of his restaurant. If spoken to, he might offer to trade with the party. He sells many types of [alcoholic drinks](https://bg3.wiki/wiki/Camp_Supplies#Alcohol) and other beverages, but he does not initially carry gold.
+Tender stands behind the counter of his restaurant. If spoken to, he might offer to trade with the party. He sells many types of [alcoholic drinks](../items/consumables/camp-supplies.md) and other beverages, but he does not initially carry gold.
 
-Henk is rather cranky[1], but nevertheless has a *vena poetica* and a creative bone. On the second floor of [The Singing Lute](https://bg3.wiki/wiki/The_Singing_Lute), Henk's home contains musical compositions and song drafts. The restaurant's mailbox contains a [Crumpled Letter](https://bg3.wiki/wiki/Crumpled_Letter) that references troupe gatherings that Henk participates in. However, a note titled [READ HENK](https://bg3.wiki/wiki/READ_HENK) suggests that [Honk](https://bg3.wiki/wiki/Honk) is not happy with his aspirations.
+Henk is rather cranky[1], but nevertheless has a *vena poetica* and a creative bone. On the second floor of [The Singing Lute](../locations/the-singing-lute.md), Henk's home contains musical compositions and song drafts. The restaurant's mailbox contains a [Crumpled Letter](../items/books/crumpled-letter.md) that references troupe gatherings that Henk participates in. However, a note titled [READ HENK](../items/books/read-henk.md) suggests that [Honk](honk.md) is not happy with his aspirations.
 
-If the player character romances [Karlach](https://bg3.wiki/wiki/Karlach), she may ask them out on a date early in [Act Three](https://bg3.wiki/wiki/Act_Three). They rendezvous at the Singing Lute, where Tender Henk acts as a boorish waiter.[2]
+If the player character romances [Karlach](karlach.md), she may ask them out on a date early in [Act Three](../quests/acts/act-three.md). They rendezvous at the Singing Lute, where Tender Henk acts as a boorish waiter.[2]
 
 ## Shop
 
@@ -242,16 +242,16 @@ Various kinds of wine and beverages. *Corresponds to `Supplies_Vendor_Barkeep_Po
 
 ## Related literature
 
-- [A Modest Guide To Sword Coast Wine](https://bg3.wiki/wiki/A_Modest_Guide_To_Sword_Coast_Wine)
-- [Adopters of Culture](https://bg3.wiki/wiki/Adopters_of_Culture)
-- [Crumpled Letter](https://bg3.wiki/wiki/Crumpled_Letter)
-- [Employment Opportunities](https://bg3.wiki/wiki/Employment_Opportunities)
-- [Lyrical Draft](https://bg3.wiki/wiki/Lyrical_Draft)
-- [Moxy's Mixology Manual](https://bg3.wiki/wiki/Moxy%27s_Mixology_Manual)
-- [Music and Lyrics: 'Bard Dance'](https://bg3.wiki/wiki/Music_and_Lyrics:_%27Bard_Dance%27)
-- [READ HENK](https://bg3.wiki/wiki/READ_HENK)
+- [A Modest Guide To Sword Coast Wine](../items/books/a-modest-guide-to-sword-coast-wine.md)
+- [Adopters of Culture](../items/books/adopters-of-culture.md)
+- [Crumpled Letter](../items/books/crumpled-letter.md)
+- [Employment Opportunities](../items/books/employment-opportunities.md)
+- [Lyrical Draft](../items/books/lyrical-draft.md)
+- [Moxy's Mixology Manual](../items/books/moxys-mixology-manual.md)
+- [Music and Lyrics: 'Bard Dance'](../items/books/music-and-lyrics-bard-dance.md)
+- [READ HENK](../items/books/read-henk.md)
 
 ## Notes and references
 
-1. ↑ Although no in-game translation is given for Henk's retort of *"Jableeda"* during [Karlach's](https://bg3.wiki/wiki/Karlach) date night with the player character at [The Singing Lute](https://bg3.wiki/wiki/The_Singing_Lute) when she points out he has clearly delivered the wrong meal to them, it is not difficult to image this word roughly translating as: "Deal with it."
-2. ↑ If Henk is killed prior to the date, [Honk](https://bg3.wiki/wiki/Honk) takes his place.
+1. ↑ Although no in-game translation is given for Henk's retort of *"Jableeda"* during [Karlach's](karlach.md) date night with the player character at [The Singing Lute](../locations/the-singing-lute.md) when she points out he has clearly delivered the wrong meal to them, it is not difficult to image this word roughly translating as: "Deal with it."
+2. ↑ If Henk is killed prior to the date, [Honk](honk.md) takes his place.

@@ -31,11 +31,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Spider](https://bg3.wiki/wiki/Spider)
+[Spider](../races/spider.md)
 
 - Balanced
 - Explorer
@@ -81,13 +81,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Volatile Blood**](https://bg3.wiki/wiki/Volatile_Blood)• This creature takes 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage each turn and Detonate upon death.
+- [**Volatile Blood**](../conditions/volatile-blood.md)• This creature takes 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) damage each turn and Detonate upon death.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Explorer Difficulty Stats
 
@@ -129,13 +129,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Volatile Blood**](https://bg3.wiki/wiki/Volatile_Blood)• This creature takes 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage each turn and Detonate upon death.
+- [**Volatile Blood**](../conditions/volatile-blood.md)• This creature takes 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) damage each turn and Detonate upon death.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Tactician Difficulty Stats
 
@@ -177,13 +177,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Volatile Blood**](https://bg3.wiki/wiki/Volatile_Blood)• This creature takes 1d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage each turn and Detonate upon death.
+- [**Volatile Blood**](../conditions/volatile-blood.md)• This creature takes 1d6 [Necrotic](../core-rules/damage-types/necrotic.md) damage each turn and Detonate upon death.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Technical
 
@@ -207,39 +207,39 @@ wiki_categories:
 
 `None`
 
-A **Combustion Belly Spiderling** is a unique type of spiderling in the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne).
+A **Combustion Belly Spiderling** is a unique type of spiderling in the [Iron Throne](../locations/iron-throne.md).
 
 ## Involvement
 
 ### Act Three
 
-These creatures are summoned by [Mizora](https://bg3.wiki/wiki/Mizora) in the Iron Throne if [Wyll](https://bg3.wiki/wiki/Wyll) is alive and chooses to rescue his father [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) from there.
+These creatures are summoned by [Mizora](mizora.md) in the Iron Throne if [Wyll](wyll.md) is alive and chooses to rescue his father [Ulder Ravengard](ulder-ravengard.md) from there.
 
 ## Combat
 
-When killed or on their turn, Combustion Belly Spiderlings can explode using Spiderling Burst. A [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) can be made to take half damage. While not of significantly high damage at this stage of the game, this usually causes other Combustion Belly Spiderlings to also explode, potentially killing [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard).
+When killed or on their turn, Combustion Belly Spiderlings can explode using Spiderling Burst. A [DC](../core-rules/dice-rolls.md) 15 [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md) can be made to take half damage. While not of significantly high damage at this stage of the game, this usually causes other Combustion Belly Spiderlings to also explode, potentially killing [Ulder Ravengard](ulder-ravengard.md).
 
 ### Attacks and actions
 
-[Arachnid Jump](https://bg3.wiki/wiki/Arachnid_Jump) (Bonus Action)
+[Arachnid Jump](../features/actions/arachnid-jump.md) (Bonus Action)
 
-Jump up, down, and across. Your [Strength](https://bg3.wiki/wiki/Strength) affects how far you can jump.
+Jump up, down, and across. Your [Strength](../core-rules/abilities/strength.md) affects how far you can jump.
 
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Bite](https://bg3.wiki/wiki/Bite_(Tiny_Spider)) (Action)
+[Bite](../features/actions/bite-tiny-spider.md) (Action)
 
 Bite a target.
 
-Deals 1d4 [Piercing](https://bg3.wiki/wiki/Piercing) damage and possibly deals an additional 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage.
+Deals 1d4 [Piercing](../core-rules/damage-types/piercing.md) damage and possibly deals an additional 1d4 [Poison](../core-rules/damage-types/poison.md) damage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Spiderling Burst](https://bg3.wiki/wiki/Spiderling_Burst) (Action)
+[Spiderling Burst](../features/actions/spiderling-burst.md) (Action)
 
 The spiderling explodes upon death.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 2 m (7 ft) Radius

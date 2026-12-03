@@ -37,11 +37,11 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ### Family
 
-[Grukkoh](https://bg3.wiki/wiki/Grukkoh) (partner)
+[Grukkoh](grukkoh.md) (partner)
 
 ## Stats
 
@@ -51,11 +51,11 @@ Female
 
 ### Type
 
-[Giant](https://bg3.wiki/wiki/Giant)
+[Giant](../races/giant.md)
 
 ### Race
 
-[Ogre](https://bg3.wiki/wiki/Ogre)
+[Ogre](../races/ogre.md)
 
 - Balanced
 - Explorer
@@ -117,10 +117,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -178,10 +178,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -239,10 +239,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -262,7 +262,7 @@ Female
 
 `GOB_Goblin_Generic`
 
-**Buthir** is an ogre in [Act One](https://bg3.wiki/wiki/Act_One). She can be found in the [Forest](https://bg3.wiki/wiki/Forest), north of the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) with her companion [Grukkoh](https://bg3.wiki/wiki/Grukkoh).
+**Buthir** is an ogre in [Act One](../quests/acts/act-one.md). She can be found in the [Forest](../locations/forest.md), north of the [Blighted Village](../meta/blighted-village.md) with her companion [Grukkoh](grukkoh.md).
 
 > “ Ruined! Smash - I'LL SMASH YOU! „
 
@@ -272,7 +272,7 @@ Female
 
 ### Act One
 
-Buthir is in a barn next to the Blighted Village, where she and [Grukkoh](https://bg3.wiki/wiki/Grukkoh) enjoy a private moment. Should the party interrupt, a cut scene triggers, where Grukkoh angrily demands to know what they are doing:
+Buthir is in a barn next to the Blighted Village, where she and [Grukkoh](grukkoh.md) enjoy a private moment. Should the party interrupt, a cut scene triggers, where Grukkoh angrily demands to know what they are doing:
 
 [1]
 
@@ -282,43 +282,43 @@ Buthir is in a barn next to the Blighted Village, where she and [Grukkoh](https:
   - You were making a lot of noise - I wanted to join the fun.
   - *Back away slowly.*
   - [BARBARIAN] [INTIMIDATION] **I'M LAUGHING AT YOUR PUNY RUTTING.** (DC 15)
-  - [BARD] [PERSUASION] Do carry on. There's bookshops in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) that'd pay well for this kind of smut. (DC 15)
+  - [BARD] [PERSUASION] Do carry on. There's bookshops in [Baldur's Gate](../locations/baldurs-gate.md) that'd pay well for this kind of smut. (DC 15)
   - *Attack the couple.*
 
-All options start combat unless the party passes an [Intimidation](https://bg3.wiki/wiki/Intimidation) check as a [Barbarian](https://bg3.wiki/wiki/Barbarian) or a [Persuasion](https://bg3.wiki/wiki/Persuasion) check as a [Bard](https://bg3.wiki/wiki/Bard).
+All options start combat unless the party passes an [Intimidation](../core-rules/skills/intimidation.md) check as a [Barbarian](../classes/barbarian.md) or a [Persuasion](../core-rules/skills/persuasion.md) check as a [Bard](../classes/bard.md).
 
 ## Companion approval
 
 - The player character opens the door after a party member warns them not to. +1 -1 -1 -1
-- The player character fulfills [Astarion's](https://bg3.wiki/wiki/Astarion) request to open the door instead. +5 -1 -1
+- The player character fulfills [Astarion's](astarion.md) request to open the door instead. +5 -1 -1
 
 ## Combat
 
 ### Attacks and actions
 
-[Buthir's Wrath](https://bg3.wiki/wiki/Buthir%27s_Wrath) (Bonus Action)
+[Buthir's Wrath](../features/actions/buthirs-wrath.md) (Bonus Action)
 
-Increase [Strength](https://bg3.wiki/wiki/Strength) by 4, while [Armour Class](https://bg3.wiki/wiki/Armour_Class) is reduced by 2.
+Increase [Strength](../core-rules/abilities/strength.md) by 4, while [Armour Class](../core-rules/armour-class.md) is reduced by 2.
 
-**Tactician difficulty:** Increase Strength by 4, while Armour Class is reduced by 2, and has [Resistance](https://bg3.wiki/wiki/Resistance) to all physical damage.
+**Tactician difficulty:** Increase Strength by 4, while Armour Class is reduced by 2, and has [Resistance](../core-rules/resistances.md) to all physical damage.
 
 - Range: Self
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Heavy Spiked Club](https://bg3.wiki/wiki/Heavy_Spiked_Club)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Heavy Spiked Club](../equipment/weapons/heavy-spiked-club.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Slam](https://bg3.wiki/wiki/Slam_(Ogre)) (Action)
+[Slam](../features/actions/slam-ogre.md) (Action)
 
-Hit a target and possibly knock it [Prone](https://bg3.wiki/wiki/Prone).
+Hit a target and possibly knock it [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 - Pushes: 2 m (7 ft)
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone_(Ogre)) (Action)
+[Throw Stone](../features/actions/throw-stone-ogre.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -327,11 +327,11 @@ Throws a sharp stone at a foe.
 
 ### Loot
 
-- [Heavy Spiked Club](https://bg3.wiki/wiki/Heavy_Spiked_Club)
+- [Heavy Spiked Club](../equipment/weapons/heavy-spiked-club.md)
 
 ## Speak with Dead
 
-Buthir can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Buthir can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [2]
 

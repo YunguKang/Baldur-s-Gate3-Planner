@@ -29,15 +29,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Doppelganger](https://bg3.wiki/wiki/Doppelganger)
+[Doppelganger](../races/doppelganger.md)
 
 - Balanced
 - Explorer
@@ -87,9 +87,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -135,9 +135,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -183,10 +183,10 @@ wiki_categories:
 
 ## Features
 
-- [**Mindreader**](https://bg3.wiki/wiki/Mindreader)Ranged attacks have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against this creature.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Mindreader**](../features/passive/mindreader.md)Ranged attacks have [Disadvantage](../core-rules/advantage.md) against this creature.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -216,7 +216,7 @@ wiki_categories:
 
 `Human_Commoner`
 
-**Olfaith Olumssdottir** is a [doppelganger](https://bg3.wiki/wiki/Doppelganger) serving the cult of [Bhaal](https://bg3.wiki/wiki/Bhaal).
+**Olfaith Olumssdottir** is a [doppelganger](../races/doppelganger.md) serving the cult of [Bhaal](bhaal.md).
 
 > “ Would you like to be more than a common murderer? To become an avatar of slaughter? „
 
@@ -224,9 +224,9 @@ wiki_categories:
 
 ## Involvement
 
-Olfaith approaches the party if they kill a name listed on the [Bloodstained Parchment](https://bg3.wiki/wiki/Bloodstained_Parchment) or one of two [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) officers investigating the murder cases, [Valeria](https://bg3.wiki/wiki/Valeria) and [Devella Fountainhead](https://bg3.wiki/wiki/Devella_Fountainhead). He encourages them to slay one more target (or two, if a Flaming Fist officer was murdered instead) in order to become an *[Unholy Assassin](https://bg3.wiki/wiki/Unholy_Assassin)* of Bhaal, as part of the quest to [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal). If the party kill two murder targets from the list, Olfaith appears again, and tells the party to visit [Candulhallow's Tombstones](https://bg3.wiki/wiki/Candulhallow%27s_Tombstones) and giving them the password: *Sicarius*.
+Olfaith approaches the party if they kill a name listed on the [Bloodstained Parchment](../items/books/bloodstained-parchment.md) or one of two [Flaming Fist](../lore/flaming-fist.md) officers investigating the murder cases, [Valeria](valeria.md) and [Devella Fountainhead](devella-fountainhead.md). He encourages them to slay one more target (or two, if a Flaming Fist officer was murdered instead) in order to become an *[Unholy Assassin](https://bg3.wiki/wiki/Unholy_Assassin)* of Bhaal, as part of the quest to [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md). If the party kill two murder targets from the list, Olfaith appears again, and tells the party to visit [Candulhallow's Tombstones](../locations/candulhallows-tombstones.md) and giving them the password: *Sicarius*.
 
-If the party choose to attack Olfaith, he reverts to his Doppelganger form. In combat, he is a generic Doppelganger. The [Tombstone Shop Key](https://bg3.wiki/wiki/Tombstone_Shop_Key) for Candulhallow's Tombstones can be found on his corpse, as well as a letter titled [An Unexpected Talent](https://bg3.wiki/wiki/An_Unexpected_Talent) which hints that the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) is hidden within the tombstone shop.
+If the party choose to attack Olfaith, he reverts to his Doppelganger form. In combat, he is a generic Doppelganger. The [Tombstone Shop Key](../items/other/tombstone-shop-key.md) for Candulhallow's Tombstones can be found on his corpse, as well as a letter titled [An Unexpected Talent](../items/books/an-unexpected-talent.md) which hints that the [Murder Tribunal](../locations/murder-tribunal.md) is hidden within the tombstone shop.
 
 If Olfaith is killed during his first appearance, he still appears again if the party kill a second target on the list. However, in this appearance he has a different voice actor, implying that this is actually a different Doppelganger who has assumed the same false identity.
 
@@ -234,29 +234,29 @@ If Olfaith is killed during his first appearance, he still appears again if the 
 
 ### Attacks and actions
 
-[Doppelganger](https://bg3.wiki/wiki/Doppelganger_(class_action)) (Bonus Action)
+[Doppelganger](../features/actions/doppelganger-class-action.md) (Bonus Action)
 
 Take the shape of a small or medium creature you've seen.
 
 - Range: Self
 - Recharge: Per turn
 
-[Morphic Ambush](https://bg3.wiki/wiki/Morphic_Ambush) (Bonus Action)
+[Morphic Ambush](../features/actions/morphic-ambush.md) (Bonus Action)
 
-Undergo a shocking transformation to startle your foes. Successfully [Ambushed](https://bg3.wiki/wiki/Ambushed) entities are more susceptible to your attacks.
+Undergo a shocking transformation to startle your foes. Successfully [Ambushed](../conditions/ambushed.md) entities are more susceptible to your attacks.
 
 - Range: Self
 - AoE: 4 m (13 ft) Radius
 - Recharge: Per combat
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) (Action)
+[Multiattack](../features/actions/multiattack-doppelganger.md) (Action)
 
-Descend on an [Ambushed](https://bg3.wiki/wiki/Ambushed) creature to eviscerate it with your doppleganger claws.
+Descend on an [Ambushed](../conditions/ambushed.md) creature to eviscerate it with your doppleganger claws.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -264,9 +264,9 @@ Make a ranged attack with your equipped weapon.
 
 ## Related quests
 
-- [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal)
+- [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md)
 
 ## Bugs
 
 - If Olfaith shows up by murdering up Valeria or Devella Fountainhead instead of a target on the murder list, he does not reappear if two targets from the list have been murdered.
-- Olfaith can show up even if the quest [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal) has been completed, including if the party have slain the entire murder tribunal and / or [Orin](https://bg3.wiki/wiki/Orin).
+- Olfaith can show up even if the quest [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md) has been completed, including if the party have slain the entire murder tribunal and / or [Orin](orin.md).

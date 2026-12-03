@@ -28,15 +28,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Bugbear](https://bg3.wiki/wiki/Bugbear)
+[Bugbear](../races/bugbear.md)
 
 - Balanced
 - Explorer
@@ -90,14 +90,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Sleeping**](https://bg3.wiki/wiki/Sleeping)Cannot move or act and automatically fails [Strength](https://bg3.wiki/wiki/Strength)/[Dexterity](https://bg3.wiki/wiki/Dexterity) saving throws. Attacks against it have [Advantage](https://bg3.wiki/wiki/Advantage) and automatically critical hits within melee distance.
+- [**Sleeping**](../conditions/sleeping.md)Cannot move or act and automatically fails [Strength](../core-rules/abilities/strength.md)/[Dexterity](../core-rules/abilities/dexterity.md) saving throws. Attacks against it have [Advantage](../core-rules/advantage.md) and automatically critical hits within melee distance.
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -147,14 +147,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Sleeping**](https://bg3.wiki/wiki/Sleeping)Cannot move or act and automatically fails [Strength](https://bg3.wiki/wiki/Strength)/[Dexterity](https://bg3.wiki/wiki/Dexterity) saving throws. Attacks against it have [Advantage](https://bg3.wiki/wiki/Advantage) and automatically critical hits within melee distance.
+- [**Sleeping**](../conditions/sleeping.md)Cannot move or act and automatically fails [Strength](../core-rules/abilities/strength.md)/[Dexterity](../core-rules/abilities/dexterity.md) saving throws. Attacks against it have [Advantage](../core-rules/advantage.md) and automatically critical hits within melee distance.
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -204,15 +204,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Sleeping**](https://bg3.wiki/wiki/Sleeping)Cannot move or act and automatically fails [Strength](https://bg3.wiki/wiki/Strength)/[Dexterity](https://bg3.wiki/wiki/Dexterity) saving throws. Attacks against it have [Advantage](https://bg3.wiki/wiki/Advantage) and automatically critical hits within melee distance.
+- [**Sleeping**](../conditions/sleeping.md)Cannot move or act and automatically fails [Strength](../core-rules/abilities/strength.md)/[Dexterity](../core-rules/abilities/dexterity.md) saving throws. Attacks against it have [Advantage](../core-rules/advantage.md) and automatically critical hits within melee distance.
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Savage Attacker**](https://bg3.wiki/wiki/Savage_Attacker)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -236,13 +236,13 @@ wiki_categories:
 
 `FOR_Village_SleepingBugbear`
 
-**Scrawny Bugbear** is sleeping in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Scrawny Bugbear** is sleeping in the [Blighted Village](../meta/blighted-village.md) during [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-The bugbear is [Sleeping](https://bg3.wiki/wiki/Sleeping) next to an unfinished meal of wine and [Rotten Chicken Eggs](https://bg3.wiki/wiki/Rotten_Chicken_Eggs) in the Blighted Village at X: 33 Y: 441.
+The bugbear is [Sleeping](../conditions/sleeping.md) next to an unfinished meal of wine and [Rotten Chicken Eggs](../items/other/rotten-chicken-eggs.md) in the Blighted Village at X: 33 Y: 441.
 
 If the Scrawny Bugbear is woken up (by doing damage or other hostile actions), he becomes permanently hostile to the party.
 
@@ -250,23 +250,23 @@ If the Scrawny Bugbear is woken up (by doing damage or other hostile actions), h
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Morningstar](https://bg3.wiki/wiki/Morningstar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Morningstar](../equipment/weapons/morningstar.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Javelin](https://bg3.wiki/wiki/Javelin)
+[Throw](../features/actions/throw.md) (Action) – [Javelin](../equipment/weapons/javelin.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Javelin](https://bg3.wiki/wiki/Javelin) - 2x (if unused)
-- [Morningstar](https://bg3.wiki/wiki/Morningstar)
+- [Javelin](../equipment/weapons/javelin.md) - 2x (if unused)
+- [Morningstar](../equipment/weapons/morningstar.md)

@@ -43,29 +43,29 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Warlock](https://bg3.wiki/wiki/Goblin_Warlock)
+[Goblin Warlock](goblin-warlock.md)
 
 ### Class
 
-[Warlock](https://bg3.wiki/wiki/Warlock)
+[Warlock](../classes/warlock.md)
 
 - Balanced
 - Explorer
@@ -115,12 +115,12 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -166,12 +166,12 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -217,13 +217,13 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -247,17 +247,17 @@ Male
 
 `GOB_Goblin_Generic`
 
-The body of *Krug*, named *Dead Goblin Raider*, is in front of [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) in [Act One](https://bg3.wiki/wiki/Act_One).
+The body of *Krug*, named *Dead Goblin Raider*, is in front of [Waukeen's Rest](../locations/waukeens-rest.md) in [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Krug was one of the [Absolutist](https://bg3.wiki/wiki/Absolute) raiders who ransacked the inn to retrieve [Duke Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard). Krug died by accidentally falling onto his own dagger, plunging it into his neck.
+Krug was one of the [Absolutist](../unsorted/absolute.md) raiders who ransacked the inn to retrieve [Duke Ravengard](ulder-ravengard.md). Krug died by accidentally falling onto his own dagger, plunging it into his neck.
 
 ## Speak with Dead
 
-The corpse of Krug can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+The corpse of Krug can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 
@@ -266,7 +266,7 @@ The corpse of Krug can be communed with using [Speak with Dead](https://bg3.wiki
     - **Dead Goblin Raider**: Krug... hunter...
     - Where did you come from?
       -
-        - **Dead Goblin Raider**: [Camp](https://bg3.wiki/wiki/Goblin_Camp)... temple... close...
+        - **Dead Goblin Raider**: [Camp](../locations/goblin-camp.md)... temple... close...
 
 - What were you doing at the inn?
   -
@@ -277,7 +277,7 @@ The corpse of Krug can be communed with using [Speak with Dead](https://bg3.wiki
     - **Dead Goblin Raider**: Kidnap... the Duke... for the Absolute...
     - Where were you trying to take the Duke?
       -
-        - **Dead Goblin Raider**: Take... prisoners to... [Moonrise](https://bg3.wiki/wiki/Moonrise_Towers)...
+        - **Dead Goblin Raider**: Take... prisoners to... [Moonrise](../locations/moonrise-towers.md)...
     - Why were you after the Duke?
       -
         - **Dead Goblin Raider**: Absolute... wants him...

@@ -35,15 +35,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -97,7 +97,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -147,7 +147,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -197,7 +197,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -221,7 +221,7 @@ Female
 
 `BG_Commoner_Poor`
 
-**Rabbelle** is one of the human onlookers witnessing [Volo's](https://bg3.wiki/wiki/Volo) execution scene at the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Rabbelle** is one of the human onlookers witnessing [Volo's](volo.md) execution scene at the [Grey Harbour Docks](../locations/grey-harbour-docks.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ It'll be instant, right? His death? That's how executions go, right? He won't suffer or anything... „
 
@@ -231,4 +231,4 @@ Female
 
 ### Act Three
 
-Rabbelle is among the crowd being riled up by [Churg Elvek](https://bg3.wiki/wiki/Churg_Elvek) as he accuses Volo of lies and conspiracy theories. She can only be spoken to by entering stealth and then interacting with her. If a party member triggers the cutscene, Churg and his crew light the flammable liquid on fire and attack the party while Rabbelle – along with the other civilians in the crowd – runs away and disappears for good.
+Rabbelle is among the crowd being riled up by [Churg Elvek](churg-elvek.md) as he accuses Volo of lies and conspiracy theories. She can only be spoken to by entering stealth and then interacting with her. If a party member triggers the cutscene, Churg and his crew light the flammable liquid on fire and attack the party while Rabbelle – along with the other civilians in the crowd – runs away and disappears for good.

@@ -27,15 +27,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar)
+[Dark Justiciar](../races/dark-justiciar.md)
 
 - Balanced
 - Explorer
@@ -85,11 +85,11 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Living Shadow**](https://bg3.wiki/wiki/Living_Shadow)While Lightly or Heavily Obscured, this character has [Resistance](https://bg3.wiki/wiki/Damage_Types) to all damage except [Force](https://bg3.wiki/wiki/Force), [Psychic](https://bg3.wiki/wiki/Psychic) or [Radiant](https://bg3.wiki/wiki/Radiant).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shar's Sight**](https://bg3.wiki/wiki/Shar%27s_Sight)The Justiciar can't be [Blinded](https://bg3.wiki/wiki/Blinded_(condition)).
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Living Shadow**](../features/passive/living-shadow.md)While Lightly or Heavily Obscured, this character has [Resistance](../core-rules/damage.md) to all damage except [Force](../core-rules/damage-types/force.md), [Psychic](../core-rules/damage-types/psychic.md) or [Radiant](../core-rules/damage-types/radiant.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shar's Sight**](../features/passive/shars-sight.md)The Justiciar can't be [Blinded](../conditions/blinded.md).
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -135,11 +135,11 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Living Shadow**](https://bg3.wiki/wiki/Living_Shadow)While Lightly or Heavily Obscured, this character has [Resistance](https://bg3.wiki/wiki/Damage_Types) to all damage except [Force](https://bg3.wiki/wiki/Force), [Psychic](https://bg3.wiki/wiki/Psychic) or [Radiant](https://bg3.wiki/wiki/Radiant).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shar's Sight**](https://bg3.wiki/wiki/Shar%27s_Sight)The Justiciar can't be [Blinded](https://bg3.wiki/wiki/Blinded_(condition)).
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Living Shadow**](../features/passive/living-shadow.md)While Lightly or Heavily Obscured, this character has [Resistance](../core-rules/damage.md) to all damage except [Force](../core-rules/damage-types/force.md), [Psychic](../core-rules/damage-types/psychic.md) or [Radiant](../core-rules/damage-types/radiant.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shar's Sight**](../features/passive/shars-sight.md)The Justiciar can't be [Blinded](../conditions/blinded.md).
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -185,15 +185,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Radiant Retort**](https://bg3.wiki/wiki/Radiant_Retort_(condition))Whenever you take [Radiant](https://bg3.wiki/wiki/Radiant) damage, reflect it back at your attacker twofold as [Force](https://bg3.wiki/wiki/Force) damage.
+- [**Radiant Retort**](../conditions/radiant-retort-condition.md)Whenever you take [Radiant](../core-rules/damage-types/radiant.md) damage, reflect it back at your attacker twofold as [Force](../core-rules/damage-types/force.md) damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Living Shadow**](https://bg3.wiki/wiki/Living_Shadow)While Lightly or Heavily Obscured, this character has [Resistance](https://bg3.wiki/wiki/Damage_Types) to all damage except [Force](https://bg3.wiki/wiki/Force), [Psychic](https://bg3.wiki/wiki/Psychic) or [Radiant](https://bg3.wiki/wiki/Radiant).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shar's Sight**](https://bg3.wiki/wiki/Shar%27s_Sight)The Justiciar can't be [Blinded](https://bg3.wiki/wiki/Blinded_(condition)).
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Living Shadow**](../features/passive/living-shadow.md)While Lightly or Heavily Obscured, this character has [Resistance](../core-rules/damage.md) to all damage except [Force](../core-rules/damage-types/force.md), [Psychic](../core-rules/damage-types/psychic.md) or [Radiant](../core-rules/damage-types/radiant.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shar's Sight**](../features/passive/shars-sight.md)The Justiciar can't be [Blinded](../conditions/blinded.md).
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -217,42 +217,42 @@ wiki_categories:
 
 `SHA_Justiciar_Caster`
 
-**Justiciar Nightweaver** is an Undead [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar) creature in Baldur's Gate 3.
+**Justiciar Nightweaver** is an Undead [Dark Justiciar](../races/dark-justiciar.md) creature in Baldur's Gate 3.
 
 ## Involvement
 
-Justiciar Nightweaver can be summoned by [Umbral Tremors](https://bg3.wiki/wiki/Umbral_Tremor) in [Balthazar's Outpost](https://bg3.wiki/wiki/Gauntlet_of_Shar#Balthazar's_Outpost) or be found in [Silent Library](https://bg3.wiki/wiki/Gauntlet_of_Shar#The_Silent_Library) within the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar). They are the spellcaster variant of the [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar).
+Justiciar Nightweaver can be summoned by [Umbral Tremors](umbral-tremor.md) in [Balthazar's Outpost](../locations/gauntlet-of-shar.md) or be found in [Silent Library](../locations/gauntlet-of-shar.md) within the [Gauntlet of Shar](../locations/gauntlet-of-shar.md). They are the spellcaster variant of the [Dark Justiciar](../races/dark-justiciar.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Beckoning Darkness](https://bg3.wiki/wiki/Beckoning_Darkness) (Bonus Action)
+[Beckoning Darkness](../spells/level-4/beckoning-darkness.md) (Bonus Action)
 
-Curse a creature to be haunted by darkness. It takes 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage if it enters or starts its turn in a Lightly or Heavily Obscured area.
+Curse a creature to be haunted by darkness. It takes 2d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage if it enters or starts its turn in a Lightly or Heavily Obscured area.
 
-- [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CHA](../core-rules/abilities/charisma.md) [Save](../core-rules/saving-throws.md)
 - Range: 4 m (13 ft)
 
-[Shadow Step](https://bg3.wiki/wiki/Shadow_Step) (Bonus Action)
+[Shadow Step](../features/actions/shadow-step.md) (Bonus Action)
 
 Teleport from shadow to shadow.
 
-Afterwards, you have [Advantage](https://bg3.wiki/wiki/Advantage) on your next melee [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Afterwards, you have [Advantage](../core-rules/advantage.md) on your next melee [Attack Roll](../core-rules/attacks.md).
 
 - Range: 18 m (60 ft)
 
-[Sleep](https://bg3.wiki/wiki/Sleep) (Action + Level 1 Spell Slot)
+[Sleep](../spells/level-1/sleep.md) (Action + Level 1 Spell Slot)
 
-Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](https://bg3.wiki/wiki/Hit_Points).
+Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](../core-rules/hit-points.md).
 
 - Range: 18 m (60 ft)
 
-[Untenable Secret](https://bg3.wiki/wiki/Untenable_Secret) (Action)
+[Untenable Secret](../spells/level-4/untenable-secret.md) (Action)
 
 Inflict a mind-scarring secret upon a creature that it must pass on to an ally or receive damage after 1 turn.
 
-The afflicted creature learns the spell [Share Untenable Secret](https://bg3.wiki/wiki/Share_Untenable_Secret).
+The afflicted creature learns the spell [Share Untenable Secret](../spells/level-4/share-untenable-secret.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 2 m (7 ft)

@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-orc](https://bg3.wiki/wiki/Half-orc)
+[Half-orc](../races/half-orc.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Male
 
 `BG_Commoner`
 
-**Druggag** is discussing the refugee crisis near the entrance of [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Druggag** is discussing the refugee crisis near the entrance of [Bloomridge Park](../locations/bloomridge-park.md) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ If everyone made room for a few more, there'd be no refugee 'crisis.' City'd be better for it, too. „
 
@@ -220,7 +220,7 @@ Male
 
 ### Act Three
 
-Druggag is discussing the refugee crisis in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) with [Larca Mena](https://bg3.wiki/wiki/Larca_Mena). Druggag recently took in several refugees from [Elturel](https://bg3.wiki/wiki/Elturel) in his hope to do his bit, same as everyone else.
+Druggag is discussing the refugee crisis in [Baldur's Gate](../locations/baldurs-gate.md) with [Larca Mena](larca-mena.md). Druggag recently took in several refugees from [Elturel](../lore/elturel.md) in his hope to do his bit, same as everyone else.
 
 ## Idle banter
 

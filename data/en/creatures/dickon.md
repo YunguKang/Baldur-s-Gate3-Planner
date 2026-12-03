@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,9 +210,9 @@ Male
 
 `BG_Drunkard`
 
-**Dickon** can be found behind the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid) in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Dickon** can be found behind the [Blushing Mermaid](../locations/the-blushing-mermaid.md) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
-> “ That [plum prosecco](https://bg3.wiki/wiki/Plum_Prosecco)! Oh, gods, never again, never again... Solemn oath, solemn vow, solemn... wuurrgh! „
+> “ That [plum prosecco](../lore/plum-prosecco.md)! Oh, gods, never again, never again... Solemn oath, solemn vow, solemn... wuurrgh! „
 
 — Dickon
 
@@ -220,7 +220,7 @@ Male
 
 ### Act Three
 
-Dickon, [Bleeri](https://bg3.wiki/wiki/Bleeri), and [Oaknuzzle](https://bg3.wiki/wiki/Oaknuzzle) are celebrating a last drink before joining the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). Although Bleeri and Oaknuzzle are comfortably drunk, Dickon feels ill from being drunk in the first time in his life.
+Dickon, [Bleeri](bleeri.md), and [Oaknuzzle](oaknuzzle.md) are celebrating a last drink before joining the [Flaming Fist](../lore/flaming-fist.md). Although Bleeri and Oaknuzzle are comfortably drunk, Dickon feels ill from being drunk in the first time in his life.
 
 ## Idle banter
 

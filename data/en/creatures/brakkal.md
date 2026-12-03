@@ -39,15 +39,15 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 - Balanced
 - Explorer
@@ -106,8 +106,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -161,8 +161,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -216,9 +216,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -272,9 +272,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -294,7 +294,7 @@ Male
 
 `EQP_Unarmed`
 
-**Brakkal** is a goblin in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum).
+**Brakkal** is a goblin in the [Shattered Sanctum](../locations/shattered-sanctum.md).
 
 > “ Praise his ever-bleedin' axe, praise his throne of flamin' iron. Praise Maglubiyet! „
 
@@ -304,9 +304,9 @@ Male
 
 ### Act One
 
-Brakkal is being held in a wooden cage at X: 268 Y: 10 for refusing to abandon his faith in [Maglubiyet](https://forgottenrealms.fandom.com/wiki/Maglubiyet) to that of [Absolute](https://bg3.wiki/wiki/Absolute). The wooden cage hanging from the ceiling above the chasm is locked and trapped. The key to safely open the cage can be stolen or looted from [Warrior Clack](https://bg3.wiki/wiki/Clack). Without the key, the cage door must be disarmed with a DC 15 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) before lockpicking it with a DC 10 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check). Otherwise the trap explodes and breaks the flooring, and Brakkal plummets to his death.[1]
+Brakkal is being held in a wooden cage at X: 268 Y: 10 for refusing to abandon his faith in [Maglubiyet](https://forgottenrealms.fandom.com/wiki/Maglubiyet) to that of [Absolute](../unsorted/absolute.md). The wooden cage hanging from the ceiling above the chasm is locked and trapped. The key to safely open the cage can be stolen or looted from [Warrior Clack](clack.md). Without the key, the cage door must be disarmed with a DC 15 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) before lockpicking it with a DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md). Otherwise the trap explodes and breaks the flooring, and Brakkal plummets to his death.[1]
 
-Talking to Brakkal while he is still in the cage and *subsequently* freeing him grants [Saving the Heretic](https://bg3.wiki/wiki/Acolyte#Saving_the_Heretic) inspiration to party members with the [Acolyte](https://bg3.wiki/wiki/Acolyte) background. The passive DC 7 [Religion](https://bg3.wiki/wiki/Religion) [Check](https://bg3.wiki/wiki/Ability_check) rolled during the dialogue has no impact on acquiring the inspiration, although [Clerics](https://bg3.wiki/wiki/Cleric) of evil [Deities](https://bg3.wiki/wiki/Deities) pass this check automatically.
+Talking to Brakkal while he is still in the cage and *subsequently* freeing him grants [Saving the Heretic](../backgrounds/acolyte.md) inspiration to party members with the [Acolyte](../backgrounds/acolyte.md) background. The passive DC 7 [Religion](../core-rules/skills/religion.md) [Check](../core-rules/abilities.md) rolled during the dialogue has no impact on acquiring the inspiration, although [Clerics](../classes/cleric.md) of evil [Deities](../lore/deities.md) pass this check automatically.
 
 Using the key or disarming and unlocking the cage *without* previously speaking to Brakkal appears to break the inspiration and escape trigger, granting the experience due, but no inspiration.[2][3]
 

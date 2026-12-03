@@ -35,25 +35,25 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -111,8 +111,8 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -166,8 +166,8 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -221,8 +221,8 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -246,7 +246,7 @@ Female
 
 `HAV_Survivor`
 
-**Fist Nipawa** is a [human](https://bg3.wiki/wiki/Human) [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) in [Act Two](https://bg3.wiki/wiki/Act_Two). She can help the party during the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers).
+**Fist Nipawa** is a [human](../races/human.md) [Flaming Fist](../lore/flaming-fist.md) in [Act Two](../quests/acts/act-two.md). She can help the party during the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md).
 
 > “ These cult-nutters don't die easy. We've lost a few of ours already. „
 
@@ -256,19 +256,19 @@ Female
 
 ### Act Two
 
-If [Isobel](https://bg3.wiki/wiki/Isobel) is saved at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), and once the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), Nipawa, along with the Flaming Fists [Hadenwell](https://bg3.wiki/wiki/Hadenwell), [Helena](https://bg3.wiki/wiki/Helena), [Rhed](https://bg3.wiki/wiki/Rhed) and [Ulthred](https://bg3.wiki/wiki/Ulthred) survives the first assault and assists the party in the remaining battle against the [Absolute](https://bg3.wiki/wiki/Absolute) forces.[1] Talking to her lets her remark that they are killing cultists who believe in a false god.[2]
+If [Isobel](isobel.md) is saved at the [Last Light Inn](../locations/last-light-inn.md), and once the [Nightsong](aylin.md) is freed from her cage and heads for [Moonrise Towers](../locations/moonrise-towers.md), Nipawa, along with the Flaming Fists [Hadenwell](hadenwell.md), [Helena](helena.md), [Rhed](rhed.md) and [Ulthred](ulthred.md) survives the first assault and assists the party in the remaining battle against the [Absolute](../unsorted/absolute.md) forces.[1] Talking to her lets her remark that they are killing cultists who believe in a false god.[2]
 
-After the battle, provided she survives, she and the remaining Flaming Fists scout the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) and enter a second battle against the Myrkulites [Duckie Verish](https://bg3.wiki/wiki/Duckie_Verish), [Sarabayle](https://bg3.wiki/wiki/Sarabayle), and [Willinx Jindlebee](https://bg3.wiki/wiki/Willinx_Jindlebee), as well as a [Death Shepherd](https://bg3.wiki/wiki/Death_Shepherd) and a horde of [Necromites](https://bg3.wiki/wiki/Necromite). The party can assist the Fists in this optional battle. If the Fists survive, they guard the prison until [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) is defeated.
+After the battle, provided she survives, she and the remaining Flaming Fists scout the [Moonrise Towers Prison](../locations/moonrise-towers-prison.md) and enter a second battle against the Myrkulites [Duckie Verish](duckie-verish.md), [Sarabayle](sarabayle.md), and [Willinx Jindlebee](willinx-jindlebee.md), as well as a [Death Shepherd](death-shepherd.md) and a horde of [Necromites](necromite.md). The party can assist the Fists in this optional battle. If the Fists survive, they guard the prison until [Ketheric Thorm](ketheric-thorm.md) is defeated.
 
-Talking with Nipawa after Ketheric has retreated to the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) but before the party follows him lets her mention that she only joined the expedition hazard pay,[3] and she jokingly says to the party that they should split the bonus for saving [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard).[4]
+Talking with Nipawa after Ketheric has retreated to the [Mind Flayer Colony](../locations/mind-flayer-colony.md) but before the party follows him lets her mention that she only joined the expedition hazard pay,[3] and she jokingly says to the party that they should split the bonus for saving [Ulder Ravengard](ulder-ravengard.md).[4]
 
-After Ketheric Thorm is killed and the party leave for [Act Three](https://bg3.wiki/wiki/Act_Three), Nipawa disappears from the game entirely.
+After Ketheric Thorm is killed and the party leave for [Act Three](../quests/acts/act-three.md), Nipawa disappears from the game entirely.
 
 ## Combat
 
 ### Attack and abilities
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Longsword](../equipment/weapons/longsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -276,17 +276,17 @@ Make a melee attack with your equipped weapon.
 
 ## Loot
 
-- [Longsword](https://bg3.wiki/wiki/Longsword)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)[5]
+- [Longsword](../equipment/weapons/longsword.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)[5]
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
 
 ## Notes and references
 
-1. ↑ Fist Nipawa, along with [Hadenwell](https://bg3.wiki/wiki/Hadenwell), [Helena](https://bg3.wiki/wiki/Helena) and [Rhed](https://bg3.wiki/wiki/Rhed), does not appear anywhere in the game before the assault on [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). [Aubree](https://bg3.wiki/wiki/Aubree), [Gretta](https://bg3.wiki/wiki/Gretta), [J'ehlar](https://bg3.wiki/wiki/J%27ehlar), [Rahir](https://bg3.wiki/wiki/Rahir) and [Ulthred](https://bg3.wiki/wiki/Ulthred) are all present and remain at [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), even after [Florrick](https://bg3.wiki/wiki/Florrick) and her retinue of Flaming Fists leave for Baldur's Gate.
+1. ↑ Fist Nipawa, along with [Hadenwell](hadenwell.md), [Helena](helena.md) and [Rhed](rhed.md), does not appear anywhere in the game before the assault on [Moonrise Towers](../locations/moonrise-towers.md). [Aubree](aubree.md), [Gretta](gretta.md), [J'ehlar](jehlar.md), [Rahir](rahir.md) and [Ulthred](ulthred.md) are all present and remain at [Last Light Inn](../locations/last-light-inn.md), even after [Florrick](florrick.md) and her retinue of Flaming Fists leave for Baldur's Gate.
 2. ↑ *"Watching gods. These poor bastards actually die believing."*
 3. ↑ *"I only took this expedition for the hazard pay. I'd say we've earned it."*
 4. ↑ *"Seems you'll be the one to save the Duke. Maybe we can split the bonus, hm?"*
-5. ↑ Nipawa's armour is perpetually bloody - even if she herself is clean - and cannot be washed with [Water](https://bg3.wiki/wiki/Water) or the [Wet](https://bg3.wiki/wiki/Wet) condition.
+5. ↑ Nipawa's armour is perpetually bloody - even if she herself is clean - and cannot be washed with [Water](../items/other/water.md) or the [Wet](../conditions/wet.md) condition.

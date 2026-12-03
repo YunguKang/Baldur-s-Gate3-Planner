@@ -40,15 +40,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Hobgoblin](https://bg3.wiki/wiki/Hobgoblin)
+[Hobgoblin](../races/hobgoblin.md)
 
 - Balanced
 - Explorer
@@ -102,9 +102,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](https://bg3.wiki/wiki/Physical) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Martial Advantage**](../features/passive/martial-advantage.md)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -154,9 +154,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](https://bg3.wiki/wiki/Physical) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Martial Advantage**](../features/passive/martial-advantage.md)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -206,9 +206,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](https://bg3.wiki/wiki/Physical) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Martial Advantage**](../features/passive/martial-advantage.md)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -228,7 +228,7 @@ Male
 
 `Gold_Meager`
 
-**Toadbreath** is a hobgoblin refugee in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Toadbreath** is a hobgoblin refugee in [Rivington](../locations/rivington.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ I ran for days to get to someplace safe, and then found out I'm last in line to get in. 'Cause I'm a hobgoblin. As if I could change that. „
 
@@ -238,12 +238,12 @@ Male
 
 ### Act Three
 
-Toadbreath is a Rivington refugee awaiting entry into [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). He previously wrote to [Rakath Glitterbeard](https://bg3.wiki/wiki/Rakath_Glitterbeard), head banker of the [Counting House](https://bg3.wiki/wiki/Counting_House), to request the bank as guarantor for his possessions. However, Toadbreath was denied support on grounds of "policy", and continues to wait in Rivington.
+Toadbreath is a Rivington refugee awaiting entry into [Baldur's Gate](../locations/baldurs-gate.md). He previously wrote to [Rakath Glitterbeard](rakath-glitterbeard.md), head banker of the [Counting House](../locations/the-counting-house.md), to request the bank as guarantor for his possessions. However, Toadbreath was denied support on grounds of "policy", and continues to wait in Rivington.
 
 ## Loot
 
-- [Toadbreath Stash Key](https://bg3.wiki/wiki/Toadbreath_Stash_Key) - Unlocks his nearby Traveller's Chest containing the letter [To Orkan Toadbreath](https://bg3.wiki/wiki/To_Orkan_Toadbreath) and random jewelry, gems, and gold.
+- [Toadbreath Stash Key](../items/other/toadbreath-stash-key.md) - Unlocks his nearby Traveller's Chest containing the letter [To Orkan Toadbreath](../items/books/to-orkan-toadbreath.md) and random jewelry, gems, and gold.
 
 ## Related literature
 
-- [To Orkan Toadbreath](https://bg3.wiki/wiki/To_Orkan_Toadbreath)
+- [To Orkan Toadbreath](../items/books/to-orkan-toadbreath.md)

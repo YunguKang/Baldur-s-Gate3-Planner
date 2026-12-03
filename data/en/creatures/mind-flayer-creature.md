@@ -36,15 +36,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Mind flayer](https://bg3.wiki/wiki/Mind_flayer)
+[Mind flayer](../races/mind-flayer.md)
 
 - Balanced
 - Explorer
@@ -90,8 +90,8 @@ wiki_categories:
 
 ## Features
 
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -133,8 +133,8 @@ wiki_categories:
 
 ## Features
 
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -176,9 +176,9 @@ wiki_categories:
 
 ## Features
 
-- [**Charm**](https://bg3.wiki/wiki/Charm)Can [charm](https://bg3.wiki/wiki/Charmed_(condition)) an attacking enemy, preventing further attacks until their next turn.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Charm**](../features/passive/charm.md)Can [charm](../conditions/charmed.md) an attacking enemy, preventing further attacks until their next turn.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -194,7 +194,7 @@ wiki_categories:
 
 `MindFlayer`
 
-A **Mind Flayer** is an [aberration](https://bg3.wiki/wiki/Aberration) creature found through Baldur's Gate 3. In the [Githyanki](https://bg3.wiki/wiki/Githyanki) language, they are called *ghaik*. Multiple mind flayer characters exist in the game.
+A **Mind Flayer** is an [aberration](../races/aberration.md) creature found through Baldur's Gate 3. In the [Githyanki](../races/githyanki.md) language, they are called *ghaik*. Multiple mind flayer characters exist in the game.
 
 ## Involvement
 
@@ -204,30 +204,30 @@ Mind flayers play a major role as antagonists throughout the game, from the prol
 
 ### Attacks and actions
 
-[Extract Brain](https://bg3.wiki/wiki/Extract_Brain) (Action)
+[Extract Brain](../features/actions/extract-brain.md) (Action)
 
-Try to extract the brain of a [Stunned](https://bg3.wiki/wiki/Stunned_(status_group)) or [Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group)) creature.
+Try to extract the brain of a [Stunned](../conditions/technical/stunned-status-group.md) or [Unconscious](../conditions/technical/unconscious-status-group.md) creature.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Levitate](https://bg3.wiki/wiki/Levitate_(Illithid_Power)) (Movement Speed)
+[Levitate](../features/actions/levitate-illithid-power.md) (Movement Speed)
 
 Float effortlessly to a destination.
 
 - Range: 18 m (60 ft)
 
-[Mind Blast](https://bg3.wiki/wiki/Mind_Blast) (Action)
+[Mind Blast](../features/illithid-powers/mind-blast.md) (Action)
 
-Spew forth a conical wave of psychic energy and possibly [Stun](https://bg3.wiki/wiki/Stunned) targets within.
+Spew forth a conical wave of psychic energy and possibly [Stun](../conditions/stunned.md) targets within.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - AoE: 14 m (47 ft) Cone
 - Recharge: Per turn
 
-[Tentacle Whip](https://bg3.wiki/wiki/Tentacle_Whip_(Mind_Flayer)) (Action)
+[Tentacle Whip](../features/actions/tentacle-whip-mind-flayer.md) (Action)
 
 Lash out with your tentacles and possibly Stun your target.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)

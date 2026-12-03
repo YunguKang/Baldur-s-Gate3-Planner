@@ -265,15 +265,15 @@ Priestess
 
 > “ Shitey little elephant. „
 
-— Yannis, on [Valeria](https://bg3.wiki/wiki/Valeria)
+— Yannis, on [Valeria](valeria.md)
 
 ## Involvement
 
 ### Act Three
 
-**Yannis** is arguing with [Investigator Valeria](https://bg3.wiki/wiki/Valeria) in the [Open Hand Temple](../locations/open-hand-temple.md) at X: -45 Y: -6. She believes that [Brilgor](https://bg3.wiki/wiki/Brilgor), the refugee who is accused of killing [Father Lorgan](https://bg3.wiki/wiki/Lorgan), is innocent. However, Valeria disagrees and leaves the temple. The party can approach Yannis to ask about the disagreement. Yannis explains the case and asks the party to investigate too. She forewarns them that it will be necessary to gather very solid evidence to convince Valeria of Brilgor's innocence.
+**Yannis** is arguing with [Investigator Valeria](valeria.md) in the [Open Hand Temple](../locations/open-hand-temple.md) at X: -45 Y: -6. She believes that [Brilgor](brilgor.md), the refugee who is accused of killing [Father Lorgan](lorgan.md), is innocent. However, Valeria disagrees and leaves the temple. The party can approach Yannis to ask about the disagreement. Yannis explains the case and asks the party to investigate too. She forewarns them that it will be necessary to gather very solid evidence to convince Valeria of Brilgor's innocence.
 
-Agreeing to investigate the double crime starts the quest [Solve the Open Hand Temple Murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders) and may grant one or more of the following inspirations:
+Agreeing to investigate the double crime starts the quest [Solve the Open Hand Temple Murders](../quests/solve-the-open-hand-temple-murders.md) and may grant one or more of the following inspirations:
 
 - [Assistant to the Extra-Planar Agent](../backgrounds/sage.md) ([Sage](../backgrounds/sage.md) background)
 - [Drama Sleuth](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background)
@@ -300,13 +300,13 @@ Engulf a target in a flame-like radiance.
 
 ### Loot
 
-- [Yannis' Chest Key](https://bg3.wiki/wiki/Yannis'_Chest_Key)
+- [Yannis' Chest Key](../items/other/yannis-chest-key.md)
 
 ## Related quests
 
 - [Help the Spirit of the Amulet](../quests/help-the-spirit-of-the-amulet.md)
-- [Solve the Open Hand Temple Murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders)
+- [Solve the Open Hand Temple Murders](../quests/solve-the-open-hand-temple-murders.md)
 
 ## Related literature
 
-- [Address Book](https://bg3.wiki/wiki/Address_Book)
+- [Address Book](../items/books/address-book.md)

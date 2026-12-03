@@ -33,7 +33,7 @@ Nine-Fingers' Bodyguard
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
@@ -43,15 +43,15 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -109,13 +109,13 @@ Medium
 
 ## Features
 
-- [**Great Weapon Master: Bonus Attack**](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack)Upon landing a [crit](https://bg3.wiki/wiki/Critical_hit) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Hands**](https://bg3.wiki/wiki/Fast_Hands)Gain an extra [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
-- [**Savage Attacker**](https://bg3.wiki/wiki/Savage_Attacker)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
-- [**Sneaky Riposte**](https://bg3.wiki/wiki/Sneaky_Riposte)Strike a foe that just missed you with an attack, inflicting Sneak Attack damage if you have Advantage.
+- [**Great Weapon Master: Bonus Attack**](../features/passive/great-weapon-master-bonus-attack.md)Upon landing a [crit](../core-rules/critical-hit.md) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](../core-rules/resources.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
+- [**Sneaky Riposte**](../features/passive/sneaky-riposte.md)Strike a foe that just missed you with an attack, inflicting Sneak Attack damage if you have Advantage.
 
 ## Explorer Difficulty Stats
 
@@ -169,13 +169,13 @@ Medium
 
 ## Features
 
-- [**Great Weapon Master: Bonus Attack**](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack)Upon landing a [crit](https://bg3.wiki/wiki/Critical_hit) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Hands**](https://bg3.wiki/wiki/Fast_Hands)Gain an extra [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
-- [**Savage Attacker**](https://bg3.wiki/wiki/Savage_Attacker)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
-- [**Sneaky Riposte**](https://bg3.wiki/wiki/Sneaky_Riposte)Strike a foe that just missed you with an attack, inflicting Sneak Attack damage if you have Advantage.
+- [**Great Weapon Master: Bonus Attack**](../features/passive/great-weapon-master-bonus-attack.md)Upon landing a [crit](../core-rules/critical-hit.md) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](../core-rules/resources.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
+- [**Sneaky Riposte**](../features/passive/sneaky-riposte.md)Strike a foe that just missed you with an attack, inflicting Sneak Attack damage if you have Advantage.
 
 ## Tactician Difficulty Stats
 
@@ -229,13 +229,13 @@ Medium
 
 ## Features
 
-- [**Great Weapon Master: Bonus Attack**](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack)Upon landing a [crit](https://bg3.wiki/wiki/Critical_hit) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Hands**](https://bg3.wiki/wiki/Fast_Hands)Gain an extra [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
-- [**Savage Attacker**](https://bg3.wiki/wiki/Savage_Attacker)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
-- [**Sneaky Riposte**](https://bg3.wiki/wiki/Sneaky_Riposte)Strike a foe that just missed you with an attack, inflicting Sneak Attack damage if you have Advantage.
+- [**Great Weapon Master: Bonus Attack**](../features/passive/great-weapon-master-bonus-attack.md)Upon landing a [crit](../core-rules/critical-hit.md) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](../core-rules/resources.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
+- [**Sneaky Riposte**](../features/passive/sneaky-riposte.md)Strike a foe that just missed you with an attack, inflicting Sneak Attack damage if you have Advantage.
 
 ## Technical
 
@@ -259,7 +259,7 @@ Medium
 
 `None`
 
-**Lady Quinsy** is a member of the Ladies Court, one of [Nine-Fingers'](https://bg3.wiki/wiki/Nine-Fingers_Keene) elite bodyguards and part of the [Guild](https://bg3.wiki/wiki/The_Guild).[1]
+**Lady Quinsy** is a member of the Ladies Court, one of [Nine-Fingers'](nine-fingers-keene.md) elite bodyguards and part of the [Guild](../lore/the-guild.md).[1]
 
 > “ Knife. A hot one, I think. „
 
@@ -269,19 +269,19 @@ Medium
 
 ### Act Three
 
-Lady Quinsy is in the [Guildhall](https://bg3.wiki/wiki/Guildhall) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+Lady Quinsy is in the [Guildhall](../locations/guildhall.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Cunning Action: Dash](https://bg3.wiki/wiki/Cunning_Action:_Dash) (Bonus Action)
+[Cunning Action: Dash](../features/actions/cunning-action-dash.md) (Bonus Action)
 
-Cover more distance this turn: double your [movement speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [movement speed](../core-rules/resources.md).
 
 - Range: Self
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Rapier +1](https://bg3.wiki/wiki/Rapier_%2B1)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Rapier +1](../equipment/weapons/rapier-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -289,5 +289,5 @@ Make a melee attack with your equipped weapon.
 
 ## Notes and references
 
-1. ↑ Nine-Fingers' bodyguards all have the [Thief](https://bg3.wiki/wiki/Thief) Rogue passive feature [Fast Hands](https://bg3.wiki/wiki/Fast_Hands), even if they are not rogues.
-2. ↑ Don't mind the Lady's Court. Just a game we play - figuring how we'll kill you if you cross Nine-Fingers – [Lady Ague](https://bg3.wiki/wiki/Lady_Ague)
+1. ↑ Nine-Fingers' bodyguards all have the [Thief](../classes/subclasses/thief.md) Rogue passive feature [Fast Hands](../features/passive/fast-hands.md), even if they are not rogues.
+2. ↑ Don't mind the Lady's Court. Just a game we play - figuring how we'll kill you if you cross Nine-Fingers – [Lady Ague](lady-ague.md)

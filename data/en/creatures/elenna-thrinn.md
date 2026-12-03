@@ -49,23 +49,23 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Duergar](https://bg3.wiki/wiki/Duergar)
+[Duergar](../races/dwarf.md)
 
 ### Class
 
-[Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+[Eldritch Knight](../classes/subclasses/eldritch-knight.md)
 
 - Balanced
 - Explorer
@@ -119,13 +119,13 @@ Female
 
 ## Features
 
-- [**Dual Wielder**](https://bg3.wiki/wiki/Dual_Wielder)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](https://bg3.wiki/wiki/Two-Handed).
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Dual Wielder**](../features/passive/dual-wielder.md)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](../equipment/weapon-properties/two-handed.md).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
 
@@ -175,13 +175,13 @@ Female
 
 ## Features
 
-- [**Dual Wielder**](https://bg3.wiki/wiki/Dual_Wielder)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](https://bg3.wiki/wiki/Two-Handed).
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Dual Wielder**](../features/passive/dual-wielder.md)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](../equipment/weapon-properties/two-handed.md).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -231,13 +231,13 @@ Female
 
 ## Features
 
-- [**Dual Wielder**](https://bg3.wiki/wiki/Dual_Wielder)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](https://bg3.wiki/wiki/Two-Handed).
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Dual Wielder**](../features/passive/dual-wielder.md)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](../equipment/weapon-properties/two-handed.md).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -283,7 +283,7 @@ Female
 
 `UND_Duergar_Officer`
 
-**Sergeant Thrinn** is a duergar cultist at [Grymforge](https://bg3.wiki/wiki/Grymforge) in [Act One](https://bg3.wiki/wiki/Act_One). She has tasked several duergar to retrieve her stolen boots.
+**Sergeant Thrinn** is a duergar cultist at [Grymforge](../locations/grymforge.md) in [Act One](../quests/acts/act-one.md). She has tasked several duergar to retrieve her stolen boots.
 
 > “ Move, hoon. I don't have time for drugnin' outsiders. „
 
@@ -293,9 +293,9 @@ Female
 
 ### Act One
 
-> Main article: [Free True Soul Nere](https://bg3.wiki/wiki/Free_True_Soul_Nere)
+> Main article: [Free True Soul Nere](../quests/free-true-soul-nere.md)
 
-Thrinn is in the duergar encampment in Grymforge at X: -643 Y: 300, where she is organizing the rescue attempt to free [Nere](https://bg3.wiki/wiki/Nere) from the cave-in. She is in charge of the duergar in Nere's absence.
+Thrinn is in the duergar encampment in Grymforge at X: -643 Y: 300, where she is organizing the rescue attempt to free [Nere](nere.md) from the cave-in. She is in charge of the duergar in Nere's absence.
 
 If the party side with Nere, but he dies during the ensuing battle, Thrinn can be convinced to let the gnomes go:
 
@@ -307,7 +307,7 @@ If the party side with Nere, but he dies during the ensuing battle, Thrinn can b
 - [DETECT THOUGHTS] [WISDOM] *Read Thrinn's thoughts.*
   - The gnomes won't survive the curse. What good is a gift of corpses?
 
-She can be given the [Boots of Speed](https://bg3.wiki/wiki/Boots_of_Speed), thus completing [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots). The party can choose either [Bracing Band](https://bg3.wiki/wiki/Bracing_Band) or [Armour of Uninhibited Kushigo](https://bg3.wiki/wiki/Armour_of_Uninhibited_Kushigo) as a reward.
+She can be given the [Boots of Speed](../equipment/footwear/boots-of-speed.md), thus completing [Find the Missing Boots](../quests/find-the-missing-boots.md). The party can choose either [Bracing Band](../equipment/rings/bracing-band.md) or [Armour of Uninhibited Kushigo](../equipment/armour/armour-of-uninhibited-kushigo.md) as a reward.
 
 ## Combat
 
@@ -315,56 +315,56 @@ She can be given the [Boots of Speed](https://bg3.wiki/wiki/Boots_of_Speed), thu
 
 Thrinn's ability kit includes several methods of moving characters around the arena by force, potentially pushing them into nearby lava.
 
-[Action Surge](https://bg3.wiki/wiki/Action_Surge)
+[Action Surge](../features/actions/action-surge.md)
 
-Immediately gain an extra [Action](https://bg3.wiki/wiki/Resources#Action) to use this turn.
+Immediately gain an extra [Action](../core-rules/resources.md) to use this turn.
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Poison Spray](https://bg3.wiki/wiki/Poison_Spray) (Action)
+[Poison Spray](../spells/level-0/poison-spray.md) (Action)
 
-Project a puff of noxious gas, dealing 1d12 [Poison](https://bg3.wiki/wiki/Poison) to a target.
+Project a puff of noxious gas, dealing 1d12 [Poison](../core-rules/damage-types/poison.md) to a target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 
-[Pushing Attack (Melee)](https://bg3.wiki/wiki/Pushing_Attack_(Melee)) (Action + Superiority Die) – [Light Hammer](https://bg3.wiki/wiki/Light_Hammer)
+[Pushing Attack (Melee)](../features/actions/pushing-attack-melee.md) (Action + Superiority Die) – [Light Hammer](../equipment/weapons/light-hammer.md)
 
-Spend a superiority die to deal an additional 1d8 [Physical](https://bg3.wiki/wiki/Physical) damage and possibly push the target back 4.5 m (15 ft).
+Spend a superiority die to deal an additional 1d8 [Physical](../core-rules/damage.md) damage and possibly push the target back 4.5 m (15 ft).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 - Pushes: 5 m (17 ft)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Javelin](https://bg3.wiki/wiki/Javelin)
+[Throw](../features/actions/throw.md) (Action) – [Javelin](../equipment/weapons/javelin.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
-[Thunderwave](https://bg3.wiki/wiki/Thunderwave) (Action + Level 1 Spell Slot)
+[Thunderwave](../spells/level-1/thunderwave.md) (Action + Level 1 Spell Slot)
 
-Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](../core-rules/damage-types/thunder.md) damage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - AoE: 5 m (17 ft) Cube
 - Pushes: 8 m (27 ft)
 
 ### Loot
 
-- [Boots of Speed](https://bg3.wiki/wiki/Boots_of_Speed) (if previously given to her)
-- [Copper Ring](https://bg3.wiki/wiki/Copper_Ring)
-- [Bronze Necklace](https://bg3.wiki/wiki/Bronze_Necklace)
-- [Javelin](https://bg3.wiki/wiki/Javelin) - 2x (if unused)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Light Hammer](https://bg3.wiki/wiki/Light_Hammer) - 2x
-- [Ring of Absolute Force](https://bg3.wiki/wiki/Ring_of_Absolute_Force)
+- [Boots of Speed](../equipment/footwear/boots-of-speed.md) (if previously given to her)
+- [Copper Ring](../equipment/rings/copper-ring.md)
+- [Bronze Necklace](../equipment/amulets/bronze-necklace.md)
+- [Javelin](../equipment/weapons/javelin.md) - 2x (if unused)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Light Hammer](../equipment/weapons/light-hammer.md) - 2x
+- [Ring of Absolute Force](../equipment/rings/ring-of-absolute-force.md)
 - Gold
 - Some gems
 
@@ -431,21 +431,21 @@ Release a wave of thunderous force that pushes away all creatures and objects in
 
 ## Related literature
 
-- [Elder's Journal](https://bg3.wiki/wiki/Elder%27s_Journal)
-- [Slaver's Inventory](https://bg3.wiki/wiki/Slaver%27s_Inventory)
+- [Elder's Journal](../items/books/elders-journal.md)
+- [Slaver's Inventory](../items/books/slavers-inventory.md)
 
 ## Related quests
 
-- [Blind the Absolute](https://bg3.wiki/wiki/Blind_the_Absolute)
-- [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere%27s_Head)
-- [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots)
-- [Free True Soul Nere](https://bg3.wiki/wiki/Free_True_Soul_Nere)
-- [Rescue Wulbren](https://bg3.wiki/wiki/Rescue_Wulbren)
-- [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes)
+- [Blind the Absolute](../quests/blind-the-absolute.md)
+- [Deliver Nere's Head](../quests/deliver-neres-head.md)
+- [Find the Missing Boots](../quests/find-the-missing-boots.md)
+- [Free True Soul Nere](../quests/free-true-soul-nere.md)
+- [Rescue Wulbren](../quests/rescue-wulbren.md)
+- [Save the Grymforge Gnomes](../quests/save-the-grymforge-gnomes.md)
 
 ## Speak with Dead
 
-Thrinn can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Thrinn can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [4]
 

@@ -134,7 +134,7 @@ Vicar, temple guardian
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -199,7 +199,7 @@ Vicar, temple guardian
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -237,7 +237,7 @@ Upon approaching, Vicar Humbletoes explains his role as the guardian of the Stor
 
 He refuses to trade with anyone who steals from the [basement](../locations/stormshore-tabernacle.md), but still trades if the offender is disguised or another party member talks to him instead.
 
-Vicar Humbletoes' [attitude](../core-rules/attitude.md) towards the party often changes depending on the outcome of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses) quest.
+Vicar Humbletoes' [attitude](../core-rules/attitude.md) towards the party often changes depending on the outcome of [Stop the Presses](../quests/stop-the-presses.md) quest.
 
 He has unique dialogue for Warlocks, Paladins and any Clerics he speaks to for the first time:
 
@@ -301,12 +301,12 @@ He has unique dialogue for Warlocks, Paladins and any Clerics he speaks to for t
 
 ### Consumables
 
-- [Holy Water](https://bg3.wiki/wiki/Holy_Water)
+- [Holy Water](../items/consumables/holy-water.md)
 
 ### Equipment
 
 - [Mantle of the Holy Warrior](../equipment/cloaks/mantle-of-the-holy-warrior.md)
-- [The Reviving Hands](https://bg3.wiki/wiki/The_Reviving_Hands)
+- [The Reviving Hands](../equipment/handwear/the-reviving-hands.md)
 - [The Sacred Star](../equipment/weapons/the-sacred-star.md)
 
 ### Potions and Elixirs
@@ -319,22 +319,22 @@ He has unique dialogue for Warlocks, Paladins and any Clerics he speaks to for t
 
 ### Scrolls
 
-- [Scroll of Detect Thoughts](https://bg3.wiki/wiki/Scroll_of_Detect_Thoughts)
-- [Scroll of Globe of Invulnerability](https://bg3.wiki/wiki/Scroll_of_Globe_of_Invulnerability)
-- [Scroll of Hold Monster](https://bg3.wiki/wiki/Scroll_of_Hold_Monster)
-- [Scroll of Remove Curse](https://bg3.wiki/wiki/Scroll_of_Remove_Curse)
+- [Scroll of Detect Thoughts](../items/consumables/scroll-of-detect-thoughts.md)
+- [Scroll of Globe of Invulnerability](../items/consumables/scroll-of-globe-of-invulnerability.md)
+- [Scroll of Hold Monster](../items/consumables/scroll-of-hold-monster.md)
+- [Scroll of Remove Curse](../items/consumables/scroll-of-remove-curse.md)
 - [Scroll of Revivify](../items/consumables/scroll-of-revivify.md)
-- [Scroll of Speak with Dead](https://bg3.wiki/wiki/Scroll_of_Speak_with_Dead)
-- [Scroll of Wall of Ice](https://bg3.wiki/wiki/Scroll_of_Wall_of_Ice)
+- [Scroll of Speak with Dead](../items/consumables/scroll-of-speak-with-dead.md)
+- [Scroll of Wall of Ice](../items/consumables/scroll-of-wall-of-ice.md)
 
 ## Loot
 
-- [Tabernacle Hatch Key](https://bg3.wiki/wiki/Tabernacle_Hatch_Key)
+- [Tabernacle Hatch Key](../items/other/tabernacle-hatch-key.md)
 
 ## Related literature
 
-- [Address Book](https://bg3.wiki/wiki/Address_Book)
-- [Regarding Prayer Monitoring](https://bg3.wiki/wiki/Regarding_Prayer_Monitoring)
+- [Address Book](../items/books/address-book.md)
+- [Regarding Prayer Monitoring](../items/books/regarding-prayer-monitoring.md)
 
 ## Notes
 

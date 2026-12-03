@@ -36,33 +36,33 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Guisarmier](https://bg3.wiki/wiki/Flaming_Fist_Guisarmier)
+[Flaming Fist Guisarmier](flaming-fist-guisarmier.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -116,11 +116,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Explorer Difficulty Stats
 
@@ -170,11 +170,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Tactician Difficulty Stats
 
@@ -224,11 +224,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Technical
 
@@ -252,7 +252,7 @@ Male
 
 `BG_Guard`
 
-**Fist Jerbold** is a [human](https://bg3.wiki/wiki/Human) [fighter](https://bg3.wiki/wiki/Fighter) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He is on the streets of Lower City in Act Three.
+**Fist Jerbold** is a [human](../races/human.md) [fighter](../classes/fighter.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). He is on the streets of Lower City in Act Three.
 
 > “ No, we're not censoring the Mouth - we're simply doing a routine inspection. And no, I cannot sell you a copy. „
 
@@ -262,45 +262,45 @@ Male
 
 ### Act Three
 
-Jerbold is watching over several employees of the [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth), accompanied by [Fist Glenvora](https://bg3.wiki/wiki/Glenvora) and a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature)). They are near the entrance to the building at X: -12 Y: -51, guarding [Trina](https://bg3.wiki/wiki/Trina), [Zita](https://bg3.wiki/wiki/Zita), [Falael](https://bg3.wiki/wiki/Falael), [Bronte](https://bg3.wiki/wiki/Bronte), [Delcan](https://bg3.wiki/wiki/Delcan) and [Jarlath](https://bg3.wiki/wiki/Jarlath), who are counting, packing and loading freshly printed issues of [Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette).
+Jerbold is watching over several employees of the [Baldur's Mouth](../locations/baldurs-mouth.md), accompanied by [Fist Glenvora](glenvora.md) and a [Steel Watcher](steel-watcher-creature.md). They are near the entrance to the building at X: -12 Y: -51, guarding [Trina](trina.md), [Zita](zita.md), [Falael](falael.md), [Bronte](bronte.md), [Delcan](delcan.md) and [Jarlath](jarlath.md), who are counting, packing and loading freshly printed issues of [Baldur's Mouth Gazette](../items/other/baldurs-mouth-gazette.md).
 
 Jerbold occasionally chats with Trina, who is working closest to his post. If the player character speaks to him, Jerbold orders them to be on their way, preemptively denying charges in the Fist censoring the newspaper.
 
-After the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) is destroyed, Jerbold tries to placate [Korrinna Koreena](https://bg3.wiki/wiki/Korrinna_Koreena) and [Flo Hurlburl](https://bg3.wiki/wiki/Flo_Hurlburl), who are worried about their safety now that the Steel Watch is fallen.
+After the [Steel Watch Foundry](../locations/steel-watch-foundry.md) is destroyed, Jerbold tries to placate [Korrinna Koreena](korrinna-koreena.md) and [Flo Hurlburl](flo-hurlburl.md), who are worried about their safety now that the Steel Watch is fallen.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Halberd](https://bg3.wiki/wiki/Halberd)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Halberd](../equipment/weapons/halberd.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sweeping Attack](https://bg3.wiki/wiki/Sweeping_Attack) (Action + Superiority Die) – [Halberd](https://bg3.wiki/wiki/Halberd)
+[Sweeping Attack](../features/actions/sweeping-attack.md) (Action + Superiority Die) – [Halberd](../equipment/weapons/halberd.md)
 
 Swing your weapon in a rapid, sweeping arc to attack multiple enemies at once. Roll your superiority die for damage.
 
 - AoE: 2 m (7 ft) Cone
 - Recharge: Per turn
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Javelin](https://bg3.wiki/wiki/Javelin)
+[Throw](../features/actions/throw.md) (Action) – [Javelin](../equipment/weapons/javelin.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Halberd](https://bg3.wiki/wiki/Halberd)
-- [Helmet](https://bg3.wiki/wiki/Helmet)
-- [Javelin](https://bg3.wiki/wiki/Javelin) - 2x (if unused)
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Halberd](../equipment/weapons/halberd.md)
+- [Helmet](../equipment/headwear/helmet.md)
+- [Javelin](../equipment/weapons/javelin.md) - 2x (if unused)
 
 ## Idle banter
 
@@ -311,7 +311,7 @@ The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property i
 -
   - **Flo Hurlburl**: Aren't you supposed to be on our side?
 -
-  - **Fist Jerbold**: Rest assured, citizens, [Lord Gortash](https://bg3.wiki/wiki/Enver_Gortash) has the city's best interests at heart.
+  - **Fist Jerbold**: Rest assured, citizens, [Lord Gortash](enver-gortash.md) has the city's best interests at heart.
 
 [1]
 
@@ -331,12 +331,12 @@ The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property i
 -
   - **Fist Jerbold**: You'll have all the answers you need once official investigations are concluded.
 
-Jerbold occasionally talks to [Trina](https://bg3.wiki/wiki/Trina):
+Jerbold occasionally talks to [Trina](trina.md):
 
 [2]
 
 -
-  - **Fist Jerbold**: Standard procedure. [Gortash](https://bg3.wiki/wiki/Gortash) just wants to make sure that there's no misinformation.
+  - **Fist Jerbold**: Standard procedure. [Gortash](enver-gortash.md) just wants to make sure that there's no misinformation.
 -
   - **Trina**: The truth is the truth - we trust our readers to make up their own minds.
 

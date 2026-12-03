@@ -29,15 +29,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 - Balanced
 - Explorer
@@ -91,12 +91,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shadow-Cursed Undead**](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition))Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
+- [**Shadow-Cursed Undead**](../conditions/shadow-cursed-undead-condition.md)Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -146,12 +146,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shadow-Cursed Undead**](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition))Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
+- [**Shadow-Cursed Undead**](../conditions/shadow-cursed-undead-condition.md)Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -201,12 +201,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Shadow-Cursed Undead**](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition))Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
+- [**Shadow-Cursed Undead**](../conditions/shadow-cursed-undead-condition.md)Reduced hit points and Strength, resistant to Necrotic damage and cannot use spells or weapon actions.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -274,19 +274,19 @@ wiki_categories:
 
 `SCL_Shadowcursed_Human`
 
-**Shadow-Cursed Githyanki Warriors** are a type of creature which may appear in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) during [Act Two](https://bg3.wiki/wiki/Act_Two). They are [Githyanki](https://bg3.wiki/wiki/Githyanki) who have been taken by the shadow curse and turned into mindless creatures.
+**Shadow-Cursed Githyanki Warriors** are a type of creature which may appear in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) during [Act Two](../quests/acts/act-two.md). They are [Githyanki](../races/githyanki.md) who have been taken by the shadow curse and turned into mindless creatures.
 
 ## Involvement
 
 ### Act Two
 
-Shadow-Cursed Githyanki Warriors may appear after [Halsin](https://bg3.wiki/wiki/Halsin) opens a portal to the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) during [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse). The party is tasked with defending the portal while various shadow creatures, including Shadow-Cursed Githyanki Warriors, attempt to attack it.
+Shadow-Cursed Githyanki Warriors may appear after [Halsin](halsin.md) opens a portal to the [Shadowfell](../locations/shadowfell.md) during [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md). The party is tasked with defending the portal while various shadow creatures, including Shadow-Cursed Githyanki Warriors, attempt to attack it.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Githyanki Greatsword](https://bg3.wiki/wiki/Githyanki_Greatsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Githyanki Greatsword](../equipment/weapons/githyanki-greatsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -294,5 +294,5 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Githyanki Greatsword](https://bg3.wiki/wiki/Githyanki_Greatsword)
-- [Githyanki Half Plate](https://bg3.wiki/wiki/Githyanki_Half_Plate)
+- [Githyanki Greatsword](../equipment/weapons/githyanki-greatsword.md)
+- [Githyanki Half Plate](../equipment/armour/githyanki-half-plate.md)

@@ -30,21 +30,21 @@ Female
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,11 +94,11 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -144,11 +144,11 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -194,11 +194,11 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -222,23 +222,23 @@ Female
 
 `None`
 
-**Blue Connor Balkosc** is a dead [Human](https://bg3.wiki/wiki/Human) whose is in [Rivington](https://bg3.wiki/wiki/Rivington) in Act Three.
+**Blue Connor Balkosc** is a dead [Human](../races/human.md) whose is in [Rivington](../locations/rivington.md) in Act Three.
 
 > “ A murderer with artistic ambitions. Can't say I appreciate their **body** of work. „
 
-— [Gale](https://bg3.wiki/wiki/Gale), upon exploring the scene
+— [Gale](gale.md), upon exploring the scene
 
 ## Involvement
 
-Blue Connor's corpse is in the [cave](https://bg3.wiki/wiki/Open_Hand_Temple_Underground_Area#Cave_area) underneath the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple).[1]
+Blue Connor's corpse is in the [cave](../locations/open-hand-temple-underground-area.md) underneath the [Open Hand Temple](../locations/open-hand-temple.md).[1]
 
-Blue Connor was killed by [Orin the Red](https://bg3.wiki/wiki/Orin) and her body (along with bodies of [Benferlaen Plum](https://bg3.wiki/wiki/Benferlaen_Plum), [Enris Kellem](https://bg3.wiki/wiki/Enris_Kellem), [Liron Dustclotter](https://bg3.wiki/wiki/Liron_Dustclotter) and [Penela Lumpensicks](https://bg3.wiki/wiki/Penela_Lumpensicks)) used as a component of Orin's "art" as an effigy to [Illasera](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur%27s_Gate_games#Characters_from_Baldur's_Gate_1_and_2_appearing_as_NPCs), a Bhaalspawn defeated more than a century ago.
+Blue Connor was killed by [Orin the Red](orin.md) and her body (along with bodies of [Benferlaen Plum](benferlaen-plum.md), [Enris Kellem](enris-kellem.md), [Liron Dustclotter](liron-dustclotter.md) and [Penela Lumpensicks](penela-lumpensicks.md)) used as a component of Orin's "art" as an effigy to [Illasera](../lists/list-of-references-to-previous-baldurs-gate-games.md), a Bhaalspawn defeated more than a century ago.
 
 ## Related quests
 
-- [Find Dribbles the Clown](https://bg3.wiki/wiki/Find_Dribbles_the_Clown)
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
-- [Solve the Open Hand Temple Murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders)
+- [Find Dribbles the Clown](../quests/find-dribbles-the-clown.md)
+- [Investigate the Murders](../quests/investigate-the-murders.md)
+- [Solve the Open Hand Temple Murders](../quests/solve-the-open-hand-temple-murders.md)
 
 ## Notes
 

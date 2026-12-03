@@ -52,7 +52,7 @@ Male
 
 ### Archetype
 
-[Night Blade](https://bg3.wiki/wiki/Night_Blade)
+[Night Blade](night-blade.md)
 
 - Balanced
 - Explorer
@@ -245,7 +245,7 @@ Male
 
 `BG_Bandit`
 
-**Churg Elvek** is a [Human](../races/human.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md). He is near the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks), fomenting a mob of people ready to bring [Volo](volo.md) to "justice".
+**Churg Elvek** is a [Human](../races/human.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md). He is near the [Grey Harbour Docks](../locations/grey-harbour-docks.md), fomenting a mob of people ready to bring [Volo](volo.md) to "justice".
 
 > “ Today, citizens, we rid ourselves of this cankerous sore. Today, we burn away all falsehoods. Today, we will be divided no longer, for today we rise in TRUTH! „
 
@@ -255,7 +255,7 @@ Male
 
 ### Act Three
 
-As the party approach the [Steel Watch Foundry](../locations/steel-watch-foundry.md), they can come across Churg Elvek and his mob, as well as Volo who is tied up to several [Smokepowder Barrels](https://bg3.wiki/wiki/Smokepowder_Barrel). Upon approach, a cutscene plays out where Churg accusses Volo of harmful lies, conspiracies and fear mongering. The party can intervene or draw their weapons after which Churg and his mob attack.
+As the party approach the [Steel Watch Foundry](../locations/steel-watch-foundry.md), they can come across Churg Elvek and his mob, as well as Volo who is tied up to several [Smokepowder Barrels](../items/consumables/smokepowder-barrel.md). Upon approach, a cutscene plays out where Churg accusses Volo of harmful lies, conspiracies and fear mongering. The party can intervene or draw their weapons after which Churg and his mob attack.
 
 If [Minsc](minsc.md) is present, he comments on the situation and a fight begins.
 
@@ -263,11 +263,11 @@ If [Minsc](minsc.md) is present, he comments on the situation and a fight begins
 
 ### Attacks and actions
 
-[Aura of Murder](https://bg3.wiki/wiki/Aura_of_Murder_(action))
+[Aura of Murder](../features/actions/aura-of-murder-action.md)
 
 Make nearby foes [Vulnerable](../core-rules/resistances.md) to Piercing damage, unless they are [Resistant](../core-rules/resistances.md) or [Immune](../core-rules/resistances.md) to it.
 
-Creatures that can't be [Frightened](../conditions/frightened.md) are immune to this aura.*[[See: Bugs](https://bg3.wiki/wiki/Aura_of_Murder_(action)#Bugs)]*
+Creatures that can't be [Frightened](../conditions/frightened.md) are immune to this aura.*[[See: Bugs](../features/actions/aura-of-murder-action.md)]*
 
 - Range: Self
 - AoE: 3 m (10 ft) Radius
@@ -287,13 +287,13 @@ Make a melee attack with your equipped weapon.
 
 ### Allies
 
-- [Antinia the Goon](https://bg3.wiki/wiki/Antinia)
-- [Bully Gal Vharranne](https://bg3.wiki/wiki/Vharranne)
-- [Dart Dirtwood](https://bg3.wiki/wiki/Dart_Dirtwood)
-- [Imprudence](https://bg3.wiki/wiki/Imprudence)
-- [Nobster](https://bg3.wiki/wiki/Nobster)
-- [Ruffian Ormo](https://bg3.wiki/wiki/Ormo)
+- [Antinia the Goon](antinia.md)
+- [Bully Gal Vharranne](vharranne.md)
+- [Dart Dirtwood](dart-dirtwood.md)
+- [Imprudence](imprudence.md)
+- [Nobster](nobster.md)
+- [Ruffian Ormo](ormo.md)
 
 ## Related literature
 
-- [To Malek Stones](https://bg3.wiki/wiki/To_Malek_Stones)
+- [To Malek Stones](../items/books/to-malek-stones.md)

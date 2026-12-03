@@ -37,21 +37,21 @@ Female
 
 ### Hometown
 
-[Rivington](https://bg3.wiki/wiki/Rivington)
+[Rivington](../locations/rivington.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -97,9 +97,9 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -137,9 +137,9 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -177,9 +177,9 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -195,7 +195,7 @@ Female
 
 `Halfling_Commoner`
 
-**Sylvie Summerworth** is a [halfling](https://bg3.wiki/wiki/Halfling) resident of [Rivington](https://bg3.wiki/wiki/Rivington). She is complaining about the treatment of her letters at the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Sylvie Summerworth** is a [halfling](../races/halfling.md) resident of [Rivington](../locations/rivington.md). She is complaining about the treatment of her letters at the [Sword Coast Couriers](../locations/sword-coast-couriers.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ I am this close to buying and training a pigeon to send my own post! Oh, now there's an idea... „
 
@@ -205,7 +205,7 @@ Female
 
 ### Act Three
 
-Sylvie is outside the [Rivington General](https://bg3.wiki/wiki/Rivington_General) across from the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) complaining to [Balgor](https://bg3.wiki/wiki/Balgor) and [Randalf](https://bg3.wiki/wiki/Randalf). Sylvie complains that her letters were lost, while Randalf and Balgor attempt to reassure her, hopping the problem will resolve itself.
+Sylvie is outside the [Rivington General](../locations/rivington-general.md) across from the [Open Hand Temple](../locations/open-hand-temple.md) complaining to [Balgor](balgor.md) and [Randalf](randalf.md). Sylvie complains that her letters were lost, while Randalf and Balgor attempt to reassure her, hopping the problem will resolve itself.
 
 ## Idle banter
 
@@ -225,7 +225,7 @@ Sylvie is outside the [Rivington General](https://bg3.wiki/wiki/Rivington_Genera
 [1]
 
 -
-  - **Randalf**: What did the postmaster say? [Danzo](https://bg3.wiki/wiki/Danzo_Arkwright), isn't it?
+  - **Randalf**: What did the postmaster say? [Danzo](danzo-arkwright.md), isn't it?
 -
   - **Sylvie Summerworth**: He muttered a bunch of excuses, but I wasn't having it. He has one job - deliver my post. So do it!
 -

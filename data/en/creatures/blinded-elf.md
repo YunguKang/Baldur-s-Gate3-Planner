@@ -41,15 +41,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
@@ -102,13 +102,13 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -154,13 +154,13 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -180,21 +180,21 @@ Female
 
 `HAG_HagVictim_Noble`
 
-The **Blinded Elf** is one of [Auntie Ethel's](https://bg3.wiki/wiki/Auntie_Ethel) victims. Her corpse is in the Entrance Gallery of the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel) during [Act One](https://bg3.wiki/wiki/Act_One).
+The **Blinded Elf** is one of [Auntie Ethel's](auntie-ethel.md) victims. Her corpse is in the Entrance Gallery of the [Overgrown Tunnel](../locations/overgrown-tunnel.md) during [Act One](../quests/acts/act-one.md).
 
 > “ This poor dear wished never to lay eyes on her family again. „
 
-— [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel), on the Blinded Elf's fate
+— [Auntie Ethel](auntie-ethel.md), on the Blinded Elf's fate
 
 ## Involvement
 
 ### Act One
 
-The Blinded Elf is near [Efrin](https://bg3.wiki/wiki/Efrin_Hammerborn) in the Entrance Gallery of the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel).
+The Blinded Elf is near [Efrin](efrin-hammerborn.md) in the Entrance Gallery of the [Overgrown Tunnel](../locations/overgrown-tunnel.md).
 
 ## Speak with Dead
 
-The blinded elf can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+The blinded elf can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 

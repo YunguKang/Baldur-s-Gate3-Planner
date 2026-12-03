@@ -237,7 +237,7 @@ Her corpse is in the [crypt](../locations/open-hand-temple-underground-area.md) 
 
 ## Combat
 
-[Slam](https://bg3.wiki/wiki/Slam_(Zombie)) (Action)
+[Slam](../features/actions/slam-zombie.md) (Action)
 
 Hit a target with your bare fists.
 
@@ -245,9 +245,9 @@ Hit a target with your bare fists.
 
 ### Allies
 
-- [Flinster Sunseeker](https://bg3.wiki/wiki/Flinster_Sunseeker)
-- [Raloric Windbane](https://bg3.wiki/wiki/Raloric_Windbane)
-- [Suttida Attana](https://bg3.wiki/wiki/Suttida_Attana)
+- [Flinster Sunseeker](flinster-sunseeker.md)
+- [Raloric Windbane](raloric-windbane.md)
+- [Suttida Attana](suttida-attana.md)
 
 ## Related quests
 
@@ -255,4 +255,4 @@ Hit a target with your bare fists.
 
 ## Related literature
 
-- [Memoirs, Vol 1, Sister Clarwen](https://bg3.wiki/wiki/Memoirs,_Vol_1,_Sister_Clarwen)
+- [Memoirs, Vol 1, Sister Clarwen](../items/books/memoirs-vol-1-sister-clarwen.md)

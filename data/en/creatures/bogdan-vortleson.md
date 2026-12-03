@@ -35,25 +35,25 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
-[Wood elf](https://bg3.wiki/wiki/Wood_elf)
+[Wood elf](../races/elf.md)
 
 - Balanced
 - Explorer
@@ -107,9 +107,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -159,9 +159,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -211,9 +211,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -237,7 +237,7 @@ Male
 
 `BG_Commoner`
 
-**Bogdan Vortleson** is a [Wood Elf](https://bg3.wiki/wiki/Wood_Elf) having a picnic with [Sloncha Owena](https://bg3.wiki/wiki/Sloncha_Owena) outside of the Windmill in [Rivington](https://bg3.wiki/wiki/Rivington).
+**Bogdan Vortleson** is a [Wood Elf](../races/elf.md) having a picnic with [Sloncha Owena](sloncha-owena.md) outside of the Windmill in [Rivington](../locations/rivington.md).
 
 > “ Fine day for it, eh? Got to enjoy things while they last, I suppose... „
 
@@ -247,7 +247,7 @@ Male
 
 ### Act Three
 
-If the newborn [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(windmill)) in the Rivington windmill is told to find his own corpse in [Feed the Mind Flayer](https://bg3.wiki/wiki/Feed_the_Mind_Flayer), it kills Sloncha and kidnaps Bogdan, never to be seen again.
+If the newborn [Mind Flayer](mind-flayer-windmill.md) in the Rivington windmill is told to find his own corpse in [Feed the Mind Flayer](../quests/feed-the-mind-flayer.md), it kills Sloncha and kidnaps Bogdan, never to be seen again.
 
 ## Idle banter
 
@@ -286,7 +286,7 @@ If the newborn [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(windmill)) in th
 
 ## Related quests
 
-- [Feed the Mind Flayer](https://bg3.wiki/wiki/Feed_the_Mind_Flayer)
+- [Feed the Mind Flayer](../quests/feed-the-mind-flayer.md)
 
 ## Notes and references
 

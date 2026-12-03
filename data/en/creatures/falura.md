@@ -41,15 +41,15 @@ Sous-chef
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -105,9 +105,9 @@ Sous-chef
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -131,7 +131,7 @@ Sous-chef
 
 `BG_Commoner_Poor`
 
-**Falura the Sous-Chef** is a [halfling](https://bg3.wiki/wiki/Halfling) employee to [Lady Jannath](https://bg3.wiki/wiki/Fireliia_Jannath) who can potentially be encountered in the kitchen of [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Falura the Sous-Chef** is a [halfling](../races/halfling.md) employee to [Lady Jannath](fireliia-jannath.md) who can potentially be encountered in the kitchen of [Lady Jannath's Estate](../locations/lady-jannaths-estate.md) in the [Lower City](../locations/lower-city.md).
 
 > “ How did you become a chef, Chef? „
 
@@ -141,15 +141,15 @@ Sous-chef
 
 ### Act Three
 
-Falura can only be encountered cooking alongside her head chef [Chef Marjoram](https://bg3.wiki/wiki/Marjoram) if [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras) was not rescued from [Brem](https://bg3.wiki/wiki/Brem) in [Act One](https://bg3.wiki/wiki/Act_One).
+Falura can only be encountered cooking alongside her head chef [Chef Marjoram](marjoram.md) if [Oskar Fevras](oskar-fevras.md) was not rescued from [Brem](brem.md) in [Act One](../quests/acts/act-one.md).
 
-If spoken with, she tells the party that she cannot talk right now. During idle dialogue, Marjoram humourously berates her for sending raw food to Lady Jannath in a clear reference to *[Kitchen Nightmares](https://bg3.wiki/wiki/Cultural_references#Kitchen_Nightmares)*.
+If spoken with, she tells the party that she cannot talk right now. During idle dialogue, Marjoram humourously berates her for sending raw food to Lady Jannath in a clear reference to *[Kitchen Nightmares](../lore/cultural-references.md)*.
 
-If Oskar Fevras was rescued, the manor is haunted and Falura is sent away on a temporary leave of absence at the request of [Chamberlain Mercer](https://bg3.wiki/wiki/Mercer).
+If Oskar Fevras was rescued, the manor is haunted and Falura is sent away on a temporary leave of absence at the request of [Chamberlain Mercer](mercer.md).
 
 ## Idle banter
 
-Falura has some interesting dialogue with Chef Marjoram, including a reference to the show *[Kitchen Nightmares](https://bg3.wiki/wiki/Cultural_references#Kitchen_Nightmares)*:
+Falura has some interesting dialogue with Chef Marjoram, including a reference to the show *[Kitchen Nightmares](../lore/cultural-references.md)*:
 
 [1]
 
@@ -197,12 +197,12 @@ Falura has some interesting dialogue with Chef Marjoram, including a reference t
 
 ## Related literature
 
-- [Dismissal of Staff](https://bg3.wiki/wiki/Dismissal_of_Staff)
-- [Orders for Staff](https://bg3.wiki/wiki/Orders_for_Staff)
+- [Dismissal of Staff](../items/books/dismissal-of-staff.md)
+- [Orders for Staff](../items/books/orders-for-staff.md)
 
 ## Related quests
 
-- [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist)
+- [Free the Artist](../quests/free-the-artist.md)
 
 ## Notes and references
 

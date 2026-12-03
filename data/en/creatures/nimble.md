@@ -24,7 +24,7 @@ wiki_categories:
 
 # Nimble
 
-| Overview | [Zombie](https://bg3.wiki/wiki/Nimble/Zombie) |
+| Overview | [Zombie](nimble-zombie.md) |
 |---|---|
 
 ## Nimble
@@ -47,21 +47,21 @@ Female
 
 ### Faction
 
-[Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand)
+[Clan Ironhand](../lore/clan-ironhand.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -123,10 +123,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -180,10 +180,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -237,10 +237,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -284,9 +284,9 @@ Female
 
 `WYR_Ironhand_Worker`
 
-**Nimble Paternon**[1] is a [Deep Gnome](https://bg3.wiki/wiki/Deep_Gnome) member of [Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand).
+**Nimble Paternon**[1] is a [Deep Gnome](../races/gnome.md) member of [Clan Ironhand](../lore/clan-ironhand.md).
 
-> “ I shouldn't say anything to you until you've spoken to [Wulbren](https://bg3.wiki/wiki/Wulbren). He's very... particular. „
+> “ I shouldn't say anything to you until you've spoken to [Wulbren](wulbren-bongle.md). He's very... particular. „
 
 — Nimble
 
@@ -294,29 +294,29 @@ Female
 
 ### Act Two
 
-Nimble is in a cell in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), together with [Nickels](https://bg3.wiki/wiki/Nickels) and [Wulbren Bongle](https://bg3.wiki/wiki/Wulbren_Bongle). If she escapes, she can be directed or escorted to [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn).
+Nimble is in a cell in [Moonrise Towers Prison](../locations/moonrise-towers-prison.md), together with [Nickels](nickels.md) and [Wulbren Bongle](wulbren-bongle.md). If she escapes, she can be directed or escorted to [Last Light Inn](../locations/last-light-inn.md).
 
-If she is not freed from Moonrise Towers before the dealing with the [Nightsong](https://bg3.wiki/wiki/Aylin), her corpse is in the [Oubliette](https://bg3.wiki/wiki/Oubliette) together with those of all the other prisoners.
+If she is not freed from Moonrise Towers before the dealing with the [Nightsong](aylin.md), her corpse is in the [Oubliette](../locations/oubliette.md) together with those of all the other prisoners.
 
 ### Act Three
 
-If party members enter [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) from the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint), they must pay a fine and submit to a scan from the [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher) there. If they attack or (after the scan) submit to imprisonment, Nimble and [Laridda](https://bg3.wiki/wiki/Laridda) (if alive) run past and lob a [Flashblinder](https://bg3.wiki/wiki/Flashblinder) grenade at the Watcher. They then flee to [Angleiron's Cellar](https://bg3.wiki/wiki/Angleiron%27s_Cellar) via the alternative entrance on the western side of the crossing.
+If party members enter [Wyrm's Crossing](../locations/wyrms-crossing.md) from the [South Span Checkpoint](../locations/south-span-checkpoint.md), they must pay a fine and submit to a scan from the [Steel Watcher](../races/steel-watcher.md) there. If they attack or (after the scan) submit to imprisonment, Nimble and [Laridda](laridda.md) (if alive) run past and lob a [Flashblinder](../items/consumables/flashblinder.md) grenade at the Watcher. They then flee to [Angleiron's Cellar](../locations/rivington-general.md) via the alternative entrance on the western side of the crossing.
 
 Nimble and Laridda later move to Angleiron's Cellar, accessible through a rock opening near South Span Checkpoint.
 
 ## Combat
 
-When met in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), Nimble has no equpiment, and can only use [Throw Stone](https://bg3.wiki/wiki/Throw_Stone). On encountering her in [Rivington](https://bg3.wiki/wiki/Rivington) she has equipment and corresponding weapon actions.
+When met in [Moonrise Towers Prison](../locations/moonrise-towers-prison.md), Nimble has no equpiment, and can only use [Throw Stone](../features/actions/throw-stone.md). On encountering her in [Rivington](../locations/rivington.md) she has equipment and corresponding weapon actions.
 
 ### Actions and abilities
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Mace](https://bg3.wiki/wiki/Mace)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Mace](../equipment/weapons/mace.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -324,13 +324,13 @@ Throws a sharp stone at a foe.
 
 ### Loot
 
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Mace](https://bg3.wiki/wiki/Mace)
-- [Shield](https://bg3.wiki/wiki/Shield_(item))
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Mace](../equipment/weapons/mace.md)
+- [Shield](../equipment/shields/shield-item.md)
 
 ## Idle banter
 
-While in a cell in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), Wulbren, Nickels and Nimble discuss their predicament.
+While in a cell in [Moonrise Towers Prison](../locations/moonrise-towers-prison.md), Wulbren, Nickels and Nimble discuss their predicament.
 
 [2]
 
@@ -359,11 +359,11 @@ While in a cell in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Tower
 -
   - **Wulbren Bongle**: It's only a matter of time 'til we're served up to the necromancer on a platter.
 -
-  - **Nimble**: We'll get you to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), sir - I swear it.
+  - **Nimble**: We'll get you to [Baldur's Gate](../locations/baldurs-gate.md), sir - I swear it.
 -
-  - **Wulbren Bongle**: Damn straight - without me everything will be for naught. The [Ironhand Gnomes](https://bg3.wiki/wiki/Clan_Ironhand) *must* succeed.
+  - **Wulbren Bongle**: Damn straight - without me everything will be for naught. The [Ironhand Gnomes](../lore/clan-ironhand.md) *must* succeed.
 
-While in a cell in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), Nimble and Nickels have a chat together.
+While in a cell in [Moonrise Towers Prison](../locations/moonrise-towers-prison.md), Nimble and Nickels have a chat together.
 
 [3]
 
@@ -398,18 +398,18 @@ While in a cell in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Tower
 
 ## Related literature
 
-- [Moonrise Towers Prisoner Log](https://bg3.wiki/wiki/Moonrise_Towers_Prisoner_Log)
+- [Moonrise Towers Prisoner Log](../items/books/moonrise-towers-prisoner-log.md)
 
 ## Related quests
 
-- [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands)
-- [Deal with the Gnomes](https://bg3.wiki/wiki/Deal_with_the_Gnomes)
-- [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)
-- [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
-- [Rescue Wulbren](https://bg3.wiki/wiki/Rescue_Wulbren)
+- [Avenge the Ironhands](../quests/avenge-the-ironhands.md)
+- [Deal with the Gnomes](../quests/deal-with-the-gnomes.md)
+- [Gather Your Allies](../quests/gather-your-allies-quest.md)
+- [Rescue the Tieflings](../quests/rescue-the-tieflings.md)
+- [Rescue Wulbren](../quests/rescue-wulbren.md)
 
 ## Notes and references
 
-1. ↑ [Moonrise Towers Prisoner Log](https://bg3.wiki/wiki/Moonrise_Towers_Prisoner_Log) - written by [The Warden](https://bg3.wiki/wiki/The_Warden)
+1. ↑ [Moonrise Towers Prisoner Log](../items/books/moonrise-towers-prisoner-log.md) - written by [The Warden](the-warden.md)
 2. ↑ 2.0 2.1 2.2 Dialogue file: [Act2/MoonriseTowers/MOO_Jailbreak_AD_GnomesInJail](https://dialog.moxifer.com/dialog/Act2/MoonriseTowers/MOO_Jailbreak_AD_GnomesInJail.html)
 3. ↑ 3.0 3.1 3.2 Dialogue file: [Act2/Epilogue/SCE_AD_NimbleAndNickels](https://dialog.moxifer.com/dialog/Act2/Epilogue/SCE_AD_NimbleAndNickels.html)

@@ -25,7 +25,7 @@ wiki_categories:
 
 # Minsc
 
-| Overview | [Approval](https://bg3.wiki/wiki/Minsc/Approval) | [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval) | [Banter](../characters/banter/minsc-banter.md) | [Location Remarks](https://bg3.wiki/wiki/Minsc/Location_Remarks) |
+| Overview | [Approval](../characters/subpages/minsc-approval.md) | [Disapproval](../characters/subpages/minsc-disapproval.md) | [Banter](../characters/banter/minsc-banter.md) | [Location Remarks](../characters/subpages/minsc-location-remarks.md) |
 |---|---|---|---|---|
 
 ## Minsc
@@ -54,7 +54,7 @@ Male
 
 ### Family
 
-[Boo](https://bg3.wiki/wiki/Boo) (pet/familiar)
+[Boo](boo.md) (pet/familiar)
 
 ### Hometown
 
@@ -180,17 +180,17 @@ Male
 
 **Minsc of Rashemen** is a recruitable [Companion](../characters/companions.md). He and [Jaheira](jaheira.md) return from both *Baldur's Gate* and *Baldur's Gate II: Shadows of Amn* and are the only two recruitable companions who *cannot* be [romanced](../world/romance.md). He is a [Human](../races/human.md) and a [Hunter](../classes/subclasses/hunter.md) [Ranger](../classes/ranger.md) with the [Folk Hero](../backgrounds/folk-hero.md) background.
 
-Minsc can first be found in [The Counting House](../locations/the-counting-house.md), where he has been tadpole-converted by the [Absolute](../unsorted/absolute.md) into a True Soul and criminal gang-leader known as the **Stone Lord**. He can be found again in the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern); knocking him out in the ensuing fight allows him to be freed from his brainwashing.
+Minsc can first be found in [The Counting House](../locations/the-counting-house.md), where he has been tadpole-converted by the [Absolute](../unsorted/absolute.md) into a True Soul and criminal gang-leader known as the **Stone Lord**. He can be found again in the [Abandoned Cistern](../locations/abandoned-cistern.md); knocking him out in the ensuing fight allows him to be freed from his brainwashing.
 
-After spending nearly a century [Petrified](../conditions/petrified.md) together, Minsc and his beloved hamster sidekick [Boo](https://bg3.wiki/wiki/Boo) have finally been revived, and they seek a life of "butt-kicking" evil-doers to serve as a force of goodness, justice, and glory.
+After spending nearly a century [Petrified](../conditions/petrified.md) together, Minsc and his beloved hamster sidekick [Boo](boo.md) have finally been revived, and they seek a life of "butt-kicking" evil-doers to serve as a force of goodness, justice, and glory.
 
-Minsc is also the *only* character with access to the spell [Find Familiar: Boo](https://bg3.wiki/wiki/Find_Familiar:_Boo).
+Minsc is also the *only* character with access to the spell [Find Familiar: Boo](../spells/level-1/find-familiar-boo.md).
 
 Though voiced by Matthew Mercer, Minsc was motion-captured by other actors, Neil Newbon amongst them.
 
 > “ If there is one thing Minsc hates more than beasts with bad breath - It is those who are tricksome with the truth! And turnips. But you are no turnip. Let that be of comfort, in your final moments. „
 
-— Minsc, threatening [Rakath Glitterbeard](https://bg3.wiki/wiki/Rakath_Glitterbeard)
+— Minsc, threatening [Rakath Glitterbeard](rakath-glitterbeard.md)
 
 ## Overview
 
@@ -200,11 +200,11 @@ When first encountered, Minsc is a level 12 Ranger with the following [Ability S
 
 ### Personal quest
 
-Minsc does not have a personal quest, but he is directly tied to two others. First, he is the unwilling antagonist of [Jaheira's](jaheira.md) companion quest [The High Harper](../quests/the-high-harper.md), and completing this quest allows him to join the party. Second, his ending in the [Epilogue](https://bg3.wiki/wiki/Epilogue) is determined by the outcome of [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke), namely a conversation with [Nine-Fingers Keene](nine-fingers-keene.md) afterward.
+Minsc does not have a personal quest, but he is directly tied to two others. First, he is the unwilling antagonist of [Jaheira's](jaheira.md) companion quest [The High Harper](../quests/the-high-harper.md), and completing this quest allows him to join the party. Second, his ending in the [Epilogue](../quests/acts/epilogue.md) is determined by the outcome of [Aid the Underduke](../quests/aid-the-underduke.md), namely a conversation with [Nine-Fingers Keene](nine-fingers-keene.md) afterward.
 
 ### Recruitment
 
-Minsc can be recruited during Act Three if Jaheira joined the party in Act Two. Progressing *The High Harper* leads to a fight with Minsc in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers). To be recruited, he must be [knocked-out](../conditions/knocked-out.md) on the final blow, otherwise Minsc [dies](../conditions/dead.md) without the possibility of being revived and Jaheira permanently leaves the party.
+Minsc can be recruited during Act Three if Jaheira joined the party in Act Two. Progressing *The High Harper* leads to a fight with Minsc in the [Lower City Sewers](../locations/lower-city-sewers.md). To be recruited, he must be [knocked-out](../conditions/knocked-out.md) on the final blow, otherwise Minsc [dies](../conditions/dead.md) without the possibility of being revived and Jaheira permanently leaves the party.
 
 [The Emperor](the-emperor.md) argues the Rashemi is too stupid to be of use but can be persuaded to extend the mind shield of the [Mysterious Artefact](../items/other/mysterious-artefact.md) in order to free Minsc from the [Absolute's](../unsorted/absolute.md) influence:
 
@@ -223,9 +223,9 @@ Minsc's recruitment is tied to [Jaheira](jaheira.md) and anything that causes he
 
 ### Approval
 
-> Main article: [Minsc/Approval](https://bg3.wiki/wiki/Minsc/Approval)
+> Main article: [Minsc/Approval](../characters/subpages/minsc-approval.md)
 
-Minsc is not the brightest, but he is brave and loyal - and has the cutest familiar: [Boo](https://bg3.wiki/wiki/Boo).[2]
+Minsc is not the brightest, but he is brave and loyal - and has the cutest familiar: [Boo](boo.md).[2]
 
 ### Romance
 
@@ -235,7 +235,7 @@ Minsc cannot be romanced, remaining oblivious to any player character's possible
 
 ### Appearance
 
-Minsc is an imposing [Rashemi](https://forgottenrealms.fandom.com/wiki/Rashemaar) warrior, combining a tall, muscular build with ruggedly handsome features. A striking purple tattoo sweeps across his shaved scalp and right eye, accentuating his steel-gray eyes and heavy brows. Battle scars line his broad arms, and he wears weather-stained studded leather armor paired with a scarlet sash, simple silver hoop earrings, and a longsword slung across his back. Perched on his left shoulder is his companion [Boo](https://bg3.wiki/wiki/Boo), a tiny brown hamster whose presence contrasts with his formidable frame.
+Minsc is an imposing [Rashemi](https://forgottenrealms.fandom.com/wiki/Rashemaar) warrior, combining a tall, muscular build with ruggedly handsome features. A striking purple tattoo sweeps across his shaved scalp and right eye, accentuating his steel-gray eyes and heavy brows. Battle scars line his broad arms, and he wears weather-stained studded leather armor paired with a scarlet sash, simple silver hoop earrings, and a longsword slung across his back. Perched on his left shoulder is his companion [Boo](boo.md), a tiny brown hamster whose presence contrasts with his formidable frame.
 
 ### Personality
 
@@ -251,7 +251,7 @@ Minsc is a Rashemaar berserker from a matriarchal nation of Rashemen. As a young
 
 ### The Iron Crisis
 
-In their travels, they became separated and Dynaheir was snatched by [gnolls](../races/gnoll.md). With the help of [Gorion's Ward](https://baldursgate.fandom.com/wiki/Gorion%27s_Ward) (the protagonist of the previous *Baldur's Gate* games) Minsc freed her and they travelled together, along with [Imoen](https://baldursgate.fandom.com/wiki/Imoen), [Jaheira](jaheira.md) and [Khalid](https://bg3.wiki/wiki/Khalid).
+In their travels, they became separated and Dynaheir was snatched by [gnolls](../races/gnoll.md). With the help of [Gorion's Ward](https://baldursgate.fandom.com/wiki/Gorion%27s_Ward) (the protagonist of the previous *Baldur's Gate* games) Minsc freed her and they travelled together, along with [Imoen](https://baldursgate.fandom.com/wiki/Imoen), [Jaheira](jaheira.md) and [Khalid](../characters/khalid.md).
 
 They resolved the [Iron Crisis](https://baldursgate.fandom.com/wiki/Iron_Crisis) and defeated the culprit - [Sarevok Anchev](https://baldursgate.fandom.com/wiki/Sarevok_Anchev).
 
@@ -275,7 +275,7 @@ Baldur's Gate
 
 Approximately 10 years later, Minsc reunited with Jaheira. Together, they worked to uncover the mysterious [Cult of the Absolute](../unsorted/absolute.md) and were the first to reveal information about this threat. Unfortunately, Minsc's impulsive eagerness to fight resulted in his capture by the cultists and Jaheira, realising that they were severely unprepared and unarmed against this cult, decided to leave him in order to share news about this growing threat.
 
-Captured by the cult, Minsc was infected with a [Tadpole](https://bg3.wiki/wiki/Tadpole) and brainwashed into following a [Doppelganger](https://bg3.wiki/wiki/Doppelganger_(creature)) imitating [Jaheira](jaheira.md). Under the tadpole's influence, he became a feared murderer under the moniker "Stone Lord". Minsc was also separated from Boo as the tadpole suppressed his memory of the hamster. Their latest crime is robbing the [Counting House](../locations/the-counting-house.md).
+Captured by the cult, Minsc was infected with a [Tadpole](https://bg3.wiki/wiki/Tadpole) and brainwashed into following a [Doppelganger](doppelganger-creature.md) imitating [Jaheira](jaheira.md). Under the tadpole's influence, he became a feared murderer under the moniker "Stone Lord". Minsc was also separated from Boo as the tadpole suppressed his memory of the hamster. Their latest crime is robbing the [Counting House](../locations/the-counting-house.md).
 
 ## Involvement
 
@@ -285,15 +285,15 @@ During Act Three, should the party arrive at the [Counting House](../locations/t
 
 ### Epilogue
 
-Minsc's appearance and dialogue at the party depend on the outcome of [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke) and the subsequent conversation with [Nine-Fingers Keene](nine-fingers-keene.md). Ambient chatter from Minsc in either ending has him impressed with the quality of meat Withers provides, though neither he nor [Boo](https://bg3.wiki/wiki/Boo) knows where Withers sourced it.
+Minsc's appearance and dialogue at the party depend on the outcome of [Aid the Underduke](../quests/aid-the-underduke.md) and the subsequent conversation with [Nine-Fingers Keene](nine-fingers-keene.md). Ambient chatter from Minsc in either ending has him impressed with the quality of meat Withers provides, though neither he nor [Boo](boo.md) knows where Withers sourced it.
 
 ##### Zhentarim Prisoner
 
-If Minsc is not present for the conversation with Nine-Fingers, he refuses to make amends with her or the player character sides with the [Zhentarim](https://bg3.wiki/wiki/Zhentarim), he arrives looking worse for wear, decked in rags. Without knowing the gravity of his situation, he reveals he has been kidnapped by the Zhentarim and was nearly about to be executed until Withers rescued him by spiriting him away for the party.
+If Minsc is not present for the conversation with Nine-Fingers, he refuses to make amends with her or the player character sides with the [Zhentarim](../lore/zhentarim.md), he arrives looking worse for wear, decked in rags. Without knowing the gravity of his situation, he reveals he has been kidnapped by the Zhentarim and was nearly about to be executed until Withers rescued him by spiriting him away for the party.
 
 ##### Berserker Lodge
 
-If Minsc agrees to help the Guild as their "berserker lodge", he appears well dressed and accompanied by a [halfling](../races/halfling.md) from the Guild, [Happy Hoarson](https://bg3.wiki/wiki/Happy_Hoarson), whom he was in the middle of terrorizing for looting corpses. Minsc commends the player character and their companions for being ideal heroic role models, the kind of people that Happy should strive to be more like. He also says that he no longer sleeps in "that" sewer; instead, he has found a much nicer sewer to sleep in.
+If Minsc agrees to help the Guild as their "berserker lodge", he appears well dressed and accompanied by a [halfling](../races/halfling.md) from the Guild, [Happy Hoarson](happy-hoarson.md), whom he was in the middle of terrorizing for looting corpses. Minsc commends the player character and their companions for being ideal heroic role models, the kind of people that Happy should strive to be more like. He also says that he no longer sleeps in "that" sewer; instead, he has found a much nicer sewer to sleep in.
 
 An additional line of ambient chatter from Minsc in this ending has him exclaiming to Boo that Happy must be treated nicely if he is to reform.
 
@@ -346,14 +346,14 @@ If Minsc was reunited with Boo:
 
 ## Related Literature
 
-- [Domovoi Invocation](https://bg3.wiki/wiki/Domovoi_Invocation)
-- [Register of Goods Received](https://bg3.wiki/wiki/Register_of_Goods_Received)
-- [Stolen Property - Reward Offered!](https://bg3.wiki/wiki/Stolen_Property_-_Reward_Offered!)
-- [The Stone Lord's Sketches](https://bg3.wiki/wiki/The_Stone_Lord's_Sketches)
+- [Domovoi Invocation](../items/books/domovoi-invocation.md)
+- [Register of Goods Received](../items/books/register-of-goods-received.md)
+- [Stolen Property - Reward Offered!](../items/books/stolen-property-reward-offered.md)
+- [The Stone Lord's Sketches](../items/books/the-stone-lords-sketches.md)
 
 ## Related Quests
 
-- [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke)
+- [Aid the Underduke](../quests/aid-the-underduke.md)
 - [The High Harper](../quests/the-high-harper.md)
 
 ## Loot
@@ -363,14 +363,14 @@ If Minsc is killed, then he has the same loot as his starting equipment except t
 ### Starting equipment
 
 - [Alchemy Pouch](../items/other/alchemy-pouch.md)
-- [Camp Supply Sack](https://bg3.wiki/wiki/Camp_Supply_Sack)
+- [Camp Supply Sack](../items/other/camp-supply-sack.md)
 - [Leather Boots](../equipment/footwear/leather-boots.md)
-- [Leather Gloves](https://bg3.wiki/wiki/Leather_Gloves)
+- [Leather Gloves](../equipment/handwear/leather-gloves.md)
 - [Longsword](../equipment/weapons/longsword.md)
-- [Minsc's Fantastical Relaxation Garb](https://bg3.wiki/wiki/Minsc's_Fantastical_Relaxation_Garb)
+- [Minsc's Fantastical Relaxation Garb](../items/other/minscs-fantastical-relaxation-garb.md)
 - [Minsc's Leather Armour](../equipment/armour/leather-armour.md)
-- [Minsc's Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
-- [Minsc's Underwear](https://bg3.wiki/wiki/Minsc's_Underwear)
+- [Minsc's Tasteful Boots](../items/other/tasteful-boots.md)
+- [Minsc's Underwear](../items/other/minscs-underwear.md)
 - [Potion of Healing](../items/consumables/potion-of-healing.md)
 - [Scroll of Revivify](../items/consumables/scroll-of-revivify.md) - 2x
 
@@ -395,8 +395,8 @@ In Baldur's Gate 3, Minsc is voiced by [Matthew Mercer](https://www.imdb.com/nam
 1. ↑ Dialogue file: [Act3/LowerCity/LOW_Minsc_SaveFromAbsolute](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_Minsc_SaveFromAbsolute.html)
 2. ↑ Unique animations can be seen between Minsc and Boo in the game. For example, at camp, one of Minsc's idle animation routines is balancing with Boo on his head, who mimics his actions. As he continues to practice, Minsc has increased difficulty maintaining his balance, which eventually results in Boo falling off.
 3. ↑ 3.0 3.1 3.2 Dialogue file: [Companions/Minsc_SWD](https://dialog.moxifer.com/dialog/Companions/Minsc_SWD.html)
-4. ↑ Minsc is the subject of BG3 themed [Magic The Gathering](https://bg3.wiki/wiki/Magic_The_Gathering) cards
+4. ↑ Minsc is the subject of BG3 themed [Magic The Gathering](../unsorted/magic-the-gathering.md) cards
 
 ## See also
 
-- [List of references to previous Baldur's Gate games](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur's_Gate_games)
+- [List of references to previous Baldur's Gate games](../lists/list-of-references-to-previous-baldurs-gate-games.md)

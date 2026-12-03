@@ -45,7 +45,7 @@ Humanoid
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -91,9 +91,9 @@ Humanoid
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
 
 ## Explorer Difficulty Stats
 
@@ -135,9 +135,9 @@ Humanoid
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
 
 ## Tactician Difficulty Stats
 
@@ -179,9 +179,9 @@ Humanoid
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
 
 ## Technical
 
@@ -195,19 +195,19 @@ Humanoid
 
 `LOW_HouseOfGrief_Cultist_Sentry_Halfling`
 
-**Sharran Sentries** are followers of [Shar](https://bg3.wiki/wiki/Shar) tasked with guarding her cloisters.
+**Sharran Sentries** are followers of [Shar](shar.md) tasked with guarding her cloisters.
 
 ## Involvement
 
-Three Sharran sentries are in the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace).
+Three Sharran sentries are in the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md).
 
 ## Combat
 
-Sharran sentries are basic, low-level fighters who cannot use any actions beside the standard set of [Dash](https://bg3.wiki/wiki/Dash), [Jump](https://bg3.wiki/wiki/Jump), and [Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack). However, they can still be dangerous due to their passive [Shadow Ambush](https://bg3.wiki/wiki/Shadow_Ambush) combined with [Sharran Fidelians](https://bg3.wiki/wiki/Sharran_Fidelian) casting [Darkness](https://bg3.wiki/wiki/Darkness) on the party.
+Sharran sentries are basic, low-level fighters who cannot use any actions beside the standard set of [Dash](../features/actions/dash.md), [Jump](../features/actions/jump.md), and [Main Hand Attack](../features/actions/main-hand-attack.md). However, they can still be dangerous due to their passive [Shadow Ambush](../features/passive/shadow-ambush.md) combined with [Sharran Fidelians](sharran-fidelian.md) casting [Darkness](../spells/level-2/darkness.md) on the party.
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Scimitar (Sharran)](https://bg3.wiki/wiki/Scimitar_(Sharran))
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Scimitar (Sharran)](../equipment/weapons/scimitar-sharran.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -215,23 +215,23 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Iron-Banded Shield](https://bg3.wiki/wiki/Iron-Banded_Shield)
-- [Ring Mail Armour](https://bg3.wiki/wiki/Ring_Mail_Armour)*[See Notes]*
-- [Scimitar (Sharran)](https://bg3.wiki/wiki/Scimitar_(Sharran))
+- [Iron-Banded Shield](../equipment/shields/iron-banded-shield.md)
+- [Ring Mail Armour](../equipment/armour/ring-mail-armour.md)*[See Notes]*
+- [Scimitar (Sharran)](../equipment/weapons/scimitar-sharran.md)
 
 ## Known Sharran sentries
 
-- [Sharran Sentry Baxta](https://bg3.wiki/wiki/Baxta)
-- [Sharran Sentry Hendly](https://bg3.wiki/wiki/Hendly)
-- [Sharran Sentry Imwise](https://bg3.wiki/wiki/Imwise)
+- [Sharran Sentry Baxta](baxta.md)
+- [Sharran Sentry Hendly](hendly.md)
+- [Sharran Sentry Imwise](imwise.md)
 
-There is also [Sentry Fredrichk](https://bg3.wiki/wiki/Fredrichk), though he has different stats and abilities compared to other sentries.
+There is also [Sentry Fredrichk](fredrichk.md), though he has different stats and abilities compared to other sentries.
 
 ## Related quests
 
-- [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness)
-- [Investigate the House of Grief](https://bg3.wiki/wiki/Investigate_the_House_of_Grief)
+- [Daughter of Darkness](../quests/daughter-of-darkness.md)
+- [Investigate the House of Grief](../quests/investigate-the-house-of-grief.md)
 
 ## Notes
 
-Visually, Sharran sentries appear to be wearing [Chain Shirt](https://bg3.wiki/wiki/Chain_Shirt), though they are actually equipped with Ring Mail Armour.
+Visually, Sharran sentries appear to be wearing [Chain Shirt](../equipment/armour/chain-shirt.md), though they are actually equipped with Ring Mail Armour.

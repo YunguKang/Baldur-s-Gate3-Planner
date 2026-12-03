@@ -36,7 +36,7 @@ wiki_categories:
 
 ### Faction
 
-[Cult of Bhaal](https://bg3.wiki/wiki/Bhaal)
+[Cult of Bhaal](bhaal.md)
 
 ## Stats
 
@@ -50,7 +50,7 @@ Humanoid
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -96,12 +96,12 @@ Humanoid
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -143,12 +143,12 @@ Humanoid
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -190,12 +190,12 @@ Humanoid
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -215,13 +215,13 @@ Humanoid
 
 `Teifling_Cultist_Bhaal_NightBlade`
 
-**Night Blade** are an archetype of NPC who are members of the [Cult of Bhaal](https://bg3.wiki/wiki/Bhaal) and are located throughout the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) and other areas of [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Night Blade** are an archetype of NPC who are members of the [Cult of Bhaal](bhaal.md) and are located throughout the [Bhaal Temple](../locations/bhaal-temple.md) and other areas of [Act Three](../quests/acts/act-three.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -231,38 +231,38 @@ Make a melee attack with your equipped weapon.
 
 ### Bhaal Temple
 
-- [Bhaal Cultist Bloodmopper](https://bg3.wiki/wiki/Bloodmopper)
-- [Night Blade Elda](https://bg3.wiki/wiki/Elda_(Night_Blade))
+- [Bhaal Cultist Bloodmopper](bloodmopper.md)
+- [Night Blade Elda](elda-night-blade.md)
 
 ### Bloomridge Park
 
-- [Night Blade Klarv](https://bg3.wiki/wiki/Klarv)
-- [Night Blade Vinnia](https://bg3.wiki/wiki/Vinnia)
-- [Sinister Hooded Man](https://bg3.wiki/wiki/Sinister_Hooded_Man)
+- [Night Blade Klarv](klarv.md)
+- [Night Blade Vinnia](vinnia.md)
+- [Sinister Hooded Man](sinister-hooded-man.md)
 
 ### Grey Harbour Docks
 
-- [Churg Elvek](https://bg3.wiki/wiki/Churg_Elvek)
+- [Churg Elvek](churg-elvek.md)
 
 ### Lower City Sewers
 
-- [Cilarea](https://bg3.wiki/wiki/Cilarea)
-- [Night Blade Dellinjah Dax](https://bg3.wiki/wiki/Dellinjah_Dax)
-- [Night Blade Dogaletto](https://bg3.wiki/wiki/Dogaletto)
-- [Night Blade Kryss](https://bg3.wiki/wiki/Kryss)
-- [Night Blade Phylle](https://bg3.wiki/wiki/Phylle)
+- [Cilarea](cilarea.md)
+- [Night Blade Dellinjah Dax](dellinjah-dax.md)
+- [Night Blade Dogaletto](dogaletto.md)
+- [Night Blade Kryss](kryss.md)
+- [Night Blade Phylle](phylle.md)
 
 ### Undercity Ruins
 
-- [Night Blade Abraxa](https://bg3.wiki/wiki/Abraxa)
-- [Night Blade Comina](https://bg3.wiki/wiki/Comina)
-- [Night Blade Corniche](https://bg3.wiki/wiki/Corniche)
-- [Night Blade Flange](https://bg3.wiki/wiki/Flange)
-- [Night Blade Garithon](https://bg3.wiki/wiki/Garithon)
-- [Night Blade Hervyl](https://bg3.wiki/wiki/Hervyl)
-- [Night Blade Maireadh](https://bg3.wiki/wiki/Maireadh)
-- [Night Blade Majjo](https://bg3.wiki/wiki/Majjo)
-- [Night Blade Zeironymous](https://bg3.wiki/wiki/Zeironymous)
+- [Night Blade Abraxa](abraxa.md)
+- [Night Blade Comina](comina.md)
+- [Night Blade Corniche](corniche.md)
+- [Night Blade Flange](flange.md)
+- [Night Blade Garithon](garithon.md)
+- [Night Blade Hervyl](hervyl.md)
+- [Night Blade Maireadh](maireadh.md)
+- [Night Blade Majjo](majjo.md)
+- [Night Blade Zeironymous](zeironymous.md)
 
 ## Notes
 

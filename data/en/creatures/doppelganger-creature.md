@@ -36,15 +36,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Doppelganger](https://bg3.wiki/wiki/Doppelganger)
+[Doppelganger](../races/doppelganger.md)
 
 - Balanced
 - Explorer
@@ -94,9 +94,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -142,9 +142,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -190,10 +190,10 @@ wiki_categories:
 
 ## Features
 
-- [**Mindreader**](https://bg3.wiki/wiki/Mindreader)Ranged attacks have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against this creature.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Mindreader**](../features/passive/mindreader.md)Ranged attacks have [Disadvantage](../core-rules/advantage.md) against this creature.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -209,7 +209,7 @@ wiki_categories:
 
 `Doppelganger`
 
-**Doppelganger** is the name of several [doppelganger](https://bg3.wiki/wiki/Doppelganger) creatures in [Act Three](https://bg3.wiki/wiki/Act_Three) of [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Doppelganger** is the name of several [doppelganger](../races/doppelganger.md) creatures in [Act Three](../quests/acts/act-three.md) of [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 ## Involvement
 
@@ -221,31 +221,31 @@ A total of 23 doppelgangers can be encountered throughout Act Three, although no
 
 ### Attacks and actions
 
-[Doppelganger](https://bg3.wiki/wiki/Doppelganger_(class_action)) (Bonus Action)
+[Doppelganger](../features/actions/doppelganger-class-action.md) (Bonus Action)
 
 Take the shape of a small or medium creature you've seen.
 
 - Range: Self
 - Recharge: Per turn
 
-[Morphic Ambush](https://bg3.wiki/wiki/Morphic_Ambush) (Bonus Action)
+[Morphic Ambush](../features/actions/morphic-ambush.md) (Bonus Action)
 
-Undergo a shocking transformation to startle your foes. Successfully [Ambushed](https://bg3.wiki/wiki/Ambushed) entities are more susceptible to your attacks.
+Undergo a shocking transformation to startle your foes. Successfully [Ambushed](../conditions/ambushed.md) entities are more susceptible to your attacks.
 
 - Range: Self
 - AoE: 4 m (13 ft) Radius
 - Recharge: Per combat
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) (Action)
+[Multiattack](../features/actions/multiattack-doppelganger.md) (Action)
 
-Descend on an [Ambushed](https://bg3.wiki/wiki/Ambushed) creature to eviscerate it with your doppleganger claws.
+Descend on an [Ambushed](../conditions/ambushed.md) creature to eviscerate it with your doppleganger claws.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
 ## Notes
 
-- Prior to patch 5, Mindreader's disadvantage appeared as " [Disadvantage](https://bg3.wiki/wiki/Disadvantage) Difficulty: Tactician" when targeting a doppelganger with a ranged attack.
+- Prior to patch 5, Mindreader's disadvantage appeared as " [Disadvantage](../core-rules/advantage.md) Difficulty: Tactician" when targeting a doppelganger with a ranged attack.
 - Doppelgangers can be spotted by examining a creature, as their race and features are shown in the inspector window.
-- When shapeshifted (not in true form), the passive [Cull the Weak](https://bg3.wiki/wiki/Cull_the_Weak) does not trigger on the doppelganger.
-- If [Astarion](https://bg3.wiki/wiki/Astarion) is first in the party to kill a doppelganger, he may remark with haughty incredulity, "A shapeshifer? You can't trust *anyone*!"
+- When shapeshifted (not in true form), the passive [Cull the Weak](../features/illithid-powers/cull-the-weak.md) does not trigger on the doppelganger.
+- If [Astarion](astarion.md) is first in the party to kill a doppelganger, he may remark with haughty incredulity, "A shapeshifer? You can't trust *anyone*!"

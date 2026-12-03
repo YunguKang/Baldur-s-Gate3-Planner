@@ -26,7 +26,7 @@ wiki_categories:
 
 ## Fezzerk
 
-[Goblin Boss](https://bg3.wiki/wiki/Goblin_Boss)
+[Goblin Boss](goblin-boss.md)
 
 - In-game
 - Model
@@ -42,25 +42,25 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -119,9 +119,9 @@ Male
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -175,9 +175,9 @@ Male
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -231,10 +231,10 @@ Male
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -288,10 +288,10 @@ Male
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -315,7 +315,7 @@ Male
 
 `GOB_Goblin_Generic`
 
-**Fezzerk** leads a gang of goblins at [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) in [Act One](https://bg3.wiki/wiki/Act_One), tormenting an unfortunate [deep gnome](https://bg3.wiki/wiki/Deep_Gnome) as part of the [Rescue the Gnome](https://bg3.wiki/wiki/Rescue_the_Gnome) quest. Depending on whether he is spared, he can make a minor appearance in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Fezzerk** leads a gang of goblins at [Blighted Village](../meta/blighted-village.md) in [Act One](../quests/acts/act-one.md), tormenting an unfortunate [deep gnome](../races/gnome.md) as part of the [Rescue the Gnome](../quests/rescue-the-gnome.md) quest. Depending on whether he is spared, he can make a minor appearance in [Act Two](../quests/acts/act-two.md).
 
 > “ Look what we got here - another little birdie wantin' to fly! „
 
@@ -325,7 +325,7 @@ Male
 
 ### Act One
 
-**Fezzerk** and his gang are on the western most side of the Blighted Village where the windmill is, laughing at [Barcus Wroot](https://bg3.wiki/wiki/Barcus_Wroot) who is strapped to the machine. This starts the quest [Rescue the Gnome](https://bg3.wiki/wiki/Rescue_the_Gnome). If approached, Fezzerk and his gang confront the party. The party can ask him what he is doing, or ask him to let them pass. If they ask what he is doing, they can that demand Barcus be let down, either by persuading Fezzerk to pick another victim or intimidating him.
+**Fezzerk** and his gang are on the western most side of the Blighted Village where the windmill is, laughing at [Barcus Wroot](barcus-wroot.md) who is strapped to the machine. This starts the quest [Rescue the Gnome](../quests/rescue-the-gnome.md). If approached, Fezzerk and his gang confront the party. The party can ask him what he is doing, or ask him to let them pass. If they ask what he is doing, they can that demand Barcus be let down, either by persuading Fezzerk to pick another victim or intimidating him.
 
 Asking to let the party pass results in Fezzerk demanding 1000 gold, which the party can decide to pay or haggle down. If paid, or convinced not to pay, Fezzerk lets the party leave, but if he is approached again a fight breaks out.[1]
 
@@ -333,37 +333,37 @@ Lastly, the party can attack Fezzerk and his gang.
 
 If during the fight Fezzerk is severely injured, he surrenders when near death, while the other members of his gang flee. It is then possible to interrogate him, demand that he gives up his belongings, or kill him.
 
-If spared, he makes a minor reappearance in [Act Two](https://bg3.wiki/wiki/Act_Two).
+If spared, he makes a minor reappearance in [Act Two](../quests/acts/act-two.md).
 
 ### Act Two
 
-If Fezzerk survives [Act One](https://bg3.wiki/wiki/Act_One), he journeys to the Throne Room of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). He, some other goblins, and potentially [Minthara](https://bg3.wiki/wiki/Minthara) are being judged for the failure to retrieve the [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact). Whether he and the other goblins are spared or killed is left up to the interacting party member.
+If Fezzerk survives [Act One](../quests/acts/act-one.md), he journeys to the Throne Room of [Moonrise Towers](../locations/moonrise-towers.md). He, some other goblins, and potentially [Minthara](minthara.md) are being judged for the failure to retrieve the [Mysterious Artefact](../items/other/mysterious-artefact.md). Whether he and the other goblins are spared or killed is left up to the interacting party member.
 
 ## Combat
 
 ### Attacks and actions
 
-[Gargantuan Cleave](https://bg3.wiki/wiki/Gargantuan_Cleave) (Action) – [Very Heavy Greataxe](https://bg3.wiki/wiki/Very_Heavy_Greataxe)
+[Gargantuan Cleave](../features/actions/gargantuan-cleave.md) (Action) – [Very Heavy Greataxe](../equipment/weapons/very-heavy-greataxe.md)
 
-Swing your weapon with all your might. You can attack multiple targets, dealing bonus 1d6 [Slashing](https://bg3.wiki/wiki/Slashing)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage, but become [Off Balanced](https://bg3.wiki/wiki/Off_Balance_(Gargantuan_Cleave)).
+Swing your weapon with all your might. You can attack multiple targets, dealing bonus 1d6 [Slashing](../core-rules/damage-types/slashing.md)[DRS](../core-rules/damage-mechanics.md) damage, but become [Off Balanced](../conditions/off-balance-gargantuan-cleave.md).
 
 - AoE: 1.5 m (5 ft) Cone
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Very Heavy Greataxe](https://bg3.wiki/wiki/Very_Heavy_Greataxe)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Very Heavy Greataxe](../equipment/weapons/very-heavy-greataxe.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (Action + Superiority Die) – [Very Heavy Greataxe](https://bg3.wiki/wiki/Very_Heavy_Greataxe)
+[Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md) (Action + Superiority Die) – [Very Heavy Greataxe](../equipment/weapons/very-heavy-greataxe.md)
 
-Possibly [Frighten](https://bg3.wiki/wiki/Frightened) your target. They'll have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and be unable to move.
+Possibly [Frighten](../conditions/frightened.md) your target. They'll have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md) and be unable to move.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -371,18 +371,18 @@ Throws a sharp stone at a foe.
 
 ### Loot
 
-- [Grease Bottle](https://bg3.wiki/wiki/Grease_Bottle)
-- [Scrapwood Shield](https://bg3.wiki/wiki/Scrapwood_Shield)
-- [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb)
-- [Very Heavy Greataxe](https://bg3.wiki/wiki/Very_Heavy_Greataxe)
+- [Grease Bottle](../items/consumables/grease-bottle.md)
+- [Scrapwood Shield](../equipment/shields/scrapwood-shield.md)
+- [Smokepowder Bomb](../items/consumables/smokepowder-bomb.md)
+- [Very Heavy Greataxe](../equipment/weapons/very-heavy-greataxe.md)
 
 ## Related quests
 
-- [Rescue the Gnome](https://bg3.wiki/wiki/Rescue_the_Gnome)
+- [Rescue the Gnome](../quests/rescue-the-gnome.md)
 
 ## Speak with Dead
 
-Fezzerk can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Fezzerk can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [2]
 

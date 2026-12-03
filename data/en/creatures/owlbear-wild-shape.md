@@ -17,7 +17,7 @@ wiki_categories:
 
 # Owlbear (wild shape)
 
-> See also: [Owlbear](https://bg3.wiki/wiki/Owlbear)
+> See also: [Owlbear](owlbear.md)
 
 ## Owlbear
 
@@ -32,11 +32,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 - Balanced
 
@@ -84,9 +84,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Enraged**](https://bg3.wiki/wiki/Multiattack:_Enraged)The owlbear can make a [Multiattack](https://bg3.wiki/wiki/Multiattack_(Owlbear)) while under the effects of [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear%27s_Rage_(condition))
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Enraged**](../features/passive/multiattack-enraged.md)The owlbear can make a [Multiattack](../features/actions/multiattack-owlbear.md) while under the effects of [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear's_Rage_(condition))
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -102,40 +102,40 @@ wiki_categories:
 
 `Wildshape_Owlbear`
 
-An **Owlbear** is one of the wild shape available to druids via [Wild Shape: Owlbear](https://bg3.wiki/wiki/Wild_Shape:_Owlbear). Unlike the normal owlbear found during [Act One](https://bg3.wiki/wiki/Act_One), the wild shape features all white feathers.
+An **Owlbear** is one of the wild shape available to druids via [Wild Shape: Owlbear](../features/actions/wild-shape-owlbear.md). Unlike the normal owlbear found during [Act One](../quests/acts/act-one.md), the wild shape features all white feathers.
 
 ## Combat
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Owlbear)) (Action)
+[Claws](../features/actions/claws-owlbear.md) (Action)
 
 Lash out with deadly claws and push the target back 1.5 m (5 ft).
 
 - Melee: 1.5 m (5 ft)
 - Pushes: 1.5 m (5 ft)
 
-[Crushing Flight](https://bg3.wiki/wiki/Crushing_Flight_(Owlbear_Wild_Shape)) (Bonus Action + Movement Speed)
+[Crushing Flight](../features/actions/crushing-flight-owlbear-wild-shape.md) (Bonus Action + Movement Speed)
 
-Leap at a target to bite it and knock it [Prone](https://bg3.wiki/wiki/Prone).
+Leap at a target to bite it and knock it [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 21 m (70 ft)
 - AoE: 3 m (10 ft) Radius
 
-[Enrage](https://bg3.wiki/wiki/Enrage) (Bonus Action + Rage Charge)
+[Enrage](../features/actions/enrage.md) (Bonus Action + Rage Charge)
 
-Give in to the owlbear's base instincts to increase your [Strength](https://bg3.wiki/wiki/Strength) and [Constitution](https://bg3.wiki/wiki/Constitution) by 2, gain 12 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points), and possibly make nearby creatures [Fearful](https://bg3.wiki/wiki/Fearful).
+Give in to the owlbear's base instincts to increase your [Strength](../core-rules/abilities/strength.md) and [Constitution](../core-rules/abilities/constitution.md) by 2, gain 12 [temporary hit points](../core-rules/hit-points.md), and possibly make nearby creatures [Fearful](../conditions/fearful.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 4 m (13 ft) Radius
 
-[Rupture](https://bg3.wiki/wiki/Rupture) (Action)
+[Rupture](../features/actions/rupture.md) (Action)
 
 Rupture the earth, causing debris to tear through nearby objects and creatures.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 4 m (13 ft) Radius
 - Pushes: 3 m (10 ft)

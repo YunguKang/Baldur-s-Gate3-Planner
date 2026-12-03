@@ -41,7 +41,7 @@ Female
 
 ### Hometown
 
-[House of Healing](https://bg3.wiki/wiki/House_of_Healing), [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town)
+[House of Healing](../locations/house-of-healing.md), [Reithwin Town](../locations/reithwin-town.md)
 
 ## Stats
 
@@ -59,7 +59,7 @@ Female
 
 ### Archetype
 
-[Zealous Assistant](https://bg3.wiki/wiki/Zealous_Assistant)
+[Zealous Assistant](zealous-assistant.md)
 
 - Balanced
 - Explorer
@@ -226,7 +226,7 @@ Female
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
 ## Technical
 
@@ -250,7 +250,7 @@ Female
 
 `TWN_Hospital_CorpseTender`
 
-**Anna Lidwin**, also known as **Sister Lidwin,** is a [Zealous Assistant](https://bg3.wiki/wiki/Zealous_Assistant) who also functions as a trader in [Act Two](../quests/acts/act-two.md) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing).
+**Anna Lidwin**, also known as **Sister Lidwin,** is a [Zealous Assistant](zealous-assistant.md) who also functions as a trader in [Act Two](../quests/acts/act-two.md) in the [House of Healing](../locations/house-of-healing.md).
 
 > “ Don't call the doctor yet! I've got potions, sutures - I know I can do this... „
 
@@ -260,7 +260,7 @@ Female
 
 ### Act Two
 
-Anna is in the Children's Ward of the [House of Healing](https://bg3.wiki/wiki/House_of_Healing), where she is fretting over the 'care' of the dead tieflings [Komira](https://bg3.wiki/wiki/Komira) and [Locke](https://bg3.wiki/wiki/Locke). If the tieflings were not saved in Act 1, she instead frets over the body of a nameless goblin.
+Anna is in the Children's Ward of the [House of Healing](../locations/house-of-healing.md), where she is fretting over the 'care' of the dead tieflings [Komira](komira.md) and [Locke](locke.md). If the tieflings were not saved in Act 1, she instead frets over the body of a nameless goblin.
 
 The party can assure her the 'patients' are alright by passing an ability check:
 
@@ -278,23 +278,23 @@ Afterwards she is available as a Trader. She sells a mix of potions, poisons, [A
 
 *Corresponds to `TWN_Hospital_CorpseTender`*
 
-- [Karabasan's Poison](https://bg3.wiki/wiki/Karabasan's_Poison)
+- [Karabasan's Poison](../items/consumables/karabasans-poison.md)
 - [Purple Worm Toxin](../items/consumables/purple-worm-toxin.md)
 
 ## Combat
 
 ### Attacks and actions
 
-[Mind Screech](https://bg3.wiki/wiki/Mind_Screech) (Action)
+[Mind Screech](../features/actions/mind-screech.md) (Action)
 
-Wrench at a foe's soul and inflict [Confusion](https://bg3.wiki/wiki/Confused).
+Wrench at a foe's soul and inflict [Confusion](../conditions/confused.md).
 
 - [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Cone
 - Pushes: 3 m (10 ft)
 - Recharge: Per turn
 
-[Obliging Assistant](https://bg3.wiki/wiki/Obliging_Assistant) (Action)
+[Obliging Assistant](../spells/level-4/obliging-assistant.md) (Action)
 
 Heal The Surgeon.
 
@@ -303,9 +303,9 @@ Heal The Surgeon.
 
 ## Related literature
 
-- [Staff Betting Pool](https://bg3.wiki/wiki/Staff_Betting_Pool)
-- [Surgeon's Memorandum](https://bg3.wiki/wiki/Surgeon's_Memorandum)
-- [URGENT: Request for Supplies](https://bg3.wiki/wiki/URGENT:_Request_for_Supplies)
+- [Staff Betting Pool](../items/books/staff-betting-pool.md)
+- [Surgeon's Memorandum](../items/books/surgeons-memorandum.md)
+- [URGENT: Request for Supplies](../items/books/urgent-request-for-supplies.md)
 
 ## Notes and references
 

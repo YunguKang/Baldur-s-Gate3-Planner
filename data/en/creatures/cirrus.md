@@ -41,25 +41,25 @@ Female
 
 ### Faction
 
-[Zariel's Avernus](https://bg3.wiki/wiki/Zariel)
+[Zariel's Avernus](zariel.md)
 
 ### Hometown
 
-[Nine Hells](https://bg3.wiki/wiki/Nine_Hells)
+[Nine Hells](../locations/nine-hells.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 ### Race
 
-[Cambion](https://bg3.wiki/wiki/Cambion)
+[Cambion](../races/cambion.md)
 
 - Balanced
 
@@ -107,13 +107,13 @@ Female
 
 ## Conditions
 
-- [**Dispel Evil and Good**](https://bg3.wiki/wiki/Dispel_Evil_and_Good_(condition))Aberrations, Celestials, Elementals, Fey, Fiends, and Undead have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against this creature.
+- [**Dispel Evil and Good**](../conditions/dispel-evil-and-good-condition.md)Aberrations, Celestials, Elementals, Fey, Fiends, and Undead have [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against this creature.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fiendish Blessing**](https://bg3.wiki/wiki/Fiendish_Blessing)+2 to [AC](https://bg3.wiki/wiki/AC).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fiendish Blessing**](../features/passive/fiendish-blessing.md)+2 to [AC](../core-rules/armour-class.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -129,7 +129,7 @@ Female
 
 `Cambion`
 
-**Arbiter Cirrus** is a [cambion](https://bg3.wiki/wiki/Cambion) in service of the Archdevil [Zariel](https://bg3.wiki/wiki/Zariel), working closely with [Mizora](https://bg3.wiki/wiki/Mizora).
+**Arbiter Cirrus** is a [cambion](../races/cambion.md) in service of the Archdevil [Zariel](zariel.md), working closely with [Mizora](mizora.md).
 
 > “ Infernus contractus te vocamus. Infernus contractus te vocamus. Infernus contractus te vocamus. „
 
@@ -137,9 +137,9 @@ Female
 
 ## Involvement
 
-Cirrus, a *Sister of Justice*, appears alongside [Arbiter Feena](https://bg3.wiki/wiki/Feena) when summoned by Mizora during a camp event. She and Feena are present to witness one of [Wyll](https://bg3.wiki/wiki/Wyll) and Mizora's pact negotiations: the signing of an infernal contract to save [Duke Ravengard's](https://bg3.wiki/wiki/Ulder_Ravengard) life, at the cost of Wyll's eternal servitude to Mizora and Zariel.
+Cirrus, a *Sister of Justice*, appears alongside [Arbiter Feena](feena.md) when summoned by Mizora during a camp event. She and Feena are present to witness one of [Wyll](wyll.md) and Mizora's pact negotiations: the signing of an infernal contract to save [Duke Ravengard's](ulder-ravengard.md) life, at the cost of Wyll's eternal servitude to Mizora and Zariel.
 
 ## Related quests
 
-- [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke)
-- [The Grand Duke](https://bg3.wiki/wiki/The_Grand_Duke)
+- [Rescue the Grand Duke](../quests/rescue-the-grand-duke.md)
+- [The Grand Duke](../quests/the-grand-duke.md)

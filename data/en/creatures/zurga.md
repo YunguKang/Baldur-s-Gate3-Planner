@@ -20,7 +20,7 @@ wiki_categories:
 
 # Zurga
 
-| Overview | [Transcript](https://bg3.wiki/wiki/Zurga/Transcript) |
+| Overview | [Transcript](../meta/zurga-transcript.md) |
 |---|---|
 
 ## Zurga
@@ -41,25 +41,25 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Boss](https://bg3.wiki/wiki/Goblin_Boss)
+[Goblin Boss](goblin-boss.md)
 
 - Balanced
 - Explorer
@@ -114,9 +114,9 @@ Female
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -166,9 +166,9 @@ Female
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -218,10 +218,10 @@ Female
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -271,10 +271,10 @@ Female
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -298,47 +298,47 @@ Female
 
 `GOB_Goblin_Generic`
 
-**Zurga** is a goblin stationed in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Zurga** is a goblin stationed in the [Goblin Camp](../locations/goblin-camp.md) during [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Zurga patrols the north-east area of the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum), periodically reporting to [Minthara](https://bg3.wiki/wiki/Minthara) at her command post.
+Zurga patrols the north-east area of the [Shattered Sanctum](../locations/shattered-sanctum.md), periodically reporting to [Minthara](minthara.md) at her command post.
 
-If the party initiates combat, Zurga rushes to the nearest [war drum](https://bg3.wiki/wiki/Goblin_Camp#War_Drum:) to rally reinforcements. If the party initiates combat with Minthara, Zurga joins the battle, potentially causing [Bez](https://bg3.wiki/wiki/Bez) and [Druk](https://bg3.wiki/wiki/Druk) to join in. It is possible for Zurga to climb one of the ladders scattered throughout the Sanctum to safely engage the party at range by [throwing stones](https://bg3.wiki/wiki/Throw_Stone) or tossing [Acid Vials](https://bg3.wiki/wiki/Acid_Vial).
+If the party initiates combat, Zurga rushes to the nearest [war drum](../locations/goblin-camp.md) to rally reinforcements. If the party initiates combat with Minthara, Zurga joins the battle, potentially causing [Bez](bez.md) and [Druk](druk.md) to join in. It is possible for Zurga to climb one of the ladders scattered throughout the Sanctum to safely engage the party at range by [throwing stones](../features/actions/throw-stone.md) or tossing [Acid Vials](../items/consumables/acid-vial.md).
 
-If Zurga is alive when the party starts the quest [Raid the Emerald Grove](https://bg3.wiki/wiki/Raid_the_Emerald_Grove), she is packed inside a [Transport Barrel](https://bg3.wiki/wiki/Transport_Barrel) to be thrown to the ramparts by a [Ogre Brute](https://bg3.wiki/wiki/Ogre_Brute)
+If Zurga is alive when the party starts the quest [Raid the Emerald Grove](../quests/raid-the-emerald-grove.md), she is packed inside a [Transport Barrel](../items/other/transport-barrel.md) to be thrown to the ramparts by a [Ogre Brute](ogre-brute.md)
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Reckless Warcry](https://bg3.wiki/wiki/Reckless_Warcry) (Bonus Action)
+[Reckless Warcry](../features/actions/reckless-warcry.md) (Bonus Action)
 
-Increase your [Strength](https://bg3.wiki/wiki/Strength) by 3, at the cost of decreasing your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 1.
+Increase your [Strength](../core-rules/abilities/strength.md) by 3, at the cost of decreasing your [Armour Class](../core-rules/armour-class.md) by 1.
 
 - Range: Self
 - AoE: 15 m (50 ft) Radius
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Acid Vial](https://bg3.wiki/wiki/Acid_Vial)
+[Throw](../features/actions/throw.md) (Action) – [Acid Vial](../items/consumables/acid-vial.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -346,17 +346,17 @@ Throws a sharp stone at a foe.
 
 ### Loot
 
-- [Acid Vial](https://bg3.wiki/wiki/Acid_Vial) -2x (if unused)
-- [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
-- [Spiked Shield](https://bg3.wiki/wiki/Spiked_Shield)
+- [Acid Vial](../items/consumables/acid-vial.md) -2x (if unused)
+- [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
+- [Spiked Shield](../equipment/shields/spiked-shield.md)
 
 ## Related quests
 
-- [Raid the Emerald Grove](https://bg3.wiki/wiki/Raid_the_Emerald_Grove)
+- [Raid the Emerald Grove](../quests/raid-the-emerald-grove.md)
 
 ## Idle banter
 
-Zurga occasionally chats with [Gurd](https://bg3.wiki/wiki/Gurd) in the goblin camp:
+Zurga occasionally chats with [Gurd](gurd.md) in the goblin camp:
 
 [1]
 
@@ -367,7 +367,7 @@ Zurga occasionally chats with [Gurd](https://bg3.wiki/wiki/Gurd) in the goblin c
 -
   - **Brawler Gurd**: Proper nice that swamp was.
 
-Zurga and [Neem](https://bg3.wiki/wiki/Neem) also occasionally chat during the celebration at camp:
+Zurga and [Neem](neem.md) also occasionally chat during the celebration at camp:
 
 [2]
 

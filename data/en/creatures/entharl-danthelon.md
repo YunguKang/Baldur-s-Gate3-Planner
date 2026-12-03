@@ -32,37 +32,37 @@ wiki_categories:
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
-Owner of [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe)
+Owner of [Danthelon's Dancing Axe](../locations/danthelons-dancing-axe.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Dwarf#Gold_Dwarves)
+[Gold Dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -120,9 +120,9 @@ Owner of [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_A
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -176,9 +176,9 @@ Owner of [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_A
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -232,9 +232,9 @@ Owner of [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_A
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -258,7 +258,7 @@ Owner of [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_A
 
 `WYR_Danthelon_Trader`
 
-**Entharl Danthelon** is the owner of [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Entharl Danthelon** is the owner of [Danthelon's Dancing Axe](../locations/danthelons-dancing-axe.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ What, by the Mordinsamman's curlies, went on down there? „
 
@@ -268,29 +268,29 @@ Owner of [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_A
 
 ### Act Three
 
-If [Jaheira](https://bg3.wiki/wiki/Jaheira) is recruited at the end of [Act Two](https://bg3.wiki/wiki/Act_Two), she informs the party of a Harper safehouse in Wyrm's Crossing, which is hidden in a shop called [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe). The shop is on the west end of Wyrm's Crossing, across from [Carm's Garms](https://bg3.wiki/wiki/Carm%27s_Garms) at X: -6 Y: 133. Upon entering, Entharl Danthelon greets the party. If Jaheira is present, she tells him to skip the pleasantries, and Entharl offers the [Rusty Key (Entharl)](https://bg3.wiki/wiki/Rusty_Key_(Entharl)) to the secret room at X: -18 Y: 138, where the Harpers await at the end of the iron ladder. If Jaheira is not present, the interacting party member can inform him they were sent by Jaheira to meet some Harpers.
+If [Jaheira](jaheira.md) is recruited at the end of [Act Two](../quests/acts/act-two.md), she informs the party of a Harper safehouse in Wyrm's Crossing, which is hidden in a shop called [Danthelon's Dancing Axe](../locations/danthelons-dancing-axe.md). The shop is on the west end of Wyrm's Crossing, across from [Carm's Garms](../locations/carms-garms.md) at X: -6 Y: 133. Upon entering, Entharl Danthelon greets the party. If Jaheira is present, she tells him to skip the pleasantries, and Entharl offers the [Rusty Key (Entharl)](../items/other/rusty-key-entharl.md) to the secret room at X: -18 Y: 138, where the Harpers await at the end of the iron ladder. If Jaheira is not present, the interacting party member can inform him they were sent by Jaheira to meet some Harpers.
 
 ### Loot
 
-- [Rusty Key (Entharl)](https://bg3.wiki/wiki/Rusty_Key_(Entharl))
-- [Light Crossbow +1](https://bg3.wiki/wiki/Light_Crossbow_%2B1)
+- [Rusty Key (Entharl)](../items/other/rusty-key-entharl.md)
+- [Light Crossbow +1](../equipment/weapons/light-crossbow-plus-1.md)
 
 ## Store
 
 *Corresponds to `WYR_Danthelon_Trader`*
 
-- [Blightbringer](https://bg3.wiki/wiki/Blightbringer)
-- [Cloak of Displacement](https://bg3.wiki/wiki/Cloak_of_Displacement)
-- [Garb of the Land and Sky](https://bg3.wiki/wiki/Garb_of_the_Land_and_Sky)
-- [Gauntlets of the Warmaster](https://bg3.wiki/wiki/Gauntlets_of_the_Warmaster)
-- [Harmonic Dueller](https://bg3.wiki/wiki/Harmonic_Dueller)
-- [Horns of the Berserker](https://bg3.wiki/wiki/Horns_of_the_Berserker)
-- [Snow-Dusted Monastery Gloves](https://bg3.wiki/wiki/Snow-Dusted_Monastery_Gloves)
+- [Blightbringer](../equipment/weapons/blightbringer.md)
+- [Cloak of Displacement](../equipment/cloaks/cloak-of-displacement.md)
+- [Garb of the Land and Sky](../equipment/armour/garb-of-the-land-and-sky.md)
+- [Gauntlets of the Warmaster](../equipment/handwear/gauntlets-of-the-warmaster.md)
+- [Harmonic Dueller](../equipment/weapons/harmonic-dueller.md)
+- [Horns of the Berserker](../equipment/headwear/horns-of-the-berserker.md)
+- [Snow-Dusted Monastery Gloves](../equipment/handwear/snow-dusted-monastery-gloves.md)
 
 ## Related literature
 
-- [Donation Record](https://bg3.wiki/wiki/Donation_Record)
+- [Donation Record](../items/books/donation-record.md)
 
 ## Related quests
 
-- [The High Harper](https://bg3.wiki/wiki/The_High_Harper)
+- [The High Harper](../quests/the-high-harper.md)

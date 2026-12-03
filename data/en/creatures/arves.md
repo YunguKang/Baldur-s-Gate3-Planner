@@ -42,21 +42,21 @@ Moyra (wife, deceased)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -102,7 +102,7 @@ Moyra (wife, deceased)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -144,7 +144,7 @@ Moyra (wife, deceased)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Moyra (wife, deceased)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -206,7 +206,7 @@ Moyra (wife, deceased)
 
 `Gold_Meager`
 
-**Arves Silvermount** is a [human](https://bg3.wiki/wiki/Human) who is outside the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Arves Silvermount** is a [human](../races/human.md) who is outside the [House of Grief](../locations/house-of-grief.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ There was a squirrel in the tree. Marvellous creature. Inquisitive and nut-crazed! „
 
@@ -216,23 +216,23 @@ Moyra (wife, deceased)
 
 ### Act Three
 
-> Main article: [Investigate the House of Grief](https://bg3.wiki/wiki/Investigate_the_House_of_Grief)
+> Main article: [Investigate the House of Grief](../quests/investigate-the-house-of-grief.md)
 
 Arves is a splendidly-dressed merchant with a profoundly absent mind. Speaking to him is one way to initiate the quest **Investigate the House of Grief**.
 
-Despite his apparent wealth, he does not remember any details about his own life. Using [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) reveals, that his memories are scrambled, but that the name "Moyra" occasionally peeks through the mess.
+Despite his apparent wealth, he does not remember any details about his own life. Using [Detect Thoughts](../spells/level-2/detect-thoughts.md) reveals, that his memories are scrambled, but that the name "Moyra" occasionally peeks through the mess.
 
-It is possible to pass a DC 20 [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check) to take advantage of his condition and convince him to give the party some of his gold. Knowing about Moyra gives [Advantage](https://bg3.wiki/wiki/Advantage) on this check.
+It is possible to pass a DC 20 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md) to take advantage of his condition and convince him to give the party some of his gold. Knowing about Moyra gives [Advantage](../core-rules/advantage.md) on this check.
 
-Arves initially came to the House of Grief out of mourning after the death of his wife Moyra. They in turn removed all his memories of her — and many more, it would seem. According to the [Client List](https://bg3.wiki/wiki/Client_List), this is because he was through [Mapping of the Heart](https://bg3.wiki/wiki/Mapping_of_the_Heart) determined to have a "[melancholy heart](https://bg3.wiki/wiki/Warming_the_Melancholy_Heart)".
+Arves initially came to the House of Grief out of mourning after the death of his wife Moyra. They in turn removed all his memories of her — and many more, it would seem. According to the [Client List](../items/books/client-list.md), this is because he was through [Mapping of the Heart](../locations/mapping-of-the-heart.md) determined to have a "[melancholy heart](../items/books/warming-the-melancholy-heart.md)".
 
-If a party member interacts with the [Mirror of Loss](https://bg3.wiki/wiki/Mirror_of_Loss) within the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace), it is possible for them to become imbued with Arve's memory of his lost wife. However, speaking with Arves after acquiring his lost memory yields no new dialogue options.
+If a party member interacts with the [Mirror of Loss](../meta/mirror-of-loss.md) within the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md), it is possible for them to become imbued with Arve's memory of his lost wife. However, speaking with Arves after acquiring his lost memory yields no new dialogue options.
 
 ## Loot
 
-- [Black Diamond](https://bg3.wiki/wiki/Black_Diamond)
+- [Black Diamond](../items/other/black-diamond.md)
 - 503 gp
 
 ## Related quests
 
-- [Investigate the House of Grief](https://bg3.wiki/wiki/Investigate_the_House_of_Grief)
+- [Investigate the House of Grief](../quests/investigate-the-house-of-grief.md)

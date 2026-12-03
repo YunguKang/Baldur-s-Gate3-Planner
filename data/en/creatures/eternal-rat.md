@@ -27,7 +27,7 @@ wiki_categories:
 
 ### Faction
 
-[House of Hope](https://bg3.wiki/wiki/House_of_Hope)
+[House of Hope](../locations/house-of-hope.md)
 
 ## Stats
 
@@ -37,11 +37,11 @@ wiki_categories:
 
 ### Type
 
-[Rat](https://bg3.wiki/wiki/Rat)
+[Rat](../races/rat.md)
 
 ### Race
 
-[Rat](https://bg3.wiki/wiki/Rat)
+[Rat](../races/rat.md)
 
 - Balanced
 
@@ -93,7 +93,7 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
 ## Technical
 
@@ -117,7 +117,7 @@ wiki_categories:
 
 `None`
 
-**Eternal Rat** is an [Eternal Debtor](https://bg3.wiki/wiki/Eternal_Debtor) bound in servitude to [Raphael](https://bg3.wiki/wiki/Raphael).
+**Eternal Rat** is an [Eternal Debtor](eternal-debtor.md) bound in servitude to [Raphael](raphael.md).
 
 > “ I'm in two minds. The rat and the man, the man and the rat. They gnaw at one another. Which one will be the meat, and which one will be the tooth? „
 
@@ -125,13 +125,13 @@ wiki_categories:
 
 ## Involvement
 
-This debtor can be found within the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) in the Mirror Room. He was once a man who ratted out his friends and made a deal with [Raphael](https://bg3.wiki/wiki/Raphael) to ensure they would never find him. In doing so, he was transformed into a rat.
+This debtor can be found within the [House of Hope](../locations/house-of-hope.md) in the Mirror Room. He was once a man who ratted out his friends and made a deal with [Raphael](raphael.md) to ensure they would never find him. In doing so, he was transformed into a rat.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Rat)) (Action)
+[Bite](../features/actions/bite-rat.md) (Action)
 
 Bite a target.
 

@@ -38,15 +38,15 @@ Female
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -88,7 +88,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -126,7 +126,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -164,7 +164,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -184,7 +184,7 @@ Female
 
 `LOW_BaldursMouth_Paperboy_Broadsheets`
 
-**Lilly Beanbottom** is a [human](https://bg3.wiki/wiki/Human) child who sells newspapers in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Lilly Beanbottom** is a [human](../races/human.md) child who sells newspapers in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ I knew you'd be back! You're definitely the type to enjoy a nasty bit of news aren't you? You've got that glint in your eye. „
 
@@ -194,7 +194,7 @@ Female
 
 ### Act Three
 
-Lilly Beanbottom is outside the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) at X: 0 Y: 8. Purchasing a newspaper from Lilly initiates [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders), if the quest has not been started yet.
+Lilly Beanbottom is outside the [Open Hand Temple](../locations/open-hand-temple.md) at X: 0 Y: 8. Purchasing a newspaper from Lilly initiates [Investigate the Murders](../quests/investigate-the-murders.md), if the quest has not been started yet.
 
 ## Bugs
 

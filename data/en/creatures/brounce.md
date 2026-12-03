@@ -35,21 +35,21 @@ Female
 
 ### Faction
 
-[Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand)
+[Clan Ironhand](../lore/clan-ironhand.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -57,7 +57,7 @@ Female
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 
@@ -109,11 +109,11 @@ Female
 
 ## Features
 
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -129,19 +129,19 @@ Female
 
 `Gnome_Deep_Melee`
 
-**Ironshield Brounce** is an [Ironhand](https://bg3.wiki/wiki/Clan_Ironhand) gnome in the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Ironshield Brounce** is an [Ironhand](../lore/clan-ironhand.md) gnome in the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-Brounce can be encountered together with [Wulbren Bongle](https://bg3.wiki/wiki/Wulbren_Bongle) and [Fulguro](https://bg3.wiki/wiki/Fulguro) after destroying the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) during [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands).
+Brounce can be encountered together with [Wulbren Bongle](wulbren-bongle.md) and [Fulguro](fulguro.md) after destroying the [Steel Watch Foundry](../locations/steel-watch-foundry.md) during [Avenge the Ironhands](../quests/avenge-the-ironhands.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Warhammer](https://bg3.wiki/wiki/Warhammer)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Warhammer](../equipment/weapons/warhammer.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -149,9 +149,9 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
-- [Warhammer](https://bg3.wiki/wiki/Warhammer)
+- [Scale Mail](../equipment/armour/scale-mail.md)
+- [Warhammer](../equipment/weapons/warhammer.md)
 
 ## Related quests
 
-- [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands)
+- [Avenge the Ironhands](../quests/avenge-the-ironhands.md)

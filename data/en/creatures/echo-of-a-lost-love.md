@@ -52,15 +52,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Ghost](https://bg3.wiki/wiki/Ghost)
+[Ghost](../races/ghost.md)
 
 - Balanced
 - Explorer
@@ -118,11 +118,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Harrowing Presence**](https://bg3.wiki/wiki/Harrowing_Presence)Non-undead creatures within 10 m (33 ft) are [Harrowed](https://bg3.wiki/wiki/Harrowed_(condition)).
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Harrowing Presence**](../features/passive/harrowing-presence.md)Non-undead creatures within 10 m (33 ft) are [Harrowed](https://bg3.wiki/wiki/Harrowed_(condition)).
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -176,11 +176,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Harrowing Presence**](https://bg3.wiki/wiki/Harrowing_Presence)Non-undead creatures within 10 m (33 ft) are [Harrowed](https://bg3.wiki/wiki/Harrowed_(condition)).
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Harrowing Presence**](../features/passive/harrowing-presence.md)Non-undead creatures within 10 m (33 ft) are [Harrowed](https://bg3.wiki/wiki/Harrowed_(condition)).
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -234,11 +234,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Harrowing Presence**](https://bg3.wiki/wiki/Harrowing_Presence)Non-undead creatures within 10 m (33 ft) are [Harrowed](https://bg3.wiki/wiki/Harrowed_(condition)).
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Harrowing Presence**](../features/passive/harrowing-presence.md)Non-undead creatures within 10 m (33 ft) are [Harrowed](https://bg3.wiki/wiki/Harrowed_(condition)).
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -262,7 +262,7 @@ Female
 
 `None`
 
-**Echo of a Lost Love** is the ghost of **Kerri Evenfield** who was [Oskar Fevras's](https://bg3.wiki/wiki/Oskar_Fevras) past girlfriend.
+**Echo of a Lost Love** is the ghost of **Kerri Evenfield** who was [Oskar Fevras's](oskar-fevras.md) past girlfriend.
 
 > “ Why does everything have to revolve around Oskar Fevras? „
 
@@ -272,9 +272,9 @@ Female
 
 ### Act Three
 
-Once a party member destroys the cursed portrait in the atelier in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) during [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist), Kerri appears and rushes downstairs to confront [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras) and [Lady Jannath](https://bg3.wiki/wiki/Fireliia_Jannath). She is enraged at Oskar and wants to drag him back to the afterlife with her unless the party attacks her or convinces her otherwise by using Persuasion or Intimidation.
+Once a party member destroys the cursed portrait in the atelier in [Lady Jannath's Estate](../locations/lady-jannaths-estate.md) during [Free the Artist](../quests/free-the-artist.md), Kerri appears and rushes downstairs to confront [Oskar Fevras](oskar-fevras.md) and [Lady Jannath](fireliia-jannath.md). She is enraged at Oskar and wants to drag him back to the afterlife with her unless the party attacks her or convinces her otherwise by using Persuasion or Intimidation.
 
-On a failed roll or if she is attacked by the party, she fights against the party together with two [Vengeful Souls](https://bg3.wiki/wiki/Vengeful_Soul) and two [Tormented Souls](https://bg3.wiki/wiki/Tormented_Soul).
+On a failed roll or if she is attacked by the party, she fights against the party together with two [Vengeful Souls](vengeful-soul.md) and two [Tormented Souls](tormented-soul.md).
 
 If the party chose to persuade or intimidate her instead of fight, then she becomes confused and starts to wonder why she is here in the first place. Oskar desires to know why she committed suicide and the party can either choose to let her leave or make her explain using Persuasion or Intimidation checks.
 
@@ -284,30 +284,30 @@ If the check is passed successfully, Kerri reveals that she always just saw Oska
 
 ### Attacks and actions
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Perturbing Visage](https://bg3.wiki/wiki/Perturbing_Visage) (Action)
+[Perturbing Visage](../spells/level-5/perturbing-visage.md) (Action)
 
-Accentuate your unnatural form, [Unnerving](https://bg3.wiki/wiki/Unnerved) nearby creatures.
+Accentuate your unnatural form, [Unnerving](../conditions/unnerved.md) nearby creatures.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - AoE: 10 m (33 ft) Radius
 
-[Possession](https://bg3.wiki/wiki/Possession) (Action)
+[Possession](../spells/level-5/possession.md) (Action)
 
-Possess a creature, forcing it to act according to your will and dealing 4d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to it every turn.
+Possess a creature, forcing it to act according to your will and dealing 4d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage to it every turn.
 
 While possessing another creature, you cannot be targeted by spells or attacks.
 
-- [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CHA](../core-rules/abilities/charisma.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Withering Touch](https://bg3.wiki/wiki/Withering_Touch) (Action)
+[Withering Touch](../spells/level-4/withering-touch.md) (Action)
 
 Touch a nearby creature and pour your fetid magic through its very soul.
 
@@ -315,40 +315,40 @@ Touch a nearby creature and pour your fetid magic through its very soul.
 
 #### Below Tactician difficulty
 
-[Disconcerting Visage](https://bg3.wiki/wiki/Disconcerting_Visage) (Action)
+[Disconcerting Visage](../spells/level-5/disconcerting-visage.md) (Action)
 
-Accentuate your unnatural form, [Confusing](https://bg3.wiki/wiki/Confused) nearby creatures.
+Accentuate your unnatural form, [Confusing](../conditions/confused.md) nearby creatures.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - AoE: 10 m (33 ft) Radius
 
-[Terrifying Visage](https://bg3.wiki/wiki/Terrifying_Visage) (Action)
+[Terrifying Visage](../spells/level-5/terrifying-visage.md) (Action)
 
-Accentuate your unnatural form, [Frightening](https://bg3.wiki/wiki/Frightened) nearby creatures.
+Accentuate your unnatural form, [Frightening](../conditions/frightened.md) nearby creatures.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - AoE: 10 m (33 ft) Radius
 
 #### Tactician difficulty or higher
 
-[Disconcerting Visage](https://bg3.wiki/wiki/Disconcerting_Visage_(Tactician)) (Action)
+[Disconcerting Visage](../spells/level-5/disconcerting-visage-tactician.md) (Action)
 
-Accentuate your unnatural form, [Confusing](https://bg3.wiki/wiki/Confused) nearby creatures and dealing 3d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage. Creatures take half the damage on successful Wisdom Saving Throws.
+Accentuate your unnatural form, [Confusing](../conditions/confused.md) nearby creatures and dealing 3d10 [Necrotic](../core-rules/damage-types/necrotic.md) damage. Creatures take half the damage on successful Wisdom Saving Throws.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - AoE: 10 m (33 ft) Radius
 
-[Terrifying Visage](https://bg3.wiki/wiki/Terrifying_Visage_(Tactician)) (Action)
+[Terrifying Visage](../spells/level-5/terrifying-visage-tactician.md) (Action)
 
-Accentuate your unnatural form, [Frightening](https://bg3.wiki/wiki/Frightened) nearby creatures and dealing 3d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage. Creatures take half the damage on successful Wisdom Saving Throws.
+Accentuate your unnatural form, [Frightening](../conditions/frightened.md) nearby creatures and dealing 3d10 [Necrotic](../core-rules/damage-types/necrotic.md) damage. Creatures take half the damage on successful Wisdom Saving Throws.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - AoE: 10 m (33 ft) Radius
 
 ## Related literature
 
-- [Unsent Letter (Oskar Fevras)](https://bg3.wiki/wiki/Unsent_Letter_(Oskar_Fevras))
+- [Unsent Letter (Oskar Fevras)](../items/books/unsent-letter-oskar-fevras.md)
 
 ## Related quests
 
-- [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist)
+- [Free the Artist](../quests/free-the-artist.md)

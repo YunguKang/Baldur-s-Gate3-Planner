@@ -34,11 +34,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Bird](https://bg3.wiki/wiki/Bird) ([Raven](https://bg3.wiki/wiki/Raven))
+[Bird](../races/bird.md) ([Raven](../races/raven.md))
 
 - Balanced
 - Explorer
@@ -92,8 +92,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -143,8 +143,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -194,8 +194,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -211,7 +211,7 @@ wiki_categories:
 
 `SCL_HeWhoWas_Raven`
 
-**Raven** is the albino companion of [He Who Was](https://bg3.wiki/wiki/He_Who_Was).
+**Raven** is the albino companion of [He Who Was](he-who-was.md).
 
 > “ No one will miss you when you die. They'll piss on your grave. Hah! „
 
@@ -219,11 +219,11 @@ wiki_categories:
 
 ## Involvement
 
-The white raven is on the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) at X: 128 Y: 110. Although the raven considers the player character competent enough to suggest [He Who Was](https://bg3.wiki/wiki/He_Who_Was) entrust them with an important task,[1] he otherwise holds utter contempt for them.
+The white raven is on the [Ruined Battlefield](../locations/ruined-battlefield.md) at X: 128 Y: 110. Although the raven considers the player character competent enough to suggest [He Who Was](he-who-was.md) entrust them with an important task,[1] he otherwise holds utter contempt for them.
 
 If the interacting party member uses Speak with Animals, the raven immediately says "***Everyone*** *hates you.*" Any responses are met with more malicious statements, often tuned to the specific character at hand. For example, if spoken to by a Druid or Ranger with the choice of: *"I am a friend to all, little raven. There is no need to be cruel."*, he replies with, *"You think the creatures of the realm owe you something just because you never shut up. They whisper about you, you know. Call you stupid and ignorant. They wish you were dead! Hah!"*.
 
-If the interacting party member does not use [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), it is still possible to perform a [Nature](https://bg3.wiki/wiki/Nature) check to examine the raven:
+If the interacting party member does not use [Speak with Animals](../spells/level-1/speak-with-animals.md), it is still possible to perform a [Nature](../core-rules/skills/nature.md) check to examine the raven:
 
 [2]
 
@@ -235,9 +235,9 @@ If successful, the narrator warily notes that the raven is malevolent, and touch
 
 ### Attacks and actions
 
-[Rend Vision](https://bg3.wiki/wiki/Rend_Vision_(Dire_Raven)) (Action)
+[Rend Vision](../features/actions/rend-vision-dire-raven.md) (Action)
 
-Attack a creature's eyes and [Blind](https://bg3.wiki/wiki/Blinded) it.
+Attack a creature's eyes and [Blind](../conditions/blinded.md) it.
 
 - Melee: 1.5 m (5 ft)
 
@@ -249,7 +249,7 @@ Attack a creature's eyes and [Blind](https://bg3.wiki/wiki/Blinded) it.
 
 ## Related quests
 
-- [Punish the Wicked](https://bg3.wiki/wiki/Punish_the_Wicked)
+- [Punish the Wicked](../quests/punish-the-wicked.md)
 
 ## Notes and references
 

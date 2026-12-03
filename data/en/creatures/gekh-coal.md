@@ -133,7 +133,7 @@ Male
 - [**Grim Harvest**](../features/passive/grim-harvest.md)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Scourge of Pests**](../features/passive/scourge-of-pests.md)Deals an additional 1d6 [Fire](../core-rules/damage-types/fire.md) damage to [Plants](../races/plant.md), [Myconids](../races/myconid.md)*[[See: Bugs](../features/passive/scourge-of-pests.md)]*, and [Small](../core-rules/creature-size.md) creatures.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
@@ -197,7 +197,7 @@ Male
 - [**Grim Harvest**](../features/passive/grim-harvest.md)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Scourge of Pests**](../features/passive/scourge-of-pests.md)Deals an additional 1d6 [Fire](../core-rules/damage-types/fire.md) damage to [Plants](../races/plant.md), [Myconids](../races/myconid.md)*[[See: Bugs](../features/passive/scourge-of-pests.md)]*, and [Small](../core-rules/creature-size.md) creatures.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
@@ -252,7 +252,7 @@ Male
 
 ## Conditions
 
-- [**Enlarged**](https://bg3.wiki/wiki/Enlarged)• [Size](../core-rules/creature-size.md) is increased.<br>• Weapon attacks deal **1d4** more damage. Has [Advantage](../core-rules/advantage.md) on [Strength](../core-rules/abilities/strength.md) [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
+- [**Enlarged**](../conditions/enlarged.md)• [Size](../core-rules/creature-size.md) is increased.<br>• Weapon attacks deal **1d4** more damage. Has [Advantage](../core-rules/advantage.md) on [Strength](../core-rules/abilities/strength.md) [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 - [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
@@ -262,7 +262,7 @@ Male
 - [**Grim Harvest**](../features/passive/grim-harvest.md)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Scourge of Pests**](../features/passive/scourge-of-pests.md)Deals an additional 1d6 [Fire](../core-rules/damage-types/fire.md) damage to [Plants](../races/plant.md), [Myconids](../races/myconid.md)*[[See: Bugs](../features/passive/scourge-of-pests.md)]*, and [Small](../core-rules/creature-size.md) creatures.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
@@ -287,7 +287,7 @@ Male
 
 `UND_Duergar_Officer`
 
-**Gekh Coal** leads a group of duergar slavers in the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) in the [Underdark](../locations/underdark.md) during [Act One](../quests/acts/act-one.md).
+**Gekh Coal** leads a group of duergar slavers in the [Decrepit Village](../locations/decrepit-village.md) in the [Underdark](../locations/underdark.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Too loud, sun-scum. Heard you stumbling. Can hear you blinking. „
 
@@ -297,7 +297,7 @@ Male
 
 ### Act One
 
-Gekh is hiding via invisibility inside the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village) along with [Garmor](garmor.md), [Holvik](https://bg3.wiki/wiki/Holvik), and [Lurgan](https://bg3.wiki/wiki/Lurgan). If the party approach from the high ground, then one of his hidden companions reveals themselves and tells Gekh that "someone is sneaking up on them". If the party approaching from the beach, Gekh immediately addresses the party himself.
+Gekh is hiding via invisibility inside the [Decrepit Village](../locations/decrepit-village.md) along with [Garmor](garmor.md), [Holvik](holvik.md), and [Lurgan](lurgan.md). If the party approach from the high ground, then one of his hidden companions reveals themselves and tells Gekh that "someone is sneaking up on them". If the party approaching from the beach, Gekh immediately addresses the party himself.
 
 Gekh then threatens to kill the party, but combat can be avoided by passing one of the following:
 
@@ -317,17 +317,17 @@ Gekh then threatens to kill the party, but combat can be avoided by passing one 
 - [NON-UNDERDARK] [NON-BARBARIAN] [NON-HALF ORC] [INTIMIDATION] Take your hand off that axe before you lose it. (DC 15)
 - [HALF-ORC] [INTIMIDATION] I'm hungry for a fight, but you're barely a morsel. Choose your next move carefully. (DC 10)
 
-Gekh explains that his group is searching for the [Boots of Speed](../equipment/footwear/boots-of-speed.md) belonging to [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn). The boots were stolen by [Thulla](https://bg3.wiki/wiki/Thulla), who was last seen near [Ebonlake Grotto](../unsorted/ebonlake-grotto.md). The party can either offer to help him recover the boots or refuse. If they refuse then Gekh and the other Duergar become hostile and attack. If they agree to help and successfully take the boots from Thulla (whether through stealing them or as a reward for healing her), Gekh congratulates the party and allows them to use his raft to travel to the [Adamantine Forge](../locations/adamantine-forge-location.md).
+Gekh explains that his group is searching for the [Boots of Speed](../equipment/footwear/boots-of-speed.md) belonging to [Sergeant Thrinn](elenna-thrinn.md). The boots were stolen by [Thulla](thulla.md), who was last seen near [Ebonlake Grotto](../locations/ebonlake-grotto.md). The party can either offer to help him recover the boots or refuse. If they refuse then Gekh and the other Duergar become hostile and attack. If they agree to help and successfully take the boots from Thulla (whether through stealing them or as a reward for healing her), Gekh congratulates the party and allows them to use his raft to travel to the [Adamantine Forge](../locations/adamantine-forge-location.md).
 
-If the player character is a [deep gnome](https://bg3.wiki/wiki/Deep_gnome) or the party is accompanied by [Glut](https://bg3.wiki/wiki/Glut), then the duergar are immediately hostile.
+If the player character is a [deep gnome](https://bg3.wiki/wiki/Deep_gnome) or the party is accompanied by [Glut](glut.md), then the duergar are immediately hostile.
 
 ## Combat
 
-Gekh Coal usually casts Animate Dead immediately on the nearby shattered duergar corpses, reviving them as [Reanimated Corpses](https://bg3.wiki/wiki/Reanimated_Corpse).
+Gekh Coal usually casts Animate Dead immediately on the nearby shattered duergar corpses, reviving them as [Reanimated Corpses](reanimated-corpse.md).
 
 ### Attacks and actions
 
-[Animate Dead](https://bg3.wiki/wiki/Animate_Dead_(Gekh_Coal)) (Action + Level 4 Spell Slot)
+[Animate Dead](../spells/level-4/animate-dead-gekh-coal.md) (Action + Level 4 Spell Slot)
 
 Animate a pile of bones or a corpse to serve you.
 
@@ -336,7 +336,7 @@ Animate a pile of bones or a corpse to serve you.
 
 [Blindness](../spells/level-2/blindness.md) (Action + Level 2 Spell Slot)
 
-[Blind](https://bg3.wiki/wiki/Blindness_(condition)) a creature. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md) and the foe attacks with [Disadvantage](../core-rules/advantage.md).
+[Blind](../conditions/blindness-condition.md) a creature. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md) and the foe attacks with [Disadvantage](../core-rules/advantage.md).
 
 - [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
@@ -381,21 +381,21 @@ Possibly [Poisons](../conditions/poisoned.md) the target.
 ### Allies
 
 - [Garmor](garmor.md)
-- [Holvik](https://bg3.wiki/wiki/Holvik)
-- [Lurgan](https://bg3.wiki/wiki/Lurgan)
-- [Reanimated Corpse](https://bg3.wiki/wiki/Reanimated_Corpse) - 7x, if reanimated by Gekh
+- [Holvik](holvik.md)
+- [Lurgan](lurgan.md)
+- [Reanimated Corpse](reanimated-corpse.md) - 7x, if reanimated by Gekh
 
 ### Loot
 
-- [Duergar Antidote](https://bg3.wiki/wiki/Duergar_Antidote)
+- [Duergar Antidote](../items/consumables/duergar-antidote.md)
 - [Exterminator's Axe](../equipment/weapons/exterminators-axe.md)
 
 ## Related quests
 
-- [Avenge Glut's Circle](https://bg3.wiki/wiki/Avenge_Glut's_Circle)
-- [Cure the Poisoned Gnome](https://bg3.wiki/wiki/Cure_the_Poisoned_Gnome)
-- [Defeat the Duergar Intruders](https://bg3.wiki/wiki/Defeat_the_Duergar_Intruders)
-- [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots)
+- [Avenge Glut's Circle](../quests/avenge-gluts-circle.md)
+- [Cure the Poisoned Gnome](../quests/cure-the-poisoned-gnome.md)
+- [Defeat the Duergar Intruders](../quests/defeat-the-duergar-intruders.md)
+- [Find the Missing Boots](../quests/find-the-missing-boots.md)
 
 ## Notes and references
 

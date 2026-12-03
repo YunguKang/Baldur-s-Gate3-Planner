@@ -21,7 +21,7 @@ wiki_categories:
 
 # Dain
 
-> Not to be confused with [Daine](https://bg3.wiki/wiki/Daine)
+> Not to be confused with [Daine](daine.md)
 
 ## Gauntlet Dain
 
@@ -40,33 +40,33 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Healer](https://bg3.wiki/wiki/Flaming_Fist_Healer)
+[Flaming Fist Healer](flaming-fist-healer.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 ### Subclass
 
-[Light Domain](https://bg3.wiki/wiki/Light_Domain)
+[Light Domain](../classes/subclasses/light-domain.md)
 
 - Balanced
 - Tactician
@@ -127,8 +127,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Tactician Difficulty Stats
 
@@ -186,8 +186,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Technical
 
@@ -211,7 +211,7 @@ Female
 
 `PLA_Tavern_Paladin`
 
-**Gauntlet Dain** is a human cleric serving as a corporal to the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Gauntlet Dain** is a human cleric serving as a corporal to the [Flaming Fist](../lore/flaming-fist.md) during [Act One](../quests/acts/act-one.md).
 
 > “ You're no help just standing there. Help us! „
 
@@ -221,7 +221,7 @@ Female
 
 ### Act One
 
-Dain works alongside other members of the Flaming Fist attempting to put out the fires engulfing [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) on [The Risen Road](https://bg3.wiki/wiki/The_Risen_Road), following a raid by goblins.
+Dain works alongside other members of the Flaming Fist attempting to put out the fires engulfing [Waukeen's Rest](../locations/waukeens-rest.md) on [The Risen Road](../locations/the-risen-road.md), following a raid by goblins.
 
 If the party leave the area and return later, then the inn has burned down. Dain then wanders around, trying to make sense of the tracks in the dirt. The party can talk to her, and offer to try and track the footsteps:
 
@@ -230,7 +230,7 @@ If the party leave the area and return later, then the inn has burned down. Dain
 - [INVESTIGATION] I'll see if I can spot anything. (DC 10)
 - [RANGER] [INVESTIGATION] Tracking is what I do. Let me see if I can spot anything. (DC 10)
 
-Successfully passing the check reveals the presence of a [Drow](https://bg3.wiki/wiki/Drow), and the footsteps leading to the south. Otherwise, the party can ask if she has figured anything out and offer to help with one of the following options:
+Successfully passing the check reveals the presence of a [Drow](../races/drow.md), and the footsteps leading to the south. Otherwise, the party can ask if she has figured anything out and offer to help with one of the following options:
 
 [1]
 
@@ -242,7 +242,7 @@ Successfully passing the check reveals the presence of a [Drow](https://bg3.wiki
 - [DETECT THOUGHTS] [INTELLIGENCE] *Search her mind for information. (DC 15)*
   - You're smart to keep quiet. Nobles attract the wrong sort of attention.
 
-Passing any of these checks cause Dain to reveal that [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) was kidnapped. If the party already knew he was kidnapped, they may inform her, though nothing happens afterwards.
+Passing any of these checks cause Dain to reveal that [Ulder Ravengard](ulder-ravengard.md) was kidnapped. If the party already knew he was kidnapped, they may inform her, though nothing happens afterwards.
 
 The party may also wipe away the tracks, causing Dain to be angry at the party.
 
@@ -250,52 +250,52 @@ The party may also wipe away the tracks, causing Dain to be angry at the party.
 
 ### Attacks and actions
 
-[Command: Grovel](https://bg3.wiki/wiki/Command:_Grovel) (Action + Level 4 Spell Slot)
+[Command: Grovel](../spells/level-1/command-grovel.md) (Action + Level 4 Spell Slot)
 
-Command a creature to fall [Prone](https://bg3.wiki/wiki/Prone) immediately and do nothing else.
+Command a creature to fall [Prone](../conditions/prone.md) immediately and do nothing else.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) (Action + Level 1 Spell Slot)
+[Cure Wounds](../spells/level-1/cure-wounds.md) (Action + Level 1 Spell Slot)
 
 Heal a creature you can touch.
 
 - Melee: 1.5 m (5 ft)
 
-[Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt) (Action + Level 1 Spell Slot)
+[Guiding Bolt](../spells/level-1/guiding-bolt.md) (Action + Level 1 Spell Slot)
 
-The next attack roll against this target has [Advantage](https://bg3.wiki/wiki/Advantage).
+The next attack roll against this target has [Advantage](../core-rules/advantage.md).
 
 - Range: 18 m (60 ft)
 
-[Radiance of the Dawn](https://bg3.wiki/wiki/Radiance_of_the_Dawn) (Action + Channel Divinity Charge)
+[Radiance of the Dawn](../features/actions/radiance-of-the-dawn.md) (Action + Channel Divinity Charge)
 
 The sun's divine power dispels any magical darkness.
 
 Doesn't affect creatures that have total cover from you.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - AoE: 9 m (30 ft) Radius
 
-[Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) (Action)
+[Sacred Flame](../spells/level-0/sacred-flame.md) (Action)
 
 Engulf a target in a flame-like radiance.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-Dain cannot currently use [Command: Grovel](https://bg3.wiki/wiki/Command:_Grovel) as she does possess a level 4 spell slot.
+Dain cannot currently use [Command: Grovel](../spells/level-1/command-grovel.md) as she does possess a level 4 spell slot.
 
 ### Loot
 
-- [Metal Shield](https://bg3.wiki/wiki/Metal_Shield)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)[2]
-- [Warhammer](https://bg3.wiki/wiki/Warhammer)
+- [Metal Shield](../equipment/shields/metal-shield.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)[2]
+- [Warhammer](../equipment/weapons/warhammer.md)
 
 ## Speak with Dead
 
-Gauntlet Dain can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Gauntlet Dain can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [3]
 
@@ -309,11 +309,11 @@ Gauntlet Dain can be communed with using [Speak with Dead](https://bg3.wiki/wiki
 
 - What were you doing here?
   -
-    - **Gauntlet Dain**: Searching... Grand Duke... [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)... kidnapped...
+    - **Gauntlet Dain**: Searching... Grand Duke... [Baldur's Gate](../locations/baldurs-gate.md)... kidnapped...
 
 - Do you know where the Grand Duke was taken?
   -
-    - **Gauntlet Dain**: [Drow](https://bg3.wiki/wiki/Drow)... [Underdark](https://bg3.wiki/wiki/Underdark)...
+    - **Gauntlet Dain**: [Drow](../races/drow.md)... [Underdark](../locations/underdark.md)...
 
 - Are there any other survivors?
   -
@@ -322,12 +322,12 @@ Gauntlet Dain can be communed with using [Speak with Dead](https://bg3.wiki/wiki
       -
         - **Gauntlet Dain**: Seeking... reinforcements...
 
-- Do you know where Moonrise Towers is? *(If the party know of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers))*
+- Do you know where Moonrise Towers is? *(If the party know of [Moonrise Towers](../locations/moonrise-towers.md))*
   -
-    - **Gauntlet Dain**: [Cursed... lands...](https://bg3.wiki/wiki/Shadow-Cursed_Lands) through [mountain pass](https://bg3.wiki/wiki/Mountain_Pass)...
+    - **Gauntlet Dain**: [Cursed... lands...](../locations/shadow-cursed-lands.md) through [mountain pass](../locations/mountain-pass.md)...
 
 ## Notes and references
 
 1. ↑ 1.0 1.1 Dialogue file: [Act1/Plains/PLA_FlamingFist7](https://dialog.moxifer.com/dialog/Act1/Plains/PLA_FlamingFist7.html)
-2. ↑ Although Dain can be seen wearing a special [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) Scale Mail based on the `Scailmail_B`, only the normal version of a Scale Mail (`Scalemail_A)` can be looted. The special Flaming Fist Scale Mail is inaccessible in-game.
+2. ↑ Although Dain can be seen wearing a special [Flaming Fist](../lore/flaming-fist.md) Scale Mail based on the `Scailmail_B`, only the normal version of a Scale Mail (`Scalemail_A)` can be looted. The special Flaming Fist Scale Mail is inaccessible in-game.
 3. ↑ Dialogue file: [Act1/Plains/PLA_FlamingFist7_Dead](https://dialog.moxifer.com/dialog/Act1/Plains/PLA_FlamingFist7_Dead.html)

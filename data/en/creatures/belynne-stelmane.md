@@ -31,7 +31,7 @@ Female
 
 ### Faction
 
-[Knights of the Shield](https://bg3.wiki/wiki/Knights_of_the_Shield)
+[Knights of the Shield](../lore/knights-of-the-shield.md)
 
 ### Hometown
 
@@ -55,7 +55,7 @@ Member of The Council of Four
 
 [Human](../races/human.md)
 
-**Belynne Stelmane** was a Duke of [Baldur's Gate](../locations/baldurs-gate.md) and leader of the [Knights of the Shield](https://bg3.wiki/wiki/Knights_of_the_Shield). She was recently murdered in her suite at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern).
+**Belynne Stelmane** was a Duke of [Baldur's Gate](../locations/baldurs-gate.md) and leader of the [Knights of the Shield](../lore/knights-of-the-shield.md). She was recently murdered in her suite at the [Elfsong Tavern](../locations/elfsong-tavern.md).
 
 > “ The first time, I was a boy of seven or eight, at a banquet in the Flaming Fists's honor. One look and I was smitten. Chestnut hair that flowed behind her like willow fronds. She floated from one room to the next as if carried by clouds. The second time, Stelmane was - different. Even with the aid of a cane, each step she took was a struggle. Every word she spoke took great physical effort. 'A stroke victim?' I asked father later. 'No', he said. 'A stroke survivor.' „
 
@@ -87,23 +87,23 @@ Wyll, if spoken to afterwards, shows his anger at the revelations:
 
 Stelmane served as a member of the [Council of Four](https://forgottenrealms.fandom.com/wiki/Council_of_Four) until 1491, one year before the events of the game.[8] She was affiliated with the secret organisation known as the [Knights of the Shield](https://forgottenrealms.fandom.com/wiki/Knights_of_the_Shield), and had had business dealings with [The Emperor](the-emperor.md).
 
-Later in her life, she suffered a stroke. The resulting health issues plagued her for over a decade, sometimes leaving her unaware of her surroundings[5], until she was murdered by [Dolor](dolor.md) who seeks to become an *Unholy Assassin* of [Bhaal](bhaal.md). Stelmane was targetted by Dolor because, for reasons unknown, her name is listed on the [Bloodstained Parchment](https://bg3.wiki/wiki/Bloodstained_Parchment).
+Later in her life, she suffered a stroke. The resulting health issues plagued her for over a decade, sometimes leaving her unaware of her surroundings[5], until she was murdered by [Dolor](dolor.md) who seeks to become an *Unholy Assassin* of [Bhaal](bhaal.md). Stelmane was targetted by Dolor because, for reasons unknown, her name is listed on the [Bloodstained Parchment](../items/books/bloodstained-parchment.md).
 
-The investigation to Stelmane's murder is led by two [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) officers, Investigator [Valeria](https://bg3.wiki/wiki/Valeria) and her assistant, Constable [Devella Fountainhead](devella-fountainhead.md). Constable Fountainhead can be first encountered in Duke Stelmane's suite at the Elfsong Tavern seeking to find clues as to who is behind Stelmane's murder.
+The investigation to Stelmane's murder is led by two [Flaming Fist](../lore/flaming-fist.md) officers, Investigator [Valeria](valeria.md) and her assistant, Constable [Devella Fountainhead](devella-fountainhead.md). Constable Fountainhead can be first encountered in Duke Stelmane's suite at the Elfsong Tavern seeking to find clues as to who is behind Stelmane's murder.
 
 ## Related quests
 
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
-- [Visit the Emperor's Old Hideout](https://bg3.wiki/wiki/Visit_the_Emperor's_Old_Hideout)
+- [Investigate the Murders](../quests/investigate-the-murders.md)
+- [Visit the Emperor's Old Hideout](../quests/visit-the-emperors-old-hideout.md)
 
 ## Related literature
 
-- [Journal](https://bg3.wiki/wiki/Journal)
-- [Old notes](https://bg3.wiki/wiki/Old_notes)
-- [Patient Log: Duke Belynne Stelmane](https://bg3.wiki/wiki/Patient_Log:_Duke_Belynne_Stelmane)
-- [Shield Steward Interrogation Log](https://bg3.wiki/wiki/Shield_Steward_Interrogation_Log)
-- [The Dukes of Baldur's Gate](https://bg3.wiki/wiki/The_Dukes_of_Baldur's_Gate)
-- [The Stelmane Connection](https://bg3.wiki/wiki/The_Stelmane_Connection)
+- [Journal](../items/books/journal.md)
+- [Old notes](../items/books/old-notes.md)
+- [Patient Log: Duke Belynne Stelmane](../items/books/patient-log-duke-belynne-stelmane.md)
+- [Shield Steward Interrogation Log](../items/books/shield-steward-interrogation-log.md)
+- [The Dukes of Baldur's Gate](../items/books/the-dukes-of-baldurs-gate.md)
+- [The Stelmane Connection](../items/books/the-stelmane-connection.md)
 
 ## Notes and references
 
@@ -111,7 +111,7 @@ The investigation to Stelmane's murder is led by two [Flaming Fist](https://bg3.
 2. ↑ `PLA_Tavern_DeadCiv1_Dead`
 3. ↑ Data mining indicates Stellmane was originally supposed to be the abductee at Waukeen's rest instead of [Ulder Ravengard](ulder-ravengard.md).[2]
 4. ↑ Dialogue with the Emperor in the Astral Realm, after it is rejected and distrusted
-5. ↑ 5.0 5.1 [Patient Log: Duke Belynne Stelmane](https://bg3.wiki/wiki/Patient_Log:_Duke_Belynne_Stelmane)
+5. ↑ 5.0 5.1 [Patient Log: Duke Belynne Stelmane](../items/books/patient-log-duke-belynne-stelmane.md)
 6. ↑ Descent into Avernus pg. 162.
 7. ↑ A clue to the true nature of The Emperor's relationship with Stelmane can be found in the tabletop D&D adventure [Baldur's Gate: Descent into Avernus](https://forgottenrealms.fandom.com/wiki/Baldur%27s_Gate:_Descent_into_Avernus), where the segment on Stelmane describes her as fighting a secret, mental battle against a Mind Flayer possessing her. This Mind Flayer probably is the [Emperor](the-emperor.md).
-8. ↑ [The Dukes of Baldur's Gate](https://bg3.wiki/wiki/The_Dukes_of_Baldur's_Gate)
+8. ↑ [The Dukes of Baldur's Gate](../items/books/the-dukes-of-baldurs-gate.md)

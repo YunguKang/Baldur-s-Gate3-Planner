@@ -26,7 +26,7 @@ wiki_categories:
 
 # Cal
 
-| Overview | [Zombie](https://bg3.wiki/wiki/Cal/Zombie) |
+| Overview | [Zombie](cal-zombie.md) |
 |---|---|
 
 ## Cal
@@ -45,33 +45,33 @@ Male
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Family
 
-[Lia](https://bg3.wiki/wiki/Lia) (sister)<br>[Rolan](https://bg3.wiki/wiki/Rolan) (brother)
+[Lia](lia.md) (sister)<br>[Rolan](rolan.md) (brother)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -129,9 +129,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -185,9 +185,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -241,9 +241,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -267,7 +267,7 @@ Male
 
 `DEN_Refugee`
 
-**Cal** is a [tiefling](https://bg3.wiki/wiki/Tiefling) in [Act One](https://bg3.wiki/wiki/Act_One) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove). He is arguing with his siblings [Lia](https://bg3.wiki/wiki/Lia) and [Rolan](https://bg3.wiki/wiki/Rolan).
+**Cal** is a [tiefling](../races/tiefling.md) in [Act One](../quests/acts/act-one.md) in the [Emerald Grove](../locations/emerald-grove.md). He is arguing with his siblings [Lia](lia.md) and [Rolan](rolan.md).
 
 > “ Please! I can hardly hear myself think over the pair of you. „
 
@@ -281,7 +281,7 @@ Cal, Lia, and Rolan grew up together. While Cal and Lia are biological siblings,
 
 ### Act One
 
-Cal is in the [The Hollow](https://bg3.wiki/wiki/The_Hollow) of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove), arguing with [Lia](https://bg3.wiki/wiki/Lia), and [Rolan](https://bg3.wiki/wiki/Rolan) on whether they should remain to help the [tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees) or leave. While Cal attempts to mediate, Lia fervently believes they should stay and help the tiefling refugees, while Rolan thinks they should leave. The party can convince them to leave or stay:[1]
+Cal is in the [The Hollow](../locations/the-hollow.md) of the [Emerald Grove](../locations/emerald-grove.md), arguing with [Lia](lia.md), and [Rolan](rolan.md) on whether they should remain to help the [tiefling refugees](../lore/tiefling-refugees.md) or leave. While Cal attempts to mediate, Lia fervently believes they should stay and help the tiefling refugees, while Rolan thinks they should leave. The party can convince them to leave or stay:[1]
 
 #### Convince to stay
 
@@ -311,19 +311,19 @@ All other options, or deciding not to interact with them causes them to leave on
 
 ### Camp celebration
 
-If the [goblin](https://bg3.wiki/wiki/Goblin) leaders are killed, Cal takes part in the [festivities](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration) at the party's [Camp](https://bg3.wiki/wiki/Camp) alongside Lia and Rolan.
+If the [goblin](../races/goblin.md) leaders are killed, Cal takes part in the [festivities](../locations/tiefling-refugee-celebration.md) at the party's [Camp](../locations/campsite.md) alongside Lia and Rolan.
 
 ### Act Two
 
-If the trio are convinced to stay behind to help, and all three survive Act One, they are split apart in [Act Two](https://bg3.wiki/wiki/Act_Two). When the tiefling refugees are ambushed, Cal and Lia are abducted by cultists and held captive in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison). The remaining tieflings at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) then ask the party to [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings).
+If the trio are convinced to stay behind to help, and all three survive Act One, they are split apart in [Act Two](../quests/acts/act-two.md). When the tiefling refugees are ambushed, Cal and Lia are abducted by cultists and held captive in [Moonrise Towers Prison](../locations/moonrise-towers-prison.md). The remaining tieflings at the [Last Light Inn](../locations/last-light-inn.md) then ask the party to [Rescue the Tieflings](../quests/rescue-the-tieflings.md).
 
-If not freed from [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) before dealing with the [Nightsong](https://bg3.wiki/wiki/Aylin), his corpse is disposed of in the [Oubliette](https://bg3.wiki/wiki/Oubliette) with those of all the other prisoners.[3]
+If not freed from [Moonrise Towers](../locations/moonrise-towers.md) before dealing with the [Nightsong](aylin.md), his corpse is disposed of in the [Oubliette](../locations/oubliette.md) with those of all the other prisoners.[3]
 
 Cal does not appear in Act Two if the trio are not convinced to stay.
 
 ### Act Three
 
-If Cal survives Act Two and Rolan chooses to side with the party against [Lorroakan](https://bg3.wiki/wiki/Lorroakan), he appears in [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) together with Lia, one long rest after Lorroakan's death.
+If Cal survives Act Two and Rolan chooses to side with the party against [Lorroakan](lorroakan.md), he appears in [Sorcerous Sundries](../locations/sorcerous-sundries.md) together with Lia, one long rest after Lorroakan's death.
 
 ## Companion approval
 
@@ -335,7 +335,7 @@ If Cal survives Act Two and Rolan chooses to side with the party against [Lorroa
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Javelin](https://bg3.wiki/wiki/Javelin)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Javelin](../equipment/weapons/javelin.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -343,13 +343,13 @@ Make a melee attack with your equipped weapon.
 
 ### Notable loot
 
-- [Ansur's Finest Recruitment Poster](https://bg3.wiki/wiki/Ansur%27s_Finest_Recruitment_Poster)
+- [Ansur's Finest Recruitment Poster](../items/books/ansurs-finest-recruitment-poster.md)
 
 ## Related quests
 
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
+- [Rescue the Tieflings](../quests/rescue-the-tieflings.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Idle banter
 
@@ -415,7 +415,7 @@ Make a melee attack with your equipped weapon.
 [4]
 
 -
-  - **Rolan**: We should add the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) to the list.
+  - **Rolan**: We should add the [Elfsong Tavern](../locations/elfsong-tavern.md) to the list.
 -
   - **Lia**: So long as you're paying.
 -

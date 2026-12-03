@@ -37,25 +37,25 @@ Male
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -109,9 +109,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -161,9 +161,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -213,9 +213,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -239,7 +239,7 @@ Male
 
 `DEN_Refugee`
 
-**Toron** is one of the tiefling refugees seeking shelter at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One). He cares and tends to the refugees' oxen.
+**Toron** is one of the tiefling refugees seeking shelter at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md). He cares and tends to the refugees' oxen.
 
 > “ This place is a bloody death trap, not a sanctuary. You should clear off while you can. „
 
@@ -249,19 +249,19 @@ Male
 
 ### Act One
 
-Toron is in [The Hollow](https://bg3.wiki/wiki/The_Hollow) of the Emerald Grove tending to a [Hungry Ox](https://bg3.wiki/wiki/Hungry_Ox), [Bored Ox](https://bg3.wiki/wiki/Bored_Ox), and [Strange Ox](https://bg3.wiki/wiki/Strange_Ox). He leaps to their defence if the party attack either of the oxen.
+Toron is in [The Hollow](../locations/the-hollow.md) of the Emerald Grove tending to a [Hungry Ox](hungry-ox.md), [Bored Ox](bored-ox.md), and [Strange Ox](strange-ox.md). He leaps to their defence if the party attack either of the oxen.
 
-If the party travel to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) before resolving [Kagha's](https://bg3.wiki/wiki/Kagha) ritual the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)), the [tieflings](https://bg3.wiki/wiki/Tiefling) are expelled from the Emerald Grove and Toron's corpse is among the pile of refugees near the bridge to the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village).
+If the party travel to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) before resolving [Kagha's](kagha.md) ritual the [Rite of Thorns](../lore/rite-of-thorns-ritual.md), the [tieflings](../races/tiefling.md) are expelled from the Emerald Grove and Toron's corpse is among the pile of refugees near the bridge to the [Blighted Village](../meta/blighted-village.md).
 
 ### Act Two
 
-If Toron survives through Act One, his murdered body is in the Shadow-Cursed Lands at X: -9 Y: 54 among the tiefling refugees who did not make it to the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn).
+If Toron survives through Act One, his murdered body is in the Shadow-Cursed Lands at X: -9 Y: 54 among the tiefling refugees who did not make it to the [Last Light Inn](../locations/last-light-inn.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Pitchfork](https://bg3.wiki/wiki/Pitchfork)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Pitchfork](../equipment/weapons/pitchfork.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -269,13 +269,13 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Pitchfork](https://bg3.wiki/wiki/Pitchfork)
-- [Worn Key (Toron)](https://bg3.wiki/wiki/Worn_Key_(Toron))
+- [Pitchfork](../equipment/weapons/pitchfork.md)
+- [Worn Key (Toron)](../items/other/worn-key-toron.md)
 
 ## Related quests
 
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Idle banter
 

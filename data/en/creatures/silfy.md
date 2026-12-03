@@ -42,25 +42,25 @@ Female
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Family
 
-[Mattis](https://bg3.wiki/wiki/Mattis) *(brother)*
+[Mattis](mattis.md) *(brother)*
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -110,8 +110,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Explorer Difficulty Stats
 
@@ -157,8 +157,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Tactician Difficulty Stats
 
@@ -204,8 +204,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Technical
 
@@ -229,21 +229,21 @@ Female
 
 `DEN_Thieflings_Pickpocket`
 
-**Silfy** is a tiefling child in [Act One](https://bg3.wiki/wiki/Act_One). She assists her brother [Mattis](https://bg3.wiki/wiki/Mattis) in his scams for [Mol's](https://bg3.wiki/wiki/Mol) gang of tiefling refugee children through pickpocketing passersby.
+**Silfy** is a tiefling child in [Act One](../quests/acts/act-one.md). She assists her brother [Mattis](mattis.md) in his scams for [Mol's](mol.md) gang of tiefling refugee children through pickpocketing passersby.
 
 > “ I shouldn't have said that. I gotta go! „
 
-— Silfy, just after mentioning [Mol](https://bg3.wiki/wiki/Mol)
+— Silfy, just after mentioning [Mol](mol.md)
 
 ## Involvement
 
 ### Act One
 
-Silfy is standing near her brother Mattis pretending to be his guard. If the talking party member steals Mattis' ring and then tries to buy something from Mattis, Silfy tries to steal back the 'magic' ring as well as some of the talking party member's belongings when looking at his wares. The talking party member can catch Silfy in the act if a passive [Perception](https://bg3.wiki/wiki/Perception) [check](https://bg3.wiki/wiki/Ability_Check) is passed. If failed, another passive Perception check triggers, which, if passed, starts the quest [Find Your Belongings](https://bg3.wiki/wiki/Find_Your_Belongings).
+Silfy is standing near her brother Mattis pretending to be his guard. If the talking party member steals Mattis' ring and then tries to buy something from Mattis, Silfy tries to steal back the 'magic' ring as well as some of the talking party member's belongings when looking at his wares. The talking party member can catch Silfy in the act if a passive [Perception](../core-rules/skills/perception.md) [check](../core-rules/abilities.md) is passed. If failed, another passive Perception check triggers, which, if passed, starts the quest [Find Your Belongings](../quests/find-your-belongings.md).
 
-If Silfy is caught stealing, the party member can confront her, and optionally shake her down to recover their belongings. Otherwise, the party can question her if she saw anything suspicious as a guard. If Silfy is successfully intimidated, she gives away [Mol's](https://bg3.wiki/wiki/Mol) name and threatens to call her but realizes this would be a mistake. She then runs away through the rocky crevice into the [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout).
+If Silfy is caught stealing, the party member can confront her, and optionally shake her down to recover their belongings. Otherwise, the party can question her if she saw anything suspicious as a guard. If Silfy is successfully intimidated, she gives away [Mol's](mol.md) name and threatens to call her but realizes this would be a mistake. She then runs away through the rocky crevice into the [Tiefling Hideout](../locations/tiefling-hideout.md).
 
-If the party travels to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) before resolving [Kagha's](https://bg3.wiki/wiki/Kagha) ritual the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)), the tieflings are expelled from the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) and Silfy's murdered corpse is among the bodies of all the other refugees near the bridge to the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village).
+If the party travels to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) before resolving [Kagha's](kagha.md) ritual the [Rite of Thorns](../lore/rite-of-thorns-ritual.md), the tieflings are expelled from the [Emerald Grove](../locations/emerald-grove.md) and Silfy's murdered corpse is among the bodies of all the other refugees near the bridge to the [Blighted Village](../meta/blighted-village.md).
 
 ### Act Three
 
@@ -251,7 +251,7 @@ Silfy moves next to the Heapside Strand Waypoint at X: 20 Y: -138, selling the *
 
 ## Idle banter
 
-Silfy attempts to get [Mattis](https://bg3.wiki/wiki/Mattis) to show and teach her a magic trick.
+Silfy attempts to get [Mattis](mattis.md) to show and teach her a magic trick.
 
 [1]
 
@@ -286,8 +286,8 @@ Silfy attempts to get [Mattis](https://bg3.wiki/wiki/Mattis) to show and teach h
 
 ## Related quests
 
-- [Find Your Belongings](https://bg3.wiki/wiki/Find_Your_Belongings)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Find Your Belongings](../quests/find-your-belongings.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Notes and references
 

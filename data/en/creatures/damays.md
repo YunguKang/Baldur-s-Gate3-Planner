@@ -38,29 +38,29 @@ Male
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)[1]
+[Tiefling](../races/tiefling.md)[1]
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -118,8 +118,8 @@ Male
 
 ## Features
 
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -173,7 +173,7 @@ Male
 
 ## Features
 
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Tactician Difficulty Stats
 
@@ -227,8 +227,8 @@ Male
 
 ## Features
 
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -252,7 +252,7 @@ Male
 
 `CRA_LaezelCager2`
 
-**Damays** and [Nymessa](https://bg3.wiki/wiki/Nymessa) are discussing a captive's fate in the [Wilderness](https://bg3.wiki/wiki/Wilderness) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Damays** and [Nymessa](nymessa.md) are discussing a captive's fate in the [Wilderness](../locations/wilderness.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Zorru was right. Yellow as a toad, and twice as ugly. „
 
@@ -262,17 +262,17 @@ Male
 
 ### Act One
 
-Damays and Nymessa disagree on their next steps for [Lae'zel](https://bg3.wiki/wiki/Lae%27zel), who is trapped in an elevated cage. Damays argues that Lae'zel is dangerous and should be brought to [Zevlor](https://bg3.wiki/wiki/Zevlor) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove), but Nymessa argues that it is safer to leave "it" in the cage. If the party approaches, Lae'zel telepathically demands the party free her, initiating [Free Lae'zel](https://bg3.wiki/wiki/Free_Lae%27zel).
+Damays and Nymessa disagree on their next steps for [Lae'zel](laezel.md), who is trapped in an elevated cage. Damays argues that Lae'zel is dangerous and should be brought to [Zevlor](zevlor.md) in the [Emerald Grove](../locations/emerald-grove.md), but Nymessa argues that it is safer to leave "it" in the cage. If the party approaches, Lae'zel telepathically demands the party free her, initiating [Free Lae'zel](../quests/free-laezel.md).
 
-The party can convince the [tieflings](https://bg3.wiki/wiki/Tiefling) to leave the area or offer to help kill Lae'zel. If Damays and Nymessa are not dispatched through intimidation, the party can ask about nearby healers. They suggest seeking out [Nettie](https://bg3.wiki/wiki/Nettie), which advances [Find a Cure](https://bg3.wiki/wiki/Find_a_Cure) and [Get Help from Healer Nettie](https://bg3.wiki/wiki/Get_Help_from_Healer_Nettie).
+The party can convince the [tieflings](../races/tiefling.md) to leave the area or offer to help kill Lae'zel. If Damays and Nymessa are not dispatched through intimidation, the party can ask about nearby healers. They suggest seeking out [Nettie](nettie.md), which advances [Find a Cure](../quests/find-a-cure.md) and [Get Help from Healer Nettie](../quests/get-help-from-healer-nettie.md).
 
-If the player character is a [Drow](https://bg3.wiki/wiki/Drow), a [Duergar](https://bg3.wiki/wiki/Duergar), a [Githyanki](https://bg3.wiki/wiki/Githyanki), or is [disguised](https://bg3.wiki/wiki/Disguise_Self) as any of these races, Damays and Nymessa prepare to attack, and the only option to avoid a fight is to [intimidate](https://bg3.wiki/wiki/Intimidation) them to flee.
+If the player character is a [Drow](../races/drow.md), a [Duergar](../races/dwarf.md), a [Githyanki](../races/githyanki.md), or is [disguised](../spells/level-1/disguise-self.md) as any of these races, Damays and Nymessa prepare to attack, and the only option to avoid a fight is to [intimidate](../core-rules/skills/intimidation.md) them to flee.
 
-Convincing the tieflings to set Lae'zel loose, but then attacking them grants the inspiration [Flexible Diplomacy](https://bg3.wiki/wiki/Charlatan#Flexible_Diplomacy) to the characters with [Charlatan](https://bg3.wiki/wiki/Charlatan) background.[2]
+Convincing the tieflings to set Lae'zel loose, but then attacking them grants the inspiration [Flexible Diplomacy](../backgrounds/charlatan.md) to the characters with [Charlatan](../backgrounds/charlatan.md) background.[2]
 
-Attacking Damays and Nymessa by any means, including options that occur through the dialogue, is considered an [oathbreaking action](https://bg3.wiki/wiki/Paladin#Oaths_and_Oathbreaking) for [Paladins of any Oath subclass](https://bg3.wiki/wiki/Paladin).
+Attacking Damays and Nymessa by any means, including options that occur through the dialogue, is considered an [oathbreaking action](../classes/paladin.md) for [Paladins of any Oath subclass](../classes/paladin.md).
 
-If Lae'zel is selected as [Origin](https://bg3.wiki/wiki/Origin), Damays and Nymessa are already dead when the party arrives at this location.
+If Lae'zel is selected as [Origin](../character-creation/origins.md), Damays and Nymessa are already dead when the party arrives at this location.
 
 ## Companion approval
 
@@ -300,13 +300,13 @@ Recruiting Lae'zel:
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Shortsword](https://bg3.wiki/wiki/Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Shortsword](../equipment/weapons/shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -314,15 +314,15 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
-- [Shortsword](https://bg3.wiki/wiki/Shortsword)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Shortbow](../equipment/weapons/shortbow.md)
+- [Shortsword](../equipment/weapons/shortsword.md)
 
 ## Related quests
 
-- [Find a Cure](https://bg3.wiki/wiki/Find_a_Cure)
-- [Free Lae'zel](https://bg3.wiki/wiki/Free_Lae%27zel)
-- [Get Help from Healer Nettie](https://bg3.wiki/wiki/Get_Help_from_Healer_Nettie)
+- [Find a Cure](../quests/find-a-cure.md)
+- [Free Lae'zel](../quests/free-laezel.md)
+- [Get Help from Healer Nettie](../quests/get-help-from-healer-nettie.md)
 
 ## Idle banter
 
@@ -331,16 +331,16 @@ Make a ranged attack with your equipped weapon.
 -
   - **Nymessa**: Just leave it.
 -
-  - **Damays**: And when the [goblins](https://bg3.wiki/wiki/Goblin) ally with it?
+  - **Damays**: And when the [goblins](../races/goblin.md) ally with it?
 -
-  - **Nymessa**: We'll be on the road to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+  - **Nymessa**: We'll be on the road to [Baldur's Gate](../locations/baldurs-gate.md).
 -
   - **Damays**: Don't be naive.
 -
-  - **Damays**: When this thing strikes, there will be no soldiers to protect you. This isn't [Elturel](https://bg3.wiki/wiki/Elturel).
+  - **Damays**: When this thing strikes, there will be no soldiers to protect you. This isn't [Elturel](../lore/elturel.md).
 
 ## Notes and references
 
-1. ↑ Despite being a tiefling, Damays does not have [Darkvision](https://bg3.wiki/wiki/Darkvision). This may be a bug.
-2. ↑ This cannot be gained if approaching them with a character of any of the aforementioned races. They must be disguised as any race *not* from this list. Also, it cannot be obtainedif Lae'zel died while escaping the [Nautiloid](https://bg3.wiki/wiki/Nautiloid).
+1. ↑ Despite being a tiefling, Damays does not have [Darkvision](../features/passive/darkvision.md). This may be a bug.
+2. ↑ This cannot be gained if approaching them with a character of any of the aforementioned races. They must be disguised as any race *not* from this list. Also, it cannot be obtainedif Lae'zel died while escaping the [Nautiloid](../locations/nautiloid.md).
 3. ↑ Dialogue file: [Act1/Chapel/CHA_LaeZelRecruitment_AD_LaeZelTieflingsIntro](https://dialog.moxifer.com/dialog/Act1/Chapel/CHA_LaeZelRecruitment_AD_LaeZelTieflingsIntro.html)

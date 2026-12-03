@@ -30,25 +30,25 @@ Female
 
 ### Hometown
 
-[House of Healing](https://bg3.wiki/wiki/House_of_Healing), [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town)
+[House of Healing](../locations/house-of-healing.md), [Reithwin Town](../locations/reithwin-town.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Archetype
 
-[Zealous Assistant](https://bg3.wiki/wiki/Zealous_Assistant)
+[Zealous Assistant](zealous-assistant.md)
 
 - Balanced
 - Explorer
@@ -102,7 +102,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -152,7 +152,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -202,8 +202,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
 ## Technical
 
@@ -227,13 +227,13 @@ Female
 
 `None`
 
-**Sister Vanessa** is an [undead](https://bg3.wiki/wiki/Undead) nurse in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing), situated in the town of [Reithwin](https://bg3.wiki/wiki/Reithwin), during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Sister Vanessa** is an [undead](../races/undead.md) nurse in the [House of Healing](../locations/house-of-healing.md), situated in the town of [Reithwin](https://bg3.wiki/wiki/Reithwin), during [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
 ### Act Two
 
-Sister Vanessa is one of the surgical assistants of [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm) in the [House of Healing](https://bg3.wiki/wiki/House_of_Healing). She and several other undead nurses are learning to grasp the science provided by Thorm on a struggling [Distressed Patient](https://bg3.wiki/wiki/Distressed_Patient).
+Sister Vanessa is one of the surgical assistants of [Malus Thorm](malus-thorm.md) in the [House of Healing](../locations/house-of-healing.md). She and several other undead nurses are learning to grasp the science provided by Thorm on a struggling [Distressed Patient](distressed-patient.md).
 
 If the party encounter Vanessa or the other nurses, a dialogue with Malus Thorm is immediately triggered. During the dialogue, the interacting party member can convince Thorm to order the nurses to kill each other or to operate on himself. If they choose the latter, Vanessa remains neutral after the surgeon's demise, wandering the auditorium. If attacked afterwards, the other undead nurses become hostile.
 
@@ -243,58 +243,58 @@ Vanessa is the only undead nurse who cannot be spoken to after Malus Thorm's dea
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Trepan (+1)](https://bg3.wiki/wiki/Trepan_(%2B1))
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Trepan (+1)](../equipment/weapons/trepan-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Mind Screech](https://bg3.wiki/wiki/Mind_Screech) (Action)
+[Mind Screech](../features/actions/mind-screech.md) (Action)
 
-Wrench at a foe's soul and inflict [Confusion](https://bg3.wiki/wiki/Confused).
+Wrench at a foe's soul and inflict [Confusion](../conditions/confused.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Cone
 - Pushes: 3 m (10 ft)
 - Recharge: Per turn
 
-[Obliging Assistant](https://bg3.wiki/wiki/Obliging_Assistant) (Action)
+[Obliging Assistant](../spells/level-4/obliging-assistant.md) (Action)
 
 Heal The Surgeon.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Karabasan's Gift](https://bg3.wiki/wiki/Karabasan%27s_Gift)
+[Throw](../features/actions/throw.md) (Action) – [Karabasan's Gift](../items/consumables/karabasans-gift.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
-[Trephination](https://bg3.wiki/wiki/Trephination) (Action) – [Trepan (+1)](https://bg3.wiki/wiki/Trepan_(%2B1))
+[Trephination](../features/actions/trephination.md) (Action) – [Trepan (+1)](../equipment/weapons/trepan-plus-1.md)
 
-Make a burr hole into an enemy's skull and possibly knock them [Prone](https://bg3.wiki/wiki/Prone).
+Make a burr hole into an enemy's skull and possibly knock them [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Allies
 
-- [Anya](https://bg3.wiki/wiki/Anya)
-- [Geanne](https://bg3.wiki/wiki/Geanne)
-- [Hunna](https://bg3.wiki/wiki/Hunna)
-- [Malus Thorm](https://bg3.wiki/wiki/Malus_Thorm)
+- [Anya](anya.md)
+- [Geanne](geanne.md)
+- [Hunna](hunna.md)
+- [Malus Thorm](malus-thorm.md)
 
 ### Loot
 
-- [Karabasan's Gift](https://bg3.wiki/wiki/Karabasan%27s_Gift) (if unused)
-- [Trepan (+1)](https://bg3.wiki/wiki/Trepan_(%2B1))
+- [Karabasan's Gift](../items/consumables/karabasans-gift.md) (if unused)
+- [Trepan (+1)](../equipment/weapons/trepan-plus-1.md)
 
 ## Related literature
 
-- [Staff Betting Pool](https://bg3.wiki/wiki/Staff_Betting_Pool)
+- [Staff Betting Pool](../items/books/staff-betting-pool.md)

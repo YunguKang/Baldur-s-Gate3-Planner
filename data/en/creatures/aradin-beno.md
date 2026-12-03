@@ -260,21 +260,21 @@ Aradin Beno
 
 ### Background
 
-Aradin and his fellow adventurers[2] were offered a large sum of money by a [wizard](../classes/wizard.md) in [Baldur's Gate](../locations/baldurs-gate.md) to retrieve *The Nightsong*. Their quest led them to a [Goblin Camp](../locations/goblin-camp.md), along with the [First Druid Halsin](halsin.md), who accompanied them to learn more about the [Illithid](../races/mind-flayer.md). The group's infiltration failed, leaving two of their crewmates - [Brian](https://bg3.wiki/wiki/Brian) and [Liam](https://bg3.wiki/wiki/Liam) - missing and assumed dead. [Halsin](halsin.md) also disappeared during this conflict and is believed to be held captive or dead.
+Aradin and his fellow adventurers[2] were offered a large sum of money by a [wizard](../classes/wizard.md) in [Baldur's Gate](../locations/baldurs-gate.md) to retrieve *The Nightsong*. Their quest led them to a [Goblin Camp](../locations/goblin-camp.md), along with the [First Druid Halsin](halsin.md), who accompanied them to learn more about the [Illithid](../races/mind-flayer.md). The group's infiltration failed, leaving two of their crewmates - [Brian](../characters/brian.md) and [Liam](liam.md) - missing and assumed dead. [Halsin](halsin.md) also disappeared during this conflict and is believed to be held captive or dead.
 
-Aradin and his surviving companions, [Barth](https://bg3.wiki/wiki/Barth) and [Remira](https://bg3.wiki/wiki/Remira), fled to the [Emerald Grove](../locations/emerald-grove.md) with goblins in close pursuit.
+Aradin and his surviving companions, [Barth](barth.md) and [Remira](remira.md), fled to the [Emerald Grove](../locations/emerald-grove.md) with goblins in close pursuit.
 
-Aradin apparently hails from [Baldur's Gate](../locations/baldurs-gate.md) and has inherited his profession from his father. One of the tombstones in [Lower City graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)) has the epitaphy *"Aradin the Elder - 'Open the Bloody Gates'"*, which partly refers to the first phrase heard from Aradin himself when the party meets him near the Emerald Grove ramparts.
+Aradin apparently hails from [Baldur's Gate](../locations/baldurs-gate.md) and has inherited his profession from his father. One of the tombstones in [Lower City graveyard](../locations/graveyard-lower-city.md) has the epitaphy *"Aradin the Elder - 'Open the Bloody Gates'"*, which partly refers to the first phrase heard from Aradin himself when the party meets him near the Emerald Grove ramparts.
 
 ## Involvement
 
 ### Act One
 
-Aradin is first encountered outside the [Emerald Grove](../locations/emerald-grove.md) begging for entry before the goblins arrive. As the party approach, the goblins kill the gatekeeper [Kanon](https://bg3.wiki/wiki/Kanon), causing the gate to close, trapping the adventurers outside. Next, the battle between goblins and the party commences, with Aradin and his crew siding with the party. If all Aradin's crew survives the battle, characters with [Soldier](../backgrounds/soldier.md) background are awarded with [No One Left Behind](../backgrounds/soldier.md) inspiration.
+Aradin is first encountered outside the [Emerald Grove](../locations/emerald-grove.md) begging for entry before the goblins arrive. As the party approach, the goblins kill the gatekeeper [Kanon](kanon.md), causing the gate to close, trapping the adventurers outside. Next, the battle between goblins and the party commences, with Aradin and his crew siding with the party. If all Aradin's crew survives the battle, characters with [Soldier](../backgrounds/soldier.md) background are awarded with [No One Left Behind](../backgrounds/soldier.md) inspiration.
 
 If Aradin survives the battle, he confronts [Zevlor](zevlor.md) in the Emerald Grove and, depending on the interacting party member's dialogue choices and ability checks, his group remains in the Grove or departs.[3]
 
-If he departs, he moves just outside the [Blighted Village](../meta/blighted-village.md) at X: 84 Y: 411 surrounded by the bodies of his fallen companions. Otherwise, Aradin remains in the Grove. In either location, Aradin tells the party that he is abandoning his quest for the [Nightsong](aylin.md) (though he does not intend to) and offers the little information he knows for the party to seek the treasure. This initiates [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong).
+If he departs, he moves just outside the [Blighted Village](../meta/blighted-village.md) at X: 84 Y: 411 surrounded by the bodies of his fallen companions. Otherwise, Aradin remains in the Grove. In either location, Aradin tells the party that he is abandoning his quest for the [Nightsong](aylin.md) (though he does not intend to) and offers the little information he knows for the party to seek the treasure. This initiates [Find the Nightsong](../quests/find-the-nightsong.md).
 
 ### Act Three
 
@@ -282,13 +282,13 @@ If Aradin survives into [Act Three](../quests/acts/act-three.md), he is arguing 
 
 If Aradin is then told [Aylin](aylin.md), the Nightsong is at their campsite (or if Aylin is dead and he is not convinced of this) Aradin hires a sizeable mercenary group and confronts the party at night at the campsite to kidnap her. This group contains the following characters:
 
-- [Baff Elkhorn](https://bg3.wiki/wiki/Baff_Elkhorn)
-- [Bearclaw](https://bg3.wiki/wiki/Bearclaw)
-- [Devilish Qora](https://bg3.wiki/wiki/Qora)
-- [Lobo Denysse](https://bg3.wiki/wiki/Lobo_Denysse)
-- [Prayerboy Zoryxx](https://bg3.wiki/wiki/Zoryxx)
-- [Quivers Antinnia](https://bg3.wiki/wiki/Antinnia)
-- [Thunderstorm Sue](https://bg3.wiki/wiki/Sue)
+- [Baff Elkhorn](baff-elkhorn.md)
+- [Bearclaw](bearclaw.md)
+- [Devilish Qora](qora.md)
+- [Lobo Denysse](lobo-denysse.md)
+- [Prayerboy Zoryxx](zoryxx.md)
+- [Quivers Antinnia](antinnia.md)
+- [Thunderstorm Sue](sue.md)
 
 If [Lorroakan](lorroakan.md) is dead, then Aradin does not attack the camp, because there is nothing for him to gain from doing so anymore.
 
@@ -340,7 +340,7 @@ The party can tell him that they found the Nightsong, and say any of the followi
 
 *Any of the above:* +1 +1 +1 +1 +1 +1 +1 +1 +1 +1
 
-- She's in my camp. If you want to turn her in, you're going to have to take her down yourself. - Breaks [Oath of Devotion Tenets](https://bg3.wiki/wiki/Oath_of_Devotion_Tenets) -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+- She's in my camp. If you want to turn her in, you're going to have to take her down yourself. - Breaks [Oath of Devotion Tenets](../features/passive/oath-of-devotion-tenets.md) -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
 
 ### Act Three: Campsite
 
@@ -375,10 +375,10 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Aradin's Key](https://bg3.wiki/wiki/Aradin's_Key)
+- [Aradin's Key](../items/other/aradins-key.md)
 - [Greatclub](../equipment/weapons/greatclub.md)
 - [Scale Mail](../equipment/armour/scale-mail.md)
-- [Stamped Handbill](https://bg3.wiki/wiki/Lorroakan's_Contract)
+- [Stamped Handbill](../items/books/lorroakans-contract.md)
 
 ## Idle banter
 
@@ -441,14 +441,14 @@ Aradin can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead
 
 ## Related quests
 
-- [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong)
+- [Find the Nightsong](../quests/find-the-nightsong.md)
 
 ## Notes and references
 
 1. ↑ Aradin's full name is **Aradin Beno** and his mercenary group is called **The Beno Boys**: *"Aradin Beno. Leader of the Beno Boys. Adventurers for hire 'n' all."* – see [Datamining thread on Reddit](https://www.reddit.com/r/BaldursGate3/comments/qxfczx/minor_and_major_act1_datamining_spoilers/). This can be confirmed by siding with him and punching out Zevlor in the Druid Grove, or alternatively using [Speak with Dead](../spells/level-3/speak-with-dead.md) on him or one of his crew members if they are killed at the campsite.
 2. ↑ Although labeled in-game as an 'adventurer', Aradin's values and priorities better fit the definition of a mercenary than one's standard fare NPC adventurer, as evidenced by the following: • His unapologetic stance after fleeing back to the Emerald Grove with a goblin band right behind, risking the Grove's discovery and the lives of all inside.<br>• If the party speaks with Lorroakan and threatens to bring the Nightsong to attack him, he replies with *"We shall see, won't we? Do as I say, and you'll be rewarded beyond imagination. Fail, and you give up the prize to the next motivated mercenary to encounter my contract."*<br>• As described by Lorroakan above, if Aradin learns the party knows of the Nightsong in [Act Three](../quests/acts/act-three.md) and that she is still alive, he leads a band to kidnap her from the party's campsite - purely for money - even after learning what the [Nightsong](aylin.md) really is. Specifically, the Oxford English Dictionary defines 'Mercenary' as: *"a person, typically a soldier, who serves for pay, especially in a foreign army, and also as motivated by greed or a desire for personal gain, rather than by loyalty or patriotism. The word originates from the Latin 'mercenarius,' meaning 'hired worker' or ['hireling'](../core-rules/hirelings.md)"*.
 3. ↑ [Clerics](../classes/cleric.md) may offer to say a prayer over his men. He responds skeptically, but a devnote on his response claims that *"he's not a religious man, but deep down he does want something said over his men".*
-4. ↑ In the [Lower City Graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)) there is a tombstone labeled "Aradin the Elder" with the epitaph "Open the bloody gates!" As this is Aradin Beno's first line of dialogue, it may be inferred that "Aradin the Elder" was his father (or some other ancestor of his) and that their family generally has poor luck with this sort of thing.
+4. ↑ In the [Lower City Graveyard](../locations/graveyard-lower-city.md) there is a tombstone labeled "Aradin the Elder" with the epitaph "Open the bloody gates!" As this is Aradin Beno's first line of dialogue, it may be inferred that "Aradin the Elder" was his father (or some other ancestor of his) and that their family generally has poor luck with this sort of thing.
 5. ↑ Dialogue file: [Act1/DEN/DEN_RaidingParty_Confrontation](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_RaidingParty_Confrontation.html)
 6. ↑ Dialogue file: [Act1/DEN/DEN_AdventurersQuest_LeaderAtCorpses](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_AdventurersQuest_LeaderAtCorpses.html)
 7. ↑ Dialogue file: [Act3/LowerCity/LOW_SorcerousSundries_Aradin](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_SorcerousSundries_Aradin.html)

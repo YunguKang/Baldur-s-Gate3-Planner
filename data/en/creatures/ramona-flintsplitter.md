@@ -36,25 +36,25 @@ Female
 
 ### Family
 
-[Garron Flintsplitter](https://bg3.wiki/wiki/Garron_Flintsplitter) (son)<br>[Gizelle Flintsplitter](https://bg3.wiki/wiki/Gizelle_Flintsplitter) (daughter)<br>[Kristeen Hazel](https://bg3.wiki/wiki/Kristeen_Hazel) (Garron's wife, daughter-in-law)
+[Garron Flintsplitter](garron-flintsplitter.md) (son)<br>[Gizelle Flintsplitter](gizelle-flintsplitter.md) (daughter)<br>[Kristeen Hazel](kristeen-hazel.md) (Garron's wife, daughter-in-law)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -108,9 +108,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -160,9 +160,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -212,9 +212,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -234,14 +234,14 @@ Female
 
 `BG_Commoner_Poor`
 
-**Ramona Flintsplitter** is a Dwarf in the [Rivington](https://bg3.wiki/wiki/Rivington) refuge camp.
+**Ramona Flintsplitter** is a Dwarf in the [Rivington](../locations/rivington.md) refuge camp.
 
 > “ My son Garron is pleased we got this far together, but his wife's bitching is making me old before my time. Why can't he tell her to put a sock in it? „
 
-— Ramona Flintsplitter, on her [daughter-in-law](https://bg3.wiki/wiki/Kristeen_Hazel)
+— Ramona Flintsplitter, on her [daughter-in-law](kristeen-hazel.md)
 
 ## Involvement
 
 ### Act Three
 
-Ramona is in the refugee camp together with her family consisting of her son [Garron Flintsplitter](https://bg3.wiki/wiki/Garron_Flintsplitter), her daughter [Gizelle Flintsplitter](https://bg3.wiki/wiki/Gizelle_Flintsplitter) and [Kristeen Hazel](https://bg3.wiki/wiki/Kristeen_Hazel), Garron's wife at X: 88 Y: -93.
+Ramona is in the refugee camp together with her family consisting of her son [Garron Flintsplitter](garron-flintsplitter.md), her daughter [Gizelle Flintsplitter](gizelle-flintsplitter.md) and [Kristeen Hazel](kristeen-hazel.md), Garron's wife at X: 88 Y: -93.

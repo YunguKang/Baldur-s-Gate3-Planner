@@ -33,7 +33,7 @@ Male
 
 ### Hometown
 
-[Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate)<br>[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Lady Jannath's Estate](../locations/lady-jannaths-estate.md)<br>[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -43,15 +43,15 @@ Butler
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dragonborn](https://bg3.wiki/wiki/Dragonborn)
+[Dragonborn](../races/dragonborn.md)
 
 ### Subrace
 
@@ -109,7 +109,7 @@ Butler
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -159,7 +159,7 @@ Butler
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -209,7 +209,7 @@ Butler
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -233,7 +233,7 @@ Butler
 
 `BG_Commoner_Poor`
 
-**Tarhun Mnemonis** is a [white dragonborn](https://bg3.wiki/wiki/White_dragonborn) and butler to [Lady Jannath](https://bg3.wiki/wiki/Fireliia_Jannath). He can be found outside the front door of [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Tarhun Mnemonis** is a [white dragonborn](https://bg3.wiki/wiki/White_dragonborn) and butler to [Lady Jannath](fireliia-jannath.md). He can be found outside the front door of [Lady Jannath's Estate](../locations/lady-jannaths-estate.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ I have more to do with dustbrushes than paintbrushes - I am Lady Jannath's butler. „
 
@@ -245,7 +245,7 @@ Butler
 
 Tarhun's dialogue changes depending on the state of [Save the artist](https://bg3.wiki/wiki/Save_the_artist).
 
-If [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras) was saved from [Brem](https://bg3.wiki/wiki/Brem) in [Act One](https://bg3.wiki/wiki/Act_One), the house is haunted and Tarhun explains that Lady Jannath sent away all the servants on vacation, including him. As he is on 'vacation', he cannot stop anyone from entering the estate, but he does warn against it. While the conversation is going on, screaming and banging can be heard from within the mansion.
+If [Oskar Fevras](oskar-fevras.md) was saved from [Brem](brem.md) in [Act One](../quests/acts/act-one.md), the house is haunted and Tarhun explains that Lady Jannath sent away all the servants on vacation, including him. As he is on 'vacation', he cannot stop anyone from entering the estate, but he does warn against it. While the conversation is going on, screaming and banging can be heard from within the mansion.
 
 If Oskar was not saved and remains missing, Lady Jannath is hosting an art exhibition and Tarhun welcomes them to *"Lady Jannath's celebration of the arts"*.
 
@@ -253,15 +253,15 @@ If Oskar is dead, Tarhun says they can enter but they are in a state of mourning
 
 ## Loot
 
-- [Dismissal of Staff](https://bg3.wiki/wiki/Dismissal_of_Staff)
+- [Dismissal of Staff](../items/books/dismissal-of-staff.md)
 
 ## Related literature
 
-- [Art Show Schedule](https://bg3.wiki/wiki/Art_Show_Schedule)
-- [Dismissal of Staff](https://bg3.wiki/wiki/Dismissal_of_Staff)
-- [Neatly-Written Note](https://bg3.wiki/wiki/Neatly-Written_Note)
-- [Orders for Staff](https://bg3.wiki/wiki/Orders_for_Staff)
+- [Art Show Schedule](../items/books/art-show-schedule.md)
+- [Dismissal of Staff](../items/books/dismissal-of-staff.md)
+- [Neatly-Written Note](../items/books/neatly-written-note.md)
+- [Orders for Staff](../items/books/orders-for-staff.md)
 
 ## Related quests
 
-- [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist)
+- [Free the Artist](../quests/free-the-artist.md)

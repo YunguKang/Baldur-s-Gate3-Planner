@@ -36,21 +36,21 @@ Male
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -58,7 +58,7 @@ Male
 
 ### Class
 
-[Barbarian](https://bg3.wiki/wiki/Barbarian)
+[Barbarian](../classes/barbarian.md)
 
 - Balanced
 - Explorer
@@ -120,13 +120,13 @@ Male
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Explorer Difficulty Stats
 
@@ -184,13 +184,13 @@ Male
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Tactician Difficulty Stats
 
@@ -248,13 +248,13 @@ Male
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Technical
 
@@ -278,7 +278,7 @@ Male
 
 `HAV_Survivor`
 
-**Harper Arthus** is a gruff[1] [high half-elf](https://bg3.wiki/wiki/High_half-elf) [barbarian](https://bg3.wiki/wiki/Barbarian) and [Harper](https://bg3.wiki/wiki/Harper) in [Act Two](https://bg3.wiki/wiki/Act_Two).[2]
+**Harper Arthus** is a gruff[1] [high half-elf](https://bg3.wiki/wiki/High_half-elf) [barbarian](../classes/barbarian.md) and [Harper](https://bg3.wiki/wiki/Harper) in [Act Two](../quests/acts/act-two.md).[2]
 
 > “ Hold there! You can't just land and start unloading strangers - there are procedures, damn it. „
 
@@ -290,9 +290,9 @@ Male
 
 #### Last Light Inn
 
-Arthus can only be encountered at [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) after freeing [Wulbren Bongle](https://bg3.wiki/wiki/Wulbren_Bongle) and the tieflings from [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) as part of [Rescue Wulbren](https://bg3.wiki/wiki/Rescue_Wulbren) and [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings), and escaping with them by boat.[3]
+Arthus can only be encountered at [Last Light Inn](../locations/last-light-inn.md) after freeing [Wulbren Bongle](wulbren-bongle.md) and the tieflings from [Moonrise Towers Prison](../locations/moonrise-towers-prison.md) as part of [Rescue Wulbren](../quests/rescue-wulbren.md) and [Rescue the Tieflings](../quests/rescue-the-tieflings.md), and escaping with them by boat.[3]
 
-Arthus addresses the party upon their arrival. Arthus clearly expresses disapproval,[4] remarking that there are procedures for every new arrivals.[5][6] He pulls out a [Mind Flayer Tadpole](https://bg3.wiki/wiki/Mind_Flayer_Tadpole_(creature)) in a [jar](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen) and addresses the unloaded prison escapees, telling them to get in line as to check them for signs of [illithid](https://bg3.wiki/wiki/Illithid) infections, to the prisoners' utter confusion.[7]
+Arthus addresses the party upon their arrival. Arthus clearly expresses disapproval,[4] remarking that there are procedures for every new arrivals.[5][6] He pulls out a [Mind Flayer Tadpole](mind-flayer-tadpole-creature.md) in a [jar](../items/consumables/mind-flayer-parasite-specimen.md) and addresses the unloaded prison escapees, telling them to get in line as to check them for signs of [illithid](../races/mind-flayer.md) infections, to the prisoners' utter confusion.[7]
 
 Arthus then proceeds to walk and stand in front of each freed prisoner. After finding no signs of tadpoles within the escaped prisoners, Arthus lets them go and walks away, and then completely disappears from the game once he is out of range.
 
@@ -300,23 +300,23 @@ Arthus then proceeds to walk and stand in front of each freed prisoner. After fi
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Battleaxe](https://bg3.wiki/wiki/Battleaxe)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Battleaxe](../equipment/weapons/battleaxe.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Rage](https://bg3.wiki/wiki/Rage) (Bonus Action + Rage Charge)
+[Rage](../features/actions/rage.md) (Bonus Action + Rage Charge)
 
 Deal **2** extra damage with melee and improvised weapons, and throwing.
 
-Gain [Resistance](https://bg3.wiki/wiki/Resistance) to physical damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+Gain [Resistance](../core-rules/resistances.md) to physical damage, and [Advantage](../core-rules/advantage.md) on Strength [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 - Range: Self
 
-[Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack) (Action)
+[Reckless Attack](../features/actions/reckless-attack.md) (Action)
 
-Until your next turn, you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), but enemies also have advantage on attack rolls against you.
+Until your next turn, you have [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md), but enemies also have advantage on attack rolls against you.
 
 - Range: Normal weapon range
 
@@ -324,21 +324,21 @@ Until your next turn, you have [Advantage](https://bg3.wiki/wiki/Advantage) on [
 
 ## Loot
 
-- [Battleaxe](https://bg3.wiki/wiki/Battleaxe)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Battleaxe](../equipment/weapons/battleaxe.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Related quests
 
-- [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
-- [Rescue Wulbren](https://bg3.wiki/wiki/Rescue_Wulbren)
+- [Rescue the Tieflings](../quests/rescue-the-tieflings.md)
+- [Rescue Wulbren](../quests/rescue-wulbren.md)
 
 ## Notes and references
 
 1. ↑ Devnotes: *The Harper Inspecter is either looking over a batch of prisoners who've just arrived in Moonrise or has just finished inspecting them and is walking away when the player intercepts him. A gruff and suspicious guard.*
-2. ↑ Arthus is an identical one-to-one copy of [Bor](https://bg3.wiki/wiki/Bor), and only spawns when the party returns to Last Light Inn, immediately after freeing the prisoners from [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison). Arthus and Bor are completely identical in almost every single aspect, bearing the same appearance, equipment, class, and even stats. However, they do not share the same voice actor.
-3. ↑ Among the dialogue options, the party can propose fleeing to Last Light Inn with the [prisoners](https://bg3.wiki/wiki/Rescue_the_Tieflings) if they have already been there; selecting *"I don't - but I'll join you on the boat. We'll see where we end up."* If the party have never travelled to Last Light Inn before, this conversation option sends everyone (prisoners included) there while the party members get a scene similar to the one from entering Last Light Inn for the first time, therefore preventing them from interacting with Arthus.
+2. ↑ Arthus is an identical one-to-one copy of [Bor](bor.md), and only spawns when the party returns to Last Light Inn, immediately after freeing the prisoners from [Moonrise Towers Prison](../locations/moonrise-towers-prison.md). Arthus and Bor are completely identical in almost every single aspect, bearing the same appearance, equipment, class, and even stats. However, they do not share the same voice actor.
+3. ↑ Among the dialogue options, the party can propose fleeing to Last Light Inn with the [prisoners](../quests/rescue-the-tieflings.md) if they have already been there; selecting *"I don't - but I'll join you on the boat. We'll see where we end up."* If the party have never travelled to Last Light Inn before, this conversation option sends everyone (prisoners included) there while the party members get a scene similar to the one from entering Last Light Inn for the first time, therefore preventing them from interacting with Arthus.
 4. ↑ *"You can't just land and start unloading strangers - there are procedures, damn it."* - Arthus
 5. ↑ *"No one gets in without being tested - Commander Jaheira's orders."* - Arthus
 6. ↑ *"Anyone could be infected, so we're checking all new faces. No exceptions."* - Arthus
-7. ↑ Arthus is uniquely trusted among Harpers to hold a [Mind Flayer Parasite Specimen](https://bg3.wiki/wiki/Mind_Flayer_Parasite_Specimen); the only other Harper seen to personally hold a Mind Flayer tadpole to check for potentially infected people is [Jaheira](https://bg3.wiki/wiki/Jaheira). However, like Jaheira, the Mind Flayer Parasite mentioned in his conversation is for plot purposes only; if Arthus is killed, no tadpole is in his inventory.
-8. ↑ As of [Patch 6](https://bg3.wiki/wiki/Patch_Notes) and after, despite having [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), Arthus is not able to attack twice during his turns.
+7. ↑ Arthus is uniquely trusted among Harpers to hold a [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md); the only other Harper seen to personally hold a Mind Flayer tadpole to check for potentially infected people is [Jaheira](jaheira.md). However, like Jaheira, the Mind Flayer Parasite mentioned in his conversation is for plot purposes only; if Arthus is killed, no tadpole is in his inventory.
+8. ↑ As of [Patch 6](../meta/patch-notes.md) and after, despite having [Extra Attack](../features/passive/extra-attack.md), Arthus is not able to attack twice during his turns.

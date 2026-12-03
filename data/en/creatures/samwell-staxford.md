@@ -38,29 +38,29 @@ Samwell Staxford
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Zealot of the Absolute](https://bg3.wiki/wiki/Zealot_of_the_Absolute)
+[Zealot of the Absolute](zealot-of-the-absolute.md)
 
 ### Class
 
-[Paladin](https://bg3.wiki/wiki/Paladin)
+[Paladin](../classes/paladin.md)
 
 - Balanced
 - Tactician
@@ -114,15 +114,15 @@ Samwell Staxford
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Relentless Avenger**](https://bg3.wiki/wiki/Relentless_Avenger)If you hit an enemy with an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), your [movement speed](https://bg3.wiki/wiki/Movement_Speed) increases by 4.5 m (15 ft) on your next turn.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Relentless Avenger**](../features/passive/relentless-avenger.md)If you hit an enemy with an [Opportunity Attack](../features/passive/opportunity-attack.md), your [movement speed](../core-rules/resources.md) increases by 4.5 m (15 ft) on your next turn.
 
 ## Tactician Difficulty Stats
 
@@ -173,15 +173,15 @@ Samwell Staxford
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Relentless Avenger**](https://bg3.wiki/wiki/Relentless_Avenger)If you hit an enemy with an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), your [movement speed](https://bg3.wiki/wiki/Movement_Speed) increases by 4.5 m (15 ft) on your next turn.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Relentless Avenger**](../features/passive/relentless-avenger.md)If you hit an enemy with an [Opportunity Attack](../features/passive/opportunity-attack.md), your [movement speed](../core-rules/resources.md) increases by 4.5 m (15 ft) on your next turn.
 
 ## Technical
 
@@ -201,26 +201,26 @@ Samwell Staxford
 
 `EQP_Halberd_Plate_Shortbow`
 
-**Samwell Staxford**, named in-game as **Dead Zealot of the Absolute**, was an [Absolutist](https://bg3.wiki/wiki/Absolute) [zealot](https://bg3.wiki/wiki/Zealot_of_the_Absolute) on the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) during [Act One](https://bg3.wiki/wiki/Act_One).[1] After he accidentally stumbled upon hostile [githyanki](https://bg3.wiki/wiki/Githyanki) [youth](https://bg3.wiki/wiki/Youth), he raised a group of undead [Death Shepherds](https://bg3.wiki/wiki/Death_Shepherd) and [Ghouls](https://bg3.wiki/wiki/Ghoul_(creature)) to assist him but ultimately perished in the ensuing fight.
+**Samwell Staxford**, named in-game as **Dead Zealot of the Absolute**, was an [Absolutist](../unsorted/absolute.md) [zealot](zealot-of-the-absolute.md) on the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) during [Act One](../quests/acts/act-one.md).[1] After he accidentally stumbled upon hostile [githyanki](../races/githyanki.md) [youth](youth.md), he raised a group of undead [Death Shepherds](death-shepherd.md) and [Ghouls](ghoul-creature.md) to assist him but ultimately perished in the ensuing fight.
 
 ## Involvement
 
 ### Act One
 
-Following the capture of [Duke Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) from [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) by [goblins](https://bg3.wiki/wiki/Goblin) loyal to the [Absolute](https://bg3.wiki/wiki/Absolute), Samwell Staxford was amongst those tasked to bring the duke to the Absolute by [General Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm). He and his party presumably escorted the captive duke through the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), before accidentally encountering a group of githyanki youth training outside [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery).
+Following the capture of [Duke Ravengard](ulder-ravengard.md) from [Waukeen's Rest](../locations/waukeens-rest.md) by [goblins](../races/goblin.md) loyal to the [Absolute](../unsorted/absolute.md), Samwell Staxford was amongst those tasked to bring the duke to the Absolute by [General Ketheric Thorm](ketheric-thorm.md). He and his party presumably escorted the captive duke through the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) to [Moonrise Towers](../locations/moonrise-towers.md), before accidentally encountering a group of githyanki youth training outside [Rosymorn Monastery](../locations/rosymorn-monastery.md).
 
-Samwell Staxford's party left him and another [zealot](https://bg3.wiki/wiki/Zealot_of_the_Absolute)[2] behind to fight the githyanki,[3] prompting him to summon the undead to help but the two ultimately perished in their attempt to escape.[4] His corpse is surrounded by two [Death Shepherds](https://bg3.wiki/wiki/Death_Shepherd), a [Ghast](https://bg3.wiki/wiki/Ghast_(creature)), and several [Ghouls](https://bg3.wiki/wiki/Ghoul_(Animate_Dead)).
+Samwell Staxford's party left him and another [zealot](zealot-of-the-absolute.md)[2] behind to fight the githyanki,[3] prompting him to summon the undead to help but the two ultimately perished in their attempt to escape.[4] His corpse is surrounded by two [Death Shepherds](death-shepherd.md), a [Ghast](ghast-creature.md), and several [Ghouls](ghoul-animate-dead.md).
 
 ## Loot
 
-- [Halberd](https://bg3.wiki/wiki/Halberd)
-- [Missive From Moonrise](https://bg3.wiki/wiki/Missive_From_Moonrise)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
+- [Halberd](../equipment/weapons/halberd.md)
+- [Missive From Moonrise](../items/books/missive-from-moonrise.md)
+- [Plate Armour](../equipment/armour/plate-armour.md)
+- [Shortbow](../equipment/weapons/shortbow.md)
 
 ## Speak with Dead
 
-Samwell Staxford can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Samwell Staxford can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [5]
 
@@ -270,8 +270,8 @@ Samwell Staxford can be communed with using [Speak with Dead](https://bg3.wiki/w
 
 ## Notes and references
 
-1. ↑ Samwell Staxford's portrait and physical appearance are completely identical to that of [Zealot Malik](https://bg3.wiki/wiki/Malik_(zealot)).
+1. ↑ Samwell Staxford's portrait and physical appearance are completely identical to that of [Zealot Malik](malik-zealot.md).
 2. ↑ A second Dead Zealot of the Absolute is also present.
 3. ↑ Devnotes:<br>*Narrative: the party sent from Moonrise to kidnap Ravengard was returning with him when they encounter a few gith teens who were training. The party left behind the Zealot with his undead to deal with the githyanki youths - what you find is the remaining undead, and the dead bodies of the giths and the zealot*
-4. ↑ It is unclear how Samwell Staxford raised undead to assist in the fight, as [Zealots of the Absolute](https://bg3.wiki/wiki/Zealot_of_the_Absolute) do not have access to [Animate Dead](https://bg3.wiki/wiki/Animate_Dead) or any similar spells.
+4. ↑ It is unclear how Samwell Staxford raised undead to assist in the fight, as [Zealots of the Absolute](zealot-of-the-absolute.md) do not have access to [Animate Dead](../spells/level-3/animate-dead.md) or any similar spells.
 5. ↑ Dialogue file: [Act1b/Monastery/CRE_CultistsUndead_Zealot_Dead](https://dialog.moxifer.com/dialog/Act1b/Monastery/CRE_CultistsUndead_Zealot_Dead.html)

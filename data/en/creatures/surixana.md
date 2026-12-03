@@ -36,15 +36,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dragonborn](https://bg3.wiki/wiki/Dragonborn)
+[Dragonborn](../races/dragonborn.md)
 
 ### Subrace
 
@@ -102,8 +102,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Explorer Difficulty Stats
 
@@ -153,8 +153,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Tactician Difficulty Stats
 
@@ -204,8 +204,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Technical
 
@@ -229,7 +229,7 @@ Female
 
 `None`
 
-**Surixana** is a [dragonborn](https://bg3.wiki/wiki/Dragonborn) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Surixana** is a [dragonborn](../races/dragonborn.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Does the hand not assist the lips? The lips the tongue? If your mighty mast needs... „
 
@@ -239,7 +239,7 @@ Female
 
 ### Act Three
 
-Surixana is standing near the northern corner of the [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) building, speaking to [Cillian](https://bg3.wiki/wiki/Cillian). She suggests that he purchase a certain remedy which might provide some "*pleasurable* assistance".
+Surixana is standing near the northern corner of the [Sharess' Caress](../locations/sharess-caress.md) building, speaking to [Cillian](cillian.md). She suggests that he purchase a certain remedy which might provide some "*pleasurable* assistance".
 
 Despite positioning herself as a vendor, Surixana cannot be traded with. If spoken to, she refuses, referring to having deals only with commended clientele.
 

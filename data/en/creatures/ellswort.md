@@ -33,15 +33,15 @@ Female
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -95,14 +95,14 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
-- [**Grotesque Distention**](https://bg3.wiki/wiki/Grotesque_Distention)Touching this character will cause a blast of 8d6 [Poison](https://bg3.wiki/wiki/Poison) in a small radius, destroying the corpse.
+- [**Dead**](../conditions/dead.md)This creature is dead.
+- [**Grotesque Distention**](../conditions/grotesque-distention.md)Touching this character will cause a blast of 8d6 [Poison](../core-rules/damage-types/poison.md) in a small radius, destroying the corpse.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,14 +148,14 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
-- [**Grotesque Distention**](https://bg3.wiki/wiki/Grotesque_Distention)Touching this character will cause a blast of 8d6 [Poison](https://bg3.wiki/wiki/Poison) in a small radius, destroying the corpse.
+- [**Dead**](../conditions/dead.md)This creature is dead.
+- [**Grotesque Distention**](../conditions/grotesque-distention.md)Touching this character will cause a blast of 8d6 [Poison](../core-rules/damage-types/poison.md) in a small radius, destroying the corpse.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -201,14 +201,14 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
-- [**Grotesque Distention**](https://bg3.wiki/wiki/Grotesque_Distention)Touching this character will cause a blast of 8d6 [Poison](https://bg3.wiki/wiki/Poison) in a small radius, destroying the corpse.
+- [**Dead**](../conditions/dead.md)This creature is dead.
+- [**Grotesque Distention**](../conditions/grotesque-distention.md)Touching this character will cause a blast of 8d6 [Poison](../core-rules/damage-types/poison.md) in a small radius, destroying the corpse.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -232,10 +232,10 @@ Female
 
 `None`
 
-**Ellswort** is a deceased [Gnome](https://bg3.wiki/wiki/Gnome) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Ellswort** is a deceased [Gnome](../races/gnome.md) in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-Ellswort's corpse is rotting in an open grave in the [Graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)) of the [Lower City](https://bg3.wiki/wiki/Lower_City). Upon touching the corpse, it explodes due to the [Grotesque Distention](https://bg3.wiki/wiki/Grotesque_Distention) condition. A party member can safely pick up the corpse by right-clicking and selecting the pick up option, if they have sufficient strength. The corpse can also be "activated" to produce a poison cloud by looting it while held in inventory. Doing so creates the poison effect but does not destroy the corpse or allow the holder to actually loot the body.
+Ellswort's corpse is rotting in an open grave in the [Graveyard](../locations/graveyard-lower-city.md) of the [Lower City](../locations/lower-city.md). Upon touching the corpse, it explodes due to the [Grotesque Distention](../conditions/grotesque-distention.md) condition. A party member can safely pick up the corpse by right-clicking and selecting the pick up option, if they have sufficient strength. The corpse can also be "activated" to produce a poison cloud by looting it while held in inventory. Doing so creates the poison effect but does not destroy the corpse or allow the holder to actually loot the body.

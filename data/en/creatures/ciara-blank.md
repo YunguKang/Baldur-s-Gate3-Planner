@@ -34,25 +34,25 @@ Female
 
 ### Occupation
 
-Ex-reporter for the *[Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette)*
+Ex-reporter for the *[Baldur's Mouth Gazette](../items/other/baldurs-mouth-gazette.md)*
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold dwarf](https://bg3.wiki/wiki/Gold_dwarf)
+[Gold dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -98,9 +98,9 @@ Ex-reporter for the *[Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_M
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -142,9 +142,9 @@ Ex-reporter for the *[Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_M
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,9 +186,9 @@ Ex-reporter for the *[Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_M
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -212,7 +212,7 @@ Ex-reporter for the *[Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_M
 
 `BG_Commoner`
 
-**Ciara Blank** is a [dwarven](https://bg3.wiki/wiki/Dwarven) ex-reporter for the *[Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette)* newspaper who is in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Ciara Blank** is a [dwarven](https://bg3.wiki/wiki/Dwarven) ex-reporter for the *[Baldur's Mouth Gazette](../items/other/baldurs-mouth-gazette.md)* newspaper who is in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ The Mouth's muddy printing did you a favour, actually. You're much uglier in person. „
 
@@ -222,6 +222,6 @@ Ex-reporter for the *[Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_M
 
 ### Act Three
 
-Ciara Blank walks along a path around [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks). When spoken to, Ciara comments negatively on the declining state of the *Baldur's Mouth*, down to the quality of the print and the paper used. She used to be a reporter for the newspaper, but was fired after they started using the new [printing press](https://bg3.wiki/wiki/Jelliwig).
+Ciara Blank walks along a path around [Felogyr's Fireworks](../locations/felogyrs-fireworks.md). When spoken to, Ciara comments negatively on the declining state of the *Baldur's Mouth*, down to the quality of the print and the paper used. She used to be a reporter for the newspaper, but was fired after they started using the new [printing press](jelliwig.md).
 
-Ciara react differently to the party depending on the [article printed](https://bg3.wiki/wiki/Stop_the_Presses) about them in the gazette. She also comments on [Gortash](https://bg3.wiki/wiki/Enver_Gortash) if he is defeated.
+Ciara react differently to the party depending on the [article printed](../quests/stop-the-presses.md) about them in the gazette. She also comments on [Gortash](enver-gortash.md) if he is defeated.

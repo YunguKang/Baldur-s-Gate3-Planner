@@ -26,25 +26,25 @@ wiki_categories:
 
 ### Faction
 
-[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+[Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Archetype
 
-[Warrior (githyanki)](https://bg3.wiki/wiki/Warrior_(githyanki))
+[Warrior (githyanki)](warrior-githyanki.md)
 
 - Balanced
 - Explorer
@@ -102,9 +102,9 @@ wiki_categories:
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -158,9 +158,9 @@ wiki_categories:
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -214,11 +214,11 @@ wiki_categories:
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
 
 ## Technical
 
@@ -242,63 +242,63 @@ wiki_categories:
 
 `CRE_Gith_Generic`
 
-**Warrior Dor'il** is a [githyanki](https://bg3.wiki/wiki/Githyanki) soldier.
+**Warrior Dor'il** is a [githyanki](../races/githyanki.md) soldier.
 
 ## Involvement
 
 ### Act Three
 
-Dor'il can be summoned through an Astral Rift opened by [Gate Master Ri'zel](https://bg3.wiki/wiki/Ri%27zel) in the [Knights of the Shield Hideout](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Dor'il can be summoned through an Astral Rift opened by [Gate Master Ri'zel](rizel.md) in the [Knights of the Shield Hideout](../locations/knights-of-the-shield-hideout.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die) – [Githyanki Greatsword](https://bg3.wiki/wiki/Githyanki_Greatsword)
+[Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md) (Action + Superiority Die) – [Githyanki Greatsword](../equipment/weapons/githyanki-greatsword.md)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Githyanki Psionics: Jump](https://bg3.wiki/wiki/Githyanki_Psionics:_Jump) (Action)
+[Githyanki Psionics: Jump](../spells/level-1/githyanki-psionics-jump.md) (Action)
 
-Triple a creature's [Jumping](https://bg3.wiki/wiki/Jump) distance.
+Triple a creature's [Jumping](../features/actions/jump.md) distance.
 
 - Melee: 1.5 m (5 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Githyanki Greatsword](https://bg3.wiki/wiki/Githyanki_Greatsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Githyanki Greatsword](../equipment/weapons/githyanki-greatsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Second Wind](https://bg3.wiki/wiki/Second_Wind) (Bonus Action)
+[Second Wind](../features/actions/second-wind.md) (Bonus Action)
 
-Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](../core-rules/hit-points.md).
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Allies
 
-- [Ch'r'ai Har'rak](https://bg3.wiki/wiki/Har%27rak)
-- [Gate Master Ri'zel](https://bg3.wiki/wiki/Ri%27zel)
-- [Gate Master Zyrlak](https://bg3.wiki/wiki/Zyrlak)
-- [Veteran Gish Ghush'ins](https://bg3.wiki/wiki/Ghush%27ins)
-- [Veteran Gish Zhendila](https://bg3.wiki/wiki/Zhendila)
-- [Veteran Raider Ly'iss](https://bg3.wiki/wiki/Ly%27iss)
+- [Ch'r'ai Har'rak](harrak.md)
+- [Gate Master Ri'zel](rizel.md)
+- [Gate Master Zyrlak](zyrlak.md)
+- [Veteran Gish Ghush'ins](ghushins.md)
+- [Veteran Gish Zhendila](zhendila.md)
+- [Veteran Raider Ly'iss](lyiss.md)
 
-Additional [Veteran Warriors](https://bg3.wiki/wiki/Veteran_Warrior) and [Veteran Raiders](https://bg3.wiki/wiki/Veteran_Raider) are summoned each turn as long as the Astral Rifts remain open:
+Additional [Veteran Warriors](veteran-warrior.md) and [Veteran Raiders](veteran-raider.md) are summoned each turn as long as the Astral Rifts remain open:
 
-- [Raider Kharyk](https://bg3.wiki/wiki/Kharyk)
-- [Raider Zeddi'in](https://bg3.wiki/wiki/Zeddi%27in)
-- [Raider Zerentha](https://bg3.wiki/wiki/Zerentha)
-- [Warrior Ma'aryk](https://bg3.wiki/wiki/Ma%27aryk)
-- [Warrior Ni'ima](https://bg3.wiki/wiki/Ni%27ima)
+- [Raider Kharyk](kharyk.md)
+- [Raider Zeddi'in](zeddiin.md)
+- [Raider Zerentha](zerentha.md)
+- [Warrior Ma'aryk](maaryk.md)
+- [Warrior Ni'ima](niima.md)
 
 ### Loot
 
-- [Githyanki Greatsword](https://bg3.wiki/wiki/Githyanki_Greatsword)
-- [Githyanki Half Plate](https://bg3.wiki/wiki/Githyanki_Half_Plate)
+- [Githyanki Greatsword](../equipment/weapons/githyanki-greatsword.md)
+- [Githyanki Half Plate](../equipment/armour/githyanki-half-plate.md)

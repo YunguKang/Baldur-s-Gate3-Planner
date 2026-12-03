@@ -27,25 +27,25 @@ Countermeasure: Rogue
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Class
 
-[Rogue](https://bg3.wiki/wiki/Rogue)
+[Rogue](../classes/rogue.md)
 
 - Balanced
 - Tactician
@@ -90,15 +90,15 @@ Countermeasure: Rogue
 
 ## Conditions
 
-- [**See Invisibility**](https://bg3.wiki/wiki/See_Invisibility_(condition))Can see Invisible creatures within 9m (30ft).
+- [**See Invisibility**](../conditions/see-invisibility-condition.md)Can see Invisible creatures within 9m (30ft).
 
 ## Features
 
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Fast Hands**](https://bg3.wiki/wiki/Fast_Hands)Gain an extra [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Reliable Talent**](https://bg3.wiki/wiki/Reliable_Talent)When you make an [Ability Check](https://bg3.wiki/wiki/Ability_Check) with a [Skill](https://bg3.wiki/wiki/Skill) you are [Proficient](https://bg3.wiki/wiki/Proficient) with, the lowest result you can roll on the die is 10.
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Reliable Talent**](../features/passive/reliable-talent.md)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](../core-rules/abilities.md) you are [Proficient](../core-rules/proficiency.md) with, the lowest result you can roll on the die is 10.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Tactician Difficulty Stats
 
@@ -140,15 +140,15 @@ Countermeasure: Rogue
 
 ## Conditions
 
-- [**See Invisibility**](https://bg3.wiki/wiki/See_Invisibility_(condition))Can see Invisible creatures within 9m (30ft).
+- [**See Invisibility**](../conditions/see-invisibility-condition.md)Can see Invisible creatures within 9m (30ft).
 
 ## Features
 
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Fast Hands**](https://bg3.wiki/wiki/Fast_Hands)Gain an extra [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Reliable Talent**](https://bg3.wiki/wiki/Reliable_Talent)When you make an [Ability Check](https://bg3.wiki/wiki/Ability_Check) with a [Skill](https://bg3.wiki/wiki/Skill) you are [Proficient](https://bg3.wiki/wiki/Proficient) with, the lowest result you can roll on the die is 10.
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Reliable Talent**](../features/passive/reliable-talent.md)When you make an [Ability Check](../core-rules/abilities.md) with a [Skill](../core-rules/abilities.md) you are [Proficient](../core-rules/proficiency.md) with, the lowest result you can roll on the die is 10.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Technical
 
@@ -164,39 +164,39 @@ Countermeasure: Rogue
 
 `KillerReplica_Rogue`
 
-**Assassin's Folly** is a hostile [Countermeasure](https://bg3.wiki/wiki/Countermeasure) Aberration in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Assassin's Folly** is a hostile [Countermeasure](countermeasure.md) Aberration in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Involvement
 
-Assassin's Folly may appear during the final battle [Atop the Netherbrain](https://bg3.wiki/wiki/Confront_the_Elder_Brain#Atop_the_Netherbrain) if the party side with [the Emperor](https://bg3.wiki/wiki/The_Emperor) and a [Rogue](https://bg3.wiki/wiki/Rogue) is present.
+Assassin's Folly may appear during the final battle [Atop the Netherbrain](../quests/confront-the-elder-brain.md) if the party side with [the Emperor](the-emperor.md) and a [Rogue](../classes/rogue.md) is present.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger +2](https://bg3.wiki/wiki/Dagger_%2B2)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger +2](../equipment/weapons/dagger-plus-2.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee)) (Action)
+[Sneak Attack (Melee)](../features/actions/sneak-attack-melee.md) (Action)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
 ### Loot
 
-- [Dagger +2](https://bg3.wiki/wiki/Dagger_%2B2)
-- [Malice](https://bg3.wiki/wiki/Malice)
-- [Potion of Invisibility](https://bg3.wiki/wiki/Potion_of_Invisibility) - 5x
-- [Potion of Sleep](https://bg3.wiki/wiki/Potion_of_Sleep) - 3x
-- [Shortsword +2](https://bg3.wiki/wiki/Shortsword_%2B2)
+- [Dagger +2](../equipment/weapons/dagger-plus-2.md)
+- [Malice](../items/consumables/malice.md)
+- [Potion of Invisibility](../items/consumables/potion-of-invisibility.md) - 5x
+- [Potion of Sleep](../items/consumables/potion-of-sleep.md) - 3x
+- [Shortsword +2](../equipment/weapons/shortsword-plus-2.md)
 
 ## Notes
 
-- Assassin's Folly will consume a [Potion of Invisibility](https://bg3.wiki/wiki/Potion_of_Invisibility) at the end of each of its turns, only becoming visible again to Sneak Attack or throw [Potions of Sleep](https://bg3.wiki/wiki/Potion_of_Sleep) at enemies.
+- Assassin's Folly will consume a [Potion of Invisibility](../items/consumables/potion-of-invisibility.md) at the end of each of its turns, only becoming visible again to Sneak Attack or throw [Potions of Sleep](../items/consumables/potion-of-sleep.md) at enemies.

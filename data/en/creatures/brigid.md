@@ -34,21 +34,21 @@ Female
 
 ### Family
 
-[Cormac](https://bg3.wiki/wiki/Cormac) *(husband)*
+[Cormac](cormac.md) *(husband)*
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -102,7 +102,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -152,7 +152,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -202,7 +202,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -226,7 +226,7 @@ Female
 
 `None`
 
-**Brigid** is a human near the entrance of the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Brigid** is a human near the entrance of the [Open Hand Temple](../locations/open-hand-temple.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Don't wander around Rivington alone, all right? My husband did and got mugged and beaten for his trouble. „
 
@@ -234,7 +234,7 @@ Female
 
 ## Involvement
 
-Brigid is near the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) in [Rivington](https://bg3.wiki/wiki/Rivington). She is angry at her partner [Cormac](https://bg3.wiki/wiki/Cormac), who got robbed and assaulted by the [Guild](https://bg3.wiki/wiki/Guild).
+Brigid is near the [Open Hand Temple](../locations/open-hand-temple.md) in [Rivington](../locations/rivington.md). She is angry at her partner [Cormac](cormac.md), who got robbed and assaulted by the [Guild](../lore/the-guild.md).
 
 ## Idle banter
 
@@ -247,7 +247,7 @@ Brigid is near the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) in
 -
   - **Brigid**: I don't care how big they were, I'll give them a piece of my mind.
 -
-  - **Cormac**: They work for the [Guild](https://bg3.wiki/wiki/Guild). Give them a piece of your mind, and pieces of your body will be washing up in [Grey Harbour](https://bg3.wiki/wiki/Grey_Harbour_Docks) tomorrow.
+  - **Cormac**: They work for the [Guild](../lore/the-guild.md). Give them a piece of your mind, and pieces of your body will be washing up in [Grey Harbour](../locations/grey-harbour-docks.md) tomorrow.
 -
   - **Brigid**: Bastards.
 

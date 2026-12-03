@@ -43,19 +43,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Death's Head of Bhaal](https://bg3.wiki/wiki/Death%27s_Head_of_Bhaal)
+[Death's Head of Bhaal](deaths-head-of-bhaal.md)
 
 - Balanced
 - Explorer
@@ -113,17 +113,17 @@ Male
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Unstoppable**](https://bg3.wiki/wiki/Unstoppable)Reduces damage of the next instance to 1 and consumes one charge of Unstoppable. Cannot be moved by external forces.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Unstoppable**](../conditions/unstoppable.md)Reduces damage of the next instance to 1 and consumes one charge of Unstoppable. Cannot be moved by external forces.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Murder Hungry**](https://bg3.wiki/wiki/Murder_Hungry)Each time you kill a creature, gain 1 charge of Unstoppable.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Prey Upon the Weak**](https://bg3.wiki/wiki/Prey_Upon_the_Weak)Targets at or below half their HP receive +1d4 piercing damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Murder Hungry**](../features/passive/murder-hungry.md)Each time you kill a creature, gain 1 charge of Unstoppable.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
 
 ## Explorer Difficulty Stats
 
@@ -177,17 +177,17 @@ Male
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Unstoppable**](https://bg3.wiki/wiki/Unstoppable)Reduces damage of the next instance to 1 and consumes one charge of Unstoppable. Cannot be moved by external forces.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Unstoppable**](../conditions/unstoppable.md)Reduces damage of the next instance to 1 and consumes one charge of Unstoppable. Cannot be moved by external forces.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Murder Hungry**](https://bg3.wiki/wiki/Murder_Hungry)Each time you kill a creature, gain 1 charge of Unstoppable.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Prey Upon the Weak**](https://bg3.wiki/wiki/Prey_Upon_the_Weak)Targets at or below half their HP receive +1d4 piercing damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Murder Hungry**](../features/passive/murder-hungry.md)Each time you kill a creature, gain 1 charge of Unstoppable.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
 
 ## Tactician Difficulty Stats
 
@@ -241,20 +241,20 @@ Male
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Unstoppable**](https://bg3.wiki/wiki/Unstoppable)Reduces damage of the next instance to 1 and consumes one charge of Unstoppable. Cannot be moved by external forces.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Unstoppable**](../conditions/unstoppable.md)Reduces damage of the next instance to 1 and consumes one charge of Unstoppable. Cannot be moved by external forces.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Murder Hungry**](https://bg3.wiki/wiki/Murder_Hungry)Each time you kill a creature, gain 1 charge of Unstoppable.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Prey Upon the Weak**](https://bg3.wiki/wiki/Prey_Upon_the_Weak)Targets at or below half their HP receive +1d4 piercing damage.
-- [**Sentinel: Opportunity Advantage**](https://bg3.wiki/wiki/Sentinel:_Opportunity_Advantage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
-- [**Sentinel: Snare**](https://bg3.wiki/wiki/Sentinel:_Snare)When you hit a creature with an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), it can no longer move for the rest of its turn.
-- [**Sentinel: Vengeance**](https://bg3.wiki/wiki/Sentinel:_Vengeance)When an enemy within melee range attacks an ally, you can use a [Reaction](https://bg3.wiki/wiki/Reaction) to make a weapon attack against that enemy.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Murder Hungry**](../features/passive/murder-hungry.md)Each time you kill a creature, gain 1 charge of Unstoppable.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
+- [**Sentinel: Opportunity Advantage**](../features/passive/sentinel-opportunity-advantage.md)You have [Advantage](../core-rules/advantage.md) on [Opportunity Attacks](../features/passive/opportunity-attack.md).
+- [**Sentinel: Snare**](../features/passive/sentinel-snare.md)When you hit a creature with an [Opportunity Attack](../features/passive/opportunity-attack.md), it can no longer move for the rest of its turn.
+- [**Sentinel: Vengeance**](../features/passive/sentinel-vengeance.md)When an enemy within melee range attacks an ally, you can use a [Reaction](../core-rules/resources.md) to make a weapon attack against that enemy.
 
 ## Technical
 
@@ -270,7 +270,7 @@ Male
 
 `Human_Cultist_Bhaal_DeathsHead`
 
-**Death's Head of Bhaal Eni** is a human [Death's Head of Bhaal](https://bg3.wiki/wiki/Death%27s_Head_of_Bhaal).
+**Death's Head of Bhaal Eni** is a human [Death's Head of Bhaal](deaths-head-of-bhaal.md).
 
 > “ Look on this corpse as you would look on perfection. The curve of laceration... Refined. Beautiful. „
 
@@ -280,42 +280,42 @@ Male
 
 ### Act Three
 
-Eni is in the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) in the [Undercity](https://bg3.wiki/wiki/Undercity) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). He stands on the upper balcony of the temple and never descends to the central altar ground.
+Eni is in the [Bhaal Temple](../locations/bhaal-temple.md) in the [Undercity](../locations/undercity.md) of [Baldur's Gate](../locations/baldurs-gate.md). He stands on the upper balcony of the temple and never descends to the central altar ground.
 
-Eni discusses with [Mitchia](https://bg3.wiki/wiki/Mitchia) Orin's victim, who is displayed in a side alcove – one of those whom Orin impersonated to speak to the party in [Rivington](https://bg3.wiki/wiki/Rivington). If spoken with, he confesses his skill is not refined, and is eager to learn from Mitchia, Orin, or the Dark Urge. His one-liners depend on whether the Dark Urge embraces or rejects their Bhaalspawn legacy.[1]
+Eni discusses with [Mitchia](mitchia.md) Orin's victim, who is displayed in a side alcove – one of those whom Orin impersonated to speak to the party in [Rivington](../locations/rivington.md). If spoken with, he confesses his skill is not refined, and is eager to learn from Mitchia, Orin, or the Dark Urge. His one-liners depend on whether the Dark Urge embraces or rejects their Bhaalspawn legacy.[1]
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Murderous Cut](https://bg3.wiki/wiki/Murderous_Cut)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Murderous Cut](../equipment/weapons/murderous-cut.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Stunning Gaze](https://bg3.wiki/wiki/Stunning_Gaze) (Bonus Action)
+[Stunning Gaze](../features/actions/stunning-gaze.md) (Bonus Action)
 
-Targets one creature it can see within 18 m (60 ft). The target must succeed a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or be [Stunned](https://bg3.wiki/wiki/Stunned) until the end of its next turn.
+Targets one creature it can see within 18 m (60 ft). The target must succeed a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) or be [Stunned](../conditions/stunned.md) until the end of its next turn.
 
-**Tactician difficulty:** This action does not require [concentration](https://bg3.wiki/wiki/Concentration).
+**Tactician difficulty:** This action does not require [concentration](../core-rules/concentration.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
 ### Loot
 
-- [Murderous Cut](https://bg3.wiki/wiki/Murderous_Cut)
-- 3x [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Murderous Cut](../equipment/weapons/murderous-cut.md)
+- 3x [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Idle banter
 
 [2]
 
 -
-  - **Eni**: Tell me, then. If you were [Orin](https://bg3.wiki/wiki/Orin), how would you have killed it?
+  - **Eni**: Tell me, then. If you were [Orin](orin.md), how would you have killed it?
 -
   - **Mitchia**: I would never *dare* to compare myself to Lady Orin.
 -

@@ -37,15 +37,15 @@ Non-binary
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -99,10 +99,10 @@ Non-binary
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -148,10 +148,10 @@ Non-binary
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -197,10 +197,10 @@ Non-binary
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -224,7 +224,7 @@ Non-binary
 
 `BG_Commoner`
 
-**Hilario Varota** is in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three), discussing the gorier aspects of a recent murder case.
+**Hilario Varota** is in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md), discussing the gorier aspects of a recent murder case.
 
 > “ You've got to talk to the locals if you want the true story about Stelmane's death. The gazette would never print all the juicy details. „
 
@@ -234,7 +234,7 @@ Non-binary
 
 ### Act Three
 
-Hilario Varota and [Megthanet](https://bg3.wiki/wiki/Megthanet) can be encountered at the western entrance of [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in the [Lower City](https://bg3.wiki/wiki/Lower_City). They are discussing the most gruesome details of [Duke Stelmane's](https://bg3.wiki/wiki/Belynne_Stelmane) murder.
+Hilario Varota and [Megthanet](megthanet.md) can be encountered at the western entrance of [Elfsong Tavern](../locations/elfsong-tavern.md) in the [Lower City](../locations/lower-city.md). They are discussing the most gruesome details of [Duke Stelmane's](belynne-stelmane.md) murder.
 
 ## Idle banter
 
@@ -243,7 +243,7 @@ Hilario Varota and [Megthanet](https://bg3.wiki/wiki/Megthanet) can be encounter
 -
   - **Hilario Varota**: I heard it happened right here in the Elfsong. Sliced clean through Stelmane's neck.
 -
-  - **Megthanet**: I heard her guts were placed on the ground in the shape of the [Absolute's](https://bg3.wiki/wiki/Absolute) mark!
+  - **Megthanet**: I heard her guts were placed on the ground in the shape of the [Absolute's](../unsorted/absolute.md) mark!
 -
   - **Hilario Varota**: I always said the Elfsong was haunted. Now it's doubly so.
 
@@ -263,7 +263,7 @@ Hilario Varota and [Megthanet](https://bg3.wiki/wiki/Megthanet) can be encounter
 -
   - **Megthanet**: I'm never eating at the Elfsong again. What if there were *bits.*
 
-*If [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) is killed:*
+*If [Enver Gortash](enver-gortash.md) is killed:*
 
 [1]
 

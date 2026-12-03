@@ -37,7 +37,7 @@ wiki_categories:
 
 ### Race
 
-[Vengeful boar](https://bg3.wiki/wiki/Vengeful_boar)
+[Vengeful boar](../races/vengeful-boar.md)
 
 - Balanced
 - Explorer
@@ -83,12 +83,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
-- [**Scorching Aura**](https://bg3.wiki/wiki/Scorching_Aura)Attacks dealt by this entity deal a bonus 1d6 [fire](../core-rules/damage-types/fire.md) damage unless it is made [wet](../conditions/wet.md).
+- [**Fleeting Protection**](../conditions/fleeting-protection.md)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
+- [**Scorching Aura**](../conditions/scorching-aura.md)Attacks dealt by this entity deal a bonus 1d6 [fire](../core-rules/damage-types/fire.md) damage unless it is made [wet](../conditions/wet.md).
 
 ## Features
 
-- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
+- [**Blazing Hide**](../features/passive/blazing-hide.md)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
@@ -132,12 +132,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
-- [**Scorching Aura**](https://bg3.wiki/wiki/Scorching_Aura)Attacks dealt by this entity deal a bonus 1d6 [fire](../core-rules/damage-types/fire.md) damage unless it is made [wet](../conditions/wet.md).
+- [**Fleeting Protection**](../conditions/fleeting-protection.md)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
+- [**Scorching Aura**](../conditions/scorching-aura.md)Attacks dealt by this entity deal a bonus 1d6 [fire](../core-rules/damage-types/fire.md) damage unless it is made [wet](../conditions/wet.md).
 
 ## Features
 
-- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
+- [**Blazing Hide**](../features/passive/blazing-hide.md)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
@@ -181,12 +181,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
-- [**Scorching Aura**](https://bg3.wiki/wiki/Scorching_Aura)Attacks dealt by this entity deal a bonus 1d6 [fire](../core-rules/damage-types/fire.md) damage unless it is made [wet](../conditions/wet.md).
+- [**Fleeting Protection**](../conditions/fleeting-protection.md)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
+- [**Scorching Aura**](../conditions/scorching-aura.md)Attacks dealt by this entity deal a bonus 1d6 [fire](../core-rules/damage-types/fire.md) damage unless it is made [wet](../conditions/wet.md).
 
 ## Features
 
-- [**Blazing Hide**](https://bg3.wiki/wiki/Blazing_Hide)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
+- [**Blazing Hide**](../features/passive/blazing-hide.md)When hit with a melee attack, attacker starts [burning](../conditions/burning.md) for 3 turns.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
@@ -216,19 +216,19 @@ wiki_categories:
 
 ## Involvement
 
-Vengeful Boars can be encountered after raising the alarm in the [House of Hope](../locations/house-of-hope.md). The [Eternal Debtors](https://bg3.wiki/wiki/Eternal_Debtor) in the House of Hope can turn into Vengeful Boars upon death or when using [Forever Indebted](https://bg3.wiki/wiki/Forever_Indebted), though they may turn into [Vengeful Merregons](vengeful-merregon.md) or [Vengeful Imps](vengeful-imp-creature.md) instead.
+Vengeful Boars can be encountered after raising the alarm in the [House of Hope](../locations/house-of-hope.md). The [Eternal Debtors](eternal-debtor.md) in the House of Hope can turn into Vengeful Boars upon death or when using [Forever Indebted](../features/actions/forever-indebted.md), though they may turn into [Vengeful Merregons](vengeful-merregon.md) or [Vengeful Imps](vengeful-imp-creature.md) instead.
 
 ## Combat
 
 ### Attacks and actions
 
-[Rush](https://bg3.wiki/wiki/Rush_(Hellsboar)) (Action)
+[Rush](../features/actions/rush-hellsboar.md) (Action)
 
 Charge forward and attack all enemies and objects in the way.
 
 - Range: 9 m (30 ft)
 
-[Tusk Attack](https://bg3.wiki/wiki/Tusk_Attack_(Boar)) (Action)
+[Tusk Attack](../features/actions/tusk-attack-boar.md) (Action)
 
 Gore a target.
 
@@ -236,4 +236,4 @@ Gore a target.
 
 ## Notes
 
-1. ↑ In terms of game mechanics, [vengeful boar](https://bg3.wiki/wiki/Vengeful_boar) is defined as its own race, directly inheriting from the [fiend](../races/fiend.md) type.
+1. ↑ In terms of game mechanics, [vengeful boar](../races/vengeful-boar.md) is defined as its own race, directly inheriting from the [fiend](../races/fiend.md) type.

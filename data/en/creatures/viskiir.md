@@ -33,25 +33,25 @@ Male
 
 ### Faction
 
-[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+[Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Archetype
 
-[Youth](https://bg3.wiki/wiki/Youth)
+[Youth](youth.md)
 
 - Balanced
 - Explorer
@@ -105,7 +105,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -155,7 +155,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -205,7 +205,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -229,7 +229,7 @@ Male
 
 `CRE_Gith_Generic`
 
-**Youth Vis'kiir** is a member of a new githyanki generation hatched and raised in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Youth Vis'kiir** is a member of a new githyanki generation hatched and raised in [Crèche Y'llek](../locations/creche-yllek.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Look, I don't have time to talk to you, istik - this place isn't going to clean itself. „
 
@@ -239,7 +239,7 @@ Male
 
 ### Act One
 
-Vis'kiir stands in the [corridor](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Main_Corridor) at its western T-junction, near the portrait of [Queen Vlaakith](https://bg3.wiki/wiki/Vlaakith). If the party vandalize the portrait by drawing a new face on it, Vis'kiir rushes over to clean the markings, muttering about what might happen if the Inquisitor notices.
+Vis'kiir stands in the [corridor](../locations/creche-yllek.md) at its western T-junction, near the portrait of [Queen Vlaakith](vlaakith.md). If the party vandalize the portrait by drawing a new face on it, Vis'kiir rushes over to clean the markings, muttering about what might happen if the Inquisitor notices.
 
 Vis'kiir is the only character who might catch the party vandalizing the portrait. If caught, he becomes upset, but this does not otherwise bear any negative consequences for the party.
 
@@ -249,7 +249,7 @@ If Vis'kiir is spoken to without interacting with the portrait, he only says tha
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Longsword](../equipment/weapons/longsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -257,5 +257,5 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Longsword](https://bg3.wiki/wiki/Longsword)
-- [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour)
+- [Longsword](../equipment/weapons/longsword.md)
+- [Studded Leather Armour](../equipment/armour/studded-leather-armour.md)

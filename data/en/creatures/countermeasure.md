@@ -22,22 +22,22 @@ Four Countermeasures are created by the [Netherbrain](the-netherbrain.md) if the
 
 ## Tactics
 
-Countermeasures are intended to be effective against the classes they mimick. For example, the [Spellplague](https://bg3.wiki/wiki/Spellplague) has the [Magic Resistance](https://bg3.wiki/wiki/Magic_Resistance) passive, Resistance to fire, cold, and lightning damage, and can cast [Counterspell](../spells/level-3/counterspell.md), making them more difficult for Wizards to deal with. It may be advisable to fight different countermeasures with members of the party who are not countered by them.
+Countermeasures are intended to be effective against the classes they mimick. For example, the [Spellplague](spellplague.md) has the [Magic Resistance](../features/passive/magic-resistance.md) passive, Resistance to fire, cold, and lightning damage, and can cast [Counterspell](../spells/level-3/counterspell.md), making them more difficult for Wizards to deal with. It may be advisable to fight different countermeasures with members of the party who are not countered by them.
 
 ## Countermeasure class variants
 
-- Barbarian: [Rage Queller](https://bg3.wiki/wiki/Rage_Queller)
-- Bard: [The Snapping of Strings](https://bg3.wiki/wiki/The_Snapping_of_Strings)
-- Cleric: [Blasphemous Acolyte](https://bg3.wiki/wiki/Blasphemous_Acolyte)
-- Druid: [Unnatural Blot](https://bg3.wiki/wiki/Unnatural_Blot)
-- Fighter: [Breaker of War](https://bg3.wiki/wiki/Breaker_of_War)
-- Monk: [Way of the Profane Ki](https://bg3.wiki/wiki/Way_of_the_Profane_Ki)
-- Paladin: [Oathless Wretch](https://bg3.wiki/wiki/Oathless_Wretch)
-- Ranger: [The Darkening Hunt](https://bg3.wiki/wiki/The_Darkening_Hunt)
-- Rogue: [Assassin's Folly](https://bg3.wiki/wiki/Assassin's_Folly)
-- Sorcerer: [Metamage Persecutor](https://bg3.wiki/wiki/Metamage_Persecutor)
-- Warlock: [Pactsplitter](https://bg3.wiki/wiki/Pactsplitter)
-- Wizard: [Spellplague](https://bg3.wiki/wiki/Spellplague)
+- Barbarian: [Rage Queller](rage-queller.md)
+- Bard: [The Snapping of Strings](the-snapping-of-strings.md)
+- Cleric: [Blasphemous Acolyte](blasphemous-acolyte.md)
+- Druid: [Unnatural Blot](unnatural-blot.md)
+- Fighter: [Breaker of War](breaker-of-war.md)
+- Monk: [Way of the Profane Ki](way-of-the-profane-ki.md)
+- Paladin: [Oathless Wretch](oathless-wretch.md)
+- Ranger: [The Darkening Hunt](the-darkening-hunt.md)
+- Rogue: [Assassin's Folly](assassins-folly.md)
+- Sorcerer: [Metamage Persecutor](metamage-persecutor.md)
+- Warlock: [Pactsplitter](pactsplitter.md)
+- Wizard: [Spellplague](spellplague.md)
 
 ## Notes
 

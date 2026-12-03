@@ -36,7 +36,7 @@ Female
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ### Hometown
 
@@ -274,7 +274,7 @@ Female
 
 `DEN_DruidServant`
 
-**Jeorna** guards the entrance to the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) in the [Emerald Grove](../locations/emerald-grove.md) during [Act One](../quests/acts/act-one.md).
+**Jeorna** guards the entrance to the [Sacred Pool](../locations/sacred-pool.md) in the [Emerald Grove](../locations/emerald-grove.md) during [Act One](../quests/acts/act-one.md).
 
 > “ You're testing my patience. Leave, unless you want to see my other face. „
 
@@ -284,13 +284,13 @@ Female
 
 ### Act One
 
-Jeorna is tasked with guarding the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)) from interference. This ritual will seal the Grove from outsiders, forcing the [tiefling refugees](../lore/tiefling-refugees.md) into the [Wilderness](https://bg3.wiki/wiki/Wilderness) to fend for themselves.
+Jeorna is tasked with guarding the [Rite of Thorns](../lore/rite-of-thorns-ritual.md) from interference. This ritual will seal the Grove from outsiders, forcing the [tiefling refugees](../lore/tiefling-refugees.md) into the [Wilderness](../locations/wilderness.md) to fend for themselves.
 
-If a party member moves to enter the Sacred Pool area without speaking to her first, she starts a conversation with them herself and, if peacefully resolved, behaves as if they are a [trespasser](https://bg3.wiki/wiki/Crime#List_of_crimes), watching their movements and showing overhead remarks such as, *"Yes, I'm still watching you."*
+If a party member moves to enter the Sacred Pool area without speaking to her first, she starts a conversation with them herself and, if peacefully resolved, behaves as if they are a [trespasser](../core-rules/crime.md), watching their movements and showing overhead remarks such as, *"Yes, I'm still watching you."*
 
 If [Kagha](kagha.md) is persuaded to turn against the shadow druids, Jeorna sits just outside the entrance to the [Inner Sanctum](../locations/inner-sanctum.md).
 
-If [Minthara](minthara.md) and her goblin hoard are [defeated](https://bg3.wiki/wiki/Defeat_the_Goblins), Jeorna then moves near the winch that operates the Overgrown Portcullis.
+If [Minthara](minthara.md) and her goblin hoard are [defeated](../quests/defeat-the-goblins.md), Jeorna then moves near the winch that operates the Overgrown Portcullis.
 
 ## Combat
 
@@ -335,7 +335,7 @@ Throwing the flame immediately after you conjure it does not cost an [Action](..
 
 - Range: Self
 
-[Wild Shape: Boar](https://bg3.wiki/wiki/Wild_Shape:_Boar) (Bonus Action + Wild Shape Charge)
+[Wild Shape: Boar](../features/actions/wild-shape-boar.md) (Bonus Action + Wild Shape Charge)
 
 Take the shape of a **Boar**. It has 11 [hit points](../core-rules/hit-points.md).
 

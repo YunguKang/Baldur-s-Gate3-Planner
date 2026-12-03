@@ -33,21 +33,21 @@ Female
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -101,7 +101,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -151,7 +151,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -201,7 +201,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -225,7 +225,7 @@ Female
 
 `BG_Commoner`
 
-**Cyndirie Vand** is a [human](https://bg3.wiki/wiki/Human) patron at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Cyndirie Vand** is a [human](../races/human.md) patron at the [Elfsong Tavern](../locations/elfsong-tavern.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Just wait. You'll see that I'm right about Lord Gortash. „
 
@@ -235,8 +235,8 @@ Female
 
 ### Act Three
 
-Cyndirie can be encountered in the Elfsong Tavern in the [Lower City](https://bg3.wiki/wiki/Lower_City) playing cards with [Buff Tanner](https://bg3.wiki/wiki/Buff_Tanner), [Grainne Jodhpur](https://bg3.wiki/wiki/Grainne_Jodhpur), and [Thimble](https://bg3.wiki/wiki/Thimble).
+Cyndirie can be encountered in the Elfsong Tavern in the [Lower City](../locations/lower-city.md) playing cards with [Buff Tanner](buff-tanner.md), [Grainne Jodhpur](grainne-jodhpur.md), and [Thimble](thimble.md).
 
 ## Related literature
 
-- [Yim's Running Tab](https://bg3.wiki/wiki/Yim%27s_Running_Tab)
+- [Yim's Running Tab](../items/books/yims-running-tab.md)

@@ -40,11 +40,11 @@ Medium
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Mummy](https://bg3.wiki/wiki/Mummy)
+[Mummy](../races/mummy.md)
 
 - Balanced
 - Explorer
@@ -89,9 +89,9 @@ Medium
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Frightened**](https://bg3.wiki/wiki/Multiattack:_Frightened)The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Frightened**](../features/passive/multiattack-frightened.md)The Mummy can [Multiattack](../features/actions/multiattack-mummy.md) if the target is [Frightened](../conditions/frightened.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -133,38 +133,38 @@ Medium
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Frightened**](https://bg3.wiki/wiki/Multiattack:_Frightened)The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Frightened**](../features/passive/multiattack-frightened.md)The Mummy can [Multiattack](../features/actions/multiattack-mummy.md) if the target is [Frightened](../conditions/frightened.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Mummy** are a special type of [undead](https://bg3.wiki/wiki/Undead) created through the spell [Create Undead](https://bg3.wiki/wiki/Create_Undead).
+**Mummy** are a special type of [undead](../races/undead.md) created through the spell [Create Undead](../spells/level-6/create-undead.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Dreadful Glare](https://bg3.wiki/wiki/Dreadful_Glare) (Action)
+[Dreadful Glare](../features/actions/dreadful-glare.md) (Action)
 
-Affix a target with your baleful gaze to [Frighten](https://bg3.wiki/wiki/Frightened) it.
+Affix a target with your baleful gaze to [Frighten](../conditions/frightened.md) it.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) (Action)
+[Multiattack](../features/actions/multiattack-mummy.md) (Action)
 
-Aim multiple attacks at a target that is [Frightened](https://bg3.wiki/wiki/Frightened). Each one deals 2d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) and 3d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+Aim multiple attacks at a target that is [Frightened](../conditions/frightened.md). Each one deals 2d6 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) and 3d6 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Rotting Fist](https://bg3.wiki/wiki/Rotting_Fist) (Action)
+[Rotting Fist](../features/actions/rotting-fist.md) (Action)
 
-Drive your fist into a foe and possibly afflict them with [Mummy Rot](https://bg3.wiki/wiki/Mummy_Rot).
+Drive your fist into a foe and possibly afflict them with [Mummy Rot](../conditions/mummy-rot.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
 ### Tactics
 
-- The main tactic for Mummies is to Frighten creatures, which allows them to use their multiattack. Most sources of [Frightened](https://bg3.wiki/wiki/Frightened) will activate their multiattack, with a few exceptions such as [Mortal Reminder](https://bg3.wiki/wiki/Mortal_Reminder) due to different names in the code.
+- The main tactic for Mummies is to Frighten creatures, which allows them to use their multiattack. Most sources of [Frightened](../conditions/frightened.md) will activate their multiattack, with a few exceptions such as [Mortal Reminder](../features/passive/mortal-reminder.md) due to different names in the code.

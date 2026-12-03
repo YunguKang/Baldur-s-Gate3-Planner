@@ -122,17 +122,17 @@ Male
 ## Conditions
 
 - [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
-- [**Undead Ward**](https://bg3.wiki/wiki/Undead_Ward_(condition))[Resistant](../core-rules/resistances.md) to Bludgeoning, Slashing, and Piercing damage.
-- [**Undead Ward Aura**](https://bg3.wiki/wiki/Undead_Ward_Aura)Allied undead within 9m / 30ft are [Resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [**Undead Ward**](../conditions/undead-ward-condition.md)[Resistant](../core-rules/resistances.md) to Bludgeoning, Slashing, and Piercing damage.
+- [**Undead Ward Aura**](../conditions/undead-ward-aura.md)Allied undead within 9m / 30ft are [Resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## Features
 
 - [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
-- [**Grave Magic**](https://bg3.wiki/wiki/Grave_Magic)Whenever you deal damage with a spell, deal an additional 1d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- [**Grave Magic**](../features/passive/grave-magic.md)Whenever you deal damage with a spell, deal an additional 1d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
 - [**Grim Harvest**](../features/passive/grim-harvest.md)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
-- [**Immune to Control Undead**](https://bg3.wiki/wiki/Immune_to_Control_Undead)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
+- [**Immune to Control Undead**](../features/passive/immune-to-control-undead.md)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Explorer Difficulty Stats
 
@@ -187,17 +187,17 @@ Male
 ## Conditions
 
 - [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
-- [**Undead Ward**](https://bg3.wiki/wiki/Undead_Ward_(condition))[Resistant](../core-rules/resistances.md) to Bludgeoning, Slashing, and Piercing damage.
-- [**Undead Ward Aura**](https://bg3.wiki/wiki/Undead_Ward_Aura)Allied undead within 9m / 30ft are [Resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [**Undead Ward**](../conditions/undead-ward-condition.md)[Resistant](../core-rules/resistances.md) to Bludgeoning, Slashing, and Piercing damage.
+- [**Undead Ward Aura**](../conditions/undead-ward-aura.md)Allied undead within 9m / 30ft are [Resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## Features
 
 - [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
-- [**Grave Magic**](https://bg3.wiki/wiki/Grave_Magic)Whenever you deal damage with a spell, deal an additional 1d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- [**Grave Magic**](../features/passive/grave-magic.md)Whenever you deal damage with a spell, deal an additional 1d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
 - [**Grim Harvest**](../features/passive/grim-harvest.md)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
-- [**Immune to Control Undead**](https://bg3.wiki/wiki/Immune_to_Control_Undead)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
+- [**Immune to Control Undead**](../features/passive/immune-to-control-undead.md)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Tactician Difficulty Stats
 
@@ -253,18 +253,18 @@ Male
 
 - [**Legendary Resistance**](../conditions/legendary-resistance.md)+10 to next 3 [saving throws](../core-rules/saving-throws.md)
 - [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
-- [**Undead Ward**](https://bg3.wiki/wiki/Undead_Ward_(condition))[Resistant](../core-rules/resistances.md) to Bludgeoning, Slashing, and Piercing damage.
-- [**Undead Ward Aura**](https://bg3.wiki/wiki/Undead_Ward_Aura)Allied undead within 9m / 30ft are [Resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [**Undead Ward**](../conditions/undead-ward-condition.md)[Resistant](../core-rules/resistances.md) to Bludgeoning, Slashing, and Piercing damage.
+- [**Undead Ward Aura**](../conditions/undead-ward-aura.md)Allied undead within 9m / 30ft are [Resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## Features
 
 - [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
-- [**Grave Magic**](https://bg3.wiki/wiki/Grave_Magic)Whenever you deal damage with a spell, deal an additional 1d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- [**Grave Magic**](../features/passive/grave-magic.md)Whenever you deal damage with a spell, deal an additional 1d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
 - [**Grim Harvest**](../features/passive/grim-harvest.md)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
-- [**Immune to Control Undead**](https://bg3.wiki/wiki/Immune_to_Control_Undead)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Immune to Control Undead**](../features/passive/immune-to-control-undead.md)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Honour Difficulty Stats
 
@@ -318,23 +318,23 @@ Male
 
 ## Conditions
 
-- [**Legendary Action: Spectral Aspect**](https://bg3.wiki/wiki/Legendary_Action:_Spectral_Aspect_(condition))Balthazar can adopt his [Spectral Aspect](../conditions/spectral-aspect-condition.md) after being struck.
+- [**Legendary Action: Spectral Aspect**](../conditions/legendary-action-spectral-aspect-condition.md)Balthazar can adopt his [Spectral Aspect](../conditions/spectral-aspect-condition.md) after being struck.
 - [**Legendary Resistance**](../conditions/legendary-resistance.md)+10 to next 3 [saving throws](../core-rules/saving-throws.md)
 - [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
-- [**Undead Ward**](https://bg3.wiki/wiki/Undead_Ward_(condition))[Resistant](../core-rules/resistances.md) to Bludgeoning, Slashing, and Piercing damage.
-- [**Undead Ward Aura**](https://bg3.wiki/wiki/Undead_Ward_Aura)Allied undead within 9m / 30ft are [Resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [**Undead Ward**](../conditions/undead-ward-condition.md)[Resistant](../core-rules/resistances.md) to Bludgeoning, Slashing, and Piercing damage.
+- [**Undead Ward Aura**](../conditions/undead-ward-aura.md)Allied undead within 9m / 30ft are [Resistant](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Slashing](../core-rules/damage-types/slashing.md), and [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## Features
 
 - [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
-- [**Grave Magic**](https://bg3.wiki/wiki/Grave_Magic)Whenever you deal damage with a spell, deal an additional 1d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- [**Grave Magic**](../features/passive/grave-magic.md)Whenever you deal damage with a spell, deal an additional 1d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
 - [**Grim Harvest**](../features/passive/grim-harvest.md)Once per turn, a kill with a spell heals for twice the level of spell slot used, or triple if it's a Necromancy spell
-- [**Immune to Control Undead**](https://bg3.wiki/wiki/Immune_to_Control_Undead)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
-- [**Legendary Action: Spectral Aspect**](https://bg3.wiki/wiki/Legendary_Action:_Spectral_Aspect)Once per round, Balthazar can use his Legendary Action to adopt a [Spectral Aspect](../conditions/spectral-aspect-condition.md) after being struck.
-- [**Legendary Action: The Dead Wastes**](https://bg3.wiki/wiki/Legendary_Action:_The_Dead_Wastes)Once per round when a creature dies, Balthazar can use his Legendary Action to create a necrotic miasma where it fell that heals Undead 4d6 [Hit Points](../core-rules/hit-points.md) and deals 4d6 [Necrotic](../core-rules/damage-types/necrotic.md) to living creatures at the start of their turns.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Immune to Control Undead**](../features/passive/immune-to-control-undead.md)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
+- [**Legendary Action: Spectral Aspect**](../features/passive/legendary-action-spectral-aspect.md)Once per round, Balthazar can use his Legendary Action to adopt a [Spectral Aspect](../conditions/spectral-aspect-condition.md) after being struck.
+- [**Legendary Action: The Dead Wastes**](../features/passive/legendary-action-the-dead-wastes.md)Once per round when a creature dies, Balthazar can use his Legendary Action to create a necrotic miasma where it fell that heals Undead 4d6 [Hit Points](../core-rules/hit-points.md) and deals 4d6 [Necrotic](../core-rules/damage-types/necrotic.md) to living creatures at the start of their turns.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Technical
 
@@ -374,9 +374,9 @@ Balthazar[1] is a necromancer in service to General [Ketheric Thorm](ketheric-th
 
 Balthazar can first be encountered during [Find Ketheric Thorm's Relic](../quests/find-ketheric-thorms-relic.md) in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md) behind a locked door guarded by his undead servants.
 
-Approaching the door or his servants, wherever they are found, generally triggers a conversation. Combat begins at the conclusion of this conversation when [Dark Justiciar](../races/dark-justiciar.md) Avengers attack his undead servants and the party. Once this fight ends, the party may have the opportunity to speak to Balthazar further and learn more about the relic that he is searching for. There is also the option to attack and kill Balthazar at any time after this encounter, and it is also possible to fully avoid contact with Balthazar and his servants until entering the [Shadowfell](https://bg3.wiki/wiki/Shadowfell).
+Approaching the door or his servants, wherever they are found, generally triggers a conversation. Combat begins at the conclusion of this conversation when [Dark Justiciar](../races/dark-justiciar.md) Avengers attack his undead servants and the party. Once this fight ends, the party may have the opportunity to speak to Balthazar further and learn more about the relic that he is searching for. There is also the option to attack and kill Balthazar at any time after this encounter, and it is also possible to fully avoid contact with Balthazar and his servants until entering the [Shadowfell](../locations/shadowfell.md).
 
-If the party chooses to speak with Balthazar with certain conversation choices, [Bards](../classes/bard.md) can pass a DC 14 [History](../core-rules/skills/history.md) [Check](../core-rules/abilities.md) to learn more about how he got his name[4]. The party can also pass a DC 14 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) ([Rogues](../classes/rogue.md) only need pass a DC 10 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md)) to obtain his [bell](https://bg3.wiki/wiki/Summon_Golem_Bell), which can be used to summon [Flesh](https://bg3.wiki/wiki/Flesh) while in combat.[5]
+If the party chooses to speak with Balthazar with certain conversation choices, [Bards](../classes/bard.md) can pass a DC 14 [History](../core-rules/skills/history.md) [Check](../core-rules/abilities.md) to learn more about how he got his name[4]. The party can also pass a DC 14 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) ([Rogues](../classes/rogue.md) only need pass a DC 10 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md)) to obtain his [bell](../items/other/summon-golem-bell.md), which can be used to summon [Flesh](flesh.md) while in combat.[5]
 
 If not killed earlier, Balthazar is encountered a second time, upon crossing the threshold into the Shadowfell. If not met previously, he introduces himself and offers the opportunity to help him finish his mission. Whenever first met, the party can at several points choose to kill Balthazar or help him finish his mission.
 
@@ -394,7 +394,7 @@ Lockpicking (DC 30 [Sleight of hand](../core-rules/skills/sleight-of-hand.md) [C
 
 ### Attacks and actions
 
-[Animate Dead](https://bg3.wiki/wiki/Animate_Dead_(Balthazar)) (Action + Level 6 Spell Slot)
+[Animate Dead](../spells/level-6/animate-dead-balthazar.md) (Action + Level 6 Spell Slot)
 
 Awaken the dead from their century-long slumber.[6]
 
@@ -426,7 +426,7 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[No Rest for the Wicked](https://bg3.wiki/wiki/No_Rest_for_the_Wicked) (Bonus Action)
+[No Rest for the Wicked](../spells/level-3/no-rest-for-the-wicked.md) (Bonus Action)
 
 Death is but a temporary inconvenience - raise a fallen undead with half of its [hit points](../core-rules/hit-points.md).
 
@@ -447,7 +447,7 @@ When you are about to be hit by an enemy, use your [Reaction](../core-rules/reso
 
 #### Honour mode
 
-[The Dead Wastes](https://bg3.wiki/wiki/The_Dead_Wastes)
+[The Dead Wastes](../spells/level-3/the-dead-wastes.md)
 
 Open a necrotic rift from a new corpse that heals Undead 4d6 [Hit Points](../core-rules/hit-points.md) and deals 4d6 [Necrotic](../core-rules/damage-types/necrotic.md) to living creatures at the start of their turns.
 
@@ -457,55 +457,55 @@ Open a necrotic rift from a new corpse that heals Undead 4d6 [Hit Points](../cor
 
 In the Gauntlet of Shar:
 
-- [Flesh](https://bg3.wiki/wiki/Flesh)
-- [Ghoul Medic](https://bg3.wiki/wiki/Ghoul_Medic) - 3x
+- [Flesh](flesh.md)
+- [Ghoul Medic](ghoul-medic.md) - 3x
 - [Nere](nere.md) (conditional)
 
 In the Shadowfell:
 
-- [Apostate Defender](https://bg3.wiki/wiki/Apostate_Defender) - 8x
-- [Apostate Destroyer](https://bg3.wiki/wiki/Apostate_Destroyer) - 3x
-- [Apostate Librarian](https://bg3.wiki/wiki/Apostate_Librarian) - 3x
-- [Apostate Sentinel](https://bg3.wiki/wiki/Apostate_Sentinel) - 6x
+- [Apostate Defender](apostate-defender.md) - 8x
+- [Apostate Destroyer](apostate-destroyer.md) - 3x
+- [Apostate Librarian](apostate-librarian.md) - 3x
+- [Apostate Sentinel](apostate-sentinel.md) - 6x
 
 ### Loot
 
 - [Circle of Bones](../equipment/headwear/circle-of-bones.md)
 - [Dagger](../equipment/weapons/dagger.md)
 - [Potion of Speed](../items/consumables/potion-of-speed.md)[7]
-- [Summon Golem Bell](https://bg3.wiki/wiki/Summon_Golem_Bell)[8]
+- [Summon Golem Bell](../items/other/summon-golem-bell.md)[8]
 
 ## Related quests
 
-- [Defeat Ketheric Thorm](https://bg3.wiki/wiki/Defeat_Ketheric_Thorm)
+- [Defeat Ketheric Thorm](../quests/defeat-ketheric-thorm.md)
 - [Find Ketheric Thorm's Relic](../quests/find-ketheric-thorms-relic.md)
-- [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong)
-- [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar)
+- [Find the Nightsong](../quests/find-the-nightsong.md)
+- [The Chosen of Shar](../quests/the-chosen-of-shar.md)
 
 ## Related literature
 
-- [Diary of Ketheric Thorm, Vol 2](https://bg3.wiki/wiki/Diary_of_Ketheric_Thorm,_Vol_2)
-- [Moonrise Towers Prisoner Log](https://bg3.wiki/wiki/Moonrise_Towers_Prisoner_Log)
-- [Ornate Letter](https://bg3.wiki/wiki/Ornate_Letter)
-- [Stained Book (Thorm Mausoleum)](https://bg3.wiki/wiki/Stained_Book_(Thorm_Mausoleum))
-- [Tissue and Organ Register](https://bg3.wiki/wiki/Tissue_and_Organ_Register)
-- [Unsent Letter (Ketheric Thorm)](https://bg3.wiki/wiki/Unsent_Letter_(Ketheric_Thorm))
+- [Diary of Ketheric Thorm, Vol 2](../items/books/diary-of-ketheric-thorm-vol-2.md)
+- [Moonrise Towers Prisoner Log](../items/books/moonrise-towers-prisoner-log.md)
+- [Ornate Letter](../items/books/ornate-letter.md)
+- [Stained Book (Thorm Mausoleum)](../items/books/stained-book-thorm-mausoleum.md)
+- [Tissue and Organ Register](../items/books/tissue-and-organ-register.md)
+- [Unsent Letter (Ketheric Thorm)](../items/books/unsent-letter-ketheric-thorm.md)
 
 ### Written by Balthazar
 
-- [A Little Gift](https://bg3.wiki/wiki/A_Little_Gift)
-- [Attention Acolytes](https://bg3.wiki/wiki/Attention_Acolytes)
-- [Balthazar's Notes](https://bg3.wiki/wiki/Balthazar's_Notes)
-- [Balthazar Personal Notes: 2](https://bg3.wiki/wiki/Balthazar_Personal_Notes:_2)
-- [Balthazar Personal Notes: 3](https://bg3.wiki/wiki/Balthazar_Personal_Notes:_3)
-- [Clasped Book (Moonrise Towers)](https://bg3.wiki/wiki/Clasped_Book_(Moonrise_Towers))
-- [Goblins: The Maglubiyet Gambit](https://bg3.wiki/wiki/Goblins:_The_Maglubiyet_Gambit)
-- [Instructions from B](https://bg3.wiki/wiki/Instructions_from_B)
-- [Orders from B](https://bg3.wiki/wiki/Orders_from_B)
-- [Research Notes (Balthazar)](https://bg3.wiki/wiki/Research_Notes_(Balthazar))
-- [Soul Cage Research](https://bg3.wiki/wiki/Soul_Cage_Research)
-- [Stained Book (Thorm Mausoleum)](https://bg3.wiki/wiki/Stained_Book_(Thorm_Mausoleum))
-- [Temple Map](https://bg3.wiki/wiki/Temple_Map)
+- [A Little Gift](../items/books/a-little-gift.md)
+- [Attention Acolytes](../items/books/attention-acolytes.md)
+- [Balthazar's Notes](../items/books/balthazars-notes.md)
+- [Balthazar Personal Notes: 2](../items/books/balthazar-personal-notes-2.md)
+- [Balthazar Personal Notes: 3](../items/books/balthazar-personal-notes-3.md)
+- [Clasped Book (Moonrise Towers)](../items/books/clasped-book-moonrise-towers.md)
+- [Goblins: The Maglubiyet Gambit](../items/books/goblins-the-maglubiyet-gambit.md)
+- [Instructions from B](../items/books/instructions-from-b.md)
+- [Orders from B](../items/books/orders-from-b.md)
+- [Research Notes (Balthazar)](../items/books/research-notes-balthazar.md)
+- [Soul Cage Research](../items/books/soul-cage-research.md)
+- [Stained Book (Thorm Mausoleum)](../items/books/stained-book-thorm-mausoleum.md)
+- [Temple Map](../items/books/temple-map.md)
 
 ## Notes and References
 
@@ -513,7 +513,7 @@ In the Shadowfell:
 2. ↑ When speaking with Balthazar, there is a dialogue option to comment on how the party learned of a relic called the [Nightsong](aylin.md) in his notes. If mentioning his notes, Balthazar becomes agitated, calls the player character a thief, and demands that they give him a reason why he should not have his creations kill them on the spot.
 3. ↑ In conversation, it is possible to state how [Z'rell](zrell.md) sent the party to check on his progress. Balthazar answers that he has everything in hand and is *"in the midst of a grand strategy."* However, when commanding his minions and the party, he displays impatience with any delay.
 4. ↑ Balthazar's name (and ribs) were taken from the monk [Balthazar](https://forgottenrealms.fandom.com/wiki/Balthazar), a character from [Baldur's Gate II: Throne of Bhaal](https://baldursgate.fandom.com/wiki/Baldur%27s_Gate_II:_Throne_of_Bhaal).
-5. ↑ [Flesh](https://bg3.wiki/wiki/Flesh) cannot be healed by normal means (e.g., spells or potions). If Flesh is summoned by Balthazar's [bell](https://bg3.wiki/wiki/Summon_Golem_Bell) and is in, or enters, the state of [Corpulent Rage](https://bg3.wiki/wiki/Corpulent_Rage), it attacks the closest available target, including (former) allies. Therefore, if Flesh is in the state of rage when a combat encounter ends and the party return to Balthazar, he and his retinue immediately become hostile and attack the party.
+5. ↑ [Flesh](flesh.md) cannot be healed by normal means (e.g., spells or potions). If Flesh is summoned by Balthazar's [bell](../items/other/summon-golem-bell.md) and is in, or enters, the state of [Corpulent Rage](../features/actions/corpulent-rage.md), it attacks the closest available target, including (former) allies. Therefore, if Flesh is in the state of rage when a combat encounter ends and the party return to Balthazar, he and his retinue immediately become hostile and attack the party.
 6. ↑ This is cast as a unique Level 6 variant, only when confronted in the [Nightsong's Prison](https://bg3.wiki/wiki/Nightsong's_Prison), to reanimate an army of skeletons from the surrounding bones.
 7. ↑ This potion is only available if not used before by Balthazar.
 8. ↑ This bell is only available if not given to the party previously.

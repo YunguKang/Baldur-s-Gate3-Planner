@@ -38,33 +38,33 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Guisarmier](https://bg3.wiki/wiki/Flaming_Fist_Guisarmier)
+[Flaming Fist Guisarmier](flaming-fist-guisarmier.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -126,11 +126,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Explorer Difficulty Stats
 
@@ -188,11 +188,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Tactician Difficulty Stats
 
@@ -250,11 +250,11 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Phalanx Formation**](https://bg3.wiki/wiki/Phalanx_Formation)[Advantage](https://bg3.wiki/wiki/Advantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Phalanx Formation**](../features/passive/phalanx-formation.md)[Advantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) within 3 m (10 ft) of an ally with a shield who isn't [incapacitated](../conditions/incapacitated-condition.md).
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 
 ## Technical
 
@@ -278,7 +278,7 @@ Male
 
 `BG_Guard`
 
-**Fist 'Edge' Arensen** is a [human](https://bg3.wiki/wiki/Human) [fighter](https://bg3.wiki/wiki/Fighter) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He is located in the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist 'Edge' Arensen** is a [human](../races/human.md) [fighter](../classes/fighter.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). He is located in the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Do not fear the gallows! It is here to serve you - the people of Baldur's Gate. „
 
@@ -288,15 +288,15 @@ Male
 
 ### Act Three
 
-Arensen works as the executioner at the gallows outside the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks). He also acts as a towncrier, occasionally shouting out warnings and moral precepts to those nearby.
+Arensen works as the executioner at the gallows outside the [Basilisk Gate Barracks](../locations/basilisk-gate-barracks.md). He also acts as a towncrier, occasionally shouting out warnings and moral precepts to those nearby.
 
 Talking to Arensen and choosing different answers to his teachings provides minor approval from various companions (see below).
 
-If the party started the [Free Counsellor Florrick](https://bg3.wiki/wiki/Free_Counsellor_Florrick) quest by reading an [Execution Notice](https://bg3.wiki/wiki/Execution_Notice), and have no clues on counsellor's whereabouts, they can talk to Arensen and ask him about her. This option is only available in the dialogue when speaking to Arensen for the first time. However, each party member can talk to Arensen to get this information. Thus, it is possible to gain the approval points as well.
+If the party started the [Free Counsellor Florrick](../quests/free-counsellor-florrick.md) quest by reading an [Execution Notice](../items/books/execution-notice.md), and have no clues on counsellor's whereabouts, they can talk to Arensen and ask him about her. This option is only available in the dialogue when speaking to Arensen for the first time. However, each party member can talk to Arensen to get this information. Thus, it is possible to gain the approval points as well.
 
-If [Florrick](https://bg3.wiki/wiki/Florrick) is executed, Arensen completely agrees with the propaganda about her treason and, after [Gortash](https://bg3.wiki/wiki/Enver_Gortash) is defeated, ruefully concludes that the city's future is forfeit.
+If [Florrick](florrick.md) is executed, Arensen completely agrees with the propaganda about her treason and, after [Gortash](enver-gortash.md) is defeated, ruefully concludes that the city's future is forfeit.
 
-At some point during [Act Three](https://bg3.wiki/wiki/Act_Three) Arensen executes both [Durm Goroy](https://bg3.wiki/wiki/Durm_Goroy) and [Vince Torell](https://bg3.wiki/wiki/Vince_Torell) outside of the party's view; thereafter they show next to him hanging on the gallows.
+At some point during [Act Three](../quests/acts/act-three.md) Arensen executes both [Durm Goroy](durm-goroy.md) and [Vince Torell](vince-torell.md) outside of the party's view; thereafter they show next to him hanging on the gallows.
 
 ## Companion approval
 
@@ -314,13 +314,13 @@ The first time Arensen is spoken with, the interacting party member gets additio
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Halberd](https://bg3.wiki/wiki/Halberd)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Halberd](../equipment/weapons/halberd.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sweeping Attack](https://bg3.wiki/wiki/Sweeping_Attack) (Action + Superiority Die) – [Halberd](https://bg3.wiki/wiki/Halberd)
+[Sweeping Attack](../features/actions/sweeping-attack.md) (Action + Superiority Die) – [Halberd](../equipment/weapons/halberd.md)
 
 Swing your weapon in a rapid, sweeping arc to attack multiple enemies at once. Roll your superiority die for damage.
 
@@ -329,7 +329,7 @@ Swing your weapon in a rapid, sweeping arc to attack multiple enemies at once. R
 
 ### Notable loot
 
-- [Javelin](https://bg3.wiki/wiki/Javelin) - x2
+- [Javelin](../equipment/weapons/javelin.md) - x2
 
 ## Idle banter
 
@@ -340,7 +340,7 @@ Swing your weapon in a rapid, sweeping arc to attack multiple enemies at once. R
 -
   - **Arensen**: But should you threaten that order, we will not hesitate to strike you down.
 -
-  - **Arensen**: So heed my words, troublemakers and wrongdoers - the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) are coming for you.
+  - **Arensen**: So heed my words, troublemakers and wrongdoers - the [Flaming Fist](../lore/flaming-fist.md) are coming for you.
 
 [2]
 

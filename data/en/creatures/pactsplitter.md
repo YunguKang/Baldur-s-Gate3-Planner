@@ -27,25 +27,25 @@ Countermeasure: Warlock
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Class
 
-[Warlock](https://bg3.wiki/wiki/Warlock)
+[Warlock](../classes/warlock.md)
 
 - Balanced
 - Explorer
@@ -91,16 +91,16 @@ Countermeasure: Warlock
 
 ## Conditions
 
-- [**Mirror Image**](https://bg3.wiki/wiki/Mirror_Image_(condition))[Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 3. Removed after evading an attack.
-- [**Second Mirror Image**](https://bg3.wiki/wiki/Second_Mirror_Image)[Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 3. Removed after evading an attack.
-- [**Third Mirror Image**](https://bg3.wiki/wiki/Third_Mirror_Image)[Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 3. Removed after evading an attack.
+- [**Mirror Image**](../conditions/mirror-image-condition.md)[Armour Class](../core-rules/armour-class.md) increased by 3. Removed after evading an attack.
+- [**Second Mirror Image**](../conditions/second-mirror-image.md)[Armour Class](../core-rules/armour-class.md) increased by 3. Removed after evading an attack.
+- [**Third Mirror Image**](../conditions/third-mirror-image.md)[Armour Class](../core-rules/armour-class.md) increased by 3. Removed after evading an attack.
 
 ## Features
 
-- [**Agonising Blast**](https://bg3.wiki/wiki/Agonising_Blast)[Charisma](https://bg3.wiki/wiki/Charisma) modifier added to [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) damage.
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Backlash**](https://bg3.wiki/wiki/Psionic_Backlash)When an enemy casts a spell, can use a [reaction](https://bg3.wiki/wiki/Reaction) to deal 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) per spell level.
+- [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Backlash**](../features/illithid-powers/psionic-backlash.md)When an enemy casts a spell, can use a [reaction](../core-rules/resources.md) to deal 1d4 [Psychic](../core-rules/damage-types/psychic.md) per spell level.
 
 ## Explorer Difficulty Stats
 
@@ -142,16 +142,16 @@ Countermeasure: Warlock
 
 ## Conditions
 
-- [**Mirror Image**](https://bg3.wiki/wiki/Mirror_Image_(condition))[Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 3. Removed after evading an attack.
-- [**Second Mirror Image**](https://bg3.wiki/wiki/Second_Mirror_Image)[Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 3. Removed after evading an attack.
-- [**Third Mirror Image**](https://bg3.wiki/wiki/Third_Mirror_Image)[Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 3. Removed after evading an attack.
+- [**Mirror Image**](../conditions/mirror-image-condition.md)[Armour Class](../core-rules/armour-class.md) increased by 3. Removed after evading an attack.
+- [**Second Mirror Image**](../conditions/second-mirror-image.md)[Armour Class](../core-rules/armour-class.md) increased by 3. Removed after evading an attack.
+- [**Third Mirror Image**](../conditions/third-mirror-image.md)[Armour Class](../core-rules/armour-class.md) increased by 3. Removed after evading an attack.
 
 ## Features
 
-- [**Agonising Blast**](https://bg3.wiki/wiki/Agonising_Blast)[Charisma](https://bg3.wiki/wiki/Charisma) modifier added to [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) damage.
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Backlash**](https://bg3.wiki/wiki/Psionic_Backlash)When an enemy casts a spell, can use a [reaction](https://bg3.wiki/wiki/Reaction) to deal 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) per spell level.
+- [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Backlash**](../features/illithid-powers/psionic-backlash.md)When an enemy casts a spell, can use a [reaction](../core-rules/resources.md) to deal 1d4 [Psychic](../core-rules/damage-types/psychic.md) per spell level.
 
 ## Tactician Difficulty Stats
 
@@ -193,16 +193,16 @@ Countermeasure: Warlock
 
 ## Conditions
 
-- [**Mirror Image**](https://bg3.wiki/wiki/Mirror_Image_(condition))[Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 3. Removed after evading an attack.
-- [**Second Mirror Image**](https://bg3.wiki/wiki/Second_Mirror_Image)[Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 3. Removed after evading an attack.
-- [**Third Mirror Image**](https://bg3.wiki/wiki/Third_Mirror_Image)[Armour Class](https://bg3.wiki/wiki/Armour_Class) increased by 3. Removed after evading an attack.
+- [**Mirror Image**](../conditions/mirror-image-condition.md)[Armour Class](../core-rules/armour-class.md) increased by 3. Removed after evading an attack.
+- [**Second Mirror Image**](../conditions/second-mirror-image.md)[Armour Class](../core-rules/armour-class.md) increased by 3. Removed after evading an attack.
+- [**Third Mirror Image**](../conditions/third-mirror-image.md)[Armour Class](../core-rules/armour-class.md) increased by 3. Removed after evading an attack.
 
 ## Features
 
-- [**Agonising Blast**](https://bg3.wiki/wiki/Agonising_Blast)[Charisma](https://bg3.wiki/wiki/Charisma) modifier added to [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) damage.
-- [**Devil's Sight**](https://bg3.wiki/wiki/Devil%27s_Sight)Can see in the dark, including magical darkness, up to 24 m (80 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Backlash**](https://bg3.wiki/wiki/Psionic_Backlash)When an enemy casts a spell, can use a [reaction](https://bg3.wiki/wiki/Reaction) to deal 1d4 [Psychic](https://bg3.wiki/wiki/Psychic) per spell level.
+- [**Agonising Blast**](../features/passive/agonising-blast.md)[Charisma](../core-rules/abilities/charisma.md) modifier added to [Eldritch Blast](../spells/level-0/eldritch-blast.md) damage.
+- [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Backlash**](../features/illithid-powers/psionic-backlash.md)When an enemy casts a spell, can use a [reaction](../core-rules/resources.md) to deal 1d4 [Psychic](../core-rules/damage-types/psychic.md) per spell level.
 
 ## Technical
 
@@ -218,46 +218,46 @@ Countermeasure: Warlock
 
 `KillerReplica_Warlock`
 
-**Pactsplitter** is a hostile [Countermeasure](https://bg3.wiki/wiki/Countermeasure) Aberration in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Pactsplitter** is a hostile [Countermeasure](countermeasure.md) Aberration in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Involvement
 
-Pactsplitter may appear during the fight [Atop the Netherbrain](https://bg3.wiki/wiki/Confront_the_Elder_Brain#Atop_the_Netherbrain) if the party side with [the Emperor](https://bg3.wiki/wiki/The_Emperor) and a [Warlock](https://bg3.wiki/wiki/Warlock) is present.
+Pactsplitter may appear during the fight [Atop the Netherbrain](../quests/confront-the-elder-brain.md) if the party side with [the Emperor](the-emperor.md) and a [Warlock](../classes/warlock.md) is present.
 
 ## Combat
 
 ### Attacks and actions
 
-[Banishing Smite (Melee)](https://bg3.wiki/wiki/Banishing_Smite_(Melee)) (Action + Bonus Action + Level 5 Spell Slot)
+[Banishing Smite (Melee)](../spells/level-5/banishing-smite-melee.md) (Action + Bonus Action + Level 5 Spell Slot)
 
-Possibly [Banish](https://bg3.wiki/wiki/Banished) your target to another plane of existence.
+Possibly [Banish](../conditions/banished.md) your target to another plane of existence.
 
 - Range: Normal weapon range
 
-[Blindness](https://bg3.wiki/wiki/Blindness) (Action + Level 2 Spell Slot)
+[Blindness](../spells/level-2/blindness.md) (Action + Level 2 Spell Slot)
 
-[Blind](https://bg3.wiki/wiki/Blindness_(condition)) a creature. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage) and the foe attacks with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+[Blind](../conditions/blindness-condition.md) a creature. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md) and the foe attacks with [Disadvantage](../core-rules/advantage.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Hypnotic Pattern](https://bg3.wiki/wiki/Hypnotic_Pattern) (Action + Level 3 Spell Slot)
+[Hypnotic Pattern](../spells/level-3/hypnotic-pattern.md) (Action + Level 3 Spell Slot)
 
-[Hypnotise](https://bg3.wiki/wiki/Hypnotised) creatures that can see the pattern. They cannot attack you. They cannot move nor act.
+[Hypnotise](../conditions/hypnotised.md) creatures that can see the pattern. They cannot attack you. They cannot move nor act.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 9 m (30 ft) Radius
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Rapier +2](https://bg3.wiki/wiki/Rapier_%2B2)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Rapier +2](../equipment/weapons/rapier-plus-2.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
@@ -265,8 +265,8 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 ### Loot
 
-- [Rapier +2](https://bg3.wiki/wiki/Rapier_%2B2)
+- [Rapier +2](../equipment/weapons/rapier-plus-2.md)
 
 ## Notes
 
-- The Pactsplitter starts combat with 3 [Mirror Images](https://bg3.wiki/wiki/Mirror_Image_(condition)).
+- The Pactsplitter starts combat with 3 [Mirror Images](../conditions/mirror-image-condition.md).

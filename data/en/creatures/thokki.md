@@ -38,15 +38,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
@@ -100,9 +100,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,9 +148,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -196,9 +196,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -222,7 +222,7 @@ Female
 
 `BG_Commoner`
 
-**Thokki** is a retired [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) reminiscing with other retirees in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Thokki** is a retired [Flaming Fist](../lore/flaming-fist.md) reminiscing with other retirees in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Sorry, pal. Table here's reserved for retired Fists only. Veteran perk, you understand. „
 
@@ -232,14 +232,14 @@ Female
 
 ### Act Three
 
-Thokki is in [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) discussing the state of the Flaming Fists with [Avourel](https://bg3.wiki/wiki/Avourel), [Eldaernth](https://bg3.wiki/wiki/Eldaernth), and [Vistra](https://bg3.wiki/wiki/Vistra).
+Thokki is in [Bloomridge Park](../locations/bloomridge-park.md) discussing the state of the Flaming Fists with [Avourel](avourel.md), [Eldaernth](eldaernth.md), and [Vistra](vistra.md).
 
 ## Idle banter
 
 [1]
 
 -
-  - **Vistra**: '[Absolute](https://bg3.wiki/wiki/Absolute)' this... 'end of the world' that... These young folk've *no* idea how good they've got it.
+  - **Vistra**: '[Absolute](../unsorted/absolute.md)' this... 'end of the world' that... These young folk've *no* idea how good they've got it.
 -
   - **Eldaernth**: Come off it, Vistra. You've been doing this same rant for years.
 -
@@ -254,7 +254,7 @@ Thokki is in [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) discussing
 -
   - **Vistra**: What d'you mean?
 -
-  - **Eldaernth**: You telling me you'd have refused the [Steel Watch's](https://bg3.wiki/wiki/Steel_Watcher) help on Returning Day a decade ago?
+  - **Eldaernth**: You telling me you'd have refused the [Steel Watch's](../races/steel-watcher.md) help on Returning Day a decade ago?
 -
   - **Vistra**: You'll, uh... remind me?
 -
@@ -303,7 +303,7 @@ Thokki is in [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) discussing
 -
   - **Vistra**: You're right, you're right. We Fists had to *proper* fight back then. We knew how to watch each other's backs.
 -
-  - **Eldaernth**: [Helm](https://bg3.wiki/wiki/Helm_(deity)) give me *strength.*
+  - **Eldaernth**: [Helm](helm-deity.md) give me *strength.*
 
 [1]
 

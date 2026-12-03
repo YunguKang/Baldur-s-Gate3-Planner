@@ -186,8 +186,8 @@ Cover more distance this turn: double your [Movement Speed](../core-rules/resour
 
 ### Loot
 
-- [Leg of Mutton](https://bg3.wiki/wiki/Leg_of_Mutton)
+- [Leg of Mutton](../items/consumables/leg-of-mutton.md)
 
 ## Notable Sheep
 
-- [Harvard Willoughby (Nature's Vengeance)](https://bg3.wiki/wiki/Harvard_Willoughby_(Nature's_Vengeance))
+- [Harvard Willoughby (Nature's Vengeance)](harvard-willoughby-natures-vengeance.md)

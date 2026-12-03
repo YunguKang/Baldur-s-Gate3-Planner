@@ -28,7 +28,7 @@ wiki_categories:
 
 # Korrilla Hearthflame
 
-| Overview | [Transcript](https://bg3.wiki/wiki/Korrilla_Hearthflame/Transcript) |
+| Overview | [Transcript](../meta/korrilla-hearthflame-transcript.md) |
 |---|---|
 
 ## Korrilla
@@ -216,7 +216,7 @@ Raphael's Familiar
 
 `GLO_Warlock_Korilla`
 
-**Korrilla Hearthflame** is a [gold dwarven](../races/dwarf.md) agent of [Raphael's](https://bg3.wiki/wiki/Raphael). She can be encountered briefly in [Act One](../quests/acts/act-one.md) and [Act Two](../quests/acts/act-two.md). She later moves to [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress), the [House of Hope](../locations/house-of-hope.md) and potentially in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) during [Act Three](../quests/acts/act-three.md).
+**Korrilla Hearthflame** is a [gold dwarven](../races/dwarf.md) agent of [Raphael's](raphael.md). She can be encountered briefly in [Act One](../quests/acts/act-one.md) and [Act Two](../quests/acts/act-two.md). She later moves to [Sharess' Caress](../locations/sharess-caress.md), the [House of Hope](../locations/house-of-hope.md) and potentially in the [Elfsong Tavern](../locations/elfsong-tavern.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Tr-tread carefully. You are still necessary. „
 
@@ -224,29 +224,29 @@ Raphael's Familiar
 
 ## Involvement
 
-Korrilla's behavior during [Act One](../quests/acts/act-one.md) and [Act Two](../quests/acts/act-two.md) is not typical of most characters in Baldur's Gate 3, due to her nature as an agent of [Raphael](https://bg3.wiki/wiki/Raphael). If she spots a party member getting too close to her, she disappears, with the player character making a remark about a 'bizarre' smell of sulphur. If a party member gets close enough without being detected, they can [pickpocket](../core-rules/stealing.md) her for some common items and a small amount of gold, or trigger two lines of dialogue before she disappears. *"You and I will have time aplenty to speak - but not tonight. This night is one of celebration - enjoy it while you can."*
+Korrilla's behavior during [Act One](../quests/acts/act-one.md) and [Act Two](../quests/acts/act-two.md) is not typical of most characters in Baldur's Gate 3, due to her nature as an agent of [Raphael](raphael.md). If she spots a party member getting too close to her, she disappears, with the player character making a remark about a 'bizarre' smell of sulphur. If a party member gets close enough without being detected, they can [pickpocket](../core-rules/stealing.md) her for some common items and a small amount of gold, or trigger two lines of dialogue before she disappears. *"You and I will have time aplenty to speak - but not tonight. This night is one of celebration - enjoy it while you can."*
 
 ### Act One
 
-If [Gut](gut.md) captures the party, Korrilla appears and kills the Goblin Priestess and her ogre guard [Polma](https://bg3.wiki/wiki/Polma). She then frees the party and reveals that Raphael sent her. Korrilla then tells the party to watch their back, as Raphael will not always be around to save them.
+If [Gut](gut.md) captures the party, Korrilla appears and kills the Goblin Priestess and her ogre guard [Polma](polma.md). She then frees the party and reveals that Raphael sent her. Korrilla then tells the party to watch their back, as Raphael will not always be around to save them.
 
-Regardless of potential interactions with Korrilla before, she can briefly be found at the [Campsite](../locations/campsite.md), during the [celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration) at camp after completing [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees). Shortly after the celebration starts, Korrilla teleports to the shoreline of the camp, to a spot between where Wyll and any hirelings hang out during the party. If the player character stands too close to her teleport location, she immediately disappears and sneaks towards the spot where [Gale](https://bg3.wiki/wiki/Gale) is camped; a party member can briefly interact with her, before she disappears again.
+Regardless of potential interactions with Korrilla before, she can briefly be found at the [Campsite](../locations/campsite.md), during the [celebration](../locations/tiefling-refugee-celebration.md) at camp after completing [Save the Refugees](../quests/save-the-refugees.md). Shortly after the celebration starts, Korrilla teleports to the shoreline of the camp, to a spot between where Wyll and any hirelings hang out during the party. If the player character stands too close to her teleport location, she immediately disappears and sneaks towards the spot where [Gale](gale.md) is camped; a party member can briefly interact with her, before she disappears again.
 
 ### Act Two
 
-Korrilla can briefly be seen spying on the party at the gates of the [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild). She teleports away quickly when the party gets too near. It is possible to trigger a brief dialogue if at least one party member is fast enough. She teleports away if the party attempts to attack, preventing all damage.
+Korrilla can briefly be seen spying on the party at the gates of the [Mason's Guild](../locations/masons-guild.md). She teleports away quickly when the party gets too near. It is possible to trigger a brief dialogue if at least one party member is fast enough. She teleports away if the party attempts to attack, preventing all damage.
 
 ### Act Three
 
-She can be spotted and briefly spoken with in the [Circus of the Last Days](../locations/circus-of-the-last-days.md), between the tents near [Lucretious](https://bg3.wiki/wiki/Lucretious) and [Popper](https://bg3.wiki/wiki/Popper). Later on, the party can finally encounter her on the ground floor of [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress), her only relatively permanent location. After explaining her role under Raphael, she informs the party that Raphael is expecting them upstairs.
+She can be spotted and briefly spoken with in the [Circus of the Last Days](../locations/circus-of-the-last-days.md), between the tents near [Lucretious](lucretious.md) and [Popper](popper.md). Later on, the party can finally encounter her on the ground floor of [Sharess' Caress](../locations/sharess-caress.md), her only relatively permanent location. After explaining her role under Raphael, she informs the party that Raphael is expecting them upstairs.
 
-If the contract is signed and she is not spoken with again in Sharess' Caress, Korilla shows up in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) and inquires about the meeting with Raphael.
+If the contract is signed and she is not spoken with again in Sharess' Caress, Korilla shows up in the [Elfsong Tavern](../locations/elfsong-tavern.md) and inquires about the meeting with Raphael.
 
-If the party enters the [House of Hope](../locations/house-of-hope.md), she can be found next to the [Archivist](https://bg3.wiki/wiki/Archivist) in the Archive. Korrilla provides some background information on her sister, [Hope](hope.md), explaining that Raphael once offered both of them to serve him, but Korilla only continues to do so because Hope remains imprisoned and tortured for refusing. After the conversation, Korrilla teleports away.
+If the party enters the [House of Hope](../locations/house-of-hope.md), she can be found next to the [Archivist](archivist.md) in the Archive. Korrilla provides some background information on her sister, [Hope](hope.md), explaining that Raphael once offered both of them to serve him, but Korilla only continues to do so because Hope remains imprisoned and tortured for refusing. After the conversation, Korrilla teleports away.
 
-If the party steals the [Orphic Hammer](../equipment/weapons/orphic-hammer.md) and attempts to leave the House of Hope, then Korrilla appears alongside Raphael and [Yurgir](https://bg3.wiki/wiki/Yurgir) to stop them. She can be asked to betray Raphael but refuses and has no dialogue check to be convinced otherwise.
+If the party steals the [Orphic Hammer](../equipment/weapons/orphic-hammer.md) and attempts to leave the House of Hope, then Korrilla appears alongside Raphael and [Yurgir](yurgir.md) to stop them. She can be asked to betray Raphael but refuses and has no dialogue check to be convinced otherwise.
 
-Her low level and hit points make it easy to kill her, prompting Hope to mourn her sister when the fight is over. Recruiting Yurgir makes this more likely, as he cannot be controlled and is likely to involve and / or target her with sweeping area attacks. It is possible to minimize her risk of death by knocking her out with [Non-Lethal Attacks](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks) or other means of crowd control. In this case, Hope will be happy if Korrilla survives.
+Her low level and hit points make it easy to kill her, prompting Hope to mourn her sister when the fight is over. Recruiting Yurgir makes this more likely, as he cannot be controlled and is likely to involve and / or target her with sweeping area attacks. It is possible to minimize her risk of death by knocking her out with [Non-Lethal Attacks](../features/passive/toggle-non-lethal-attacks.md) or other means of crowd control. In this case, Hope will be happy if Korrilla survives.
 
 ## Combat
 
@@ -288,26 +288,26 @@ Link yourself to a target with a bolt of lightning. Deal an additional 1d12 [Lig
 ### Loot
 
 - [Quarterstaff](../equipment/weapons/quarterstaff.md)
-- [Report for Raphael](https://bg3.wiki/wiki/Report_for_Raphael)
+- [Report for Raphael](../items/books/report-for-raphael.md)
 - [Simple Robe](../equipment/armour/simple-robe.md)
 
 ## Idle banter
 
-At the [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress) while standing at the bar near [Hoots Hooligan](https://bg3.wiki/wiki/Hoots_Hooligan).
+At the [Sharess' Caress](../locations/sharess-caress.md) while standing at the bar near [Hoots Hooligan](hoots-hooligan.md).
 
 [1]
 
 -
   - **Korrilla**: PHEW! A blast straight to the heart, was that one.
 -
-  - **Hoots Hooligan**: You know, I was an [artificer](https://bg3.wiki/wiki/Artificer) in another life.
+  - **Hoots Hooligan**: You know, I was an [artificer](../lore/artificer.md) in another life.
 -
   - **Korrilla**: Much better to make drinks - you're a true talent.
 
 [1]
 
 -
-  - **Korrilla**: Hoots, please, just make the drinks. I'm not telling you about [Raphael's](https://bg3.wiki/wiki/Raphael) sex life.
+  - **Korrilla**: Hoots, please, just make the drinks. I'm not telling you about [Raphael's](raphael.md) sex life.
 -
   - **Hoots Hooligan**: Someone with all the power of the [Nine Hells](../locations/nine-hells.md)... He must have brought so many to their knees...
 -
@@ -320,22 +320,22 @@ At the [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress) while standing a
 -
   - **Korrilla**: Oh, I don't think this kind of establishment is *quite* to his taste.
 -
-  - **Hoots Hooligan**: Our [Nym](https://bg3.wiki/wiki/Nym_Orlith) is rather refined, but I suppose not nearly enough for him.
+  - **Hoots Hooligan**: Our [Nym](nym-orlith.md) is rather refined, but I suppose not nearly enough for him.
 
 ## Related Quests
 
-- [Deal with the Devil](https://bg3.wiki/wiki/Deal_with_the_Devil)
-  - [Escape the Deal](https://bg3.wiki/wiki/Escape_the_Deal)
-  - [Fulfill the Deal](https://bg3.wiki/wiki/Fulfill_the_Deal)
+- [Deal with the Devil](../quests/deal-with-the-devil.md)
+  - [Escape the Deal](../quests/escape-the-deal.md)
+  - [Fulfill the Deal](../quests/fulfill-the-deal.md)
 
 ## Related Literature
 
-- [Helsik's Diary](https://bg3.wiki/wiki/Helsik's_Diary)
-- [Report for Raphael](https://bg3.wiki/wiki/Report_for_Raphael)
-- [Taming Hope: Part One](https://bg3.wiki/wiki/Taming_Hope:_Part_One)
-- [Taming Hope: Part Two](https://bg3.wiki/wiki/Taming_Hope:_Part_Two)
-- [Taming Hope: Part Three](https://bg3.wiki/wiki/Taming_Hope:_Part_Three)
-- [The Nautiloid Adventurers](https://bg3.wiki/wiki/The_Nautiloid_Adventurers)
+- [Helsik's Diary](../items/books/helsiks-diary.md)
+- [Report for Raphael](../items/books/report-for-raphael.md)
+- [Taming Hope: Part One](../items/books/taming-hope-part-one.md)
+- [Taming Hope: Part Two](../items/books/taming-hope-part-two.md)
+- [Taming Hope: Part Three](../items/books/taming-hope-part-three.md)
+- [The Nautiloid Adventurers](../items/books/the-nautiloid-adventurers.md)
 
 ## Notes and references
 

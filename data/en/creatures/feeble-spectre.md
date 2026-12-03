@@ -42,11 +42,11 @@ wiki_categories:
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 - Balanced
 - Explorer
@@ -96,10 +96,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -145,10 +145,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -194,10 +194,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -213,24 +213,24 @@ wiki_categories:
 
 `AccursedSpectre_Feeble_Summon`
 
-**Feeble Spectre** is a type of undead created using the reaction [Accursed Spectre](https://bg3.wiki/wiki/Accursed_Spectre_(reaction)), exclusive to [The Hexblade](https://bg3.wiki/wiki/The_Hexblade) warlocks. This kind of spectre is created when killing a [Tiny](https://bg3.wiki/wiki/Tiny) or [Small](https://bg3.wiki/wiki/Small) creature.
+**Feeble Spectre** is a type of undead created using the reaction [Accursed Spectre](../features/actions/accursed-spectre-reaction.md), exclusive to [The Hexblade](../classes/subclasses/the-hexblade.md) warlocks. This kind of spectre is created when killing a [Tiny](https://bg3.wiki/wiki/Tiny) or [Small](../core-rules/creature-size.md) creature.
 
 ## Combat
 
-Feeble Spectres use Strength for their attack rolls and Charisma for their [spell save DC](https://bg3.wiki/wiki/Spell_save_DC). Note that this is the Charisma of the spectre itself, not the Charisma of the Hexblade which summoned it. This gives a DC of 11 for [Pluck Soul](https://bg3.wiki/wiki/Pluck_Soul) and an attack roll modifier of +3 for [Right Behind You](https://bg3.wiki/wiki/Right_Behind_You).
+Feeble Spectres use Strength for their attack rolls and Charisma for their [spell save DC](../core-rules/dice-rolls.md). Note that this is the Charisma of the spectre itself, not the Charisma of the Hexblade which summoned it. This gives a DC of 11 for [Pluck Soul](../features/actions/pluck-soul.md) and an attack roll modifier of +3 for [Right Behind You](../features/actions/right-behind-you.md).
 
 On Tactician difficulty and above, the DC is increased to 13 and the and the attack roll modifier to +5.
 
 ### Attacks and actions
 
-[Pluck Soul](https://bg3.wiki/wiki/Pluck_Soul) (Action)
+[Pluck Soul](../features/actions/pluck-soul.md) (Action)
 
 Pull your warlock's enemy towards you up to 5 m (17 ft).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Right Behind You](https://bg3.wiki/wiki/Right_Behind_You) (Reaction)
+[Right Behind You](../features/actions/right-behind-you.md) (Reaction)
 
 Materialise next to your summoner's victim.
 

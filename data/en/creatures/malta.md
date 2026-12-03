@@ -30,7 +30,7 @@ wiki_categories:
 
 ### Hometown
 
-[Lower City](https://bg3.wiki/wiki/Lower_City), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Lower City](../locations/lower-city.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
@@ -40,11 +40,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Cat](https://bg3.wiki/wiki/Cat)
+[Cat](../races/cat.md)
 
 - Balanced
 - Explorer
@@ -102,9 +102,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -158,9 +158,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -214,9 +214,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -240,7 +240,7 @@ wiki_categories:
 
 `None`
 
-**Malta**[1] is a medium haired red and white [Cat](https://bg3.wiki/wiki/Cat) with green eyes in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Malta**[1] is a medium haired red and white [Cat](../races/cat.md) with green eyes in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ It was just another day in the city of lies. Baldur's Gate - where the people begged for justice until they starved. Two heroes were fated to cross paths that day. Their eyes met. Destiny was calling... „
 
@@ -250,7 +250,7 @@ wiki_categories:
 
 ### Act Three
 
-Malta is near the Lower City Central Wall waypoint, in the alley behind the Central Watch Tower. Despite his bravado, he does not join the party. A party member can speak with Malta using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals). Along with [Myshka](https://bg3.wiki/wiki/Myshka) and [Barsik](https://bg3.wiki/wiki/Barsik), he is one of three different cats located near [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) who can be asked to keep [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) company if [Baelen Bonecloak](https://bg3.wiki/wiki/Baelen_Bonecloak) died in [Act One](https://bg3.wiki/wiki/Act_One), and the party has spoken to her about how she feels lonely without him.
+Malta is near the Lower City Central Wall waypoint, in the alley behind the Central Watch Tower. Despite his bravado, he does not join the party. A party member can speak with Malta using [Speak with Animals](../spells/level-1/speak-with-animals.md). Along with [Myshka](myshka.md) and [Barsik](barsik.md), he is one of three different cats located near [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md) who can be asked to keep [Derryth Bonecloak](derryth-bonecloak.md) company if [Baelen Bonecloak](baelen-bonecloak.md) died in [Act One](../quests/acts/act-one.md), and the party has spoken to her about how she feels lonely without him.
 
 ## Dialogue
 

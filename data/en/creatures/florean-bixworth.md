@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Male
 
 `None`
 
-**Florean Bixworth** is being interrogated in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Florean Bixworth** is being interrogated in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ I suppose you think we're working for the Absolute too? „
 
@@ -220,14 +220,14 @@ Male
 
 ### Act Three
 
-If the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) is intact, Florean and [Drongo Bixworth](https://bg3.wiki/wiki/Drongo_Bixworth) can be encountered at [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) being interrogated by [Fist Elthira Gossen](https://bg3.wiki/wiki/Elthira_Gossen).
+If the [Steel Watch Foundry](../locations/steel-watch-foundry.md) is intact, Florean and [Drongo Bixworth](drongo-bixworth.md) can be encountered at [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md) being interrogated by [Fist Elthira Gossen](elthira-gossen.md).
 
 ## Idle banter
 
 [1]
 
 -
-  - **Florean Bixworth**: Look, we've got nothing to do with the [Absolute](https://bg3.wiki/wiki/Absolute).
+  - **Florean Bixworth**: Look, we've got nothing to do with the [Absolute](../unsorted/absolute.md).
 -
   - **Fist Elthira Gossen**: I wouldn't expect you to admit your nefarious allegiance. You lot are sworn to secrecy, aren't you?
 -
@@ -260,7 +260,7 @@ If the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) is intac
 [1]
 
 -
-  - **Fist Elthira Gossen**: What, Lord Gortash is dead, and all you've got to do is stand around and stare? Looks suspicious, I think. *(If [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) is killed)*
+  - **Fist Elthira Gossen**: What, Lord Gortash is dead, and all you've got to do is stand around and stare? Looks suspicious, I think. *(If [Enver Gortash](enver-gortash.md) is killed)*
 -
   - **Florean Bixworth**: Suspicious? What? How? I don't even know what that means.
 -

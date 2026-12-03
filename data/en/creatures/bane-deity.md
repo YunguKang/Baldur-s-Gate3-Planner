@@ -40,15 +40,15 @@ Lord of Darkness
 
 ### Faction
 
-[Dead Three](https://bg3.wiki/wiki/Dead_Three) & [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Dead Three](../lore/deities/dead-three.md) & [Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
-**Bane**, also known as the Lord of Darkness, is the [god](https://bg3.wiki/wiki/God) of tyranny, hate, strife, and a member of the [Dead Three](https://bg3.wiki/wiki/Dead_Three). He is associated with the domains of Order and [War](https://bg3.wiki/wiki/War_Domain). Bane cannot be the deity of a player character [Cleric](https://bg3.wiki/wiki/Cleric).
+**Bane**, also known as the Lord of Darkness, is the [god](../lore/deities.md) of tyranny, hate, strife, and a member of the [Dead Three](../lore/deities/dead-three.md). He is associated with the domains of Order and [War](../classes/subclasses/war-domain.md). Bane cannot be the deity of a player character [Cleric](../classes/cleric.md).
 
 > “ I am Bane, The Black Lord. I am the Ultimate Tyrant. I am Fear, I am Hate. „
 
@@ -58,92 +58,92 @@ Lord of Darkness
 
 ### Act Two
 
-[Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) is revealed to be Bane's Chosen. In the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) underneath [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), Gortash is accompanied by [Orin the Red](https://bg3.wiki/wiki/Orin) and [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm). It is discovered that the Dead Three – Bane, [Bhaal](https://bg3.wiki/wiki/Bhaal), and [Myrkul](https://bg3.wiki/wiki/Myrkul) – have once again formed an alliance to have their chosen create the Cult of the Absolute. Using his [Netherstone](https://bg3.wiki/wiki/Gortash%27s_Netherstone), the Edict of Bane, Gortash issues the order to the [Netherbrain](https://bg3.wiki/wiki/Netherbrain) to march the Absolute's armies on [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+[Enver Gortash](enver-gortash.md) is revealed to be Bane's Chosen. In the [Mind Flayer Colony](../locations/mind-flayer-colony.md) underneath [Moonrise Towers](../locations/moonrise-towers.md), Gortash is accompanied by [Orin the Red](orin.md) and [Ketheric Thorm](ketheric-thorm.md). It is discovered that the Dead Three – Bane, [Bhaal](bhaal.md), and [Myrkul](myrkul.md) – have once again formed an alliance to have their chosen create the Cult of the Absolute. Using his [Netherstone](../items/other/gortashs-netherstone.md), the Edict of Bane, Gortash issues the order to the [Netherbrain](the-netherbrain.md) to march the Absolute's armies on [Baldur's Gate](../locations/baldurs-gate.md).
 
 ### Act Three
 
-If Enver Gortash is fought, he can call to Bane for aid. If called, Bane transforms Gortash into the [Avatar of Tyranny](https://bg3.wiki/wiki/Avatar_of_Tyranny). If [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) is used on Enver Gortash, Bane responds in his stead – stating that Gortash's soul is now suffering at his hands for failing him.
+If Enver Gortash is fought, he can call to Bane for aid. If called, Bane transforms Gortash into the [Avatar of Tyranny](../conditions/avatar-of-tyranny.md). If [Speak with Dead](../spells/level-3/speak-with-dead.md) is used on Enver Gortash, Bane responds in his stead – stating that Gortash's soul is now suffering at his hands for failing him.
 
 ## Cult of Bane
 
 Ranks in the cult from highest to lowest:
 
-- [Black Gauntlet of Bane](https://bg3.wiki/wiki/Black_Gauntlet_of_Bane)
-- [Iron Consul of Bane](https://bg3.wiki/wiki/Iron_Consul_of_Bane)
-- [Fist of Bane](https://bg3.wiki/wiki/Fist_of_Bane)
+- [Black Gauntlet of Bane](black-gauntlet-of-bane.md)
+- [Iron Consul of Bane](iron-consul-of-bane.md)
+- [Fist of Bane](fist-of-bane.md)
 
 ## Related items
 
-- [Servitor of the Black Hand Gloves](https://bg3.wiki/wiki/Servitor_of_the_Black_Hand_Gloves)
-- [Shining Staver-of-Skulls](https://bg3.wiki/wiki/Shining_Staver-of-Skulls)
+- [Servitor of the Black Hand Gloves](../equipment/handwear/servitor-of-the-black-hand-gloves.md)
+- [Shining Staver-of-Skulls](../equipment/weapons/shining-staver-of-skulls.md)
 
 ## Related literature
 
-- [A is for Azuth, and other Gods II](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_II)
-- [Accelerated Grand Design](https://bg3.wiki/wiki/Accelerated_Grand_Design)
-- [Bane's Book of Admonitions](https://bg3.wiki/wiki/Bane%27s_Book_of_Admonitions)
-- [Banite Request Form](https://bg3.wiki/wiki/Banite_Request_Form)
-- [Curfew (Confidential Orders)](https://bg3.wiki/wiki/Curfew_(Confidential_Orders))
-- [Death & Divinity: A Godly Guide](https://bg3.wiki/wiki/Death_%26_Divinity:_A_Godly_Guide)
-- [On the Origins of the Zhentarim](https://bg3.wiki/wiki/On_the_Origins_of_the_Zhentarim)
-- [Rives' Failures as a Banite](https://bg3.wiki/wiki/Rives%27_Failures_as_a_Banite)
+- [A is for Azuth, and other Gods II](../items/books/a-is-for-azuth-and-other-gods-ii.md)
+- [Accelerated Grand Design](../items/books/accelerated-grand-design.md)
+- [Bane's Book of Admonitions](../items/books/banes-book-of-admonitions.md)
+- [Banite Request Form](../items/books/banite-request-form.md)
+- [Curfew (Confidential Orders)](../items/books/curfew-confidential-orders.md)
+- [Death & Divinity: A Godly Guide](../items/books/death-and-divinity-a-godly-guide.md)
+- [On the Origins of the Zhentarim](../items/books/on-the-origins-of-the-zhentarim.md)
+- [Rives' Failures as a Banite](../items/books/rives-failures-as-a-banite.md)
 
 ## Related characters
 
-- [Avery Sonshal](https://bg3.wiki/wiki/Avery_Sonshal)
-- [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
-- [Limeburn Sphagwood](https://bg3.wiki/wiki/Limeburn_Sphagwood)
-- [Norffe](https://bg3.wiki/wiki/Norffe)
-- [Tamara](https://bg3.wiki/wiki/Tamara)
-- [Tomboldt the Pallid](https://bg3.wiki/wiki/Tomboldt_the_Pallid)
+- [Avery Sonshal](avery-sonshal.md)
+- [Enver Gortash](enver-gortash.md)
+- [Limeburn Sphagwood](limeburn-sphagwood.md)
+- [Norffe](norffe.md)
+- [Tamara](tamara.md)
+- [Tomboldt the Pallid](tomboldt-the-pallid.md)
 
 ### Black Gauntlets
 
-- [Aischa](https://bg3.wiki/wiki/Aischa)
-- [Borri Paver](https://bg3.wiki/wiki/Borri_Paver)
-- [Greyward](https://bg3.wiki/wiki/Greyward)
-- [Hahns Rives](https://bg3.wiki/wiki/Hahns_Rives)
-- [Ifran](https://bg3.wiki/wiki/Ifran)
-- [Ignur](https://bg3.wiki/wiki/Ignur)
-- [Indora Ralston](https://bg3.wiki/wiki/Indora_Ralston)
-- [Mohlen](https://bg3.wiki/wiki/Mohlen)
-- [Numia](https://bg3.wiki/wiki/Numia)
-- [Stijin](https://bg3.wiki/wiki/Stijin)
-- [Tamia Holzt](https://bg3.wiki/wiki/Tamia_Holzt)
-- [Ulova](https://bg3.wiki/wiki/Ulova)
-- [Unilda Tiro](https://bg3.wiki/wiki/Unilda_Tiro)
-- [Uva](https://bg3.wiki/wiki/Uva)
+- [Aischa](aischa.md)
+- [Borri Paver](borri-paver.md)
+- [Greyward](greyward.md)
+- [Hahns Rives](hahns-rives.md)
+- [Ifran](ifran.md)
+- [Ignur](ignur.md)
+- [Indora Ralston](indora-ralston.md)
+- [Mohlen](mohlen.md)
+- [Numia](numia.md)
+- [Stijin](stijin.md)
+- [Tamia Holzt](tamia-holzt.md)
+- [Ulova](ulova.md)
+- [Unilda Tiro](unilda-tiro.md)
+- [Uva](uva.md)
 
 ### Feloguards
 
-- [Liadan](https://bg3.wiki/wiki/Liadan)
-- [Maeve](https://bg3.wiki/wiki/Maeve)
-- [Sigurd](https://bg3.wiki/wiki/Sigurd)
+- [Liadan](liadan.md)
+- [Maeve](maeve.md)
+- [Sigurd](sigurd.md)
 
 ### Fists
 
-- [Baalfe](https://bg3.wiki/wiki/Baalfe)
-- [Bagdog](https://bg3.wiki/wiki/Bagdog)
-- [Gasper Throaks](https://bg3.wiki/wiki/Gasper_Throaks)
-- [Vlomina](https://bg3.wiki/wiki/Vlomina)
-- [Volgu Drak](https://bg3.wiki/wiki/Volgu_Drak)
+- [Baalfe](baalfe.md)
+- [Bagdog](bagdog.md)
+- [Gasper Throaks](gasper-throaks.md)
+- [Vlomina](vlomina.md)
+- [Volgu Drak](volgu-drak.md)
 
 ### Iron Consuls
 
-- [Chadd](https://bg3.wiki/wiki/Chadd)
-- [Garmin](https://bg3.wiki/wiki/Garmin)
-- [Hertvor Dremble](https://bg3.wiki/wiki/Hertvor_Dremble)
-- [Inocente Bramm](https://bg3.wiki/wiki/Inocente_Bramm)
-- [Jaxbock](https://bg3.wiki/wiki/Jaxbock)
-- [Lo](https://bg3.wiki/wiki/Lo)
-- [Malik the Cruel](https://bg3.wiki/wiki/Malik_(iron_consul))
-- [Marten the Hammer](https://bg3.wiki/wiki/Marten_(iron_consul))
-- [Mian](https://bg3.wiki/wiki/Mian)
-- [Moosk](https://bg3.wiki/wiki/Moosk)
-- [Nuff](https://bg3.wiki/wiki/Nuff)
-- [Stalwart](https://bg3.wiki/wiki/Stalwart)
-- [Wulf](https://bg3.wiki/wiki/Wulf)
-- [Underbite Yoonce](https://bg3.wiki/wiki/Yoonce)
+- [Chadd](chadd.md)
+- [Garmin](garmin.md)
+- [Hertvor Dremble](hertvor-dremble.md)
+- [Inocente Bramm](inocente-bramm.md)
+- [Jaxbock](jaxbock.md)
+- [Lo](lo.md)
+- [Malik the Cruel](malik-iron-consul.md)
+- [Marten the Hammer](marten-iron-consul.md)
+- [Mian](mian.md)
+- [Moosk](moosk.md)
+- [Nuff](nuff.md)
+- [Stalwart](stalwart.md)
+- [Wulf](wulf.md)
+- [Underbite Yoonce](yoonce.md)
 
 ## Quotes
 
@@ -157,5 +157,5 @@ Ranks in the cult from highest to lowest:
 
 ## Notes
 
-- Bane was available as a deity for [Clerics](https://bg3.wiki/wiki/Cleric) in [Early Access](https://bg3.wiki/wiki/Early_Access), but the option was [cut](https://bg3.wiki/wiki/Cut_and_unimplemented_content#Cleric_deities) in the full release of the game.
+- Bane was available as a deity for [Clerics](../classes/cleric.md) in [Early Access](../meta/early-access.md), but the option was [cut](../meta/cut-and-unimplemented-content.md) in the full release of the game.
   - Many of the dialogue options for a Cleric of Bane remain in the game files and can be accessed with mods.

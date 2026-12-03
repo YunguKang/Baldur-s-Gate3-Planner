@@ -41,25 +41,25 @@ Male
 
 ### Hometown
 
-[Astral Plane](https://bg3.wiki/wiki/Astral_Plane)
+[Astral Plane](../locations/astral-plane.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -113,9 +113,9 @@ Male
 
 ## Features
 
-- [**Defence**](https://bg3.wiki/wiki/Defence)+1 to [AC](https://bg3.wiki/wiki/AC) while wearing [armour](https://bg3.wiki/wiki/Armour).
-- [**Martial Prodigy**](https://bg3.wiki/wiki/Martial_Prodigy)Gain proficiency in [Light Armour](https://bg3.wiki/wiki/Light_Armour), [Medium Armour](https://bg3.wiki/wiki/Medium_Armour), [Shortswords](https://bg3.wiki/wiki/Shortswords), [Longswords](https://bg3.wiki/wiki/Longswords), and [Greatswords](https://bg3.wiki/wiki/Greatswords).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Defence**](../features/passive/defence.md)+1 to [AC](../core-rules/armour-class.md) while wearing [armour](../equipment/armour/armour.md).
+- [**Martial Prodigy**](../features/passive/martial-prodigy.md)Gain proficiency in [Light Armour](../equipment/armour/armour.md), [Medium Armour](../equipment/armour/armour.md), [Shortswords](../equipment/other/shortswords.md), [Longswords](../equipment/other/longswords.md), and [Greatswords](../equipment/other/greatswords.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -165,9 +165,9 @@ Male
 
 ## Features
 
-- [**Defence**](https://bg3.wiki/wiki/Defence)+1 to [AC](https://bg3.wiki/wiki/AC) while wearing [armour](https://bg3.wiki/wiki/Armour).
-- [**Martial Prodigy**](https://bg3.wiki/wiki/Martial_Prodigy)Gain proficiency in [Light Armour](https://bg3.wiki/wiki/Light_Armour), [Medium Armour](https://bg3.wiki/wiki/Medium_Armour), [Shortswords](https://bg3.wiki/wiki/Shortswords), [Longswords](https://bg3.wiki/wiki/Longswords), and [Greatswords](https://bg3.wiki/wiki/Greatswords).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Defence**](../features/passive/defence.md)+1 to [AC](../core-rules/armour-class.md) while wearing [armour](../equipment/armour/armour.md).
+- [**Martial Prodigy**](../features/passive/martial-prodigy.md)Gain proficiency in [Light Armour](../equipment/armour/armour.md), [Medium Armour](../equipment/armour/armour.md), [Shortswords](../equipment/other/shortswords.md), [Longswords](../equipment/other/longswords.md), and [Greatswords](../equipment/other/greatswords.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -217,9 +217,9 @@ Male
 
 ## Features
 
-- [**Defence**](https://bg3.wiki/wiki/Defence)+1 to [AC](https://bg3.wiki/wiki/AC) while wearing [armour](https://bg3.wiki/wiki/Armour).
-- [**Martial Prodigy**](https://bg3.wiki/wiki/Martial_Prodigy)Gain proficiency in [Light Armour](https://bg3.wiki/wiki/Light_Armour), [Medium Armour](https://bg3.wiki/wiki/Medium_Armour), [Shortswords](https://bg3.wiki/wiki/Shortswords), [Longswords](https://bg3.wiki/wiki/Longswords), and [Greatswords](https://bg3.wiki/wiki/Greatswords).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Defence**](../features/passive/defence.md)+1 to [AC](../core-rules/armour-class.md) while wearing [armour](../equipment/armour/armour.md).
+- [**Martial Prodigy**](../features/passive/martial-prodigy.md)Gain proficiency in [Light Armour](../equipment/armour/armour.md), [Medium Armour](../equipment/armour/armour.md), [Shortswords](../equipment/other/shortswords.md), [Longswords](../equipment/other/longswords.md), and [Greatswords](../equipment/other/greatswords.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -243,7 +243,7 @@ Male
 
 `CRE_Gith_Generic`
 
-**Losiir** is a [githyanki](https://bg3.wiki/wiki/Githyanki) [fighter](https://bg3.wiki/wiki/Fighter) who replaces [Lae'zel's](https://bg3.wiki/wiki/Lae%27zel) role in the [Prologue](https://bg3.wiki/wiki/Prologue) while playing as her [origin](https://bg3.wiki/wiki/Origin). Losiir has almost identical statistics and features to Lae'zel, but instead wields a [scimitar](https://bg3.wiki/wiki/Scimitar) and a [longbow](https://bg3.wiki/wiki/Longbow), and starts with the [Defence](https://bg3.wiki/wiki/Defence) [fighting style](https://bg3.wiki/wiki/Fighting_style).
+**Losiir** is a [githyanki](../races/githyanki.md) [fighter](../classes/fighter.md) who replaces [Lae'zel's](laezel.md) role in the [Prologue](../quests/escape-the-nautiloid.md) while playing as her [origin](../character-creation/origins.md). Losiir has almost identical statistics and features to Lae'zel, but instead wields a [scimitar](../equipment/weapons/scimitar.md) and a [longbow](../equipment/weapons/longbow.md), and starts with the [Defence](../features/passive/defence.md) [fighting style](../features/other/fighting-style.md).
 
 > “ Lae'zel - you still live! May the Queen's favour be yours. „
 
@@ -253,24 +253,24 @@ Male
 
 ### Prologue
 
-When Lae'zel is chosen as origin, the player character encounters Losiir upon leaving the "brain room" on the [Nautiloid](https://bg3.wiki/wiki/Nautiloid), in the same manner that any other player character would first encounter Lae'zel. As a fellow githyanki soldier, he is more agreeable and trusting toward Lae'zel than she is toward other player characters she meets in this moment. He accompanies Lae'zel as a [temporary companion](https://bg3.wiki/wiki/Temporary_companion) through the rest of the prologue.
+When Lae'zel is chosen as origin, the player character encounters Losiir upon leaving the "brain room" on the [Nautiloid](../locations/nautiloid.md), in the same manner that any other player character would first encounter Lae'zel. As a fellow githyanki soldier, he is more agreeable and trusting toward Lae'zel than she is toward other player characters she meets in this moment. He accompanies Lae'zel as a [temporary companion](https://bg3.wiki/wiki/Temporary_companion) through the rest of the prologue.
 
-Losiir dies in the Nautiloid crash and his corpse lies bloodied on the beach. Upon seeing him, Lae'zel notes: *"Losiir is gone. His spirit now swims the [Astral Sea](https://bg3.wiki/wiki/Astral_Plane)."*
+Losiir dies in the Nautiloid crash and his corpse lies bloodied on the beach. Upon seeing him, Lae'zel notes: *"Losiir is gone. His spirit now swims the [Astral Sea](../locations/astral-plane.md)."*
 
-As Losiir is not a playable character, he cannot be revived with a [Scroll of Revivify](https://bg3.wiki/wiki/Scroll_of_Revivify). If he dies during the prologue, the Nautiloid's restoration must instead be used to resurrect him.
+As Losiir is not a playable character, he cannot be revived with a [Scroll of Revivify](../items/consumables/scroll-of-revivify.md). If he dies during the prologue, the Nautiloid's restoration must instead be used to resurrect him.
 
 ## Loot
 
 After the Nautiloid crashes, Losiir's corpse is on the beach, where it can be looted for:
 
-- [Githyanki Boots](https://bg3.wiki/wiki/Githyanki_Boots)
-- [Githyanki Half Plate](https://bg3.wiki/wiki/Githyanki_Half_Plate)
-- [Longbow](https://bg3.wiki/wiki/Longbow)
-- [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing) - x2
-- [Scimitar](https://bg3.wiki/wiki/Scimitar)
-- [Scroll of Revivify](https://bg3.wiki/wiki/Scroll_of_Revivify)
-- [Tourmaline Ring](https://bg3.wiki/wiki/Tourmaline_Ring)
+- [Githyanki Boots](../equipment/footwear/githyanki-boots.md)
+- [Githyanki Half Plate](../equipment/armour/githyanki-half-plate.md)
+- [Longbow](../equipment/weapons/longbow.md)
+- [Potion of Healing](../items/consumables/potion-of-healing.md) - x2
+- [Scimitar](../equipment/weapons/scimitar.md)
+- [Scroll of Revivify](../items/consumables/scroll-of-revivify.md)
+- [Tourmaline Ring](../equipment/rings/tourmaline-ring.md)
 
 ## Notes
 
-- Although Losiir is also infected with a [Mind Flayer Tadpole](https://bg3.wiki/wiki/Mind_Flayer_Tadpole), he is unable to commune with the illithid device trapping [Shadowheart](https://bg3.wiki/wiki/Shadowheart) to release her.
+- Although Losiir is also infected with a [Mind Flayer Tadpole](mind-flayer-tadpole.md), he is unable to commune with the illithid device trapping [Shadowheart](shadowheart.md) to release her.

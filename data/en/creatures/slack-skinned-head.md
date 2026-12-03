@@ -51,7 +51,7 @@ Elf
 
 `Elf_Commoner`
 
-The **Slack-Skinned Head** and Mind-Archive Interface are side-by-side in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony). They are accessible after defeating a [Death Shepherd](https://bg3.wiki/wiki/Death_Shepherd), some winged horrors and various Zombies.
+The **Slack-Skinned Head** and Mind-Archive Interface are side-by-side in the [Mind Flayer Colony](../locations/mind-flayer-colony.md). They are accessible after defeating a [Death Shepherd](death-shepherd.md), some winged horrors and various Zombies.
 
 > “ They're in my head — THEY'RE IN MY HEAD. „
 
@@ -59,21 +59,21 @@ The **Slack-Skinned Head** and Mind-Archive Interface are side-by-side in the [M
 
 ## Involvement
 
-Various 'minds' in green jars can be obtained and [inserted](https://bg3.wiki/wiki/Combining) into the Mind-Archive Interface, which lets the player character have a conversation with the unfortunate creatures via the Slack-Skinned Head.
+Various 'minds' in green jars can be obtained and [inserted](../core-rules/combining.md) into the Mind-Archive Interface, which lets the player character have a conversation with the unfortunate creatures via the Slack-Skinned Head.
 
-*There are 2 minds on the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) in the [Prologue](https://bg3.wiki/wiki/Prologue):*
+*There are 2 minds on the [Nautiloid](../locations/nautiloid.md) in the [Prologue](../quests/escape-the-nautiloid.md):*
 
-- [Dark Mind](https://bg3.wiki/wiki/Dark_Mind) – near [Shadowheart's](https://bg3.wiki/wiki/Shadowheart) pod
-- [Slave Mind](https://bg3.wiki/wiki/Slave_Mind) – in the [Nautiloid Ceremorphosis Chamber](https://bg3.wiki/wiki/Nautiloid#Ceremorphosis_chambers)
+- [Dark Mind](../items/other/dark-mind.md) – near [Shadowheart's](shadowheart.md) pod
+- [Slave Mind](../items/other/slave-mind.md) – in the [Nautiloid Ceremorphosis Chamber](../locations/nautiloid.md)
 
-*There are 6 minds within the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) in [Act Two](https://bg3.wiki/wiki/Act_Two):*
+*There are 6 minds within the [Mind Flayer Colony](../locations/mind-flayer-colony.md) in [Act Two](../quests/acts/act-two.md):*
 
-- [Butchered Mind](https://bg3.wiki/wiki/Butchered_Mind) - on top of a set of shelves with discarded armour, in the [Morgue](https://bg3.wiki/wiki/Mind_Flayer_Colony#Morgue) where [Chop](https://bg3.wiki/wiki/Chop) works
-- [Closed Mind](https://bg3.wiki/wiki/Closed_Mind) – on a shelf in [Ironfinger's](https://bg3.wiki/wiki/Ironfinger) room, in the north-western part of the [Barracks](https://bg3.wiki/wiki/Mind_Flayer_Colony)
-- [Fresh Mind](https://bg3.wiki/wiki/Fresh_Mind) – on-top of a stack of mucilaginous boxes beside the elevator leading to the final area
-- [True Mind](https://bg3.wiki/wiki/True_Mind) – in front of the head in the [Necrotic Laboratory](https://bg3.wiki/wiki/Mind_Flayer_Colony#Necrotic_Laboratory)
-- [Waking Mind](https://bg3.wiki/wiki/Waking_Mind) – is behind a door in the [Necrotic Laboratory](https://bg3.wiki/wiki/Mind_Flayer_Colony#Necrotic_Laboratory), *only* accessible after solving the [brain mapping puzzle](https://bg3.wiki/wiki/Brain_Mapping_Puzzle).
+- [Butchered Mind](../items/other/butchered-mind.md) - on top of a set of shelves with discarded armour, in the [Morgue](../locations/mind-flayer-colony.md) where [Chop](chop.md) works
+- [Closed Mind](../items/other/closed-mind.md) – on a shelf in [Ironfinger's](ironfinger.md) room, in the north-western part of the [Barracks](../locations/mind-flayer-colony.md)
+- [Fresh Mind](../items/other/fresh-mind.md) – on-top of a stack of mucilaginous boxes beside the elevator leading to the final area
+- [True Mind](../items/other/true-mind.md) – in front of the head in the [Necrotic Laboratory](../locations/mind-flayer-colony.md)
+- [Waking Mind](../items/other/waking-mind.md) – is behind a door in the [Necrotic Laboratory](../locations/mind-flayer-colony.md), *only* accessible after solving the [brain mapping puzzle](../locations/brain-mapping-puzzle.md).
 
-- The Waking Mind is unique, as speaking to the head can grant the interacting party member the permanent buff [Githzerai Mind Barrier](https://bg3.wiki/wiki/Githzerai_Mind_Barrier).
+- The Waking Mind is unique, as speaking to the head can grant the interacting party member the permanent buff [Githzerai Mind Barrier](../conditions/githzerai-mind-barrier.md).
 
-- [Willing Mind](https://bg3.wiki/wiki/Willing_Mind) – on a desk west of the head in the [Necrotic Laboratory](https://bg3.wiki/wiki/Mind_Flayer_Colony#Necrotic_Laboratory)
+- [Willing Mind](../items/other/willing-mind.md) – on a desk west of the head in the [Necrotic Laboratory](../locations/mind-flayer-colony.md)

@@ -36,23 +36,23 @@ Member of the [Zentharim](https://bg3.wiki/wiki/Zentharim)
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Rogue](https://bg3.wiki/wiki/Rogue)
+[Rogue](../classes/rogue.md)
 
 - Balanced
 
@@ -104,11 +104,11 @@ Member of the [Zentharim](https://bg3.wiki/wiki/Zentharim)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Uncanny Dodge**](https://bg3.wiki/wiki/Uncanny_Dodge)Can use a [reaction](https://bg3.wiki/wiki/Reaction) to reduce the damage of an incoming hit by half.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Uncanny Dodge**](../features/passive/uncanny-dodge.md)Can use a [reaction](../core-rules/resources.md) to reduce the damage of an incoming hit by half.
 
 ## Technical
 
@@ -135,7 +135,7 @@ Member of the [Zentharim](https://bg3.wiki/wiki/Zentharim)
 |  | This article is about content – such as characters, quests, items, or mechanics – that, although it is present in the game, is **inaccessible through normal gameplay,** but can be accessed through in-game exploits or third party tools. |
 |---|---|
 
-**Zhentmodeus** is a [Zhentarim](https://bg3.wiki/wiki/Zhentarim) mercenary who was likely intended be summoned during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Zhentmodeus** is a [Zhentarim](../lore/zhentarim.md) mercenary who was likely intended be summoned during [Confront the Elder Brain](../quests/confront-the-elder-brain.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
@@ -145,13 +145,13 @@ Zhentmodeus cannot be summoned in-game as of Hotfix #33. While the character exi
 
 ### Attacks and actions
 
-[Cunning Action: Dash](https://bg3.wiki/wiki/Cunning_Action:_Dash) (Bonus Action)
+[Cunning Action: Dash](../features/actions/cunning-action-dash.md) (Bonus Action)
 
-Cover more distance this turn: double your [movement speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [movement speed](../core-rules/resources.md).
 
 - Range: Self
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -159,5 +159,5 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow) - 2x
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Hand Crossbow](../equipment/weapons/hand-crossbow.md) - 2x
+- [Leather Armour](../equipment/armour/leather-armour.md)

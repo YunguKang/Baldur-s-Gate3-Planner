@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,7 +148,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -198,7 +198,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -218,7 +218,7 @@ Male
 
 `BG_Commoner`
 
-**Jenniver Antilles** is a human. He is on the stairs towards the [Abandoned Windmill](https://bg3.wiki/wiki/Abandoned_Windmill) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Jenniver Antilles** is a human. He is on the stairs towards the [Abandoned Windmill](../locations/abandoned-windmill.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Can't talk just now, sorry. „
 
@@ -226,4 +226,4 @@ Male
 
 ## Involvement
 
-Jenniver Antilles is on the stairs on the north side of the [Abandoned Windmill](https://bg3.wiki/wiki/Abandoned_Windmill) in [Rivington](https://bg3.wiki/wiki/Rivington). He and [Spargo Ovilliers](https://bg3.wiki/wiki/Spargo_Ovilliers) seem to value their privacy.
+Jenniver Antilles is on the stairs on the north side of the [Abandoned Windmill](../locations/abandoned-windmill.md) in [Rivington](../locations/rivington.md). He and [Spargo Ovilliers](spargo-ovilliers.md) seem to value their privacy.

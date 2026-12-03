@@ -37,15 +37,15 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -95,7 +95,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -141,7 +141,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -187,7 +187,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -207,7 +207,7 @@ Male
 
 `BG_Child`
 
-**Billy** is a [Human](https://bg3.wiki/wiki/Human) child in the [Rivington](https://bg3.wiki/wiki/Rivington) refugee camp in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Billy** is a [Human](../races/human.md) child in the [Rivington](../locations/rivington.md) refugee camp in [Act Three](../quests/acts/act-three.md).
 
 > “ Come baaaack! You're all too fast! I'll never tag you... „
 
@@ -217,4 +217,4 @@ Male
 
 ### Act Three
 
-Billy is in Rivington playing tag with several other children - [Bobby](https://bg3.wiki/wiki/Bobby), [Elsa](https://bg3.wiki/wiki/Elsa) and [Steffy](https://bg3.wiki/wiki/Steffy). He is usually running around near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn) with his friends and ignores the party if they try to interact with him. Of all the children playing tag in the camp, he seems to be the slowest.
+Billy is in Rivington playing tag with several other children - [Bobby](bobby.md), [Elsa](elsa.md) and [Steffy](steffy.md). He is usually running around near the [Requisitioned Barn](../locations/requisitioned-barn.md) with his friends and ignores the party if they try to interact with him. Of all the children playing tag in the camp, he seems to be the slowest.

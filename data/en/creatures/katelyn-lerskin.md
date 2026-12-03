@@ -36,25 +36,25 @@ Female
 
 ### Faction
 
-[The Gur](https://bg3.wiki/wiki/Gur)
+[The Gur](../lore/gur.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 - Balanced
 - Explorer
@@ -116,8 +116,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of the Agave**](https://bg3.wiki/wiki/Scar_of_the_Agave)When this character is struck by a melee attack while at less than 60% of their [hit points](https://bg3.wiki/wiki/Hit_points), the attacker takes 2d8 [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of the Agave**](../features/passive/scar-of-the-agave.md)When this character is struck by a melee attack while at less than 60% of their [hit points](../core-rules/hit-points.md), the attacker takes 2d8 [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## Explorer Difficulty Stats
 
@@ -175,8 +175,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of the Agave**](https://bg3.wiki/wiki/Scar_of_the_Agave)When this character is struck by a melee attack while at less than 60% of their [hit points](https://bg3.wiki/wiki/Hit_points), the attacker takes 2d8 [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of the Agave**](../features/passive/scar-of-the-agave.md)When this character is struck by a melee attack while at less than 60% of their [hit points](../core-rules/hit-points.md), the attacker takes 2d8 [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## Tactician Difficulty Stats
 
@@ -234,8 +234,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of the Agave**](https://bg3.wiki/wiki/Scar_of_the_Agave)When this character is struck by a melee attack while at less than 60% of their [hit points](https://bg3.wiki/wiki/Hit_points), the attacker takes 2d8 [Piercing](https://bg3.wiki/wiki/Piercing) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of the Agave**](../features/passive/scar-of-the-agave.md)When this character is struck by a melee attack while at less than 60% of their [hit points](../core-rules/hit-points.md), the attacker takes 2d8 [Piercing](../core-rules/damage-types/piercing.md) damage.
 
 ## Technical
 
@@ -259,7 +259,7 @@ Female
 
 `Wyr_GurHunter`
 
-**Katelyn Lerskin** is one of the [Gur](https://bg3.wiki/wiki/Gur), a [human](https://bg3.wiki/wiki/Human) nomadic tribe. She is in the [Gur Camp](https://bg3.wiki/wiki/Gur_Camp) in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act 3](https://bg3.wiki/wiki/Act_3).
+**Katelyn Lerskin** is one of the [Gur](../lore/gur.md), a [human](../races/human.md) nomadic tribe. She is in the [Gur Camp](../locations/gur-camp.md) in [Rivington](../locations/rivington.md) in [Act 3](https://bg3.wiki/wiki/Act_3).
 
 > “ I will exterminate every last bloodsucker, I swear it. „
 
@@ -269,65 +269,65 @@ Female
 
 ### Act Three
 
-Katelyn is in the Gur Camp, attending a funeral for the fallen from a recent offensive on [Cazador's](https://bg3.wiki/wiki/Cazador_Szarr) palace. Katelyn, along with her fellow Gur – all members of a group of monster hunters lead by [Ulma](https://bg3.wiki/wiki/Ulma) – are looking for their children, who have been kidnapped by Cazador's spawn. The nomads are camped in Rivington, and are trying to mount a rescue or seek revenge.
+Katelyn is in the Gur Camp, attending a funeral for the fallen from a recent offensive on [Cazador's](cazador-szarr.md) palace. Katelyn, along with her fellow Gur – all members of a group of monster hunters lead by [Ulma](ulma.md) – are looking for their children, who have been kidnapped by Cazador's spawn. The nomads are camped in Rivington, and are trying to mount a rescue or seek revenge.
 
 Ulma asks the party to help defeat Cazador and discover the fate of their abducted children.
 
-Once Cazador is defeated, Katelyn Lerskin, along with Ulma and the other Gur move near the waypoint in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon). She attacks the party if the ritual held in the dungeons was completed.
+Once Cazador is defeated, Katelyn Lerskin, along with Ulma and the other Gur move near the waypoint in [Cazador's Dungeon](../locations/cazadors-dungeon.md). She attacks the party if the ritual held in the dungeons was completed.
 
-If [Astarion](https://bg3.wiki/wiki/Astarion) was turned in to [Gandrel](https://bg3.wiki/wiki/Gandrel) in [Act One](https://bg3.wiki/wiki/Act_One) and kidnapped, then in [Act Three](https://bg3.wiki/wiki/Act_Three) Katelyn and all of her fellow Gur (except Gandrel) are dead.
+If [Astarion](astarion.md) was turned in to [Gandrel](gandrel.md) in [Act One](../quests/acts/act-one.md) and kidnapped, then in [Act Three](../quests/acts/act-three.md) Katelyn and all of her fellow Gur (except Gandrel) are dead.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bless](https://bg3.wiki/wiki/Bless) (Action + Level 1 Spell Slot)
+[Bless](../spells/level-1/bless.md) (Action + Level 1 Spell Slot)
 
-Bless up to 3 creatures. They gain a **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Bless up to 3 creatures. They gain a **+1d4** bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 - Range: 9 m (30 ft)
 
-[Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt) (Action + Level 1 Spell Slot)
+[Guiding Bolt](../spells/level-1/guiding-bolt.md) (Action + Level 1 Spell Slot)
 
-The next attack roll against this target has [Advantage](https://bg3.wiki/wiki/Advantage).
+The next attack roll against this target has [Advantage](../core-rules/advantage.md).
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Light Hammer](https://bg3.wiki/wiki/Light_Hammer)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Light Hammer](../equipment/weapons/light-hammer.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Mass Healing Word](https://bg3.wiki/wiki/Mass_Healing_Word) (Bonus Action + Level 3 Spell Slot)
+[Mass Healing Word](../spells/level-3/mass-healing-word.md) (Bonus Action + Level 3 Spell Slot)
 
 Heal your nearby allies.
 
 - Range: Self
 - AoE: 18 m (60 ft) Radius
 
-[Prayer of Healing](https://bg3.wiki/wiki/Prayer_of_Healing) (Action + Level 2 Spell Slot)
+[Prayer of Healing](../spells/level-2/prayer-of-healing.md) (Action + Level 2 Spell Slot)
 
 Heal all allies you can see within range.
 
 - Range: Self
 - AoE: 9 m (30 ft) Radius
 
-[Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) (Action)
+[Sacred Flame](../spells/level-0/sacred-flame.md) (Action)
 
 Engulf a target in a flame-like radiance.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Light Hammer](https://bg3.wiki/wiki/Light_Hammer)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Light Hammer](../equipment/weapons/light-hammer.md)
 
 ## Idle banter
 
-A group of [Gur](https://bg3.wiki/wiki/Gur) hunters discuss dealing with [Cazador's](https://bg3.wiki/wiki/Cazador) spawns.
+A group of [Gur](../lore/gur.md) hunters discuss dealing with [Cazador's](cazador-szarr.md) spawns.
 
 [1]
 
@@ -361,8 +361,8 @@ A group of [Gur](https://bg3.wiki/wiki/Gur) hunters discuss dealing with [Cazado
 
 ## Related quests
 
-- [Investigate Cazador's Palace](https://bg3.wiki/wiki/Investigate_Cazador%27s_Palace)
-- [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+- [Investigate Cazador's Palace](../quests/investigate-cazadors-palace.md)
+- [The Pale Elf](../quests/the-pale-elf.md)
 
 ## Notes and references
 

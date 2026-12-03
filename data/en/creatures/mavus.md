@@ -40,15 +40,15 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -90,9 +90,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -130,9 +130,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -170,9 +170,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -188,7 +188,7 @@ Male
 
 `Tiefling_Child`
 
-**Mavus** is a [tiefling](https://bg3.wiki/wiki/Tiefling) child. He is being cajoled to sneak into the circus in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Mavus** is a [tiefling](../races/tiefling.md) child. He is being cajoled to sneak into the circus in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ You can't get in trouble for trep - for tres - for sneaking into places as a kid, right? Just wondering. „
 
@@ -198,7 +198,7 @@ Male
 
 ### Act Three
 
-Mavus is just outside the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) alongside [Izzy](https://bg3.wiki/wiki/Izzy), who tries to cajole him into sneaking into the circus to see [Zara](https://bg3.wiki/wiki/Zara), [Zethino](https://bg3.wiki/wiki/Zethino), and [Akabi](https://bg3.wiki/wiki/Akabi). However, Mavus is reluctant, because he does not want to get in trouble, as his dad told him to stay out of trouble.
+Mavus is just outside the [Circus of the Last Days](../locations/circus-of-the-last-days.md) alongside [Izzy](izzy.md), who tries to cajole him into sneaking into the circus to see [Zara](zara.md), [Zethino](zethino.md), and [Akabi](akabi.md). However, Mavus is reluctant, because he does not want to get in trouble, as his dad told him to stay out of trouble.
 
 ## Idle banter
 

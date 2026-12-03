@@ -37,15 +37,15 @@ Vutt
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Doppelganger](https://bg3.wiki/wiki/Doppelganger)
+[Doppelganger](../races/doppelganger.md)
 
 - Balanced
 - Explorer
@@ -103,10 +103,10 @@ Vutt
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Prey Upon the Weak**](https://bg3.wiki/wiki/Prey_Upon_the_Weak)Targets at or below half their HP receive +1d4 piercing damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
 
 ## Explorer Difficulty Stats
 
@@ -160,10 +160,10 @@ Vutt
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Prey Upon the Weak**](https://bg3.wiki/wiki/Prey_Upon_the_Weak)Targets at or below half their HP receive +1d4 piercing damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
 
 ## Tactician Difficulty Stats
 
@@ -217,11 +217,11 @@ Vutt
 
 ## Features
 
-- [**Mindreader**](https://bg3.wiki/wiki/Mindreader)Ranged attacks have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against this creature.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Prey Upon the Weak**](https://bg3.wiki/wiki/Prey_Upon_the_Weak)Targets at or below half their HP receive +1d4 piercing damage.
+- [**Mindreader**](../features/passive/mindreader.md)Ranged attacks have [Disadvantage](../core-rules/advantage.md) against this creature.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
 
 ## Technical
 
@@ -251,30 +251,30 @@ Vutt
 
 `Human_Cultist_Bhaal_Reaper`
 
-**Vutt**, disguised as **Night Blade Aicir Tapol**, is a [doppelganger](https://bg3.wiki/wiki/Doppelganger) in the Stone Lord's hideout, in the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern) within the [Undercity](https://bg3.wiki/wiki/Undercity) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Vutt**, disguised as **Night Blade Aicir Tapol**, is a [doppelganger](../races/doppelganger.md) in the Stone Lord's hideout, in the [Abandoned Cistern](../locations/abandoned-cistern.md) within the [Undercity](../locations/undercity.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Involvement
 
-Vutt is part of the [Stone Lord's](https://bg3.wiki/wiki/Minsc) crew and is in his hideout. If the party solves the Sluice Gate puzzle or opens the gate with an [Athletics](https://bg3.wiki/wiki/Athletics) check, Vutt and the rest of the crew become hostile and attack the party once they reach the end of the tunnel.
+Vutt is part of the [Stone Lord's](minsc.md) crew and is in his hideout. If the party solves the Sluice Gate puzzle or opens the gate with an [Athletics](../core-rules/skills/athletics.md) check, Vutt and the rest of the crew become hostile and attack the party once they reach the end of the tunnel.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Murderous Cut](https://bg3.wiki/wiki/Murderous_Cut)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Murderous Cut](../equipment/weapons/murderous-cut.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) (Action)
+[Multiattack](../features/actions/multiattack-doppelganger.md) (Action)
 
-Descend on an [Ambushed](https://bg3.wiki/wiki/Ambushed) creature to eviscerate it with your doppleganger claws.
+Descend on an [Ambushed](../conditions/ambushed.md) creature to eviscerate it with your doppleganger claws.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Slam](https://bg3.wiki/wiki/Slam_(Doppelganger)) (Action)
+[Slam](../features/actions/slam-doppelganger.md) (Action)
 
 Hit a target with your bare fists.
 
@@ -282,19 +282,19 @@ Hit a target with your bare fists.
 
 ### Loot
 
-- [Murderous Cut](https://bg3.wiki/wiki/Murderous_Cut)
-- [Really, Gozz?](https://bg3.wiki/wiki/Really,_Gozz%3F)
+- [Murderous Cut](../equipment/weapons/murderous-cut.md)
+- [Really, Gozz?](../items/books/really-gozz.md)
 
 ### Allies
 
-- ['Jaheira'](https://bg3.wiki/wiki/Jaheira_(doppelganger))
-- [Dellinjah Dax](https://bg3.wiki/wiki/Dellinjah_Dax)
-- [Edward Tremby](https://bg3.wiki/wiki/Edward_Tremby)
-- [Minsc](https://bg3.wiki/wiki/Minsc)
-- [Notar Esojac](https://bg3.wiki/wiki/Notar_Esojac)
-- [Nov Shmoz](https://bg3.wiki/wiki/Nov_Shmoz)
-- [Snicker](https://bg3.wiki/wiki/Snicker)
+- ['Jaheira'](jaheira-doppelganger.md)
+- [Dellinjah Dax](dellinjah-dax.md)
+- [Edward Tremby](edward-tremby.md)
+- [Minsc](minsc.md)
+- [Notar Esojac](notar-esojac.md)
+- [Nov Shmoz](nov-shmoz.md)
+- [Snicker](snicker.md)
 
 ## Related literature
 
-- [Really, Gozz?](https://bg3.wiki/wiki/Really,_Gozz%3F)
+- [Really, Gozz?](../items/books/really-gozz.md)

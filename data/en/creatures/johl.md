@@ -35,21 +35,21 @@ Male
 
 ### Family
 
-[Demir](https://bg3.wiki/wiki/Demir) (brother)<br>[Mayrina](https://bg3.wiki/wiki/Mayrina) (sister)
+[Demir](demir.md) (brother)<br>[Mayrina](mayrina.md) (sister)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -107,7 +107,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -161,7 +161,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -215,7 +215,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -239,7 +239,7 @@ Male
 
 `HAG_Brother`
 
-**Johl** is searching for his sister in the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Johl** is searching for his sister in the [Sunlit Wetlands](../locations/sunlit-wetlands.md) in [Act One](../quests/acts/act-one.md).
 
 > “ She could shoot fireworks out of her backside for all I care; the hag has Rina. „
 
@@ -249,9 +249,9 @@ Male
 
 ### Act One
 
-Johl and his brother [Demir](https://bg3.wiki/wiki/Demir) are at the east entrance to the Sunlit Wetlands, asking [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) where she took their sister [Mayrina](https://bg3.wiki/wiki/Mayrina). If the party interacts with them, they learn that Mayrina disappeared and the last person to see her was Ethel. Throughout the encounter, Johl demands to know where Mayrina is and warns the party not to trust anything Ethel says. Ethel insists she has never met their sister but is willing to help look for her. The party has the choice of siding with Ethel to defend her, siding with the brothers, or refusing to get involved.
+Johl and his brother [Demir](demir.md) are at the east entrance to the Sunlit Wetlands, asking [Auntie Ethel](auntie-ethel.md) where she took their sister [Mayrina](mayrina.md). If the party interacts with them, they learn that Mayrina disappeared and the last person to see her was Ethel. Throughout the encounter, Johl demands to know where Mayrina is and warns the party not to trust anything Ethel says. Ethel insists she has never met their sister but is willing to help look for her. The party has the choice of siding with Ethel to defend her, siding with the brothers, or refusing to get involved.
 
-If the party defends Ethel, Johl and Demir accuse them of working with her and attack. The brothers must be defeated, but their lives can be spared by toggling on [Toggle Non-Lethal Attacks](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks) before landing a final blow. In this case, their corpses do not appear in the swamp, and the party can later tell Mayrina that her brothers were merely knocked unconscious. However, due to what appears to be an oversight in the game's dialogue files, she still cries out as if they are dead, and the quest journal receives the same entry as when she is told of their death.
+If the party defends Ethel, Johl and Demir accuse them of working with her and attack. The brothers must be defeated, but their lives can be spared by toggling on [Toggle Non-Lethal Attacks](../features/passive/toggle-non-lethal-attacks.md) before landing a final blow. In this case, their corpses do not appear in the swamp, and the party can later tell Mayrina that her brothers were merely knocked unconscious. However, due to what appears to be an oversight in the game's dialogue files, she still cries out as if they are dead, and the quest journal receives the same entry as when she is told of their death.
 
 If the party sides with the brothers, Ethel chastises them and disappears in a burst of magic. The party can attempt to convince the two brothers not to pursue her into the swamp. While Demir is willing to take the party's advice if they offer to look for Mayrina instead, Johl refuses and drags his brother into the wetlands with him. In this case they die, and their bodies appear later in the wetlands. If their bodies are not found, Ethel may later claim that she sent them off to "Sutton Farm" north of Baldur's Gate, but voice actor notes in the dialogue files reveal that this is a lie and confirms she killed them.
 
@@ -261,7 +261,7 @@ If the party refuses to get involved during the initial confrontation between Et
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Pitchfork](https://bg3.wiki/wiki/Pitchfork)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Pitchfork](../equipment/weapons/pitchfork.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -269,15 +269,15 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Letter from Mayrina](https://bg3.wiki/wiki/Letter_from_Mayrina)
+- [Letter from Mayrina](../items/books/letter-from-mayrina.md)
 
 ## Related quests
 
-- [Save Mayrina](https://bg3.wiki/wiki/Save_Mayrina)
+- [Save Mayrina](../quests/save-mayrina.md)
 
 ## Speak with Dead
 
-Johl's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Johl's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 
@@ -295,7 +295,7 @@ Johl's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki
 
 - Maybe Mayrina wants to stay with Ethel?
   -
-    - **Johl**: Course... 'cause she promised... to bring [Rina's husband](https://bg3.wiki/wiki/Connor_Vinderblad)... back. But hags... *lie...*
+    - **Johl**: Course... 'cause she promised... to bring [Rina's husband](connor-vinderblad.md)... back. But hags... *lie...*
 
 - How do you know your sister is even here?
   -

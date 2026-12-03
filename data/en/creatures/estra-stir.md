@@ -38,21 +38,21 @@ Gossip columnist for the *Baldur's Mouth*
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -102,7 +102,7 @@ Gossip columnist for the *Baldur's Mouth*
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,7 +148,7 @@ Gossip columnist for the *Baldur's Mouth*
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -194,7 +194,7 @@ Gossip columnist for the *Baldur's Mouth*
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -218,7 +218,7 @@ Gossip columnist for the *Baldur's Mouth*
 
 `LOW_Journalist`
 
-**Estra Stir** is a gossip columnist for a newspaper in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Estra Stir** is a gossip columnist for a newspaper in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ 'How' is such an overrated question. It's the **who** and the **why** that matter, darling. „
 
@@ -228,28 +228,28 @@ Gossip columnist for the *Baldur's Mouth*
 
 ### Act Three
 
-Estra Stir works for the [Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette) in the [Lower City](https://bg3.wiki/wiki/Lower_City). If [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) is alive, she informs the party they are the subject of the Gazette's next issue - the juiciest one to date. Estra refuses to elaborate and rejects any arguments about the party's consent to be written about. However, her statements initiate the quest [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses). The party can investigate [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth) by speaking to the editor, [Ettvard Needle](https://bg3.wiki/wiki/Ettvard_Needle).
+Estra Stir works for the [Baldur's Mouth Gazette](../items/other/baldurs-mouth-gazette.md) in the [Lower City](../locations/lower-city.md). If [Enver Gortash](enver-gortash.md) is alive, she informs the party they are the subject of the Gazette's next issue - the juiciest one to date. Estra refuses to elaborate and rejects any arguments about the party's consent to be written about. However, her statements initiate the quest [Stop the Presses](../quests/stop-the-presses.md). The party can investigate [Baldur's Mouth](../locations/baldurs-mouth.md) by speaking to the editor, [Ettvard Needle](ettvard-needle.md).
 
-If Gortash is dead, Estra informs the party they should read the Gazette to learn the real story behind his death. If [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses) was not yet initiated, it is no longer possible to start the quest by speaking with Estra.
+If Gortash is dead, Estra informs the party they should read the Gazette to learn the real story behind his death. If [Stop the Presses](../quests/stop-the-presses.md) was not yet initiated, it is no longer possible to start the quest by speaking with Estra.
 
-She is one of many citizens forcibly transformed into a [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(creature)) by [the Netherbrain](https://bg3.wiki/wiki/The_Netherbrain) upon collecting all three [Netherstones](https://bg3.wiki/wiki/Netherstone).
+She is one of many citizens forcibly transformed into a [Mind Flayer](mind-flayer-creature.md) by [the Netherbrain](the-netherbrain.md) upon collecting all three [Netherstones](https://bg3.wiki/wiki/Netherstone).
 
 ## Loot
 
-- [Silver Key](https://bg3.wiki/wiki/Silver_Key_(Baldur%27s_Mouth))
+- [Silver Key](../items/other/silver-key-baldurs-mouth.md)
 
 ## Related literature
 
-- [Estra's Insights](https://bg3.wiki/wiki/Estra%27s_Insights)
-- [Note from Estra](https://bg3.wiki/wiki/Note_from_Estra)
+- [Estra's Insights](../items/books/estras-insights.md)
+- [Note from Estra](../items/books/note-from-estra.md)
 
 ## Related quests
 
-- [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses)
+- [Stop the Presses](../quests/stop-the-presses.md)
 
 ## Idle banter
 
-Estra occassionally chats with [News Hawker Luan](https://bg3.wiki/wiki/Luan):
+Estra occassionally chats with [News Hawker Luan](luan.md):
 
 [1]
 

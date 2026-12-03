@@ -42,11 +42,11 @@ Xavier
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Giant eagle](https://bg3.wiki/wiki/Giant_eagle)
+[Giant eagle](giant-eagle.md)
 
 - Balanced
 - Explorer
@@ -96,8 +96,8 @@ Xavier
 
 ## Features
 
-- [**Multiattack**](https://bg3.wiki/wiki/Multiattack_(Giant_Eagle)_(passive_feature))The giant eagle can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Giant_Eagle)) if its target is [Prone](https://bg3.wiki/wiki/Prone_(condition)) or [Restrained](https://bg3.wiki/wiki/Restrained_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Multiattack**](../features/passive/multiattack-giant-eagle-passive-feature.md)The giant eagle can [Multiattack](../features/actions/multiattack-giant-eagle.md) if its target is [Prone](../conditions/prone.md) or [Restrained](../conditions/restrained.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -143,8 +143,8 @@ Xavier
 
 ## Features
 
-- [**Multiattack**](https://bg3.wiki/wiki/Multiattack_(Giant_Eagle)_(passive_feature))The giant eagle can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Giant_Eagle)) if its target is [Prone](https://bg3.wiki/wiki/Prone_(condition)) or [Restrained](https://bg3.wiki/wiki/Restrained_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Multiattack**](../features/passive/multiattack-giant-eagle-passive-feature.md)The giant eagle can [Multiattack](../features/actions/multiattack-giant-eagle.md) if its target is [Prone](../conditions/prone.md) or [Restrained](../conditions/restrained.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -190,8 +190,8 @@ Xavier
 
 ## Features
 
-- [**Multiattack**](https://bg3.wiki/wiki/Multiattack_(Giant_Eagle)_(passive_feature))The giant eagle can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Giant_Eagle)) if its target is [Prone](https://bg3.wiki/wiki/Prone_(condition)) or [Restrained](https://bg3.wiki/wiki/Restrained_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Multiattack**](../features/passive/multiattack-giant-eagle-passive-feature.md)The giant eagle can [Multiattack](../features/actions/multiattack-giant-eagle.md) if its target is [Prone](../conditions/prone.md) or [Restrained](../conditions/restrained.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -211,7 +211,7 @@ Xavier
 
 `Monster_Eagle`
 
-**Xavier** is a [giant eagle](https://bg3.wiki/wiki/Giant_Eagle) atop the [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) in [Act One](https://bg3.wiki/wiki/Act_One), alongside his mother the [Ancient Giant Eagle](https://bg3.wiki/wiki/Ancient_Giant_Eagle).
+**Xavier** is a [giant eagle](https://bg3.wiki/wiki/Giant_Eagle) atop the [Rosymorn Monastery](../locations/rosymorn-monastery.md) in [Act One](../quests/acts/act-one.md), alongside his mother the [Ancient Giant Eagle](ancient-giant-eagle.md).
 
 > “ Mooooother! The plucked one! It speaks to me! Help! „
 
@@ -221,7 +221,7 @@ Xavier
 
 ### Act One
 
-Xavier is perched in his nest. If a party member approaches without [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) and is spotted, Xavier and his mother immediately screech and prepare to attack them, unless the talking party member passes an [animal handling](https://bg3.wiki/wiki/Animal_Handling) check:
+Xavier is perched in his nest. If a party member approaches without [Speak with Animals](../spells/level-1/speak-with-animals.md) and is spotted, Xavier and his mother immediately screech and prepare to attack them, unless the talking party member passes an [animal handling](../core-rules/skills/animal-handling.md) check:
 
 [1]
 
@@ -239,28 +239,28 @@ Failing to pass a check results in the eagles attacking the party.
 
 ### Attacks and actions
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Gale](https://bg3.wiki/wiki/Gale_(class_action)) (Action)
+[Gale](../features/actions/gale-class-action.md) (Action)
 
-Beat your majestic wings to create a gust that knocks creatures back 5 m (17 ft) and makes them fall [Prone](https://bg3.wiki/wiki/Prone).
+Beat your majestic wings to create a gust that knocks creatures back 5 m (17 ft) and makes them fall [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 6 m (20 ft) Cone
 - Pushes: 5 m (17 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Giant_Eagle)) (Action)
+[Multiattack](../features/actions/multiattack-giant-eagle.md) (Action)
 
 Aim multiple attacks at a target.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Talons](https://bg3.wiki/wiki/Talons) (Action)
+[Talons](../features/actions/talons.md) (Action)
 
 Lash out with mighty talons.
 
@@ -268,7 +268,7 @@ Lash out with mighty talons.
 
 ### Loot
 
-- [Eagle Feather](https://bg3.wiki/wiki/Eagle_Feather) - 1-3
+- [Eagle Feather](../items/other/eagle-feather.md) - 1-3
 
 ## Notes and references
 

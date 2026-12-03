@@ -36,15 +36,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Female
 
 `BG_Commoner_Poor`
 
-**Tooralooralayo** is a human civilian who is behind the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Tooralooralayo** is a human civilian who is behind the [Elfsong Tavern](../locations/elfsong-tavern.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ I just hope he doesn't get in trouble for giving us this stuff. But sure it's going to waste anyway... „
 
@@ -220,7 +220,7 @@ Female
 
 ### Act Three
 
-Tooralooralayo is just outside the kitchen of the Elfsong Tavern alongside [Harissa Chopeta](https://bg3.wiki/wiki/Harissa_Chopeta), [Pickles](https://bg3.wiki/wiki/Pickles), and [Slumgullion](https://bg3.wiki/wiki/Slumgullion) hoping to receive leftovers from [Spatula Farggo](https://bg3.wiki/wiki/Spatula_Farggo). She apologizes to the party for getting in the way.
+Tooralooralayo is just outside the kitchen of the Elfsong Tavern alongside [Harissa Chopeta](harissa-chopeta.md), [Pickles](pickles.md), and [Slumgullion](slumgullion.md) hoping to receive leftovers from [Spatula Farggo](spatula-farggo.md). She apologizes to the party for getting in the way.
 
 ## Idle banter
 

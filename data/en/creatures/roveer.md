@@ -35,25 +35,25 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
-Chef at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
+Chef at the [Elfsong Tavern](../locations/elfsong-tavern.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -107,9 +107,9 @@ Chef at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 
 ## Explorer Difficulty Stats
 
@@ -159,9 +159,9 @@ Chef at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 
 ## Tactician Difficulty Stats
 
@@ -211,9 +211,9 @@ Chef at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 
 ## Technical
 
@@ -259,7 +259,7 @@ Chef at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 `Supplies_Vendor_Cook`
 
-**Chef Roveer** is a [dwarf](https://bg3.wiki/wiki/Dwarf) working as a chef at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Chef Roveer** is a [dwarf](../races/dwarf.md) working as a chef at the [Elfsong Tavern](../locations/elfsong-tavern.md) in [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ Tired of cooking, tired of rats. I need to quit, or take a vacation, or both. „
 
@@ -271,13 +271,13 @@ Chef at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 Chef Roveer walks back and forth in the kitchen of the Elfsong tavern. The party can enter the kitchen from the dining area X: 66 Y: 5 or through the back door X: 48 Y: 11.
 
-Upon approaching him, he mistakes the party for adventurers who he hired to exterminate rats in the tavern's cellar. Whatever the party might answer in objection, Roveer brings the conversation round to his own needs. At this point, the quest [Roveer's Storehouse](https://bg3.wiki/wiki/Roveer%27s_Storehouse) is triggered.
+Upon approaching him, he mistakes the party for adventurers who he hired to exterminate rats in the tavern's cellar. Whatever the party might answer in objection, Roveer brings the conversation round to his own needs. At this point, the quest [Roveer's Storehouse](../quests/roveers-storehouse.md) is triggered.
 
-Chef Roveer is one of the targets listed on the on the [Bloodstained Parchment](https://bg3.wiki/wiki/Bloodstained_Parchment). His name is included in the list alongside those of [Cora Highberry](https://bg3.wiki/wiki/Cora_Highberry), [Nesha Leesha](https://bg3.wiki/wiki/Nesha_Leesha), and [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood), the other living targets. Upon reaching the [Act Three](https://bg3.wiki/wiki/Act_Three) locations, he is still alive. Like the other targets who are still alive, he can be warned or killed by those who seek to become an *Unholy Assassin* of [Bhaal](https://bg3.wiki/wiki/Bhaal).
+Chef Roveer is one of the targets listed on the on the [Bloodstained Parchment](../items/books/bloodstained-parchment.md). His name is included in the list alongside those of [Cora Highberry](cora-highberry.md), [Nesha Leesha](nesha-leesha.md), and [Figaro Pennygood](figaro-pennygood.md), the other living targets. Upon reaching the [Act Three](../quests/acts/act-three.md) locations, he is still alive. Like the other targets who are still alive, he can be warned or killed by those who seek to become an *Unholy Assassin* of [Bhaal](bhaal.md).
 
 If the party informs Chef Roveer that his name is on the killer's list, he takes it without concern until his rat problem is solved. After Roveer's pest problem is taken care of, he promises to keep eyes peeled for whomever might be a killer approaching him.
 
-If Roveer is attacked all the tavern personnel and clients turn temporarily hostile. Once killed, [Roveer's Hand](https://bg3.wiki/wiki/Roveer%27s_Hand) can be looted from his corpse, which may be used later in the [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal) quest. However, his hand cannot be looted until a party member has read the [Bloodstained Parchment](https://bg3.wiki/wiki/Bloodstained_Parchment).[*verify*]
+If Roveer is attacked all the tavern personnel and clients turn temporarily hostile. Once killed, [Roveer's Hand](../items/other/roveers-hand.md) can be looted from his corpse, which may be used later in the [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md) quest. However, his hand cannot be looted until a party member has read the [Bloodstained Parchment](../items/books/bloodstained-parchment.md).[*verify*]
 
 ## Shop
 
@@ -291,23 +291,23 @@ If Roveer is attacked all the tavern personnel and clients turn temporarily host
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Food Supply Table 3](https://bg3.wiki/wiki/Food_Supply_Table_3) | [Food Supply Table 3](https://bg3.wiki/wiki/Food_Supply_Table_3) | 1 | 1/3 |
-| [Cooked Food Supply Table 5](https://bg3.wiki/wiki/Cooked_Food_Supply_Table_5) | [Cooked Food Supply Table 5](https://bg3.wiki/wiki/Cooked_Food_Supply_Table_5) | 1 | 2/3 |
-| [Cooked Food Supply Table 10](https://bg3.wiki/wiki/Cooked_Food_Supply_Table_10) | [Cooked Food Supply Table 10](https://bg3.wiki/wiki/Cooked_Food_Supply_Table_10) | 1 | 1/3 |
+| [Food Supply Table 3](../items/tables/food-supply-table-3.md) | [Food Supply Table 3](../items/tables/food-supply-table-3.md) | 1 | 1/3 |
+| [Cooked Food Supply Table 5](../items/tables/cooked-food-supply-table-5.md) | [Cooked Food Supply Table 5](../items/tables/cooked-food-supply-table-5.md) | 1 | 2/3 |
+| [Cooked Food Supply Table 10](../items/tables/cooked-food-supply-table-10.md) | [Cooked Food Supply Table 10](../items/tables/cooked-food-supply-table-10.md) | 1 | 1/3 |
 
 ## Loot
 
-- [Greataxe](https://bg3.wiki/wiki/Greataxe)
-- [Roveer's Hand](https://bg3.wiki/wiki/Roveer%27s_Hand)
+- [Greataxe](../equipment/weapons/greataxe.md)
+- [Roveer's Hand](../items/other/roveers-hand.md)
 
 ## Related quests
 
-- [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal)
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
-- [Roveer's Storehouse](https://bg3.wiki/wiki/Roveer%27s_Storehouse)
+- [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md)
+- [Investigate the Murders](../quests/investigate-the-murders.md)
+- [Roveer's Storehouse](../quests/roveers-storehouse.md)
 
 ## Notes and references
 
-- Roveer's cats, [Tambourine](https://bg3.wiki/wiki/Tambourine) and [Zambomba](https://bg3.wiki/wiki/Zambomba), treat the party as servants (alike all other tavern personnel) and, if spoken with [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), ask them to kill the rats, too.
-- Roveer is a reference to [Reevor](https://baldursgate.fandom.com/wiki/Reevor) from Baldur's Gate 1. His quest [Roveer's Storehouse](https://bg3.wiki/wiki/Roveer%27s_Storehouse) is a reference to [Reevor's Storeheouse](https://baldursgate.fandom.com/wiki/Reevor%27s_Storeheouse) in which the party is hired to exterminate rats.
+- Roveer's cats, [Tambourine](tambourine.md) and [Zambomba](zambomba.md), treat the party as servants (alike all other tavern personnel) and, if spoken with [Speak with Animals](../spells/level-1/speak-with-animals.md), ask them to kill the rats, too.
+- Roveer is a reference to [Reevor](https://baldursgate.fandom.com/wiki/Reevor) from Baldur's Gate 1. His quest [Roveer's Storehouse](../quests/roveers-storehouse.md) is a reference to [Reevor's Storeheouse](https://baldursgate.fandom.com/wiki/Reevor%27s_Storeheouse) in which the party is hired to exterminate rats.
 - Roveer can no longer be traded with after warning him he is a murder target.

@@ -34,15 +34,15 @@ wiki_categories:
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 - Balanced
 - Explorer
@@ -89,9 +89,9 @@ wiki_categories:
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -133,9 +133,9 @@ wiki_categories:
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -177,10 +177,10 @@ wiki_categories:
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -222,10 +222,10 @@ wiki_categories:
 
 ## Features
 
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -233,27 +233,27 @@ wiki_categories:
 
 `Goblin_Boss`
 
-**Goblin Bosses** are generic [goblin](https://bg3.wiki/wiki/Goblin) NPCs and enemies found throughout the [High Hall](https://bg3.wiki/wiki/High_Hall) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Goblin Bosses** are generic [goblin](../races/goblin.md) NPCs and enemies found throughout the [High Hall](../locations/high-hall.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Reckless Warcry](https://bg3.wiki/wiki/Reckless_Warcry) (Bonus Action)
+[Reckless Warcry](../features/actions/reckless-warcry.md) (Bonus Action)
 
-Increase your [Strength](https://bg3.wiki/wiki/Strength) by 3, at the cost of decreasing your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 1.
+Increase your [Strength](../core-rules/abilities/strength.md) by 3, at the cost of decreasing your [Armour Class](../core-rules/armour-class.md) by 1.
 
 - Range: Self
 - AoE: 15 m (50 ft) Radius
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -261,13 +261,13 @@ Throws a sharp stone at a foe.
 
 ## Loot
 
-- [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
-- [Spiked Shield](https://bg3.wiki/wiki/Spiked_Shield)
+- [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
+- [Spiked Shield](../equipment/shields/spiked-shield.md)
 
 ## Known goblin bosses
 
-- [Fezzerk](https://bg3.wiki/wiki/Fezzerk)
-- [Rozzak](https://bg3.wiki/wiki/Rozzak)
-- [Skrut](https://bg3.wiki/wiki/Skrut)
-- [Za'krug](https://bg3.wiki/wiki/Za%27krug)
-- [Zurga](https://bg3.wiki/wiki/Zurga)
+- [Fezzerk](fezzerk.md)
+- [Rozzak](rozzak.md)
+- [Skrut](skrut.md)
+- [Za'krug](zakrug.md)
+- [Zurga](zurga.md)

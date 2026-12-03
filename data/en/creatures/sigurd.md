@@ -37,25 +37,25 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Fist of Bane](https://bg3.wiki/wiki/Fist_of_Bane)
+[Fist of Bane](fist-of-bane.md)
 
 - Balanced
 - Explorer
@@ -109,9 +109,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Explorer Difficulty Stats
 
@@ -161,9 +161,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Tactician Difficulty Stats
 
@@ -213,9 +213,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Technical
 
@@ -239,7 +239,7 @@ Male
 
 `BG_Guard`
 
-**Feloguard Sigurd** is a [human](https://bg3.wiki/wiki/Human) in the [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) workshop in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), in [Act Three](https://bg3.wiki/wiki/Act_Three) of the game. He is seen while following through the quest [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys).
+**Feloguard Sigurd** is a [human](../races/human.md) in the [Felogyr's Fireworks](../locations/felogyrs-fireworks.md) workshop in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md), in [Act Three](../quests/acts/act-three.md) of the game. He is seen while following through the quest [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md).
 
 > “ Head on up. Your *uncle* is waiting for you upstairs. „
 
@@ -249,25 +249,25 @@ Male
 
 ### Act Three
 
-Feloguard Sigurd is on the ground floor of [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks). He guards the Reinforced Metal Door inside the pyrotechnics shop, that leads to the first and second floors of the building.
+Feloguard Sigurd is on the ground floor of [Felogyr's Fireworks](../locations/felogyrs-fireworks.md). He guards the Reinforced Metal Door inside the pyrotechnics shop, that leads to the first and second floors of the building.
 
-The term *"feloguard"* is not found elsewhere in the game. It corresponds with the name of the establishment. However, Sigurd himself has stats and most abilities of another type of [Bane](https://bg3.wiki/wiki/Bane_(deity)) followers - a [Fist of Bane](https://bg3.wiki/wiki/Fist_of_Bane).
+The term *"feloguard"* is not found elsewhere in the game. It corresponds with the name of the establishment. However, Sigurd himself has stats and most abilities of another type of [Bane](bane-deity.md) followers - a [Fist of Bane](fist-of-bane.md).
 
-While going through the quest, the party can obtain a password to get onto the first floor of the [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks). Sigurd, alongside with the Felogyr's shopkeeper [Avery Sonshal](https://bg3.wiki/wiki/Avery_Sonshal), may accept the password and let the party proceed upstairs.
+While going through the quest, the party can obtain a password to get onto the first floor of the [Felogyr's Fireworks](../locations/felogyrs-fireworks.md). Sigurd, alongside with the Felogyr's shopkeeper [Avery Sonshal](avery-sonshal.md), may accept the password and let the party proceed upstairs.
 
-As the [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys) quest cannot be ultimately resolved in a peaceful way, Sigurd joins the fight as soon as he notices any ill commotion, siding with the followers of Bane, who reside on the second floor of the building. He might remain at the ground floor of run up the stairs, and attack the party along with other Felogyr's employees.
+As the [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md) quest cannot be ultimately resolved in a peaceful way, Sigurd joins the fight as soon as he notices any ill commotion, siding with the followers of Bane, who reside on the second floor of the building. He might remain at the ground floor of run up the stairs, and attack the party along with other Felogyr's employees.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Mace +1](https://bg3.wiki/wiki/Mace_%2B1)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Mace +1](../equipment/weapons/mace-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -275,23 +275,23 @@ Make a ranged attack with your equipped weapon.
 
 ### Tactician only
 
-[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (Action + Superiority Die)
+[Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md) (Action + Superiority Die)
 
-Possibly [Frighten](https://bg3.wiki/wiki/Frightened) your target. They'll have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and be unable to move.
+Possibly [Frighten](../conditions/frightened.md) your target. They'll have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md) and be unable to move.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-Sigurd also receives 5 [Superiority Dice](https://bg3.wiki/wiki/Superiority_Die) to allow him to use Menacing Attack.
+Sigurd also receives 5 [Superiority Dice](../features/other/superiority-die.md) to allow him to use Menacing Attack.
 
 ### Loot
 
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Fireworks Workshop Key](https://bg3.wiki/wiki/Fireworks_Workshop_Key)
-- [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
-- [Mace +1](https://bg3.wiki/wiki/Mace_%2B1)
-- [Shield](https://bg3.wiki/wiki/Shield_(item))
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Fireworks Workshop Key](../items/other/fireworks-workshop-key.md)
+- [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
+- [Mace +1](../equipment/weapons/mace-plus-1.md)
+- [Shield](../equipment/shields/shield-item.md)
 
 ## Related quests
 
-- [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys)
+- [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md)

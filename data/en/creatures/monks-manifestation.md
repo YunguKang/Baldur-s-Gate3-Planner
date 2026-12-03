@@ -97,7 +97,7 @@ Male
 
 ## Conditions
 
-- [**Projected Image**](https://bg3.wiki/wiki/Projected_Image)Cannot be targeted or attacked.
+- [**Projected Image**](../conditions/projected-image.md)Cannot be targeted or attacked.
 
 ## Features
 
@@ -147,7 +147,7 @@ Male
 
 ## Conditions
 
-- [**Projected Image**](https://bg3.wiki/wiki/Projected_Image)Cannot be targeted or attacked.
+- [**Projected Image**](../conditions/projected-image.md)Cannot be targeted or attacked.
 
 ## Features
 
@@ -197,7 +197,7 @@ Male
 
 ## Conditions
 
-- [**Projected Image**](https://bg3.wiki/wiki/Projected_Image)Cannot be targeted or attacked.
+- [**Projected Image**](../conditions/projected-image.md)Cannot be targeted or attacked.
 
 ## Features
 
@@ -229,7 +229,7 @@ The **Monk's Manifestation** is a spirit of a monk bound into the [Sentient Amul
 
 In the middle of the cave near the [Adamantine Forge](../locations/adamantine-forge-location.md) is a rocky 'island' surounded by lava, where a locked Adamantine chest stands at X: -316 Y: 132. Inside the chest lies the [Sentient Amulet](../equipment/amulets/sentient-amulet-rare.md).
 
-If the [Dark Justiciar's Journal](https://bg3.wiki/wiki/Dark_Justiciar's_Journal) is not found before, the quest [Help the Spirit of the Amulet](../quests/help-the-spirit-of-the-amulet.md) is then triggered by picking up the amulet.
+If the [Dark Justiciar's Journal](../items/books/dark-justiciars-journal.md) is not found before, the quest [Help the Spirit of the Amulet](../quests/help-the-spirit-of-the-amulet.md) is then triggered by picking up the amulet.
 
 Once the amulet is picked up, the interacting party member feels the urge to laugh, which must be resisted:
 
@@ -273,15 +273,15 @@ If choosing to bear the curse, there are three checks to avoid negative conseque
 
 If refusing to bear the curse, or stopping partway through absorbing it, the Monk's Manifestation inside Shirra Clarwen's corpse becomes hostile. He raises the three other corpses in the crypt as [Greater Zombies](greater-zombie.md) to attack the party:
 
-- [Flinster Sunseeker](https://bg3.wiki/wiki/Flinster_Sunseeker)
-- [Raloric Windbane](https://bg3.wiki/wiki/Raloric_Windbane)
-- [Suttida Attana](https://bg3.wiki/wiki/Suttida_Attana)
+- [Flinster Sunseeker](flinster-sunseeker.md)
+- [Raloric Windbane](raloric-windbane.md)
+- [Suttida Attana](suttida-attana.md)
 
 If Shirra Clarwen gets low on health, the Monk's Manifestation can possess one of the other three corpses. The fight ends when the currently possessed zombie is defeated, regardless of the state of the other three zombies.
 
 ## Related literature
 
-- [Dark Justiciar's Journal](https://bg3.wiki/wiki/Dark_Justiciar's_Journal)
+- [Dark Justiciar's Journal](../items/books/dark-justiciars-journal.md)
 
 ## Related quests
 

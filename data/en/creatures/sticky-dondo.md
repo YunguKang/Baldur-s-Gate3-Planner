@@ -40,29 +40,29 @@ Male
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 
@@ -110,7 +110,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -130,7 +130,7 @@ Male
 
 `LOW_Guildhall_FetchersBrat_Trade`
 
-**Sticky Dondo** is a [human](https://bg3.wiki/wiki/Human) child who runs the *Fetcher's Brats* shop out of the [Guildhall](https://bg3.wiki/wiki/Guildhall).
+**Sticky Dondo** is a [human](../races/human.md) child who runs the *Fetcher's Brats* shop out of the [Guildhall](../locations/guildhall.md).
 
 > “ Sometimes stuff we sell comes back around to us again. So watch yourself. Got me? „
 
@@ -144,8 +144,8 @@ Dondo hawks his wares in the north-eastern corner of the main room, just before 
 
 *Corresponds to `LOW_Guildhall_FetchersBrat_Trade`*
 
-- [Shade-Slayer Cloak](https://bg3.wiki/wiki/Shade-Slayer_Cloak)
-- [Supreme Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Supreme_Elixir_of_Arcane_Cultivation)
+- [Shade-Slayer Cloak](../equipment/cloaks/shade-slayer-cloak.md)
+- [Supreme Elixir of Arcane Cultivation](../items/consumables/supreme-elixir-of-arcane-cultivation.md)
 
 ## Idle banter
 
@@ -162,7 +162,7 @@ Dondo hawks his wares in the north-eastern corner of the main room, just before 
 [1]
 
 -
-  - **Sticky Dondo**: Come on now, guys! [Nine-Fingers](https://bg3.wiki/wiki/Nine-Fingers) herself bought a very fine hat from me!
+  - **Sticky Dondo**: Come on now, guys! [Nine-Fingers](nine-fingers-keene.md) herself bought a very fine hat from me!
 
 [1]
 

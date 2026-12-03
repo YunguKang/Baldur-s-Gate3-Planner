@@ -39,11 +39,11 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 - Balanced
 - Explorer
@@ -101,10 +101,10 @@ Medium
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
 
 ## Explorer Difficulty Stats
 
@@ -158,10 +158,10 @@ Medium
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
 
 ## Tactician Difficulty Stats
 
@@ -215,11 +215,11 @@ Medium
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Supreme Githyanki Parry**](https://bg3.wiki/wiki/Supreme_Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 20.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Supreme Githyanki Parry**](../features/passive/supreme-githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 20.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
 
 ## Technical
 
@@ -243,59 +243,59 @@ Medium
 
 `CRE_Gith_Generic`
 
-**Veteran Warrior Bradi'ith** is a githyanki [Veteran Warrior](https://bg3.wiki/wiki/Veteran_Warrior) who attempts to ambush the party near the Road to Baldur's Gate in [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) within the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands).
+**Veteran Warrior Bradi'ith** is a githyanki [Veteran Warrior](veteran-warrior.md) who attempts to ambush the party near the Road to Baldur's Gate in [Reithwin Town](../locations/reithwin-town.md) within the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
 
 ## Involvement
 
-If the party are marked for death by [Vlaakith](https://bg3.wiki/wiki/Vlaakith), [Ch'r'ai Tska'an](https://bg3.wiki/wiki/Tska%27an), Bradi'ith, and the rest of their unit lie in wait to ambush them as they approach the western gate to Reithwin Town. Carrying the [Qua'nith Psionic Detector](https://bg3.wiki/wiki/Qua%27nith_Psionic_Detector) allows the party to spot the ambush and surprise them instead.
+If the party are marked for death by [Vlaakith](vlaakith.md), [Ch'r'ai Tska'an](tskaan.md), Bradi'ith, and the rest of their unit lie in wait to ambush them as they approach the western gate to Reithwin Town. Carrying the [Qua'nith Psionic Detector](../items/other/quanith-psionic-detector.md) allows the party to spot the ambush and surprise them instead.
 
 ## Combat
 
 ### Attacks and actions
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die)
+[Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md) (Action + Superiority Die)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Githyanki Psionics: Jump](https://bg3.wiki/wiki/Githyanki_Psionics:_Jump) (Action)
+[Githyanki Psionics: Jump](../spells/level-1/githyanki-psionics-jump.md) (Action)
 
-Triple a creature's [Jumping](https://bg3.wiki/wiki/Jump) distance.
+Triple a creature's [Jumping](../features/actions/jump.md) distance.
 
 - Melee: 1.5 m (5 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Githyanki Greatsword](https://bg3.wiki/wiki/Githyanki_Greatsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Githyanki Greatsword](../equipment/weapons/githyanki-greatsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Second Wind](https://bg3.wiki/wiki/Second_Wind) (Bonus Action)
+[Second Wind](../features/actions/second-wind.md) (Bonus Action)
 
-Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](../core-rules/hit-points.md).
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Loot
 
-- [Githyanki Greatsword](https://bg3.wiki/wiki/Githyanki_Greatsword)
-- [Githyanki Half Plate](https://bg3.wiki/wiki/Githyanki_Half_Plate)
-- [Githyanki Shortsword](https://bg3.wiki/wiki/Githyanki_Shortsword)
+- [Githyanki Greatsword](../equipment/weapons/githyanki-greatsword.md)
+- [Githyanki Half Plate](../equipment/armour/githyanki-half-plate.md)
+- [Githyanki Shortsword](../equipment/weapons/githyanki-shortsword.md)
 
 ### Allies
 
-- [Ch'r'ai Tska'an](https://bg3.wiki/wiki/Tska%27an)
-- [Veteran Warrior Ma'athal](https://bg3.wiki/wiki/Ma%27athal)
-- [Veteran Raider Nimba'as](https://bg3.wiki/wiki/Nimba%27as)
-- [Veteran Raider Zunii](https://bg3.wiki/wiki/Zunii)
+- [Ch'r'ai Tska'an](tskaan.md)
+- [Veteran Warrior Ma'athal](maathal.md)
+- [Veteran Raider Nimba'as](nimbaas.md)
+- [Veteran Raider Zunii](zunii.md)
 
 ## Speak with Dead
 
-Bradi'ith can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Bradi'ith can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 

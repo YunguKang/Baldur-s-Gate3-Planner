@@ -35,15 +35,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gold dwarf](https://bg3.wiki/wiki/Gold_dwarf)
+[Gold dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -97,7 +97,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -147,7 +147,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -197,7 +197,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -221,7 +221,7 @@ Male
 
 `BG_Commoner_Wealthy`
 
-**Phibs Brogan** is a [dwarven](https://bg3.wiki/wiki/Dwarven) patron at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Phibs Brogan** is a [dwarven](https://bg3.wiki/wiki/Dwarven) patron at the [Elfsong Tavern](../locations/elfsong-tavern.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ What in the hells are you staring at? Have I got spinach in my teeth? „
 
@@ -231,8 +231,8 @@ Male
 
 ### Act Three
 
-Phibs can be encountered inside the Elfsong Tavern in the [Lower City](https://bg3.wiki/wiki/Lower_City) as part of the audience in the *Laff Riot* contest. He appears to match the description of the serial killer in the [Lower City](https://bg3.wiki/wiki/Lower_City) as part of the quest [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders).
+Phibs can be encountered inside the Elfsong Tavern in the [Lower City](../locations/lower-city.md) as part of the audience in the *Laff Riot* contest. He appears to match the description of the serial killer in the [Lower City](../locations/lower-city.md) as part of the quest [Investigate the Murders](../quests/investigate-the-murders.md).
 
 ## Related quests
 
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
+- [Investigate the Murders](../quests/investigate-the-murders.md)

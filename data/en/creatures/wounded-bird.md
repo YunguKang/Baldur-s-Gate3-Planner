@@ -36,11 +36,11 @@ Female
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ### Hometown
 
-[Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+[Emerald Grove](../locations/emerald-grove.md)
 
 ## Stats
 
@@ -50,11 +50,11 @@ Female
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Bird](https://bg3.wiki/wiki/Bird)
+[Bird](../races/bird.md)
 
 - Balanced
 - Explorer
@@ -174,7 +174,7 @@ Female
 |---|---|---|---|---|---|
 | -4 | +2 | -1 | -4 | +1 | -2 |
 
-The **Wounded Bird** (also known as **Exhausted Bird** or **Healed Bird**) is a bluejay in the [Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One).
+The **Wounded Bird** (also known as **Exhausted Bird** or **Healed Bird**) is a bluejay in the [Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md) in [Act One](../quests/acts/act-one.md).
 
 > “ I was scouting the hills nearby. Got too close to a gnoll. „
 
@@ -184,17 +184,17 @@ The **Wounded Bird** (also known as **Exhausted Bird** or **Healed Bird**) is a 
 
 ### Act One
 
-The bluejay is in the [Inner Sanctum](https://bg3.wiki/wiki/Inner_Sanctum) near X: -435 Y: -5. Before receiving treatment from [Nettie](https://bg3.wiki/wiki/Nettie), the bluejay has reduced health and is known as the Wounded Bird. After initial treatment by Nettie or a party member using a healing spell like [Healing Word](https://bg3.wiki/wiki/Healing_Word), the bird becomes [Exhausted](https://bg3.wiki/wiki/Exhausted) and is renamed to **Exhausted Bird**. As the bluejay begins to fly again, she becomes the Healed Bird, occasionally regaining her exhaustion as she lands to rest.
+The bluejay is in the [Inner Sanctum](../locations/inner-sanctum.md) near X: -435 Y: -5. Before receiving treatment from [Nettie](nettie.md), the bluejay has reduced health and is known as the Wounded Bird. After initial treatment by Nettie or a party member using a healing spell like [Healing Word](../spells/level-1/healing-word.md), the bird becomes [Exhausted](../conditions/exhausted.md) and is renamed to **Exhausted Bird**. As the bluejay begins to fly again, she becomes the Healed Bird, occasionally regaining her exhaustion as she lands to rest.
 
-The bluejay was wounded by a [gnoll](https://bg3.wiki/wiki/Gnoll) while scouting the northern hills. If the bird is pestered while wounded, she passes away after informing the party about the gnoll. After a full recovery, the bird can inform the party about the gnoll without consequences.
+The bluejay was wounded by a [gnoll](../races/gnoll.md) while scouting the northern hills. If the bird is pestered while wounded, she passes away after informing the party about the gnoll. After a full recovery, the bird can inform the party about the gnoll without consequences.
 
-If the player character is the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)), they have a unique dialogue option to tear the bird's wings off. This grants them [Indulge Thine Appetites](https://bg3.wiki/wiki/Haunted_One#Indulge_Thine_Appetites), if it was not yet obtained.
+If the player character is the [Dark Urge](the-dark-urge-origin.md), they have a unique dialogue option to tear the bird's wings off. This grants them [Indulge Thine Appetites](../backgrounds/haunted-one.md), if it was not yet obtained.
 
-Maiming (and thus killing) the bird is considered an [oathbreaking action](https://bg3.wiki/wiki/Paladin#Oaths_and_Oathbreaking) for [Paladins of any Oath subclass](https://bg3.wiki/wiki/Paladin).
+Maiming (and thus killing) the bird is considered an [oathbreaking action](../classes/paladin.md) for [Paladins of any Oath subclass](../classes/paladin.md).
 
 ## Companion approval
 
-While using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) on the Wounded Bird:
+While using [Speak with Animals](../spells/level-1/speak-with-animals.md) on the Wounded Bird:
 
 [1]
 

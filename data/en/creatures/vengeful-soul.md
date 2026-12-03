@@ -38,11 +38,11 @@ Medium
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Ghost](https://bg3.wiki/wiki/Ghost)
+[Ghost](../races/ghost.md)
 
 - Balanced
 - Explorer
@@ -88,10 +88,10 @@ Medium
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -133,10 +133,10 @@ Medium
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -178,10 +178,10 @@ Medium
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -205,39 +205,39 @@ Medium
 
 `None`
 
-**Vengeful Souls** are an [undead](https://bg3.wiki/wiki/Undead) ghost creature in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate). They reveal themselves after the candelabra they inhabit is destroyed.
+**Vengeful Souls** are an [undead](../races/undead.md) ghost creature in [Lady Jannath's Estate](../locations/lady-jannaths-estate.md). They reveal themselves after the candelabra they inhabit is destroyed.
 
 ## Involvement
 
 ### Act Three
 
-Vengeful souls initially inhabit the golden candelabras around the estate. The candelabras have 10 [Hit Points](https://bg3.wiki/wiki/Hit_Points), and the conditions [Burning](https://bg3.wiki/wiki/Burning) and [Haunting Aura](https://bg3.wiki/wiki/Haunting_Aura) and also several immunities.
+Vengeful souls initially inhabit the golden candelabras around the estate. The candelabras have 10 [Hit Points](../core-rules/hit-points.md), and the conditions [Burning](../conditions/burning.md) and [Haunting Aura](../conditions/haunting-aura.md) and also several immunities.
 
-Being near a candelabra inflicts the condition [Phantasmal Force](https://bg3.wiki/wiki/Phantasmal_Force_(condition)), causing 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage per turn.
+Being near a candelabra inflicts the condition [Phantasmal Force](../conditions/phantasmal-force-condition.md), causing 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage per turn.
 
-The Vengeful Souls are one of two types of ghosts with the ability to possess objects, the other being the [Tormented Soul](https://bg3.wiki/wiki/Tormented_Soul).
+The Vengeful Souls are one of two types of ghosts with the ability to possess objects, the other being the [Tormented Soul](tormented-soul.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Dreadful Glare](https://bg3.wiki/wiki/Dreadful_Glare) (Action)
+[Dreadful Glare](../features/actions/dreadful-glare.md) (Action)
 
-Affix a target with your baleful gaze to [Frighten](https://bg3.wiki/wiki/Frightened) it.
+Affix a target with your baleful gaze to [Frighten](../conditions/frightened.md) it.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Withering Touch](https://bg3.wiki/wiki/Withering_Touch) (Action)
+[Withering Touch](../spells/level-4/withering-touch.md) (Action)
 
 Touch a nearby creature and pour your fetid magic through its very soul.
 
 - Melee: 1.5 m (5 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Vengeful_Soul)) (Action)
+[Multiattack](../features/actions/multiattack-vengeful-soul.md) (Action)
 
-Compelled by the scent of fear, strike out multiple times at a [Frightened](https://bg3.wiki/wiki/Frightened) target.
+Compelled by the scent of fear, strike out multiple times at a [Frightened](../conditions/frightened.md) target.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn

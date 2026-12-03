@@ -21,7 +21,7 @@ wiki_categories:
 
 # Mask of Terror (Overgrown Tunnel)
 
-> Not to be confused with [Mask of Terror (The Blushing Mermaid)](https://bg3.wiki/wiki/Mask_of_Terror_(The_Blushing_Mermaid))
+> Not to be confused with [Mask of Terror (The Blushing Mermaid)](mask-of-terror-the-blushing-mermaid.md)
 
 ## Mask of Terror
 
@@ -37,15 +37,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -99,8 +99,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Part of the Flock**](https://bg3.wiki/wiki/Part_of_the_Flock)Auntie Ethel welcomes you, dearie.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Part of the Flock**](../features/passive/part-of-the-flock.md)Auntie Ethel welcomes you, dearie.
 
 ## Explorer Difficulty Stats
 
@@ -150,8 +150,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Part of the Flock**](https://bg3.wiki/wiki/Part_of_the_Flock)Auntie Ethel welcomes you, dearie.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Part of the Flock**](../features/passive/part-of-the-flock.md)Auntie Ethel welcomes you, dearie.
 
 ## Tactician Difficulty Stats
 
@@ -201,8 +201,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Part of the Flock**](https://bg3.wiki/wiki/Part_of_the_Flock)Auntie Ethel welcomes you, dearie.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Part of the Flock**](../features/passive/part-of-the-flock.md)Auntie Ethel welcomes you, dearie.
 
 ## Technical
 
@@ -222,30 +222,30 @@ Male
 
 `EQP_Longbow_Leather`
 
-The **Mask of Terror** is a human member of [Auntie Ethel's](https://bg3.wiki/wiki/Auntie_Ethel) flock. He is in the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel) inside the [Riverside Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse) / [Gnarled Teahouse](https://bg3.wiki/wiki/Gnarled_Teahouse) in [Act One](https://bg3.wiki/wiki/Act_One).
+The **Mask of Terror** is a human member of [Auntie Ethel's](auntie-ethel.md) flock. He is in the [Overgrown Tunnel](../locations/overgrown-tunnel.md) inside the [Riverside Teahouse](../locations/sunlit-wetlands.md) / [Gnarled Teahouse](https://bg3.wiki/wiki/Gnarled_Teahouse) in [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Like the other Masks, the Mask of Terror is initially hostile by virtue of wearing a [Whispering Mask](https://bg3.wiki/wiki/Whispering_Mask), placing him under the [Charming](https://bg3.wiki/wiki/Charmed) effect of [Uncanny Dodge](https://bg3.wiki/wiki/Uncanny_Dodge).
+Like the other Masks, the Mask of Terror is initially hostile by virtue of wearing a [Whispering Mask](../equipment/headwear/whispering-mask.md), placing him under the [Charming](../conditions/charmed.md) effect of [Uncanny Dodge](../features/passive/uncanny-dodge.md).
 
-If he is encountered after Ethel is dead, he is no longer hostile, but his sanity is gone. He remains hostile if Ethel is defeated but the party accept the offer of [Hag's Hair](https://bg3.wiki/wiki/Auntie_Ethel%27s_Hair) and let Ethel escape.
+If he is encountered after Ethel is dead, he is no longer hostile, but his sanity is gone. He remains hostile if Ethel is defeated but the party accept the offer of [Hag's Hair](../items/consumables/auntie-ethels-hair.md) and let Ethel escape.
 
 ## Combat
 
 ### Attacks and actions
 
-Mask of Terror must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 17 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the start of each of his turns or become affected by [Hag's Pawn](https://bg3.wiki/wiki/Hag%27s_Pawn). If he succeeds the save, he passes his turn without harming the party.
+Mask of Terror must succeed a [DC](../core-rules/dice-rolls.md) 17 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) at the start of each of his turns or become affected by [Hag's Pawn](../conditions/hags-pawn.md). If he succeeds the save, he passes his turn without harming the party.
 
-[Curse of Terror](https://bg3.wiki/wiki/Curse_of_Terror) (Bonus Action)
+[Curse of Terror](../spells/level-0/curse-of-terror.md) (Bonus Action)
 
-Strike terror into a creature's heart and [Frighten](https://bg3.wiki/wiki/Frightened) it.
+Strike terror into a creature's heart and [Frighten](../conditions/frightened.md) it.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -253,16 +253,16 @@ Make a ranged attack with your equipped weapon.
 
 ### Allies
 
-- [Mask of Regret](https://bg3.wiki/wiki/Mask_of_Regret_(Overgrown_Tunnel))
-- [Mask of Servitude](https://bg3.wiki/wiki/Mask_of_Servitude_(Overgrown_Tunnel))
-- [Mask of Vengeance](https://bg3.wiki/wiki/Mask_of_Vengeance_(Overgrown_Tunnel))
+- [Mask of Regret](mask-of-regret-overgrown-tunnel.md)
+- [Mask of Servitude](mask-of-servitude-overgrown-tunnel.md)
+- [Mask of Vengeance](mask-of-vengeance-overgrown-tunnel.md)
 
 ### Loot
 
-- [Longbow](https://bg3.wiki/wiki/Longbow)
-- [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour)
-- [Whispering Mask](https://bg3.wiki/wiki/Whispering_Mask)
+- [Longbow](../equipment/weapons/longbow.md)
+- [Studded Leather Armour](../equipment/armour/studded-leather-armour.md)
+- [Whispering Mask](../equipment/headwear/whispering-mask.md)
 
 ## Related quests
 
-- [Save Mayrina](https://bg3.wiki/wiki/Save_Mayrina)
+- [Save Mayrina](../quests/save-mayrina.md)

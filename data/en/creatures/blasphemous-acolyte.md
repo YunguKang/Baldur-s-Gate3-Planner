@@ -27,25 +27,25 @@ Countermeasure: Cleric
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 - Balanced
 - Explorer
@@ -95,12 +95,12 @@ Countermeasure: Cleric
 
 ## Features
 
-- [**Chilling Strikes**](https://bg3.wiki/wiki/Chilling_Strikes)Your strikes [Bone Chill](https://bg3.wiki/wiki/Bone_Chilled_(condition)) your target. They cannot regain hit points and if they are undead they have disadvantage on attack rolls.
-- [**Destroy Undead**](https://bg3.wiki/wiki/Destroy_Undead)When you successfully [Turn](https://bg3.wiki/wiki/Turned_(condition)) an [Undead](https://bg3.wiki/wiki/Undead) creature, it also takes 4d6 [Radiant](https://bg3.wiki/wiki/Radiant).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Favourable Beginnings**](https://bg3.wiki/wiki/Favourable_Beginnings)First [attack roll](https://bg3.wiki/wiki/Attack_roll) or [ability check](https://bg3.wiki/wiki/Ability_check) against any target gains [proficiency](https://bg3.wiki/wiki/Proficiency) bonus.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Chilling Strikes**](../features/passive/chilling-strikes.md)Your strikes [Bone Chill](https://bg3.wiki/wiki/Bone_Chilled_(condition)) your target. They cannot regain hit points and if they are undead they have disadvantage on attack rolls.
+- [**Destroy Undead**](../features/passive/destroy-undead.md)When you successfully [Turn](../conditions/turned.md) an [Undead](../races/undead.md) creature, it also takes 4d6 [Radiant](../core-rules/damage-types/radiant.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Favourable Beginnings**](../features/illithid-powers/favourable-beginnings.md)First [attack roll](../core-rules/attacks.md) or [ability check](../core-rules/abilities.md) against any target gains [proficiency](../core-rules/proficiency.md) bonus.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -146,12 +146,12 @@ Countermeasure: Cleric
 
 ## Features
 
-- [**Chilling Strikes**](https://bg3.wiki/wiki/Chilling_Strikes)Your strikes [Bone Chill](https://bg3.wiki/wiki/Bone_Chilled_(condition)) your target. They cannot regain hit points and if they are undead they have disadvantage on attack rolls.
-- [**Destroy Undead**](https://bg3.wiki/wiki/Destroy_Undead)When you successfully [Turn](https://bg3.wiki/wiki/Turned_(condition)) an [Undead](https://bg3.wiki/wiki/Undead) creature, it also takes 4d6 [Radiant](https://bg3.wiki/wiki/Radiant).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Favourable Beginnings**](https://bg3.wiki/wiki/Favourable_Beginnings)First [attack roll](https://bg3.wiki/wiki/Attack_roll) or [ability check](https://bg3.wiki/wiki/Ability_check) against any target gains [proficiency](https://bg3.wiki/wiki/Proficiency) bonus.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Chilling Strikes**](../features/passive/chilling-strikes.md)Your strikes [Bone Chill](https://bg3.wiki/wiki/Bone_Chilled_(condition)) your target. They cannot regain hit points and if they are undead they have disadvantage on attack rolls.
+- [**Destroy Undead**](../features/passive/destroy-undead.md)When you successfully [Turn](../conditions/turned.md) an [Undead](../races/undead.md) creature, it also takes 4d6 [Radiant](../core-rules/damage-types/radiant.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Favourable Beginnings**](../features/illithid-powers/favourable-beginnings.md)First [attack roll](../core-rules/attacks.md) or [ability check](../core-rules/abilities.md) against any target gains [proficiency](../core-rules/proficiency.md) bonus.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -197,12 +197,12 @@ Countermeasure: Cleric
 
 ## Features
 
-- [**Chilling Strikes**](https://bg3.wiki/wiki/Chilling_Strikes)Your strikes [Bone Chill](https://bg3.wiki/wiki/Bone_Chilled_(condition)) your target. They cannot regain hit points and if they are undead they have disadvantage on attack rolls.
-- [**Destroy Undead**](https://bg3.wiki/wiki/Destroy_Undead)When you successfully [Turn](https://bg3.wiki/wiki/Turned_(condition)) an [Undead](https://bg3.wiki/wiki/Undead) creature, it also takes 4d6 [Radiant](https://bg3.wiki/wiki/Radiant).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Favourable Beginnings**](https://bg3.wiki/wiki/Favourable_Beginnings)First [attack roll](https://bg3.wiki/wiki/Attack_roll) or [ability check](https://bg3.wiki/wiki/Ability_check) against any target gains [proficiency](https://bg3.wiki/wiki/Proficiency) bonus.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Chilling Strikes**](../features/passive/chilling-strikes.md)Your strikes [Bone Chill](https://bg3.wiki/wiki/Bone_Chilled_(condition)) your target. They cannot regain hit points and if they are undead they have disadvantage on attack rolls.
+- [**Destroy Undead**](../features/passive/destroy-undead.md)When you successfully [Turn](../conditions/turned.md) an [Undead](../races/undead.md) creature, it also takes 4d6 [Radiant](../core-rules/damage-types/radiant.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Favourable Beginnings**](../features/illithid-powers/favourable-beginnings.md)First [attack roll](../core-rules/attacks.md) or [ability check](../core-rules/abilities.md) against any target gains [proficiency](../core-rules/proficiency.md) bonus.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -218,56 +218,56 @@ Countermeasure: Cleric
 
 `KillerReplica_Cleric`
 
-**Blasphemous Acolyte** is a hostile [Countermeasure](https://bg3.wiki/wiki/Countermeasure) Aberration in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Blasphemous Acolyte** is a hostile [Countermeasure](countermeasure.md) Aberration in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Involvement
 
-Blasphemous Acolyte may appear during the final battle [Atop the Netherbrain](https://bg3.wiki/wiki/Confront_the_Elder_Brain#Atop_the_Netherbrain) if the party side with [the Emperor](https://bg3.wiki/wiki/The_Emperor) and a [Cleric](https://bg3.wiki/wiki/Cleric) is present.
+Blasphemous Acolyte may appear during the final battle [Atop the Netherbrain](../quests/confront-the-elder-brain.md) if the party side with [the Emperor](the-emperor.md) and a [Cleric](../classes/cleric.md) is present.
 
 ## Combat
 
 ### Attacks and actions
 
-[Contagion: Flesh Rot](https://bg3.wiki/wiki/Contagion:_Flesh_Rot) (Action + Level 5 Spell Slot)
+[Contagion: Flesh Rot](../spells/level-5/contagion-flesh-rot.md) (Action + Level 5 Spell Slot)
 
-The target receives [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Charisma [Ability Checks](https://bg3.wiki/wiki/Ability_Check), and is afflicted with [Vulnerability](https://bg3.wiki/wiki/Vulnerability) to all damage.
+The target receives [Disadvantage](../core-rules/advantage.md) on Charisma [Ability Checks](../core-rules/abilities.md), and is afflicted with [Vulnerability](../core-rules/resistances.md) to all damage.
 
-The creature begins to mortify, becoming a festering flesh sack propped up by bones, impairing its [Charisma](https://bg3.wiki/wiki/Charisma).
+The creature begins to mortify, becoming a festering flesh sack propped up by bones, impairing its [Charisma](../core-rules/abilities/charisma.md).
 
 - Melee: 1.5 m (5 ft)
 
-[Harm](https://bg3.wiki/wiki/Harm) (Action + Level 6 Spell Slot)
+[Harm](../spells/level-6/harm.md) (Action + Level 6 Spell Slot)
 
-Reduce a target's maximum [hit points](https://bg3.wiki/wiki/Hit_points), but never below 1.
+Reduce a target's maximum [hit points](../core-rules/hit-points.md), but never below 1.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Inflict Wounds](https://bg3.wiki/wiki/Inflict_Wounds) (Action + Level 1 Spell Slot)
+[Inflict Wounds](../spells/level-1/inflict-wounds.md) (Action + Level 1 Spell Slot)
 
-Putrefy a creature with [Necrotic](https://bg3.wiki/wiki/Necrotic) energy filling your hands.
+Putrefy a creature with [Necrotic](../core-rules/damage-types/necrotic.md) energy filling your hands.
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Flail +2](https://bg3.wiki/wiki/Flail_%2B2)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Flail +2](../equipment/weapons/flail-plus-2.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Turn Undead](https://bg3.wiki/wiki/Turn_Undead) (Action + Channel Divinity Charge)
+[Turn Undead](../features/actions/turn-undead.md) (Action + Channel Divinity Charge)
 
-Pray to [Turn](https://bg3.wiki/wiki/Turned) all undead that can see you.
+Pray to [Turn](../conditions/turned.md) all undead that can see you.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 9 m (30 ft) Radius
 
 ### Loot
 
-- [Flail +2](https://bg3.wiki/wiki/Flail_%2B2)
-- [Shield +1](https://bg3.wiki/wiki/Shield_%2B1)
+- [Flail +2](../equipment/weapons/flail-plus-2.md)
+- [Shield +1](../equipment/shields/shield-plus-1.md)
 
 ## Notes
 
-- Blasphemous Acolyte begins combat already concentrating on the Necrotic damage version of [Spirit Guardians](https://bg3.wiki/wiki/Spirit_Guardians).
+- Blasphemous Acolyte begins combat already concentrating on the Necrotic damage version of [Spirit Guardians](../spells/level-3/spirit-guardians.md).

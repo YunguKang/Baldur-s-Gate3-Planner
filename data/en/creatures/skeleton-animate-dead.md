@@ -22,7 +22,7 @@ wiki_categories:
 
 # Skeleton (Animate Dead)
 
-> For the non-playable Race and enemy see [Skeleton](https://bg3.wiki/wiki/Skeleton).
+> For the non-playable Race and enemy see [Skeleton](../races/skeleton.md).
 
 ## Skeleton
 
@@ -37,11 +37,11 @@ Medium
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -86,8 +86,8 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
 ## Explorer Difficulty Stats
 
@@ -129,20 +129,20 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
-**Skeletons** are a type of [Undead](https://bg3.wiki/wiki/Undead) creature found in Baldur's Gate 3. They serve as foot soldiers for Necromancers after being raised from corpses. They carry short bows that deal extra Necrotic damage.
+**Skeletons** are a type of [Undead](../races/undead.md) creature found in Baldur's Gate 3. They serve as foot soldiers for Necromancers after being raised from corpses. They carry short bows that deal extra Necrotic damage.
 
 ## About
 
-Skeletons can be created through the spell [Animate Dead](https://bg3.wiki/wiki/Animate_Dead), a level three spell available to level 5 [Clerics](https://bg3.wiki/wiki/Cleric), [Wizards](https://bg3.wiki/wiki/Wizard), [Pact of the Tome](https://bg3.wiki/wiki/Pact_of_the_Tome) [Warlocks](https://bg3.wiki/wiki/Warlock) and [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) [Druids](https://bg3.wiki/wiki/Druid). The spell is also available to level 9 [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker) [Paladins](https://bg3.wiki/wiki/Paladin). The spell can also be cast with a common [Scroll of Animate Dead](https://bg3.wiki/wiki/Scroll_of_Animate_Dead).
+Skeletons can be created through the spell [Animate Dead](../spells/level-3/animate-dead.md), a level three spell available to level 5 [Clerics](../classes/cleric.md), [Wizards](../classes/wizard.md), [Pact of the Tome](../features/passive/pact-of-the-tome.md) [Warlocks](../classes/warlock.md) and [Circle of the Spores](../classes/subclasses/circle-of-the-spores.md) [Druids](../classes/druid.md). The spell is also available to level 9 [Oathbreaker](../classes/subclasses/oathbreaker.md) [Paladins](../classes/paladin.md). The spell can also be cast with a common [Scroll of Animate Dead](../items/consumables/scroll-of-animate-dead.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Makeshift Bow](https://bg3.wiki/wiki/Makeshift_Bow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Makeshift Bow](../equipment/weapons/makeshift-bow.md)
 
 Make a ranged attack with your equipped weapon.
 

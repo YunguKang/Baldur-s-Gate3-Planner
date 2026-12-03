@@ -37,7 +37,7 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)<br>[Cult of the Absolute](../unsorted/absolute.md)
+[Flaming Fist](../lore/flaming-fist.md)<br>[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
@@ -59,7 +59,7 @@ Female
 
 ### Archetype
 
-[Flaming Fist Healer](https://bg3.wiki/wiki/Flaming_Fist_Healer)
+[Flaming Fist Healer](flaming-fist-healer.md)
 
 ### Class
 
@@ -133,7 +133,7 @@ Female
 - [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -195,7 +195,7 @@ Female
 - [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -257,7 +257,7 @@ Female
 - [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -281,7 +281,7 @@ Female
 
 `BG_Guard`
 
-**Manip Edenosa** is a [gnome](../races/gnome.md) [cleric](../classes/cleric.md), a Manip of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) and a [True Soul](../unsorted/absolute.md). She can found in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
+**Manip Edenosa** is a [gnome](../races/gnome.md) [cleric](../classes/cleric.md), a Manip of the [Flaming Fist](../lore/flaming-fist.md) and a [True Soul](../unsorted/absolute.md). She can found in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ *-- You **know** us - absolute WILL --- **Absolute power** ---* „
 
@@ -291,17 +291,17 @@ Female
 
 ### Act Three
 
-Edenosa initially is standing watch at the western entrance to the [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park), while her subordinates, [Fist Pard](https://bg3.wiki/wiki/Pard) and [Fist Bella](https://bg3.wiki/wiki/Bella_(Bloomridge_Park)), patrol the area nearby.
+Edenosa initially is standing watch at the western entrance to the [Bloomridge Park](../locations/bloomridge-park.md), while her subordinates, [Fist Pard](pard.md) and [Fist Bella](bella-bloomridge-park.md), patrol the area nearby.
 
-As a True Soul, she is quite aware of the [Bhaal cultists](https://bg3.wiki/wiki/Cult_of_Bhaal) preparing an ambush deeper in the park, but does not know that they have [Orin's](orin.md) [personal orders](https://bg3.wiki/wiki/Strike_in_Bhaal's_Name!) to eliminate the party in the first place, and anyone else as collateral damage (and an offering to Bhaal). Depending on the party's previous actions, the dialogue with Edenosa might run in several ways.
+As a True Soul, she is quite aware of the [Bhaal cultists](https://bg3.wiki/wiki/Cult_of_Bhaal) preparing an ambush deeper in the park, but does not know that they have [Orin's](orin.md) [personal orders](../items/books/strike-in-bhaals-name.md) to eliminate the party in the first place, and anyone else as collateral damage (and an offering to Bhaal). Depending on the party's previous actions, the dialogue with Edenosa might run in several ways.
 
 - If the party members do not know about the cultists or failed the [Perception](../core-rules/skills/perception.md) check to spot an ambush, Edenosa warns them to leave the park, hinting that the area is a dangerous place right now. During the dialogue, the player character feels that Edenosa is infected with a tadpole. The Flaming Fist, in her turn, recognizes a fellow True Soul, tells them about *"the Absolute's warriors at work"* and asks not to interfere.
 
 - If the party members successfully spotted the ambush, but did not engage in the battle with the cultists, and try to report to Edenosa the suspicious activity in the park, she reveals herself as a True Soul to them, but agrees to look into the situation or confirms that she knows about the cultists (depending on whether the player character has spoken with her previously or not).
 
-Regardless of the course of the conversation, if the party members get into a fight with the cultists, Edenosa intervenes part way through the fight. The [leader of the cultists](https://bg3.wiki/wiki/Clotilde) calls her "defective", and the Flaming Fist joins the battle, siding with the party, along with any other Fist who patrols the park and spots the fight.
+Regardless of the course of the conversation, if the party members get into a fight with the cultists, Edenosa intervenes part way through the fight. The [leader of the cultists](clotilde.md) calls her "defective", and the Flaming Fist joins the battle, siding with the party, along with any other Fist who patrols the park and spots the fight.
 
-If Edenosa survives the battle, the [Netherbrain](the-netherbrain.md) afterwards speaks to the player character through her, entreating the party to kill any remaining of the chosen of the [Dead Three](https://bg3.wiki/wiki/Dead_Three). Edenosa then dies from the mind strain. Connecting with the Netherbrain in this manner grants the [Urgent Communications](../backgrounds/soldier.md) inspiration to characters with the [Soldier](../backgrounds/soldier.md) background. After death, Edenosa cannot be spoken with by using [Speak with Dead](../spells/level-3/speak-with-dead.md), but can be looted for a [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md).
+If Edenosa survives the battle, the [Netherbrain](the-netherbrain.md) afterwards speaks to the player character through her, entreating the party to kill any remaining of the chosen of the [Dead Three](../lore/deities/dead-three.md). Edenosa then dies from the mind strain. Connecting with the Netherbrain in this manner grants the [Urgent Communications](../backgrounds/soldier.md) inspiration to characters with the [Soldier](../backgrounds/soldier.md) background. After death, Edenosa cannot be spoken with by using [Speak with Dead](../spells/level-3/speak-with-dead.md), but can be looted for a [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md).
 
 If Edenosa dies during the ambush, then [Fist Griff](griff.md) is used by the Netherbrain to communicate with the player character in her stead, allowing mostly the same conversation to take place. Speaking with Griff, though, *does not grant* the aforementioned inspiration.
 
@@ -323,7 +323,7 @@ Bolster your allies with toughness and resolve to heal and increase their [Hit P
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
-[Command: Grovel](https://bg3.wiki/wiki/Command:_Grovel) (Action + Level 4 Spell Slot)
+[Command: Grovel](../spells/level-1/command-grovel.md) (Action + Level 4 Spell Slot)
 
 Command a creature to fall [Prone](../conditions/prone.md) immediately and do nothing else.
 
@@ -358,7 +358,7 @@ Engulf a target in a flame-like radiance.
 
 ### Loot
 
-- [Metal Shield](https://bg3.wiki/wiki/Metal_Shield)
+- [Metal Shield](../equipment/shields/metal-shield.md)
 - [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
 - [Scale Mail](../equipment/armour/scale-mail.md)
 - [Warhammer](../equipment/weapons/warhammer.md)

@@ -36,15 +36,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dragonborn](https://bg3.wiki/wiki/Dragonborn)
+[Dragonborn](../races/dragonborn.md)
 
 ### Subrace
 
@@ -102,8 +102,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Explorer Difficulty Stats
 
@@ -153,8 +153,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Tactician Difficulty Stats
 
@@ -204,8 +204,8 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Technical
 
@@ -229,7 +229,7 @@ Female
 
 `None`
 
-**Pritt Yellowbreath** is a [brass dragonborn](https://bg3.wiki/wiki/Brass_dragonborn) civilian near [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Pritt Yellowbreath** is a [brass dragonborn](https://bg3.wiki/wiki/Brass_dragonborn) civilian near [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md) in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Can you believe it? They removed the Baldur's Mouth puzzle section. That was the *best* bit. And for what? An interview with some lord? I don't care what he's done - I just want my lettergames back. „
 
@@ -239,7 +239,7 @@ Female
 
 ### Act Three
 
-Pritt circles around [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) in the [Lower City](https://bg3.wiki/wiki/Lower_City). If spoken with, Pritt expresses incredulity that the [Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette) dropped the puzzle section in its recent issue.
+Pritt circles around [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md) in the [Lower City](../locations/lower-city.md). If spoken with, Pritt expresses incredulity that the [Baldur's Mouth Gazette](../items/other/baldurs-mouth-gazette.md) dropped the puzzle section in its recent issue.
 
 ## Idle banter
 

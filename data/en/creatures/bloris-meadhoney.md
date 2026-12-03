@@ -40,11 +40,11 @@ Male
 
 ### Faction
 
-[The Counting House](https://bg3.wiki/wiki/The_Counting_House)
+[The Counting House](../locations/the-counting-house.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -54,15 +54,15 @@ Head Clerk
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -112,9 +112,9 @@ Head Clerk
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -156,9 +156,9 @@ Head Clerk
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -200,9 +200,9 @@ Head Clerk
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -226,17 +226,17 @@ Head Clerk
 
 `LOW_CountingHouse_Clerk`
 
-**Head Clerk Meadhoney** is the head clerk of the [Counting House](https://bg3.wiki/wiki/Counting_House) in the [Lower City](https://bg3.wiki/wiki/Lower_City). He can be spoken with to gain access to the vaults (peacefully).
+**Head Clerk Meadhoney** is the head clerk of the [Counting House](../locations/the-counting-house.md) in the [Lower City](../locations/lower-city.md). He can be spoken with to gain access to the vaults (peacefully).
 
 > “ Is that B-H-A-A-L or B-A-L-L? „
 
-— Bloris Meadhoney, when the [Dark Urge](https://bg3.wiki/wiki/Dark_Urge) mentions [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) as its new estate.
+— Bloris Meadhoney, when the [Dark Urge](the-dark-urge-origin.md) mentions [Bhaal Temple](../locations/bhaal-temple.md) as its new estate.
 
 ## Involvement
 
 ### Act Three
 
-Upon speaking to Meadhoney at the front desk of the Counting House, a passive DC 10 [Insight](https://bg3.wiki/wiki/Insight) [Check](https://bg3.wiki/wiki/Ability_check) occurs in the background. If successful, it is revealed that Meadhoney is rattled by something. When this is pointed out, Meadhoney uneasily explains, that a *"large and heavily armed fellow"* just led [Head Banker Glitterbeard](https://bg3.wiki/wiki/Rakath_Glitterbeard) down to the lower vaults and Meadhoney is worried for him.
+Upon speaking to Meadhoney at the front desk of the Counting House, a passive DC 10 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) occurs in the background. If successful, it is revealed that Meadhoney is rattled by something. When this is pointed out, Meadhoney uneasily explains, that a *"large and heavily armed fellow"* just led [Head Banker Glitterbeard](rakath-glitterbeard.md) down to the lower vaults and Meadhoney is worried for him.
 
 A party member can then make a check to offer to go down there and see if everything is alright:
 
@@ -253,9 +253,9 @@ A party member can then make a check to offer to go down there and see if everyt
 - [BARBARIAN] [INTIMIDATION] And everything will stay fine. So long as you let me down into your vault. (DC 15)
 - [EVIL CLERIC] [INTIMIDATION] Nothing is fine. This place is about to suffer a terrible curse - unless you let me down into the vault. (DC 15)
 
-On a successful roll, Meadhoney takes them up on their offer and gives them a [temporary vault pass](https://bg3.wiki/wiki/Bank_Pass).
+On a successful roll, Meadhoney takes them up on their offer and gives them a [temporary vault pass](../items/other/bank-pass.md).
 
-If the interacting party member fails the passive Insight check then they can ask Meadhoney for permission to enter the vaults. He must be persuaded or convinced otherwise (e.g., by spending 10,000 gold to buy an account and their own vault pass). Also, a unique dialogue is available if [Jaheira](https://bg3.wiki/wiki/Jaheira) is present; she can talk to Meadhoney about the individual who went down to the vaults. This allows several easier checks to gain a temporary vault pass when Meadhoney asks who the large fellow is to them:
+If the interacting party member fails the passive Insight check then they can ask Meadhoney for permission to enter the vaults. He must be persuaded or convinced otherwise (e.g., by spending 10,000 gold to buy an account and their own vault pass). Also, a unique dialogue is available if [Jaheira](jaheira.md) is present; she can talk to Meadhoney about the individual who went down to the vaults. This allows several easier checks to gain a temporary vault pass when Meadhoney asks who the large fellow is to them:
 
 [1]
 
@@ -263,24 +263,24 @@ If the interacting party member fails the passive Insight check then they can as
 - [PERSUASION] A friend. He might do something stupid down there, but we can help. (DC 10)
 - [DECEPTION] A lord of Rashemen - and we are his servants. He's likely to pull his contract if we don't set up his banquet table soon. (DC 10)
 
-Regardless of the method used to obtain the bank pass, party members with the [Criminal](https://bg3.wiki/wiki/Criminal) background gain the inspiration [Key to the Vault](https://bg3.wiki/wiki/Criminal#Key_to_the_Vault).
+Regardless of the method used to obtain the bank pass, party members with the [Criminal](../backgrounds/criminal.md) background gain the inspiration [Key to the Vault](../backgrounds/criminal.md).
 
 ## Combat
 
 ### Loot
 
-- [Bank Pass](https://bg3.wiki/wiki/Bank_Pass)
-- [Counting House Safe nº4 Key](https://bg3.wiki/wiki/Counting_House_Safe_n%C2%BA4_Key)
+- [Bank Pass](../items/other/bank-pass.md)
+- [Counting House Safe nº4 Key](../items/other/counting-house-safe-no4-key.md)
 
 ## Related literature
 
-- [Address Book](https://bg3.wiki/wiki/Address_Book)
-- [Cleaning Staff Note](https://bg3.wiki/wiki/Cleaning_Staff_Note)
+- [Address Book](../items/books/address-book.md)
+- [Cleaning Staff Note](../items/books/cleaning-staff-note.md)
 
 ## Related quests
 
-- [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke)
-- [The High Harper](https://bg3.wiki/wiki/The_High_Harper)
+- [Aid the Underduke](../quests/aid-the-underduke.md)
+- [The High Harper](../quests/the-high-harper.md)
 
 ## Notes and references
 

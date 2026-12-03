@@ -21,7 +21,7 @@ wiki_categories:
 
 # Magron
 
-> Not to be confused with [Maggran](https://bg3.wiki/wiki/Maggran)
+> Not to be confused with [Maggran](maggran.md)
 
 ## Magron
 
@@ -37,15 +37,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Drow](https://bg3.wiki/wiki/Drow)
+[Drow](../races/drow.md)
 
 ### Subrace
 
@@ -102,14 +102,14 @@ Female
 
 ## Conditions
 
-- [**Stasis**](https://bg3.wiki/wiki/Stasis)• A headless corpse preserved through esoteric magic.
+- [**Stasis**](../conditions/stasis.md)• A headless corpse preserved through esoteric magic.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -159,14 +159,14 @@ Female
 
 ## Conditions
 
-- [**Stasis**](https://bg3.wiki/wiki/Stasis)• A headless corpse preserved through esoteric magic.
+- [**Stasis**](../conditions/stasis.md)• A headless corpse preserved through esoteric magic.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -182,11 +182,11 @@ Female
 
 `Commoner`
 
-**Magron** is one of [Auntie Ethel's](https://bg3.wiki/wiki/Auntie_Ethel) victims in the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Magron** is one of [Auntie Ethel's](auntie-ethel.md) victims in the [Overgrown Tunnel](../locations/overgrown-tunnel.md) in [Act One](../quests/acts/act-one.md).
 
 > “ My darling Magron. She wished for the mind of a genius, but the silly head crossed me. „
 
-— [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel), on Magron's fate
+— [Auntie Ethel](auntie-ethel.md), on Magron's fate
 
 ## Involvement
 
@@ -196,4 +196,4 @@ Magron is in the Entrance Gallery of the Overgrown Tunnel, holding her own head.
 
 ## Loot
 
-- [Magron's Head](https://bg3.wiki/wiki/Magron%27s_Head)
+- [Magron's Head](../items/other/magrons-head.md)

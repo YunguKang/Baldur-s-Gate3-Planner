@@ -30,7 +30,7 @@ wiki_categories:
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -40,15 +40,15 @@ Coffin maker
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Coffin maker
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -144,7 +144,7 @@ Coffin maker
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -190,7 +190,7 @@ Coffin maker
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -214,7 +214,7 @@ Coffin maker
 
 `BG_Commoner_Poor`
 
-**Ulkov Sully** is a coffin maker in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Ulkov Sully** is a coffin maker in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ The city is gonna be nothing but ghosts at this rate. „
 
@@ -224,7 +224,7 @@ Coffin maker
 
 ### Act Three
 
-Ulkov Sully is employed by the [Mortuary](https://bg3.wiki/wiki/Mortuary) in the [Lower City](https://bg3.wiki/wiki/Lower_City). Due to recent serial murders in the city, the mortuary has grown overwhelmed with the rush of orders, and Ulkov Sully can be heard grumbling about the sudden demand for caskets. A party member can convince the coffin maker to expedite a child-sized coffin for [Anita](https://bg3.wiki/wiki/Anita_Fischer) and [Elias Fischer](https://bg3.wiki/wiki/Elias_Fischer):
+Ulkov Sully is employed by the [Mortuary](https://bg3.wiki/wiki/Mortuary) in the [Lower City](../locations/lower-city.md). Due to recent serial murders in the city, the mortuary has grown overwhelmed with the rush of orders, and Ulkov Sully can be heard grumbling about the sudden demand for caskets. A party member can convince the coffin maker to expedite a child-sized coffin for [Anita](anita-fischer.md) and [Elias Fischer](elias-fischer.md):
 
 The party member can then choose among several options to convince Ulkov:
 
@@ -240,8 +240,8 @@ The party member can then choose among several options to convince Ulkov:
 
 If the party member convinces Ulkov to construct the coffin, they can inform Anita and Elias, who are ecstatic at the good news. The party receives the following inspiration:
 
-- [Empathy for the Fallen](https://bg3.wiki/wiki/Folk_Hero#Empathy_for_the_Fallen) ([Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background)
-- [Part of Life](https://bg3.wiki/wiki/Urchin#Part_of_Life) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
+- [Empathy for the Fallen](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background)
+- [Part of Life](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background)
 
 ## Idle banter
 
@@ -253,7 +253,7 @@ If the party member convinces Ulkov to construct the coffin, they can inform Ani
 [2]
 
 -
-  - **Ulkov Sully**: If this keeps up, the [gravekeeper](https://bg3.wiki/wiki/Valmorba) is gonna have to bury me too.
+  - **Ulkov Sully**: If this keeps up, the [gravekeeper](valmorba.md) is gonna have to bury me too.
 
 [2]
 

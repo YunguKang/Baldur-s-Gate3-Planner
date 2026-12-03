@@ -36,15 +36,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Female
 
 `None`
 
-**Saer Deelia** is a [human](https://bg3.wiki/wiki/Human) civilian who can be found near the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Saer Deelia** is a [human](../races/human.md) civilian who can be found near the [Grey Harbour Docks](../locations/grey-harbour-docks.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ That wrecked Steel Watcher - ugh! It smells like something died in it! „
 
@@ -220,7 +220,7 @@ Female
 
 ### Act Three
 
-Saer Deelia can be found alongside [Fist Rockbothem](https://bg3.wiki/wiki/Rockbothem), [Fist Virry](https://bg3.wiki/wiki/Virry), [Flaerian](https://bg3.wiki/wiki/Flaerian) and [Yeller Dawg](https://bg3.wiki/wiki/Yeller_Dawg), standing around a deactivated [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher) only after the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) has been demolished.
+Saer Deelia can be found alongside [Fist Rockbothem](rockbothem.md), [Fist Virry](virry.md), [Flaerian](flaerian.md) and [Yeller Dawg](yeller-dawg.md), standing around a deactivated [Steel Watcher](../races/steel-watcher.md) only after the [Steel Watch Foundry](../locations/steel-watch-foundry.md) has been demolished.
 
 When spoken to, she is disgusted by the smell coming from the Steel Watcher.
 

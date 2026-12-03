@@ -39,25 +39,25 @@ Male
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Family
 
-[Rikka](https://bg3.wiki/wiki/Rikka) (guardian)
+[Rikka](rikka.md) (guardian)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -111,8 +111,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Explorer Difficulty Stats
 
@@ -162,8 +162,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Tactician Difficulty Stats
 
@@ -213,8 +213,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Technical
 
@@ -234,7 +234,7 @@ Male
 
 `EQP_Unarmed`
 
-**Doni** is one of the tiefling refugees seeking shelter at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One). [Rikka](https://bg3.wiki/wiki/Rikka) is his guardian.
+**Doni** is one of the tiefling refugees seeking shelter at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md). [Rikka](rikka.md) is his guardian.
 
 > “ *Grunt.* „
 
@@ -242,15 +242,15 @@ Male
 
 ## Overview
 
-Doni does not speak and tries to avoid eye contact when spoken to. Like many children in-game, he reacts with written dialogue when certain animals approach him, such as a [Dire Raven Companion](https://bg3.wiki/wiki/Dire_Raven_Companion).
+Doni does not speak and tries to avoid eye contact when spoken to. Like many children in-game, he reacts with written dialogue when certain animals approach him, such as a [Dire Raven Companion](../features/actions/dire-raven-companion.md).
 
-Before arriving at the Emerald Grove, Doni lost his father and home, which led Rikka to take guardianship. Doni is also part of the children's gang led by [Mol](https://bg3.wiki/wiki/Mol).
+Before arriving at the Emerald Grove, Doni lost his father and home, which led Rikka to take guardianship. Doni is also part of the children's gang led by [Mol](mol.md).
 
 ## Involvement
 
 ### Act One
 
-Doni is in the Grove at X: 225 Y: 550. Upon the first attempt by a party member to speak with him, he stares past them. If they turn around to see what Doni is looking at, a passive DC 10 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) is rolled. On success, Doni is seen slipping between the rocks. The party member can then make an additional check to spot the entrance to the [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout) and receive 15 [XP](https://bg3.wiki/wiki/Experience):
+Doni is in the Grove at X: 225 Y: 550. Upon the first attempt by a party member to speak with him, he stares past them. If they turn around to see what Doni is looking at, a passive DC 10 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) is rolled. On success, Doni is seen slipping between the rocks. The party member can then make an additional check to spot the entrance to the [Tiefling Hideout](../locations/tiefling-hideout.md) and receive 15 [XP](../core-rules/experience.md):
 
 [1]
 
@@ -258,16 +258,16 @@ Doni is in the Grove at X: 225 Y: 550. Upon the first attempt by a party member 
 - [RANGER] [INVESTIGATION] *Examine the rocks for anything out of the ordinary.* (DC 10)
 - [ROGUE] [INVESTIGATION] *Study the rocks for a secret passage.* (DC 10)
 
-Alternatively, if [Mirkon](https://bg3.wiki/wiki/Mirkon) survives [Investigate the Beach](https://bg3.wiki/wiki/Investigate_the_Beach), he gives the party a password and instructs them to speak with Doni to gain entry.
+Alternatively, if [Mirkon](mirkon.md) survives [Investigate the Beach](../quests/investigate-the-beach.md), he gives the party a password and instructs them to speak with Doni to gain entry.
 
 ## Related quests
 
-- [Find Doni](https://bg3.wiki/wiki/Find_Doni)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Find Doni](../quests/find-doni.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Related literature
 
-- [Curled Paper](https://bg3.wiki/wiki/Curled_Paper)
+- [Curled Paper](../items/books/curled-paper.md)
 
 ## Notes and references
 

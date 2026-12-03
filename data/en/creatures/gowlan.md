@@ -33,21 +33,21 @@ Male
 
 ### Family
 
-[Fleer](https://bg3.wiki/wiki/Fleer) (sister)
+[Fleer](fleer.md) (sister)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -97,7 +97,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -143,7 +143,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -189,7 +189,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -213,7 +213,7 @@ Male
 
 `BG_Commoner_Poor`
 
-**Gowlan** is a fisher in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Gowlan** is a fisher in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Don't suppose you've got any experience getting oil out of sealed wood? „
 
@@ -223,8 +223,8 @@ Male
 
 ### Act Three
 
-Gowlan is at the pier of the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) at X: -219 Y: -155, together with his sister [Fleer](https://bg3.wiki/wiki/Fleer). Talking to Gowlan advances the [Avenge the Drowned](https://bg3.wiki/wiki/Avenge_the_Drowned) quest, providing the party with some information about circumstances of the death of [Holli Dylford](https://bg3.wiki/wiki/Holli_Dylford).
+Gowlan is at the pier of the [Grey Harbour Docks](../locations/grey-harbour-docks.md) at X: -219 Y: -155, together with his sister [Fleer](fleer.md). Talking to Gowlan advances the [Avenge the Drowned](../quests/avenge-the-drowned.md) quest, providing the party with some information about circumstances of the death of [Holli Dylford](holli-dylford.md).
 
 ## Related quests
 
-- [Avenge the Drowned](https://bg3.wiki/wiki/Avenge_the_Drowned)
+- [Avenge the Drowned](../quests/avenge-the-drowned.md)

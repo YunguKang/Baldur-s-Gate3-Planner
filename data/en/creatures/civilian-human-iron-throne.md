@@ -19,7 +19,7 @@ wiki_categories:
 
 # Civilian (Human, Iron Throne)
 
-> This article is about the human character named Civilian in the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne). For other uses, see [Civilian (disambiguation)](https://bg3.wiki/wiki/Civilian_(disambiguation)).
+> This article is about the human character named Civilian in the [Iron Throne](../locations/iron-throne.md). For other uses, see [Civilian (disambiguation)](https://bg3.wiki/wiki/Civilian_(disambiguation)).
 
 ## Civilian
 
@@ -34,15 +34,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 
@@ -90,11 +90,11 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -118,16 +118,16 @@ Male
 
 `None`
 
-**Civilian** is a dead [human](https://bg3.wiki/wiki/Human) prisoner in the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne).
+**Civilian** is a dead [human](../races/human.md) prisoner in the [Iron Throne](../locations/iron-throne.md).
 
 ## Involvement
 
-Civilian's corpse is in a locked cell in the western wing of the underwater prison, next to the [Duke Ravengard's](https://bg3.wiki/wiki/Ulder_Ravengard) cell.
+Civilian's corpse is in a locked cell in the western wing of the underwater prison, next to the [Duke Ravengard's](ulder-ravengard.md) cell.
 
-Presumably, he is one of two prisoners (the other one is [Civilian (Gnome, Iron Throne)](https://bg3.wiki/wiki/Civilian_(Gnome,_Iron_Throne))) who can be seen through the Scrying screen in the Security Office of the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry#Main_Floor).
+Presumably, he is one of two prisoners (the other one is [Civilian (Gnome, Iron Throne)](civilian-gnome-iron-throne.md)) who can be seen through the Scrying screen in the Security Office of the [Steel Watch Foundry](../locations/steel-watch-foundry.md).
 
-As the human is already dead, he counts neither for fulfilling the [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians) quest nor for the corresponding [inspiration](https://bg3.wiki/wiki/Inspiration) granted to the characters with the [Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background.
+As the human is already dead, he counts neither for fulfilling the [Save the Gondians](../quests/save-the-gondians.md) quest nor for the corresponding [inspiration](../core-rules/inspiration.md) granted to the characters with the [Folk Hero](../backgrounds/folk-hero.md) background.
 
 ## Related quests
 
-- [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians)
+- [Save the Gondians](../quests/save-the-gondians.md)

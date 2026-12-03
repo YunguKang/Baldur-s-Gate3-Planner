@@ -85,7 +85,7 @@ Ooze
 
 ## Conditions
 
-- [**Fetid Aura**](https://bg3.wiki/wiki/Fetid_Aura)Nearby creatures take 1d6 [Acid](../core-rules/damage-types/acid.md) per turn.
+- [**Fetid Aura**](../conditions/fetid-aura.md)Nearby creatures take 1d6 [Acid](../core-rules/damage-types/acid.md) per turn.
 
 ## Features
 
@@ -137,7 +137,7 @@ Ooze
 
 ## Conditions
 
-- [**Fetid Aura**](https://bg3.wiki/wiki/Fetid_Aura)Nearby creatures take 1d6 [Acid](../core-rules/damage-types/acid.md) per turn.
+- [**Fetid Aura**](../conditions/fetid-aura.md)Nearby creatures take 1d6 [Acid](../core-rules/damage-types/acid.md) per turn.
 
 ## Features
 
@@ -189,7 +189,7 @@ Ooze
 
 ## Conditions
 
-- [**Fetid Aura**](https://bg3.wiki/wiki/Fetid_Aura)Nearby creatures take 1d6 [Acid](../core-rules/damage-types/acid.md) per turn.
+- [**Fetid Aura**](../conditions/fetid-aura.md)Nearby creatures take 1d6 [Acid](../core-rules/damage-types/acid.md) per turn.
 
 ## Features
 
@@ -226,7 +226,7 @@ Ooze
 
 ### Act Two
 
-A deposit of three oozes lurks at the bottom of a charnel pit in the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue). They hide alongside a [Hollow Armour](https://bg3.wiki/wiki/Hollow_Armour), ready to [Ambush](../conditions/ambushing.md) the party, unless revealed by [See Invisibility](../conditions/see-invisibility-condition.md). The creatures turn hostile and reveal themselves when a party member touches the bottom floor of the pit.
+A deposit of three oozes lurks at the bottom of a charnel pit in the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue). They hide alongside a [Hollow Armour](hollow-armour.md), ready to [Ambush](../conditions/ambushing.md) the party, unless revealed by [See Invisibility](../conditions/see-invisibility-condition.md). The creatures turn hostile and reveal themselves when a party member touches the bottom floor of the pit.
 
 ## Combat
 
@@ -234,13 +234,13 @@ The ooze's [Fetid Aura](https://bg3.wiki/wiki/Fetid_Aura_(condition)) inflicts [
 
 ### Attacks and actions
 
-[Pseudopod](https://bg3.wiki/wiki/Pseudopod) (Action)
+[Pseudopod](../features/actions/pseudopod.md) (Action)
 
 Lash out with a slimy grey tentacle.
 
 - Melee: 1.5 m (5 ft)
 
-[Ochre Sputum](https://bg3.wiki/wiki/Ochre_Sputum_(acid)) (Action)
+[Ochre Sputum](../features/actions/ochre-sputum-acid.md) (Action)
 
 Spit out an acidic substance and create an [Acid](../core-rules/surfaces/acid-surface.md) surface on impact.
 

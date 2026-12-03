@@ -35,7 +35,7 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
@@ -45,11 +45,11 @@ Female
 
 ### Type
 
-[Giant](https://bg3.wiki/wiki/Giant)
+[Giant](../races/giant.md)
 
 ### Race
 
-[Ogre](https://bg3.wiki/wiki/Ogre)
+[Ogre](../races/ogre.md)
 
 - Balanced
 - Explorer
@@ -111,10 +111,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -172,10 +172,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -233,10 +233,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -256,7 +256,7 @@ Female
 
 `MOO_ExecutionerOgre`
 
-**Glourik** is an ogre in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Glourik** is an ogre in [Moonrise Towers](../locations/moonrise-towers.md) in [Act Two](../quests/acts/act-two.md).
 
 > “ Our god is watching. Me too. „
 
@@ -266,34 +266,34 @@ Female
 
 ### Act Two
 
-Glourik appears on the second floor of Moonrise Towers. Depending on whether [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) is still in the throne room, she is either standing outside of [Balthazar's](https://bg3.wiki/wiki/Balthazar) room, or beside [Radija](https://bg3.wiki/wiki/Radija) and several [Necromites](https://bg3.wiki/wiki/Necromite) guarding the door leading to the rooftop altar. After the cutscene with Ketheric and [Z'rell](https://bg3.wiki/wiki/Z%27rell) downstairs, Z'rell is with Glourik upstairs.
+Glourik appears on the second floor of Moonrise Towers. Depending on whether [Ketheric Thorm](ketheric-thorm.md) is still in the throne room, she is either standing outside of [Balthazar's](balthazar.md) room, or beside [Radija](radija.md) and several [Necromites](necromite.md) guarding the door leading to the rooftop altar. After the cutscene with Ketheric and [Z'rell](zrell.md) downstairs, Z'rell is with Glourik upstairs.
 
 If Glourik is with Z'rell, approaching her triggers a dialogue in which Z'rell interrogates the party and explains that the Absolute granted her the power to 'cut the thread of life with a thought'. The following dialogue options causes Z'rell to instantly kill Glourik with her mind:
 
 - Show me the power She gave you.
 - That's a little bit abstract - show me something real.
 
-Convincing Z'rell to demonstrate her powers grants the [Know thy Clientele](https://bg3.wiki/wiki/Charlatan#Know_thy_Clientele) inspiration to party members with the [Charlatan](https://bg3.wiki/wiki/Charlatan) background. Otherwise, if Glourik is not killed, she moves to guard the area near Z'rell's desk.
+Convincing Z'rell to demonstrate her powers grants the [Know thy Clientele](../backgrounds/charlatan.md) inspiration to party members with the [Charlatan](../backgrounds/charlatan.md) background. Otherwise, if Glourik is not killed, she moves to guard the area near Z'rell's desk.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Heavy Spiked Club](https://bg3.wiki/wiki/Heavy_Spiked_Club)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Heavy Spiked Club](../equipment/weapons/heavy-spiked-club.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Slam](https://bg3.wiki/wiki/Slam_(Ogre)) (Action)
+[Slam](../features/actions/slam-ogre.md) (Action)
 
-Hit a target and possibly knock it [Prone](https://bg3.wiki/wiki/Prone).
+Hit a target and possibly knock it [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 - Pushes: 2 m (7 ft)
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone_(Ogre)) (Action)
+[Throw Stone](../features/actions/throw-stone-ogre.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -302,4 +302,4 @@ Throws a sharp stone at a foe.
 
 ### Loot
 
-- [Z'rell's personal reminder](https://bg3.wiki/wiki/Z%27rell%27s_personal_reminder)
+- [Z'rell's personal reminder](https://bg3.wiki/wiki/Z'rell's_personal_reminder)

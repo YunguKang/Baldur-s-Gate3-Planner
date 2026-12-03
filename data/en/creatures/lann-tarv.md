@@ -39,33 +39,33 @@ Male
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Bugbear](https://bg3.wiki/wiki/Bugbear)
+[Bugbear](../races/bugbear.md)
 
 ### Class
 
-[Paladin](https://bg3.wiki/wiki/Paladin)
+[Paladin](../classes/paladin.md)
 
 ### Subclass
 
-[Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance)
+[Oath of Vengeance](../classes/subclasses/oath-of-vengeance.md)
 
 - Balanced
 - Explorer
@@ -123,11 +123,11 @@ Male
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -181,11 +181,11 @@ Male
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -239,12 +239,12 @@ Male
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Relentless Avenger**](https://bg3.wiki/wiki/Relentless_Avenger)If you hit an enemy with an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), your [movement speed](https://bg3.wiki/wiki/Movement_Speed) increases by 4.5 m (15 ft) on your next turn.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Relentless Avenger**](../features/passive/relentless-avenger.md)If you hit an enemy with an [Opportunity Attack](../features/passive/opportunity-attack.md), your [movement speed](../core-rules/resources.md) increases by 4.5 m (15 ft) on your next turn.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -274,7 +274,7 @@ Male
 
 `MOO_BugBearVendor_PrivateStash`
 
-**Lann Tarv** is a merchant on the ground floor of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) in [Act Two](https://bg3.wiki/wiki/Act_Two). His special inventory is not available unless a party member passes certain checks with [Z'rell](https://bg3.wiki/wiki/Z%27rell) after the introduction scene further within Moonrise Towers.
+**Lann Tarv** is a merchant on the ground floor of [Moonrise Towers](../locations/moonrise-towers.md) in [Act Two](../quests/acts/act-two.md). His special inventory is not available unless a party member passes certain checks with [Z'rell](zrell.md) after the introduction scene further within Moonrise Towers.
 
 > “ Hah! Bark, bark. Like a worg pup, you are. „
 
@@ -286,7 +286,7 @@ Male
 
 #### Soul Coins
 
-If Lann Tarv is approached with [Karlach](https://bg3.wiki/wiki/Karlach) in the active party, there is an opportunity to receive three [Soul Coins](https://bg3.wiki/wiki/Soul_Coin) left with him on behalf of Florenta the Garrotter, on condition that Karlach listens to him while he tells the stories behind each of the three souls they contain. Although this is a devil's bargain, accepting these coins has no documented negative effects or approval changes. The player character can initially refuse the coins, offered by a devil, as "too risky" but still accept them after at Karlach's behest. Ultimately refusing the deal despite Karlach strongly suggesting otherwise causes -5 disapproval.
+If Lann Tarv is approached with [Karlach](karlach.md) in the active party, there is an opportunity to receive three [Soul Coins](../items/other/soul-coin.md) left with him on behalf of Florenta the Garrotter, on condition that Karlach listens to him while he tells the stories behind each of the three souls they contain. Although this is a devil's bargain, accepting these coins has no documented negative effects or approval changes. The player character can initially refuse the coins, offered by a devil, as "too risky" but still accept them after at Karlach's behest. Ultimately refusing the deal despite Karlach strongly suggesting otherwise causes -5 disapproval.
 
 If the party ultimately refuse the deal, or if Karlach is not present, the soul coins may still be acquired by theft or purchase.
 
@@ -329,10 +329,10 @@ The party can get better prices from him by suggesting he will not sell many war
 - [WIZARD] [PERSUASION] The Weave itself - for I traverse its depths with the ease of breathing. (DC 16)
 - [DRUID] [PERSUASION] Nature's beasts - with fangs of fury and unsheathed claw. (DC 16)
 
-Doing so increases his [attitude](https://bg3.wiki/wiki/Attitude) to the maximum (100) and may grant one or both of the following inspirations:
+Doing so increases his [attitude](../core-rules/attitude.md) to the maximum (100) and may grant one or both of the following inspirations:
 
-- [Uncommon Recognition](https://bg3.wiki/wiki/Folk_Hero#Uncommon_Recognition) ([Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background)
-- [Notched Armour](https://bg3.wiki/wiki/Soldier#Notched_Armour) ([Soldier](https://bg3.wiki/wiki/Soldier) background)[3]
+- [Uncommon Recognition](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background)
+- [Notched Armour](../backgrounds/soldier.md) ([Soldier](../backgrounds/soldier.md) background)[3]
 
 If Lann Tarv offers Karlach Soul Coins, choosing instead an option to trade not only earns disapproval from Karlach, but also does not lead to the inspiration-granting line. To enact the correct dialogue and gain the inspiration, the interacting party member must finish the branch about the coins and speak with Lann again.
 
@@ -340,65 +340,65 @@ If Lann Tarv offers Karlach Soul Coins, choosing instead an option to trade not 
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Morningstar](https://bg3.wiki/wiki/Morningstar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Morningstar](../equipment/weapons/morningstar.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Javelin](https://bg3.wiki/wiki/Javelin)
+[Throw](../features/actions/throw.md) (Action) – [Javelin](../equipment/weapons/javelin.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
 ### Tactician and Honour mode
 
-[Abjure Enemy](https://bg3.wiki/wiki/Abjure_Enemy) (Action + Channel Oath Charge)
+[Abjure Enemy](../features/actions/abjure-enemy.md) (Action + Channel Oath Charge)
 
-[Frighten](https://bg3.wiki/wiki/Abjure_Enemy:_Frightened) an enemy. They have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [ability checks](https://bg3.wiki/wiki/Ability_checks) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), and they cannot move.
+[Frighten](../conditions/abjure-enemy-frightened.md) an enemy. They have [Disadvantage](../core-rules/advantage.md) on [ability checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), and they cannot move.
 
-Fiends and undead have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on this [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Fiends and undead have [Disadvantage](../core-rules/advantage.md) on this [Saving Throw](../core-rules/saving-throws.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Cleaver](https://bg3.wiki/wiki/Cleaver)
-- [Javelin](https://bg3.wiki/wiki/Javelin) (if unused)
-- [Morningstar](https://bg3.wiki/wiki/Morningstar)
-- [Shield](https://bg3.wiki/wiki/Shield_(item))
-- [Soul Coin](https://bg3.wiki/wiki/Soul_Coin) - 3x
-- [Sulphurous Note](https://bg3.wiki/wiki/Sulphurous_Note)
+- [Cleaver](../equipment/weapons/cleaver.md)
+- [Javelin](../equipment/weapons/javelin.md) (if unused)
+- [Morningstar](../equipment/weapons/morningstar.md)
+- [Shield](../equipment/shields/shield-item.md)
+- [Soul Coin](../items/other/soul-coin.md) - 3x
+- [Sulphurous Note](../items/books/sulphurous-note.md)
 
 ## Store
 
 *Corresponds to `MOO_BugBearvendor_Trade`*
 
-- [Bigboy's Chew Toy](https://bg3.wiki/wiki/Bigboy%27s_Chew_Toy)
-- [Enraging Heart Garb](https://bg3.wiki/wiki/Enraging_Heart_Garb)
-- [Fistbreaker Helm](https://bg3.wiki/wiki/Fistbreaker_Helm)
-- [Gloves of The Duellist](https://bg3.wiki/wiki/Gloves_of_The_Duellist)
-- [Halberd of Vigilance](https://bg3.wiki/wiki/Halberd_of_Vigilance)
-- [Sentinel Shield](https://bg3.wiki/wiki/Sentinel_Shield)
-- [Slicing Shortsword](https://bg3.wiki/wiki/Slicing_Shortsword)
-- [Titanstring Bow](https://bg3.wiki/wiki/Titanstring_Bow) - an occasional offer (if not acquired earlier)
+- [Bigboy's Chew Toy](../equipment/weapons/bigboys-chew-toy.md)
+- [Enraging Heart Garb](../equipment/armour/enraging-heart-garb.md)
+- [Fistbreaker Helm](../equipment/headwear/fistbreaker-helm.md)
+- [Gloves of The Duellist](../equipment/handwear/gloves-of-the-duellist.md)
+- [Halberd of Vigilance](../equipment/weapons/halberd-of-vigilance.md)
+- [Sentinel Shield](../equipment/shields/sentinel-shield.md)
+- [Slicing Shortsword](../equipment/weapons/slicing-shortsword.md)
+- [Titanstring Bow](../equipment/weapons/titanstring-bow.md) - an occasional offer (if not acquired earlier)
 
 ### Special stock
 
-*Corresponds to `MOO_BugBearVendor_PrivateStash`,* after convincing [Z'rell](https://bg3.wiki/wiki/Z%27rell) to allow access to her secret stash (to aid in obtaining Ketheric's relic):
+*Corresponds to `MOO_BugBearVendor_PrivateStash`,* after convincing [Z'rell](zrell.md) to allow access to her secret stash (to aid in obtaining Ketheric's relic):
 
-- [Dwarven Splintmail](https://bg3.wiki/wiki/Dwarven_Splintmail)
-- [Gauntlets of Surging Accuracy](https://bg3.wiki/wiki/Gauntlets_of_Surging_Accuracy)
-- [Render of Mind and Body](https://bg3.wiki/wiki/Render_of_Mind_and_Body)
+- [Dwarven Splintmail](../equipment/armour/dwarven-splintmail.md)
+- [Gauntlets of Surging Accuracy](../equipment/handwear/gauntlets-of-surging-accuracy.md)
+- [Render of Mind and Body](../equipment/weapons/render-of-mind-and-body.md)
 
 ## Notes and references
 
-1. ↑ If Lann Tarv is [Knocked Out](https://bg3.wiki/wiki/Knocked_Out), he cannot be spoken to or traded with later. Doing this eliminates the earliest consistent source of [Potion of Angelic Reprieve](https://bg3.wiki/wiki/Potion_of_Angelic_Reprieve) in the game.
+1. ↑ If Lann Tarv is [Knocked Out](../conditions/knocked-out.md), he cannot be spoken to or traded with later. Doing this eliminates the earliest consistent source of [Potion of Angelic Reprieve](../items/consumables/potion-of-angelic-reprieve.md) in the game.
 2. ↑ Dialogue file: [Act2/MoonriseTowers/MOO_BugBearVendor](https://dialog.moxifer.com/dialog/Act2/MoonriseTowers/MOO_BugBearVendor.html)
-3. ↑ Due to the attitude increasement, after getting the discount and actually trading with the bugbear, any character with the Guild Artisan background can earn their [Valued Customer](https://bg3.wiki/wiki/Guild_Artisan#Valued_Customer), if it was not gained earlier in the playthrough. It may require closing the trade window and talking with Lann Tarv again to trigger it.
+3. ↑ Due to the attitude increasement, after getting the discount and actually trading with the bugbear, any character with the Guild Artisan background can earn their [Valued Customer](../backgrounds/guild-artisan.md), if it was not gained earlier in the playthrough. It may require closing the trade window and talking with Lann Tarv again to trigger it.

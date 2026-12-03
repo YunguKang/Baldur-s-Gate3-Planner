@@ -111,9 +111,9 @@ Custodian of the Fallen
 
 ## Conditions
 
-- [**Aura of Hate**](https://bg3.wiki/wiki/Aura_of_Hate_(aura))This creature and **all** [fiends](../races/fiend.md) and [undead](../races/undead.md) within 3 m (10 ft) gain this creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their melee weapon damage.
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
-- [**Aura of Courage**](https://bg3.wiki/wiki/Aura_of_Courage_(aura))The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
+- [**Aura of Hate**](../conditions/aura-of-hate-aura.md)This creature and **all** [fiends](../races/fiend.md) and [undead](../races/undead.md) within 3 m (10 ft) gain this creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their melee weapon damage.
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Courage**](../conditions/aura-of-courage-aura.md)The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
 
 ## Features
 
@@ -123,7 +123,7 @@ Custodian of the Fallen
 - [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
 - [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
 - [**Improved Divine Smite**](../features/passive/improved-divine-smite.md)Melee weapon attacks deal +1d8 [Radiant](../core-rules/damage-types/radiant.md).
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Explorer Difficulty Stats
 
@@ -174,9 +174,9 @@ Custodian of the Fallen
 
 ## Conditions
 
-- [**Aura of Hate**](https://bg3.wiki/wiki/Aura_of_Hate_(aura))This creature and **all** [fiends](../races/fiend.md) and [undead](../races/undead.md) within 3 m (10 ft) gain this creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their melee weapon damage.
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
-- [**Aura of Courage**](https://bg3.wiki/wiki/Aura_of_Courage_(aura))The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
+- [**Aura of Hate**](../conditions/aura-of-hate-aura.md)This creature and **all** [fiends](../races/fiend.md) and [undead](../races/undead.md) within 3 m (10 ft) gain this creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their melee weapon damage.
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Courage**](../conditions/aura-of-courage-aura.md)The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
 
 ## Features
 
@@ -186,7 +186,7 @@ Custodian of the Fallen
 - [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
 - [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
 - [**Improved Divine Smite**](../features/passive/improved-divine-smite.md)Melee weapon attacks deal +1d8 [Radiant](../core-rules/damage-types/radiant.md).
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Tactician Difficulty Stats
 
@@ -237,9 +237,9 @@ Custodian of the Fallen
 
 ## Conditions
 
-- [**Aura of Hate**](https://bg3.wiki/wiki/Aura_of_Hate_(aura))This creature and **all** [fiends](../races/fiend.md) and [undead](../races/undead.md) within 3 m (10 ft) gain this creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their melee weapon damage.
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
-- [**Aura of Courage**](https://bg3.wiki/wiki/Aura_of_Courage_(aura))The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
+- [**Aura of Hate**](../conditions/aura-of-hate-aura.md)This creature and **all** [fiends](../races/fiend.md) and [undead](../races/undead.md) within 3 m (10 ft) gain this creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their melee weapon damage.
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Courage**](../conditions/aura-of-courage-aura.md)The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
 
 ## Features
 
@@ -249,7 +249,7 @@ Custodian of the Fallen
 - [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
 - [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
 - [**Improved Divine Smite**](../features/passive/improved-divine-smite.md)Melee weapon attacks deal +1d8 [Radiant](../core-rules/damage-types/radiant.md).
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Technical
 
@@ -287,11 +287,11 @@ If a character breaks their Oath by accident or otherwise wishes to re-dedicate 
 
 — Oathbreaker Knight, when attacked
 
-It is possible to fight the Oathbreaker Knight in the [Campsite](../locations/campsite.md). Doing so turns all nearby [Camp Followers](../characters/camp-followers.md) (including [Scratch](scratch.md) and the [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub)) and [Companions](../characters/companions.md) (who are not in the active party) hostile unless the Oathbreaker Knight is the one who starts combat (which can occur if a party member is caught pickpocketing him).
+It is possible to fight the Oathbreaker Knight in the [Campsite](../locations/campsite.md). Doing so turns all nearby [Camp Followers](../characters/camp-followers.md) (including [Scratch](scratch.md) and the [Owlbear Cub](owlbear-cub.md)) and [Companions](../characters/companions.md) (who are not in the active party) hostile unless the Oathbreaker Knight is the one who starts combat (which can occur if a party member is caught pickpocketing him).
 
-His body cannot be looted upon defeat, but he drops a [Greatsword +1](../equipment/weapons/greatsword-plus-1.md), an [Elixir of Heroism](../items/consumables/elixir-of-heroism.md), and three [Javelins](../equipment/weapons/javelin.md) on the ground when slain, and a [Pouch](https://bg3.wiki/wiki/Pouch) containing a [Plate Armour](../equipment/armour/plate-armour.md) spawns at the location of where corpse was after a [Long Rest](../core-rules/resting.md). [*verify*]
+His body cannot be looted upon defeat, but he drops a [Greatsword +1](../equipment/weapons/greatsword-plus-1.md), an [Elixir of Heroism](../items/consumables/elixir-of-heroism.md), and three [Javelins](../equipment/weapons/javelin.md) on the ground when slain, and a [Pouch](../items/other/pouch.md) containing a [Plate Armour](../equipment/armour/plate-armour.md) spawns at the location of where corpse was after a [Long Rest](../core-rules/resting.md). [*verify*]
 
-[Withers](withers.md) still refuses to [respec](withers.md) an Oathbreaker paladin if the Oathbreaker Knight is dead. Because the Oathbreaker does not respawn in camp after long rests, this effectively locks any Oathbreaker character out of re-specializing for the rest of the playthrough. Reclaiming an oath, then killing Oathbreaker Knight, *then* breaking the oath again *permanently* locks a paladin into a [Oath Broken](https://bg3.wiki/wiki/Oath_Broken) state, as there is no Oathbreaker Knight who can induct the character into the Oathbreaker subclass.
+[Withers](withers.md) still refuses to [respec](withers.md) an Oathbreaker paladin if the Oathbreaker Knight is dead. Because the Oathbreaker does not respawn in camp after long rests, this effectively locks any Oathbreaker character out of re-specializing for the rest of the playthrough. Reclaiming an oath, then killing Oathbreaker Knight, *then* breaking the oath again *permanently* locks a paladin into a [Oath Broken](../conditions/oath-broken.md) state, as there is no Oathbreaker Knight who can induct the character into the Oathbreaker subclass.
 
 ### Abilities
 
@@ -334,7 +334,7 @@ At the end of each turn, the affected creature can make a [Wisdom](../core-rules
 - [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Lay on Hands: Greater Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Greater_Healing) (Action + 2 Lay on Hands Charge)
+[Lay on Hands: Greater Healing](../features/actions/lay-on-hands-greater-healing.md) (Action + 2 Lay on Hands Charge)
 
 Imbue your hands with divine power to heal an ally.
 

@@ -89,14 +89,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
+- [**Fleeting Protection**](../conditions/fleeting-protection.md)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
 
 ## Features
 
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
-- [**Flames of Avernus**](https://bg3.wiki/wiki/Flames_of_Avernus_(passive_feature))Makes targets [Flame-Feeble](https://bg3.wiki/wiki/Flame-Feeble).
-- [**Infernal Weapon**](https://bg3.wiki/wiki/Infernal_Weapon_(merregon))Wielded weapon ignites at the start of every turn, adding 1d4 [Fire](../core-rules/damage-types/fire.md) damage to attacks.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Flames of Avernus**](../features/passive/flames-of-avernus-passive-feature.md)Makes targets [Flame-Feeble](../conditions/flame-feeble.md).
+- [**Infernal Weapon**](../features/passive/infernal-weapon-merregon.md)Wielded weapon ignites at the start of every turn, adding 1d4 [Fire](../core-rules/damage-types/fire.md) damage to attacks.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -143,14 +143,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
+- [**Fleeting Protection**](../conditions/fleeting-protection.md)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
 
 ## Features
 
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
-- [**Flames of Avernus**](https://bg3.wiki/wiki/Flames_of_Avernus_(passive_feature))Makes targets [Flame-Feeble](https://bg3.wiki/wiki/Flame-Feeble).
-- [**Infernal Weapon**](https://bg3.wiki/wiki/Infernal_Weapon_(merregon))Wielded weapon ignites at the start of every turn, adding 1d4 [Fire](../core-rules/damage-types/fire.md) damage to attacks.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Flames of Avernus**](../features/passive/flames-of-avernus-passive-feature.md)Makes targets [Flame-Feeble](../conditions/flame-feeble.md).
+- [**Infernal Weapon**](../features/passive/infernal-weapon-merregon.md)Wielded weapon ignites at the start of every turn, adding 1d4 [Fire](../core-rules/damage-types/fire.md) damage to attacks.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
@@ -197,16 +197,16 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
+- [**Fleeting Protection**](../conditions/fleeting-protection.md)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
 
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Devil's Sight**](../features/passive/devils-sight.md)Can see in the dark, including magical darkness, up to 24 m (80 ft).
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
-- [**Flames of Avernus**](https://bg3.wiki/wiki/Flames_of_Avernus_(passive_feature))Makes targets [Flame-Feeble](https://bg3.wiki/wiki/Flame-Feeble).
+- [**Flames of Avernus**](../features/passive/flames-of-avernus-passive-feature.md)Makes targets [Flame-Feeble](../conditions/flame-feeble.md).
 - [**Infernal Weapon**](../features/passive/infernal-weapon.md)On a hit, this weapon deals an additional 3 [Poison](../core-rules/damage-types/poison.md) damage and can possibly [Poison](../conditions/poisoned.md) its target.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
 - [**Sentinel: Vengeance**](../features/passive/sentinel-vengeance.md)When an enemy within melee range attacks an ally, you can use a [Reaction](../core-rules/resources.md) to make a weapon attack against that enemy.
 - [**Sentinel: Snare**](../features/passive/sentinel-snare.md)When you hit a creature with an [Opportunity Attack](../features/passive/opportunity-attack.md), it can no longer move for the rest of its turn.
 - [**Sentinel: Opportunity Advantage**](../features/passive/sentinel-opportunity-advantage.md)You have [Advantage](../core-rules/advantage.md) on [Opportunity Attacks](../features/passive/opportunity-attack.md).
@@ -237,11 +237,11 @@ wiki_categories:
 
 ## Involvement
 
-Vengeful Merregons can be encountered after raising the alarm in the House of Hope. Raphael's [Eternal Debtors](https://bg3.wiki/wiki/Eternal_Debtor) can turn into Vengeful Merregons upon death or when using [Forever Indebted](https://bg3.wiki/wiki/Forever_Indebted), though they may turn into [Vengeful Boars](vengeful-boar-creature.md) or [Vengeful Imps](vengeful-imp-creature.md) instead.
+Vengeful Merregons can be encountered after raising the alarm in the House of Hope. Raphael's [Eternal Debtors](eternal-debtor.md) can turn into Vengeful Merregons upon death or when using [Forever Indebted](../features/actions/forever-indebted.md), though they may turn into [Vengeful Boars](vengeful-boar-creature.md) or [Vengeful Imps](vengeful-imp-creature.md) instead.
 
 ## Combat
 
-One of the Vengeful Merregon's most dangerous abilities is their [Flames of Avernus](https://bg3.wiki/wiki/Flames_of_Avernus_(passive_feature)) which applies [Fire](../core-rules/damage-types/fire.md) vulnerability with their attacks. Most of the other enemies fought alongside Vengeful Merregons can deal substantial fire damage which is doubled by this effect.
+One of the Vengeful Merregon's most dangerous abilities is their [Flames of Avernus](../features/passive/flames-of-avernus-passive-feature.md) which applies [Fire](../core-rules/damage-types/fire.md) vulnerability with their attacks. Most of the other enemies fought alongside Vengeful Merregons can deal substantial fire damage which is doubled by this effect.
 
 ### Attacks and actions
 
@@ -252,7 +252,7 @@ Swing your weapon in a large arc to attack up to 3 enemies at once. They each ta
 - AoE: 2 m (7 ft) Cone
 - Recharge: [Short rest](../core-rules/resting.md)
 
-[Crossbow Shot](https://bg3.wiki/wiki/Crossbow_Shot) (Action)
+[Crossbow Shot](../features/actions/crossbow-shot.md) (Action)
 
 Shoot your foe.
 

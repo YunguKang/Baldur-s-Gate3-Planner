@@ -41,15 +41,15 @@ A Patriar's Attendant
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -57,7 +57,7 @@ A Patriar's Attendant
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -111,14 +111,14 @@ A Patriar's Attendant
 
 ## Features
 
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Plate**](https://bg3.wiki/wiki/Superior_Plate_(-1))You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
-- [**Two-Weapon Fighting**](https://bg3.wiki/wiki/Two-Weapon_Fighting)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to the damage of the attack.
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Plate**](../features/passive/superior-plate-1.md)You take 1 less [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [**Two-Weapon Fighting**](../features/passive/two-weapon-fighting.md)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](../core-rules/abilities.md) to the damage of the attack.
 
 ## Explorer Difficulty Stats
 
@@ -168,14 +168,14 @@ A Patriar's Attendant
 
 ## Features
 
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Plate**](https://bg3.wiki/wiki/Superior_Plate_(-1))You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
-- [**Two-Weapon Fighting**](https://bg3.wiki/wiki/Two-Weapon_Fighting)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to the damage of the attack.
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Plate**](../features/passive/superior-plate-1.md)You take 1 less [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [**Two-Weapon Fighting**](../features/passive/two-weapon-fighting.md)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](../core-rules/abilities.md) to the damage of the attack.
 
 ## Tactician Difficulty Stats
 
@@ -225,14 +225,14 @@ A Patriar's Attendant
 
 ## Features
 
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Plate**](https://bg3.wiki/wiki/Superior_Plate_(-1))You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
-- [**Two-Weapon Fighting**](https://bg3.wiki/wiki/Two-Weapon_Fighting)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to the damage of the attack.
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Plate**](../features/passive/superior-plate-1.md)You take 1 less [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [**Two-Weapon Fighting**](../features/passive/two-weapon-fighting.md)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](../core-rules/abilities.md) to the damage of the attack.
 
 ## Technical
 
@@ -256,7 +256,7 @@ A Patriar's Attendant
 
 `BG_Guard`
 
-**Lord Shattershield's Attendant** is a [rock gnome](https://bg3.wiki/wiki/Rock_gnome) [ranger](https://bg3.wiki/wiki/Ranger) who accompanies his master to the ceremony of ordaining [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) as an Archduke of Baldur's Gate in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Lord Shattershield's Attendant** is a [rock gnome](https://bg3.wiki/wiki/Rock_gnome) [ranger](../classes/ranger.md) who accompanies his master to the ceremony of ordaining [Enver Gortash](enver-gortash.md) as an Archduke of Baldur's Gate in [Act Three](../quests/acts/act-three.md).
 
 > “ Baldur's-Gate-bred, Baldur's-Gate-raised. I'm the real deal. „
 
@@ -266,9 +266,9 @@ A Patriar's Attendant
 
 ### Act Three
 
-Lord Shattershield's Attendant is in the mess hall, on the first floor of the [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress). He came with his master, [Lord Rugger Shattershield](https://bg3.wiki/wiki/Rugger_Shattershield), and while waiting for his lord to descend from Audience Hall, spends time chatting with retinue members of other patriars.
+Lord Shattershield's Attendant is in the mess hall, on the first floor of the [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md). He came with his master, [Lord Rugger Shattershield](rugger-shattershield.md), and while waiting for his lord to descend from Audience Hall, spends time chatting with retinue members of other patriars.
 
-When first spoken with, he is discussing the [Steel Watch](https://bg3.wiki/wiki/Steel_Watcher) with [Lady Durinbold's Attendant](https://bg3.wiki/wiki/Lady_Durinbold%27s_Attendant) and [Lord Amber's Bodyguard](https://bg3.wiki/wiki/Lord_Amber%27s_Bodyguard), and the three ask the party's opinion on these automatons. He considers constructs a true miracle of engineering, and agrees with his lord's (and, by extension, Gortash's) opinion that the outsiders should not be let in the city.
+When first spoken with, he is discussing the [Steel Watch](../races/steel-watcher.md) with [Lady Durinbold's Attendant](lady-durinbolds-attendant.md) and [Lord Amber's Bodyguard](lord-ambers-bodyguard.md), and the three ask the party's opinion on these automatons. He considers constructs a true miracle of engineering, and agrees with his lord's (and, by extension, Gortash's) opinion that the outsiders should not be let in the city.
 
 If spoken with afterwards, he calls himself a true Baldurian - born, bred and raised.
 
@@ -278,15 +278,15 @@ If the party confronts Gortash, Lord Shattershield's Attendant can be found slau
 
 ### Attacks and actions
 
-[Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark) (Bonus Action + Level 1 Spell Slot)
+[Hunter's Mark](../spells/level-1/hunters-mark.md) (Bonus Action + Level 1 Spell Slot)
 
-Mark a creature as your quarry to deal an additional 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) damage whenever you hit it with a weapon attack.
+Mark a creature as your quarry to deal an additional 1d6 [Weapon](../equipment/weapons/weapons.md) damage whenever you hit it with a weapon attack.
 
-If the target dies before the spell ends, you can use [Reapply Hunter's Mark](https://bg3.wiki/wiki/Reapply_Hunter%27s_Mark) to mark a new creature.
+If the target dies before the spell ends, you can use [Reapply Hunter's Mark](../spells/level-1/reapply-hunters-mark.md) to mark a new creature.
 
 - Range: 18 m (60 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Hand Crossbow +1](https://bg3.wiki/wiki/Hand_Crossbow_%2B1)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Hand Crossbow +1](../equipment/weapons/hand-crossbow-plus-1.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -294,5 +294,5 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Breastplate +1](https://bg3.wiki/wiki/Breastplate_%2B1)
-- [Hand Crossbow +1](https://bg3.wiki/wiki/Hand_Crossbow_%2B1) x2
+- [Breastplate +1](../equipment/armour/breastplate-plus-1.md)
+- [Hand Crossbow +1](../equipment/weapons/hand-crossbow-plus-1.md) x2

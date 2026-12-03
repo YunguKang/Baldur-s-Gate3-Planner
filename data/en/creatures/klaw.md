@@ -31,21 +31,21 @@ Female[1]
 
 ### Family
 
-[Small Klaw](https://bg3.wiki/wiki/Small_Klaw) (pup)<br>[Ferr](https://bg3.wiki/wiki/Ferr) (pup)<br>[Tale](https://bg3.wiki/wiki/Tale) (pup)
+[Small Klaw](small-klaw.md) (pup)<br>[Ferr](ferr.md) (pup)<br>[Tale](tale.md) (pup)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Worg](https://bg3.wiki/wiki/Worg)
+[Worg](worg.md)
 
 - Balanced
 - Explorer
@@ -99,7 +99,7 @@ Female[1]
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -149,7 +149,7 @@ Female[1]
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -199,7 +199,7 @@ Female[1]
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -223,7 +223,7 @@ Female[1]
 
 `Monster_Worg`
 
-**Klaw** is a named [worg](https://bg3.wiki/wiki/Worg) at the checkpoint just before the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) during [Act One](https://bg3.wiki/wiki/Act_One). She is battle-tested and fierce, and has a litter of pups: [Small Klaw](https://bg3.wiki/wiki/Small_Klaw), [Ferr](https://bg3.wiki/wiki/Ferr), and [Tale](https://bg3.wiki/wiki/Tale).[2]
+**Klaw** is a named [worg](worg.md) at the checkpoint just before the [Goblin Camp](../locations/goblin-camp.md) during [Act One](../quests/acts/act-one.md). She is battle-tested and fierce, and has a litter of pups: [Small Klaw](small-klaw.md), [Ferr](ferr.md), and [Tale](tale.md).[2]
 
 > “ Rip ya. Rip ya fer yer giblets. Got thick giblets. Want 'em. „
 
@@ -233,15 +233,15 @@ Female[1]
 
 ### Act One
 
-Klaw guards the checkpoint leading to the Goblin Camp from the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village), alongside [Olak](https://bg3.wiki/wiki/Olak) and [Small Klaw](https://bg3.wiki/wiki/Small_Klaw).
+Klaw guards the checkpoint leading to the Goblin Camp from the [Blighted Village](../meta/blighted-village.md), alongside [Olak](olak.md) and [Small Klaw](small-klaw.md).
 
-If a party member talks to her using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), and they have [War Paint](https://bg3.wiki/wiki/War_Paint) on their face, Klaw comments that they are wearing "me muck", revealing the worg dung which makes up the War Paint came from her.
+If a party member talks to her using [Speak with Animals](../spells/level-1/speak-with-animals.md), and they have [War Paint](../conditions/war-paint.md) on their face, Klaw comments that they are wearing "me muck", revealing the worg dung which makes up the War Paint came from her.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Wolf)) (Action)
+[Bite](../features/actions/bite-wolf.md) (Action)
 
 Bite a target.
 
@@ -249,16 +249,16 @@ Bite a target.
 
 ### Loot
 
-- [Worg Fang](https://bg3.wiki/wiki/Worg_Fang)
+- [Worg Fang](../items/other/worg-fang.md)
 
 ### Allies
 
-- [Sentinel Olak](https://bg3.wiki/wiki/Olak)
-- [Sharp-Eye Snurd](https://bg3.wiki/wiki/Snurd)
-- [Small Klaw](https://bg3.wiki/wiki/Small_Klaw)
-- [Tracker Bal](https://bg3.wiki/wiki/Bal)
-- [Tracker Rindle](https://bg3.wiki/wiki/Rindle)
-- [Warrior Puce](https://bg3.wiki/wiki/Puce)
+- [Sentinel Olak](olak.md)
+- [Sharp-Eye Snurd](snurd.md)
+- [Small Klaw](small-klaw.md)
+- [Tracker Bal](bal.md)
+- [Tracker Rindle](rindle.md)
+- [Warrior Puce](puce.md)
 
 ## Notes and references
 

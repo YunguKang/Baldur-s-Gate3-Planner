@@ -37,37 +37,37 @@ Female
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Family
 
-[Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood) (brother)<br>Julio Facemaker (deceased father)
+[Figaro Pennygood](figaro-pennygood.md) (brother)<br>Julio Facemaker (deceased father)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
-Owner of [Carm's Garms](https://bg3.wiki/wiki/Carm%27s_Garms)
+Owner of [Carm's Garms](../locations/carms-garms.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -121,9 +121,9 @@ Owner of [Carm's Garms](https://bg3.wiki/wiki/Carm%27s_Garms)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -173,9 +173,9 @@ Owner of [Carm's Garms](https://bg3.wiki/wiki/Carm%27s_Garms)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -225,9 +225,9 @@ Owner of [Carm's Garms](https://bg3.wiki/wiki/Carm%27s_Garms)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -251,7 +251,7 @@ Owner of [Carm's Garms](https://bg3.wiki/wiki/Carm%27s_Garms)
 
 `WYR_FigaroSister_Trader`
 
-**Carmen Pennygood** is a merchant who works in the store she owns, [Carm's Garms](https://bg3.wiki/wiki/Carm%27s_Garms), in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing).
+**Carmen Pennygood** is a merchant who works in the store she owns, [Carm's Garms](../locations/carms-garms.md), in [Wyrm's Crossing](../locations/wyrms-crossing.md).
 
 > “ Welcome back to Carm's Garms, we've got clothes for your... arms? Um. What do you need? „
 
@@ -261,7 +261,7 @@ Owner of [Carm's Garms](https://bg3.wiki/wiki/Carm%27s_Garms)
 
 ### Act Three
 
-Carmen stocks a collection dyes and low-priced [Camp Clothing](https://bg3.wiki/wiki/Camp_Clothing). She is the sister of [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood) the owner of [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique) in the [Lower City](https://bg3.wiki/wiki/Lower_City). Carmen and Figaro's father recently passed, and the two have an uneasy relationship. A party member can speak to Carmen about Figaro's name appearing on a hit-list. She is concerned, but insists they should warn Figaro as he would not believe her. Carmen comments if the character talking to her is wearing an outfit bought from Figaro.
+Carmen stocks a collection dyes and low-priced [Camp Clothing](../equipment/other/camp-clothing.md). She is the sister of [Figaro Pennygood](figaro-pennygood.md) the owner of [Facemaker's Boutique](../locations/facemakers-boutique.md) in the [Lower City](../locations/lower-city.md). Carmen and Figaro's father recently passed, and the two have an uneasy relationship. A party member can speak to Carmen about Figaro's name appearing on a hit-list. She is concerned, but insists they should warn Figaro as he would not believe her. Carmen comments if the character talking to her is wearing an outfit bought from Figaro.
 
 ## Store
 
@@ -269,35 +269,35 @@ Carmen stocks a collection dyes and low-priced [Camp Clothing](https://bg3.wiki/
 
 ### Dyes
 
-- [Baby Blue and Gold Dye](https://bg3.wiki/wiki/Baby_Blue_and_Gold_Dye)
-- [Black and Azure Dye](https://bg3.wiki/wiki/Black_and_Azure_Dye)
-- [Black and Furnace Red Dye](https://bg3.wiki/wiki/Black_and_Furnace_Red_Dye)
-- [Black and Jade Green Dye](https://bg3.wiki/wiki/Black_and_Jade_Green_Dye)
-- [Black and Summer Green Dye](https://bg3.wiki/wiki/Black_and_Summer_Green_Dye)
-- [Bloody Plum Dye](https://bg3.wiki/wiki/Bloody_Plum_Dye)
-- [Brown Alabaster Dye](https://bg3.wiki/wiki/Brown_Alabaster_Dye)
-- [Deep Lilac Dye](https://bg3.wiki/wiki/Deep_Lilac_Dye)
-- [Harlequin Black and White Dye](https://bg3.wiki/wiki/Harlequin_Black_and_White_Dye)
-- [Indigo Dye](https://bg3.wiki/wiki/Indigo_Dye)
-- [Lavender Dye](https://bg3.wiki/wiki/Lavender_Dye)
-- [Lime, Lemon, and Lichen Dye](https://bg3.wiki/wiki/Lime,_Lemon,_and_Lichen_Dye)
-- [Mellow Fruit Dye](https://bg3.wiki/wiki/Mellow_Fruit_Dye)
-- [Pale Pink Dye](https://bg3.wiki/wiki/Pale_Pink_Dye)
-- [Pink and Leaf Green Dye](https://bg3.wiki/wiki/Pink_and_Leaf_Green_Dye)
-- [Sage Green Dye](https://bg3.wiki/wiki/Sage_Green_Dye)
-- [White and Scarlet Dye](https://bg3.wiki/wiki/White_and_Scarlet_Dye)
+- [Baby Blue and Gold Dye](../items/dyes/baby-blue-and-gold-dye.md)
+- [Black and Azure Dye](../items/dyes/black-and-azure-dye.md)
+- [Black and Furnace Red Dye](../items/dyes/black-and-furnace-red-dye.md)
+- [Black and Jade Green Dye](../items/dyes/black-and-jade-green-dye.md)
+- [Black and Summer Green Dye](../items/dyes/black-and-summer-green-dye.md)
+- [Bloody Plum Dye](../items/dyes/bloody-plum-dye.md)
+- [Brown Alabaster Dye](../items/dyes/brown-alabaster-dye.md)
+- [Deep Lilac Dye](../items/dyes/deep-lilac-dye.md)
+- [Harlequin Black and White Dye](../items/dyes/harlequin-black-and-white-dye.md)
+- [Indigo Dye](../items/dyes/indigo-dye.md)
+- [Lavender Dye](../items/dyes/lavender-dye.md)
+- [Lime, Lemon, and Lichen Dye](../items/dyes/lime-lemon-and-lichen-dye.md)
+- [Mellow Fruit Dye](../items/dyes/mellow-fruit-dye.md)
+- [Pale Pink Dye](../items/dyes/pale-pink-dye.md)
+- [Pink and Leaf Green Dye](../items/dyes/pink-and-leaf-green-dye.md)
+- [Sage Green Dye](../items/dyes/sage-green-dye.md)
+- [White and Scarlet Dye](../items/dyes/white-and-scarlet-dye.md)
 
 ## Related literature
 
-- [Ideas for New Outfits](https://bg3.wiki/wiki/Ideas_for_New_Outfits)
-- [Letter from Figaro](https://bg3.wiki/wiki/Letter_from_Figaro)
-- [Scented Letter](https://bg3.wiki/wiki/Scented_Letter)
-- [The Last Will and Testament of Julio Facemaker](https://bg3.wiki/wiki/The_Last_Will_and_Testament_of_Julio_Facemaker)
-- [The Needled Book](https://bg3.wiki/wiki/The_Needled_Book)
+- [Ideas for New Outfits](../items/books/ideas-for-new-outfits.md)
+- [Letter from Figaro](../items/books/letter-from-figaro.md)
+- [Scented Letter](../items/books/scented-letter.md)
+- [The Last Will and Testament of Julio Facemaker](../items/books/the-last-will-and-testament-of-julio-facemaker.md)
+- [The Needled Book](../items/books/the-needled-book.md)
 
 ## Related quests
 
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
+- [Investigate the Murders](../quests/investigate-the-murders.md)
 
 ## Notes
 

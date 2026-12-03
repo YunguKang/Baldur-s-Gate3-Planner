@@ -35,23 +35,23 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Barbarian](https://bg3.wiki/wiki/Barbarian)
+[Barbarian](../classes/barbarian.md)
 
 ### Subclass
 
-[Wildheart](https://bg3.wiki/wiki/Wildheart)
+[Wildheart](../classes/subclasses/wildheart.md)
 
 - Balanced
 - Explorer
@@ -109,15 +109,15 @@ Female
 
 ## Features
 
-- [**Aspect of the Beast: Wolverine**](https://bg3.wiki/wiki/Aspect_of_the_Beast:_Wolverine)The Aspect of the Wolverine grants you the tools to relentlessly pursue your prey.When you attack a [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)) or [Poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) target, you also [Maim](https://bg3.wiki/wiki/Maimed_(condition)) it for 1 turn
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Eagle Heart**](https://bg3.wiki/wiki/Eagle_Heart)Enter an [eagle-like rage](https://bg3.wiki/wiki/Rage:_Eagle_Heart_(condition)).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Feral Instinct**](https://bg3.wiki/wiki/Feral_Instinct)You gain a +3 to Initiative and can't be Surprised.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Aspect of the Beast: Wolverine**](../features/passive/aspect-of-the-beast-wolverine.md)The Aspect of the Wolverine grants you the tools to relentlessly pursue your prey.When you attack a [Bleeding](../conditions/bleeding.md) or [Poisoned](../conditions/poisoned.md) target, you also [Maim](https://bg3.wiki/wiki/Maimed_(condition)) it for 1 turn
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Eagle Heart**](../features/passive/eagle-heart.md)Enter an [eagle-like rage](../conditions/rage-eagle-heart-condition.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Explorer Difficulty Stats
 
@@ -171,15 +171,15 @@ Female
 
 ## Features
 
-- [**Aspect of the Beast: Wolverine**](https://bg3.wiki/wiki/Aspect_of_the_Beast:_Wolverine)The Aspect of the Wolverine grants you the tools to relentlessly pursue your prey.When you attack a [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)) or [Poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) target, you also [Maim](https://bg3.wiki/wiki/Maimed_(condition)) it for 1 turn
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Eagle Heart**](https://bg3.wiki/wiki/Eagle_Heart)Enter an [eagle-like rage](https://bg3.wiki/wiki/Rage:_Eagle_Heart_(condition)).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Feral Instinct**](https://bg3.wiki/wiki/Feral_Instinct)You gain a +3 to Initiative and can't be Surprised.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Aspect of the Beast: Wolverine**](../features/passive/aspect-of-the-beast-wolverine.md)The Aspect of the Wolverine grants you the tools to relentlessly pursue your prey.When you attack a [Bleeding](../conditions/bleeding.md) or [Poisoned](../conditions/poisoned.md) target, you also [Maim](https://bg3.wiki/wiki/Maimed_(condition)) it for 1 turn
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Eagle Heart**](../features/passive/eagle-heart.md)Enter an [eagle-like rage](../conditions/rage-eagle-heart-condition.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Tactician Difficulty Stats
 
@@ -233,15 +233,15 @@ Female
 
 ## Features
 
-- [**Aspect of the Beast: Wolverine**](https://bg3.wiki/wiki/Aspect_of_the_Beast:_Wolverine)The Aspect of the Wolverine grants you the tools to relentlessly pursue your prey.When you attack a [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)) or [Poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) target, you also [Maim](https://bg3.wiki/wiki/Maimed_(condition)) it for 1 turn
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Eagle Heart**](https://bg3.wiki/wiki/Eagle_Heart)Enter an [eagle-like rage](https://bg3.wiki/wiki/Rage:_Eagle_Heart_(condition)).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Feral Instinct**](https://bg3.wiki/wiki/Feral_Instinct)You gain a +3 to Initiative and can't be Surprised.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Aspect of the Beast: Wolverine**](../features/passive/aspect-of-the-beast-wolverine.md)The Aspect of the Wolverine grants you the tools to relentlessly pursue your prey.When you attack a [Bleeding](../conditions/bleeding.md) or [Poisoned](../conditions/poisoned.md) target, you also [Maim](https://bg3.wiki/wiki/Maimed_(condition)) it for 1 turn
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Eagle Heart**](../features/passive/eagle-heart.md)Enter an [eagle-like rage](../conditions/rage-eagle-heart-condition.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Technical
 
@@ -269,55 +269,55 @@ Female
 
 ## Involvement
 
-Dahlia is in the middle of an argument with the [Guild](https://bg3.wiki/wiki/Guild) on the [Western Beach](https://bg3.wiki/wiki/Western_Beach) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+Dahlia is in the middle of an argument with the [Guild](../lore/the-guild.md) on the [Western Beach](../locations/western-beach.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Dash](https://bg3.wiki/wiki/Dash_(bonus_action)) (Bonus Action)
+[Dash](../features/actions/dash-bonus-action.md) (Bonus Action)
 
-Cover more distance this turn: double your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [Movement Speed](../core-rules/resources.md).
 
 - Range: Self
 
-[Diving Strike](https://bg3.wiki/wiki/Diving_Strike) (Action) – [Greatclub](https://bg3.wiki/wiki/Greatclub)
+[Diving Strike](../features/actions/diving-strike.md) (Action) – [Greatclub](../equipment/weapons/greatclub.md)
 
-Leap down unto a foe below you, dealing normal weapon damage and knocking them [Prone](https://bg3.wiki/wiki/Prone).
+Leap down unto a foe below you, dealing normal weapon damage and knocking them [Prone](../conditions/prone.md).
 
-You do not take [falling damage](https://bg3.wiki/wiki/Falling_damage). You must be at least 1.5 m (5 ft) above your target.
+You do not take [falling damage](../core-rules/falling-damage.md). You must be at least 1.5 m (5 ft) above your target.
 
-Available only when [Raging](https://bg3.wiki/wiki/Rage_(condition)).
+Available only when [Raging](../conditions/rage-condition.md).
 
-- Range: [Jump](https://bg3.wiki/wiki/Jump) range
+- Range: [Jump](../features/actions/jump.md) range
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greatclub](https://bg3.wiki/wiki/Greatclub)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatclub](../equipment/weapons/greatclub.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Rage: Eagle Heart](https://bg3.wiki/wiki/Rage:_Eagle_Heart) (Bonus Action + Rage Charge)
+[Rage: Eagle Heart](../features/actions/rage-eagle-heart.md) (Bonus Action + Rage Charge)
 
-Enter a [Rage](https://bg3.wiki/wiki/Rage:_Eagle_Heart_(condition)) that makes you near untouchable.
+Enter a [Rage](../conditions/rage-eagle-heart-condition.md) that makes you near untouchable.
 
-You can use [Diving Strike](https://bg3.wiki/wiki/Diving_Strike).<br><br>Foes also have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attacks) against you, and you can use [Dash](https://bg3.wiki/wiki/Dash_(bonus_action)) as a bonus action.
+You can use [Diving Strike](../features/actions/diving-strike.md).<br><br>Foes also have [Disadvantage](../core-rules/advantage.md) on [Opportunity Attacks](../features/passive/opportunity-attack.md) against you, and you can use [Dash](../features/actions/dash-bonus-action.md) as a bonus action.
 
 - Range: Self
 
-[Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack) (Action) – [Greatclub](https://bg3.wiki/wiki/Greatclub)
+[Reckless Attack](../features/actions/reckless-attack.md) (Action) – [Greatclub](../equipment/weapons/greatclub.md)
 
-Until your next turn, you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), but enemies also have advantage on attack rolls against you.
+Until your next turn, you have [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md), but enemies also have advantage on attack rolls against you.
 
 - Range: Normal weapon range
 
 ### Loot
 
-- [Greatclub](https://bg3.wiki/wiki/Greatclub)
+- [Greatclub](../equipment/weapons/greatclub.md)
 
 ### Allies
 
-- [Caïros](https://bg3.wiki/wiki/Ca%C3%AFros)
-- [Blunt Skuncher](https://bg3.wiki/wiki/Blunt_Skuncher)
-- [Funglesby](https://bg3.wiki/wiki/Funglesby)
-- [Old Flake-Eyes](https://bg3.wiki/wiki/Old_Flake-Eyes)
+- [Caïros](cairos.md)
+- [Blunt Skuncher](blunt-skuncher.md)
+- [Funglesby](funglesby.md)
+- [Old Flake-Eyes](old-flake-eyes.md)

@@ -22,7 +22,7 @@ wiki_categories:
 
 # Cazador Szarr
 
-| Overview | [Combat](https://bg3.wiki/wiki/Cazador_Szarr/Combat) |
+| Overview | [Combat](cazador-szarr-combat.md) |
 |---|---|
 
 ## Cazador Szarr
@@ -50,7 +50,7 @@ Male
 
 ### Family
 
-[Amanita Szarr](https://bg3.wiki/wiki/Amanita_Szarr) (niece)<br>Fistula<br>Dralia<br>Blovart<br>Donnela Szarr[1]
+[Amanita Szarr](../characters/amanita-szarr.md) (niece)<br>Fistula<br>Dralia<br>Blovart<br>Donnela Szarr[1]
 
 ### Hometown
 
@@ -92,7 +92,7 @@ Male
 
 `Gold_Pocket_Opulent`
 
-**Cazador Szarr**[2] is a [vampire](../races/vampire.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)* and [Astarion's](astarion.md) former master. He is the primary antagonist of Astarion's personal quest, [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf).
+**Cazador Szarr**[2] is a [vampire](../races/vampire.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)* and [Astarion's](astarion.md) former master. He is the primary antagonist of Astarion's personal quest, [The Pale Elf](../quests/the-pale-elf.md).
 
 > “ First, thou shalt not drink of the blood of thinking creatures. Second, thou shalt obey me in all things. Third, thou shalt not leave my side unless directed. Four, thou shalt know that thou art **mine**. „
 
@@ -102,7 +102,7 @@ Male
 
 ### History
 
-Cazador became a Vampire Lord in the year 1276, claiming the position of Master Vampire of Baldur's Gate from [Vellioth](https://bg3.wiki/wiki/Vellioth) the Martinet.[3][4]
+Cazador became a Vampire Lord in the year 1276, claiming the position of Master Vampire of Baldur's Gate from [Vellioth](vellioth.md) the Martinet.[3][4]
 
 ## Involvement
 
@@ -112,17 +112,17 @@ While not making an appearance until Act Three, Cazador's influence is felt earl
 
 ### Act Two
 
-While still not appearing in Act Two, Astarion can decipher the meaning of the pact with the help of [Raphael](https://bg3.wiki/wiki/Raphael). Cazador intends Astarion's scars be used as part of a ritual imparted to him by [Mephistopheles](https://bg3.wiki/wiki/Mephistopheles). When performed, the recipient of the ritual becomes [Vampire Ascendant](../features/passive/vampire-ascendant.md), a creature that retains all the power of a Vampire, but none of their weaknesses (e.g., sunlight) or thirst for blood.
+While still not appearing in Act Two, Astarion can decipher the meaning of the pact with the help of [Raphael](raphael.md). Cazador intends Astarion's scars be used as part of a ritual imparted to him by [Mephistopheles](mephistopheles.md). When performed, the recipient of the ritual becomes [Vampire Ascendant](../features/passive/vampire-ascendant.md), a creature that retains all the power of a Vampire, but none of their weaknesses (e.g., sunlight) or thirst for blood.
 
 ### Act Three
 
-Once in Baldur's Gate, the party can hunt down Cazador at [Cazador's Palace](../locations/szarr-palace.md) and, if met, is in [his Dungeon](https://bg3.wiki/wiki/Cazador's_Dungeon), where he reveals that the ritual requires not just seven of the known spawn he sired, but thousands of others. The 'meals' Astarion brought Cazador were not for him to feed on, but rather prepared and turned into spawn for use in his infernal ritual. Upon encountering Cazador, he typically reclaims Astarion, and tries to use him for the ritual. Should the party free Astarion and defeat Cazador, Astarion readies himself to take over the ritual, and absorb the power for himself – only for Cazador to reveal that if Astarion chooses to continue the ritual himself, he will simply be consumed by it; he has the marks of the pact on his back and as the ritual requires an exact amount of such marked souls, it will still take his as a result. Astarion and the rest of the party must then make an important choice.
+Once in Baldur's Gate, the party can hunt down Cazador at [Cazador's Palace](../locations/szarr-palace.md) and, if met, is in [his Dungeon](../locations/cazadors-dungeon.md), where he reveals that the ritual requires not just seven of the known spawn he sired, but thousands of others. The 'meals' Astarion brought Cazador were not for him to feed on, but rather prepared and turned into spawn for use in his infernal ritual. Upon encountering Cazador, he typically reclaims Astarion, and tries to use him for the ritual. Should the party free Astarion and defeat Cazador, Astarion readies himself to take over the ritual, and absorb the power for himself – only for Cazador to reveal that if Astarion chooses to continue the ritual himself, he will simply be consumed by it; he has the marks of the pact on his back and as the ritual requires an exact amount of such marked souls, it will still take his as a result. Astarion and the rest of the party must then make an important choice.
 
 ## The Black Mass Ritual
 
 ### Letting Cazador finish the Ritual
 
-Should the party allow Cazador to finish the ritual, he claims the power of the Vampire Ascendant, sacrificing all of the Vampire Spawn under his rule (including Astarion, who is permanently removed from the party). As a result, Cazador gains the [Sinister Lord](https://bg3.wiki/wiki/Sinister_Lord) buff and remains hostile to the party.
+Should the party allow Cazador to finish the ritual, he claims the power of the Vampire Ascendant, sacrificing all of the Vampire Spawn under his rule (including Astarion, who is permanently removed from the party). As a result, Cazador gains the [Sinister Lord](../conditions/sinister-lord.md) buff and remains hostile to the party.
 
 ### Letting Astarion finish the Ritual
 
@@ -152,7 +152,7 @@ No matter which choice the party decides on, Cazador ultimately dies. If Cazador
 
 ## Combat
 
-> Main article: [Cazador Szarr/Combat](https://bg3.wiki/wiki/Cazador_Szarr/Combat)
+> Main article: [Cazador Szarr/Combat](cazador-szarr-combat.md)
 
 ## Loot
 
@@ -162,28 +162,28 @@ No matter which choice the party decides on, Cazador ultimately dies. If Cazador
 
 ## Related literature
 
-- [Dalyria's Journal](https://bg3.wiki/wiki/Dalyria's_Journal)
-- [Dawsen Kiltmaker's Confession](https://bg3.wiki/wiki/Dawsen_Kiltmaker's_Confession)
-- [Eternal Cruelty](https://bg3.wiki/wiki/Eternal_Cruelty)
-- [Favoured Spawn Ledger](https://bg3.wiki/wiki/Favoured_Spawn_Ledger)
-- [Ledger: Blood Donors](https://bg3.wiki/wiki/Ledger:_Blood_Donors)
-- [Leon's Diary](https://bg3.wiki/wiki/Leon's_Diary)
-- [Letter to Mrel Alkam](https://bg3.wiki/wiki/Letter_to_Mrel_Alkam)
-- [Meditations of a Vampire Lord](https://bg3.wiki/wiki/Meditations_of_a_Vampire_Lord)
-- [Party Planner](https://bg3.wiki/wiki/Party_Planner)
-- [Power Structure of Baldur's Gate](https://bg3.wiki/wiki/Power_Structure_of_Baldur's_Gate)
-- [Vampires before Vellioth](https://bg3.wiki/wiki/Vampires_before_Vellioth)
-- [Violet's Diary](https://bg3.wiki/wiki/Violet's_Diary)
+- [Dalyria's Journal](../items/books/dalyrias-journal.md)
+- [Dawsen Kiltmaker's Confession](../items/books/dawsen-kiltmakers-confession.md)
+- [Eternal Cruelty](../items/books/eternal-cruelty.md)
+- [Favoured Spawn Ledger](../items/books/favoured-spawn-ledger.md)
+- [Ledger: Blood Donors](../items/books/ledger-blood-donors.md)
+- [Leon's Diary](../items/books/leons-diary.md)
+- [Letter to Mrel Alkam](../items/books/letter-to-mrel-alkam.md)
+- [Meditations of a Vampire Lord](../items/books/meditations-of-a-vampire-lord.md)
+- [Party Planner](../items/books/party-planner.md)
+- [Power Structure of Baldur's Gate](../items/books/power-structure-of-baldurs-gate.md)
+- [Vampires before Vellioth](../items/books/vampires-before-vellioth.md)
+- [Violet's Diary](../items/books/violets-diary.md)
 
 ## Related quests
 
-- [Investigate Cazador's Palace](https://bg3.wiki/wiki/Investigate_Cazador's_Palace)
-- [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+- [Investigate Cazador's Palace](../quests/investigate-cazadors-palace.md)
+- [The Pale Elf](../quests/the-pale-elf.md)
 
 ## Notes and references
 
-1. ↑ The names of Cazador's possible relatives are mentioned in [Mirtul 1477](https://bg3.wiki/wiki/Mirtul_1477).
+1. ↑ The names of Cazador's possible relatives are mentioned in [Mirtul 1477](../items/books/mirtul-1477.md).
 2. ↑ "Cazador" means "hunter" in Spanish.
-3. ↑ [Vampires before Vellioth](https://bg3.wiki/wiki/Vampires_before_Vellioth) by [Amanita Szarr](https://bg3.wiki/wiki/Amanita_Szarr)
-4. ↑ According to the Dungeons & Dragons digital supplement Astarion's Book of Hungers, he worshipped and sold his soul to the Archdevil [Mephistopheles](https://bg3.wiki/wiki/Mephistopheles) in exchange for magical infernal powers and thus became a Vampire Infernalist.
+3. ↑ [Vampires before Vellioth](../items/books/vampires-before-vellioth.md) by [Amanita Szarr](../characters/amanita-szarr.md)
+4. ↑ According to the Dungeons & Dragons digital supplement Astarion's Book of Hungers, he worshipped and sold his soul to the Archdevil [Mephistopheles](mephistopheles.md) in exchange for magical infernal powers and thus became a Vampire Infernalist.
 5. ↑ Successfully using [Detect Thoughts](../spells/level-2/detect-thoughts.md) during this scene yields an extra bit of dialogue where the player character reads Cazador's mind as he sleeps, and learns that he mourns what he has become.

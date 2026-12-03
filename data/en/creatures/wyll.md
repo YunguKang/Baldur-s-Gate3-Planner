@@ -23,7 +23,7 @@ wiki_categories:
 
 # Wyll
 
-| Overview | [Approval](https://bg3.wiki/wiki/Wyll/Approval) | [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval) | [Banter](../characters/banter/wyll-banter.md) | [Location Remarks](https://bg3.wiki/wiki/Wyll/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Wyll/Romance) | [Cinematics](https://bg3.wiki/wiki/Wyll/Cinematics) |
+| Overview | [Approval](../characters/subpages/wyll-approval.md) | [Disapproval](../characters/subpages/wyll-disapproval.md) | [Banter](../characters/banter/wyll-banter.md) | [Location Remarks](../characters/subpages/wyll-location-remarks.md) | [Romance](../meta/wyll-romance.md) | [Cinematics](../characters/subpages/wyll-cinematics.md) |
 |---|---|---|---|---|---|---|
 
 ## Wyll
@@ -137,7 +137,7 @@ Male
 - [**Civil Militia**](../features/passive/civil-militia.md)Has [proficiency](../core-rules/proficiency.md) with [spears](../equipment/other/spears.md), [pikes](../equipment/other/pikes.md), [halberds](../equipment/other/halberds.md), [glaives](../equipment/other/glaives.md), [light armour](../equipment/armour/armour.md), and [shields](../equipment/other/shields-equipment.md).
 - [**Human Versatility**](../features/passive/human-versatility.md)Has [proficiency](../core-rules/proficiency.md) with an additional [skill](../core-rules/abilities.md), and [carrying capacity](../core-rules/carrying-capacity.md) increased by a quarter.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**The Blade of Frontiers**](https://bg3.wiki/wiki/The_Blade_of_Frontiers_(passive_feature))Has [proficiency](../core-rules/proficiency.md) with [rapiers](../equipment/other/rapiers.md).
+- [**The Blade of Frontiers**](../features/passive/the-blade-of-frontiers-passive-feature.md)Has [proficiency](../core-rules/proficiency.md) with [rapiers](../equipment/other/rapiers.md).
 
 ## Technical
 
@@ -217,20 +217,20 @@ Before he is recruited, Wyll is a level 2 Warlock with the following [Ability Sc
 
 ### Special features
 
-- Wyll has the passive [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers_(passive_feature)), granting him proficiency with rapiers regardless of class.
+- Wyll has the passive [The Blade of Frontiers](../features/passive/the-blade-of-frontiers-passive-feature.md), granting him proficiency with rapiers regardless of class.
 - Mizora, Wyll's patron, plays an active part in his story and can be interacted with to varying degrees when she appears. Wyll's choices when dealing with her (and her instructions) can lead to vastly different outcomes that impact his story.
 
 ### Personal quest
 
-Wyll's personal quest as a companion is [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers). As an origin his personal quest is [The Blade of Frontiers (Origin)](https://bg3.wiki/wiki/The_Blade_of_Frontiers_(Origin)). His personal quest spans all acts of the game. Throughout it, Wyll must deal with what it truly means to be a hero, facing overwhelming odds and, at times, seemingly impossible choices as he struggles to embody the ideals instilled by his father.
+Wyll's personal quest as a companion is [The Blade of Frontiers](../quests/the-blade-of-frontiers.md). As an origin his personal quest is [The Blade of Frontiers (Origin)](../quests/the-blade-of-frontiers-origin.md). His personal quest spans all acts of the game. Throughout it, Wyll must deal with what it truly means to be a hero, facing overwhelming odds and, at times, seemingly impossible choices as he struggles to embody the ideals instilled by his father.
 
-Two further quests are available that tie into his personal quest: [Hunt the Devil](https://bg3.wiki/wiki/Hunt_the_Devil), in which Wyll's vow to slay all fiends will be tested, and [The Grand Duke](https://bg3.wiki/wiki/The_Grand_Duke), where Wyll must uphold his honour and reckon with the large shadow cast by his father, Ulder Ravengard.
+Two further quests are available that tie into his personal quest: [Hunt the Devil](../quests/hunt-the-devil.md), in which Wyll's vow to slay all fiends will be tested, and [The Grand Duke](../quests/the-grand-duke.md), where Wyll must uphold his honour and reckon with the large shadow cast by his father, Ulder Ravengard.
 
 ### Recruitment
 
 #### Act One
 
-Wyll is first encountered when the party approaches the [Druid Grove](../locations/emerald-grove.md) in the [Wilderness](https://bg3.wiki/wiki/Wilderness). On approach, [goblins](../races/goblin.md) launch an attack on the grove gate and Wyll participates in the battle, announcing himself as *"the Blade of Frontiers"*, as he defends the grove. If he survives the conflict, he moves to the [The Hollow](../locations/emerald-grove.md) teaching [tiefling](../races/tiefling.md) children how to fight. Speaking with him there and agreeing to join forces brings Wyll into the party. If Wyll dies during the goblin battle, he can be resurrected with a [Scroll of Revivify](../items/consumables/scroll-of-revivify.md) and recruited as normal.
+Wyll is first encountered when the party approaches the [Druid Grove](../locations/emerald-grove.md) in the [Wilderness](../locations/wilderness.md). On approach, [goblins](../races/goblin.md) launch an attack on the grove gate and Wyll participates in the battle, announcing himself as *"the Blade of Frontiers"*, as he defends the grove. If he survives the conflict, he moves to the [The Hollow](../locations/emerald-grove.md) teaching [tiefling](../races/tiefling.md) children how to fight. Speaking with him there and agreeing to join forces brings Wyll into the party. If Wyll dies during the goblin battle, he can be resurrected with a [Scroll of Revivify](../items/consumables/scroll-of-revivify.md) and recruited as normal.
 
 If [Karlach](karlach.md) is recruited first, Wyll appears at camp after taking a [Long Rest](../core-rules/resting.md), and immediately confronts her. Convincing him not to attack Karlach gains approval from nearby companions.
 
@@ -242,7 +242,7 @@ Wyll does not join the party if a battle breaks out between the inhabitants of t
 
 If the party raids the grove without first recruiting him, Wyll's corpse is among those of the grove defenders after the battle.
 
-Should [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke) be started by rescuing [Florrick](florrick.md) from a burning [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest) without recruiting Wyll, his recruitment dialogue is entirely skipped and he makes conversation as if he has already joined the party. In this event, he can be recruited by simply asking him to join.
+Should [Rescue the Grand Duke](../quests/rescue-the-grand-duke.md) be started by rescuing [Florrick](florrick.md) from a burning [Waukeen's Rest](../locations/waukeens-rest.md) without recruiting Wyll, his recruitment dialogue is entirely skipped and he makes conversation as if he has already joined the party. In this event, he can be recruited by simply asking him to join.
 
 #### Leaving the party
 
@@ -252,7 +252,7 @@ Attacking his father at any point causes Wyll to turn against the party.
 
 ### Approval
 
-> Main article: [Wyll/Approval](https://bg3.wiki/wiki/Wyll/Approval)
+> Main article: [Wyll/Approval](../characters/subpages/wyll-approval.md)
 
 Wyll approves of valiant acts of defending the innocent or the defenceless, and appreciates kindness towards children. Peaceful, but decisive actions resonate with him. Those who take a genuine interest in him and the struggles he faces are also appreciated.
 
@@ -260,7 +260,7 @@ Wyll dislikes villainous acts and condemns participation in evil plans. He frown
 
 ### Romance
 
-> Main article: [Wyll/Romance](https://bg3.wiki/wiki/Wyll/Romance)
+> Main article: [Wyll/Romance](../meta/wyll-romance.md)
 
 Wyll can be romanced by characters of any gender. He is earnest in his romance, and takes a dim view of casual encounters with others, especially Mizora.
 
@@ -268,7 +268,7 @@ Wyll can be romanced by characters of any gender. He is earnest in his romance, 
 
 ### Appearance
 
-Wyll has dark brown hair kept in neat rows with cropped sides, a trimmed circle beard adorning his face. He claims his right eye is made out of [Bloodstone](https://bg3.wiki/wiki/Bloodstone) carved from the Galena Mountains, which functions as a sending stone, gifted by Mizora as a replacement after losing his eye fighting cultists, doubling as a method to keep track of him.[5] Despite the scars adorning it, his face retains a youthful look, complimented by his friendly, yet determined gaze. He dresses modestly, his outfit suited for combat and hunting, with only his rapier hinting at his noble upbringing.
+Wyll has dark brown hair kept in neat rows with cropped sides, a trimmed circle beard adorning his face. He claims his right eye is made out of [Bloodstone](../items/other/bloodstone.md) carved from the Galena Mountains, which functions as a sending stone, gifted by Mizora as a replacement after losing his eye fighting cultists, doubling as a method to keep track of him.[5] Despite the scars adorning it, his face retains a youthful look, complimented by his friendly, yet determined gaze. He dresses modestly, his outfit suited for combat and hunting, with only his rapier hinting at his noble upbringing.
 
 If transformed into a devil, two great black horns sprout from his forehead, curving backwards menacingly. His face receives new scars on his cheeks and neck and his good eye turns black, with a crimson red pupil.
 
@@ -294,7 +294,7 @@ The son of Grand Duke [Ulder Ravengard](ulder-ravengard.md), Wyll observed many 
 
 When he was seventeen, Wyll felt a grave warning urging him to investigate the outskirts of the city, where he encountered [Tiamat](../lore/deities.md) cultists ready to summon the tyrannical dragon goddess to the plane. Eager to stop them, but young and powerless against many armed cultists, Wyll's desperation attracted [Mizora](mizora.md) who offered him a solution: her powers in exchange for his eternal servitude. Wyll did not hesitate, and together they made quick work of the cult.[11] However, young Ravengard would soon realize the cost of dealing with devils, as one of the many clauses of the pact prevented him from disclosing what happened that night.[12][13] Mizora never gave specifics for why she approached Wyll; all she revealed was that Tiamat's scheme was at odds with [Zariel's](zariel.md) plans.[14]
 
-When his father, Ulder Ravengard, returned from [Elturel](https://bg3.wiki/wiki/Elturel) to find his son accompanied by a devil, he demanded an explanation, yet Wyll's tongue was unable to explain what happened, and the scene of the ordeal was conveniently cleaned up. With cold disappointment, his father cast him out from the city, forever exiled to the frontiers.[15]
+When his father, Ulder Ravengard, returned from [Elturel](../lore/elturel.md) to find his son accompanied by a devil, he demanded an explanation, yet Wyll's tongue was unable to explain what happened, and the scene of the ordeal was conveniently cleaned up. With cold disappointment, his father cast him out from the city, forever exiled to the frontiers.[15]
 
 Ever since, Wyll has roamed the frontiers beyond Baldur's Gate, struggling to serve the city, protect the weak and fight for justice, as he carries out Mizora's infernal whims.
 
@@ -309,23 +309,23 @@ Some of the clauses are revealed by Mizora throughout the game:
 
 ## Involvement
 
-> See main article: [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers)
+> See main article: [The Blade of Frontiers](../quests/the-blade-of-frontiers.md)
 
 *The Blade of Frontiers* is Wyll's personal quest. It is added to the journal upon recruiting him, and it spans all three acts of the game.
 
 ### Act One
 
-At the start of the game, Wyll is on the hunt for Karlach, the latest target his patron Mizora wishes dead. Forced to obey as part of their pact, the hunt takes Wyll to [Avernus](https://bg3.wiki/wiki/Avernus), where he finds his quarry slaying scores of her own. Wyll's relentless pursuit after the fleeing Karlach eventually ends on a rogue [Nautiloid](../locations/nautiloid.md), suddenly materialised before them. As they confront each other on the ship, they are captured by [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)) and tadpoled, kept aboard awaiting [Ceremorphosis](../features/actions/ceremorphosis.md).
+At the start of the game, Wyll is on the hunt for Karlach, the latest target his patron Mizora wishes dead. Forced to obey as part of their pact, the hunt takes Wyll to [Avernus](../locations/avernus.md), where he finds his quarry slaying scores of her own. Wyll's relentless pursuit after the fleeing Karlach eventually ends on a rogue [Nautiloid](../locations/nautiloid.md), suddenly materialised before them. As they confront each other on the ship, they are captured by [Mind Flayers](mind-flayer-creature.md) and tadpoled, kept aboard awaiting [Ceremorphosis](../features/actions/ceremorphosis.md).
 
 After the Nautiloid crashes, and without trace of his quarry, Wyll eventually arrives at the Emerald Grove. Moved by the plight of the refugees within, he stays to protect them from [Goblin](../races/goblin.md) attacks. After fending off the goblin scouting party, Wyll can be spoken to in The Hollow. He recognizes the party as having been aboard the nautiloid. Depending on conversation choices made by the player character, Wyll agrees to join the party to hunt a devil (Karlach) or find a cure for the tadpoles together. If he joins to find a cure for the tadpoles, Wyll then reveals he is on the hunt for a devil escaped from Avernus, and knows she is somewhere nearby.
 
-[Karlach](karlach.md) is near the Toll House. If present, Wyll confronts her immediately. As Karlach defends her innocence, Wyll remains determined to slay her until their tadpoles connect and a vision of Karlach's escape from Avernus is shared between the party members. The vision shows her tearing through the Archdevil Zariel's forces, frantically seeking escape. She is a victim of the [Blood War](https://forgottenrealms.fandom.com/wiki/Blood_War), not an agent of it. A choice is presented: ignore the warnings and help Wyll slay Karlach, or trust the events shared by her tadpole and spare the Tiefling. If spared, Karlach can be recruited and (if space is available) added to the active party. If slain, Karlach's head can be taken as proof of Wyll's successful hunt. Sparing Karlach opens the possibility of assisting in her [quest](https://bg3.wiki/wiki/Hunt_the_Devil) to slay false paladins of Tyr who are hunting her down.
+[Karlach](karlach.md) is near the Toll House. If present, Wyll confronts her immediately. As Karlach defends her innocence, Wyll remains determined to slay her until their tadpoles connect and a vision of Karlach's escape from Avernus is shared between the party members. The vision shows her tearing through the Archdevil Zariel's forces, frantically seeking escape. She is a victim of the [Blood War](https://forgottenrealms.fandom.com/wiki/Blood_War), not an agent of it. A choice is presented: ignore the warnings and help Wyll slay Karlach, or trust the events shared by her tadpole and spare the Tiefling. If spared, Karlach can be recruited and (if space is available) added to the active party. If slain, Karlach's head can be taken as proof of Wyll's successful hunt. Sparing Karlach opens the possibility of assisting in her [quest](../quests/hunt-the-devil.md) to slay false paladins of Tyr who are hunting her down.
 
 If Wyll is not present when Karlach is recruited, he confronts her at the next long rest. The party can now fight either of them or defuse the situation. If conflict is avoided, the player character gains approval with all nearby companions and, if spoken with after, Wyll alludes to unpleasant consequences from his decision to spare Karlach being revealed *"one night soon".*
 
 At camp, on the next [Long Rest](../core-rules/resting.md), Wyll warily announces the arrival of Mizora. She introduces herself to the party, greets everyone mischievously and reveals not only her role as Wyll's patron but that it was she who gave Wyll his mission to hunt Karlach. If Karlach was killed, she is pleased and rewards Wyll. If spared, however, Mizora reminds Wyll of the terms of their pact and his obligation to hunt the *heartless*, a description Karlach clearly meets. If he insists she remain spared, Mizora takes this as a breach of the pact, and transforms him into a fiend as punishment. The same result occurs if the party avoids Wyll's mission and ignores Karlach entirely.[16]
 
-Upon reaching [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen's_Rest), the party can approach a burning inn surrounded by [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist), mercenaries working as [Baldur's Gate's](../locations/baldurs-gate.md) enforcers. They quickly reveal Grand Duke Ravengard is trapped inside, and needs to be saved. Wyll quickly moves to help, rescuing [Counsellor Florrick](florrick.md), the duke's advisor, in the process, but no signs of the duke can be found. Outside and safe, Florrick recognises Wyll and urges him to save his father, letting slip that Wyll is the son of the duke. Ambushed by [Drow](../races/drow.md), the duke was kidnapped and taken to [Moonrise Towers](../locations/moonrise-towers.md), the base of operations of the [Cult of the Absolute](../unsorted/absolute.md).
+Upon reaching [Waukeen's Rest](../locations/waukeens-rest.md), the party can approach a burning inn surrounded by [Flaming Fists](../lore/flaming-fist.md), mercenaries working as [Baldur's Gate's](../locations/baldurs-gate.md) enforcers. They quickly reveal Grand Duke Ravengard is trapped inside, and needs to be saved. Wyll quickly moves to help, rescuing [Counsellor Florrick](florrick.md), the duke's advisor, in the process, but no signs of the duke can be found. Outside and safe, Florrick recognises Wyll and urges him to save his father, letting slip that Wyll is the son of the duke. Ambushed by [Drow](../races/drow.md), the duke was kidnapped and taken to [Moonrise Towers](../locations/moonrise-towers.md), the base of operations of the [Cult of the Absolute](../unsorted/absolute.md).
 
 ### Act Two
 
@@ -333,7 +333,7 @@ At some point during the adventures in the [Shadow-Cursed Lands](../locations/sh
 
 Zariel's asset cannot be found in Moonrise Towers proper, rather, they can only be saved upon entering the [Mind Flayer Colony](../locations/mind-flayer-colony.md) after the first battle with [Ketheric Thorm](ketheric-thorm.md). There, the party finds Mizora herself trapped within a pod in the Tadpoling Centre. Mizora can be freed from the pod or killed, though killing her also "kills" Wyll as per the terms of their pact, turning his soul permanently into a tortured lemure in Avernus.[17] If Mizora is freed, she can be persuaded to reward Wyll. If not accomplished earlier, Mizora can be pressed here to end Wyll's contract, to which she may relent yet stipulate its provisions still require he wait six months to actually be released. Rescuing Mizora lifts Wyll's restriction on speaking about his pact and allows the party to learn more about his deal with her.
 
-Following Ketheric through the colony, the party eventually finds him arguing with [Enver Gortash](enver-gortash.md) and [Orin the Red](orin.md), with Duke Ravengard next to them. After the [Absolute](../unsorted/absolute.md) is revealed to be an [Elder Brain](https://bg3.wiki/wiki/Elder_Brain) under the control of the three Chosen, Orin restrains the duke while a tadpole is forced into his eye. Gortash and Orin leave for Baldur's Gate not long after, with a now enthralled duke in tow.
+Following Ketheric through the colony, the party eventually finds him arguing with [Enver Gortash](enver-gortash.md) and [Orin the Red](orin.md), with Duke Ravengard next to them. After the [Absolute](../unsorted/absolute.md) is revealed to be an [Elder Brain](elder-brain.md) under the control of the three Chosen, Orin restrains the duke while a tadpole is forced into his eye. Gortash and Orin leave for Baldur's Gate not long after, with a now enthralled duke in tow.
 
 ### Act Three
 
@@ -343,9 +343,9 @@ After the next long rest, Mizora appears, ready to bargain. If Duke Ravengard re
 
 Mizora is pleased with whatever choice Wyll makes, remaining in camp as a [Camp Follower](../characters/camp-followers.md). She then allows the party to speak with and learn more about her. If Wyll keeps his contract, she becomes available as an ally against the Absolute as part of the quest [Gather Your Allies](../quests/gather-your-allies-quest.md).
 
-If alive, Duke Ravengard is moved to the [Iron Throne](../locations/iron-throne.md), now an an underwater prison used by Gortash and his Banites. The party can attempt to break him out. However, if Wyll sacrificed him in exchange for his freedom, Mizora appears and attempts to murder the duke, ensuring the deal goes through as pacted between them. If the duke survives, Wyll and his father have a long overdue reunion, and can speak to Mizora, who is displeased at the outcome but does not otherwise punish Wyll for outfoxing her. Duke Ravengard then urges Wyll to find [Ansur](ansur.md), a legendary dragon said to sleep under the city, ready to defend it during its time of greatest need. If Duke Ravengard is unavailable or dead, the mission to find Ansur is given to the party by Counsellor Florrick (or her replacement [Cordula Eltan](https://bg3.wiki/wiki/Cordula_Eltan) if she is not rescued from [Wyrm's Rock Prison](https://bg3.wiki/wiki/Wyrm's_Rock_Prison)) some time after travelling to the [Lower City](../locations/lower-city.md).
+If alive, Duke Ravengard is moved to the [Iron Throne](../locations/iron-throne.md), now an an underwater prison used by Gortash and his Banites. The party can attempt to break him out. However, if Wyll sacrificed him in exchange for his freedom, Mizora appears and attempts to murder the duke, ensuring the deal goes through as pacted between them. If the duke survives, Wyll and his father have a long overdue reunion, and can speak to Mizora, who is displeased at the outcome but does not otherwise punish Wyll for outfoxing her. Duke Ravengard then urges Wyll to find [Ansur](ansur.md), a legendary dragon said to sleep under the city, ready to defend it during its time of greatest need. If Duke Ravengard is unavailable or dead, the mission to find Ansur is given to the party by Counsellor Florrick (or her replacement [Cordula Eltan](cordula-eltan.md) if she is not rescued from [Wyrm's Rock Prison](../locations/wyrms-rock-prison.md)) some time after travelling to the [Lower City](../locations/lower-city.md).
 
-Ansur is in [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway), below the fortress' prison. The legendary [Balduran](https://bg3.wiki/wiki/Balduran) has prepared trials to test the mettle of adventurers before they may seek audience with Ansur. Wyll's upbringing proves valuable during these trials, and he can be consulted for possible solutions to them. With the trials completed, the party faces Ansur, yet all they find is the decayed corpse of the once-great wyrm. Reanimated, Ansur and [The Emperor](the-emperor.md) begin arguing, and it is revealed the mind flayer is none other than Balduran, turned illithid when he was captured near Moonrise Towers. Angered by Balduran's betrayal, Ansur attacks, forcing the party to put down the wyrm for good.
+Ansur is in [The Wyrmway](../locations/the-wyrmway.md), below the fortress' prison. The legendary [Balduran](../characters/balduran.md) has prepared trials to test the mettle of adventurers before they may seek audience with Ansur. Wyll's upbringing proves valuable during these trials, and he can be consulted for possible solutions to them. With the trials completed, the party faces Ansur, yet all they find is the decayed corpse of the once-great wyrm. Reanimated, Ansur and [The Emperor](the-emperor.md) begin arguing, and it is revealed the mind flayer is none other than Balduran, turned illithid when he was captured near Moonrise Towers. Angered by Balduran's betrayal, Ansur attacks, forcing the party to put down the wyrm for good.
 
 Ansur's fate can then be revealed to Ulder Ravengard, if alive. He proposes Wyll become a Grand Duke of the city, following his father's steps, to which Wyll can agree or decline. Regardless of the choice, Duke Ravengard pledges his support for the coming battle. If the Duke is dead, Wyll decides his future on his own following the battle with Ansur.
 
@@ -400,8 +400,8 @@ Either as an origin, or in the party as a companion, Wyll has unique interaction
 
 #### Act Three
 
-- [Blaze Elin](https://bg3.wiki/wiki/Elin)
-- [Edwynna Wallace](https://bg3.wiki/wiki/Edwynna)
+- [Blaze Elin](elin.md)
+- [Edwynna Wallace](edwynna.md)
 - [Duke Ravengard](ulder-ravengard.md)
 
 ### Speak with Dead
@@ -441,16 +441,16 @@ Either as an origin, or in the party as a companion, Wyll has unique interaction
 
 ## Related Literature
 
-- [A Father's Diary](https://bg3.wiki/wiki/A_Father's_Diary)
-- [Letter from Mizora](https://bg3.wiki/wiki/Letter_from_Mizora)
-- [Letter from Ulder Ravengard](https://bg3.wiki/wiki/Letter_from_Ulder_Ravengard)
+- [A Father's Diary](../items/books/a-fathers-diary.md)
+- [Letter from Mizora](../items/books/letter-from-mizora.md)
+- [Letter from Ulder Ravengard](../items/books/letter-from-ulder-ravengard.md)
 
 ## Related Quests
 
-- [Hunt the Devil](https://bg3.wiki/wiki/Hunt_the_Devil)
-- [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers)
-- [The Grand Duke](https://bg3.wiki/wiki/The_Grand_Duke)
-- [Wyrmway](https://bg3.wiki/wiki/Wyrmway)
+- [Hunt the Devil](../quests/hunt-the-devil.md)
+- [The Blade of Frontiers](../quests/the-blade-of-frontiers.md)
+- [The Grand Duke](../quests/the-grand-duke.md)
+- [Wyrmway](../quests/wyrmway.md)
 
 ## Loot
 
@@ -459,16 +459,16 @@ If Wyll is killed, then he has the same loot as his starting equipment except th
 ### Starting equipment
 
 - [Alchemy Pouch](../items/other/alchemy-pouch.md)
-- [Camp Supply Sack](https://bg3.wiki/wiki/Camp_Supply_Sack)
-- [Keychain](https://bg3.wiki/wiki/Keychain)
+- [Camp Supply Sack](../items/other/camp-supply-sack.md)
+- [Keychain](../items/other/keychain.md)
 - [Leather Boots](../equipment/footwear/leather-boots.md)
 - [Padded Armour](../equipment/armour/padded-armour.md)
 - [Potion of Healing](../items/consumables/potion-of-healing.md) x2
 - [Rapier](../equipment/weapons/rapier.md)
 - [Scroll of Revivify](../items/consumables/scroll-of-revivify.md)
-- [Wyll's Earthy Garb](https://bg3.wiki/wiki/Wyll's_Earthy_Garb)
-- [Wyll's Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
-- [Wyll's Underwear](https://bg3.wiki/wiki/Wyll's_Underwear)
+- [Wyll's Earthy Garb](../items/other/wylls-earthy-garb.md)
+- [Wyll's Tasteful Boots](../items/other/tasteful-boots.md)
+- [Wyll's Underwear](../items/other/wylls-underwear.md)
 
 ## Achievements
 
@@ -495,6 +495,6 @@ If Wyll is killed, then he has the same loot as his starting equipment except th
 15. ↑ Campsite, line spoken by Ulder Ravengard when talking to him with Wyll present after rescuing him.<br>*"My son, you sold your soul to save Baldur's Gate - and I cast you out for it."*
 16. ↑ It is possible to recruit both Karlach and Wyll while still preventing his fiendish transformation. In addition, evading Mizora's punishment while also having Karlach in the party has no known deleterious impact on Wyll's storyline or other aspects of gameplay. To accomplish this, Wyll must be [dead](../conditions/dead.md) immediately prior to every long rest after Wyll and Karlach's confrontation at camp; he may be [revived](../spells/level-3/revivify.md) every morning after, if desired. While Wyll is dead, Mizora does not confront him for his disobedience. This arguably tedious routine is no longer needed once the party progresses to [Act Two](../quests/acts/act-two.md). Upon first arriving in Act Two, Mizora is kidnapped and cannot transform him, even if the party returns to [Act One](../quests/acts/act-one.md) and takes a Long Rest there. After being rescued from the [Mind Flayer Colony](../locations/mind-flayer-colony.md), Mizora no longer moves to punish Wyll. If one wants Wyll dead before long resting, it is advisable to have him die from falling damage by, for example, jumping from a great height (more than once if needed). If he is killed by damage from another party member, intended or not, approval is lost.
 17. ↑ Mind Flayer Colony, lines spoken by Karlach if Mizora died and took Wyll's soul. <br>*"But he isn't dead, is he? He's a blob of tormented flesh in the Hells. And that's all he'll be - forever."*
-18. ↑ [Epilogue](https://bg3.wiki/wiki/Epilogue), lines spoken by Karlach during Withers' gathering if only she and Wyll ended up in Avernus by the end of the game. <br>*"War is a dirty business, soldier, it's been exactly how you think. But having Wyll around is being incredible. Fucker's even better at killing devils than yours truly. We don't have much time to chat, but just knowing he's there makes all the difference."*<br>or<br>*"Wish Wyll and I had more time to reminisce, but surviving Avernus is just non-stop. Still, having him there has been incredible. You really can get through anything with someone you love at your side."*
+18. ↑ [Epilogue](../quests/acts/epilogue.md), lines spoken by Karlach during Withers' gathering if only she and Wyll ended up in Avernus by the end of the game. <br>*"War is a dirty business, soldier, it's been exactly how you think. But having Wyll around is being incredible. Fucker's even better at killing devils than yours truly. We don't have much time to chat, but just knowing he's there makes all the difference."*<br>or<br>*"Wish Wyll and I had more time to reminisce, but surviving Avernus is just non-stop. Still, having him there has been incredible. You really can get through anything with someone you love at your side."*
 19. ↑ Dialogue file: [Companions/Wyll_Dead](https://dialog.moxifer.com/dialog/Companions/Wyll_Dead.html)
-20. ↑ Wyll is the subject of BG3 themed [Magic The Gathering](https://bg3.wiki/wiki/Magic_The_Gathering) cards
+20. ↑ Wyll is the subject of BG3 themed [Magic The Gathering](../unsorted/magic-the-gathering.md) cards

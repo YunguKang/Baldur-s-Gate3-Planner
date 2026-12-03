@@ -39,25 +39,25 @@ Female
 
 ### Faction
 
-[The Gur](https://bg3.wiki/wiki/Gur)
+[The Gur](../lore/gur.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Barbarian](https://bg3.wiki/wiki/Barbarian)
+[Barbarian](../classes/barbarian.md)
 
 - Balanced
 - Explorer
@@ -115,17 +115,17 @@ Female
 
 ## Features
 
-- [**Brutal Critical**](https://bg3.wiki/wiki/Brutal_Critical)You've trained to strike swift and true. When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), you roll an extra damage die as well as the normal additional critical die.
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Feral Instinct**](https://bg3.wiki/wiki/Feral_Instinct)You gain a +3 to Initiative and can't be Surprised.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of Fury**](https://bg3.wiki/wiki/Scar_of_Fury)Score a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) when your health is lower than 40%.
-- [**Scar of the Sand Eclipse**](https://bg3.wiki/wiki/Scar_of_the_Sand_Eclipse)Your attacks deal an additional 4d8 [Slashing](https://bg3.wiki/wiki/Slashing) damage when your hit points are at 20% or lower.
-- [**Scar of the Sirocco**](https://bg3.wiki/wiki/Scar_of_the_Sirocco)This character's attacks may apply Prone if its hit points are less that 90%.
-- [**Slay the Wicked**](https://bg3.wiki/wiki/Slay_the_Wicked_(Slashing))This weapon deals an additional 1d6 [Slashing](https://bg3.wiki/wiki/Slashing) damage against [Fiends](https://bg3.wiki/wiki/Fiend) and [Undead](https://bg3.wiki/wiki/Undead).
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Brutal Critical**](../features/passive/brutal-critical.md)You've trained to strike swift and true. When you land a [Critical Hit](../core-rules/critical-hit.md), you roll an extra damage die as well as the normal additional critical die.
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of Fury**](../features/passive/scar-of-fury.md)Score a [Critical Hit](../core-rules/critical-hit.md) when your health is lower than 40%.
+- [**Scar of the Sand Eclipse**](../features/passive/scar-of-the-sand-eclipse.md)Your attacks deal an additional 4d8 [Slashing](../core-rules/damage-types/slashing.md) damage when your hit points are at 20% or lower.
+- [**Scar of the Sirocco**](../features/passive/scar-of-the-sirocco.md)This character's attacks may apply Prone if its hit points are less that 90%.
+- [**Slay the Wicked**](../features/passive/slay-the-wicked-slashing.md)This weapon deals an additional 1d6 [Slashing](../core-rules/damage-types/slashing.md) damage against [Fiends](../races/fiend.md) and [Undead](../races/undead.md).
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Explorer Difficulty Stats
 
@@ -179,17 +179,17 @@ Female
 
 ## Features
 
-- [**Brutal Critical**](https://bg3.wiki/wiki/Brutal_Critical)You've trained to strike swift and true. When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), you roll an extra damage die as well as the normal additional critical die.
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Feral Instinct**](https://bg3.wiki/wiki/Feral_Instinct)You gain a +3 to Initiative and can't be Surprised.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of Fury**](https://bg3.wiki/wiki/Scar_of_Fury)Score a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) when your health is lower than 40%.
-- [**Scar of the Sand Eclipse**](https://bg3.wiki/wiki/Scar_of_the_Sand_Eclipse)Your attacks deal an additional 4d8 [Slashing](https://bg3.wiki/wiki/Slashing) damage when your hit points are at 20% or lower.
-- [**Scar of the Sirocco**](https://bg3.wiki/wiki/Scar_of_the_Sirocco)This character's attacks may apply Prone if its hit points are less that 90%.
-- [**Slay the Wicked**](https://bg3.wiki/wiki/Slay_the_Wicked_(Slashing))This weapon deals an additional 1d6 [Slashing](https://bg3.wiki/wiki/Slashing) damage against [Fiends](https://bg3.wiki/wiki/Fiend) and [Undead](https://bg3.wiki/wiki/Undead).
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Brutal Critical**](../features/passive/brutal-critical.md)You've trained to strike swift and true. When you land a [Critical Hit](../core-rules/critical-hit.md), you roll an extra damage die as well as the normal additional critical die.
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of Fury**](../features/passive/scar-of-fury.md)Score a [Critical Hit](../core-rules/critical-hit.md) when your health is lower than 40%.
+- [**Scar of the Sand Eclipse**](../features/passive/scar-of-the-sand-eclipse.md)Your attacks deal an additional 4d8 [Slashing](../core-rules/damage-types/slashing.md) damage when your hit points are at 20% or lower.
+- [**Scar of the Sirocco**](../features/passive/scar-of-the-sirocco.md)This character's attacks may apply Prone if its hit points are less that 90%.
+- [**Slay the Wicked**](../features/passive/slay-the-wicked-slashing.md)This weapon deals an additional 1d6 [Slashing](../core-rules/damage-types/slashing.md) damage against [Fiends](../races/fiend.md) and [Undead](../races/undead.md).
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Tactician Difficulty Stats
 
@@ -243,17 +243,17 @@ Female
 
 ## Features
 
-- [**Brutal Critical**](https://bg3.wiki/wiki/Brutal_Critical)You've trained to strike swift and true. When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), you roll an extra damage die as well as the normal additional critical die.
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Feral Instinct**](https://bg3.wiki/wiki/Feral_Instinct)You gain a +3 to Initiative and can't be Surprised.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of Fury**](https://bg3.wiki/wiki/Scar_of_Fury)Score a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) when your health is lower than 40%.
-- [**Scar of the Sand Eclipse**](https://bg3.wiki/wiki/Scar_of_the_Sand_Eclipse)Your attacks deal an additional 4d8 [Slashing](https://bg3.wiki/wiki/Slashing) damage when your hit points are at 20% or lower.
-- [**Scar of the Sirocco**](https://bg3.wiki/wiki/Scar_of_the_Sirocco)This character's attacks may apply Prone if its hit points are less that 90%.
-- [**Slay the Wicked**](https://bg3.wiki/wiki/Slay_the_Wicked_(Slashing))This weapon deals an additional 1d6 [Slashing](https://bg3.wiki/wiki/Slashing) damage against [Fiends](https://bg3.wiki/wiki/Fiend) and [Undead](https://bg3.wiki/wiki/Undead).
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Brutal Critical**](../features/passive/brutal-critical.md)You've trained to strike swift and true. When you land a [Critical Hit](../core-rules/critical-hit.md), you roll an extra damage die as well as the normal additional critical die.
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of Fury**](../features/passive/scar-of-fury.md)Score a [Critical Hit](../core-rules/critical-hit.md) when your health is lower than 40%.
+- [**Scar of the Sand Eclipse**](../features/passive/scar-of-the-sand-eclipse.md)Your attacks deal an additional 4d8 [Slashing](../core-rules/damage-types/slashing.md) damage when your hit points are at 20% or lower.
+- [**Scar of the Sirocco**](../features/passive/scar-of-the-sirocco.md)This character's attacks may apply Prone if its hit points are less that 90%.
+- [**Slay the Wicked**](../features/passive/slay-the-wicked-slashing.md)This weapon deals an additional 1d6 [Slashing](../core-rules/damage-types/slashing.md) damage against [Fiends](../races/fiend.md) and [Undead](../races/undead.md).
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Technical
 
@@ -277,7 +277,7 @@ Female
 
 `Wyr_GurHunter`
 
-**Ulma** is the [human](https://bg3.wiki/wiki/Human) leader of the [Gur](https://bg3.wiki/wiki/Gur). She is in the [Gur Camp](https://bg3.wiki/wiki/Gur_Camp) in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Ulma** is the [human](../races/human.md) leader of the [Gur](../lore/gur.md). She is in the [Gur Camp](../locations/gur-camp.md) in [Rivington](../locations/rivington.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ There's no greater or lesser, there's only evil. And it stands before me. „
 
@@ -285,47 +285,47 @@ Female
 
 ## Involvement
 
-**Ulma** is in the Gur Camp attending a funeral for the fallen from a recent assault on Cazador's palace. She leads the Gur, a group of monster hunters. Their children have been kidnapped by [Cazador's](https://bg3.wiki/wiki/Cazador_Szarr) spawns, and are camped in Rivington as they plan to mount a rescue or seek revenge. Ulma asks the party to help defeat Cazador and discover the fate of their abducted children.
+**Ulma** is in the Gur Camp attending a funeral for the fallen from a recent assault on Cazador's palace. She leads the Gur, a group of monster hunters. Their children have been kidnapped by [Cazador's](cazador-szarr.md) spawns, and are camped in Rivington as they plan to mount a rescue or seek revenge. Ulma asks the party to help defeat Cazador and discover the fate of their abducted children.
 
-Once Cazador is defeated, Ulma and the Gur move near the waypoint in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon). She thanks the party for their assistance and provides her support for the final battle if the ritual is not completed, or attack if it is.
+Once Cazador is defeated, Ulma and the Gur move near the waypoint in [Cazador's Dungeon](../locations/cazadors-dungeon.md). She thanks the party for their assistance and provides her support for the final battle if the ritual is not completed, or attack if it is.
 
-If [Astarion](https://bg3.wiki/wiki/Astarion) was turned in to [Gandrel](https://bg3.wiki/wiki/Gandrel) in [Act One](https://bg3.wiki/wiki/Act_One), then in [Act Three](https://bg3.wiki/wiki/Act_Three) Ulma and all her fellow Gur (except Gandrel) are dead.
+If [Astarion](astarion.md) was turned in to [Gandrel](gandrel.md) in [Act One](../quests/acts/act-one.md), then in [Act Three](../quests/acts/act-three.md) Ulma and all her fellow Gur (except Gandrel) are dead.
 
-If her corpse is communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead), she tells the party that the whole tribe was massacred by Cazador, who assaulted their camp to reclaim Astarion. She also provides some of the information that could otherwise be acquired through [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf) quest.
+If her corpse is communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md), she tells the party that the whole tribe was massacred by Cazador, who assaulted their camp to reclaim Astarion. She also provides some of the information that could otherwise be acquired through [The Pale Elf](../quests/the-pale-elf.md) quest.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [The Undead Bane](https://bg3.wiki/wiki/The_Undead_Bane)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [The Undead Bane](../equipment/weapons/the-undead-bane.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Rage](https://bg3.wiki/wiki/Rage) (Bonus Action + Rage Charge)
+[Rage](../features/actions/rage.md) (Bonus Action + Rage Charge)
 
 Deal **2** extra damage with melee and improvised weapons, and throwing.
 
-Gain [Resistance](https://bg3.wiki/wiki/Resistance) to physical damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+Gain [Resistance](../core-rules/resistances.md) to physical damage, and [Advantage](../core-rules/advantage.md) on Strength [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 - Range: Self
 
-[Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack) (Action) – [The Undead Bane](https://bg3.wiki/wiki/The_Undead_Bane)
+[Reckless Attack](../features/actions/reckless-attack.md) (Action) – [The Undead Bane](../equipment/weapons/the-undead-bane.md)
 
-Until your next turn, you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), but enemies also have advantage on attack rolls against you.
+Until your next turn, you have [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md), but enemies also have advantage on attack rolls against you.
 
 - Range: Normal weapon range
 
 ### Loot
 
-- [Camp Chest Key](https://bg3.wiki/wiki/Camp_Chest_Key)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
-- [The Undead Bane](https://bg3.wiki/wiki/The_Undead_Bane)
+- [Camp Chest Key](../items/other/camp-chest-key.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
+- [The Undead Bane](../equipment/weapons/the-undead-bane.md)
 
 ## Idle banter
 
-In the Gur camp, Ulma chats with [Dominica Arsetz](https://bg3.wiki/wiki/Dominica_Arsetz) and [Pumler Grejit](https://bg3.wiki/wiki/Pumler_Grejit):
+In the Gur camp, Ulma chats with [Dominica Arsetz](dominica-arsetz.md) and [Pumler Grejit](pumler-grejit.md):
 
 [1]
 
@@ -365,7 +365,7 @@ In the Gur camp, Ulma chats with [Dominica Arsetz](https://bg3.wiki/wiki/Dominic
 
 ## Speak with Dead
 
-Ulma's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) if she was killed by Cazador after Astarion was handed over to the Gur.
+Ulma's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md) if she was killed by Cazador after Astarion was handed over to the Gur.
 
 [2]
 
@@ -388,9 +388,9 @@ Ulma's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki
 
 ## Related quests
 
-- [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies)
-- [Investigate Cazador's Palace](https://bg3.wiki/wiki/Investigate_Cazador%27s_Palace)
-- [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+- [Gather Your Allies](../quests/gather-your-allies-quest.md)
+- [Investigate Cazador's Palace](../quests/investigate-cazadors-palace.md)
+- [The Pale Elf](../quests/the-pale-elf.md)
 
 ## Notes and references
 

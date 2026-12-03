@@ -35,29 +35,29 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Archer](https://bg3.wiki/wiki/Flaming_Fist_Archer)
+[Flaming Fist Archer](flaming-fist-archer.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -115,7 +115,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -169,7 +169,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -223,7 +223,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -247,7 +247,7 @@ Male
 
 `PLA_Tavern_Paladin`
 
-**Fist Recruit Ito** is a [human](https://bg3.wiki/wiki/Human) [ranger](https://bg3.wiki/wiki/Ranger) and a recruit of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He is on the [Risen Road](https://bg3.wiki/wiki/Risen_Road) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Fist Recruit Ito** is a [human](../races/human.md) [ranger](../classes/ranger.md) and a recruit of the [Flaming Fist](../lore/flaming-fist.md). He is on the [Risen Road](../locations/the-risen-road.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Gods, it's a furnace in here! „
 
@@ -255,7 +255,7 @@ Male
 
 ## Involvement
 
-Ito is at [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest), struggling to get inside the burning inn together with his fellow Fists - [Fist Recruit Aelis](https://bg3.wiki/wiki/Aelis_(Fist_Recruit)), [Fist Recruit Pavel](https://bg3.wiki/wiki/Pavel) and [Fist Recruit Tristan](https://bg3.wiki/wiki/Tristan), along with [Gauntlet Yeva](https://bg3.wiki/wiki/Yeva). They are trying to rescue [Counsellor Florrick](https://bg3.wiki/wiki/Florrick) and [Duke Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) who are said to be blocked inside the building.
+Ito is at [Waukeen's Rest](../locations/waukeens-rest.md), struggling to get inside the burning inn together with his fellow Fists - [Fist Recruit Aelis](aelis-fist-recruit.md), [Fist Recruit Pavel](pavel.md) and [Fist Recruit Tristan](tristan.md), along with [Gauntlet Yeva](yeva.md). They are trying to rescue [Counsellor Florrick](florrick.md) and [Duke Ravengard](ulder-ravengard.md) who are said to be blocked inside the building.
 
 If a party member helps the Fists to unblock the front door, Ito with the rest of the squad runs upstairs to the room where Florrick is trapped, and descends back after the counsellor’s fate is resolved.
 
@@ -265,20 +265,20 @@ If Florrick survives, Ito receives his orders (with the other Fists) to search f
 
 ### Attacks and actions
 
-[Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) (Action + Bonus Action + Level 1 Spell Slot)
+[Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Volley](https://bg3.wiki/wiki/Volley) (Action)
+[Volley](../features/actions/volley.md) (Action)
 
 Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
@@ -287,6 +287,6 @@ Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
 ### Loot
 
-- [Arrow of Fire](https://bg3.wiki/wiki/Arrow_of_Fire) - 2x (Tactician only)
-- [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Arrow of Fire](../items/consumables/arrow-of-fire.md) - 2x (Tactician only)
+- [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)

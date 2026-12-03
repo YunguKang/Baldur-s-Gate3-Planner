@@ -36,19 +36,19 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -202,76 +202,76 @@ Female
 
 `CHA_FL1_Bandit`
 
-**Cefrey** is one of the bandits raiding the [Overgrown Ruins](https://bg3.wiki/wiki/Overgrown_Ruins) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Cefrey** is one of the bandits raiding the [Overgrown Ruins](../locations/overgrown-ruins.md) in [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Cefrey is in the [Refectory](https://bg3.wiki/wiki/Refectory) inspecting the library for loot together with [Barton](https://bg3.wiki/wiki/Barton), [Haseid](https://bg3.wiki/wiki/Haseid), and [Torgga](https://bg3.wiki/wiki/Torgga), while [Mari](https://bg3.wiki/wiki/Mari) patrols the antechamber and [Andorn](https://bg3.wiki/wiki/Andorn) guards the Chapel Entrance. Cefrey and the others are instantly hostile to the party.
+Cefrey is in the [Refectory](https://bg3.wiki/wiki/Refectory) inspecting the library for loot together with [Barton](barton.md), [Haseid](haseid.md), and [Torgga](torgga.md), while [Mari](mari.md) patrols the antechamber and [Andorn](andorn.md) guards the Chapel Entrance. Cefrey and the others are instantly hostile to the party.
 
 ## Combat
 
 ### Attacks and actions
 
-[Burning Hands](https://bg3.wiki/wiki/Burning_Hands) (Action + Level 1 Spell Slot) – [Scroll of Burning Hands](https://bg3.wiki/wiki/Scroll_of_Burning_Hands)
+[Burning Hands](../spells/level-1/burning-hands.md) (Action + Level 1 Spell Slot) – [Scroll of Burning Hands](../items/consumables/scroll-of-burning-hands.md)
 
-Each flammable target is hit with 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Each flammable target is hit with 3d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 5 m (17 ft) Cone
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
 - Range: 18 m (60 ft)
 
-[Ice Knife](https://bg3.wiki/wiki/Ice_Knife) (Action + Level 1 Spell Slot)
+[Ice Knife](../spells/level-1/ice-knife.md) (Action + Level 1 Spell Slot)
 
-Throw a shard of ice that deals 1d10 [Piercing](https://bg3.wiki/wiki/Piercing) damage. It explodes and deals 2d6 [Cold](https://bg3.wiki/wiki/Cold) damage to anyone nearby. It leaves an [Ice](https://bg3.wiki/wiki/Ice) surface. On miss, the shard of ice still explodes.
+Throw a shard of ice that deals 1d10 [Piercing](../core-rules/damage-types/piercing.md) damage. It explodes and deals 2d6 [Cold](../core-rules/damage-types/cold.md) damage to anyone nearby. It leaves an [Ice](../core-rules/surfaces/ice.md) surface. On miss, the shard of ice still explodes.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Mage Armour](https://bg3.wiki/wiki/Mage_Armour) (Action + Level 1 Spell Slot)
+[Mage Armour](../spells/level-1/mage-armour.md) (Action + Level 1 Spell Slot)
 
-Surround an unarmoured creature in a protective magical force. Its [Armour Class](https://bg3.wiki/wiki/Armour_Class) increases to 13 + its [Dexterity modifier](https://bg3.wiki/wiki/Dexterity#Dexterity_modifier_chart).
+Surround an unarmoured creature in a protective magical force. Its [Armour Class](../core-rules/armour-class.md) increases to 13 + its [Dexterity modifier](../core-rules/abilities/dexterity.md).
 
-This effect does not stack with [Unarmoured Defence](https://bg3.wiki/wiki/Unarmoured_Defence).
+This effect does not stack with [Unarmoured Defence](../disambiguation/unarmoured-defence.md).
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) (Action)
+[Shocking Grasp](../spells/level-0/shocking-grasp.md) (Action)
 
-The target cannot use [Reactions](https://bg3.wiki/wiki/Reaction). This spell has [Advantage](https://bg3.wiki/wiki/Advantage) on creatures with metal [Armour](https://bg3.wiki/wiki/Armour).
+The target cannot use [Reactions](../core-rules/resources.md). This spell has [Advantage](../core-rules/advantage.md) on creatures with metal [Armour](../equipment/armour/armour.md).
 
 - Melee: 1.5 m (5 ft)
 
 ### Allies
 
-- [Barton](https://bg3.wiki/wiki/Barton)
-- [Haseid](https://bg3.wiki/wiki/Haseid)
-- [Mari](https://bg3.wiki/wiki/Mari)
-- [Torgga](https://bg3.wiki/wiki/Torgga)
+- [Barton](barton.md)
+- [Haseid](haseid.md)
+- [Mari](mari.md)
+- [Torgga](torgga.md)
 
 ### Loot
 
-- [Journey Through The Jungle](https://bg3.wiki/wiki/Journey_Through_The_Jungle)
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
-- [Scroll of Burning Hands](https://bg3.wiki/wiki/Scroll_of_Burning_Hands) (if unused)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Journey Through The Jungle](../items/books/journey-through-the-jungle.md)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
+- [Scroll of Burning Hands](../items/consumables/scroll-of-burning-hands.md) (if unused)
+- [Simple Robe](../equipment/armour/simple-robe.md)
 
 ## Related quests
 
-- [Explore the Ruins](https://bg3.wiki/wiki/Explore_the_Ruins)
+- [Explore the Ruins](../quests/explore-the-ruins.md)

@@ -162,9 +162,9 @@ Badger
 
 ## About badgers
 
-Badgers are burrowing beasts found throughout [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn), recognisable by their black-and-white striped fur and powerful digging claws.
+Badgers are burrowing beasts found throughout [Faerûn](../locations/faerun.md), recognisable by their black-and-white striped fur and powerful digging claws.
 
-Only one named badger appears in-game: [Postmaster Badger](https://bg3.wiki/wiki/Postmaster_Badger), who serves the [Harpers](https://bg3.wiki/wiki/Harpers) by training messenger rats to gather and relay information throughout [Baldur's Gate](../locations/baldurs-gate.md). Four dead badgers are near a mysterious hole in a ruined building at the [Rivington Campsite](../locations/campsite.md).
+Only one named badger appears in-game: [Postmaster Badger](postmaster-badger.md), who serves the [Harpers](../lore/harpers.md) by training messenger rats to gather and relay information throughout [Baldur's Gate](../locations/baldurs-gate.md). Four dead badgers are near a mysterious hole in a ruined building at the [Rivington Campsite](../locations/campsite.md).
 
 Druids can assume the form of a badger through [Wild Shape: Badger](../features/actions/wild-shape-badger.md).
 
@@ -172,13 +172,13 @@ Druids can assume the form of a badger through [Wild Shape: Badger](../features/
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Badger)) (Action)
+[Bite](../features/actions/bite-badger.md) (Action)
 
 Bite a target.
 
 - Melee: 1.5 m (5 ft)
 
-[Claws](https://bg3.wiki/wiki/Claws_(Badger)) (Action)
+[Claws](../features/actions/claws-badger.md) (Action)
 
 Lash out with deadly claws.
 
@@ -196,4 +196,4 @@ Burrow into the ground and emerge at the target position, possibly knocking near
 
 ## Notable badgers
 
-- [Postmaster Badger](https://bg3.wiki/wiki/Postmaster_Badger)
+- [Postmaster Badger](postmaster-badger.md)

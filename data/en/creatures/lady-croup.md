@@ -123,7 +123,7 @@ Female
 ## Features
 
 - [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
 - [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
@@ -188,7 +188,7 @@ Female
 ## Features
 
 - [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
 - [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
@@ -253,7 +253,7 @@ Female
 ## Features
 
 - [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Fast Hands**](../features/passive/fast-hands.md)Gain an extra [bonus action](../core-rules/resources.md).
 - [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
@@ -293,9 +293,9 @@ Female
 
 ### Act Three
 
-Croup is in the [Guildhall](https://bg3.wiki/wiki/Guildhall) during [Act Three](../quests/acts/act-three.md).
+Croup is in the [Guildhall](../locations/guildhall.md) during [Act Three](../quests/acts/act-three.md).
 
-Lady Croup can be summoned as an ally through [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) variant [Guildmaster Keene's Fixers](https://bg3.wiki/wiki/Guildmaster_Keene's_Fixers), if the party completes [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke) and sides with the Guild.
+Lady Croup can be summoned as an ally through [Gather Your Allies](../features/actions/gather-your-allies-class-action.md) variant [Guildmaster Keene's Fixers](../features/actions/guildmaster-keenes-fixers.md), if the party completes [Aid the Underduke](../quests/aid-the-underduke.md) and sides with the Guild.
 
 ## Combat
 
@@ -309,7 +309,7 @@ Inspire an ally to go beyond their capabilities with your performance. They can 
 
 [Blindness](../spells/level-2/blindness.md) (Action + Level 2 Spell Slot)
 
-[Blind](https://bg3.wiki/wiki/Blindness_(condition)) a creature. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md) and the foe attacks with [Disadvantage](../core-rules/advantage.md).
+[Blind](../conditions/blindness-condition.md) a creature. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md) and the foe attacks with [Disadvantage](../core-rules/advantage.md).
 
 - [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
@@ -352,4 +352,4 @@ You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the tar
 ## Notes and references
 
 1. ↑ Nine-Fingers' bodyguards all have the [Thief](../classes/subclasses/thief.md) Rogue passive feature [Fast Hands](../features/passive/fast-hands.md), even if they are not rogues.
-2. ↑ Don't mind the Lady's Court. Just a game we play - figuring how we'll kill you if you cross Nine-Fingers – [Lady Ague](https://bg3.wiki/wiki/Lady_Ague)
+2. ↑ Don't mind the Lady's Court. Just a game we play - figuring how we'll kill you if you cross Nine-Fingers – [Lady Ague](lady-ague.md)

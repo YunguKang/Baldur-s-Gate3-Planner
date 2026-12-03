@@ -40,25 +40,25 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 - Balanced
 - Explorer
@@ -116,7 +116,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -170,7 +170,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -224,7 +224,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -248,7 +248,7 @@ Female
 
 `FOR_DeathOfATrueSoul_Novice`
 
-**Brynna** is a novice of the [Absolute](https://bg3.wiki/wiki/Absolute). She is searching the Wilderness for survivors of the Nautiloid Wreck alongside her fellow believers [Edowin](https://bg3.wiki/wiki/Edowin) and [Andrick](https://bg3.wiki/wiki/Andrick).
+**Brynna** is a novice of the [Absolute](../unsorted/absolute.md). She is searching the Wilderness for survivors of the Nautiloid Wreck alongside her fellow believers [Edowin](edowin.md) and [Andrick](andrick.md).
 
 > “ You're a True Soul. You can't die. **Please** stay with us. „
 
@@ -258,9 +258,9 @@ Female
 
 ### Act One
 
-Brynna can be found in the [Forest](https://bg3.wiki/wiki/Forest) at X: 139 Y: 446 worrying over [Edowin](https://bg3.wiki/wiki/Edowin), who is dying from the wounds sustained from an [Owlbear](https://bg3.wiki/wiki/Owlbear) attack. She is more suspicious than her brother, [Andrick](https://bg3.wiki/wiki/Andrick), should the party try to help.
+Brynna can be found in the [Forest](../locations/forest.md) at X: 139 Y: 446 worrying over [Edowin](edowin.md), who is dying from the wounds sustained from an [Owlbear](owlbear.md) attack. She is more suspicious than her brother, [Andrick](andrick.md), should the party try to help.
 
-Brynna has been tasked with looking for survivors of the Nautiloid Wreck. If the interacting party member reveals that they are those survivors, or are not followers of the Absolute, she and her brother become hostile. If they pass a [Skill Check](https://bg3.wiki/wiki/Skill_Check) involving [Medicine](https://bg3.wiki/wiki/Medicine) or [Illithid Persuasion](https://bg3.wiki/wiki/Illithid_Persuasion), Brynna and her brother do not attack:
+Brynna has been tasked with looking for survivors of the Nautiloid Wreck. If the interacting party member reveals that they are those survivors, or are not followers of the Absolute, she and her brother become hostile. If they pass a [Skill Check](https://bg3.wiki/wiki/Skill_Check) involving [Medicine](../core-rules/skills/medicine.md) or [Illithid Persuasion](../features/illithid-powers/illithid-persuasion.md), Brynna and her brother do not attack:
 
 [1]
 
@@ -270,7 +270,7 @@ Brynna has been tasked with looking for survivors of the Nautiloid Wreck. If the
 - [ILLITHID] [WISDOM] I will go where I wish. (DC 10)
 - Don't you recognise a True Soul when you see one?
 
-If the interacting party member does not reveal their true allegiance, the siblings ask what they should do next. They can be convinced to continue searching for the survivors, to leave for the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp), or to seek out the owlbear that attacked them. If they are told to seek out the owlbear, they head towards the cave where it can be found and go in. Inside, they hesitate before reaching the den, and the party can convince them to press forward:
+If the interacting party member does not reveal their true allegiance, the siblings ask what they should do next. They can be convinced to continue searching for the survivors, to leave for the [Goblin Camp](../locations/goblin-camp.md), or to seek out the owlbear that attacked them. If they are told to seek out the owlbear, they head towards the cave where it can be found and go in. Inside, they hesitate before reaching the den, and the party can convince them to press forward:
 
 [2]
 
@@ -283,17 +283,17 @@ If the interacting party member does not reveal their true allegiance, the sibli
 - [BERSERKER] [INTIMIDATION] It killed your brother. FORGET FEAR. **CHOOSE FURY.** (DC 10)
 - [BARBARIAN] [INTIMIDATION] Be sure. **Attack.** (DC 10)
 
-As long as the situation is resolved peacefully, the party are rewarded 70 [Experience](https://bg3.wiki/wiki/Experience). Brynna can be a useful ally against the owlbear, and if she survives she can be told alongside Andrick to continue their search for survivors of the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) or return to the Goblin Camp.
+As long as the situation is resolved peacefully, the party are rewarded 70 [Experience](../core-rules/experience.md). Brynna can be a useful ally against the owlbear, and if she survives she can be told alongside Andrick to continue their search for survivors of the [Nautiloid](../locations/nautiloid.md) or return to the Goblin Camp.
 
-In the Goblin Camp, Brynna informs the party they have not yet found the weapon they are searching for, and comments on her unusual allies. She turns hostile with the rest of the camp if a party member attacks the leaders in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum), before or after the raid on the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove).
+In the Goblin Camp, Brynna informs the party they have not yet found the weapon they are searching for, and comments on her unusual allies. She turns hostile with the rest of the camp if a party member attacks the leaders in the [Shattered Sanctum](../locations/shattered-sanctum.md), before or after the raid on the [Emerald Grove](../locations/emerald-grove.md).
 
-Killing both Brynna and Andrick after connecting minds with dying Edowin gains [Reuniting Friends](https://bg3.wiki/wiki/Haunted_One#Reuniting_Friends) for the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)).
+Killing both Brynna and Andrick after connecting minds with dying Edowin gains [Reuniting Friends](../backgrounds/haunted-one.md) for the [Dark Urge](the-dark-urge-origin.md).
 
-Brynna and Andrick's survival is not necessary for the recruitment of the [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub); as long as its mother is dead, it appears at the Goblin Camp following the next Long Rest.
+Brynna and Andrick's survival is not necessary for the recruitment of the [Owlbear Cub](owlbear-cub.md); as long as its mother is dead, it appears at the Goblin Camp following the next Long Rest.
 
 ## Companion approval
 
-When meeting Brynna and Andrick over the dying Edowin in the [Forest](https://bg3.wiki/wiki/Forest):
+When meeting Brynna and Andrick over the dying Edowin in the [Forest](../locations/forest.md):
 
 - *I'm* a survivor of that crash. Looks like you found me. +1
 - You need to find the beast and avenge your brother. +1 +1
@@ -305,40 +305,40 @@ When meeting Brynna and Andrick over the dying Edowin in the [Forest](https://bg
 
 ### Attacks and actions
 
-[Command: Halt](https://bg3.wiki/wiki/Command:_Halt) (Action + Level 1 Spell Slot)
+[Command: Halt](../spells/level-1/command-halt.md) (Action + Level 1 Spell Slot)
 
 Command a creature to halt, preventing it from moving or taking any type of action.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Healing Word](https://bg3.wiki/wiki/Healing_Word) (Bonus Action + Level 1 Spell Slot)
+[Healing Word](../spells/level-1/healing-word.md) (Bonus Action + Level 1 Spell Slot)
 
 Heal a creature you can see.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Mace](https://bg3.wiki/wiki/Mace)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Mace](../equipment/weapons/mace.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) (Action)
+[Sacred Flame](../spells/level-0/sacred-flame.md) (Action)
 
 Engulf a target in a flame-like radiance.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Mace](https://bg3.wiki/wiki/Mace)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Mace](../equipment/weapons/mace.md)
 
 ## Speak with Dead
 
-Brynna can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Brynna can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [3]
 

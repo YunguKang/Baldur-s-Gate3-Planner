@@ -31,21 +31,21 @@ wiki_categories:
 
 ### Faction
 
-[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+[Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Wolf](https://bg3.wiki/wiki/Wolf)
+[Wolf](../races/wolf.md)
 
 - Balanced
 - Explorer
@@ -99,8 +99,8 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Explorer Difficulty Stats
 
@@ -150,8 +150,8 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Tactician Difficulty Stats
 
@@ -201,9 +201,9 @@ wiki_categories:
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Technical
 
@@ -219,7 +219,7 @@ wiki_categories:
 
 `CRE_Githyanki_Captain_Wolf`
 
-**Ur'uth** is a [wolf](https://bg3.wiki/wiki/Wolf) in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Ur'uth** is a [wolf](../races/wolf.md) in [Crèche Y'llek](../locations/creche-yllek.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Once ate a dwarf, armour and all. Took me a whole tenday to pass him. „
 
@@ -229,23 +229,23 @@ wiki_categories:
 
 ### Act One
 
-Ur'uth stands beside [Kith'rak Therezzyn](https://bg3.wiki/wiki/Therezzyn) in the [Captain's Quarters](https://bg3.wiki/wiki/Captain%27s_Quarters), along with another wolf [D'hak](https://bg3.wiki/wiki/D%27hak), feasting on the corpses of Mahrin and Burrock, ill-fated followers of the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute).
+Ur'uth stands beside [Kith'rak Therezzyn](therezzyn.md) in the [Captain's Quarters](https://bg3.wiki/wiki/Captain's_Quarters), along with another wolf [D'hak](dhak.md), feasting on the corpses of Mahrin and Burrock, ill-fated followers of the [Cult of the Absolute](../unsorted/absolute.md).
 
-Ur'uth can be spoken to using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals). The party can learn that both wolves are discontent with Therezzyn's habit of feeding them victims still in their armour.
+Ur'uth can be spoken to using [Speak with Animals](../spells/level-1/speak-with-animals.md). The party can learn that both wolves are discontent with Therezzyn's habit of feeding them victims still in their armour.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Dire_Wolf)) (Action)
+[Bite](../features/actions/bite-dire-wolf.md) (Action)
 
 Bite a target.
 
 - Melee: 1.5 m (5 ft)
 
-[Exposing Bite](https://bg3.wiki/wiki/Exposing_Bite) (Action)
+[Exposing Bite](../features/actions/exposing-bite.md) (Action)
 
-Nip at a target and distract it. If your attack hits, the next attack against the target from within 2 m (7 ft) will be a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit).
+Nip at a target and distract it. If your attack hits, the next attack against the target from within 2 m (7 ft) will be a [Critical Hit](../core-rules/critical-hit.md).
 
 - Melee: 1.5 m (5 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)

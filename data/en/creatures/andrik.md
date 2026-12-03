@@ -36,17 +36,17 @@ wiki_categories:
 
 ### Faction
 
-[Gur](https://bg3.wiki/wiki/Gur)
+[Gur](../lore/gur.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
@@ -108,13 +108,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Eternally Bound**](https://bg3.wiki/wiki/Eternally_Bound)Immune to all damage
+- [**Eternally Bound**](../conditions/eternally-bound.md)Immune to all damage
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Explorer Difficulty Stats
 
@@ -168,13 +168,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Eternally Bound**](https://bg3.wiki/wiki/Eternally_Bound)Immune to all damage
+- [**Eternally Bound**](../conditions/eternally-bound.md)Immune to all damage
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Tactician Difficulty Stats
 
@@ -228,13 +228,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Eternally Bound**](https://bg3.wiki/wiki/Eternally_Bound)Immune to all damage
+- [**Eternally Bound**](../conditions/eternally-bound.md)Immune to all damage
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Technical
 
@@ -258,7 +258,7 @@ wiki_categories:
 
 `None`
 
-**Andrik** is an Undead Vampire Spawn imprisoned in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon). He is one of the children recently kidnapped from the [Gur](https://bg3.wiki/wiki/Gur) by [Astarion](https://bg3.wiki/wiki/Astarion) and forcibly turned into a vampire spawn.
+**Andrik** is an Undead Vampire Spawn imprisoned in [Cazador's Dungeon](../locations/cazadors-dungeon.md). He is one of the children recently kidnapped from the [Gur](../lore/gur.md) by [Astarion](astarion.md) and forcibly turned into a vampire spawn.
 
 > “ I feel cold. I've never felt so cold. „
 
@@ -268,37 +268,37 @@ wiki_categories:
 
 ### Act Three
 
-Andrik is in a prison containing Vampire spawn children in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon). Like [Chessa](https://bg3.wiki/wiki/Chessa), Astarion can either consume Andrik or set him free after defeating [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr).
+Andrik is in a prison containing Vampire spawn children in [Cazador's Dungeon](../locations/cazadors-dungeon.md). Like [Chessa](chessa.md), Astarion can either consume Andrik or set him free after defeating [Cazador Szarr](cazador-szarr.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Vampire_Spawn)) (Action)
+[Bite](../features/actions/bite-vampire-spawn.md) (Action)
 
-Sink your fangs into a target and [Sap](https://bg3.wiki/wiki/Blood-Sapped) its blood.
+Sink your fangs into a target and [Sap](../conditions/blood-sapped.md) its blood.
 
 Subsequent attacks that sap blood will further reduce the target's maximum hit points.
 
 - Melee: 1.5 m (5 ft)
 
-[Claws](https://bg3.wiki/wiki/Claws_(action)) (Action)
+[Claws](../features/actions/claws-action.md) (Action)
 
 Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Vampire_Spawn)) (Action)
+[Multiattack](../features/actions/multiattack-vampire-spawn.md) (Action)
 
-Aim multiple attacks at a target. Each attack deals 2d4 [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+Aim multiple attacks at a target. Each attack deals 2d4 [Slashing](../core-rules/damage-types/slashing.md) damage.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
 ## Related Quests
 
-- [Call of the Blood](https://bg3.wiki/wiki/Call_of_the_Blood)
-- [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+- [Call of the Blood](../quests/call-of-the-blood.md)
+- [The Pale Elf](../quests/the-pale-elf.md)
 
 ## Idle banter
 

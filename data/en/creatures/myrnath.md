@@ -40,15 +40,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
@@ -102,13 +102,13 @@ Male
 
 ## Conditions
 
-- [**Under Operation**](https://bg3.wiki/wiki/Under_Operation)Target cannot move or speak.
+- [**Under Operation**](../conditions/under-operation.md)Target cannot move or speak.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -154,13 +154,13 @@ Male
 
 ## Conditions
 
-- [**Under Operation**](https://bg3.wiki/wiki/Under_Operation)Target cannot move or speak.
+- [**Under Operation**](../conditions/under-operation.md)Target cannot move or speak.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -206,13 +206,13 @@ Male
 
 ## Conditions
 
-- [**Under Operation**](https://bg3.wiki/wiki/Under_Operation)Target cannot move or speak.
+- [**Under Operation**](../conditions/under-operation.md)Target cannot move or speak.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -242,21 +242,21 @@ Male
 
 `Elf_Commoner`
 
-**Myrnath** is a victim of the [mind flayers](https://bg3.wiki/wiki/Mind_flayers) during the [Prologue](https://bg3.wiki/wiki/Prologue). His body hosts an [intellect devourer](https://bg3.wiki/wiki/Intellect_Devourer) named [Us](https://bg3.wiki/wiki/Us).
+**Myrnath** is a victim of the [mind flayers](https://bg3.wiki/wiki/Mind_flayers) during the [Prologue](../quests/escape-the-nautiloid.md). His body hosts an [intellect devourer](intellect-devourer.md) named [Us](us.md).
 
 ## Involvement
 
 ### Prologue
 
-> See also: [Us](https://bg3.wiki/wiki/Us#Prologue)
+> See also: [Us](us.md)
 
-Myrnath is aboard the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) and is on an upper ledge next to a collection of [brain jars](https://bg3.wiki/wiki/Brain_Jar), mind sanctuaries, and [tentacle aquariums](https://bg3.wiki/wiki/Tentacle_Aquarium). Upon entering the room he is in, Myrnath seemingly calls out to the player character, asking them to "help us". If approached, it is quickly revealed that a psionic presence – rather than Myrnath – is communicating with the player character via telepathy. Investigating further reveals that Myrnath's skull has been partially removed. His exposed quivering brain is a newborn intellect devourer.
+Myrnath is aboard the [Nautiloid](../locations/nautiloid.md) and is on an upper ledge next to a collection of [brain jars](../world/brain-jar.md), mind sanctuaries, and [tentacle aquariums](../world/tentacle-aquarium.md). Upon entering the room he is in, Myrnath seemingly calls out to the player character, asking them to "help us". If approached, it is quickly revealed that a psionic presence – rather than Myrnath – is communicating with the player character via telepathy. Investigating further reveals that Myrnath's skull has been partially removed. His exposed quivering brain is a newborn intellect devourer.
 
 Myrnath cannot be saved or spoken with. If Us is freed or killed, Myrnath dies; if Myrnath dies before Us is freed, Us dies as well.
 
 ## Related quests
 
-- [Escape the Nautiloid](https://bg3.wiki/wiki/Escape_the_Nautiloid)
+- [Escape the Nautiloid](../quests/escape-the-nautiloid.md)
 
 ## Idle banter
 

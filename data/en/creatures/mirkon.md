@@ -43,21 +43,21 @@ Male
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -107,8 +107,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Explorer Difficulty Stats
 
@@ -154,12 +154,12 @@ Male
 
 ## Conditions
 
-- [**Difficulty: Explorer**](https://bg3.wiki/wiki/Difficulty:_Explorer_(allied_NPC))+50% hp, cannot be moved by any external force.
+- [**Difficulty: Explorer**](../conditions/difficulty-explorer-allied-npc.md)+50% hp, cannot be moved by any external force.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Tactician Difficulty Stats
 
@@ -205,8 +205,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Technical
 
@@ -226,39 +226,39 @@ Male
 
 `DEN_Kid`
 
-**Mirkon** is a tiefling child near the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove). He is listening to a mysterious song.
+**Mirkon** is a tiefling child near the [Emerald Grove](../locations/emerald-grove.md). He is listening to a mysterious song.
 
 > “ No, no. It's just a bit of water. I only want to listen. Just a little closer... Yes, everything's gonna be fine... once I get there... „
 
-— Mirkon, entranced by [harpies](https://bg3.wiki/wiki/Harpy)
+— Mirkon, entranced by [harpies](../races/harpy.md)
 
 ## Involvement
 
 ### Act One
 
-Mirkon is in a strange trance at the [Secluded Cove](https://bg3.wiki/wiki/Secluded_Cove) near the Emerald Grove, and is central to the quest [Investigate the Beach](https://bg3.wiki/wiki/Investigate_the_Beach).
+Mirkon is in a strange trance at the [Secluded Cove](../locations/secluded-cove.md) near the Emerald Grove, and is central to the quest [Investigate the Beach](../quests/investigate-the-beach.md).
 
-Exploring the beach or speaking to Mirkon reveals several [harpies](https://bg3.wiki/wiki/Harpy_(creature)) as the source of the alluring song. If a [Rogue](https://bg3.wiki/wiki/Rogue) party member steals from him (DC 5 [Sleight of Hands](https://bg3.wiki/wiki/Sleight_of_Hands) [Check](https://bg3.wiki/wiki/Ability_check)) while he is charmed by the song and before the conflict begins, party members with the [Criminal](https://bg3.wiki/wiki/Criminal) background receive [The Allure of Coin](https://bg3.wiki/wiki/Criminal#The_Allure_of_Coin) inspiration.
+Exploring the beach or speaking to Mirkon reveals several [harpies](harpy-creature.md) as the source of the alluring song. If a [Rogue](../classes/rogue.md) party member steals from him (DC 5 [Sleight of Hands](https://bg3.wiki/wiki/Sleight_of_Hands) [Check](../core-rules/abilities.md)) while he is charmed by the song and before the conflict begins, party members with the [Criminal](../backgrounds/criminal.md) background receive [The Allure of Coin](../backgrounds/criminal.md) inspiration.
 
-Upon approaching a bit closer, the harpies attack the party. If Mirkon survives the encounter, he provides the password to the [Tiefling Hideout](https://bg3.wiki/wiki/Tiefling_Hideout) and tells the party to visit [Mol](https://bg3.wiki/wiki/Mol). This grants the [Slaying the Piper](https://bg3.wiki/wiki/Urchin#Slaying_the_Piper) inspiration to party members with the [Urchin](https://bg3.wiki/wiki/Urchin) background, and the [Protector of the Small](https://bg3.wiki/wiki/Folk_Hero#Protector_of_the_Small) inspiration to party members with the [Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background. The inspirations [The Allure of Coin](https://bg3.wiki/wiki/Criminal#The_Allure_of_Coin) and [Slaying the Piper](https://bg3.wiki/wiki/Urchin#Slaying_the_Piper) are mutually exclusive.
+Upon approaching a bit closer, the harpies attack the party. If Mirkon survives the encounter, he provides the password to the [Tiefling Hideout](../locations/tiefling-hideout.md) and tells the party to visit [Mol](mol.md). This grants the [Slaying the Piper](../backgrounds/urchin.md) inspiration to party members with the [Urchin](../backgrounds/urchin.md) background, and the [Protector of the Small](../backgrounds/folk-hero.md) inspiration to party members with the [Folk Hero](../backgrounds/folk-hero.md) background. The inspirations [The Allure of Coin](../backgrounds/criminal.md) and [Slaying the Piper](../backgrounds/urchin.md) are mutually exclusive.
 
 Multiple triggers can cause Mirkon's death. If any are activated, he is killed by the harpies and his corpse is left in their nest. Known causes include:
 
 - Using a Long Rest after entering Mirkon's range on the beach
-- Killing the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) leaders
-- Betraying [Minthara](https://bg3.wiki/wiki/Minthara) after luring her to the Grove
+- Killing the [Goblin Camp](../locations/goblin-camp.md) leaders
+- Betraying [Minthara](minthara.md) after luring her to the Grove
 
 ### Act Two
 
-If [Rolan](https://bg3.wiki/wiki/Rolan) is persuaded to stay with the tiefling refugees, Mirkon moves to the room near the bar of [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) and chats with Harper [Bor](https://bg3.wiki/wiki/Bor).
+If [Rolan](rolan.md) is persuaded to stay with the tiefling refugees, Mirkon moves to the room near the bar of [Last Light Inn](../locations/last-light-inn.md) and chats with Harper [Bor](bor.md).
 
 ### Act Three
 
-Mirkon moves with [Mattis](https://bg3.wiki/wiki/Mattis) near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn) in [Rivington](https://bg3.wiki/wiki/Rivington).
+Mirkon moves with [Mattis](mattis.md) near the [Requisitioned Barn](../locations/requisitioned-barn.md) in [Rivington](../locations/rivington.md).
 
 ## Idle banter
 
-In [Act Two](https://bg3.wiki/wiki/Act_Two) inside the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn).
+In [Act Two](../quests/acts/act-two.md) inside the [Last Light Inn](../locations/last-light-inn.md).
 
 [1]
 
@@ -274,7 +274,7 @@ In [Act Two](https://bg3.wiki/wiki/Act_Two) inside the [Last Light Inn](https://
 [1]
 
 -
-  - **Mirkon**: I really want to win the treasure hunt. [Ide](https://bg3.wiki/wiki/Ide) *always* wins.
+  - **Mirkon**: I really want to win the treasure hunt. [Ide](ide.md) *always* wins.
 -
   - **Bor**: Well, my coin is on you. Just do your best, all right?
 -
@@ -291,11 +291,11 @@ In [Act Two](https://bg3.wiki/wiki/Act_Two) inside the [Last Light Inn](https://
 
 ## Related literature
 
-- [Mirkon's Story](https://bg3.wiki/wiki/Mirkon%27s_Story)
+- [Mirkon's Story](../items/books/mirkons-story.md)
 
 ## Related quests
 
-- [Investigate the Beach](https://bg3.wiki/wiki/Investigate_the_Beach)
+- [Investigate the Beach](../quests/investigate-the-beach.md)
 
 ## Quotes
 

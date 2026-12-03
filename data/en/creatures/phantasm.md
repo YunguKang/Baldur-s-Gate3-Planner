@@ -37,11 +37,11 @@ wiki_categories:
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Cloaker](https://bg3.wiki/wiki/Cloaker)
+[Cloaker](../races/cloaker.md)
 
 - Balanced
 - Explorer
@@ -91,8 +91,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
 
 ## Explorer Difficulty Stats
 
@@ -138,8 +138,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
 
 ## Tactician Difficulty Stats
 
@@ -185,10 +185,10 @@ wiki_categories:
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
 
 ## Technical
 
@@ -204,28 +204,28 @@ wiki_categories:
 
 `Cloaker_Phantasm`
 
-**Phantasms** are summoned by [Cloakers](https://bg3.wiki/wiki/Cloaker_(creature)). Although they have half the [hit points](https://bg3.wiki/wiki/Hit_points) as their summoner, Phantasms share similar stats, resistances, and immunities. Phantasms can only attack with their [Moan](https://bg3.wiki/wiki/Moan) ability and lack any passive features. All Phantasms disappear when their summoner is killed or banished.
+**Phantasms** are summoned by [Cloakers](cloaker-creature.md). Although they have half the [hit points](../core-rules/hit-points.md) as their summoner, Phantasms share similar stats, resistances, and immunities. Phantasms can only attack with their [Moan](../features/actions/moan.md) ability and lack any passive features. All Phantasms disappear when their summoner is killed or banished.
 
 ## Involvement
 
 ### Act Two
 
-Phantasms can be encountered when a Cloaker is present. In the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar), a Cloaker is waiting in ambush at X: -819 Y: -867.
+Phantasms can be encountered when a Cloaker is present. In the [Gauntlet of Shar](../locations/gauntlet-of-shar.md), a Cloaker is waiting in ambush at X: -819 Y: -867.
 
 ## Combat
 
 ### Attacks and actions
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Moan](https://bg3.wiki/wiki/Moan) (Action)
+[Moan](../features/actions/moan.md) (Action)
 
 Produce a piercing moan and Frighten nearby creatures.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 4 m (13 ft) Radius

@@ -39,21 +39,21 @@ Male
 
 ### Family
 
-[Mayrina](https://bg3.wiki/wiki/Mayrina) (wife)
+[Mayrina](mayrina.md) (wife)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Zombie](https://bg3.wiki/wiki/Zombie)
+[Zombie](../races/zombie.md)
 
 - Balanced
 - Tactician
@@ -110,13 +110,13 @@ Male
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Undead Fortitude**](../features/passive/undead-fortitude.md)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Tactician Difficulty Stats
 
@@ -170,13 +170,13 @@ Male
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Undead Fortitude**](../features/passive/undead-fortitude.md)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Technical
 
@@ -222,33 +222,33 @@ Male
 
 `None`
 
-**Connor Vinderblad** is the deceased husband of [Mayrina](https://bg3.wiki/wiki/Mayrina) and is in a coffin behind the [Riverside Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse).
+**Connor Vinderblad** is the deceased husband of [Mayrina](mayrina.md) and is in a coffin behind the [Riverside Teahouse](../locations/sunlit-wetlands.md).
 
 > “ Arrrgh. Ma... *Ack...* Maaay... „
 
-— Connor Vinderblad, attempting to pronounce [Mayrina](https://bg3.wiki/wiki/Mayrina)
+— Connor Vinderblad, attempting to pronounce [Mayrina](mayrina.md)
 
 ## Involvement
 
 ### Act One
 
-Connor's untimely death drove [Mayrina](https://bg3.wiki/wiki/Mayrina) to seek help from the hag [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel), who created a special magic wand to "bring back" Connor in exchange for Mayrina's unborn child. Upon defeating Ethel, the party can take the wand [Bitter Divorce](https://bg3.wiki/wiki/Bitter_Divorce) and use it on Connor's corpse behind the teahouse (which is [Tied Down](https://bg3.wiki/wiki/Tied_Down)). If she survives, Mayrina is horrified to see that, contrary to her expectations, Connor is not resurrected as his former self, but only reanimated as an undead zombie. The party can either give the wand to Mayrina or keep it for themselves. If kept, it transformes to [Second Marriage](https://bg3.wiki/wiki/Second_Marriage) and can summon Connor at any time. If Mayrina is surrendered to Ethel, then using the wand on Connor's corpse resurrects him as a hostile entity.
+Connor's untimely death drove [Mayrina](mayrina.md) to seek help from the hag [Auntie Ethel](auntie-ethel.md), who created a special magic wand to "bring back" Connor in exchange for Mayrina's unborn child. Upon defeating Ethel, the party can take the wand [Bitter Divorce](../items/other/bitter-divorce.md) and use it on Connor's corpse behind the teahouse (which is [Tied Down](../conditions/tied-down.md)). If she survives, Mayrina is horrified to see that, contrary to her expectations, Connor is not resurrected as his former self, but only reanimated as an undead zombie. The party can either give the wand to Mayrina or keep it for themselves. If kept, it transformes to [Second Marriage](../items/other/second-marriage.md) and can summon Connor at any time. If Mayrina is surrendered to Ethel, then using the wand on Connor's corpse resurrects him as a hostile entity.
 
 If Bitter Divorce is used on Connor's corpse without going through the dialogue with Mayrina, Connor comes back to life with 1 HP, and after a short cut-scene becomes hostile. Killing Connor yields no experience and causes Bitter Divorce to disappear from the party's inventory. Bitter Divorce can be dropped before killing Connor and picked up again after the fight to avoid this.
 
 ### Act Three
 
-If Bitter Divorce is given to Mayrina in [Act One](https://bg3.wiki/wiki/Act_One), Connor jouneys with Mayrina to [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place). Otherwise if Bitter Divorce is kept, Mayrina reacts to Connor being summoned nearby.
+If Bitter Divorce is given to Mayrina in [Act One](../quests/acts/act-one.md), Connor jouneys with Mayrina to [Old Garlow's Place](../locations/old-garlows-place.md). Otherwise if Bitter Divorce is kept, Mayrina reacts to Connor being summoned nearby.
 
 ## Combat
 
-Connor's [Undead](https://bg3.wiki/wiki/Undead) form can be summoned using the wand [Second Marriage](https://bg3.wiki/wiki/Second_Marriage). Having only a basic unarmed attack, his offensive capability is limited, but his low AC leads enemies to target him. Combined with [Undead Fortitude](https://bg3.wiki/wiki/Undead_Fortitude) preventing one killing blow, he can reliably waste at least two enemy actions.
+Connor's [Undead](../races/undead.md) form can be summoned using the wand [Second Marriage](../items/other/second-marriage.md). Having only a basic unarmed attack, his offensive capability is limited, but his low AC leads enemies to target him. Combined with [Undead Fortitude](../features/passive/undead-fortitude.md) preventing one killing blow, he can reliably waste at least two enemy actions.
 
-Connor is permanently afflicted with the [Stench](https://bg3.wiki/wiki/Stench_(condition)) condition (labeled as 'smelly' in-game), which is unique to Connor and makes him smell bad.
+Connor is permanently afflicted with the [Stench](../conditions/stench-condition.md) condition (labeled as 'smelly' in-game), which is unique to Connor and makes him smell bad.
 
 ### Attacks and actions
 
-[Slam](https://bg3.wiki/wiki/Slam_(Zombie)) (Action)
+[Slam](../features/actions/slam-zombie.md) (Action)
 
 Hit a target with your bare fists.
 
@@ -256,9 +256,9 @@ Hit a target with your bare fists.
 
 ## Notes
 
-- It is not possible to use [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on Connor.
+- It is not possible to use [Speak with Dead](../spells/level-3/speak-with-dead.md) on Connor.
 - Connor's body can be picked up and stored at the camp.
-- After first summoning Connor with [Bitter Divorce](https://bg3.wiki/wiki/Bitter_Divorce), the wand transforms to [Second Marriage](https://bg3.wiki/wiki/Second_Marriage). Connor can be later summoned an unlimited number of times with the updated wand, even if he is killed.
+- After first summoning Connor with [Bitter Divorce](../items/other/bitter-divorce.md), the wand transforms to [Second Marriage](../items/other/second-marriage.md). Connor can be later summoned an unlimited number of times with the updated wand, even if he is killed.
 
 ## Bugs
 

@@ -31,21 +31,21 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -95,11 +95,11 @@ Male
 
 ## Conditions
 
-- [**Sapped**](https://bg3.wiki/wiki/Sapped_(condition))Target has been psionically drained.
+- [**Sapped**](../conditions/sapped-condition.md)Target has been psionically drained.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -145,11 +145,11 @@ Male
 
 ## Conditions
 
-- [**Sapped**](https://bg3.wiki/wiki/Sapped_(condition))Target has been psionically drained.
+- [**Sapped**](../conditions/sapped-condition.md)Target has been psionically drained.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -195,11 +195,11 @@ Male
 
 ## Conditions
 
-- [**Sapped**](https://bg3.wiki/wiki/Sapped_(condition))Target has been psionically drained.
+- [**Sapped**](../conditions/sapped-condition.md)Target has been psionically drained.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -215,23 +215,23 @@ Male
 
 `TUT_Victim_Human`
 
-**Sacrificed Cultist** is an unconscious human aboard the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) in the [Prologue](https://bg3.wiki/wiki/Prologue). He is psionically drained by a red glowing contraption.
+**Sacrificed Cultist** is an unconscious human aboard the [Nautiloid](../locations/nautiloid.md) in the [Prologue](../quests/escape-the-nautiloid.md). He is psionically drained by a red glowing contraption.
 
 ## Involvement
 
 ### Prologue
 
-The sacrificed human cultist is next to a [sacrificed high elf](https://bg3.wiki/wiki/Sacrificed_Cultist_(high_elf)). If the player character interacts with the sacrificed human, the narrator states: *"The man isn't dead, but he's totally unresponsive."*
+The sacrificed human cultist is next to a [sacrificed high elf](sacrificed-cultist-high-elf.md). If the player character interacts with the sacrificed human, the narrator states: *"The man isn't dead, but he's totally unresponsive."*
 
-If the player character is [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge), the narrator adds: *"You're but one step from oblivion's stupor yourself - still wading through your empty skull to think a single thought."*
+If the player character is [The Dark Urge](the-dark-urge-origin.md), the narrator adds: *"You're but one step from oblivion's stupor yourself - still wading through your empty skull to think a single thought."*
 
-Nearby, a panel with 3 buttons can be pressed. Passing a DC 15 [Arcana](https://bg3.wiki/wiki/Arcana) [Check](https://bg3.wiki/wiki/Ability_check) reveals the sigil above each button. From left to right, the sigils are: Unleash, Aggression, and Annihilate. Unleash causes psionic energy to radiate from both the sacrificed human and high elf. Aggression causes the cultists to attack the party, initiating combat. Annihilate instantly kills them.
+Nearby, a panel with 3 buttons can be pressed. Passing a DC 15 [Arcana](../core-rules/skills/arcana.md) [Check](../core-rules/abilities.md) reveals the sigil above each button. From left to right, the sigils are: Unleash, Aggression, and Annihilate. Unleash causes psionic energy to radiate from both the sacrificed human and high elf. Aggression causes the cultists to attack the party, initiating combat. Annihilate instantly kills them.
 
 ## Combat
 
 ### Attacks and actions
 
-[Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike) (Action)
+[Unarmed Strike](../features/actions/unarmed-strike.md) (Action)
 
 Hit a target with your bare fists.
 

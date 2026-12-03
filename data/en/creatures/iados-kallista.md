@@ -37,25 +37,25 @@ Male
 
 ### Family
 
-[Rozes Kallista](https://bg3.wiki/wiki/Rozes_Kallista) *(mother)*<br>[Leucis Kallista](https://bg3.wiki/wiki/Leucis_Kallista) *(father)*<br>[Nemi Kallista](https://bg3.wiki/wiki/Nemi_Kallista) *(sister)*
+[Rozes Kallista](rozes-kallista.md) *(mother)*<br>[Leucis Kallista](leucis-kallista.md) *(father)*<br>[Nemi Kallista](nemi-kallista.md) *(sister)*
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -97,9 +97,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -137,9 +137,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -177,9 +177,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -203,7 +203,7 @@ Male
 
 `None`
 
-**Iados Kallista** is a [Tiefling](https://bg3.wiki/wiki/Tiefling) child. He is begging for food with his family outside the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Iados Kallista** is a [Tiefling](../races/tiefling.md) child. He is begging for food with his family outside the [Open Hand Temple](../locations/open-hand-temple.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ I'm so *hungry.* „
 
@@ -213,4 +213,4 @@ Male
 
 ### Act Three
 
-Iados is just outside the temple with his mother [Rozes Kallista](https://bg3.wiki/wiki/Rozes_Kallista), father [Leucis Kallista](https://bg3.wiki/wiki/Leucis_Kallista) and sister [Nemi Kallista](https://bg3.wiki/wiki/Nemi_Kallista). The temple has closed to the public due to the recent murder of [Father Lorgan](https://bg3.wiki/wiki/Lorgan). Iados has not eaten in some time and is very hungry.
+Iados is just outside the temple with his mother [Rozes Kallista](rozes-kallista.md), father [Leucis Kallista](leucis-kallista.md) and sister [Nemi Kallista](nemi-kallista.md). The temple has closed to the public due to the recent murder of [Father Lorgan](lorgan.md). Iados has not eaten in some time and is very hungry.

@@ -26,15 +26,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Shadow mastiff](https://bg3.wiki/wiki/Shadow_mastiff)
+[Shadow mastiff](../races/shadow-mastiff.md)
 
 - Balanced
 - Explorer
@@ -80,12 +80,12 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Knockdown Jaws**](https://bg3.wiki/wiki/Knockdown_Jaws)Bite attacks from this creature can possibly knock the target [Prone](https://bg3.wiki/wiki/Prone_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Veil**](https://bg3.wiki/wiki/Shadow_Veil)While Lightly or Heavily Obscured, the shadow mastiff is [Resistant](https://bg3.wiki/wiki/Resistant) to non-magical [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage.
-- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](https://bg3.wiki/wiki/Obscurity), becomes [invisible](https://bg3.wiki/wiki/Invisible_(condition)).
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Knockdown Jaws**](../features/passive/knockdown-jaws.md)Bite attacks from this creature can possibly knock the target [Prone](../conditions/prone.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Veil**](../features/passive/shadow-veil.md)While Lightly or Heavily Obscured, the shadow mastiff is [Resistant](../core-rules/resistances.md) to non-magical [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage.
+- [**Shadowblend**](../features/passive/shadowblend.md)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -127,12 +127,12 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Knockdown Jaws**](https://bg3.wiki/wiki/Knockdown_Jaws)Bite attacks from this creature can possibly knock the target [Prone](https://bg3.wiki/wiki/Prone_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Veil**](https://bg3.wiki/wiki/Shadow_Veil)While Lightly or Heavily Obscured, the shadow mastiff is [Resistant](https://bg3.wiki/wiki/Resistant) to non-magical [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage.
-- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](https://bg3.wiki/wiki/Obscurity), becomes [invisible](https://bg3.wiki/wiki/Invisible_(condition)).
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Knockdown Jaws**](../features/passive/knockdown-jaws.md)Bite attacks from this creature can possibly knock the target [Prone](../conditions/prone.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Veil**](../features/passive/shadow-veil.md)While Lightly or Heavily Obscured, the shadow mastiff is [Resistant](../core-rules/resistances.md) to non-magical [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage.
+- [**Shadowblend**](../features/passive/shadowblend.md)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -174,12 +174,12 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Knockdown Jaws**](https://bg3.wiki/wiki/Knockdown_Jaws)Bite attacks from this creature can possibly knock the target [Prone](https://bg3.wiki/wiki/Prone_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shadow Veil**](https://bg3.wiki/wiki/Shadow_Veil)While Lightly or Heavily Obscured, the shadow mastiff is [Resistant](https://bg3.wiki/wiki/Resistant) to non-magical [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Piercing](https://bg3.wiki/wiki/Piercing), and [Slashing](https://bg3.wiki/wiki/Slashing) damage.
-- [**Shadowblend**](https://bg3.wiki/wiki/Shadowblend)When lightly or heavily [obscured](https://bg3.wiki/wiki/Obscurity), becomes [invisible](https://bg3.wiki/wiki/Invisible_(condition)).
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Knockdown Jaws**](../features/passive/knockdown-jaws.md)Bite attacks from this creature can possibly knock the target [Prone](../conditions/prone.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shadow Veil**](../features/passive/shadow-veil.md)While Lightly or Heavily Obscured, the shadow mastiff is [Resistant](../core-rules/resistances.md) to non-magical [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage.
+- [**Shadowblend**](../features/passive/shadowblend.md)When lightly or heavily [obscured](../core-rules/obscurity.md), becomes [invisible](../conditions/invisible.md).
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Technical
 
@@ -203,23 +203,23 @@ wiki_categories:
 
 `None`
 
-**Shadow Mastiffs** are a type of [monstrosity](https://bg3.wiki/wiki/Monstrosity) creature which can be encountered in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Shadow Mastiffs** are a type of [monstrosity](monstrosity.md) creature which can be encountered in [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
 ### Act Two
 
-Three Shadow Mastiffs appear out of the shadows alongside a [Shadow Mastiff Alpha](https://bg3.wiki/wiki/Shadow_Mastiff_Alpha) in the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield), near X: -49 Y: 36, if the nearby ever-burning torches lit by [True Soul Korliss](https://bg3.wiki/wiki/Korliss) are destroyed. Another one can be summoned via [Retinue of the Vampire Lord](https://bg3.wiki/wiki/Retinue_of_the_Vampire_Lord) as part of the [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies) quest.
+Three Shadow Mastiffs appear out of the shadows alongside a [Shadow Mastiff Alpha](shadow-mastiff-alpha.md) in the [Ruined Battlefield](../locations/ruined-battlefield.md), near X: -49 Y: 36, if the nearby ever-burning torches lit by [True Soul Korliss](korliss.md) are destroyed. Another one can be summoned via [Retinue of the Vampire Lord](../features/actions/retinue-of-the-vampire-lord.md) as part of the [Gather Your Allies](../quests/gather-your-allies-quest.md) quest.
 
-Shadow Mastiffs appear once [Halsin](https://bg3.wiki/wiki/Halsin) opens a portal to the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) during [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse). The party must defend the portal while various shadow creatures, including Shadow Mastiffs, attempt to attack it.
+Shadow Mastiffs appear once [Halsin](halsin.md) opens a portal to the [Shadowfell](../locations/shadowfell.md) during [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md). The party must defend the portal while various shadow creatures, including Shadow Mastiffs, attempt to attack it.
 
 ## Combat
 
 ### Attacks and actions
 
-[Shadowjaw Bite](https://bg3.wiki/wiki/Shadowjaw_Bite) (Action)
+[Shadowjaw Bite](../features/actions/shadowjaw-bite.md) (Action)
 
-Sink your teeth into a target and possibly knock it [Prone](https://bg3.wiki/wiki/Prone).
+Sink your teeth into a target and possibly knock it [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)

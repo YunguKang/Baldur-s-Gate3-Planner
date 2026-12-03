@@ -23,17 +23,17 @@ Pixies are a tiny [Fey](fey.md) creature, infamous for their trickery, which is 
 
 During the events of Baldur's Gate 3, pixies are used to light [Moonlanterns](../equipment/weapons/moonlantern.md), their pixie dust giving off light that provides protection from the shadow curse. However, this comes at the expense of the pixie - the Moonlanterns only work while they are being injured.
 
-Two pixies can be encountered; [Dolly Dolly Dolly](dolly-dolly-dolly.md) in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) and [Jelliwig](https://bg3.wiki/wiki/Jelliwig) in the [Lower City](../locations/lower-city.md). Several dead pixies can also be found in the Shadow-Cursed Lands, victims of [Balthazar's](balthazar.md) experiments on the Moonlanterns.
+Two pixies can be encountered; [Dolly Dolly Dolly](dolly-dolly-dolly.md) in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) and [Jelliwig](jelliwig.md) in the [Lower City](../locations/lower-city.md). Several dead pixies can also be found in the Shadow-Cursed Lands, victims of [Balthazar's](balthazar.md) experiments on the Moonlanterns.
 
 ## Pixie characters
 
 - [Dolly Dolly Dolly](dolly-dolly-dolly.md)
-- [Jelliwig](https://bg3.wiki/wiki/Jelliwig)
+- [Jelliwig](jelliwig.md)
 
 ## Related items
 
-- [Broken Moonlantern](https://bg3.wiki/wiki/Broken_Moonlantern)
-- [Dead Pixie](https://bg3.wiki/wiki/Dead_Pixie)
+- [Broken Moonlantern](../items/other/broken-moonlantern.md)
+- [Dead Pixie](../items/other/dead-pixie.md)
 - [Moonlantern](../equipment/weapons/moonlantern.md)
-- [Filigreed Feywild Bell](https://bg3.wiki/wiki/Filigreed_Feywild_Bell)
+- [Filigreed Feywild Bell](../items/other/filigreed-feywild-bell.md)
 - [Shadow Lantern](../equipment/weapons/shadow-lantern.md)

@@ -35,15 +35,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Ghast](https://bg3.wiki/wiki/Ghast)
+[Ghast](../races/ghast.md)
 
 - Balanced
 - Explorer
@@ -101,12 +101,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Sacred Defiance Aura**](https://bg3.wiki/wiki/Sacred_Defiance_Aura)This creature and nearby undead have [Advantage](https://bg3.wiki/wiki/Advantage) against [Turn Undead](https://bg3.wiki/wiki/Turn_Undead).
+- [**Sacred Defiance Aura**](../conditions/sacred-defiance-aura.md)This creature and nearby undead have [Advantage](../core-rules/advantage.md) against [Turn Undead](../features/actions/turn-undead.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -160,12 +160,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Sacred Defiance Aura**](https://bg3.wiki/wiki/Sacred_Defiance_Aura)This creature and nearby undead have [Advantage](https://bg3.wiki/wiki/Advantage) against [Turn Undead](https://bg3.wiki/wiki/Turn_Undead).
+- [**Sacred Defiance Aura**](../conditions/sacred-defiance-aura.md)This creature and nearby undead have [Advantage](../core-rules/advantage.md) against [Turn Undead](../features/actions/turn-undead.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -219,12 +219,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Sacred Defiance Aura**](https://bg3.wiki/wiki/Sacred_Defiance_Aura)This creature and nearby undead have [Advantage](https://bg3.wiki/wiki/Advantage) against [Turn Undead](https://bg3.wiki/wiki/Turn_Undead).
+- [**Sacred Defiance Aura**](../conditions/sacred-defiance-aura.md)This creature and nearby undead have [Advantage](../core-rules/advantage.md) against [Turn Undead](../features/actions/turn-undead.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -240,11 +240,11 @@ wiki_categories:
 
 `Ghast`
 
-**Thenar** is an [Undead](https://bg3.wiki/wiki/Undead) [Ghast](https://bg3.wiki/wiki/Ghast) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Thenar** is an [Undead](../races/undead.md) [Ghast](../races/ghast.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
-Thenar is on the top floor of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion).
+Thenar is on the top floor of [Philgrave's Mansion](../locations/philgraves-mansion.md).
 
 Thenar's name may be a reference to the [thenar eminence](https://en.wikipedia.org/wiki/thenar_eminence).
 
@@ -252,18 +252,18 @@ Thenar's name may be a reference to the [thenar eminence](https://en.wikipedia.o
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Ghast)) (Action)
+[Claws](../features/actions/claws-ghast.md) (Action)
 
-Lash out with deadly claws and possibly [Paralyse](https://bg3.wiki/wiki/Paralysed) the target.
+Lash out with deadly claws and possibly [Paralyse](../conditions/paralysed.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Stench](https://bg3.wiki/wiki/Stench) (Bonus Action)
+[Stench](../features/actions/stench.md) (Bonus Action)
 
-Emit the stench of tomb mould and abattoirs to [Nauseate](https://bg3.wiki/wiki/Ghastly_Fume) nearby foes.
+Emit the stench of tomb mould and abattoirs to [Nauseate](../conditions/ghastly-fume.md) nearby foes.
 
-Nausea can be cleared if targets become [Wet](https://bg3.wiki/wiki/Wet).
+Nausea can be cleared if targets become [Wet](../conditions/wet.md).
 
 - Range: Self
 - AoE: 2 m (7 ft) Radius

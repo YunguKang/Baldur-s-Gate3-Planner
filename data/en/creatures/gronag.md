@@ -38,23 +38,23 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Warrior](https://bg3.wiki/wiki/Goblin_Warrior)
+[Goblin Warrior](goblin-warrior.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -113,8 +113,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -168,8 +168,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -223,9 +223,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -279,9 +279,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -305,7 +305,7 @@ Male
 
 `GOB_Goblin_Generic`
 
-**Warrior Gronag** is a goblin in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Warrior Gronag** is a goblin in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) in [Act Two](../quests/acts/act-two.md).
 
 > “ What part of 'piss off' weren't clear? „
 
@@ -315,46 +315,46 @@ Male
 
 ### Act Two
 
-Gronag is in a camp next to [Kansif](https://bg3.wiki/wiki/Kansif) and [Brawler Vez](https://bg3.wiki/wiki/Vez), and can escort the party alongside [Kar'niss](https://bg3.wiki/wiki/Kar%27niss). If a party member speaks with him in their camp, he will throw a bone into the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse) and watch with glee as a [Hyena](https://bg3.wiki/wiki/Hyena_(Shadow-Cursed_Lands)) is killed fetching it unless they intervene. The party member can elect to use their [Illithid](https://bg3.wiki/wiki/Illithid) powers, while a [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge) character can command Gronag to fetch the bone instead. This rewards the [Forcing Responsibility](https://bg3.wiki/wiki/Inspiration) for the [Haunted One](https://bg3.wiki/wiki/Haunted_One) background.
+Gronag is in a camp next to [Kansif](kansif.md) and [Brawler Vez](vez.md), and can escort the party alongside [Kar'niss](karniss.md). If a party member speaks with him in their camp, he will throw a bone into the [Shadow Curse](../lore/shadow-curse.md) and watch with glee as a [Hyena](hyena-shadow-cursed-lands.md) is killed fetching it unless they intervene. The party member can elect to use their [Illithid](../races/mind-flayer.md) powers, while a [Dark Urge](the-dark-urge-origin.md) character can command Gronag to fetch the bone instead. This rewards the [Forcing Responsibility](../core-rules/inspiration.md) for the [Haunted One](../backgrounds/haunted-one.md) background.
 
-If Gronag survives the trip to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) or is never encountered, he travels to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and is west of the throne room alongside Vez and [Lora](https://bg3.wiki/wiki/Lora_(goblin)).
+If Gronag survives the trip to [Moonrise Towers](../locations/moonrise-towers.md) or is never encountered, he travels to [Moonrise Towers](../locations/moonrise-towers.md) and is west of the throne room alongside Vez and [Lora](lora-goblin.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die) – [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+[Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md) (Action + Superiority Die) – [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Reckless Warcry](https://bg3.wiki/wiki/Reckless_Warcry) (Bonus Action)
+[Reckless Warcry](../features/actions/reckless-warcry.md) (Bonus Action)
 
-Increase your [Strength](https://bg3.wiki/wiki/Strength) by 3, at the cost of decreasing your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 1.
+Increase your [Strength](../core-rules/abilities/strength.md) by 3, at the cost of decreasing your [Armour Class](../core-rules/armour-class.md) by 1.
 
 - Range: Self
 - AoE: 15 m (50 ft) Radius
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire)
+[Throw](../features/actions/throw.md) (Action) – [Alchemist's Fire](../items/consumables/alchemists-fire.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -362,20 +362,20 @@ Throws a sharp stone at a foe.
 
 ### Allies
 
-- [Bedi](https://bg3.wiki/wiki/Bedi)
-- [Brawler Vez](https://bg3.wiki/wiki/Vez)
-- [Kansif](https://bg3.wiki/wiki/Kansif)
-- [Kar'niss](https://bg3.wiki/wiki/Kar%27niss)
-- [Sharp-Eye Lora](https://bg3.wiki/wiki/Lora_(goblin))
+- [Bedi](bedi.md)
+- [Brawler Vez](vez.md)
+- [Kansif](kansif.md)
+- [Kar'niss](karniss.md)
+- [Sharp-Eye Lora](lora-goblin.md)
 
 ### Loot
 
-- [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire) (if unused)
-- [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
-- [Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing) (if unused)
+- [Alchemist's Fire](../items/consumables/alchemists-fire.md) (if unused)
+- [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
+- [Potion of Greater Healing](../items/consumables/potion-of-greater-healing.md) (if unused)
 
 ## Related quests
 
-- [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy)
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Seek Protection from the Shadow Curse](https://bg3.wiki/wiki/Seek_Protection_from_the_Shadow_Curse)
+- [Follow the Convoy](../quests/follow-the-convoy.md)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Seek Protection from the Shadow Curse](../quests/seek-protection-from-the-shadow-curse.md)

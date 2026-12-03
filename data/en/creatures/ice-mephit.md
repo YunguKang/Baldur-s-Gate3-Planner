@@ -91,7 +91,7 @@ Elemental
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Death Burst: Cold**](https://bg3.wiki/wiki/Death_Burst:_Cold)When the mephit dies, it explodes in a burst of ice that deals 2d6 [Cold](../core-rules/damage-types/cold.md) damage to all creatures within 2 m (7 ft).
+- [**Death Burst: Cold**](../features/passive/death-burst-cold.md)When the mephit dies, it explodes in a burst of ice that deals 2d6 [Cold](../core-rules/damage-types/cold.md) damage to all creatures within 2 m (7 ft).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -139,14 +139,14 @@ Elemental
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Death Burst: Cold**](https://bg3.wiki/wiki/Death_Burst:_Cold)When the mephit dies, it explodes in a burst of ice that deals 2d6 [Cold](../core-rules/damage-types/cold.md) damage to all creatures within 2 m (7 ft).
+- [**Death Burst: Cold**](../features/passive/death-burst-cold.md)When the mephit dies, it explodes in a burst of ice that deals 2d6 [Cold](../core-rules/damage-types/cold.md) damage to all creatures within 2 m (7 ft).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 **Ice Mephits** are a type of [Elemental](../races/elemental.md) creature in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 ## Involvement
 
-Ice Mephits can be summoned using the spell [Conjure Minor Elemental: Ice Mephits](https://bg3.wiki/wiki/Conjure_Minor_Elemental:_Ice_Mephits).
+Ice Mephits can be summoned using the spell [Conjure Minor Elemental: Ice Mephits](../spells/level-4/conjure-minor-elemental-ice-mephits.md).
 
 They explode in a burst of ice on death and can use cold attacks.
 
@@ -154,13 +154,13 @@ They explode in a burst of ice on death and can use cold attacks.
 
 ### Attacks and actions
 
-[Freezing Claws](https://bg3.wiki/wiki/Freezing_Claws) (Action)
+[Freezing Claws](../features/actions/freezing-claws.md) (Action)
 
 Lash out with ice-cold claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Ice Breath](https://bg3.wiki/wiki/Ice_Breath) (Action)
+[Ice Breath](../features/actions/ice-breath.md) (Action)
 
 Exhale a cone of ice to damage foes.
 
@@ -168,13 +168,13 @@ Exhale a cone of ice to damage foes.
 - AoE: 5 m (17 ft) Cone
 - Recharge: Per turn
 
-[Chromatic Orb: Cold](https://bg3.wiki/wiki/Chromatic_Orb:_Cold) (Action)
+[Chromatic Orb: Cold](../spells/level-1/chromatic-orb-cold.md) (Action)
 
 Hurl a sphere of energy that deals 2d8 [Cold](../core-rules/damage-types/cold.md) damage and creates an [Ice](../core-rules/surfaces/ice.md) surface.
 
 - Range: 18 m (60 ft)
 
-[Death Burst](https://bg3.wiki/wiki/Death_Burst_(Cold)) (Action)
+[Death Burst](../features/actions/death-burst-cold.md) (Action)
 
 Explode in a burst of ice that damages all nearby creatures.
 

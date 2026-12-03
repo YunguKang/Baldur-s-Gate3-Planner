@@ -27,15 +27,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Ettercap](https://bg3.wiki/wiki/Ettercap)
+[Ettercap](../races/ettercap.md)
 
 - Balanced
 - Explorer
@@ -85,15 +85,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Infested**](https://bg3.wiki/wiki/Infested_(Ettercap))• Crawling with tiny spiders that deal 1d4 Piercing damage and 1d4 Poison damage each turn.<br>• When hit with a melee attack, the infestation spreads to the attacker. Upon death, the infestation spreads to all nearby creatures.<br>• Removed by [Fire](https://bg3.wiki/wiki/Fire) or [Acid](https://bg3.wiki/wiki/Acid) damage.<br>• Doesn't harm ettercaps or spiders.
+- [**Infested**](../conditions/infested-ettercap.md)• Crawling with tiny spiders that deal 1d4 Piercing damage and 1d4 Poison damage each turn.<br>• When hit with a melee attack, the infestation spreads to the attacker. Upon death, the infestation spreads to all nearby creatures.<br>• Removed by [Fire](../core-rules/damage-types/fire.md) or [Acid](../core-rules/damage-types/acid.md) damage.<br>• Doesn't harm ettercaps or spiders.
 
 ## Features
 
-- [**Infested**](https://bg3.wiki/wiki/Infested)Infests melee attackers with tiny spiders when attacked or upon death.
-- [**Multiattack: Enwebbed**](https://bg3.wiki/wiki/Multiattack:_Enwebbed)The ettercap can make a [Multiattack](https://bg3.wiki/wiki/Multiattack_(Ettercap)) if the target is [Enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Sense**](https://bg3.wiki/wiki/Web_Sense)Knows the exact location of anything that touches its webs.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Infested**](../features/passive/infested.md)Infests melee attackers with tiny spiders when attacked or upon death.
+- [**Multiattack: Enwebbed**](../features/passive/multiattack-enwebbed.md)The ettercap can make a [Multiattack](../features/actions/multiattack-ettercap.md) if the target is [Enwebbed](../conditions/enwebbed.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Sense**](../features/passive/web-sense.md)Knows the exact location of anything that touches its webs.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Explorer Difficulty Stats
 
@@ -139,15 +139,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Infested**](https://bg3.wiki/wiki/Infested_(Ettercap))• Crawling with tiny spiders that deal 1d4 Piercing damage and 1d4 Poison damage each turn.<br>• When hit with a melee attack, the infestation spreads to the attacker. Upon death, the infestation spreads to all nearby creatures.<br>• Removed by [Fire](https://bg3.wiki/wiki/Fire) or [Acid](https://bg3.wiki/wiki/Acid) damage.<br>• Doesn't harm ettercaps or spiders.
+- [**Infested**](../conditions/infested-ettercap.md)• Crawling with tiny spiders that deal 1d4 Piercing damage and 1d4 Poison damage each turn.<br>• When hit with a melee attack, the infestation spreads to the attacker. Upon death, the infestation spreads to all nearby creatures.<br>• Removed by [Fire](../core-rules/damage-types/fire.md) or [Acid](../core-rules/damage-types/acid.md) damage.<br>• Doesn't harm ettercaps or spiders.
 
 ## Features
 
-- [**Infested**](https://bg3.wiki/wiki/Infested)Infests melee attackers with tiny spiders when attacked or upon death.
-- [**Multiattack: Enwebbed**](https://bg3.wiki/wiki/Multiattack:_Enwebbed)The ettercap can make a [Multiattack](https://bg3.wiki/wiki/Multiattack_(Ettercap)) if the target is [Enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Sense**](https://bg3.wiki/wiki/Web_Sense)Knows the exact location of anything that touches its webs.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Infested**](../features/passive/infested.md)Infests melee attackers with tiny spiders when attacked or upon death.
+- [**Multiattack: Enwebbed**](../features/passive/multiattack-enwebbed.md)The ettercap can make a [Multiattack](../features/actions/multiattack-ettercap.md) if the target is [Enwebbed](../conditions/enwebbed.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Sense**](../features/passive/web-sense.md)Knows the exact location of anything that touches its webs.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Tactician Difficulty Stats
 
@@ -193,15 +193,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Infested**](https://bg3.wiki/wiki/Infested_(Ettercap))• Crawling with tiny spiders that deal 1d4 Piercing damage and 1d4 Poison damage each turn.<br>• When hit with a melee attack, the infestation spreads to the attacker. Upon death, the infestation spreads to all nearby creatures.<br>• Removed by [Fire](https://bg3.wiki/wiki/Fire) or [Acid](https://bg3.wiki/wiki/Acid) damage.<br>• Doesn't harm ettercaps or spiders.
+- [**Infested**](../conditions/infested-ettercap.md)• Crawling with tiny spiders that deal 1d4 Piercing damage and 1d4 Poison damage each turn.<br>• When hit with a melee attack, the infestation spreads to the attacker. Upon death, the infestation spreads to all nearby creatures.<br>• Removed by [Fire](../core-rules/damage-types/fire.md) or [Acid](../core-rules/damage-types/acid.md) damage.<br>• Doesn't harm ettercaps or spiders.
 
 ## Features
 
-- [**Infested**](https://bg3.wiki/wiki/Infested)Infests melee attackers with tiny spiders when attacked or upon death.
-- [**Multiattack: Enwebbed**](https://bg3.wiki/wiki/Multiattack:_Enwebbed)The ettercap can make a [Multiattack](https://bg3.wiki/wiki/Multiattack_(Ettercap)) if the target is [Enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Sense**](https://bg3.wiki/wiki/Web_Sense)Knows the exact location of anything that touches its webs.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Infested**](../features/passive/infested.md)Infests melee attackers with tiny spiders when attacked or upon death.
+- [**Multiattack: Enwebbed**](../features/passive/multiattack-enwebbed.md)The ettercap can make a [Multiattack](../features/actions/multiattack-ettercap.md) if the target is [Enwebbed](../conditions/enwebbed.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Sense**](../features/passive/web-sense.md)Knows the exact location of anything that touches its webs.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Technical
 
@@ -231,39 +231,39 @@ wiki_categories:
 
 `FOR_Ettercap`
 
-**Ettercaps** are a type of [Monstrosity](https://bg3.wiki/wiki/Monstrosity) creature in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. They are infested with crawling spiders and can shoot webs at their prey.
+**Ettercaps** are a type of [Monstrosity](monstrosity.md) creature in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They are infested with crawling spiders and can shoot webs at their prey.
 
 ## Involvement
 
 ### Act One
 
-Two ettercaps can be found in the [Whispering Depths](https://bg3.wiki/wiki/Whispering_Depths) during Act One. Like spiders, ettercaps can shoot webs and walk on them unimpeded.
+Two ettercaps can be found in the [Whispering Depths](../locations/whispering-depths.md) during Act One. Like spiders, ettercaps can shoot webs and walk on them unimpeded.
 
 ## Combat
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(action)) (Action)
+[Claws](../features/actions/claws-action.md) (Action)
 
 Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Ettercap)) (Action)
+[Multiattack](../features/actions/multiattack-ettercap.md) (Action)
 
-Aim multiple attacks at an [Enwebbed](https://bg3.wiki/wiki/Enwebbed) creature, dealing it grievous harm and possibly [Poisoning](https://bg3.wiki/wiki/Poisoned) it.
+Aim multiple attacks at an [Enwebbed](../conditions/enwebbed.md) creature, dealing it grievous harm and possibly [Poisoning](../conditions/poisoned.md) it.
 
-**Tactician difficulty:**<br>Aim multiple attacks at an [Enwebbed](https://bg3.wiki/wiki/Enwebbed) or [Poisoned](https://bg3.wiki/wiki/Poisoned) creature, dealing it grievous harm and possibly [Poisoning](https://bg3.wiki/wiki/Poisoned) it.
+**Tactician difficulty:**<br>Aim multiple attacks at an [Enwebbed](../conditions/enwebbed.md) or [Poisoned](../conditions/poisoned.md) creature, dealing it grievous harm and possibly [Poisoning](../conditions/poisoned.md) it.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Web](https://bg3.wiki/wiki/Web) (Action + Level 2 Spell Slot)
+[Web](../spells/level-2/web.md) (Action + Level 2 Spell Slot)
 
-Cover an area in thick, flammable webbing that can [Enweb](https://bg3.wiki/wiki/Enwebbed) creatures within.
+Cover an area in thick, flammable webbing that can [Enweb](../conditions/enwebbed.md) creatures within.
 
-An ally can use its [Help](https://bg3.wiki/wiki/Help) action to try and tear away the webs.
+An ally can use its [Help](../features/actions/help.md) action to try and tear away the webs.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 4 m (13 ft) Radius

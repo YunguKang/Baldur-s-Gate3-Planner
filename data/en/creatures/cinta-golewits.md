@@ -35,21 +35,21 @@ Female
 
 ### Family
 
-[Ben Golewits](https://bg3.wiki/wiki/Ben_Golewits) (father)<br>[Marpha Golewits](https://bg3.wiki/wiki/Marpha_Golewits) (mother)
+[Ben Golewits](ben-golewits.md) (father)<br>[Marpha Golewits](marpha-golewits.md) (mother)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -91,7 +91,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -129,7 +129,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -167,7 +167,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -187,7 +187,7 @@ Female
 
 `GEN_Toy`
 
-**Cinta Golewits** is a [Human](https://bg3.wiki/wiki/Human) refugee child living in [Arfur's Mansion](https://bg3.wiki/wiki/Arfur%27s_Mansion) in [Act Three](https://bg3.wiki/wiki/Act_Three). She is with her father [Ben](https://bg3.wiki/wiki/Ben_Golewits) and mother [Marpha](https://bg3.wiki/wiki/Marpha_Golewits).
+**Cinta Golewits** is a [Human](../races/human.md) refugee child living in [Arfur's Mansion](../locations/arfurs-mansion.md) in [Act Three](../quests/acts/act-three.md). She is with her father [Ben](ben-golewits.md) and mother [Marpha](marpha-golewits.md).
 
 > “ I bet I could hit that fancy one right on the nose... POW! „
 
@@ -197,7 +197,7 @@ Female
 
 ### Act Three
 
-Cinta Golewits' parents have decided to squat in a mansion in [Rivington](https://bg3.wiki/wiki/Rivington). The family has nowhere else to stay due to the influx of refugees at [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). Outside the mansion, [Arfur Gregorio](https://bg3.wiki/wiki/Arfur_Gregorio) has hired mercenaries from the [Guild](https://bg3.wiki/wiki/Guild) led by [Zenovia Dawg](https://bg3.wiki/wiki/Zenovia_Dawg). He has plans to evict the family from his home. The party can convince or force Arfur to allow them refuge or offer the refugees 100 [Gold](https://bg3.wiki/wiki/Gold) to stay elsewhere.
+Cinta Golewits' parents have decided to squat in a mansion in [Rivington](../locations/rivington.md). The family has nowhere else to stay due to the influx of refugees at [Baldur's Gate](../locations/baldurs-gate.md). Outside the mansion, [Arfur Gregorio](arfur-gregorio.md) has hired mercenaries from the [Guild](../lore/the-guild.md) led by [Zenovia Dawg](zenovia-dawg.md). He has plans to evict the family from his home. The party can convince or force Arfur to allow them refuge or offer the refugees 100 [Gold](../items/other/gold.md) to stay elsewhere.
 
 ## Notes
 

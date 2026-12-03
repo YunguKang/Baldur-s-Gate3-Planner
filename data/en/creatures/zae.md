@@ -38,25 +38,25 @@ Female
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -110,9 +110,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -162,9 +162,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -214,9 +214,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -236,7 +236,7 @@ Female
 
 `EQP_Shortsword`
 
-**Zae** is one of the tiefling refugees seeking shelter at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Zae** is one of the tiefling refugees seeking shelter at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md).
 
 > “ WOOOOO! „
 
@@ -246,7 +246,7 @@ Female
 
 ### Act One
 
-Zae appears only at the [tiefling camp celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration), which happens during a long rest after successfully finishing [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins). She takes the place of [Lakrissa](https://bg3.wiki/wiki/Lakrissa), if she dies.
+Zae appears only at the [tiefling camp celebration](../locations/tiefling-refugee-celebration.md), which happens during a long rest after successfully finishing [Defeat the Goblins](../quests/defeat-the-goblins.md). She takes the place of [Lakrissa](lakrissa.md), if she dies.
 
 All she wants to do is dance. The party member talking to her has a number of options, and simply swaying their arms and hips does not satisfy her:
 
@@ -259,9 +259,9 @@ All she wants to do is dance. The party member talking to her has a number of op
 - [BARD] [PERFORMANCE] *Begin a classical Baldurian courtier's dance.* (DC 10)
 - [BARD] [PERFORMANCE] *Improvise a unique dance.* (DC 10)
 
-Dancing with her successfully grants the [Celebrant](https://bg3.wiki/wiki/Entertainer#Celebrant) inspiration for party members with the [Entertainer](https://bg3.wiki/wiki/Entertainer) background.
+Dancing with her successfully grants the [Celebrant](../backgrounds/entertainer.md) inspiration for party members with the [Entertainer](../backgrounds/entertainer.md) background.
 
-She appears as one of the dead tieflings at the [Goblin Celebration](https://bg3.wiki/wiki/Goblin_Celebration) if the quest [Raid the Emerald Grove](https://bg3.wiki/wiki/Raid_the_Emerald_Grove) is completed.
+She appears as one of the dead tieflings at the [Goblin Celebration](../locations/goblin-celebration.md) if the quest [Raid the Emerald Grove](../quests/raid-the-emerald-grove.md) is completed.
 
 ## Approval
 
@@ -271,7 +271,7 @@ Dancing with Zae grants the following approval:
 
 ## Idle banter
 
-*Zae telling [Chell](https://bg3.wiki/wiki/Chell) to dance but she is not into it*
+*Zae telling [Chell](chell.md) to dance but she is not into it*
 
 [2]
 
@@ -300,7 +300,7 @@ Dancing with Zae grants the following approval:
 -
   - **Zae**: UGH.
 
-*Zae attempting to get [Alfira](https://bg3.wiki/wiki/Alfira) to join her*
+*Zae attempting to get [Alfira](alfira.md) to join her*
 
 [3]
 
@@ -333,9 +333,9 @@ Dancing with Zae grants the following approval:
 
 ## Related quests
 
-- [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins)
-- [Rescue the Tieflings](https://bg3.wiki/wiki/Rescue_the_Tieflings)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Defeat the Goblins](../quests/defeat-the-goblins.md)
+- [Rescue the Tieflings](../quests/rescue-the-tieflings.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Notes and references
 

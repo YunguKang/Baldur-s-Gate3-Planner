@@ -33,21 +33,21 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -101,7 +101,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -151,7 +151,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -201,7 +201,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -225,7 +225,7 @@ Male
 
 `BG_Commoner`
 
-**Buff Tanner** is a [human](https://bg3.wiki/wiki/Human) patron at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Buff Tanner** is a [human](../races/human.md) patron at the [Elfsong Tavern](../locations/elfsong-tavern.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ I been thinking about it - I feel bad about all them refugees, but we just can't let them flood into the city. We'd be overwhelmed. In fact, that's probably the Absolute army's plan. „
 
@@ -235,4 +235,4 @@ Male
 
 ### Act Three
 
-Buff Tanner can be encountered in the Elfsong Tavern in the [Lower City](https://bg3.wiki/wiki/Lower_City) playing cards with [Cyndirie Vand](https://bg3.wiki/wiki/Cyndirie_Vand), [Grainne Jodhpur](https://bg3.wiki/wiki/Grainne_Jodhpur), and [Thimble](https://bg3.wiki/wiki/Thimble).
+Buff Tanner can be encountered in the Elfsong Tavern in the [Lower City](../locations/lower-city.md) playing cards with [Cyndirie Vand](cyndirie-vand.md), [Grainne Jodhpur](grainne-jodhpur.md), and [Thimble](thimble.md).

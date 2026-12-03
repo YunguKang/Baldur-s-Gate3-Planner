@@ -34,7 +34,7 @@ Guild Member
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
@@ -44,11 +44,11 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ## Technical
 
@@ -64,7 +64,7 @@ Medium
 
 `Human_Commoner`
 
-**Doozy the Dunce** is a member of the [Guild](https://bg3.wiki/wiki/The_Guild) that can sometimes be found in the [Guildhall](https://bg3.wiki/wiki/Guildhall) in the [Undercity](https://bg3.wiki/wiki/Undercity) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Doozy the Dunce** is a member of the [Guild](../lore/the-guild.md) that can sometimes be found in the [Guildhall](../locations/guildhall.md) in the [Undercity](../locations/undercity.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ Please, not a step closer! I, uh, lost a ring in the mud here and I don't want you to step on it and bury it. „
 
@@ -72,6 +72,6 @@ Medium
 
 ## Involvement
 
-Doozy the Dunce will only appear in the Guildhall if [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras) was not saved from [Brem](https://bg3.wiki/wiki/Brem) in [Act One](https://bg3.wiki/wiki/Act_One). He can be found in the pit, looking for a lost ring.
+Doozy the Dunce will only appear in the Guildhall if [Oskar Fevras](oskar-fevras.md) was not saved from [Brem](brem.md) in [Act One](../quests/acts/act-one.md). He can be found in the pit, looking for a lost ring.
 
-If the party wishes to help, a [Tarnished Ring](https://bg3.wiki/wiki/Tarnished_Ring) can be found and returned to him by looking at the other side of the pit. There is no reward for returning the ring, however.
+If the party wishes to help, a [Tarnished Ring](../equipment/rings/tarnished-ring.md) can be found and returned to him by looking at the other side of the pit. There is no reward for returning the ring, however.

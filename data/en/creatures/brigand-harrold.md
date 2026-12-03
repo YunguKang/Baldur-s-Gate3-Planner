@@ -37,15 +37,15 @@ Female
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -101,29 +101,29 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Brigand Harrold** is a character in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Brigand Harrold** is a character in the [Lower City Sewers](../locations/lower-city-sewers.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-Harrold is a dead thug whose corpse is in [Arabella's Cave](https://bg3.wiki/wiki/Lower_City_Sewers#Arabella's_Cave) inside the Lower City Sewers together with [Livin' Large Timbo](https://bg3.wiki/wiki/Livin%27_Large_Timbo), [Ogreboy Colum](https://bg3.wiki/wiki/Ogreboy_Colum) and [Woodchips Grant](https://bg3.wiki/wiki/Woodchips_Grant). They were likely killed by [Arabella](https://bg3.wiki/wiki/Arabella).[1]
+Harrold is a dead thug whose corpse is in [Arabella's Cave](../locations/lower-city-sewers.md) inside the Lower City Sewers together with [Livin' Large Timbo](livin-large-timbo.md), [Ogreboy Colum](ogreboy-colum.md) and [Woodchips Grant](woodchips-grant.md). They were likely killed by [Arabella](arabella.md).[1]
 
 If Arabella does not survive to Act Three, the cave is empty instead and the corpses are not present.
 
 ## Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
 ## Notes
 

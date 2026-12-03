@@ -162,13 +162,13 @@ Small
 
 ### Attacks and actions
 
-[Beak Attack](https://bg3.wiki/wiki/Beak_Attack_(Dire_Raven)) (Action)
+[Beak Attack](../features/actions/beak-attack-dire-raven.md) (Action)
 
 Peck at a target.
 
 - Melee: 1.5 m (5 ft)
 
-[Rend Vision](https://bg3.wiki/wiki/Rend_Vision_(Dire_Raven)) (Action)
+[Rend Vision](../features/actions/rend-vision-dire-raven.md) (Action)
 
 Attack a creature's eyes and [Blind](../conditions/blinded.md) it.
 

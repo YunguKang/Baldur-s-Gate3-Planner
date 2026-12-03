@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,7 +148,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -198,7 +198,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -222,7 +222,7 @@ Male
 
 `None`
 
-**Limmy** is in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Limmy** is in [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ You have got to check out Danthelon's Dancing Axe - their leatherwork is 'amazing'. „
 
@@ -232,7 +232,7 @@ Male
 
 ### Act Three
 
-Limmy is outside [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe). He came to Wyrm's Crossing together with his girlfriend [Safyre](https://bg3.wiki/wiki/Safyre) to purchase him a decent outfit to introduce him to her family at a dinner in a few days.
+Limmy is outside [Danthelon's Dancing Axe](../locations/danthelons-dancing-axe.md). He came to Wyrm's Crossing together with his girlfriend [Safyre](safyre.md) to purchase him a decent outfit to introduce him to her family at a dinner in a few days.
 
 However, Limmy seems to consider himself an adventurer in first place and only after that Safyre's beloved. Instead of clothes, he has already purchased leather armour with fine embroidery, and persuades Safyre to visit the [Velveteen Elixir](https://bg3.wiki/wiki/Velveteen_Elixir) next - to buy a present for her parents (but actually to stock up a few potions for himself).
 
@@ -254,7 +254,7 @@ However, Limmy seems to consider himself an adventurer in first place and only a
 [1]
 
 -
-  - **Safyre**: Let's go to [Carm's Garms](https://bg3.wiki/wiki/Carm%27s_Garms)! She has the most fabulous cendal - it's *perfect* for a shirt.
+  - **Safyre**: Let's go to [Carm's Garms](../locations/carms-garms.md)! She has the most fabulous cendal - it's *perfect* for a shirt.
 -
   - **Limmy**: I would - but this armour was... pricey.
 -

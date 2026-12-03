@@ -46,15 +46,15 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
@@ -119,10 +119,10 @@ Medium
 
 ## Features
 
-- [**Adaptable Skullduggery**](https://bg3.wiki/wiki/Adaptable_Skullduggery)This creature can perform a Sneak Attack with any weapon, not only those marked as Finesse.
-- [**Great Weapon Master: Bonus Attack**](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack)Upon landing a [crit](https://bg3.wiki/wiki/Critical_hit) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Adaptable Skullduggery**](../features/passive/adaptable-skullduggery.md)This creature can perform a Sneak Attack with any weapon, not only those marked as Finesse.
+- [**Great Weapon Master: Bonus Attack**](../features/passive/great-weapon-master-bonus-attack.md)Upon landing a [crit](../core-rules/critical-hit.md) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](../core-rules/resources.md).
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -180,10 +180,10 @@ Medium
 
 ## Features
 
-- [**Adaptable Skullduggery**](https://bg3.wiki/wiki/Adaptable_Skullduggery)This creature can perform a Sneak Attack with any weapon, not only those marked as Finesse.
-- [**Great Weapon Master: Bonus Attack**](https://bg3.wiki/wiki/Great_Weapon_Master:_Bonus_Attack)Upon landing a [crit](https://bg3.wiki/wiki/Critical_hit) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](https://bg3.wiki/wiki/Bonus_action).
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Adaptable Skullduggery**](../features/passive/adaptable-skullduggery.md)This creature can perform a Sneak Attack with any weapon, not only those marked as Finesse.
+- [**Great Weapon Master: Bonus Attack**](../features/passive/great-weapon-master-bonus-attack.md)Upon landing a [crit](../core-rules/critical-hit.md) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](../core-rules/resources.md).
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -203,75 +203,75 @@ Medium
 
 `EQP_Longsword_B_Breastplate`
 
-**Gravedigger Karcen** is a [human](https://bg3.wiki/wiki/Human) [fighter](https://bg3.wiki/wiki/Fighter) and [Zhentarim](https://bg3.wiki/wiki/Zhentarim) mercenary that can be found in the [Guildhall](https://bg3.wiki/wiki/Guildhall), during [Act Three](https://bg3.wiki/wiki/Act_Three). He guards and patrols the southern half of the Guildhall in the event of a possible [Stone Lord](https://bg3.wiki/wiki/Minsc) attack.[1][2]
+**Gravedigger Karcen** is a [human](../races/human.md) [fighter](../classes/fighter.md) and [Zhentarim](../lore/zhentarim.md) mercenary that can be found in the [Guildhall](../locations/guildhall.md), during [Act Three](../quests/acts/act-three.md). He guards and patrols the southern half of the Guildhall in the event of a possible [Stone Lord](minsc.md) attack.[1][2]
 
 ## Involvement
 
 ### Protecting the Guildhall
 
-Karcen can be seen patrolling the southern and southwestern half of the [Guildhall](https://bg3.wiki/wiki/Guildhall), as well as the central pit. Him and the rest of the Zhents in the Guildhall having been hired by [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene) in order to deter and resist any future Stone Lord intrusions, he nevertheless makes his displeasure for the boring posting known to the party and that he'd prefer it if they attacked the [Harpers](https://bg3.wiki/wiki/Harpers) instead.[3][4] If Jaheira is in the party and rebukes him, Karcen will be intimidated and uncertain, not realizing that Jaheira was one until she spoke up.[5]
+Karcen can be seen patrolling the southern and southwestern half of the [Guildhall](../locations/guildhall.md), as well as the central pit. Him and the rest of the Zhents in the Guildhall having been hired by [Nine-Fingers Keene](nine-fingers-keene.md) in order to deter and resist any future Stone Lord intrusions, he nevertheless makes his displeasure for the boring posting known to the party and that he'd prefer it if they attacked the [Harpers](../lore/harpers.md) instead.[3][4] If Jaheira is in the party and rebukes him, Karcen will be intimidated and uncertain, not realizing that Jaheira was one until she spoke up.[5]
 
-On his patrol route, Karcen will often stop by [Carlorina the Wolf](https://bg3.wiki/wiki/Carlorina_the_Wolf), scheming and telling her to be sharp and to be ready for a signal.[6][7]
+On his patrol route, Karcen will often stop by [Carlorina the Wolf](carlorina-the-wolf.md), scheming and telling her to be sharp and to be ready for a signal.[6][7]
 
 ### Battle for the Guildhall
 
-When [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow), [Boss Friol](https://bg3.wiki/wiki/Friol), or [Trinoda](https://bg3.wiki/wiki/Trinoda) attempts to take over the Guildhall, Karcen will join the fight alongside his Zhentarim allies against the Guild on the south-western side, facing against [Lady Flux](https://bg3.wiki/wiki/Lady_Flux). Siding against the Zhentarim will end in Karcen's demise, or in his disappearance if he's knocked out.
+When [Roah Moonglow](roah-moonglow.md), [Boss Friol](friol.md), or [Trinoda](trinoda.md) attempts to take over the Guildhall, Karcen will join the fight alongside his Zhentarim allies against the Guild on the south-western side, facing against [Lady Flux](lady-flux.md). Siding against the Zhentarim will end in Karcen's demise, or in his disappearance if he's knocked out.
 
 Provided the party aids the Zhentarim win the battle, and he survives the fight in Guildhall, Karcen will stand at the door leading into the guildmaster's office. Talking with him afterwards will have him mention that he'd actually like to stay here, and will request a posting in the Guildhall as there is good money to be made.[8]
 
-If either [Fishbait Arno](https://bg3.wiki/wiki/Fishbait_Arno) or [Slick Inatra](https://bg3.wiki/wiki/Slick_Inatra) perished during the battle in the Guildhall, Gravedigger Karcen can take their place and be summoned with [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) variant [Black Fist Enforcers](https://bg3.wiki/wiki/Black_Fist_Enforcers), if the party completed [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke) and sided with the [Zhentarim](https://bg3.wiki/wiki/Zhentarim).
+If either [Fishbait Arno](fishbait-arno.md) or [Slick Inatra](slick-inatra.md) perished during the battle in the Guildhall, Gravedigger Karcen can take their place and be summoned with [Gather Your Allies](../features/actions/gather-your-allies-class-action.md) variant [Black Fist Enforcers](../features/actions/black-fist-enforcers.md), if the party completed [Aid the Underduke](../quests/aid-the-underduke.md) and sided with the [Zhentarim](../lore/zhentarim.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword +1](https://bg3.wiki/wiki/Longsword_%2B1)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Longsword +1](../equipment/weapons/longsword-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Trip Attack (Melee)](https://bg3.wiki/wiki/Trip_Attack_(Melee)) (Action + Superiority Die) – [Longsword +1](https://bg3.wiki/wiki/Longsword_%2B1)
+[Trip Attack (Melee)](../features/actions/trip-attack-melee.md) (Action + Superiority Die) – [Longsword +1](../equipment/weapons/longsword-plus-1.md)
 
-A powerful attack that possibly knocks the target [Prone](https://bg3.wiki/wiki/Prone).
+A powerful attack that possibly knocks the target [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Versatile Sneak Attack](https://bg3.wiki/wiki/Versatile_Sneak_Attack_(Melee)) (Action) – [Longsword +1](https://bg3.wiki/wiki/Longsword_%2B1)
+[Versatile Sneak Attack](../features/actions/versatile-sneak-attack-melee.md) (Action) – [Longsword +1](../equipment/weapons/longsword-plus-1.md)
 
-Deal extra damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal extra damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Cunning Action: Dash](https://bg3.wiki/wiki/Cunning_Action:_Dash) (Bonus Action)
+[Cunning Action: Dash](../features/actions/cunning-action-dash.md) (Bonus Action)
 
-Cover more distance this turn: double your [movement speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [movement speed](../core-rules/resources.md).
 
 - Range: Self
 - Recharge: Per turn
 
-[Action Surge](https://bg3.wiki/wiki/Action_Surge)
+[Action Surge](../features/actions/action-surge.md)
 
-Immediately gain an extra [Action](https://bg3.wiki/wiki/Resources#Action) to use this turn.
+Immediately gain an extra [Action](../core-rules/resources.md) to use this turn.
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ## Loot
 
-- [Longsword +1](https://bg3.wiki/wiki/Longsword_%2B1)
-- [Breastplate](https://bg3.wiki/wiki/Breastplate)
-- [Purple Worm Gullet](https://bg3.wiki/wiki/Purple_Worm_Gullet)
-- [Keep an Eye on Rugan](https://bg3.wiki/wiki/Keep_an_Eye_on_Rugan)
+- [Longsword +1](../equipment/weapons/longsword-plus-1.md)
+- [Breastplate](../equipment/armour/breastplate.md)
+- [Purple Worm Gullet](../items/other/purple-worm-gullet.md)
+- [Keep an Eye on Rugan](../items/books/keep-an-eye-on-rugan.md)
 
 ## Related quests
 
-- [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke)
-- [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain)
+- [Aid the Underduke](../quests/aid-the-underduke.md)
+- [Confront the Elder Brain](../quests/confront-the-elder-brain.md)
 
 ## Idle banter
 
@@ -286,12 +286,12 @@ Immediately gain an extra [Action](https://bg3.wiki/wiki/Resources#Action) to us
 
 ## Notes and references
 
-1. ↑ If sided with, Gravedigger Karcen is one of the most powerful Zhents during the battle, and is the Zhentarim' biggest damage-dealer. However, his damage is off-set as he usually battles [Lady Flux](https://bg3.wiki/wiki/Lady_Flux), whose [Rage: Wolf Heart](https://bg3.wiki/wiki/Rage:_Wolf_Heart) diminishes his [slashing](https://bg3.wiki/wiki/Slashing) damage.
-2. ↑ Unlike most [Fighter](https://bg3.wiki/wiki/Fighter) NPCs in the game, Gravedigger Karcen does not rely on the NPC variants of [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) attacks that allow them to use their [Manoeuvres](https://bg3.wiki/wiki/Manoeuvres) once per round without needing or expending a Superiority Die. Instead, he uses the player variant that allows him to use Manoeuvres as much as he wants, at the cost of Superiority Die resources.
+1. ↑ If sided with, Gravedigger Karcen is one of the most powerful Zhents during the battle, and is the Zhentarim' biggest damage-dealer. However, his damage is off-set as he usually battles [Lady Flux](lady-flux.md), whose [Rage: Wolf Heart](../features/actions/rage-wolf-heart.md) diminishes his [slashing](../core-rules/damage-types/slashing.md) damage.
+2. ↑ Unlike most [Fighter](../classes/fighter.md) NPCs in the game, Gravedigger Karcen does not rely on the NPC variants of [Superiority Die](../features/other/superiority-die.md) attacks that allow them to use their [Manoeuvres](../features/other/manoeuvres.md) once per round without needing or expending a Superiority Die. Instead, he uses the player variant that allows him to use Manoeuvres as much as he wants, at the cost of Superiority Die resources.
 3. ↑ *"D'you hear the Harpers were half wiped out? We should be sticking the last of their bleeding hearts, 'stead of guarding this place."* - Gravedigger Karcen<br> *"The mood I am in, boy, I urge you to try.*" - Jaheira *(if present)*<br> *"Eh. No disrespect meant - ma'am?"* - Gravedigger Karcen
 4. ↑ *"Zhentarim babysitting thugs. We're in Baldur's Gate - we should be out bullying Harpers and the like!"*
 5. ↑ Devnotes.
-6. ↑ Dialogue with [Carlorina the Wolf](https://bg3.wiki/wiki/Carlorina_the_Wolf):<br>*"Stay alert, 'Lorina."* - Gravedigger Karcen<br> *"Any news, 'Digger?"* - Carlorina the Wolf<br> *"No. Watch for the signal."*
-7. ↑ [Carlorina the Wolf](https://bg3.wiki/wiki/Carlorina_the_Wolf) and Gravedigger Karcen are seemingly meant to be on alert for an unexplained signal, potentially the one to turn on the [Guild](https://bg3.wiki/wiki/Guild), even though their local leader [Slick Inatra](https://bg3.wiki/wiki/Slick_Inatra) seem to be unaware.
+6. ↑ Dialogue with [Carlorina the Wolf](carlorina-the-wolf.md):<br>*"Stay alert, 'Lorina."* - Gravedigger Karcen<br> *"Any news, 'Digger?"* - Carlorina the Wolf<br> *"No. Watch for the signal."*
+7. ↑ [Carlorina the Wolf](carlorina-the-wolf.md) and Gravedigger Karcen are seemingly meant to be on alert for an unexplained signal, potentially the one to turn on the [Guild](../lore/the-guild.md), even though their local leader [Slick Inatra](slick-inatra.md) seem to be unaware.
 8. ↑ *"Reckon I'll ask to keep a posting here. Good money-racket down in this old ruin."*
 9. ↑ Dialogue file: [Act3/LowerCity/LOW_Guildhall_AD_Zhent_Mercenary_004_Patrol](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_Guildhall_AD_Zhent_Mercenary_004_Patrol.html)

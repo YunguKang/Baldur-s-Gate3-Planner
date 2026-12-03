@@ -25,25 +25,25 @@ wiki_categories:
 
 ### Faction
 
-[Church of Ilmater](https://bg3.wiki/wiki/Ilmater)
+[Church of Ilmater](ilmater.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Zombie](https://bg3.wiki/wiki/Zombie)
+[Zombie](../races/zombie.md)
 
 ### Archetype
 
-[Greater Zombie](https://bg3.wiki/wiki/Greater_Zombie)
+[Greater Zombie](greater-zombie.md)
 
 - Balanced
 - Explorer
@@ -97,11 +97,11 @@ wiki_categories:
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -151,11 +151,11 @@ wiki_categories:
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -205,11 +205,11 @@ wiki_categories:
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -233,17 +233,17 @@ wiki_categories:
 
 `WYR_OpenHand_Sarcophagus`
 
-**Raloric Windbane** is a corpse in the crypt underneath the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) in [Rivington](https://bg3.wiki/wiki/Rivington). He is raised as a [Greater Zombie](https://bg3.wiki/wiki/Greater_Zombie) if the party refuses to take the curse from the [Sentient Amulet (Rare)](https://bg3.wiki/wiki/Sentient_Amulet_(Rare)).
+**Raloric Windbane** is a corpse in the crypt underneath the [Open Hand Temple](../locations/open-hand-temple.md) in [Rivington](../locations/rivington.md). He is raised as a [Greater Zombie](greater-zombie.md) if the party refuses to take the curse from the [Sentient Amulet (Rare)](../equipment/amulets/sentient-amulet-rare.md).
 
 ## Involvement
 
 ### Act Three
 
-Upon reaching the Open Hand Temple, it is revealed that Shirra Clarwen died the previous year, and her spirit passed on. The monk's manifestation inside the sentient amulet laments the passing of her spirit, who would have born the curse, and asks the interacting party member if they will bear it instead. If they refuse, the spirit inside the amulet (now inside the body of [Shirra Clarwen](https://bg3.wiki/wiki/Shirra_Clarwen)) raises three nearby corpses, including Raloric Windbane, to attack the party.
+Upon reaching the Open Hand Temple, it is revealed that Shirra Clarwen died the previous year, and her spirit passed on. The monk's manifestation inside the sentient amulet laments the passing of her spirit, who would have born the curse, and asks the interacting party member if they will bear it instead. If they refuse, the spirit inside the amulet (now inside the body of [Shirra Clarwen](shirra-clarwen.md)) raises three nearby corpses, including Raloric Windbane, to attack the party.
 
 ## Combat
 
-[Slam](https://bg3.wiki/wiki/Slam_(Greater_Zombie)) (Action)
+[Slam](../features/actions/slam-greater-zombie.md) (Action)
 
 Hit a target with your bare fists.
 
@@ -251,10 +251,10 @@ Hit a target with your bare fists.
 
 ### Allies
 
-- [Flinster Sunseeker](https://bg3.wiki/wiki/Flinster_Sunseeker)
-- [Shirra Clarwen](https://bg3.wiki/wiki/Shirra_Clarwen)
-- [Suttida Attana](https://bg3.wiki/wiki/Suttida_Attana)
+- [Flinster Sunseeker](flinster-sunseeker.md)
+- [Shirra Clarwen](shirra-clarwen.md)
+- [Suttida Attana](suttida-attana.md)
 
 ## Related quests
 
-- [Help the Spirit of the Amulet](https://bg3.wiki/wiki/Help_the_Spirit_of_the_Amulet)
+- [Help the Spirit of the Amulet](../quests/help-the-spirit-of-the-amulet.md)

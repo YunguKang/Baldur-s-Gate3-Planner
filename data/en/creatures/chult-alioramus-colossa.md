@@ -34,7 +34,7 @@ Beast
 
 ### Race
 
-[Alioramus](https://bg3.wiki/wiki/Alioramus)
+[Alioramus](../races/alioramus.md)
 
 - Balanced
 - Explorer
@@ -80,8 +80,8 @@ Beast
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -123,8 +123,8 @@ Beast
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -166,8 +166,8 @@ Beast
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -183,7 +183,7 @@ Beast
 
 `WYR_Alioramus_Female`
 
-**Chult Alioramus Colossa** is a female [alioramus](https://bg3.wiki/wiki/Chult_Alioramus) found in the [Jungle](https://bg3.wiki/wiki/Jungle) in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. Alioramus can move quickly and make leaping attacks.
+**Chult Alioramus Colossa** is a female [alioramus](chult-alioramus.md) found in the [Jungle](../locations/jungle.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. Alioramus can move quickly and make leaping attacks.
 
 The alioramus colossa leads a group of male alioramus, using its mating pheromones to give the pack additional damage and resistances.
 
@@ -191,25 +191,25 @@ The alioramus colossa leads a group of male alioramus, using its mating pheromon
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Alioramus)) (Action)
+[Bite](../features/actions/bite-alioramus.md) (Action)
 
 Bite a target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Exude Mating Pheromones](https://bg3.wiki/wiki/Exude_Mating_Pheromones) (Action)
+[Exude Mating Pheromones](../features/actions/exude-mating-pheromones.md) (Action)
 
-The alioramus excretes its pheromones to drive any other nearby alioramus into a [Frenzy](https://bg3.wiki/wiki/Mating_Frenzy).
+The alioramus excretes its pheromones to drive any other nearby alioramus into a [Frenzy](../conditions/mating-frenzy.md).
 
 - Range: Self
 - AoE: 3 m (10 ft) Radius
 
-[Pounce](https://bg3.wiki/wiki/Pounce_(Alioramus)) (Bonus Action + Movement Speed)
+[Pounce](../features/actions/pounce-alioramus.md) (Bonus Action + Movement Speed)
 
-Leap at a target to bite it and possibly knock nearby enemies [Prone](https://bg3.wiki/wiki/Prone).
+Leap at a target to bite it and possibly knock nearby enemies [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 10 m (33 ft)
 - AoE: 3 m (10 ft) Radius
 - Recharge: Per turn

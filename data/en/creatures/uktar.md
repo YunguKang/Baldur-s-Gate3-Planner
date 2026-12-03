@@ -40,25 +40,25 @@ Male
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 
@@ -110,7 +110,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -158,9 +158,9 @@ Guildhall
 
 ### Act Three
 
-Uktar is first found inside [Nine-Fingers Keene's](https://bg3.wiki/wiki/Nine-Fingers_Keene) office, arguing with her about an orphanage which has fallen behind on its payments and how they should resolve the matter while also upholding the Guild's reputation. At a break in the conversation, Uktar notices the party's presence and reprimands them for listening in, before Nine-Fingers takes over and becomes the focus of the conversation.
+Uktar is first found inside [Nine-Fingers Keene's](nine-fingers-keene.md) office, arguing with her about an orphanage which has fallen behind on its payments and how they should resolve the matter while also upholding the Guild's reputation. At a break in the conversation, Uktar notices the party's presence and reprimands them for listening in, before Nine-Fingers takes over and becomes the focus of the conversation.
 
-Afterwards, if a party member starts a conversation with Uktar for the first time, they can make a [History](https://bg3.wiki/wiki/History) check on the origins of his name:
+Afterwards, if a party member starts a conversation with Uktar for the first time, they can make a [History](../core-rules/skills/history.md) check on the origins of his name:
 
 [3]
 
@@ -168,13 +168,13 @@ Afterwards, if a party member starts a conversation with Uktar for the first tim
 
 Passing this check reveals that "Uktar" is the 11th month of the year, more commonly known as 'the Rotting', the time in which all things decay and die. Uktar reveals that the name was given to him by Nine-Fingers, and the party can remark that there appears to be no love between him and Nine-Fingers.
 
-Uktar is an alternative to [Tut Thistlebog](https://bg3.wiki/wiki/Tut_Thistlebog) as a source for the [Stone Lord's](https://bg3.wiki/wiki/Minsc) plans. If [Jaheira](https://bg3.wiki/wiki/Jaheira) is in the party when meeting with [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene), but not the one speaking, the information is delivered automatically, which truncates the interaction with Tut.
+Uktar is an alternative to [Tut Thistlebog](tut-thistlebog.md) as a source for the [Stone Lord's](minsc.md) plans. If [Jaheira](jaheira.md) is in the party when meeting with [Nine-Fingers Keene](nine-fingers-keene.md), but not the one speaking, the information is delivered automatically, which truncates the interaction with Tut.
 
 His name also appears in the text of multiple books which discuss Guild activities in recent (game world) history.
 
 ### Vault Key Business
 
-Uktar offers a ransom for [High Security Vault Keys](https://bg3.wiki/wiki/High_Security_Vault_Key)[4] for the [Counting House](https://bg3.wiki/wiki/Counting_House) – but only if the contents of the corresponding vault remain untouched. For each one delivered to Uktar, he responds with a unique comment corresponding to the previous owner of the key. This comment is the same whether or not the vault itself has been looted.
+Uktar offers a ransom for [High Security Vault Keys](../disambiguation/high-security-vault-key.md)[4] for the [Counting House](../locations/the-counting-house.md) – but only if the contents of the corresponding vault remain untouched. For each one delivered to Uktar, he responds with a unique comment corresponding to the previous owner of the key. This comment is the same whether or not the vault itself has been looted.
 
 [3]
 
@@ -216,19 +216,19 @@ Uktar has no special combat abilities. He cowers and does not enter the initiati
 
 ## Related quests
 
-- [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke)
+- [Aid the Underduke](../quests/aid-the-underduke.md)
 
 ## Related literature
 
-- [Inroads by Arms Dealer Gortash](https://bg3.wiki/wiki/Inroads_by_Arms_Dealer_Gortash)
-- [Seeking Letter of Credit](https://bg3.wiki/wiki/Seeking_Letter_of_Credit)
-- [Skeletons in Patriar Closets](https://bg3.wiki/wiki/Skeletons_in_Patriar_Closets)
-- [Special Operation - Infernal Arms](https://bg3.wiki/wiki/Special_Operation_-_Infernal_Arms)
-- [Upcoming Knife Fights](https://bg3.wiki/wiki/Upcoming_Knife_Fights)
+- [Inroads by Arms Dealer Gortash](../items/books/inroads-by-arms-dealer-gortash.md)
+- [Seeking Letter of Credit](../items/books/seeking-letter-of-credit.md)
+- [Skeletons in Patriar Closets](../items/books/skeletons-in-patriar-closets.md)
+- [Special Operation - Infernal Arms](../items/books/special-operation-infernal-arms.md)
+- [Upcoming Knife Fights](../items/books/upcoming-knife-fights.md)
 
 ## Notes and references
 
 1. ↑ "Bursar" roughly means a "manager of financial affairs."
 2. ↑ Quote source: LOW_Guildhall_Bursar
 3. ↑ 3.0 3.1 Dialogue file: [Act3/LowerCity/LOW_Guildhall_Bursar](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_Guildhall_Bursar.html)
-4. ↑ Not to be confused with Counting House vault or safe keys. The high security vaults are in the room with [Rakath Glitterbeard](https://bg3.wiki/wiki/Rakath_Glitterbeard).
+4. ↑ Not to be confused with Counting House vault or safe keys. The high security vaults are in the room with [Rakath Glitterbeard](rakath-glitterbeard.md).

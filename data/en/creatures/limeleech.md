@@ -40,29 +40,29 @@ Female
 
 ### Faction
 
-[Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance)
+[Society of Brilliance](../lore/society-of-brilliance.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Drow](https://bg3.wiki/wiki/Drow)
+[Drow](../races/drow.md)
 
 ### Subrace
 
-[Lolth-sworn drow](https://bg3.wiki/wiki/Lolth-sworn_drow)
+[Lolth-sworn drow](../races/drow.md)
 
 ### Class
 
-[Druid](https://bg3.wiki/wiki/Druid)
+[Druid](../classes/druid.md)
 
 - Balanced
 - Explorer
@@ -120,10 +120,10 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -177,10 +177,10 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -234,10 +234,10 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -253,7 +253,7 @@ Female
 
 `LOW_TheLodge_Scientist`
 
-**Professor Limeleech** is a [Lolth-sworn drow](https://bg3.wiki/wiki/Lolth-sworn_drow) [druid](https://bg3.wiki/wiki/Druid) and member of the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance).
+**Professor Limeleech** is a [Lolth-sworn drow](../races/drow.md) [druid](../classes/druid.md) and member of the [Society of Brilliance](../lore/society-of-brilliance.md).
 
 > “ Once I publish my paper proving that it's just hyena mite infections that make gnolls so angry, I'll be famous! „
 
@@ -261,55 +261,55 @@ Female
 
 ## Involvement
 
-Limeleech can be encountered in [The Lodge](https://bg3.wiki/wiki/The_Lodge) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Limeleech can be encountered in [The Lodge](../locations/the-lodge.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Blight](https://bg3.wiki/wiki/Blight) (Action + Level 4 Spell Slot)
+[Blight](../spells/level-4/blight.md) (Action + Level 4 Spell Slot)
 
-Deals 8d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against it.
+Deals 8d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](../core-rules/advantage.md) on the [Saving Throw](../core-rules/saving-throws.md) against it.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Cloudkill](https://bg3.wiki/wiki/Cloudkill) (Action + Level 5 Spell Slot)
+[Cloudkill](../spells/level-5/cloudkill.md) (Action + Level 5 Spell Slot)
 
-Craft a large cloud that inflicts 5d8 [Poison](https://bg3.wiki/wiki/Poison) damage per turn. You can reposition the cloud every turn.
+Craft a large cloud that inflicts 5d8 [Poison](../core-rules/damage-types/poison.md) damage per turn. You can reposition the cloud every turn.
 
 The cloud Heavily Obscures everything within it.
 
 - Range: 18 m (60 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Web](https://bg3.wiki/wiki/Web) (Action + Level 2 Spell Slot)
+[Web](../spells/level-2/web.md) (Action + Level 2 Spell Slot)
 
-Cover an area in thick, flammable webbing that can [Enweb](https://bg3.wiki/wiki/Enwebbed) creatures within.
+Cover an area in thick, flammable webbing that can [Enweb](../conditions/enwebbed.md) creatures within.
 
-An ally can use its [Help](https://bg3.wiki/wiki/Help) action to try and tear away the webs.
+An ally can use its [Help](../features/actions/help.md) action to try and tear away the webs.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 4 m (13 ft) Radius
 
-[Wild Shape: Spider](https://bg3.wiki/wiki/Wild_Shape:_Spider) (Action + Wild Shape Charge)
+[Wild Shape: Spider](../features/actions/wild-shape-spider.md) (Action + Wild Shape Charge)
 
-Assume the shape of of a giant spider that can [Enweb](https://bg3.wiki/wiki/Web_(Spider)) enemies. The giant spider has a starting health of 20 [hit points](https://bg3.wiki/wiki/Hit_points) that increases every two druid levels.
+Assume the shape of of a giant spider that can [Enweb](../features/actions/web-spider.md) enemies. The giant spider has a starting health of 20 [hit points](../core-rules/hit-points.md) that increases every two druid levels.
 
-While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) scores.
+While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](../core-rules/abilities/intelligence.md), [Wisdom](../core-rules/abilities/wisdom.md), and [Charisma](../core-rules/abilities/charisma.md) scores.
 
-When your beast form drops to 0 [hit points](https://bg3.wiki/wiki/Hit_Points), you revert to your normal form.
+When your beast form drops to 0 [hit points](../core-rules/hit-points.md), you revert to your normal form.
 
 ### Notable loot
 
-- [Broken Parasite Jar](https://bg3.wiki/wiki/Broken_Parasite_Jar)
-- [Limeleech's Chest Key](https://bg3.wiki/wiki/Limeleech%27s_Chest_Key)
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
-- [Robe](https://bg3.wiki/wiki/Robe)
-- [The Pilgrimage to Gravenhollow](https://bg3.wiki/wiki/The_Pilgrimage_to_Gravenhollow)
+- [Broken Parasite Jar](../items/other/broken-parasite-jar.md)
+- [Limeleech's Chest Key](../items/other/limeleechs-chest-key.md)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
+- [Robe](../equipment/armour/robe.md)
+- [The Pilgrimage to Gravenhollow](../items/books/the-pilgrimage-to-gravenhollow.md)

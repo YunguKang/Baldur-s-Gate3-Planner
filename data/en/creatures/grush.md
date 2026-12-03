@@ -35,29 +35,29 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Warrior](https://bg3.wiki/wiki/Goblin_Warrior)
+[Goblin Warrior](goblin-warrior.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -116,8 +116,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -171,8 +171,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -226,9 +226,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -282,9 +282,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -308,7 +308,7 @@ Male
 
 `GOB_Goblin_Generic`
 
-**Lookout Grush** is a goblin stationed at the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) in [Act One](https://bg3.wiki/wiki/Act_One). He and [Torturer Spike](https://bg3.wiki/wiki/Spike) are interrogating [Liam](https://bg3.wiki/wiki/Liam) next to the [Bloodied Shrine](https://bg3.wiki/wiki/Bloodied_Shrine).
+**Lookout Grush** is a goblin stationed at the [Shattered Sanctum](../locations/shattered-sanctum.md) in [Act One](../quests/acts/act-one.md). He and [Torturer Spike](spike.md) are interrogating [Liam](liam.md) next to the [Bloodied Shrine](../locations/bloodied-shrine.md).
 
 > “ Keep yer mitts off the prisoner. 'E's mine. MINE „
 
@@ -320,28 +320,28 @@ Male
 
 When a party member approaches, a cutscene plays out where Spike tortures Liam and asks them to join him. The party member can take over the interrogation, force Grush and Spike to leave using their Illithid tadpole, or deceive them to into believing they have been relieved of their duties.
 
-If the party member tortures Liam into revealing the [Emerald Grove's](https://bg3.wiki/wiki/Emerald_Grove) location, Grush informs [Minthara](https://bg3.wiki/wiki/Minthara), who prepares an assault on the Grove. After informing Minthara, Grush moves to where [Abdirak](https://bg3.wiki/wiki/Abdirak) is and loiters there.
+If the party member tortures Liam into revealing the [Emerald Grove's](../locations/emerald-grove.md) location, Grush informs [Minthara](minthara.md), who prepares an assault on the Grove. After informing Minthara, Grush moves to where [Abdirak](abdirak.md) is and loiters there.
 
-If Spike witnesses a party member undergo the pain ritual with [Abdirak](https://bg3.wiki/wiki/Abdirak), he exclaims that he needs to "see it again" and commands Grush to undergo the ritual as well. The party can then watch as Grush takes hit after hit, eventually succumbing and getting [Knocked Out](https://bg3.wiki/wiki/Knocked_Out).
+If Spike witnesses a party member undergo the pain ritual with [Abdirak](abdirak.md), he exclaims that he needs to "see it again" and commands Grush to undergo the ritual as well. The party can then watch as Grush takes hit after hit, eventually succumbing and getting [Knocked Out](../conditions/knocked-out.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (Action + Superiority Die) – [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+[Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md) (Action + Superiority Die) – [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
-Possibly [Frighten](https://bg3.wiki/wiki/Frightened) your target. They'll have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and be unable to move.
+Possibly [Frighten](../conditions/frightened.md) your target. They'll have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md) and be unable to move.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -349,5 +349,5 @@ Throws a sharp stone at a foe.
 
 ### Loot
 
-- [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
-- [Helmet](https://bg3.wiki/wiki/Helmet)
+- [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
+- [Helmet](../equipment/headwear/helmet.md)

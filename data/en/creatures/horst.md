@@ -232,7 +232,7 @@ Horst runs the [Velveteen Elixir](https://bg3.wiki/wiki/Velveteen_Elixir) above 
 
 ## Loot
 
-- [Storage Key (Stylin' Horst)](https://bg3.wiki/wiki/Storage_Key_(Stylin'_Horst))
+- [Storage Key (Stylin' Horst)](../items/other/storage-key-stylin-horst.md)
 
 ## Store
 
@@ -248,4 +248,4 @@ Horst runs the [Velveteen Elixir](https://bg3.wiki/wiki/Velveteen_Elixir) above 
 
 ## Related literature
 
-- [Potion Catalogue](https://bg3.wiki/wiki/Potion_Catalogue)
+- [Potion Catalogue](../items/books/potion-catalogue.md)

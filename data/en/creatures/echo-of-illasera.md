@@ -62,15 +62,15 @@ Medium
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Ghost](https://bg3.wiki/wiki/Ghost)
+[Ghost](../races/ghost.md)
 
 ### Class
 
-[Sorcerer](https://bg3.wiki/wiki/Sorcerer)
+[Sorcerer](../classes/sorcerer.md)
 
 - Balanced
 - Explorer
@@ -132,17 +132,17 @@ Medium
 
 ## Conditions
 
-- [**Bhaalspawn Essence: Illasera**](https://bg3.wiki/wiki/Bhaalspawn_Essence:_Illasera)• When Illasera's ghost dies, Sarevok will be permanently [Hastened](https://bg3.wiki/wiki/Hastened_(condition)) and will be unaffected by [Paralysis](https://bg3.wiki/wiki/SG_Paralyzed), [Restraints](https://bg3.wiki/wiki/SG_Restrained), or any attempts to reduce his movement speed.
+- [**Bhaalspawn Essence: Illasera**](../conditions/bhaalspawn-essence-illasera.md)• When Illasera's ghost dies, Sarevok will be permanently [Hastened](../conditions/hastened-condition.md) and will be unaffected by [Paralysis](../conditions/technical/paralyzed-status-group.md), [Restraints](../conditions/technical/restrained-status-group.md), or any attempts to reduce his movement speed.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Metamagic: Distant Spell**](https://bg3.wiki/wiki/Metamagic:_Distant_Spell)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Metamagic: Distant Spell**](../features/passive/metamagic-distant-spell.md)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Explorer Difficulty Stats
 
@@ -200,17 +200,17 @@ Medium
 
 ## Conditions
 
-- [**Bhaalspawn Essence: Illasera**](https://bg3.wiki/wiki/Bhaalspawn_Essence:_Illasera)• When Illasera's ghost dies, Sarevok will be permanently [Hastened](https://bg3.wiki/wiki/Hastened_(condition)) and will be unaffected by [Paralysis](https://bg3.wiki/wiki/SG_Paralyzed), [Restraints](https://bg3.wiki/wiki/SG_Restrained), or any attempts to reduce his movement speed.
+- [**Bhaalspawn Essence: Illasera**](../conditions/bhaalspawn-essence-illasera.md)• When Illasera's ghost dies, Sarevok will be permanently [Hastened](../conditions/hastened-condition.md) and will be unaffected by [Paralysis](../conditions/technical/paralyzed-status-group.md), [Restraints](../conditions/technical/restrained-status-group.md), or any attempts to reduce his movement speed.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Metamagic: Distant Spell**](https://bg3.wiki/wiki/Metamagic:_Distant_Spell)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Metamagic: Distant Spell**](../features/passive/metamagic-distant-spell.md)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Tactician Difficulty Stats
 
@@ -268,17 +268,17 @@ Medium
 
 ## Conditions
 
-- [**Bhaalspawn Essence: Illasera**](https://bg3.wiki/wiki/Bhaalspawn_Essence:_Illasera)• When Illasera's ghost dies, Sarevok will be permanently [Hastened](https://bg3.wiki/wiki/Hastened_(condition)) and will be unaffected by [Paralysis](https://bg3.wiki/wiki/SG_Paralyzed), [Restraints](https://bg3.wiki/wiki/SG_Restrained), or any attempts to reduce his movement speed.
+- [**Bhaalspawn Essence: Illasera**](../conditions/bhaalspawn-essence-illasera.md)• When Illasera's ghost dies, Sarevok will be permanently [Hastened](../conditions/hastened-condition.md) and will be unaffected by [Paralysis](../conditions/technical/paralyzed-status-group.md), [Restraints](../conditions/technical/restrained-status-group.md), or any attempts to reduce his movement speed.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Metamagic: Distant Spell**](https://bg3.wiki/wiki/Metamagic:_Distant_Spell)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Metamagic: Distant Spell**](../features/passive/metamagic-distant-spell.md)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Technical
 
@@ -294,7 +294,7 @@ Medium
 
 `LOW_Illasera`
 
-**Echo of Illasera** is a ghost of an elven [Bhaalspawn](https://bg3.wiki/wiki/Bhaalspawn). She was one of the members of the *Five* during the Bhaalspawn crisis and was the first of them to have been defeated by Gorion's Ward.
+**Echo of Illasera** is a ghost of an elven [Bhaalspawn](../unsorted/bhaalspawn.md). She was one of the members of the *Five* during the Bhaalspawn crisis and was the first of them to have been defeated by Gorion's Ward.
 
 > “ I am Illasera the Quick. Child of Bhaal. Slayer of his idle children. Cut down before my time. „
 
@@ -304,37 +304,37 @@ Medium
 
 ### Backstory
 
-In life, Illasera was once a Bhaalspawn and a member of the Five which was an alliance between five powerful Bhaalspawns formed by [Amelyssan](https://bg3.wiki/wiki/Echo_of_Amelyssan), [Bhaal's](https://bg3.wiki/wiki/Bhaal) high priestess, that sought to slaughter their siblings in exchange for power. Illasera was tasked to kill the famous Bhaalspawn known as Gorion's Ward and ambushed them and their party at the [Grove of the Ancients](https://forgottenrealms.fandom.com/wiki/Grove_of_the_Ancients). The two fought, but Gorion's Ward ultimately defeated Illasera, making her the first of the Five to have been slain.
+In life, Illasera was once a Bhaalspawn and a member of the Five which was an alliance between five powerful Bhaalspawns formed by [Amelyssan](echo-of-amelyssan.md), [Bhaal's](bhaal.md) high priestess, that sought to slaughter their siblings in exchange for power. Illasera was tasked to kill the famous Bhaalspawn known as Gorion's Ward and ambushed them and their party at the [Grove of the Ancients](https://forgottenrealms.fandom.com/wiki/Grove_of_the_Ancients). The two fought, but Gorion's Ward ultimately defeated Illasera, making her the first of the Five to have been slain.
 
-Bhaal was [resurrected](https://forgottenrealms.fandom.com/wiki/Bhaal%23Reemergance) a century after Illasera's death. After this [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev) was able to bring her back as an Echo to serve in the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) along with [Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal), [Sendai](https://bg3.wiki/wiki/Echo_of_Sendai) and Amelyssan.
+Bhaal was [resurrected](https://forgottenrealms.fandom.com/wiki/Bhaal%23Reemergance) a century after Illasera's death. After this [Sarevok Anchev](sarevok-anchev.md) was able to bring her back as an Echo to serve in the [Murder Tribunal](../locations/murder-tribunal.md) along with [Abazigal](echo-of-abazigal.md), [Sendai](echo-of-sendai.md) and Amelyssan.
 
 ## Involvement
 
-Illasera is in the Murder Tribunal, where she accompanies [Sarevok](https://bg3.wiki/wiki/Sarevok_Anchev). If the player character refuses to become an Unholy Assassin or performs any hostile actions she becomes hostile. If the player character instead completes [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal) and becomes an Unholy Assassin of Bhaal, she can be questioned to learn more about her history.
+Illasera is in the Murder Tribunal, where she accompanies [Sarevok](sarevok-anchev.md). If the player character refuses to become an Unholy Assassin or performs any hostile actions she becomes hostile. If the player character instead completes [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md) and becomes an Unholy Assassin of Bhaal, she can be questioned to learn more about her history.
 
-If the party chooses to fight the Murder Tribunal and the Echo of Illasera is destroyed before Sarevok, he gains the condition [Absorbed Essence: Illasera](https://bg3.wiki/wiki/Absorbed_Essence:_Illasera). If Sarevok is killed first, the Echo of Illasera gains [Retributive Justice](https://bg3.wiki/wiki/Retributive_Justice_(Illasera)) instead.
+If the party chooses to fight the Murder Tribunal and the Echo of Illasera is destroyed before Sarevok, he gains the condition [Absorbed Essence: Illasera](../conditions/absorbed-essence-illasera.md). If Sarevok is killed first, the Echo of Illasera gains [Retributive Justice](../conditions/retributive-justice-illasera.md) instead.
 
 ## Combat
 
 ### Attacks and actions
 
-Echo of Illasera can cast spells using up to Level 6 [Spell Slots](https://bg3.wiki/wiki/Spell_Slots).
+Echo of Illasera can cast spells using up to Level 6 [Spell Slots](../spells/spells.md).
 
-[Haste](https://bg3.wiki/wiki/Haste) (Action + Level 3 Spell Slot)
+[Haste](../spells/level-3/haste.md) (Action + Level 3 Spell Slot)
 
-Target yourself or an ally to become [Hastened](https://bg3.wiki/wiki/Hastened_(condition)). The creature has a +2 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class), [Advantage](https://bg3.wiki/wiki/Advantage) on [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throws](https://bg3.wiki/wiki/Saving_Throw), its [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is doubled, and can take one additional [Action](https://bg3.wiki/wiki/Action) per turn.
+Target yourself or an ally to become [Hastened](../conditions/hastened-condition.md). The creature has a +2 bonus to [Armour Class](../core-rules/armour-class.md), [Advantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throws](../core-rules/saving-throws.md), its [Movement Speed](../core-rules/resources.md) is doubled, and can take one additional [Action](../core-rules/resources.md) per turn.
 
 - Range: 9 m (30 ft)
 
-[Counterspell](https://bg3.wiki/wiki/Counterspell) (Reaction + Level 3 Spell Slot)
+[Counterspell](../spells/level-3/counterspell.md) (Reaction + Level 3 Spell Slot)
 
 Try to stop a spell being cast.
 
-If it is higher level than the spell slot you used to Counterspell, you must make a [check](https://bg3.wiki/wiki/Ability_Check) using your spellcasting ability*[[See: Bugs](https://bg3.wiki/wiki/Counterspell#Bugs)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
+If it is higher level than the spell slot you used to Counterspell, you must make a [check](../core-rules/abilities.md) using your spellcasting ability*[[See: Bugs](../spells/level-3/counterspell.md)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
@@ -342,27 +342,27 @@ Fly to a target position
 
 #### After Sarevok dies and Retributive Justice is gained
 
-[Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt) (Action + Level 1 Spell Slot)
+[Guiding Bolt](../spells/level-1/guiding-bolt.md) (Action + Level 1 Spell Slot)
 
-The next attack roll against this target has [Advantage](https://bg3.wiki/wiki/Advantage).
+The next attack roll against this target has [Advantage](../core-rules/advantage.md).
 
 - Range: 18 m (60 ft)
 
-[Spirit Guardians](https://bg3.wiki/wiki/Spirit_Guardians) (Action + Level 3 Spell Slot)
+[Spirit Guardians](../spells/level-3/spirit-guardians.md) (Action + Level 3 Spell Slot)
 
 Call forth spirits to protect you.
 
-Nearby enemies take 3d8 [Radiant](https://bg3.wiki/wiki/Radiant) or 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage per turn, and their [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) is halved.
+Nearby enemies take 3d8 [Radiant](../core-rules/damage-types/radiant.md) or 3d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage per turn, and their [Movement Speed](../core-rules/resources.md) is halved.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 3 m (10 ft) Radius
 
 ## Related Quests
 
-- [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal)
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
+- [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md)
+- [Investigate the Murders](../quests/investigate-the-murders.md)
 
 ## See also
 
-- [List of references to previous Baldur's Gate games](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur%27s_Gate_games)
+- [List of references to previous Baldur's Gate games](../lists/list-of-references-to-previous-baldurs-gate-games.md)

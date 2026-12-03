@@ -21,7 +21,7 @@ wiki_categories:
 
 # Clover
 
-> Not to be confused with [The Clover](https://bg3.wiki/wiki/The_Clover)
+> Not to be confused with [The Clover](../equipment/weapons/the-clover.md)
 
 ## Fist Clover
 
@@ -38,29 +38,29 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Archer](https://bg3.wiki/wiki/Flaming_Fist_Archer)
+[Flaming Fist Archer](flaming-fist-archer.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -118,10 +118,10 @@ Female
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -175,10 +175,10 @@ Female
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -232,10 +232,10 @@ Female
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -259,7 +259,7 @@ Female
 
 `BG_Guard`
 
-**Fist Clover** is a [human](https://bg3.wiki/wiki/Human) [ranger](https://bg3.wiki/wiki/Ranger) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). She can be found in [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist Clover** is a [human](../races/human.md) [ranger](../classes/ranger.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). She can be found in [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Hey, good-looking. Behave yourself, yeah? I'd hate to see someone as pretty as you in cuffs. „
 
@@ -269,32 +269,32 @@ Female
 
 ### Act Three
 
-Clover patrols the territory of the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks) from the entrance and inside to the far wall, climbing up the wooden ramparts gallery. If spoken to, she reacts a bit more casual than other Fists on duty, expressing a special attitude to characters of races uncommon to the city:
+Clover patrols the territory of the [Basilisk Gate Barracks](../locations/basilisk-gate-barracks.md) from the entrance and inside to the far wall, climbing up the wooden ramparts gallery. If spoken to, she reacts a bit more casual than other Fists on duty, expressing a special attitude to characters of races uncommon to the city:
 
 - **To a rarely-met race[1]:** Well, hello. I've never seen anyone as *interesting* as yourself. Behave, yeah? I'd hate to see someone as pretty as you in cuffs.
 - **To an Underdark-origin character:** Well, hello. We don't get too many visitors from down below. Behave, yeah? I'd hate to see someone as pretty as you in cuffs.
 - **To a Half-Orc character:** Your arms are like tree trunks - they're amazing! Kindly behave yourself while you're here, yeah? I don't fancy my chances if I have to tackle you.
 
-Clover also occasionally talks to [Fist Murphy](https://bg3.wiki/wiki/Murphy) (who endures his punishment at the barracks' entrance), obviously being tasked to check on him. She mostly reproaches him, but also feels sympathetic, as she had previously experienced the same punishment herself, and offers to sneak him some lunch.
+Clover also occasionally talks to [Fist Murphy](murphy.md) (who endures his punishment at the barracks' entrance), obviously being tasked to check on him. She mostly reproaches him, but also feels sympathetic, as she had previously experienced the same punishment herself, and offers to sneak him some lunch.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) (Action + Bonus Action + Level 1 Spell Slot) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md) (Action + Bonus Action + Level 1 Spell Slot) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Volley](https://bg3.wiki/wiki/Volley) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Volley](../features/actions/volley.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
@@ -303,9 +303,9 @@ Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 
 ### Notable loot
 
-- [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
-- [Key (Clover)](https://bg3.wiki/wiki/Key_(Clover))
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
+- [Key (Clover)](../items/other/key-clover.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Idle banter
 
@@ -314,7 +314,7 @@ Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 -
   - **Murphy**: Can I put my leg down yet?
 -
-  - **Clover**: Nope - you're still in [Blaze Portyr's](https://bg3.wiki/wiki/Liara_Portyr) bad books.
+  - **Clover**: Nope - you're still in [Blaze Portyr's](liara-portyr.md) bad books.
 -
   - **Murphy**: But I - I can't feel my leg!
 -
@@ -347,7 +347,7 @@ Fire a cascade of magical broadheads and bodkin arrows upon nearby foes.
 [2]
 
 -
-  - **Clover**: All right, Murphy, five more minutes and your punishment is over. *(If [Gortash](https://bg3.wiki/wiki/Gortash) has been defeated.)*
+  - **Clover**: All right, Murphy, five more minutes and your punishment is over. *(If [Gortash](enver-gortash.md) has been defeated.)*
 -
   - **Murphy**: I'm getting off easy? What happened, has the Blaze gone soft?
 -

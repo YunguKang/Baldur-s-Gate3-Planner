@@ -21,7 +21,7 @@ wiki_categories:
 
 # Rowan (Requisitioned Barn)
 
-> Not to be confused with [Rowan (Mountain Pass)](https://bg3.wiki/wiki/Rowan_(Mountain_Pass))
+> Not to be confused with [Rowan (Mountain Pass)](rowan-mountain-pass.md)
 
 ## Fist Rowan
 
@@ -38,33 +38,33 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Protector](https://bg3.wiki/wiki/Flaming_Fist_Protector)
+[Flaming Fist Protector](flaming-fist-protector.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Battle Master](https://bg3.wiki/wiki/Battle_Master)
+[Battle Master](../classes/subclasses/battle-master.md)
 
 - Balanced
 - Explorer
@@ -118,9 +118,9 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Explorer Difficulty Stats
 
@@ -170,9 +170,9 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Tactician Difficulty Stats
 
@@ -222,9 +222,9 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Protection**](https://bg3.wiki/wiki/Protection)When using a [shield](https://bg3.wiki/wiki/Shields), impose [disadvantage](https://bg3.wiki/wiki/Disadvantage) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
 
 ## Technical
 
@@ -248,7 +248,7 @@ Male
 
 `BG_Guard`
 
-**Fist Rowan** is a [human](https://bg3.wiki/wiki/Human) [fighter](https://bg3.wiki/wiki/Fighter) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He is in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist Rowan** is a [human](../races/human.md) [fighter](../classes/fighter.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). He is in [Rivington](../locations/rivington.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Give me one good reason why you're here - preferably in one word or less. „
 
@@ -256,17 +256,17 @@ Male
 
 ## Overview
 
-Rowan together with [Fist Poole](https://bg3.wiki/wiki/Poole), [Fist Varone](https://bg3.wiki/wiki/Varone), [Fist Madigan](https://bg3.wiki/wiki/Madigan), [Fist Lochan](https://bg3.wiki/wiki/Lochan) and [Fist Broadhorn](https://bg3.wiki/wiki/Broadhorn), under command of [Manip Nestor](https://bg3.wiki/wiki/Nestor), guards the goods donated to the benefit of refugees, put into storage inside the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn). Rowan is one of two guards stationed outside; he looks over the side entrance to the barn.
+Rowan together with [Fist Poole](poole.md), [Fist Varone](varone.md), [Fist Madigan](madigan.md), [Fist Lochan](lochan.md) and [Fist Broadhorn](broadhorn.md), under command of [Manip Nestor](nestor.md), guards the goods donated to the benefit of refugees, put into storage inside the [Requisitioned Barn](../locations/requisitioned-barn.md). Rowan is one of two guards stationed outside; he looks over the side entrance to the barn.
 
 ## Involvement
 
-Fist Rowan is one of five characters in Rivington who might serve as a disguise for [Orin the Red](https://bg3.wiki/wiki/Orin) in her attempts to threaten and baffle the party. Depending on this, interaction with Rowan takes two completely different courses.
+Fist Rowan is one of five characters in Rivington who might serve as a disguise for [Orin the Red](orin.md) in her attempts to threaten and baffle the party. Depending on this, interaction with Rowan takes two completely different courses.
 
 #### Rowan the real Flaming Fist
 
 In this case, if any party member is spotted by Rowan while trying to sneak into the barn without permission or spotted inside, the Fist orders them to go and speak with the manip (which immediately moves the party to the entrance). Being caught the second time leads them to be arrested.
 
-Any party member caught by Rowan trying to sneak into the barn (for the first time only) has a unique dialogue line with him. Unlike talking to Madigan, this option is available for all classes (not only [Rogue](https://bg3.wiki/wiki/Rogue) characters).
+Any party member caught by Rowan trying to sneak into the barn (for the first time only) has a unique dialogue line with him. Unlike talking to Madigan, this option is available for all classes (not only [Rogue](../classes/rogue.md) characters).
 
 [1]
 
@@ -294,40 +294,40 @@ Choosing certain lines in dialogue with Orin guised as Rowan grants the followin
 
 The player character dialogue options here belong to the Custom Origin (Tav). Other origins have their own set of possible answers and unique formulations for those lines which support or contradict Orin's opinion.
 
-If Rowan is the first Orin's impersonation encountered in the current playthrough, this also grants the [Personal Relations](https://bg3.wiki/wiki/Haunted_One#Personal_Relations) inspiration to characters with the [Haunted One](https://bg3.wiki/wiki/Haunted_One) background.
+If Rowan is the first Orin's impersonation encountered in the current playthrough, this also grants the [Personal Relations](../backgrounds/haunted-one.md) inspiration to characters with the [Haunted One](../backgrounds/haunted-one.md) background.
 
-Regardless of the player character's answers, Orin threatens them and teleports away. This updates [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin%27s_Netherstone), but is not required to progress the quest.
+Regardless of the player character's answers, Orin threatens them and teleports away. This updates [Get Orin's Netherstone](../quests/get-orins-netherstone.md), but is not required to progress the quest.
 
-If Fist Rowan is one of Orin's disguises, the original Rowan is sacrificed in the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple), and his body is displayed in an alcove.
+If Fist Rowan is one of Orin's disguises, the original Rowan is sacrificed in the [Bhaal Temple](../locations/bhaal-temple.md), and his body is displayed in an alcove.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Spear](https://bg3.wiki/wiki/Spear)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Spear](../equipment/weapons/spear.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Trip Attack (Melee)](https://bg3.wiki/wiki/Trip_Attack_(Melee)) (Action + Superiority Die) – [Spear](https://bg3.wiki/wiki/Spear)
+[Trip Attack (Melee)](../features/actions/trip-attack-melee.md) (Action + Superiority Die) – [Spear](../equipment/weapons/spear.md)
 
-A powerful attack that possibly knocks the target [Prone](https://bg3.wiki/wiki/Prone).
+A powerful attack that possibly knocks the target [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
 ### Notable loot
 
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Helmet](https://bg3.wiki/wiki/Helmet)
-- [Key (Requisitioned Barn)](https://bg3.wiki/wiki/Key_(Requisitioned_Barn))
-- [Metal Shield](https://bg3.wiki/wiki/Metal_Shield)
-- [Spear](https://bg3.wiki/wiki/Spear)
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Helmet](../equipment/headwear/helmet.md)
+- [Key (Requisitioned Barn)](../items/other/key-requisitioned-barn.md)
+- [Metal Shield](../equipment/shields/metal-shield.md)
+- [Spear](../equipment/weapons/spear.md)
 
 ## Related quests
 
-- [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin%27s_Netherstone)
+- [Get Orin's Netherstone](../quests/get-orins-netherstone.md)
 
 ## Notes and references
 

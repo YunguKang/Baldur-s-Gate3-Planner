@@ -25,7 +25,7 @@ wiki_categories:
 |  | This article is about content – such as characters, quests, items, or mechanics – that has been **removed from the game entirely,** and is no longer accessible by any means. |
 |---|---|
 
-| [Cut Content](https://bg3.wiki/wiki/Cut_and_unimplemented_content) | [Backgrounds](https://bg3.wiki/wiki/Backgrounds/Cut_content) | [Spells](https://bg3.wiki/wiki/Spells/Cut_content) | [Helia](https://bg3.wiki/wiki/Helia) | [Nerela](https://bg3.wiki/wiki/Nerela) | Nightsong | [Rugan](https://bg3.wiki/wiki/Rugan/Cut_content) | [Rurik](https://bg3.wiki/wiki/Rurik) | [Shadowheart](https://bg3.wiki/wiki/Shadowheart/Cut_content) |
+| [Cut Content](../meta/cut-and-unimplemented-content.md) | [Backgrounds](../meta/backgrounds-cut-content.md) | [Spells](../meta/spells-cut-content.md) | [Helia](helia.md) | [Nerela](nerela.md) | Nightsong | [Rugan](../meta/rugan-cut-content.md) | [Rurik](rurik.md) | [Shadowheart](shadowheart-cut-content.md) |
 |---|---|---|---|---|---|---|---|---|
 
 ## Nightsong
@@ -39,19 +39,19 @@ Lips of Darkness
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 - Balanced
 
@@ -93,27 +93,27 @@ Lips of Darkness
 |---|---|---|---|---|---|
 | +2 | -1 | +2 | 0 | +3 | +1 |
 
-This page reveals the original storyline for Dame [Aylin](https://bg3.wiki/wiki/Aylin) that is **not canon** in the final version of the game. The content shows a different storyline for Act 2. According to the Datamined content, the **Nightsong** was a [cleric](https://bg3.wiki/wiki/Cleric) of [Shar](https://bg3.wiki/wiki/Shar) and was supposed to be a potential boss fight, her abilities and voice lines can be seen on youtube.[1] Her stats were unfinished so she appeared as level 1 with 10 hp.
+This page reveals the original storyline for Dame [Aylin](aylin.md) that is **not canon** in the final version of the game. The content shows a different storyline for Act 2. According to the Datamined content, the **Nightsong** was a [cleric](../classes/cleric.md) of [Shar](shar.md) and was supposed to be a potential boss fight, her abilities and voice lines can be seen on youtube.[1] Her stats were unfinished so she appeared as level 1 with 10 hp.
 
 ### Abilities
 
-- **Shadow Step (Level II)** [Action](https://bg3.wiki/wiki/Resources#Action) Range: 15 m (50 ft)
+- **Shadow Step (Level II)** [Action](../core-rules/resources.md) Range: 15 m (50 ft)
 
 - While in dim light or darkness, Nightsong can teleport as a bonus action up to 60 feet to an unoccupied space she can see that is also in dim light or darkness. She then has advantage on the first melee attack she makes before the end of the turn.
 
-- **Dark Whispers** [Action](https://bg3.wiki/wiki/Resources#Action) Range: 15 m (50 ft) Recharge: Per turn
+- **Dark Whispers** [Action](../core-rules/resources.md) Range: 15 m (50 ft) Recharge: Per turn
 
 - Nightsong summons a shadow fron the darkness around her.
 
-- **Shadow Grasp (Level II)** [Action](https://bg3.wiki/wiki/Resources#Action) Range: 15 m (50 ft)
+- **Shadow Grasp (Level II)** [Action](../core-rules/resources.md) Range: 15 m (50 ft)
 
-- Inflicts [Hold Person](https://bg3.wiki/wiki/Hold_Person_(condition)). The target must make a DC 16 Con Saving Throw or become permanently immobilized by its own shadow grabbing its legs. This can only happen if it's in a darkened area. Any light shed upon the target frees it. Attack/Save: Wisdom. **Condition: Grasped by shadows:** This character is grasped by shadows. Only dispersing the darkness can free them.
+- Inflicts [Hold Person](../conditions/hold-person-condition.md). The target must make a DC 16 Con Saving Throw or become permanently immobilized by its own shadow grabbing its legs. This can only happen if it's in a darkened area. Any light shed upon the target frees it. Attack/Save: Wisdom. **Condition: Grasped by shadows:** This character is grasped by shadows. Only dispersing the darkness can free them.
 
-- **Create Water (Level I Transmutation Spell)** [Action](https://bg3.wiki/wiki/Resources#Action) Range: 9 m (30 ft)
+- **Create Water (Level I Transmutation Spell)** [Action](../core-rules/resources.md) Range: 9 m (30 ft)
 
 - Dark water falls as rain in a target area within range, extinguishing exposed flames and creating a Despair surface.
 
-- **Nightfall** [Action](https://bg3.wiki/wiki/Resources#Action) Range: 9 m (30 ft) Recharge: Per turn
+- **Nightfall** [Action](../core-rules/resources.md) Range: 9 m (30 ft) Recharge: Per turn
 
 - Each creature must make a DC 14 Con Saving Throw, taking 3d8 necrotic damge on a failed save, or half as much damage on a successful one. If a humanoid is killed by this damage, an undead Shadow rises from its corpse and fights alongside Nightsong. Nightfall also extinguishes all lightsources.
 
@@ -133,7 +133,7 @@ She had a last name and her full name was Aylin Silverblood.
 
 — [Cut Version Nightsong](https://bg3.wiki/wiki/Cut_Version_Nightsong)
 
-It is possible Nightsong was supposed to be the Gauntlet's final boss and she was not the source of Ketheric's immortality. If the party sides with the Nightsong, then she can teleport the them and herself to the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). There is some datamined developer commentary for the cinematic context:
+It is possible Nightsong was supposed to be the Gauntlet's final boss and she was not the source of Ketheric's immortality. If the party sides with the Nightsong, then she can teleport the them and herself to the [Last Light Inn](../locations/last-light-inn.md). There is some datamined developer commentary for the cinematic context:
 
 - *CINEMATIC: Nightsong teleports the party to the plaza in front of Last Light. As she looks around trying to familiarize herself, Isobel notices your arrival from the balcony. Her reaction is pure shock, followed by an immediate rush down the stairs.*
 
@@ -151,7 +151,7 @@ When Isobel was found dead there seems to be a line that implies Aylin was frame
 
 > “ You killed my daughter, then you stand before me and lie? I'll see you suffer tenfold what my Isobel did. „
 
-— [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)
+— [Ketheric Thorm](ketheric-thorm.md)
 
 But it was Balthazar who killed her in front of Aylin.
 
@@ -163,17 +163,17 @@ A century later Ketheric tasked Balthazar with bringing Isobel back. This ritual
 
 > “ "My father. After a century, he somehow brought me back. Brought back by the same man that killed me. Balthazar. Standing next to my father with a smile on his face. „
 
-— [Isobel](https://bg3.wiki/wiki/Isobel)
+— [Isobel](isobel.md)
 
 When she was brought back she ran away.
 
 > “ I didn't know. Gods, he didn't say a word to me. I ran away because it was Balthazar that brought me back. As I ran, I heard my father shouting... but I'd seen enough. There was no saving him „
 
-— [Isobel](https://bg3.wiki/wiki/Isobel)
+— [Isobel](isobel.md)
 
 > “ I... we need to get close to him, don't we? And Aylin can protect Last Light in my absence. „
 
-— [Isobel](https://bg3.wiki/wiki/Isobel)
+— [Isobel](isobel.md)
 
 If Ketheric was killed before unthethering Isobel from him, they will both go to the afterlife. There is some datamined developer commentary for the cinematic context:
 

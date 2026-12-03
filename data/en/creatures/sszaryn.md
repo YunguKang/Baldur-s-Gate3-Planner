@@ -44,25 +44,25 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Drow](https://bg3.wiki/wiki/Drow)
+[Drow](../races/drow.md)
 
 ### Subrace
 
-[Lolth-sworn drow](https://bg3.wiki/wiki/Lolth-sworn_drow)
+[Lolth-sworn drow](../races/drow.md)
 
 - Balanced
 - Explorer
@@ -112,11 +112,11 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -162,11 +162,11 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -212,11 +212,11 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -236,21 +236,21 @@ Male
 
 `PLA_Tavern_DrowRaider_Corpse`
 
-**Sszaryn**, named **Dead Drow Raider**, can be found dead in front of [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Sszaryn**, named **Dead Drow Raider**, can be found dead in front of [Waukeen's Rest](../locations/waukeens-rest.md) in [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Sszaryn was one of the [Absolutist](https://bg3.wiki/wiki/Cult_of_the_Absolute) raiders who ransacked the inn to retrieve [Duke Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard). He was killed by a [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) archer perched atop the roof.
+Sszaryn was one of the [Absolutist](../unsorted/absolute.md) raiders who ransacked the inn to retrieve [Duke Ravengard](ulder-ravengard.md). He was killed by a [Flaming Fist](../lore/flaming-fist.md) archer perched atop the roof.
 
 ## Loot
 
-- [Faded Drow Leather Armour](https://bg3.wiki/wiki/Faded_Drow_Leather_Armour)
+- [Faded Drow Leather Armour](../equipment/armour/faded-drow-leather-armour.md)
 
 ## Speak with Dead
 
-Sszaryn can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Sszaryn can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 
@@ -276,12 +276,12 @@ Sszaryn can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with
         - **Dead Drow Raider**: ... Grand... Duke... Absolute... demands him...
         - Where were you trying to take the Duke?
           -
-            - **Dead Drow Raider**: ... take... to [Moonrise](https://bg3.wiki/wiki/Moonrise_Towers)... Towers...
+            - **Dead Drow Raider**: ... take... to [Moonrise](../locations/moonrise-towers.md)... Towers...
         - Was the raid successful?
           -
             - **Narrator**: *The corpse remains silent. It does not know.*
 
-- [LOLTH CLERIC] [LOLTH DROW] [LOLTH PALADIN] Have you forsaken [Lolth](https://bg3.wiki/wiki/Lolth)?
+- [LOLTH CLERIC] [LOLTH DROW] [LOLTH PALADIN] Have you forsaken [Lolth](lolth.md)?
   -
     - **Dead Drow Raider**: ... false... goddess... only... Absolute...
 

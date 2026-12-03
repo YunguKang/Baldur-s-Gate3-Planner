@@ -233,15 +233,15 @@ Male
 
 ### Act One
 
-> Main article: [Discover the History of Prince Orpheus](https://bg3.wiki/wiki/Discover_the_History_of_Prince_Orpheus)
+> Main article: [Discover the History of Prince Orpheus](../quests/discover-the-history-of-prince-orpheus.md)
 
-Varrl is in the midst of being reprimanded by his combat instructor, [Sa'varsh Kethk](https://bg3.wiki/wiki/Kethk). Kethk is disgusted by the youth's countenance, soft for a githyanki warrior, and seeks a challenger to fight the boy to teach him a lesson. If they are uninterrupted, a party member steps up to fight, or if an ensuing ability check fails, Varrl is killed.
+Varrl is in the midst of being reprimanded by his combat instructor, [Sa'varsh Kethk](kethk.md). Kethk is disgusted by the youth's countenance, soft for a githyanki warrior, and seeks a challenger to fight the boy to teach him a lesson. If they are uninterrupted, a party member steps up to fight, or if an ensuing ability check fails, Varrl is killed.
 
-Alternatively, if the interacting party member persuades Kethk to spare him, or he is knocked out and then healed, Varrl can be spoken to afterwards. Varrl confesses his doubts on the teachings of [Vlaakith](vlaakith.md) but stops short of naming who the player character reminds him of. They can coax the name 'Orpheus' from him which causes him to reveal the story of [Orpheus](orpheus.md), and offers the party [Orpheus, Prince of the Comet, Part Two: Sacrifice](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_Two:_Sacrifice) if he is persuaded to or he is shown the [first part](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_One:_Betrayal). The player character can betray Varrl's confidence by revealing his heretical education to Kethk, resulting in Varrl's death.
+Alternatively, if the interacting party member persuades Kethk to spare him, or he is knocked out and then healed, Varrl can be spoken to afterwards. Varrl confesses his doubts on the teachings of [Vlaakith](vlaakith.md) but stops short of naming who the player character reminds him of. They can coax the name 'Orpheus' from him which causes him to reveal the story of [Orpheus](orpheus.md), and offers the party [Orpheus, Prince of the Comet, Part Two: Sacrifice](../items/other/orpheus-prince-of-the-comet-part-two-sacrifice.md) if he is persuaded to or he is shown the [first part](../items/other/orpheus-prince-of-the-comet-part-one-betrayal.md). The player character can betray Varrl's confidence by revealing his heretical education to Kethk, resulting in Varrl's death.
 
 Varrl may also reveal that he placed Orpheus' mark somewhere in the crèche, hoping to find another interested in Orpheus' story. The mark is on Vlaakith's portrait, a black line drawing of a streaking comet.
 
-More information about Varrl is in a book in the infirmary. [Ghustil Stornugoss](https://bg3.wiki/wiki/Stornugoss) has healed Varrl 47 times, considers him a waste of resources, and asks Sa'varsh Kethk to "do something about him", which may have prompted the confrontation the party saw.
+More information about Varrl is in a book in the infirmary. [Ghustil Stornugoss](stornugoss.md) has healed Varrl 47 times, considers him a waste of resources, and asks Sa'varsh Kethk to "do something about him", which may have prompted the confrontation the party saw.
 
 When the crèche becomes hostile, Varrl disappears with the gith children, which may prevent the party from completing the quest.
 
@@ -263,17 +263,17 @@ Make a melee attack with your equipped weapon.
 ### Loot
 
 - [Longsword](../equipment/weapons/longsword.md)
-- [Orpheus, Prince of the Comet, Part Two: Sacrifice](https://bg3.wiki/wiki/Orpheus,_Prince_of_the_Comet,_Part_Two:_Sacrifice)
+- [Orpheus, Prince of the Comet, Part Two: Sacrifice](../items/other/orpheus-prince-of-the-comet-part-two-sacrifice.md)
 - [Potion of Healing](../items/consumables/potion-of-healing.md)
 - [Studded Leather Armour](../equipment/armour/studded-leather-armour.md)
 
 ## Related literature
 
-- [Infirmary Records](https://bg3.wiki/wiki/Infirmary_Records)
+- [Infirmary Records](../items/books/infirmary-records.md)
 
 ## Related quests
 
-- [Discover the History of Prince Orpheus](https://bg3.wiki/wiki/Discover_the_History_of_Prince_Orpheus)
+- [Discover the History of Prince Orpheus](../quests/discover-the-history-of-prince-orpheus.md)
 
 ## Speak with Dead
 

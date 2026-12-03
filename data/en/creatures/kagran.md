@@ -36,25 +36,25 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 
@@ -106,7 +106,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -130,7 +130,7 @@ Male
 
 `Supplies_Camp_Pack`
 
-**Kagran** can be found in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Kagran** can be found in the [Goblin Camp](../locations/goblin-camp.md) during [Act One](../quests/acts/act-one.md).
 
 > “ I don't make a habit of questioning the Absolute. „
 
@@ -140,15 +140,15 @@ Male
 
 ### Act One
 
-If the player character speaks to Kagran before speaking with [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin), Kagran shushes them and expresses wary hope that the mind flayer's corpse will supply them with answers. If spoken to afterwards, Kagran mentions not wanting to meet a living mind flayer, but that mingling with goblins is fine if the [Absolute](https://bg3.wiki/wiki/Absolute) orders it.
+If the player character speaks to Kagran before speaking with [Dror Ragzlin](dror-ragzlin.md), Kagran shushes them and expresses wary hope that the mind flayer's corpse will supply them with answers. If spoken to afterwards, Kagran mentions not wanting to meet a living mind flayer, but that mingling with goblins is fine if the [Absolute](../unsorted/absolute.md) orders it.
 
-Kagran and [Narvass](https://bg3.wiki/wiki/Narvass) patrol the small gallery above Ragzlin's throne. As part of his retinue, they both join him in combat if a fight breaks out.
+Kagran and [Narvass](narvass.md) patrol the small gallery above Ragzlin's throne. As part of his retinue, they both join him in combat if a fight breaks out.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Club](https://bg3.wiki/wiki/Club)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Club](../equipment/weapons/club.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -156,7 +156,7 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Basic Poison](https://bg3.wiki/wiki/Basic_Poison) (if unused)
-- [Club](https://bg3.wiki/wiki/Club)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Supply Pack](https://bg3.wiki/wiki/Supply_Pack)
+- [Basic Poison](../items/consumables/basic-poison.md) (if unused)
+- [Club](../equipment/weapons/club.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Supply Pack](../items/consumables/supply-pack.md)

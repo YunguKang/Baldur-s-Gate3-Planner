@@ -41,7 +41,7 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ### Hometown
 
@@ -138,9 +138,9 @@ Assistant Investigator
 
 ## Conditions
 
-- [**Aura of Courage**](https://bg3.wiki/wiki/Aura_of_Courage_(aura))The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
-- [**Aura of Devotion**](https://bg3.wiki/wiki/Aura_of_Devotion_(aura))The paladin and any nearby allies can't be [Charmed](../conditions/technical/charmed-status-group.md).
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Courage**](../conditions/aura-of-courage-aura.md)The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
+- [**Aura of Devotion**](../conditions/aura-of-devotion-aura.md)The paladin and any nearby allies can't be [Charmed](../conditions/technical/charmed-status-group.md).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
@@ -150,7 +150,7 @@ Assistant Investigator
 - [**Improved Divine Smite**](../features/passive/improved-divine-smite.md)Melee weapon attacks deal +1d8 [Radiant](../core-rules/damage-types/radiant.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -209,9 +209,9 @@ Assistant Investigator
 
 ## Conditions
 
-- [**Aura of Courage**](https://bg3.wiki/wiki/Aura_of_Courage_(aura))The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
-- [**Aura of Devotion**](https://bg3.wiki/wiki/Aura_of_Devotion_(aura))The paladin and any nearby allies can't be [Charmed](../conditions/technical/charmed-status-group.md).
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Courage**](../conditions/aura-of-courage-aura.md)The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
+- [**Aura of Devotion**](../conditions/aura-of-devotion-aura.md)The paladin and any nearby allies can't be [Charmed](../conditions/technical/charmed-status-group.md).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
@@ -221,7 +221,7 @@ Assistant Investigator
 - [**Improved Divine Smite**](../features/passive/improved-divine-smite.md)Melee weapon attacks deal +1d8 [Radiant](../core-rules/damage-types/radiant.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -280,9 +280,9 @@ Assistant Investigator
 
 ## Conditions
 
-- [**Aura of Courage**](https://bg3.wiki/wiki/Aura_of_Courage_(aura))The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
-- [**Aura of Devotion**](https://bg3.wiki/wiki/Aura_of_Devotion_(aura))The paladin and any nearby allies can't be [Charmed](../conditions/technical/charmed-status-group.md).
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Courage**](../conditions/aura-of-courage-aura.md)The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
+- [**Aura of Devotion**](../conditions/aura-of-devotion-aura.md)The paladin and any nearby allies can't be [Charmed](../conditions/technical/charmed-status-group.md).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
@@ -292,7 +292,7 @@ Assistant Investigator
 - [**Improved Divine Smite**](../features/passive/improved-divine-smite.md)Melee weapon attacks deal +1d8 [Radiant](../core-rules/damage-types/radiant.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Protection**](../features/passive/protection.md)When using a [shield](../equipment/other/shields-equipment.md), impose [disadvantage](../core-rules/advantage.md) on attacks against allies within 1.5 m (5 ft). You must be able to see the attacker.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -316,7 +316,7 @@ Assistant Investigator
 
 `BG_Guard`
 
-**Devella Fountainhead** is a constable of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) who can be encountered investigating a crime scene in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern).
+**Devella Fountainhead** is a constable of the [Flaming Fist](../lore/flaming-fist.md) who can be encountered investigating a crime scene in the [Elfsong Tavern](../locations/elfsong-tavern.md).
 
 > “ YOU. Name, rank, and reason for interrupting an active crime scene. For your sake, the last one better be bloody good. „
 
@@ -326,17 +326,17 @@ Assistant Investigator
 
 ### Act Three
 
-> Main article: [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
+> Main article: [Investigate the Murders](../quests/investigate-the-murders.md)
 
-Devella currently acts as assistant to [Valeria](https://bg3.wiki/wiki/Valeria) as they [investigate a string of murders](https://bg3.wiki/wiki/Investigate_the_Murders) that have occurred in [Baldur's Gate](../locations/baldurs-gate.md). While Valeria has a very laid-back attitude to the conduction of her investigations, Devella is meticulous and dogged, suspecting that the murders are part of a [Bhaalist](https://bg3.wiki/wiki/Cult_of_Bhaal) plot.
+Devella currently acts as assistant to [Valeria](valeria.md) as they [investigate a string of murders](../quests/investigate-the-murders.md) that have occurred in [Baldur's Gate](../locations/baldurs-gate.md). While Valeria has a very laid-back attitude to the conduction of her investigations, Devella is meticulous and dogged, suspecting that the murders are part of a [Bhaalist](https://bg3.wiki/wiki/Cult_of_Bhaal) plot.
 
 [Speak with Dead](../spells/level-3/speak-with-dead.md) can be used on Devella's corpse. She can reveal her killer (if it was Dolor) and how to access the Murder Tribunal.
 
 #### Elfsong Tavern
 
-After the [Bloodstained Parchment](https://bg3.wiki/wiki/Bloodstained_Parchment) is found as part of the quest [Solve the Open Hand Temple Murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders), Valeria directs the party to speak with Devella in the Elfsong Tavern. Regardless of whether Valeria was spoken to, Devella is on the upper floor of the Elfsong behind a set of doors that are signposted as a murder scene open only to the Flaming Fists. However, she leaves if [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders) is progressed too far, after which she can next be found at Figaro's [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique).
+After the [Bloodstained Parchment](../items/books/bloodstained-parchment.md) is found as part of the quest [Solve the Open Hand Temple Murders](../quests/solve-the-open-hand-temple-murders.md), Valeria directs the party to speak with Devella in the Elfsong Tavern. Regardless of whether Valeria was spoken to, Devella is on the upper floor of the Elfsong behind a set of doors that are signposted as a murder scene open only to the Flaming Fists. However, she leaves if [Investigate the Murders](../quests/investigate-the-murders.md) is progressed too far, after which she can next be found at Figaro's [Facemaker's Boutique](../locations/facemakers-boutique.md).
 
-If Devella is shown the [Bloodstained Parchment](https://bg3.wiki/wiki/Bloodstained_Parchment), she considers it confirmation of her suspicions about Bhaalist involvement in the murders. She tells the party about [Sarevok Anchev](sarevok-anchev.md), the [Cult of Bhaal](bhaal.md), and her conclusion that they are still active despite outward appearances. She eventually asks the party to help with her investigations, saying that she cannot risk her job by raising a fuss about Bhaalists and Bhaalspawn. If they decline, she asks them to at least investigate the [Lower City](../locations/lower-city.md) murder targets who have been listed. She then leaves for the [Upper City](https://bg3.wiki/wiki/Upper_City) to secure the targeted patriars whom she is oathbound to protect.
+If Devella is shown the [Bloodstained Parchment](../items/books/bloodstained-parchment.md), she considers it confirmation of her suspicions about Bhaalist involvement in the murders. She tells the party about [Sarevok Anchev](sarevok-anchev.md), the [Cult of Bhaal](bhaal.md), and her conclusion that they are still active despite outward appearances. She eventually asks the party to help with her investigations, saying that she cannot risk her job by raising a fuss about Bhaalists and Bhaalspawn. If they decline, she asks them to at least investigate the [Lower City](../locations/lower-city.md) murder targets who have been listed. She then leaves for the [Upper City](../locations/upper-city.md) to secure the targeted patriars whom she is oathbound to protect.
 
 Otherwise, the party can also use the crime scene to describe how Stelmane was killed by persuading Devella that they can help or by lying and saying that they were "trained under Camber Fosrick, the world's greatest investigative mind" (DC 15 [Investigation](../core-rules/skills/investigation.md), [Persuasion](../core-rules/skills/persuasion.md), or [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md)). A successful check results in Devella sharing her findings: The duke was paralysed by poison and her hand was removed pre-mortem. With a subsequent [Persuasion](../core-rules/skills/persuasion.md) or [Perception](../core-rules/skills/perception.md) check, Devella divulges her theory - that the severed hands and "dioramas of death and murder" point to that the murders were perpetrated by Bhaalists. However, her conclusions also point to someone else being in charge of the slew of murder "dioramas". The party can then offer to help looking into the Bhaalist resurgence.
 
@@ -348,13 +348,13 @@ If combat breaks out, Devella shouts for the two Flaming Fists standing guard at
 
 #### Facemaker's Boutique
 
-While checking in on the targets, the party can discover the murderer, [Dolor](dolor.md). If Dolor escapes the first encounter, he can next be found at [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker's_Boutique), attempting to kill [Figaro Pennygood](https://bg3.wiki/wiki/Figaro_Pennygood). Devella stands paralysed in the back room. If combat breaks out, Dolor targets Devella first.
+While checking in on the targets, the party can discover the murderer, [Dolor](dolor.md). If Dolor escapes the first encounter, he can next be found at [Facemaker's Boutique](../locations/facemakers-boutique.md), attempting to kill [Figaro Pennygood](figaro-pennygood.md). Devella stands paralysed in the back room. If combat breaks out, Dolor targets Devella first.
 
 However if Figaro was killed by the party prior to Dolor's arrival, then Dolor can not be found at the boutique as he has departed already for the [Bhaalist Crypt](https://bg3.wiki/wiki/Bhaalist_Crypt) and Devella is lying dead.
 
 #### Basilisk Gate Barracks
 
-If she survived, Devella can later be found at [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks), where the party can update her on their progress. It is possible to tell Devella the outcome of the [Murder Tribunal](../quests/impress-the-murder-tribunal.md), and what happened after visiting the Bhaalist temple. If informing Devella that the player character became an Unholy Assassin, she becomes hostile.
+If she survived, Devella can later be found at [Basilisk Gate Barracks](../locations/basilisk-gate-barracks.md), where the party can update her on their progress. It is possible to tell Devella the outcome of the [Murder Tribunal](../quests/impress-the-murder-tribunal.md), and what happened after visiting the Bhaalist temple. If informing Devella that the player character became an Unholy Assassin, she becomes hostile.
 
 ## Combat
 
@@ -374,7 +374,7 @@ Make a melee attack with your equipped weapon.
 
 [Sacred Weapon](../features/actions/sacred-weapon.md) (Action + Channel Oath Charge)
 
-Turn your weapon into a [Sacred Weapon](https://bg3.wiki/wiki/Sacred_Weapon_(condition)). It has a higher chance of hitting, and emits a bright light.
+Turn your weapon into a [Sacred Weapon](../conditions/sacred-weapon-condition.md). It has a higher chance of hitting, and emits a bright light.
 
 - Range: Self
 
@@ -388,18 +388,18 @@ Create a sound-proof sphere. All within are [Silenced](../conditions/silenced.md
 
 - [Half Plate Armour](../equipment/armour/half-plate-armour.md)
 - [Longsword](../equipment/weapons/longsword.md)
-- [Metal Shield](https://bg3.wiki/wiki/Metal_Shield)
+- [Metal Shield](../equipment/shields/metal-shield.md)
 
 ## Related literature
 
-- [Bhaal Cult Resurgence](https://bg3.wiki/wiki/Bhaal_Cult_Resurgence)
-- [CONFIDENTIAL: REPORT RECORD](https://bg3.wiki/wiki/CONFIDENTIAL:_REPORT_RECORD)
-- [Letter from Devella](https://bg3.wiki/wiki/Letter_from_Devella)
-- [Letter from Valeria](https://bg3.wiki/wiki/Letter_from_Valeria)
-- [Map of Murder](https://bg3.wiki/wiki/Map_of_Murder)
-- [Notes on Stelmane's Murder](https://bg3.wiki/wiki/Notes_on_Stelmane's_Murder)
-- [Regards Missing Painters](https://bg3.wiki/wiki/Regards_Missing_Painters)
-- [URGENT - Bhaalist Resurgence](https://bg3.wiki/wiki/URGENT_-_Bhaalist_Resurgence)
+- [Bhaal Cult Resurgence](../items/books/bhaal-cult-resurgence.md)
+- [CONFIDENTIAL: REPORT RECORD](../items/books/confidential-report-record.md)
+- [Letter from Devella](../items/books/letter-from-devella.md)
+- [Letter from Valeria](../items/books/letter-from-valeria.md)
+- [Map of Murder](../items/books/map-of-murder.md)
+- [Notes on Stelmane's Murder](../items/books/notes-on-stelmanes-murder.md)
+- [Regards Missing Painters](../items/books/regards-missing-painters.md)
+- [URGENT - Bhaalist Resurgence](../items/books/urgent-bhaalist-resurgence.md)
 
 ## Speak with Dead
 

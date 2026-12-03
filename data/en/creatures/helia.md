@@ -20,7 +20,7 @@ wiki_categories:
 |  | This article is about content – such as characters, quests, items, or mechanics – that **does not appear in normal gameplay** as of Patch 8, but can still be accessed through third party tools. |
 |---|---|
 
-| [Cut Content](https://bg3.wiki/wiki/Cut_and_unimplemented_content) | [Backgrounds](https://bg3.wiki/wiki/Backgrounds/Cut_content) | [Spells](https://bg3.wiki/wiki/Spells/Cut_content) | Helia | [Nerela](https://bg3.wiki/wiki/Nerela) | [Nightsong](https://bg3.wiki/wiki/Aylin/Cut_content) | [Rugan](https://bg3.wiki/wiki/Rugan/Cut_content) | [Rurik](https://bg3.wiki/wiki/Rurik) | [Shadowheart](https://bg3.wiki/wiki/Shadowheart/Cut_content) |
+| [Cut Content](../meta/cut-and-unimplemented-content.md) | [Backgrounds](../meta/backgrounds-cut-content.md) | [Spells](../meta/spells-cut-content.md) | Helia | [Nerela](nerela.md) | [Nightsong](aylin-cut-content.md) | [Rugan](../meta/rugan-cut-content.md) | [Rurik](rurik.md) | [Shadowheart](shadowheart-cut-content.md) |
 |---|---|---|---|---|---|---|---|---|
 
 ## Helia
@@ -36,15 +36,15 @@ Datamined Origin Character
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
-[Lightfoot Halfling](https://bg3.wiki/wiki/Lightfoot_Halfling)
+[Lightfoot Halfling](../races/halfling.md)
 
 ### Class
 
-[Bard](https://bg3.wiki/wiki/Bard)
+[Bard](../classes/bard.md)
 
 ## Technical
 
@@ -60,22 +60,22 @@ Datamined Origin Character
 
 `Origin_Helia`
 
-**Helia** was a potential [origin](https://bg3.wiki/wiki/Origin) character who was removed[1] during development. She was a [halfling](https://bg3.wiki/wiki/Halfling) [bard](https://bg3.wiki/wiki/Bard) who suffered from being a [Lycanthrope](https://forgottenrealms.fandom.com/wiki/Lycanthrope).
+**Helia** was a potential [origin](../character-creation/origins.md) character who was removed[1] during development. She was a [halfling](../races/halfling.md) [bard](../classes/bard.md) who suffered from being a [Lycanthrope](https://forgottenrealms.fandom.com/wiki/Lycanthrope).
 
 ## Known information
 
 Any details about her were datamined as Larian never officially confirmed her existence.
 
 - She had 770 voice lines[2]
-  - She calls [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne) the Moonmaiden vile and distrusts her, probably due to being a [werewolf](https://bg3.wiki/wiki/Werewolf).
+  - She calls [Selûne](selune.md) the Moonmaiden vile and distrusts her, probably due to being a [werewolf](../races/werewolf.md).
   - She used zonks to measure distance.[3]
   - There is a line where Karlach mentions her: *"Huh? Where's Helia?"*[4]
-  - [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) had [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery) lines for her: *"Won't have any friends after the full moon, girl"* and *"You don't scare me, wolf"*.[5]
-  - [Astarion](https://bg3.wiki/wiki/Astarion) had a line referring to her in the scene where he considers the taste of the companion's blood. He mentions she is a werewolf.[6]
+  - [Auntie Ethel](auntie-ethel.md) had [Vicious Mockery](../spells/level-0/vicious-mockery.md) lines for her: *"Won't have any friends after the full moon, girl"* and *"You don't scare me, wolf"*.[5]
+  - [Astarion](astarion.md) had a line referring to her in the scene where he considers the taste of the companion's blood. He mentions she is a werewolf.[6]
   - She was initially planned to be a gnome, as evidenced by a changed early access comment from Astarion.[7]
-- She was supposed to be imprisoned in her wolf form in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) where [Goblin](https://bg3.wiki/wiki/Goblin) children would throw rocks at her. It is possible she was replaced with [Halsin](https://bg3.wiki/wiki/Halsin) early on, though Halsin is referenced in her voice lines, possibly having a different role in early plot.
+- She was supposed to be imprisoned in her wolf form in the [Goblin Camp](../locations/goblin-camp.md) where [Goblin](../races/goblin.md) children would throw rocks at her. It is possible she was replaced with [Halsin](halsin.md) early on, though Halsin is referenced in her voice lines, possibly having a different role in early plot.
 
-- Since her model was never finished it is unknown how she would have actually looked if she were fully developed. For example [Karlach](https://bg3.wiki/wiki/Karlach) ended up looking completely different from her initial placeholder look. The placeholder head model for Helia is used in the full game by the [Shadow Druid](https://bg3.wiki/wiki/Shadow_Druids) [Olodan](https://bg3.wiki/wiki/Olodan).[8]
+- Since her model was never finished it is unknown how she would have actually looked if she were fully developed. For example [Karlach](karlach.md) ended up looking completely different from her initial placeholder look. The placeholder head model for Helia is used in the full game by the [Shadow Druid](../lore/shadow-druids.md) [Olodan](olodan.md).[8]
 
 ## Notes and references
 

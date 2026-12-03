@@ -20,7 +20,7 @@ wiki_categories:
 
 # Antinnia
 
-> Not to be confused with [Antinia](https://bg3.wiki/wiki/Antinia)
+> Not to be confused with [Antinia](antinia.md)
 
 ## Quivers Antinnia
 
@@ -35,19 +35,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -105,10 +105,10 @@ Male
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
 
 ## Explorer Difficulty Stats
 
@@ -162,10 +162,10 @@ Male
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
 
 ## Tactician Difficulty Stats
 
@@ -219,10 +219,10 @@ Male
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
 
 ## Technical
 
@@ -238,17 +238,17 @@ Male
 
 `LOW_AradinThug_Ranger`
 
-**Quivers Antinnia** is a part of [Aradin's](https://bg3.wiki/wiki/Aradin_Beno) mercenary crew if he confronts the party at camp during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Quivers Antinnia** is a part of [Aradin's](aradin-beno.md) mercenary crew if he confronts the party at camp during [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
-Quivers and the rest of his group led by Aradin are searching for a treasure called the [Nightsong](https://bg3.wiki/wiki/Aylin), and confront the party at camp if Aradin was told that the Nightsong is located there.
+Quivers and the rest of his group led by Aradin are searching for a treasure called the [Nightsong](aylin.md), and confront the party at camp if Aradin was told that the Nightsong is located there.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -256,16 +256,16 @@ Make a ranged attack with your equipped weapon.
 
 ### Allies
 
-- [Aradin](https://bg3.wiki/wiki/Aradin_Beno)
-- [Baff Elkhorn](https://bg3.wiki/wiki/Baff_Elkhorn)
-- [Bearclaw](https://bg3.wiki/wiki/Bearclaw)
-- [Devlish Qora](https://bg3.wiki/wiki/Qora)
-- [Lobo Denysse](https://bg3.wiki/wiki/Lobo_Denysse)
-- [Prayerboy Zoryxx](https://bg3.wiki/wiki/Zoryxx)
-- [Thunderstorm Sue](https://bg3.wiki/wiki/Sue)
+- [Aradin](aradin-beno.md)
+- [Baff Elkhorn](baff-elkhorn.md)
+- [Bearclaw](bearclaw.md)
+- [Devlish Qora](qora.md)
+- [Lobo Denysse](lobo-denysse.md)
+- [Prayerboy Zoryxx](zoryxx.md)
+- [Thunderstorm Sue](sue.md)
 
 ### Notable loot
 
-- [Arrow of Humanoid Slaying](https://bg3.wiki/wiki/Arrow_of_Humanoid_Slaying)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Longbow](https://bg3.wiki/wiki/Longbow)
+- [Arrow of Humanoid Slaying](../items/consumables/arrow-of-humanoid-slaying.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Longbow](../equipment/weapons/longbow.md)

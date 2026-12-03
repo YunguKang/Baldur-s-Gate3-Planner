@@ -15,7 +15,7 @@ wiki_categories:
 
 # Giant eagle
 
-**Giant Eagles** are a [non-playable race](https://bg3.wiki/wiki/Non-playable_race) of type [beast](beast.md), encountered in the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail).
+**Giant Eagles** are a [non-playable race](https://bg3.wiki/wiki/Non-playable_race) of type [beast](beast.md), encountered in the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md).
 
 > “ Though noble and giant in stature, these eagles are barely smarter than their smaller counterparts „
 
@@ -32,9 +32,9 @@ Giant Eagles are not overly aggressive creatures, yet highly territorial and wil
 
 ## Giant Eagle characters
 
-- [Xavier](https://bg3.wiki/wiki/Xavier)
-- [Ancient Giant Eagle](https://bg3.wiki/wiki/Ancient_Giant_Eagle)
+- [Xavier](xavier.md)
+- [Ancient Giant Eagle](ancient-giant-eagle.md)
 
 ## Giant Eagle enemy variants
 
-- [Giant Eagle (creature)](https://bg3.wiki/wiki/Giant_Eagle_(creature))
+- [Giant Eagle (creature)](giant-eagle-creature.md)

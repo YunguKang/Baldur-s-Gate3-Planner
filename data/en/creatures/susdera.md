@@ -49,27 +49,27 @@ Necromancer of Myrkul
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Mistress of Souls](https://bg3.wiki/wiki/Mistress_of_Souls)
+[Mistress of Souls](mistress-of-souls.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 ### Subclass
 
-[Evocation School](https://bg3.wiki/wiki/Evocation_School)
+[Evocation School](../classes/subclasses/evocation-school.md)
 
 - Balanced
 - Explorer
@@ -123,15 +123,15 @@ Necromancer of Myrkul
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Grave Magic**](https://bg3.wiki/wiki/Grave_Magic)Whenever you deal damage with a spell, deal an additional 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sculpt Spells**](https://bg3.wiki/wiki/Sculpt_Spells)Allies automatically succeed Saving Throws against the user's spells.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Grave Magic**](../features/passive/grave-magic.md)Whenever you deal damage with a spell, deal an additional 1d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sculpt Spells**](../features/passive/sculpt-spells.md)Allies automatically succeed Saving Throws against the user's spells.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -181,15 +181,15 @@ Necromancer of Myrkul
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Grave Magic**](https://bg3.wiki/wiki/Grave_Magic)Whenever you deal damage with a spell, deal an additional 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sculpt Spells**](https://bg3.wiki/wiki/Sculpt_Spells)Allies automatically succeed Saving Throws against the user's spells.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Grave Magic**](../features/passive/grave-magic.md)Whenever you deal damage with a spell, deal an additional 1d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sculpt Spells**](../features/passive/sculpt-spells.md)Allies automatically succeed Saving Throws against the user's spells.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -239,15 +239,15 @@ Necromancer of Myrkul
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Grave Magic**](https://bg3.wiki/wiki/Grave_Magic)Whenever you deal damage with a spell, deal an additional 1d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sculpt Spells**](https://bg3.wiki/wiki/Sculpt_Spells)Allies automatically succeed Saving Throws against the user's spells.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Grave Magic**](../features/passive/grave-magic.md)Whenever you deal damage with a spell, deal an additional 1d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sculpt Spells**](../features/passive/sculpt-spells.md)Allies automatically succeed Saving Throws against the user's spells.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -271,7 +271,7 @@ Necromancer of Myrkul
 
 `MOO_Cultist`
 
-**Susdera** is a necromancer[1] of the [Cult of Myrkul](https://bg3.wiki/wiki/Cult_of_Myrkul). She is atop [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), and assists [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) in battle against the party.
+**Susdera** is a necromancer[1] of the [Cult of Myrkul](https://bg3.wiki/wiki/Cult_of_Myrkul). She is atop [Moonrise Towers](../locations/moonrise-towers.md), and assists [Ketheric Thorm](ketheric-thorm.md) in battle against the party.
 
 > “ In Her name, Her design. „
 
@@ -279,38 +279,38 @@ Necromancer of Myrkul
 
 ## Involvement
 
-If the party proceed to the rooftop of Moonrise Towers *after* completing [Find Ketheric Thorm's Relic](https://bg3.wiki/wiki/Find_Ketheric_Thorm%27s_Relic) (i.e., freeing or killing the [Nightsong](https://bg3.wiki/wiki/Aylin) and thus ending Ketheric's immortality), a cutscene with him is triggered followed by fight against him and his allies. Susdera is then one of Ketheric's allies in battle against the party.
+If the party proceed to the rooftop of Moonrise Towers *after* completing [Find Ketheric Thorm's Relic](../quests/find-ketheric-thorms-relic.md) (i.e., freeing or killing the [Nightsong](aylin.md) and thus ending Ketheric's immortality), a cutscene with him is triggered followed by fight against him and his allies. Susdera is then one of Ketheric's allies in battle against the party.
 
-If the party proceed to the rooftop of Moonrise Towers *before* completing [Find Ketheric Thorm's Relic](https://bg3.wiki/wiki/Find_Ketheric_Thorm%27s_Relic), Susdera stops and admonishes them to turn back. Answering *"I go where I wish"* causes her and all eight [Necromites](https://bg3.wiki/wiki/Necromite) to turn hostile. [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) does not become hostile unless a party member gets too close to him. However, he cannot be defeated this time because he is still immortal.
+If the party proceed to the rooftop of Moonrise Towers *before* completing [Find Ketheric Thorm's Relic](../quests/find-ketheric-thorms-relic.md), Susdera stops and admonishes them to turn back. Answering *"I go where I wish"* causes her and all eight [Necromites](necromite.md) to turn hostile. [Ketheric Thorm](ketheric-thorm.md) does not become hostile unless a party member gets too close to him. However, he cannot be defeated this time because he is still immortal.
 
-Unlike the Zealots, Adepts, and other members of the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute), it appears Susdera and other [Mistresses of Souls](https://bg3.wiki/wiki/Mistress_of_Souls) are fully aware of what the Absolute is and the religious hoax they're perpetrating.[2] This greater understanding (and accompanying disdain) is shared by the other high-ranking Myrkulite necromancers serving General Thorm, with [Kressa Bonedaughter](https://bg3.wiki/wiki/Kressa_Bonedaughter) bemoaning the weak servility of the infected she is presented with, and [Balthazar](https://bg3.wiki/wiki/Balthazar) using the player character's worm-infested status as an expletive.
+Unlike the Zealots, Adepts, and other members of the [Cult of the Absolute](../unsorted/absolute.md), it appears Susdera and other [Mistresses of Souls](mistress-of-souls.md) are fully aware of what the Absolute is and the religious hoax they're perpetrating.[2] This greater understanding (and accompanying disdain) is shared by the other high-ranking Myrkulite necromancers serving General Thorm, with [Kressa Bonedaughter](kressa-bonedaughter.md) bemoaning the weak servility of the infected she is presented with, and [Balthazar](balthazar.md) using the player character's worm-infested status as an expletive.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bone Chill](https://bg3.wiki/wiki/Bone_Chill) (Action)
+[Bone Chill](../spells/level-0/bone-chill.md) (Action)
 
-Prevent the target from healing until your next turn. The target cannot help [Downed](https://bg3.wiki/wiki/Downed) characters. An undead target receives [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+Prevent the target from healing until your next turn. The target cannot help [Downed](../conditions/downed.md) characters. An undead target receives [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).
 
 - Range: 18 m (60 ft)
 
-[Fireball](https://bg3.wiki/wiki/Fireball) (Action + Level 3 Spell Slot)
+[Fireball](../spells/level-3/fireball.md) (Action + Level 3 Spell Slot)
 
-Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity for 8d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity for 8d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 4 m (13 ft) Radius
 
-[Incubate Death](https://bg3.wiki/wiki/Incubate_Death) (Bonus Action)
+[Incubate Death](../features/actions/incubate-death.md) (Bonus Action)
 
-Spawn a skeletal involucre. After 1 turn, the involucre explodes, dealing 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage and birthing a necromite.
+Spawn a skeletal involucre. After 1 turn, the involucre explodes, dealing 3d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage and birthing a necromite.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 24 m (80 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Myrkulite Scourge](https://bg3.wiki/wiki/Myrkulite_Scourge)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Myrkulite Scourge](../equipment/weapons/myrkulite-scourge.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -318,10 +318,10 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Bone Key](https://bg3.wiki/wiki/Bone_Key)
-- [Myrkulite Scourge](https://bg3.wiki/wiki/Myrkulite_Scourge)
+- [Bone Key](../items/other/bone-key.md)
+- [Myrkulite Scourge](../equipment/weapons/myrkulite-scourge.md)
 
 ## Notes and references
 
 1. ↑ Despite being named as necromancers at several points, all Mistresses of Souls are Evocation Wizards.
-2. ↑ When a party member talks to [Radija](https://bg3.wiki/wiki/Radija), if they pass an insight check or try to link with her own parasite, it is revealed she does not have one and that she (along with [Kressa Bonedaughter](https://bg3.wiki/wiki/Kressa_Bonedaughter)) views party members with scorn for being unwitting infected tools.
+2. ↑ When a party member talks to [Radija](radija.md), if they pass an insight check or try to link with her own parasite, it is revealed she does not have one and that she (along with [Kressa Bonedaughter](kressa-bonedaughter.md)) views party members with scorn for being unwitting infected tools.

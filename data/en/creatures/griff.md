@@ -37,7 +37,7 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)<br>[Cult of the Absolute](../unsorted/absolute.md)
+[Flaming Fist](../lore/flaming-fist.md)<br>[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
@@ -55,7 +55,7 @@ Female
 
 ### Archetype
 
-[Flaming Fist Archer](https://bg3.wiki/wiki/Flaming_Fist_Archer)
+[Flaming Fist Archer](flaming-fist-archer.md)
 
 ### Class
 
@@ -258,7 +258,7 @@ Female
 
 `BG_Guard`
 
-**Fist Griff** is a [human](../races/human.md) [ranger](../classes/ranger.md), a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) and a [True Soul](../unsorted/absolute.md). She can be found in [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
+**Fist Griff** is a [human](../races/human.md) [ranger](../classes/ranger.md), a member of the [Flaming Fist](../lore/flaming-fist.md) and a [True Soul](../unsorted/absolute.md). She can be found in [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ What's going on here? Someone raised the- „
 
@@ -268,9 +268,9 @@ Female
 
 ### Act Three
 
-Griff can be encountered in the [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park), after the party defeated the [Bhaal cultists](https://bg3.wiki/wiki/Cult_of_Bhaal) waiting for them in ambush. She only appears if [Manip Edenosa](edenosa.md) did not survive the battle.
+Griff can be encountered in the [Bloomridge Park](../locations/bloomridge-park.md), after the party defeated the [Bhaal cultists](https://bg3.wiki/wiki/Cult_of_Bhaal) waiting for them in ambush. She only appears if [Manip Edenosa](edenosa.md) did not survive the battle.
 
-Griff approaches the party immediately after resolving the battle, and the [Netherbrain](the-netherbrain.md) speaks to the player character through her, entreating the party to kill any remaining of the chosen of the [Dead Three](https://bg3.wiki/wiki/Dead_Three), as it would have done through Edenosa. Griff then dies from the mind strain. Connecting with the Netherbrain in this manner grants the [Urgent Communications](../backgrounds/soldier.md) inspiration event to any party member with the [Soldier](../backgrounds/soldier.md) background.
+Griff approaches the party immediately after resolving the battle, and the [Netherbrain](the-netherbrain.md) speaks to the player character through her, entreating the party to kill any remaining of the chosen of the [Dead Three](../lore/deities/dead-three.md), as it would have done through Edenosa. Griff then dies from the mind strain. Connecting with the Netherbrain in this manner grants the [Urgent Communications](../backgrounds/soldier.md) inspiration event to any party member with the [Soldier](../backgrounds/soldier.md) background.
 
 After death, Griff unlike Edenosa cannot be looted for a [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md).
 

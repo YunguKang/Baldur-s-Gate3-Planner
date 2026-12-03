@@ -38,19 +38,19 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
-[Lightfoot Halfling](https://bg3.wiki/wiki/Halfling#Lightfoot_halflings)
+[Lightfoot Halfling](../races/halfling.md)
 
 - Balanced
 - Explorer
@@ -104,9 +104,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -156,9 +156,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -208,9 +208,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -234,31 +234,31 @@ Male
 
 `BG_Commoner_Poor`
 
-**Dashkent Moliver** is the custodian of [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Dashkent Moliver** is the custodian of [Fraygo's Flophouse](../locations/fraygos-flophouse.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Oh - oh dear. Poor thing. Murdered to death! „
 
-— Dashkent Moliver, after hearing [Ffion Goldgrind](https://bg3.wiki/wiki/Ffion_Goldgrind) was murdered
+— Dashkent Moliver, after hearing [Ffion Goldgrind](ffion-goldgrind.md) was murdered
 
 ## Involvement
 
 ### Act Three
 
-Dashkent is the halfling wearing a red shirt who patrols the bottom floor of Fraygo's Flophouse. The party can question Dashkent about the disappearance of [Ffion Goldgrind](https://bg3.wiki/wiki/Ffion_Goldgrind) and, if her corpse was discovered, notify him of her murder.
+Dashkent is the halfling wearing a red shirt who patrols the bottom floor of Fraygo's Flophouse. The party can question Dashkent about the disappearance of [Ffion Goldgrind](ffion-goldgrind.md) and, if her corpse was discovered, notify him of her murder.
 
-If the player character gathered the clue about a "[dwarf](https://bg3.wiki/wiki/Dwarf) wearing red" in [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders) or [Solve the Open Hand Temple Murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders), the player character can accuse Dashkent of resembling the murder suspect. He becomes indignant and stresses that he is a halfling, not a dwarf. Halfling characters receive a unique response if failing to recognize him as their kin.
+If the player character gathered the clue about a "[dwarf](../races/dwarf.md) wearing red" in [Investigate the Murders](../quests/investigate-the-murders.md) or [Solve the Open Hand Temple Murders](../quests/solve-the-open-hand-temple-murders.md), the player character can accuse Dashkent of resembling the murder suspect. He becomes indignant and stresses that he is a halfling, not a dwarf. Halfling characters receive a unique response if failing to recognize him as their kin.
 
 ## Loot
 
-- [Dashkent's Key](https://bg3.wiki/wiki/Dashkent%27s_Key)
-- [Fraygo's Flophouse Back Door Key](https://bg3.wiki/wiki/Fraygo%27s_Flophouse_Back_Door_Key)
+- [Dashkent's Key](../items/other/dashkents-key.md)
+- [Fraygo's Flophouse Back Door Key](../items/other/fraygos-flophouse-back-door-key.md)
 
 ## Related literature
 
-- [Diary, 1492DR, Ffion Goldgrind](https://bg3.wiki/wiki/Diary,_1492DR,_Ffion_Goldgrind)
-- [Request to the Landlord](https://bg3.wiki/wiki/Request_to_the_Landlord)
+- [Diary, 1492DR, Ffion Goldgrind](../items/books/diary-1492dr-ffion-goldgrind.md)
+- [Request to the Landlord](../items/books/request-to-the-landlord.md)
 
 ## Related quests
 
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
-- [Solve the Open Hand Temple Murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders)
+- [Investigate the Murders](../quests/investigate-the-murders.md)
+- [Solve the Open Hand Temple Murders](../quests/solve-the-open-hand-temple-murders.md)

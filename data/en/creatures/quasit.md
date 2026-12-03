@@ -29,7 +29,7 @@ They can be summoned on the [Material Plane](https://forgottenrealms.fandom.com/
 
 ## Quasit summons
 
-- [Conjured Quasit](https://bg3.wiki/wiki/Conjured_Quasit)
+- [Conjured Quasit](conjured-quasit.md)
 
 ## Notes and references
 

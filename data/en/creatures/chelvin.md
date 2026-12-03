@@ -41,15 +41,15 @@ Hemm
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Doppelganger](https://bg3.wiki/wiki/Doppelganger)
+[Doppelganger](../races/doppelganger.md)
 
 - Balanced
 - Explorer
@@ -107,9 +107,9 @@ Hemm
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -163,9 +163,9 @@ Hemm
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -219,10 +219,10 @@ Hemm
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Mindreader**](https://bg3.wiki/wiki/Mindreader)Ranged attacks have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against this creature.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Mindreader**](../features/passive/mindreader.md)Ranged attacks have [Disadvantage](../core-rules/advantage.md) against this creature.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -268,7 +268,7 @@ Hemm
 
 `None`
 
-**Hemm**, disguised as **Harper Chelvin**,[1] is a [Doppelganger](https://bg3.wiki/wiki/Doppelganger) posing as an elderly [lightfoot halfling](https://bg3.wiki/wiki/Lightfoot_halfling) member of the [Harpers](https://bg3.wiki/wiki/Harpers). Originally on a mission to look into [Bhaalist activity](https://bg3.wiki/wiki/Bhaal) in the city and to find the whereabouts of the [Mad Rashemaar](https://bg3.wiki/wiki/Minsc), Chelvin was killed and impersonated some time ago.
+**Hemm**, disguised as **Harper Chelvin**,[1] is a [Doppelganger](../races/doppelganger.md) posing as an elderly [lightfoot halfling](https://bg3.wiki/wiki/Lightfoot_halfling) member of the [Harpers](../lore/harpers.md). Originally on a mission to look into [Bhaalist activity](bhaal.md) in the city and to find the whereabouts of the [Mad Rashemaar](minsc.md), Chelvin was killed and impersonated some time ago.
 
 > “ Aw, our cover's blown. The messy way it is! „
 
@@ -278,55 +278,55 @@ Hemm
 
 ### Bhaalist Resurgence
 
-After rumors of [Bhaalist activity](https://bg3.wiki/wiki/Bhaal) surfaced in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), [Jaheira](https://bg3.wiki/wiki/Jaheira) ordered her Harpers to look into the machinations of the Cult of Bhaal, letting them uncover as much information as possible while she led another force of Harpers into the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) to defeat [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm). However, as Jaheira ordered the Harpers to concentrate their efforts in finding the [Rashemaar](https://bg3.wiki/wiki/Minsc), Chelvin and her cell of Harpers were either killed or captured, only to be brought to [Orin](https://bg3.wiki/wiki/Orin); Chelvin herself was strangled to death by a doppelganger by name of Hemm, who was already disguised as her.[2]
+After rumors of [Bhaalist activity](bhaal.md) surfaced in [Baldur's Gate](../locations/baldurs-gate.md), [Jaheira](jaheira.md) ordered her Harpers to look into the machinations of the Cult of Bhaal, letting them uncover as much information as possible while she led another force of Harpers into the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) to defeat [Ketheric Thorm](ketheric-thorm.md). However, as Jaheira ordered the Harpers to concentrate their efforts in finding the [Rashemaar](minsc.md), Chelvin and her cell of Harpers were either killed or captured, only to be brought to [Orin](orin.md); Chelvin herself was strangled to death by a doppelganger by name of Hemm, who was already disguised as her.[2]
 
-The sole survivor of the Harper cell, a raw recruit by the name of [Geraldus](https://bg3.wiki/wiki/Geraldus), is being used as live bait for Jaheira and the party to contact, in an attempt to ambush and silence them.[3]
+The sole survivor of the Harper cell, a raw recruit by the name of [Geraldus](geraldus.md), is being used as live bait for Jaheira and the party to contact, in an attempt to ambush and silence them.[3]
 
 ## Involvement
 
 ### Act Three
 
-While in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) with Jaheira, she points out [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe), a store run by [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon), and front for a Harper safe house. In a secret room beneath the store, an impersonated Chelvin, [Leistine](https://bg3.wiki/wiki/Leistine), [Leysin](https://bg3.wiki/wiki/Leysin), and [Thonos](https://bg3.wiki/wiki/Thonos) wait to ambush Jaheira and the party.
+While in [Wyrm's Crossing](../locations/wyrms-crossing.md) with Jaheira, she points out [Danthelon's Dancing Axe](../locations/danthelons-dancing-axe.md), a store run by [Entharl Danthelon](entharl-danthelon.md), and front for a Harper safe house. In a secret room beneath the store, an impersonated Chelvin, [Leistine](leistine.md), [Leysin](leysin.md), and [Thonos](thonos.md) wait to ambush Jaheira and the party.
 
-Upon the party and Jaheira's arrival, [Geraldus](https://bg3.wiki/wiki/Geraldus) attempts - through the use of an old Harper code - to communicate that the [Harpers](https://bg3.wiki/wiki/Harpers) present are [traitors](https://bg3.wiki/wiki/Doppelganger). Hemm, disguised as Chelvin, attempts to derail Geraldus' implications, while Jaheira, if present in the party, understands the code and casually mentions that Chelvin seems familiar, and reminds her of [Marcus](https://bg3.wiki/wiki/Marcus_Falgor). Failing to recognize the sign starts combat with the party [Surprised](https://bg3.wiki/wiki/Surprised), while recognizing the code and acting on it surprises the impersonated Harpers.
+Upon the party and Jaheira's arrival, [Geraldus](geraldus.md) attempts - through the use of an old Harper code - to communicate that the [Harpers](../lore/harpers.md) present are [traitors](../races/doppelganger.md). Hemm, disguised as Chelvin, attempts to derail Geraldus' implications, while Jaheira, if present in the party, understands the code and casually mentions that Chelvin seems familiar, and reminds her of [Marcus](marcus-falgor.md). Failing to recognize the sign starts combat with the party [Surprised](../conditions/surprised.md), while recognizing the code and acting on it surprises the impersonated Harpers.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Morphic Ambush](https://bg3.wiki/wiki/Morphic_Ambush) (Bonus Action)
+[Morphic Ambush](../features/actions/morphic-ambush.md) (Bonus Action)
 
-Undergo a shocking transformation to startle your foes. Successfully [Ambushed](https://bg3.wiki/wiki/Ambushed) entities are more susceptible to your attacks.
+Undergo a shocking transformation to startle your foes. Successfully [Ambushed](../conditions/ambushed.md) entities are more susceptible to your attacks.
 
 - Range: Self
 - AoE: 4 m (13 ft) Radius
 - Recharge: Per combat
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) (Action)
+[Multiattack](../features/actions/multiattack-doppelganger.md) (Action)
 
-Descend on an [Ambushed](https://bg3.wiki/wiki/Ambushed) creature to eviscerate it with your doppleganger claws.
+Descend on an [Ambushed](../conditions/ambushed.md) creature to eviscerate it with your doppleganger claws.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
 ## Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Kill Order](https://bg3.wiki/wiki/Kill_Order)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Kill Order](../items/books/kill-order.md)
 
 ## Related quests
 
-- [The High Harper](https://bg3.wiki/wiki/The_High_Harper)
+- [The High Harper](../quests/the-high-harper.md)
 
 ## Notes and references
 
-1. ↑ The impersonated Harpers all share the same [doppelganger](https://bg3.wiki/wiki/Doppelganger) stat block, but there are stats in the game files for a non-impersonated version of Chelvin that is completely inaccessible in-game. • The doppelganger form reverts it back to 9m of movement.<br>• The doppelganger form weighs 65 kg.<br>• The original version of Chelvin had 15 STR, 14 DEX, 12 CON, 12 INT, 10 WIS, and 12 CHA; she has a melee archetype, [halfling](https://bg3.wiki/wiki/Halfling) racial features, but no melee class features or equipment.
+1. ↑ The impersonated Harpers all share the same [doppelganger](../races/doppelganger.md) stat block, but there are stats in the game files for a non-impersonated version of Chelvin that is completely inaccessible in-game. • The doppelganger form reverts it back to 9m of movement.<br>• The doppelganger form weighs 65 kg.<br>• The original version of Chelvin had 15 STR, 14 DEX, 12 CON, 12 INT, 10 WIS, and 12 CHA; she has a melee archetype, [halfling](../races/halfling.md) racial features, but no melee class features or equipment.
 2. ↑ *"They struck the same night. I woke up to one of them strangling Chelvin, while smiling at me out of her face."* - Geraldus
 3. ↑ *"She said - it said - that I'd report back to you as normal. Lure you here, and... I had no choice."* - Geraldus

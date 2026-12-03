@@ -87,9 +87,9 @@ Monstrosity
 
 ## Features
 
-- [**Slayer's Extra Attack**](https://bg3.wiki/wiki/Slayer's_Extra_Attack)You can make one additional attack after attacking with your main-hand weapon.
+- [**Slayer's Extra Attack**](../features/passive/slayers-extra-attack.md)You can make one additional attack after attacking with your main-hand weapon.
 
-**Slayer** is a unique form that the most favored [Bhaalspawn](https://bg3.wiki/wiki/Bhaalspawn) may assume in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
+**Slayer** is a unique form that the most favored [Bhaalspawn](../unsorted/bhaalspawn.md) may assume in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 |  | “ | My Chosen. My Slayer. Violence incarnate. You will become a testament in blood. | „ |
 |---|---|---|---|
@@ -163,29 +163,29 @@ Monstrosity
 
 ## Features
 
-- [**Slayer's Improved Extra Attack**](https://bg3.wiki/wiki/Slayer's_Improved_Extra_Attack)You can make two additional attacks after attacking with your main-hand weapon.
+- [**Slayer's Improved Extra Attack**](../features/passive/slayers-improved-extra-attack.md)You can make two additional attacks after attacking with your main-hand weapon.
 
 ## Combat
 
 ### Attacks and actions
 
-[Dismiss: Slayer](https://bg3.wiki/wiki/Dismiss:_Slayer)
+[Dismiss: Slayer](../features/actions/dismiss-slayer.md)
 
 Dismiss your Slayer form and change back to your original form.
 
 - Range: Self
 
-[Let the Slaughter Begin](https://bg3.wiki/wiki/Let_the_Slaughter_Begin) (Action)
+[Let the Slaughter Begin](../features/actions/let-the-slaughter-begin.md) (Action)
 
 Brand nearby creatures with a sinister mark so that their deaths make you harder to kill.
 
-Marked targets are [Dazed](../conditions/dazed.md), and when they die, you gain +1 bonus to [Armour Class](../core-rules/armour-class.md).*[[See: Bugs](https://bg3.wiki/wiki/Let_the_Slaughter_Begin#Bugs)]*
+Marked targets are [Dazed](../conditions/dazed.md), and when they die, you gain +1 bonus to [Armour Class](../core-rules/armour-class.md).*[[See: Bugs](../features/actions/let-the-slaughter-begin.md)]*
 
 - [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 12 m (40 ft) Radius
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Slayer)) (Action)
+[Multiattack](../features/actions/multiattack-slayer.md) (Action)
 
 Lash out with your claws, rending foes to screeching slivers.
 
@@ -203,7 +203,7 @@ Fierce howls rise from your guts and wound nearby foes, possibly inflicting [Ble
 - [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - AoE: 9 m (30 ft) Cone
 
-[Relentless Lunge](https://bg3.wiki/wiki/Relentless_Lunge) (Bonus Action + Movement Speed)
+[Relentless Lunge](../features/actions/relentless-lunge.md) (Bonus Action + Movement Speed)
 
 Leap sinuously and smash into your foes, possibly knocking them [Prone](../conditions/prone.md).
 
@@ -212,19 +212,19 @@ Leap sinuously and smash into your foes, possibly knocking them [Prone](../condi
 - AoE: 5 m (17 ft) Radius
 - Recharge: Per turn
 
-[Slay](https://bg3.wiki/wiki/Slay) (Action)
+[Slay](../features/actions/slay.md) (Action)
 
 Rake your malevolent claws across the body of your target.
 
-If the target is [Bleeding](../conditions/bleeding.md), they are afflicted with [Contagion Poisoned: Stage 1](https://bg3.wiki/wiki/Contagion_Poisoned:_Stage_1_(Flesh_Rot)).
+If the target is [Bleeding](../conditions/bleeding.md), they are afflicted with [Contagion Poisoned: Stage 1](../conditions/contagion-poisoned-stage-1-flesh-rot.md).
 
 If the target is [Prone](../conditions/prone.md), the attack will be a [Critical Hit](../core-rules/critical-hit.md).
 
-If the target is bleeding and prone, the attack will be a critical hit and the target will possibly become [Stricken With Flesh Rot](https://bg3.wiki/wiki/Stricken_With_Flesh_Rot).
+If the target is bleeding and prone, the attack will be a critical hit and the target will possibly become [Stricken With Flesh Rot](../conditions/stricken-with-flesh-rot.md).
 
 - Melee: 1.5 m (5 ft)
 
-[Sumptuous Blood Bath](https://bg3.wiki/wiki/Sumptuous_Blood_Bath) (Action)
+[Sumptuous Blood Bath](../features/actions/sumptuous-blood-bath.md) (Action)
 
 Slash open a foe's vital arteries. They start [Bleeding](../conditions/bleeding.md), and the ensuing gush continuously heals your wounds.
 
@@ -248,13 +248,13 @@ The Slayer is only one of three avatars of Bhaal: a shapeshifting one called [Ka
 
 ## Notes
 
-- At character level 10, the Slayer becomes more powerful. It gains [Slayer's Improved Extra Attack](https://bg3.wiki/wiki/Slayer's_Improved_Extra_Attack), its hit points increase to 153, its [Strength](../core-rules/abilities/strength.md) increases to 25, and [Slay](https://bg3.wiki/wiki/Slay), [Sumptuous Blood Bath](https://bg3.wiki/wiki/Sumptuous_Blood_Bath), and [Relentless Lunge](https://bg3.wiki/wiki/Relentless_Lunge) all deal more damage.
-- The Slayer form gains [Slayer's Extra Attack](https://bg3.wiki/wiki/Slayer's_Extra_Attack) at level 5, and [Slayer's Improved Extra Attack](https://bg3.wiki/wiki/Slayer's_Improved_Extra_Attack) at level 10. This does not stack with the normal [Extra Attack](../features/passive/extra-attack.md) of most martial classes or the [Druid](../classes/druid.md) class's [Wild Strike](../features/passive/wild-strike.md).
+- At character level 10, the Slayer becomes more powerful. It gains [Slayer's Improved Extra Attack](../features/passive/slayers-improved-extra-attack.md), its hit points increase to 153, its [Strength](../core-rules/abilities/strength.md) increases to 25, and [Slay](../features/actions/slay.md), [Sumptuous Blood Bath](../features/actions/sumptuous-blood-bath.md), and [Relentless Lunge](../features/actions/relentless-lunge.md) all deal more damage.
+- The Slayer form gains [Slayer's Extra Attack](../features/passive/slayers-extra-attack.md) at level 5, and [Slayer's Improved Extra Attack](../features/passive/slayers-improved-extra-attack.md) at level 10. This does not stack with the normal [Extra Attack](../features/passive/extra-attack.md) of most martial classes or the [Druid](../classes/druid.md) class's [Wild Strike](../features/passive/wild-strike.md).
 - [Piercing Growl](../features/actions/piercing-growl.md) is unlocked by reading the book [Regarding the Slayer](../items/books/regarding-the-slayer.md) as [The Dark Urge](the-dark-urge-origin.md). This book can be acquired by saving [Volo](volo.md) outside the [Steel Watch Foundry](../locations/steel-watch-foundry.md) and meeting him back in your camp.
-- Similar to [Wild Shape](../features/actions/wild-shape.md), the player cannot speak while in Slayer form, but unlike Wild Shape they will not be able to temporarily shapeshift into their normal form to talk to [Companions](../characters/companions.md). They are also unable to take certain actions that require the ability to speak, such as activating the [Filigreed Feywild Bell](https://bg3.wiki/wiki/Filigreed_Feywild_Bell). This can also cause certain cutscenes to 'break'. (E.g. the cutscene that plays upon witnessing the army on the Road to Baldur's Gate before defeating [Ketheric Thorm](ketheric-thorm.md) will be skipped, resulting in the entire party being thrown in prison without the dialogue option to retreat).
+- Similar to [Wild Shape](../features/actions/wild-shape.md), the player cannot speak while in Slayer form, but unlike Wild Shape they will not be able to temporarily shapeshift into their normal form to talk to [Companions](../characters/companions.md). They are also unable to take certain actions that require the ability to speak, such as activating the [Filigreed Feywild Bell](../items/other/filigreed-feywild-bell.md). This can also cause certain cutscenes to 'break'. (E.g. the cutscene that plays upon witnessing the army on the Road to Baldur's Gate before defeating [Ketheric Thorm](ketheric-thorm.md) will be skipped, resulting in the entire party being thrown in prison without the dialogue option to retreat).
 - Unlike the Druid's [Wild Shape](../features/actions/wild-shape.md), Slayer form does change the character's mental stats (Intelligence, Wisdom, Charisma), which become 10, 10, and 8 respectively.
 - The Slayer's attacks are not considered 'magical' for the purpose of ignoring [resistances](../core-rules/resistances.md). This means a player-controlled Slayer will deal half damage to enemies with non-magical resistance to bludgeoning, piercing, and slashing damage, such as [Shadows](../races/shadow.md).
-- Like [Druid](../classes/druid.md)'s [Wild Shape](../features/actions/wild-shape.md), most equipment, many feats, and some class passives will not work while transformed into the Slayer. See [List of features that work in Slayer Form](https://bg3.wiki/wiki/List_of_features_that_work_in_Slayer_Form) for a comprehensive list.
+- Like [Druid](../classes/druid.md)'s [Wild Shape](../features/actions/wild-shape.md), most equipment, many feats, and some class passives will not work while transformed into the Slayer. See [List of features that work in Slayer Form](../lists/list-of-features-that-work-in-slayer-form.md) for a comprehensive list.
 
 ## Bugs
 
@@ -262,4 +262,4 @@ The Slayer is only one of three avatars of Bhaal: a shapeshifting one called [Ka
 
 ## See also
 
-- [List of references to previous Baldur's Gate games](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur's_Gate_games)
+- [List of references to previous Baldur's Gate games](../lists/list-of-references-to-previous-baldurs-gate-games.md)

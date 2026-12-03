@@ -20,7 +20,7 @@ wiki_categories:
 
 # Quothe
 
-> See also: [List of summoned familiars](https://bg3.wiki/wiki/List_of_summoned_familiars)
+> See also: [List of summoned familiars](../lists/list-of-summoned-familiars.md)
 
 ## Stats
 
@@ -30,11 +30,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Raven](https://bg3.wiki/wiki/Raven)
+[Raven](../races/raven.md)
 
 - Balanced
 - Explorer
@@ -123,24 +123,24 @@ wiki_categories:
 |---|---|---|---|---|---|
 | **0** | **+6** | **+3** | **0** | **+5** | **+2** |
 
-**Quothe** is a [raven](https://bg3.wiki/wiki/Raven) familiar that is summoned via the cantrip [Find Familiar: Raven](https://bg3.wiki/wiki/Find_Familiar:_Raven) or the class action [Summon Quothe the Raven](https://bg3.wiki/wiki/Summon_Quothe_the_Raven).
+**Quothe** is a [raven](../races/raven.md) familiar that is summoned via the cantrip [Find Familiar: Raven](../spells/level-1/find-familiar-raven.md) or the class action [Summon Quothe the Raven](../spells/level-3/summon-quothe-the-raven.md).
 
 ## Combat
 
-[Beak Attack](https://bg3.wiki/wiki/Beak_Attack_(Raven_Familiar)) (Action)
+[Beak Attack](../features/actions/beak-attack-raven-familiar.md) (Action)
 
 Peck at a target.
 
 - Melee: 1.5 m (5 ft)
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Rend Vision](https://bg3.wiki/wiki/Rend_Vision_(Raven_Familiar)) (Action)
+[Rend Vision](../features/actions/rend-vision-raven-familiar.md) (Action)
 
-Attack a creature's eyes and [Blind](https://bg3.wiki/wiki/Blinded) it.
+Attack a creature's eyes and [Blind](../conditions/blinded.md) it.
 
 - Melee: 1.5 m (5 ft)

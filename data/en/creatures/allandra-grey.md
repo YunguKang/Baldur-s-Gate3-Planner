@@ -23,7 +23,7 @@ wiki_categories:
 
 ## Allandra Grey
 
-Flood Tide<br>Wavemistress of [Umberlee](https://bg3.wiki/wiki/Umberlee)[1]
+Flood Tide<br>Wavemistress of [Umberlee](umberlee.md)[1]
 
 - In-game
 - Model
@@ -39,11 +39,11 @@ Female
 
 ### Faction
 
-[Church of Umberlee](https://bg3.wiki/wiki/Umberlee)
+[Church of Umberlee](umberlee.md)
 
 ### Hometown
 
-[Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House), [Baldur's Gate](../locations/baldurs-gate.md)
+[Water Queen's House](../locations/water-queens-house.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -73,7 +73,7 @@ High Priestess of Umberlee
 
 ### Deity
 
-[Umberlee](https://bg3.wiki/wiki/Umberlee)
+[Umberlee](umberlee.md)
 
 - Balanced
 - Explorer
@@ -137,7 +137,7 @@ High Priestess of Umberlee
 
 - [**Dual Wielder**](../features/passive/dual-wielder.md)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](../equipment/weapon-properties/two-handed.md).
 - [**Dual Wielder: Bonus Armour Class**](../features/passive/dual-wielder-bonus-armour-class.md)+1 to [AC](../core-rules/armour-class.md) while dual-wielding.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Watery Guidance**](../features/passive/watery-guidance.md)This weapon has [Advantage](../core-rules/advantage.md) against [Wet](../conditions/wet.md) creatures.
 
@@ -199,7 +199,7 @@ High Priestess of Umberlee
 
 - [**Dual Wielder**](../features/passive/dual-wielder.md)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](../equipment/weapon-properties/two-handed.md).
 - [**Dual Wielder: Bonus Armour Class**](../features/passive/dual-wielder-bonus-armour-class.md)+1 to [AC](../core-rules/armour-class.md) while dual-wielding.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Watery Guidance**](../features/passive/watery-guidance.md)This weapon has [Advantage](../core-rules/advantage.md) against [Wet](../conditions/wet.md) creatures.
 
@@ -261,7 +261,7 @@ High Priestess of Umberlee
 
 - [**Dual Wielder**](../features/passive/dual-wielder.md)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](../equipment/weapon-properties/two-handed.md).
 - [**Dual Wielder: Bonus Armour Class**](../features/passive/dual-wielder-bonus-armour-class.md)+1 to [AC](../core-rules/armour-class.md) while dual-wielding.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Watery Guidance**](../features/passive/watery-guidance.md)This weapon has [Advantage](../core-rules/advantage.md) against [Wet](../conditions/wet.md) creatures.
 
@@ -287,11 +287,11 @@ High Priestess of Umberlee
 
 `LOW_Umberlee_Cleric`
 
-**Flood Tide Allandra Grey** is the Flood Tide of the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House) temple in the [Lower City](../locations/lower-city.md) of Baldur's Gate.
+**Flood Tide Allandra Grey** is the Flood Tide of the [Water Queen's House](../locations/water-queens-house.md) temple in the [Lower City](../locations/lower-city.md) of Baldur's Gate.
 
 > “ You have done the Bitch Queen's house a great deed - I pray that when you die, your lungs are blessed with her salted kisses. „
 
-— Allandra Grey, after the completion of [Avenge the Drowned](https://bg3.wiki/wiki/Avenge_the_Drowned)
+— Allandra Grey, after the completion of [Avenge the Drowned](../quests/avenge-the-drowned.md)
 
 ## Involvement
 
@@ -299,7 +299,7 @@ High Priestess of Umberlee
 
 #### Holli Dylford's funeral
 
-As the party approaches the Water Queen's House, a chorus of singing can be heard coming from within.[2] Allandra and her priestesses are holding a funeral for the fallen [Holli Dylford](https://bg3.wiki/wiki/Holli_Dylford), who was blessed with the "divine mercy" of drowning.
+As the party approaches the Water Queen's House, a chorus of singing can be heard coming from within.[2] Allandra and her priestesses are holding a funeral for the fallen [Holli Dylford](holli-dylford.md), who was blessed with the "divine mercy" of drowning.
 
 After Allandra acknowledges the party's presence, she asks for an offering for the deceased. She appreciates any tribute given, though certain classes have special options:
 
@@ -340,11 +340,11 @@ Offering a tribute grants the [Sea Memorial](../backgrounds/entertainer.md) to p
 
 #### Avenging Holli
 
-> Main article: [Avenge the Drowned](https://bg3.wiki/wiki/Avenge_the_Drowned)
+> Main article: [Avenge the Drowned](../quests/avenge-the-drowned.md)
 
-If the party speaks to Allandra and learns that Holli Dylford was killed by an unknown "black blood" substance, Allandra asks the party to investigate the cause of her death. This starts the quest [Avenge the Drowned](https://bg3.wiki/wiki/Avenge_the_Drowned).
+If the party speaks to Allandra and learns that Holli Dylford was killed by an unknown "black blood" substance, Allandra asks the party to investigate the cause of her death. This starts the quest [Avenge the Drowned](../quests/avenge-the-drowned.md).
 
-If the party ventures to [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo) and takes [Redhammer's](https://bg3.wiki/wiki/Redhammer) submersible to the [Iron Throne](../locations/iron-throne.md) as part of the quest [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians), Allandra and her companions will confront the party immediately upon their return, realizing the submersible is what caused Holli's death. The party then sides with either Redhammer or Allandra.
+If the party ventures to [Flymm Cargo](../locations/flymm-cargo.md) and takes [Redhammer's](redhammer.md) submersible to the [Iron Throne](../locations/iron-throne.md) as part of the quest [Save the Gondians](../quests/save-the-gondians.md), Allandra and her companions will confront the party immediately upon their return, realizing the submersible is what caused Holli's death. The party then sides with either Redhammer or Allandra.
 
 ## Combat
 
@@ -379,19 +379,19 @@ Possibly pulls a target 9 m (30 ft) toward you or knocks it [Prone](../condition
 
 ### Loot
 
-- [Pearl](https://bg3.wiki/wiki/Pearl)
+- [Pearl](../items/other/pearl.md)
 - [Pearl Necklace](../equipment/amulets/pearl-necklace.md)
-- [Starfish](https://bg3.wiki/wiki/Starfish)
-- [Water](https://bg3.wiki/wiki/Water)
+- [Starfish](../items/other/starfish.md)
+- [Water](../items/other/water.md)
 - [Wavemother's Sickle](../equipment/weapons/wavemothers-sickle.md)
 
 ## Related quests
 
-- [Avenge the Drowned](https://bg3.wiki/wiki/Avenge_the_Drowned)
+- [Avenge the Drowned](../quests/avenge-the-drowned.md)
 
 ## Idle banter
 
-Allandra is holding a ceremony for [Holli Dylford](https://bg3.wiki/wiki/Holli_Dylford):
+Allandra is holding a ceremony for [Holli Dylford](holli-dylford.md):
 
 [4]
 
@@ -414,11 +414,11 @@ Allandra is holding a ceremony for [Holli Dylford](https://bg3.wiki/wiki/Holli_D
 
 ## Related literature
 
-- [Address Book](https://bg3.wiki/wiki/Address_Book)
+- [Address Book](../items/books/address-book.md)
 
 ## Notes and references
 
 1. ↑ Allandra's title, *Flood Tide*, is equivalent to *High Priestess*.
-2. ↑ According to a note in the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) address book, couriers must *only* be sent with Water Breathing potions on hand.
+2. ↑ According to a note in the [Sword Coast Couriers](../locations/sword-coast-couriers.md) address book, couriers must *only* be sent with Water Breathing potions on hand.
 3. ↑ Dialogue file: [Act3/LowerCity/WaterQueensHouse/LOW_WaterQueensHouse_AllandraGrey](https://dialog.moxifer.com/dialog/Act3/LowerCity/WaterQueensHouse/LOW_WaterQueensHouse_AllandraGrey.html)
 4. ↑ Dialogue file: [Act3/LowerCity/WaterQueensHouse/LOW_AllandraGrey_AD_DuringCeremony](https://dialog.moxifer.com/dialog/Act3/LowerCity/WaterQueensHouse/LOW_AllandraGrey_AD_DuringCeremony.html)

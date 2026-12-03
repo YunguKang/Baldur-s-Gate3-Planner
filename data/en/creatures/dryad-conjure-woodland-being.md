@@ -39,7 +39,7 @@ Fey
 
 ### Race
 
-[Fey](https://bg3.wiki/wiki/Fey)
+[Fey](fey.md)
 
 - Balanced
 - Explorer
@@ -84,11 +84,11 @@ Fey
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Nature's Step**](https://bg3.wiki/wiki/Nature%27s_Step)Alter the terrain around you, allowing nearby allies in the area to travel with ease.You and your allies within 4 m (13 ft) of range aren't affected by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)), can't be [Restrained](https://bg3.wiki/wiki/Restrained_(condition)) or [Paralysed](https://bg3.wiki/wiki/Paralysed_(condition)), and gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Grasp of the Forest**](https://bg3.wiki/wiki/Grasp_of_the_Forest)Weapon attacks can [Entangle](https://bg3.wiki/wiki/Entangled) the target.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Nature's Step**](../features/passive/natures-step.md)Alter the terrain around you, allowing nearby allies in the area to travel with ease.You and your allies within 4 m (13 ft) of range aren't affected by [Difficult Terrain](../conditions/difficult-terrain.md), can't be [Restrained](../conditions/restrained.md) or [Paralysed](../conditions/paralysed.md), and gain [Resistance](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md) damage.
+- [**Grasp of the Forest**](../features/passive/grasp-of-the-forest.md)Weapon attacks can [Entangle](../conditions/entangled.md) the target.
 
 ## Explorer Difficulty Stats
 
@@ -130,48 +130,48 @@ Fey
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Nature's Step**](https://bg3.wiki/wiki/Nature%27s_Step)Alter the terrain around you, allowing nearby allies in the area to travel with ease.You and your allies within 4 m (13 ft) of range aren't affected by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)), can't be [Restrained](https://bg3.wiki/wiki/Restrained_(condition)) or [Paralysed](https://bg3.wiki/wiki/Paralysed_(condition)), and gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Grasp of the Forest**](https://bg3.wiki/wiki/Grasp_of_the_Forest)Weapon attacks can [Entangle](https://bg3.wiki/wiki/Entangled) the target.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Nature's Step**](../features/passive/natures-step.md)Alter the terrain around you, allowing nearby allies in the area to travel with ease.You and your allies within 4 m (13 ft) of range aren't affected by [Difficult Terrain](../conditions/difficult-terrain.md), can't be [Restrained](../conditions/restrained.md) or [Paralysed](../conditions/paralysed.md), and gain [Resistance](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md) damage.
+- [**Grasp of the Forest**](../features/passive/grasp-of-the-forest.md)Weapon attacks can [Entangle](../conditions/entangled.md) the target.
 
-The **Dryad** is a [Fey](https://bg3.wiki/wiki/List_of_Creature_Types#Fey) creature that can be summoned through the spell [Conjure Woodland Being](https://bg3.wiki/wiki/Conjure_Woodland_Being), a level four spell available to level 7 [Druids](https://bg3.wiki/wiki/Druid). They channel powerful druidic powers, allowing them to entangle their enemies and call forth [Wood Woads](https://bg3.wiki/wiki/Wood_Woad) for help.
+The **Dryad** is a [Fey](../lists/list-of-creature-types.md) creature that can be summoned through the spell [Conjure Woodland Being](../spells/level-4/conjure-woodland-being.md), a level four spell available to level 7 [Druids](../classes/druid.md). They channel powerful druidic powers, allowing them to entangle their enemies and call forth [Wood Woads](wood-woad.md) for help.
 
 ## Combat
 
 ### Attacks and actions
 
-[Strengthened Shillelagh](https://bg3.wiki/wiki/Strengthened_Shillelagh) (Bonus Action)
+[Strengthened Shillelagh](../spells/level-0/strengthened-shillelagh.md) (Bonus Action)
 
-Your [staff](https://bg3.wiki/wiki/Quarterstaff) or [club](https://bg3.wiki/wiki/Club) becomes magical: it deals 4d8 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, and uses your [Spellcasting Ability](https://bg3.wiki/wiki/Ability_Score_Modifier) for [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+Your [staff](../equipment/weapons/quarterstaff.md) or [club](../equipment/weapons/club.md) becomes magical: it deals 4d8 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage, and uses your [Spellcasting Ability](../core-rules/abilities.md) for [Attack Rolls](../core-rules/attacks.md).
 
 - Range: Self
 
-[Entangle](https://bg3.wiki/wiki/Entangle_(Dryad)) (Action)
+[Entangle](../spells/level-0/entangle-dryad.md) (Action)
 
-Create a vine surface, slowing down creatures, possibly [Entangling](https://bg3.wiki/wiki/Entangled) them.
+Create a vine surface, slowing down creatures, possibly [Entangling](../conditions/entangled.md) them.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 3 m (10 ft) Radius
 
-[Fallen Lover](https://bg3.wiki/wiki/Fallen_Lover) (Action)
+[Fallen Lover](../features/actions/fallen-lover.md) (Action)
 
-Summon a [Wood Woad](https://bg3.wiki/wiki/Wood_Woad) bound to your tree to fight alongside you.
+Summon a [Wood Woad](wood-woad.md) bound to your tree to fight alongside you.
 
 - Range: 9 m (30 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Spike Growth](https://bg3.wiki/wiki/Spike_Growth) (Action)
+[Spike Growth](../spells/level-2/spike-growth.md) (Action)
 
-Shape a piece of ground into hard spikes. A creature walking on the spikes takes 2d4 [Piercing](https://bg3.wiki/wiki/Piercing) damage for every 1.5 m (5 ft) it moves.
+Shape a piece of ground into hard spikes. A creature walking on the spikes takes 2d4 [Piercing](../core-rules/damage-types/piercing.md) damage for every 1.5 m (5 ft) it moves.
 
-The spikes are [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), halving a creature's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+The spikes are [Difficult Terrain](../conditions/difficult-terrain.md), halving a creature's [Movement Speed](../core-rules/resources.md).
 
 - Range: 18 m (60 ft)
 
 ### Items
 
-- [Twisted Oak Crook](https://bg3.wiki/wiki/Twisted_Oak_Crook)
-- 2x [Goodberries](https://bg3.wiki/wiki/Goodberry_(item))
+- [Twisted Oak Crook](../equipment/weapons/twisted-oak-crook.md)
+- 2x [Goodberries](../items/consumables/goodberry-item.md)

@@ -37,23 +37,23 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Barbarian](https://bg3.wiki/wiki/Barbarian)
+[Barbarian](../classes/barbarian.md)
 
 ### Subclass
 
-[Berserker](https://bg3.wiki/wiki/Berserker)
+[Berserker](../classes/subclasses/berserker.md)
 
 - Balanced
 - Explorer
@@ -115,11 +115,11 @@ Male
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Explorer Difficulty Stats
 
@@ -177,11 +177,11 @@ Male
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Tactician Difficulty Stats
 
@@ -239,11 +239,11 @@ Male
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
 ## Technical
 
@@ -267,73 +267,73 @@ Male
 
 `BG_Guard`
 
-**Bombasto** is a human character in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).[1]
+**Bombasto** is a human character in [Baldur's Gate 3](../meta/baldurs-gate-3.md).[1]
 
-> “ I sure wouldn't want to be one of the [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist) - they've got the shittiest job in town. Believe me, I know something about knocking heads together. „
+> “ I sure wouldn't want to be one of the [Flaming Fists](../lore/flaming-fist.md) - they've got the shittiest job in town. Believe me, I know something about knocking heads together. „
 
 — Bombasto
 
 ## Involvement
 
-Bomasto is a patron of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). He has done some heroic exploits and juvenile pranks together with [Dame Guisarme](https://bg3.wiki/wiki/Dame_Guisarme).
+Bomasto is a patron of the [Elfsong Tavern](../locations/elfsong-tavern.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md). He has done some heroic exploits and juvenile pranks together with [Dame Guisarme](dame-guisarme.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Enraged Throw](https://bg3.wiki/wiki/Enraged_Throw) (Bonus Action) – [Javelin](https://bg3.wiki/wiki/Javelin)
+[Enraged Throw](../features/actions/enraged-throw.md) (Bonus Action) – [Javelin](../equipment/weapons/javelin.md)
 
-Pick up an item or creature and throw it at a target, dealing additional damage and knocking it [Prone](https://bg3.wiki/wiki/Prone).
+Pick up an item or creature and throw it at a target, dealing additional damage and knocking it [Prone](../conditions/prone.md).
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects the additional damage and how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects the additional damage and how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [Thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [Thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
-You also deal additional damage based on your [Strength](https://bg3.wiki/wiki/Strength).
+You also deal additional damage based on your [Strength](../core-rules/abilities/strength.md).
 
-Available only when [Frenzied](https://bg3.wiki/wiki/Frenzied).
+Available only when [Frenzied](../conditions/frenzied.md).
 
 - Range: 18 m (60 ft)
 
-[Frenzied Strike](https://bg3.wiki/wiki/Frenzied_Strike) (Bonus Action) – [Greataxe](https://bg3.wiki/wiki/Greataxe)
+[Frenzied Strike](../features/actions/frenzied-strike.md) (Bonus Action) – [Greataxe](../equipment/weapons/greataxe.md)
 
 As a bonus action, make a melee attack with your equipped weapon.
 
-Will cause a stack of [Frenzied Strain](https://bg3.wiki/wiki/Frenzied_Strain) on the barbarian.
+Will cause a stack of [Frenzied Strain](../conditions/frenzied-strain.md) on the barbarian.
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
-[Frenzy](https://bg3.wiki/wiki/Frenzy) (Bonus Action + Rage Charge)
+[Frenzy](../features/actions/frenzy.md) (Bonus Action + Rage Charge)
 
-Your [Rage](https://bg3.wiki/wiki/Rage_(condition)) turns into a frenzy! You gain [Frenzied Strike](https://bg3.wiki/wiki/Frenzied_Strike) and [Enraged Throw](https://bg3.wiki/wiki/Enraged_Throw). You can also make an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon_(Bonus_Action)) attack as a bonus action.
+Your [Rage](../conditions/rage-condition.md) turns into a frenzy! You gain [Frenzied Strike](../features/actions/frenzied-strike.md) and [Enraged Throw](../features/actions/enraged-throw.md). You can also make an [Improvised Melee Weapon](../features/actions/improvised-melee-weapon-bonus-action.md) attack as a bonus action.
 
-Deal 2 extra damage with melee and improvised weapons, and throwing. Gain [Resistance](https://bg3.wiki/wiki/Resistance) to physical damage, and [Advantage](https://bg3.wiki/wiki/Advantage) on Strength [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
+Deal 2 extra damage with melee and improvised weapons, and throwing. Gain [Resistance](../core-rules/resistances.md) to physical damage, and [Advantage](../core-rules/advantage.md) on Strength [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 - Range: Self
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greataxe](https://bg3.wiki/wiki/Greataxe)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greataxe](../equipment/weapons/greataxe.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack) (Action)
+[Reckless Attack](../features/actions/reckless-attack.md) (Action)
 
-Until your next turn, you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), but enemies also have advantage on attack rolls against you.
+Until your next turn, you have [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md), but enemies also have advantage on attack rolls against you.
 
 - Range: Normal weapon range
 
 ## Loot
 
-- [Bombasto's Journal](https://bg3.wiki/wiki/Bombasto%27s_Journal)
-- [Greataxe](https://bg3.wiki/wiki/Greataxe)
-- [Javelin](https://bg3.wiki/wiki/Javelin) - 2x
+- [Bombasto's Journal](../items/books/bombastos-journal.md)
+- [Greataxe](../equipment/weapons/greataxe.md)
+- [Javelin](../equipment/weapons/javelin.md) - 2x
 
 ## Related literature
 
-- [Yim's Running Tab](https://bg3.wiki/wiki/Yim%27s_Running_Tab)
+- [Yim's Running Tab](../items/books/yims-running-tab.md)
 
 ## Notes an references
 
-1. ↑ Bombasto and his companion [Dame Guisarme](https://bg3.wiki/wiki/Dame_Guisarme) might be references to *Vox Machina*, resembing gnome cleric Pike Trickfoot and goliath barbarian Grog Strongjaw. A *Guisarme* is a medival polearm - or a pike.
+1. ↑ Bombasto and his companion [Dame Guisarme](dame-guisarme.md) might be references to *Vox Machina*, resembing gnome cleric Pike Trickfoot and goliath barbarian Grog Strongjaw. A *Guisarme* is a medival polearm - or a pike.

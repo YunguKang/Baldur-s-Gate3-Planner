@@ -36,21 +36,21 @@ Male
 
 ### Faction
 
-[Overgrown Ruin Looters](https://bg3.wiki/wiki/Overgrown_Ruins)
+[Overgrown Ruin Looters](../locations/overgrown-ruins.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -58,7 +58,7 @@ Male
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -112,9 +112,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -164,8 +164,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
 
 ## Tactician Difficulty Stats
 
@@ -215,9 +215,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -241,7 +241,7 @@ Male
 
 `CHA_Exterior_Bandit_Melee`
 
-**Taman** is a cautious bandit looting the [Overgrown Ruins](https://bg3.wiki/wiki/Overgrown_Ruins) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Taman** is a cautious bandit looting the [Overgrown Ruins](../locations/overgrown-ruins.md) in [Act One](../quests/acts/act-one.md).
 
 > “ But we don't know what thing even is! And what about the crypt? „
 
@@ -251,7 +251,7 @@ Male
 
 ### Act One
 
-Taman is at the [Chapel Entrance](https://bg3.wiki/wiki/Chapel_Entrance) arguing with [Gimblebock](https://bg3.wiki/wiki/Gimblebock) on whether to abandon their post to search the [Nautiloid](https://bg3.wiki/wiki/Nautiloid). While Gimblebock insists on exploring the ship, Taman is wary that the Nautiloid will be the death of them. Nearby, [Quelenna](https://bg3.wiki/wiki/Quelenna) and [Warryn](https://bg3.wiki/wiki/Warryn) also guard the ruins.
+Taman is at the [Chapel Entrance](https://bg3.wiki/wiki/Chapel_Entrance) arguing with [Gimblebock](gimblebock.md) on whether to abandon their post to search the [Nautiloid](../locations/nautiloid.md). While Gimblebock insists on exploring the ship, Taman is wary that the Nautiloid will be the death of them. Nearby, [Quelenna](quelenna.md) and [Warryn](warryn.md) also guard the ruins.
 
 Upon approach by a party member, Gimblebock automatically engages them in conversation. They can convince the looters to leave the area or attack them. Failing any of the ability checks causes Taman and the others to attack.
 
@@ -259,37 +259,37 @@ Upon approach by a party member, Gimblebock automatically engages them in conver
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Longsword](../equipment/weapons/longsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Second Wind](https://bg3.wiki/wiki/Second_Wind) (Bonus Action)
+[Second Wind](../features/actions/second-wind.md) (Bonus Action)
 
-Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](../core-rules/hit-points.md).
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Allies
 
-- [Gimblebock](https://bg3.wiki/wiki/Gimblebock)
-- [Quelenna](https://bg3.wiki/wiki/Quelenna)
-- [Warryn](https://bg3.wiki/wiki/Warryn)
+- [Gimblebock](gimblebock.md)
+- [Quelenna](quelenna.md)
+- [Warryn](warryn.md)
 
 ### Loot
 
-- [Gold](https://bg3.wiki/wiki/Gold)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Longsword](https://bg3.wiki/wiki/Longsword)
-- [Studded Shield](https://bg3.wiki/wiki/Studded_Shield)
-- [Thieves' Tools](https://bg3.wiki/wiki/Thieves%27_Tools)
-- [Trap Disarm Toolkit](https://bg3.wiki/wiki/Trap_Disarm_Toolkit)
+- [Gold](../items/other/gold.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Longsword](../equipment/weapons/longsword.md)
+- [Studded Shield](../equipment/shields/studded-shield.md)
+- [Thieves' Tools](../items/consumables/thieves-tools.md)
+- [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md)
 
 ## Related quests
 
-- [Explore the Ruins](https://bg3.wiki/wiki/Explore_the_Ruins)
+- [Explore the Ruins](../quests/explore-the-ruins.md)
 
 ## Idle banter
 

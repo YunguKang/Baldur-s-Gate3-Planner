@@ -93,11 +93,11 @@ wiki_categories:
 
 ## Conditions
 
-- [**Sneaking**](https://bg3.wiki/wiki/Sneaking)• Hiding in an unobscured area. Will be caught on sight.
+- [**Sneaking**](../conditions/sneaking.md)• Hiding in an unobscured area. Will be caught on sight.
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
@@ -154,11 +154,11 @@ wiki_categories:
 
 ## Conditions
 
-- [**Sneaking**](https://bg3.wiki/wiki/Sneaking)• Hiding in an unobscured area. Will be caught on sight.
+- [**Sneaking**](../conditions/sneaking.md)• Hiding in an unobscured area. Will be caught on sight.
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
@@ -214,11 +214,11 @@ wiki_categories:
 
 ## Conditions
 
-- [**Sneaking**](https://bg3.wiki/wiki/Sneaking)• Hiding in an unobscured area. Will be caught on sight.
+- [**Sneaking**](../conditions/sneaking.md)• Hiding in an unobscured area. Will be caught on sight.
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
@@ -267,7 +267,7 @@ Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -280,6 +280,6 @@ Throws a sharp stone at a foe.
 
 ## Tactics
 
-Although the Bugbear Assassin is a lone enemy, his [Brute](https://bg3.wiki/wiki/Brute) passive can stack up significant damage on a strike, making up for his average [Strength](../core-rules/abilities/strength.md). His [Morningstar](../equipment/weapons/morningstar.md) is coated with [Basic Poison](../items/consumables/basic-poison.md). Through his [Tenacity](https://bg3.wiki/wiki/Tenacity_(Weapon_Action)) passive, the [Poisoned](../conditions/poisoned.md) condition will always be applied.
+Although the Bugbear Assassin is a lone enemy, his [Brute](../features/passive/brute.md) passive can stack up significant damage on a strike, making up for his average [Strength](../core-rules/abilities/strength.md). His [Morningstar](../equipment/weapons/morningstar.md) is coated with [Basic Poison](../items/consumables/basic-poison.md). Through his [Tenacity](https://bg3.wiki/wiki/Tenacity_(Weapon_Action)) passive, the [Poisoned](../conditions/poisoned.md) condition will always be applied.
 
 Interrupting the bugbear in the midst of his ambush results in his being [Surprised](../conditions/surprised.md), allowing the party a free round of actions.

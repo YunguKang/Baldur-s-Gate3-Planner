@@ -37,19 +37,19 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
-[Drow half-elf](https://bg3.wiki/wiki/Drow_half-elf)
+[Drow half-elf](../races/half-elf.md)
 
 - Balanced
 - Explorer
@@ -103,7 +103,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -153,7 +153,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -203,7 +203,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -227,7 +227,7 @@ Female
 
 `BG_Commoner`
 
-**Zena** can be found in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Zena** can be found in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Sooner Lord Gortash cleans this place up, the better. „
 
@@ -237,11 +237,11 @@ Female
 
 ### Act Three
 
-Zena is one of the patrons at the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid) in the [Lower City](https://bg3.wiki/wiki/Lower_City). She claims that Baldur's Gate used to be a beautiful city, but has fallen into disrepair since the arrival of refugees. She has faith that [Gortash](https://bg3.wiki/wiki/Enver_Gortash) will improve city conditions. If approaching, Zena can be overheard lamenting to herself about the state of Baldur's Gate.
+Zena is one of the patrons at the [Blushing Mermaid](../locations/the-blushing-mermaid.md) in the [Lower City](../locations/lower-city.md). She claims that Baldur's Gate used to be a beautiful city, but has fallen into disrepair since the arrival of refugees. She has faith that [Gortash](enver-gortash.md) will improve city conditions. If approaching, Zena can be overheard lamenting to herself about the state of Baldur's Gate.
 
 ## Companion approval
 
-If interacting, Zena warns the party to keep their wits about them because [a child](https://bg3.wiki/wiki/Vanra_Bergauz) was recently nabbed. The following response affects companion approval.
+If interacting, Zena warns the party to keep their wits about them because [a child](vanra-bergauz.md) was recently nabbed. The following response affects companion approval.
 
 [1]
 
@@ -249,7 +249,7 @@ If interacting, Zena warns the party to keep their wits about them because [a ch
 
 ## Related quests
 
-- [Save Vanra](https://bg3.wiki/wiki/Save_Vanra)
+- [Save Vanra](../quests/save-vanra.md)
 
 ## Idle banter
 

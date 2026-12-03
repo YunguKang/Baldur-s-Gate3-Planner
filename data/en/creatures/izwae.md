@@ -37,23 +37,23 @@ Mercenary
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Drow](https://bg3.wiki/wiki/Drow)
+[Drow](../races/drow.md)
 
 ### Subrace
 
-[Lolth-sworn drow](https://bg3.wiki/wiki/Lolth-sworn_drow)
+[Lolth-sworn drow](../races/drow.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -107,10 +107,10 @@ Mercenary
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -160,10 +160,10 @@ Mercenary
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -213,10 +213,10 @@ Mercenary
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -240,7 +240,7 @@ Mercenary
 
 `UND_PetrifiedDrow_Drow_Generic`
 
-**Izwae** is a [petrified](https://bg3.wiki/wiki/Petrified_(condition)) drow ranger in the [Underdark](https://bg3.wiki/wiki/Underdark) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Izwae** is a [petrified](https://bg3.wiki/wiki/Petrified_(condition)) drow ranger in the [Underdark](../locations/underdark.md) during [Act One](../quests/acts/act-one.md).
 
 > “ I came here with the wizard Dhourn. He vowed to share his fortunes in exchange for protection. „
 
@@ -250,9 +250,9 @@ Mercenary
 
 ### Act One
 
-Izwae is the leader of the drow mercenaries hired by [Dhourn](https://bg3.wiki/wiki/Dhourn) to aid in his search for the [Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(location)) and to help in the betrayal of his fellow drow companions [Filro](https://bg3.wiki/wiki/Filro) and [Xargrim](https://bg3.wiki/wiki/Xargrim). In a confrontation with Xargrim, a [Spectator](https://bg3.wiki/wiki/Spectator) was unleashed onto the group, petrifying the group for an untold amount of time.
+Izwae is the leader of the drow mercenaries hired by [Dhourn](dhourn.md) to aid in his search for the [Adamantine Forge](../locations/adamantine-forge-location.md) and to help in the betrayal of his fellow drow companions [Filro](filro.md) and [Xargrim](xargrim.md). In a confrontation with Xargrim, a [Spectator](spectator.md) was unleashed onto the group, petrifying the group for an untold amount of time.
 
-When ambushed and freed by the Spectator, Izwae is under the [Spectator's Charm](https://bg3.wiki/wiki/Spectator%27s_Charm). Damaging him frees him from the creature's control and he joins the fight against it.
+When ambushed and freed by the Spectator, Izwae is under the [Spectator's Charm](../conditions/spectators-charm.md). Damaging him frees him from the creature's control and he joins the fight against it.
 
 If Dhourn is still alive, Izwae along with any other freed drow turns hostile unless a peaceful outcome plays out. If the mage is dead, Izwae or one of the other mercenaries fill the party in on how they ended up here. While gruff, he also proves to be more grateful, not starting a fight and being more focused on freeing his comrades to then return home.
 
@@ -260,7 +260,7 @@ If Dhourn is still alive, Izwae along with any other freed drow turns hostile un
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -268,26 +268,26 @@ Make a ranged attack with your equipped weapon.
 
 ### Allies
 
-- [Arcagh](https://bg3.wiki/wiki/Arcagh)
-- [Artimezt](https://bg3.wiki/wiki/Artimezt)
-- [Dhourn](https://bg3.wiki/wiki/Dhourn)
-- [Moy](https://bg3.wiki/wiki/Moy)
-- [Tecothy](https://bg3.wiki/wiki/Tecothy)
+- [Arcagh](arcagh.md)
+- [Artimezt](artimezt.md)
+- [Dhourn](dhourn.md)
+- [Moy](moy.md)
+- [Tecothy](tecothy.md)
 
 ### Loot
 
-- [Arrow of Roaring Thunder](https://bg3.wiki/wiki/Arrow_of_Roaring_Thunder) (if unused)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Leather Helmet](https://bg3.wiki/wiki/Leather_Helmet)
-- [Longbow](https://bg3.wiki/wiki/Longbow)
+- [Arrow of Roaring Thunder](../items/consumables/arrow-of-roaring-thunder.md) (if unused)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Leather Helmet](../equipment/headwear/leather-helmet.md)
+- [Longbow](../equipment/weapons/longbow.md)
 
 ### Possible extra loot
 
-- [Basic Poison](https://bg3.wiki/wiki/Basic_Poison)
-- [Diluted Oil of Sharpness](https://bg3.wiki/wiki/Diluted_Oil_of_Sharpness)
-- [Gold](https://bg3.wiki/wiki/Gold) (various amounts)
-- [Peridot Ring](https://bg3.wiki/wiki/Peridot_Ring)
+- [Basic Poison](../items/consumables/basic-poison.md)
+- [Diluted Oil of Sharpness](../items/consumables/diluted-oil-of-sharpness.md)
+- [Gold](../items/other/gold.md) (various amounts)
+- [Peridot Ring](../equipment/rings/peridot-ring.md)
 
 ## Related quests
 
-- [The Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(quest))
+- [The Adamantine Forge](../quests/adamantine-forge-quest.md)

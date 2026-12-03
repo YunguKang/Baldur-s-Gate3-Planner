@@ -23,7 +23,7 @@ wiki_categories:
 
 # Nettie
 
-| Overview | [Transcript](https://bg3.wiki/wiki/Nettie/Transcript) |
+| Overview | [Transcript](../meta/nettie-transcript.md) |
 |---|---|
 
 ## Nettie
@@ -42,7 +42,7 @@ Female
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ### Hometown
 
@@ -284,7 +284,7 @@ Healer
 
 `DEN_Apprentice`
 
-**Nettie** is a [dwarven](https://bg3.wiki/wiki/Dwarven) druid in the [Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove) in [Act One](../quests/acts/act-one.md). Nettie is a student under [First Druid Halsin](halsin.md). In his absence, she is the primary healer in the [Emerald Grove](../locations/emerald-grove.md).
+**Nettie** is a [dwarven](https://bg3.wiki/wiki/Dwarven) druid in the [Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md) in [Act One](../quests/acts/act-one.md). Nettie is a student under [First Druid Halsin](halsin.md). In his absence, she is the primary healer in the [Emerald Grove](../locations/emerald-grove.md).
 
 > “ You seem healthy enough. A bit tired 'round the eyes, maybe. „
 
@@ -294,7 +294,7 @@ Healer
 
 ### Act One
 
-During [Get Help from Healer Nettie](https://bg3.wiki/wiki/Get_Help_from_Healer_Nettie) Nettie is in the [Druids' Chambers](https://bg3.wiki/wiki/Druids'_Chambers) tending to a [Wounded Bird](https://bg3.wiki/wiki/Wounded_Bird), who became injured in her search for [Halsin](halsin.md).
+During [Get Help from Healer Nettie](../quests/get-help-from-healer-nettie.md) Nettie is in the [Druids' Chambers](https://bg3.wiki/wiki/Druids'_Chambers) tending to a [Wounded Bird](wounded-bird.md), who became injured in her search for [Halsin](halsin.md).
 
 If a party member heals the bird through using a spell like [Healing Word](../spells/level-1/healing-word.md), Nettie comments on this, being impressed by the party member's healing skills.
 
@@ -302,7 +302,7 @@ If the interacting party member asks her to heal them of their tadpoles, Nettie 
 
 If the player character avoids Nettie's questions, she attempts to poison them using a thorn branch. They can attempt to talk her down, diverting the conversation back to the request to rescue Halsin and Nettie giving the party Wyvern Toxin.
 
-After completing [Save the First Druid](https://bg3.wiki/wiki/Save_the_First_Druid) and returning Halsin safely, the party can talk to her and ask for an additional reward. She gives a [Pouch](https://bg3.wiki/wiki/Pouch) containing a [Mugwort](../items/other/mugwort.md) and [Red Apple](https://bg3.wiki/wiki/Red_Apple).
+After completing [Save the First Druid](../quests/save-the-first-druid.md) and returning Halsin safely, the party can talk to her and ask for an additional reward. She gives a [Pouch](../items/other/pouch.md) containing a [Mugwort](../items/other/mugwort.md) and [Red Apple](../items/consumables/red-apple.md).
 
 ## Companion approval
 
@@ -372,7 +372,7 @@ Release a wave of thunderous force that pushes away all creatures and objects in
 - AoE: 5 m (17 ft) Cube
 - Pushes: 8 m (27 ft)
 
-[Wild Shape: Boar](https://bg3.wiki/wiki/Wild_Shape:_Boar) (Bonus Action + Wild Shape Charge)
+[Wild Shape: Boar](../features/actions/wild-shape-boar.md) (Bonus Action + Wild Shape Charge)
 
 Take the shape of a **Boar**. It has 11 [hit points](../core-rules/hit-points.md).
 
@@ -382,18 +382,18 @@ When your beast form drops to 0 [hit points](../core-rules/hit-points.md), you r
 
 ### Loot
 
-- [Elixir of Silvanus](https://bg3.wiki/wiki/Elixir_of_Silvanus)
+- [Elixir of Silvanus](../items/consumables/elixir-of-silvanus.md)
 - [Key of the Ancients](../equipment/headwear/key-of-the-ancients.md)
 - [Wyvern Toxin](../items/consumables/wyvern-toxin.md)
 
 ## Related literature
 
-- [Correspondence Report](https://bg3.wiki/wiki/Correspondence_Report)
-- [Hastily Written Note](https://bg3.wiki/wiki/Hastily_Written_Note_(Druids_Grove))
+- [Correspondence Report](../items/books/correspondence-report.md)
+- [Hastily Written Note](../items/books/hastily-written-note-druids-grove.md)
 
 ## Related quests
 
-- [Get Help from Healer Nettie](https://bg3.wiki/wiki/Get_Help_from_Healer_Nettie)
+- [Get Help from Healer Nettie](../quests/get-help-from-healer-nettie.md)
 
 ## Speak with Dead
 
@@ -417,7 +417,7 @@ Nettie's corpse can be communed with using [Speak with Dead](../spells/level-3/s
     - **Nettie**: Beneath... locked by runes...
     - And how do I get past these locks?
       -
-        - **Nettie**: [Wolf Rune](https://bg3.wiki/wiki/Rune_of_the_Wolf)... [Rath](rath.md)...
+        - **Nettie**: [Wolf Rune](../items/other/rune-of-the-wolf.md)... [Rath](rath.md)...
 
 ### If Halsin is alive
 

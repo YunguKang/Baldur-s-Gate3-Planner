@@ -39,29 +39,29 @@ Male
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -115,9 +115,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -167,9 +167,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -219,9 +219,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -237,7 +237,7 @@ Male
 
 `Tiefling_Commoner`
 
-**Honest Vendor** is a trader in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Honest Vendor** is a trader in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ Charms, wards, abjuratory aids - get them all right here! „
 
@@ -247,7 +247,7 @@ Male
 
 ### Act Three
 
-Honest Vendor sells protection "charms" to ward off the [Absolute](https://bg3.wiki/wiki/Absolute). He is at X: -48 Y: -112. Unfortunately, his 'charms' are simply mundane, non-magical rings and necklaces.
+Honest Vendor sells protection "charms" to ward off the [Absolute](../unsorted/absolute.md). He is at X: -48 Y: -112. Unfortunately, his 'charms' are simply mundane, non-magical rings and necklaces.
 
 ## Store
 
@@ -259,8 +259,8 @@ Honest Vendor sells protection "charms" to ward off the [Absolute](https://bg3.w
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Copper Necklace Jewelry Subtable](https://bg3.wiki/wiki/Copper_Necklace_Jewelry_Subtable) | [Copper Necklace Jewelry Subtable](https://bg3.wiki/wiki/Copper_Necklace_Jewelry_Subtable) | 1 | 3/4 |
-| [Silver Necklace Jewelry Subtable](https://bg3.wiki/wiki/Silver_Necklace_Jewelry_Subtable) | [Silver Necklace Jewelry Subtable](https://bg3.wiki/wiki/Silver_Necklace_Jewelry_Subtable) | 1 | 1/4 |
+| [Copper Necklace Jewelry Subtable](../items/tables/copper-necklace-jewelry-subtable.md) | [Copper Necklace Jewelry Subtable](../items/tables/copper-necklace-jewelry-subtable.md) | 1 | 3/4 |
+| [Silver Necklace Jewelry Subtable](../items/tables/silver-necklace-jewelry-subtable.md) | [Silver Necklace Jewelry Subtable](../items/tables/silver-necklace-jewelry-subtable.md) | 1 | 1/4 |
 
 | Quantity | 2 | 3 | 4 |
 |---|---|---|---|
@@ -268,8 +268,8 @@ Honest Vendor sells protection "charms" to ward off the [Absolute](https://bg3.w
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Copper Jewelry Subtable](https://bg3.wiki/wiki/Copper_Jewelry_Subtable) | [Copper Jewelry Subtable](https://bg3.wiki/wiki/Copper_Jewelry_Subtable) | 1 | 2/3 |
-| [Silver Jewelry Subtable](https://bg3.wiki/wiki/Silver_Jewelry_Subtable) | [Silver Jewelry Subtable](https://bg3.wiki/wiki/Silver_Jewelry_Subtable) | 1 | 1/3 |
+| [Copper Jewelry Subtable](../items/tables/copper-jewelry-subtable.md) | [Copper Jewelry Subtable](../items/tables/copper-jewelry-subtable.md) | 1 | 2/3 |
+| [Silver Jewelry Subtable](../items/tables/silver-jewelry-subtable.md) | [Silver Jewelry Subtable](../items/tables/silver-jewelry-subtable.md) | 1 | 1/3 |
 
 ## Idle banter
 

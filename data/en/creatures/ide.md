@@ -44,21 +44,21 @@ Female
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -108,8 +108,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Explorer Difficulty Stats
 
@@ -155,8 +155,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Tactician Difficulty Stats
 
@@ -202,8 +202,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 
 ## Technical
 
@@ -233,7 +233,7 @@ Female
 
 `HAV_Thiefling_Ide_Trade`
 
-**Ide** is one of the tiefling refugees seeking shelter at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Ide** is one of the tiefling refugees seeking shelter at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md).
 
 > “ I'm fighting next time, no matter what Asharak says. „
 
@@ -243,19 +243,19 @@ Female
 
 ### Act One
 
-Ide is usually in the training area of the Grove alongside [Gan](https://bg3.wiki/wiki/Gan) and [Umi](https://bg3.wiki/wiki/Umi). She is determined to improve her combat skills. The party can encourage or discourage her and the other children during an interaction with [Asharak](https://bg3.wiki/wiki/Asharak).
+Ide is usually in the training area of the Grove alongside [Gan](gan.md) and [Umi](umi.md). She is determined to improve her combat skills. The party can encourage or discourage her and the other children during an interaction with [Asharak](asharak.md).
 
 ### Act Two
 
-If Ide survives into [Act Two](https://bg3.wiki/wiki/Act_Two), she travels to the inside of the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). If [Cal](https://bg3.wiki/wiki/Cal), [Lia](https://bg3.wiki/wiki/Lia), and [Rolan](https://bg3.wiki/wiki/Rolan) were convinced to remain in the Grove, Ide tends bar, where she informs the party that Rolan had protected the children during an ambush. Rolan remains at the bar while he drowns himself in drinks, despairing that Cal and Lia were captured by [Absolute](https://bg3.wiki/wiki/Absolute) forces. The children try to limit Rolan's drinking, to no avail.
+If Ide survives into [Act Two](../quests/acts/act-two.md), she travels to the inside of the [Last Light Inn](../locations/last-light-inn.md). If [Cal](cal.md), [Lia](lia.md), and [Rolan](rolan.md) were convinced to remain in the Grove, Ide tends bar, where she informs the party that Rolan had protected the children during an ambush. Rolan remains at the bar while he drowns himself in drinks, despairing that Cal and Lia were captured by [Absolute](../unsorted/absolute.md) forces. The children try to limit Rolan's drinking, to no avail.
 
-If prompted, Ide reveals that she possesses [The Way of the Wanderer](https://bg3.wiki/wiki/The_Way_of_the_Wanderer), which she wanted to give to Rolan to cheer him up. The party can use [Persuasion](https://bg3.wiki/wiki/Persuasion) or [Deception](https://bg3.wiki/wiki/Deception) to take the book for themselves, but even so she does not always give it.
+If prompted, Ide reveals that she possesses [The Way of the Wanderer](../items/books/the-way-of-the-wanderer.md), which she wanted to give to Rolan to cheer him up. The party can use [Persuasion](../core-rules/skills/persuasion.md) or [Deception](../core-rules/skills/deception.md) to take the book for themselves, but even so she does not always give it.
 
-Ide later moves to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) after the defeat of [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm), deeply annoyed with [Alfira's](https://bg3.wiki/wiki/Alfira) anxious singing.
+Ide later moves to [Moonrise Towers](../locations/moonrise-towers.md) after the defeat of [Ketheric Thorm](ketheric-thorm.md), deeply annoyed with [Alfira's](alfira.md) anxious singing.
 
 ### Act Three
 
-Ide travels to the refugee camp in [Rivington](https://bg3.wiki/wiki/Rivington) with Umi. She states she is very worried about Umi, who is noticeably more angry since leaving Last Light, and has idle dialogue with Umi about missing Alfira and her singing.
+Ide travels to the refugee camp in [Rivington](../locations/rivington.md) with Umi. She states she is very worried about Umi, who is noticeably more angry since leaving Last Light, and has idle dialogue with Umi about missing Alfira and her singing.
 
 ## Idle banter
 

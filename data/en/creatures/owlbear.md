@@ -21,7 +21,7 @@ wiki_categories:
 
 # Owlbear
 
-> See also: [Owlbear (wild shape)](https://bg3.wiki/wiki/Owlbear_(wild_shape))
+> See also: [Owlbear (wild shape)](owlbear-wild-shape.md)
 
 ## Owlbear
 
@@ -35,7 +35,7 @@ wiki_categories:
 
 ### Family
 
-[Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub)<br>Unnamed male cub (deceased)<br>[Owlbear Mate](https://bg3.wiki/wiki/Owlbear_Mate)
+[Owlbear Cub](owlbear-cub.md)<br>Unnamed male cub (deceased)<br>[Owlbear Mate](owlbear-mate.md)
 
 ## Stats
 
@@ -104,12 +104,12 @@ Beast
 
 ## Conditions
 
-- [**Distressed**](https://bg3.wiki/wiki/Distressed)Cannot make [Critical Hits](../core-rules/critical-hit.md) and has disadvantage on [Perception](../core-rules/skills/perception.md) checks.
+- [**Distressed**](../conditions/distressed.md)Cannot make [Critical Hits](../core-rules/critical-hit.md) and has disadvantage on [Perception](../core-rules/skills/perception.md) checks.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Multiattack: Enraged**](https://bg3.wiki/wiki/Multiattack:_Enraged)The owlbear can make a [Multiattack](https://bg3.wiki/wiki/Multiattack_(Owlbear)) while under the effects of [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear's_Rage_(condition))
+- [**Multiattack: Enraged**](../features/passive/multiattack-enraged.md)The owlbear can make a [Multiattack](../features/actions/multiattack-owlbear.md) while under the effects of [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear's_Rage_(condition))
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -160,12 +160,12 @@ Beast
 
 ## Conditions
 
-- [**Distressed**](https://bg3.wiki/wiki/Distressed)Cannot make [Critical Hits](../core-rules/critical-hit.md) and has disadvantage on [Perception](../core-rules/skills/perception.md) checks.
+- [**Distressed**](../conditions/distressed.md)Cannot make [Critical Hits](../core-rules/critical-hit.md) and has disadvantage on [Perception](../core-rules/skills/perception.md) checks.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Multiattack: Enraged**](https://bg3.wiki/wiki/Multiattack:_Enraged)The owlbear can make a [Multiattack](https://bg3.wiki/wiki/Multiattack_(Owlbear)) while under the effects of [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear's_Rage_(condition))
+- [**Multiattack: Enraged**](../features/passive/multiattack-enraged.md)The owlbear can make a [Multiattack](../features/actions/multiattack-owlbear.md) while under the effects of [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear's_Rage_(condition))
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
@@ -216,12 +216,12 @@ Beast
 
 ## Conditions
 
-- [**Distressed**](https://bg3.wiki/wiki/Distressed)Cannot make [Critical Hits](../core-rules/critical-hit.md) and has disadvantage on [Perception](../core-rules/skills/perception.md) checks.
+- [**Distressed**](../conditions/distressed.md)Cannot make [Critical Hits](../core-rules/critical-hit.md) and has disadvantage on [Perception](../core-rules/skills/perception.md) checks.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Multiattack: Enraged**](https://bg3.wiki/wiki/Multiattack:_Enraged)The owlbear can make a [Multiattack](https://bg3.wiki/wiki/Multiattack_(Owlbear)) while under the effects of [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear's_Rage_(condition))
+- [**Multiattack: Enraged**](../features/passive/multiattack-enraged.md)The owlbear can make a [Multiattack](../features/actions/multiattack-owlbear.md) while under the effects of [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear's_Rage_(condition))
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
@@ -272,14 +272,14 @@ Beast
 
 ## Conditions
 
-- [**Distressed**](https://bg3.wiki/wiki/Distressed)Cannot make [Critical Hits](../core-rules/critical-hit.md) and has disadvantage on [Perception](../core-rules/skills/perception.md) checks.
-- [**Legendary Action: Call Consort**](https://bg3.wiki/wiki/Legendary_Action:_Call_Consort_(condition))• When attacked, the Owlbear can summon her mate to defend her.
+- [**Distressed**](../conditions/distressed.md)Cannot make [Critical Hits](../core-rules/critical-hit.md) and has disadvantage on [Perception](../core-rules/skills/perception.md) checks.
+- [**Legendary Action: Call Consort**](../conditions/legendary-action-call-consort-condition.md)• When attacked, the Owlbear can summon her mate to defend her.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Legendary Action: Call Consort**](https://bg3.wiki/wiki/Legendary_Action:_Call_Consort)Once per combat, the Owlbear mother can spend a Legendary Action to summon her mate when she is attacked.
-- [**Multiattack: Enraged**](https://bg3.wiki/wiki/Multiattack:_Enraged)The owlbear can make a [Multiattack](https://bg3.wiki/wiki/Multiattack_(Owlbear)) while under the effects of [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear's_Rage_(condition))
+- [**Legendary Action: Call Consort**](../features/passive/legendary-action-call-consort.md)Once per combat, the Owlbear mother can spend a Legendary Action to summon her mate when she is attacked.
+- [**Multiattack: Enraged**](../features/passive/multiattack-enraged.md)The owlbear can make a [Multiattack](../features/actions/multiattack-owlbear.md) while under the effects of [Owlbear's Rage](https://bg3.wiki/wiki/Owlbear's_Rage_(condition))
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -361,22 +361,22 @@ Attacking or starting combat:
 
 ### Attacks and actions
 
-[A Mother's Desperation](https://bg3.wiki/wiki/A_Mother's_Desperation)
+[A Mother's Desperation](../features/actions/a-mothers-desperation.md)
 
-Increase [Strength](../core-rules/abilities/strength.md) by 2 and gain the ability to perform [Multiattacks](https://bg3.wiki/wiki/Multiattack_(Owlbear)).
+Increase [Strength](../core-rules/abilities/strength.md) by 2 and gain the ability to perform [Multiattacks](../features/actions/multiattack-owlbear.md).
 
 Gain [resistance](../core-rules/resistances.md) to all physical damage.TTactician
 
 - Recharge: Once per combat
 
-[Claws](https://bg3.wiki/wiki/Claws_(Owlbear)) (Action)
+[Claws](../features/actions/claws-owlbear.md) (Action)
 
 Lash out with deadly claws and push the target back 1.5 m (5 ft).
 
 - Melee: 1.5 m (5 ft)
 - Pushes: 1.5 m (5 ft)
 
-[Crushing Flight](https://bg3.wiki/wiki/Crushing_Flight) (Bonus Action + Movement Speed)
+[Crushing Flight](../features/actions/crushing-flight.md) (Bonus Action + Movement Speed)
 
 Leap at a target, possibly knocking it [Prone](../conditions/prone.md).
 
@@ -384,7 +384,7 @@ Leap at a target, possibly knocking it [Prone](../conditions/prone.md).
 - Range: 21 m (70 ft)
 - Recharge: Per turn
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Owlbear)) (Action)
+[Multiattack](../features/actions/multiattack-owlbear.md) (Action)
 
 Aim multiple attacks at a target. If the second attack hits, the target is pushed back 1.5 m (5 ft) and knocked [Prone](../conditions/prone.md).
 
@@ -395,24 +395,24 @@ Aim multiple attacks at a target. If the second attack hits, the target is pushe
 
 ### Honour Mode
 
-[Call Consort](https://bg3.wiki/wiki/Call_Consort)
+[Call Consort](../features/actions/call-consort.md)
 
-Summon your [mate](https://bg3.wiki/wiki/Owlbear_Mate) to protect you in battle.
+Summon your [mate](owlbear-mate.md) to protect you in battle.
 
 - Range: Self
 - Recharge: [Long rest](../core-rules/resting.md)
 
-[Legendary Action: Call Consort](https://bg3.wiki/wiki/Legendary_Action:_Call_Consort)
+[Legendary Action: Call Consort](../features/passive/legendary-action-call-consort.md)
 
 Once per combat, the Owlbear mother can spend a Legendary Action to summon her mate when she is attacked.
 
 ### Tactics
 
-While the owlbear mother is already damaged by 8 points and cannot make [Critical Hits](../core-rules/critical-hit.md) because of her recent injury, she is still a powerful and dangerous creature. She also has the [Distressed](https://bg3.wiki/wiki/Distressed) condition.
+While the owlbear mother is already damaged by 8 points and cannot make [Critical Hits](../core-rules/critical-hit.md) because of her recent injury, she is still a powerful and dangerous creature. She also has the [Distressed](../conditions/distressed.md) condition.
 
-Many of her abilities knock others [Prone](../conditions/prone.md), such as Crushing Flight, allowing her to attack with [Advantage](../core-rules/advantage.md) on successive hits against her prone victim. When taken to <60% HP or her egg is destroyed, her rage ability triggers which increases her damage with improved [Strength](../core-rules/abilities/strength.md) and [Multiattack](https://bg3.wiki/wiki/Multiattack). She also has the support of her [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub), though he is weak and may be ignored. It is best to ignore her cub if the party plans to recruit him for the [Camp](../locations/campsite.md). However, he attempts to flee if badly hurt.
+Many of her abilities knock others [Prone](../conditions/prone.md), such as Crushing Flight, allowing her to attack with [Advantage](../core-rules/advantage.md) on successive hits against her prone victim. When taken to <60% HP or her egg is destroyed, her rage ability triggers which increases her damage with improved [Strength](../core-rules/abilities/strength.md) and [Multiattack](../disambiguation/multiattack.md). She also has the support of her [Owlbear Cub](owlbear-cub.md), though he is weak and may be ignored. It is best to ignore her cub if the party plans to recruit him for the [Camp](../locations/campsite.md). However, he attempts to flee if badly hurt.
 
-The owlbear mother's injury imposes [Disadvantage](../core-rules/advantage.md) on [Perception](../core-rules/skills/perception.md) checks which should cause a -5 penalty to [Passive Perception](../core-rules/skills/perception.md) to detect [hidden](../features/actions/hide.md) creatures. However, it is offset by an unlisted +5 bonus to Perception which counteracts this penalty. Additionally, [Andrick](https://bg3.wiki/wiki/Andrick) and [Brynna](https://bg3.wiki/wiki/Brynna) can be convinced to help in the fight. They can act as useful distractions and support. Spells, items or weapon abilities that require a [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md) like [Grease](../spells/level-1/grease.md), [Grease Bottle](../items/consumables/grease-bottle.md) or [Topple](../features/actions/topple.md) are effective in slowing the owlbear. When the owlbear mother is enraged, it is best to finish the fight quickly before her multiattack shreds through the group.
+The owlbear mother's injury imposes [Disadvantage](../core-rules/advantage.md) on [Perception](../core-rules/skills/perception.md) checks which should cause a -5 penalty to [Passive Perception](../core-rules/skills/perception.md) to detect [hidden](../features/actions/hide.md) creatures. However, it is offset by an unlisted +5 bonus to Perception which counteracts this penalty. Additionally, [Andrick](andrick.md) and [Brynna](brynna.md) can be convinced to help in the fight. They can act as useful distractions and support. Spells, items or weapon abilities that require a [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md) like [Grease](../spells/level-1/grease.md), [Grease Bottle](../items/consumables/grease-bottle.md) or [Topple](../features/actions/topple.md) are effective in slowing the owlbear. When the owlbear mother is enraged, it is best to finish the fight quickly before her multiattack shreds through the group.
 
 Convincing the owlbear mother not to attack outright is helpful for pre-combat positioning and allows the party to prepare a stealth ambush.
 
@@ -422,9 +422,9 @@ In Honour mode, [Silencing](../conditions/silenced.md) or [Incapacitating](../co
 
 ### Loot
 
-- [Head of a Broken Spear](https://bg3.wiki/wiki/Head_of_a_Broken_Spear)
+- [Head of a Broken Spear](../items/other/head-of-a-broken-spear.md)
 
-The [Head of a Broken Spear](https://bg3.wiki/wiki/Head_of_a_Broken_Spear) can be combined with the [Shaft of a Broken Spear](https://bg3.wiki/wiki/Shaft_of_a_Broken_Spear) (held by dying [Edowin](edowin.md) nearby in the Forest) to recreate the [Vision of the Absolute](../equipment/weapons/vision-of-the-absolute.md) spear which Edowin wielded in life. Doing this grants the inspiration [A New Vision](../backgrounds/guild-artisan.md) to characters with the [Guild Artisan](../backgrounds/guild-artisan.md) background.
+The [Head of a Broken Spear](../items/other/head-of-a-broken-spear.md) can be combined with the [Shaft of a Broken Spear](../items/other/shaft-of-a-broken-spear.md) (held by dying [Edowin](edowin.md) nearby in the Forest) to recreate the [Vision of the Absolute](../equipment/weapons/vision-of-the-absolute.md) spear which Edowin wielded in life. Doing this grants the inspiration [A New Vision](../backgrounds/guild-artisan.md) to characters with the [Guild Artisan](../backgrounds/guild-artisan.md) background.
 
 ## Notes
 

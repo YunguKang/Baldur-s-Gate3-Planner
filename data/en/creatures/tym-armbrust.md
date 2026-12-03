@@ -33,11 +33,11 @@ Male
 
 ### Family
 
-[Talli](https://bg3.wiki/wiki/Talli_Armbrust) *(wife)*<br>[Ayo](https://bg3.wiki/wiki/Ayo_Armbrust) *(son)*
+[Talli](talli-armbrust.md) *(wife)*<br>[Ayo](ayo-armbrust.md) *(son)*
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -47,15 +47,15 @@ Tailor
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -105,7 +105,7 @@ Tailor
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -151,7 +151,7 @@ Tailor
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -197,7 +197,7 @@ Tailor
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -221,7 +221,7 @@ Tailor
 
 `BG_Commoner_Poor`
 
-**Tym Armbrust** is a human who works as a tailor in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Tym Armbrust** is a human who works as a tailor in [Baldur's Gate](../locations/baldurs-gate.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ What are you doing here? This is a private home, understand? „
 
@@ -231,16 +231,16 @@ Tailor
 
 ### Act Three
 
-Tym can be encountered together with his family inside [Armbrust's Home](https://bg3.wiki/wiki/Armbrust%27s_Home) in the [Lower City](https://bg3.wiki/wiki/Lower_City). According to [Armbrust's Ledger](https://bg3.wiki/wiki/Armbrust%27s_Ledger), Tym is an accomplished tailor, who has since fallen behind on his debts because many of his clients are behind payments. This is made clear by a note [Missed Payment](https://bg3.wiki/wiki/Missed_Payment) found upstairs from [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene).
+Tym can be encountered together with his family inside [Armbrust's Home](../locations/armbrusts-home.md) in the [Lower City](../locations/lower-city.md). According to [Armbrust's Ledger](../items/books/armbrusts-ledger.md), Tym is an accomplished tailor, who has since fallen behind on his debts because many of his clients are behind payments. This is made clear by a note [Missed Payment](../items/books/missed-payment.md) found upstairs from [Nine-Fingers Keene](nine-fingers-keene.md).
 
-If the newborn [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(windmill)) in the [Rivington](https://bg3.wiki/wiki/Rivington) windmill is fed a corpse, Tym is later found dead inside his home as the mind flayer roams the surrounding area.
+If the newborn [Mind Flayer](mind-flayer-windmill.md) in the [Rivington](../locations/rivington.md) windmill is fed a corpse, Tym is later found dead inside his home as the mind flayer roams the surrounding area.
 
 ## Related literature
 
-- [Armbrust's Ledger](https://bg3.wiki/wiki/Armbrust%27s_Ledger)
-- [Missed Payment](https://bg3.wiki/wiki/Missed_Payment)
-- [Tym's Notebook](https://bg3.wiki/wiki/Tym%27s_Notebook)
+- [Armbrust's Ledger](../items/books/armbrusts-ledger.md)
+- [Missed Payment](../items/books/missed-payment.md)
+- [Tym's Notebook](../items/books/tyms-notebook.md)
 
 ## Related quests
 
-- [Feed the Mind Flayer](https://bg3.wiki/wiki/Feed_the_Mind_Flayer)
+- [Feed the Mind Flayer](../quests/feed-the-mind-flayer.md)

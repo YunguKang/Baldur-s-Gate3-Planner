@@ -41,33 +41,33 @@ Male
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Duergar](https://bg3.wiki/wiki/Duergar)
+[Duergar](../races/dwarf.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -125,12 +125,12 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
 
@@ -184,12 +184,12 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -243,12 +243,12 @@ Male
 
 ## Features
 
-- [**Duergar Resilience**](https://bg3.wiki/wiki/Duergar_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [illusions](https://bg3.wiki/wiki/Illusion) and being [charmed](https://bg3.wiki/wiki/Charmed_(status_group)) or [paralysed](https://bg3.wiki/wiki/Paralysed_(condition)).
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -272,9 +272,9 @@ Male
 
 `UND_KC_Trader_Weapons`
 
-**Corsair Greymon** is a [duergar](https://bg3.wiki/wiki/Duergar) [trader](https://bg3.wiki/wiki/Trader). He is on a skiff and later moves to [Grymforge](https://bg3.wiki/wiki/Grymforge).
+**Corsair Greymon** is a [duergar](../races/dwarf.md) [trader](../core-rules/traders.md). He is on a skiff and later moves to [Grymforge](../locations/grymforge.md).
 
-> “ Spit it up, [Morghal](https://bg3.wiki/wiki/Morghal). Or you busy choking on that [True Soul Nere's](https://bg3.wiki/wiki/Nere) prick with [Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn)? „
+> “ Spit it up, [Morghal](morghal.md). Or you busy choking on that [True Soul Nere's](nere.md) prick with [Thrinn](elenna-thrinn.md)? „
 
 — Greymon
 
@@ -282,13 +282,13 @@ Male
 
 ### Act One
 
-After boarding the boat from the [Underdark](https://bg3.wiki/wiki/Underdark) beach, another boat captained by Corsair Greymon sails up alongside the party's boat. Greymon comes aboard, and the player character must pass a check or attack Greymon and his crew.
+After boarding the boat from the [Underdark](../locations/underdark.md) beach, another boat captained by Corsair Greymon sails up alongside the party's boat. Greymon comes aboard, and the player character must pass a check or attack Greymon and his crew.
 
-Passing a DC 15 [Athletics](https://bg3.wiki/wiki/Athletics) [Check](https://bg3.wiki/wiki/Ability_check) to push him into the water *during the cutscene* kills Greymon, sinking his corpse and inventory to the bottom of the sea, making both permanently inaccessible. This also initiates combat with the surviving duergar, and garners approval from [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) and [Astarion](https://bg3.wiki/wiki/Astarion).
+Passing a DC 15 [Athletics](../core-rules/skills/athletics.md) [Check](../core-rules/abilities.md) to push him into the water *during the cutscene* kills Greymon, sinking his corpse and inventory to the bottom of the sea, making both permanently inaccessible. This also initiates combat with the surviving duergar, and garners approval from [Lae'zel](laezel.md) and [Astarion](astarion.md).
 
-In a chest aboard Greymon's skiff is the [Intransigent Warhammer](https://bg3.wiki/wiki/Intransigent_Warhammer). If Greymon or a member of his crew is pushed into the water *during battle*, they wash up at the beach near the southern pier of the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village).
+In a chest aboard Greymon's skiff is the [Intransigent Warhammer](../equipment/weapons/intransigent-warhammer.md). If Greymon or a member of his crew is pushed into the water *during battle*, they wash up at the beach near the southern pier of the [Decrepit Village](../locations/decrepit-village.md).
 
-Otherwise, Greymon can be convinced to let the party proceed, either by bringing [Sergeant Thrinn's](https://bg3.wiki/wiki/Elenna_Thrinn) boots back or by passing one of the following checks:
+Otherwise, Greymon can be convinced to let the party proceed, either by bringing [Sergeant Thrinn's](elenna-thrinn.md) boots back or by passing one of the following checks:
 
 [1]
 
@@ -298,9 +298,9 @@ Otherwise, Greymon can be convinced to let the party proceed, either by bringing
 - [DECEPTION] I'm afraid Gekh is dead - he fell fighting the myconids. (DC 15)
 - [BRANDED] [PERSUASION] Just let me cross - I have the brand, see? (DC 10)
 
-Successfully convincing Greymon to let the party pass is a necessary condition for the party members with the [Charlatan](https://bg3.wiki/wiki/Charlatan) background to get the inspiration [A Friend to All](https://bg3.wiki/wiki/Charlatan#A_Friend_to_All).[2] Defeating the duergar instead grants the inspiration [Drowned in the Dark](https://bg3.wiki/wiki/Soldier#Drowned_in_the_Dark) to party members with the [Soldier](https://bg3.wiki/wiki/Soldier) background.
+Successfully convincing Greymon to let the party pass is a necessary condition for the party members with the [Charlatan](../backgrounds/charlatan.md) background to get the inspiration [A Friend to All](../backgrounds/charlatan.md).[2] Defeating the duergar instead grants the inspiration [Drowned in the Dark](../backgrounds/soldier.md) to party members with the [Soldier](../backgrounds/soldier.md) background.
 
-If Greymon sails to Grymforge with the party, he moves to the area where deep gnome slaves are digging out [Nere](https://bg3.wiki/wiki/Nere) and can be traded with. As a follower of the [Absolute](https://bg3.wiki/wiki/Absolute), he sides with Nere, if the party chooses to fight him.
+If Greymon sails to Grymforge with the party, he moves to the area where deep gnome slaves are digging out [Nere](nere.md) and can be traded with. As a follower of the [Absolute](../unsorted/absolute.md), he sides with Nere, if the party chooses to fight him.
 
 ## Store
 
@@ -308,31 +308,31 @@ If Greymon sails to Grymforge with the party, he moves to the area where deep gn
 
 ### Notable items sold
 
-- [Bow of the Banshee](https://bg3.wiki/wiki/Bow_of_the_Banshee)
-- [Jorgoral's Greatsword](https://bg3.wiki/wiki/Jorgoral%27s_Greatsword)
-- [Shining Staver-of-Skulls](https://bg3.wiki/wiki/Shining_Staver-of-Skulls)
+- [Bow of the Banshee](../equipment/weapons/bow-of-the-banshee.md)
+- [Jorgoral's Greatsword](../equipment/weapons/jorgorals-greatsword.md)
+- [Shining Staver-of-Skulls](../equipment/weapons/shining-staver-of-skulls.md)
 
 ## Combat
 
 ### Attacks and actions
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die) – [Greataxe](https://bg3.wiki/wiki/Greataxe)
+[Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md) (Action + Superiority Die) – [Greataxe](../equipment/weapons/greataxe.md)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Enlarge](https://bg3.wiki/wiki/Enlarge_(duergar)) (Action)
+[Enlarge](../spells/level-0/enlarge-duergar.md) (Action)
 
 Grow in size to become stronger.
 
-You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using [Strength](https://bg3.wiki/wiki/Strength), and weapon attacks deal an additional 1d4 damage.
+You gain [Advantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using [Strength](../core-rules/abilities/strength.md), and weapon attacks deal an additional 1d4 damage.
 
 - Range: Self
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greataxe](https://bg3.wiki/wiki/Greataxe)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greataxe](../equipment/weapons/greataxe.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -340,16 +340,16 @@ Make a melee attack with your equipped weapon.
 
 ### Allies
 
-- [Alchemist Argram](https://bg3.wiki/wiki/Argram)
-- [Bonna](https://bg3.wiki/wiki/Bonna)
-- [Hurk](https://bg3.wiki/wiki/Hurk)
-- [Jerris](https://bg3.wiki/wiki/Jerris)
-- [Mind Master Kettel](https://bg3.wiki/wiki/Kettel)
+- [Alchemist Argram](argram.md)
+- [Bonna](bonna.md)
+- [Hurk](hurk.md)
+- [Jerris](jerris.md)
+- [Mind Master Kettel](kettel.md)
 
 ### Loot
 
-- [Greataxe](https://bg3.wiki/wiki/Greataxe)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Greataxe](../equipment/weapons/greataxe.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Idle banter
 
@@ -387,5 +387,5 @@ Make a melee attack with your equipped weapon.
 ## Notes and references
 
 1. ↑ Dialogue file: [Act1/Underdark/UND_DarkLake_RaftEvent](https://dialog.moxifer.com/dialog/Act1/Underdark/UND_DarkLake_RaftEvent.html)
-2. ↑ It is earned when the party successfully lands at Grymforge, if they did not provoke a fight with [Morghal](https://bg3.wiki/wiki/Morghal) and [Orgarth](https://bg3.wiki/wiki/Orgarth) upon arrival.
+2. ↑ It is earned when the party successfully lands at Grymforge, if they did not provoke a fight with [Morghal](morghal.md) and [Orgarth](orgarth.md) upon arrival.
 3. ↑ 3.0 3.1 3.2 Dialogue file: [Act1/Underdark/ADs/UND_DuergarRaftCaptainAndDuergarSergeant_AD](https://dialog.moxifer.com/dialog/Act1/Underdark/ADs/UND_DuergarRaftCaptainAndDuergarSergeant_AD.html)

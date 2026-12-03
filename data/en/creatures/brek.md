@@ -35,25 +35,25 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Brawler](https://bg3.wiki/wiki/Goblin_Brawler)
+[Goblin Brawler](goblin-brawler.md)
 
 - Balanced
 - Explorer
@@ -108,8 +108,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -159,8 +159,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -210,9 +210,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -262,9 +262,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -288,7 +288,7 @@ Male
 
 `GOB_Goblin_Generic`
 
-**Brawler Brek** is searching for loot at [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) during [Act One](https://bg3.wiki/wiki/Act_One). He is resentful of his fellow goblins for partying at the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) while he is stuck searching through bins.
+**Brawler Brek** is searching for loot at [Blighted Village](../meta/blighted-village.md) during [Act One](../quests/acts/act-one.md). He is resentful of his fellow goblins for partying at the [Goblin Camp](../locations/goblin-camp.md) while he is stuck searching through bins.
 
 > “ Everything here is ours. Bugger off! „
 
@@ -298,19 +298,19 @@ Male
 
 ### Act One
 
-Brawler Brek is near the south entrance of Blighted Village with [Slice](https://bg3.wiki/wiki/Slice) and another [goblin warrior](https://bg3.wiki/wiki/Goblin_Warrior). He scours the nearby crates and barrels but struggles to find anything valuable. If a party member speaks with him, Brek claims all the loot in the area already belongs to them, and the party should bugger off. If a non-[drow](https://bg3.wiki/wiki/Drow) party member continues to pester him, he and his companions become [Temporarily Hostile](https://bg3.wiki/wiki/Temporarily_Hostile).
+Brawler Brek is near the south entrance of Blighted Village with [Slice](slice.md) and another [goblin warrior](goblin-warrior.md). He scours the nearby crates and barrels but struggles to find anything valuable. If a party member speaks with him, Brek claims all the loot in the area already belongs to them, and the party should bugger off. If a non-[drow](../races/drow.md) party member continues to pester him, he and his companions become [Temporarily Hostile](../conditions/temporarily-hostile.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -318,7 +318,7 @@ Throws a sharp stone at a foe.
 
 ### Loot
 
-- [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+- [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 ## Idle banter
 
@@ -338,7 +338,7 @@ Throws a sharp stone at a foe.
 -
   - **Brawler Brek**: C'mon, gotta be something here.
 -
-  - **Goblin Warrior**: [Absolute](https://bg3.wiki/wiki/Absolute) don't want this junk.
+  - **Goblin Warrior**: [Absolute](../unsorted/absolute.md) don't want this junk.
 -
   - **Brawler Brek**: How do you know?
 -

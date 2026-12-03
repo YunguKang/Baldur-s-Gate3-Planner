@@ -39,11 +39,11 @@ wiki_categories:
 
 ### Type
 
-[Plant](https://bg3.wiki/wiki/Plant)
+[Plant](../races/plant.md)
 
 ### Race
 
-[Shambling mound](https://bg3.wiki/wiki/Shambling_mound)
+[Shambling mound](../races/shambling-mound.md)
 
 - Balanced
 - Explorer
@@ -98,10 +98,10 @@ wiki_categories:
 
 ## Features
 
-- [**External Digestion**](https://bg3.wiki/wiki/External_Digestion)Can [devour](https://bg3.wiki/wiki/Devour_(Shambling_Mound)) any creature that is [restrained](https://bg3.wiki/wiki/Restrained_(status_group)) and steeping in its [digestive juices](https://bg3.wiki/wiki/Digestive_Juices_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Perfect Sentry**](https://bg3.wiki/wiki/Perfect_Sentry)Cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**External Digestion**](../features/passive/external-digestion.md)Can [devour](../features/actions/devour-shambling-mound.md) any creature that is [restrained](../conditions/technical/restrained-status-group.md) and steeping in its [digestive juices](https://bg3.wiki/wiki/Digestive_Juices_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Perfect Sentry**](../features/passive/perfect-sentry.md)Cannot be [surprised](../conditions/surprised.md).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
 
@@ -151,10 +151,10 @@ wiki_categories:
 
 ## Features
 
-- [**External Digestion**](https://bg3.wiki/wiki/External_Digestion)Can [devour](https://bg3.wiki/wiki/Devour_(Shambling_Mound)) any creature that is [restrained](https://bg3.wiki/wiki/Restrained_(status_group)) and steeping in its [digestive juices](https://bg3.wiki/wiki/Digestive_Juices_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Perfect Sentry**](https://bg3.wiki/wiki/Perfect_Sentry)Cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**External Digestion**](../features/passive/external-digestion.md)Can [devour](../features/actions/devour-shambling-mound.md) any creature that is [restrained](../conditions/technical/restrained-status-group.md) and steeping in its [digestive juices](https://bg3.wiki/wiki/Digestive_Juices_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Perfect Sentry**](../features/passive/perfect-sentry.md)Cannot be [surprised](../conditions/surprised.md).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -204,12 +204,12 @@ wiki_categories:
 
 ## Features
 
-- [**Tanglevine Form**](https://bg3.wiki/wiki/Tanglevine_Form)Creatures making a melee attack against this entity may become [entangled](https://bg3.wiki/wiki/Entangled_(condition)).
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**External Digestion**](https://bg3.wiki/wiki/External_Digestion)Can [devour](https://bg3.wiki/wiki/Devour_(Shambling_Mound)) any creature that is [restrained](https://bg3.wiki/wiki/Restrained_(status_group)) and steeping in its [digestive juices](https://bg3.wiki/wiki/Digestive_Juices_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Perfect Sentry**](https://bg3.wiki/wiki/Perfect_Sentry)Cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Tanglevine Form**](../features/passive/tanglevine-form.md)Creatures making a melee attack against this entity may become [entangled](https://bg3.wiki/wiki/Entangled_(condition)).
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**External Digestion**](../features/passive/external-digestion.md)Can [devour](../features/actions/devour-shambling-mound.md) any creature that is [restrained](../conditions/technical/restrained-status-group.md) and steeping in its [digestive juices](https://bg3.wiki/wiki/Digestive_Juices_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Perfect Sentry**](../features/passive/perfect-sentry.md)Cannot be [surprised](../conditions/surprised.md).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Honour Difficulty Stats
 
@@ -259,13 +259,13 @@ wiki_categories:
 
 ## Features
 
-- [**Legendary Action: Wretched Growth**](https://bg3.wiki/wiki/Legendary_Action:_Wretched_Growth)Creatures ending their turn within 5 m (17 ft) will take 3d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage and [Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines) will grow at their feet.
-- [**Tanglevine Form**](https://bg3.wiki/wiki/Tanglevine_Form)Creatures making a melee attack against this entity may become [entangled](https://bg3.wiki/wiki/Entangled_(condition)).
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**External Digestion**](https://bg3.wiki/wiki/External_Digestion)Can [devour](https://bg3.wiki/wiki/Devour_(Shambling_Mound)) any creature that is [restrained](https://bg3.wiki/wiki/Restrained_(status_group)) and steeping in its [digestive juices](https://bg3.wiki/wiki/Digestive_Juices_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Perfect Sentry**](https://bg3.wiki/wiki/Perfect_Sentry)Cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Legendary Action: Wretched Growth**](../features/passive/legendary-action-wretched-growth.md)Creatures ending their turn within 5 m (17 ft) will take 3d10 [Necrotic](../core-rules/damage-types/necrotic.md) damage and [Cursed Vines](../core-rules/surfaces/shadow-cursed-vines.md) will grow at their feet.
+- [**Tanglevine Form**](../features/passive/tanglevine-form.md)Creatures making a melee attack against this entity may become [entangled](https://bg3.wiki/wiki/Entangled_(condition)).
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**External Digestion**](../features/passive/external-digestion.md)Can [devour](../features/actions/devour-shambling-mound.md) any creature that is [restrained](../conditions/technical/restrained-status-group.md) and steeping in its [digestive juices](https://bg3.wiki/wiki/Digestive_Juices_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Perfect Sentry**](../features/passive/perfect-sentry.md)Cannot be [surprised](../conditions/surprised.md).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -299,83 +299,83 @@ wiki_categories:
 
 `ShamblingMound_Dark`
 
-A **Shadow-Cursed Shambling Mound** is a type of [shambling mound](https://bg3.wiki/wiki/Shambling_mound) and a boss enemy in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) of [Act Two](https://bg3.wiki/wiki/Act_Two).
+A **Shadow-Cursed Shambling Mound** is a type of [shambling mound](../races/shambling-mound.md) and a boss enemy in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) of [Act Two](../quests/acts/act-two.md).
 
 ## Overview
 
-Shadow-Cursed Shambling Mound, like the [Shadow-Cursed Vine Blight](https://bg3.wiki/wiki/Shadow-Cursed_Vine_Blight) and the [Shadow-Cursed Needle Blight](https://bg3.wiki/wiki/Shadow-Cursed_Needle_Blight), conceals itself within the surrounding vegetation in order to ambush passersby. The party must pass a DC 30 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) to spot it and avoid being surprised.
+Shadow-Cursed Shambling Mound, like the [Shadow-Cursed Vine Blight](shadow-cursed-vine-blight.md) and the [Shadow-Cursed Needle Blight](shadow-cursed-needle-blight.md), conceals itself within the surrounding vegetation in order to ambush passersby. The party must pass a DC 30 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) to spot it and avoid being surprised.
 
 ## Combat
 
-The shambling mound's most dangerous ability is [Devour](https://bg3.wiki/wiki/Devour_(Shambling_Mound)) which can instantly kill a target provided it is both [Restrained](https://bg3.wiki/wiki/Restrained) and covered in [Digestive Juices](https://bg3.wiki/wiki/Digestive_Juices). Digestive juices can be applied with its [Digestive Sap](https://bg3.wiki/wiki/Digestive_Sap) ability which costs just a bonus action. This means that in a single turn, the shambling mound can combo Digestive Sap into Devour to potentially instantly kill a restrained party member. Furthermore, restrained imposes [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on Dexterity saving throws which is what Digestive Sap targets, so this combo is likely to succeed.
+The shambling mound's most dangerous ability is [Devour](../features/actions/devour-shambling-mound.md) which can instantly kill a target provided it is both [Restrained](../conditions/restrained.md) and covered in [Digestive Juices](../conditions/digestive-juices.md). Digestive juices can be applied with its [Digestive Sap](../features/actions/digestive-sap.md) ability which costs just a bonus action. This means that in a single turn, the shambling mound can combo Digestive Sap into Devour to potentially instantly kill a restrained party member. Furthermore, restrained imposes [Disadvantage](../core-rules/advantage.md) on Dexterity saving throws which is what Digestive Sap targets, so this combo is likely to succeed.
 
-As a result, a key aspect of this fight is to avoid being restrained and, failing that, to free allies from their restraints before they can be devoured. There are a number of sources of [Restrained](https://bg3.wiki/wiki/Restrained) to watch out for:
+As a result, a key aspect of this fight is to avoid being restrained and, failing that, to free allies from their restraints before they can be devoured. There are a number of sources of [Restrained](../conditions/restrained.md) to watch out for:
 
-- The shambling mound's own [Multiattack](https://bg3.wiki/wiki/Multiattack_(Shadow-Cursed_Shambling_Mound)),
-- The two accompanying [Shadow-Cursed Vine Blights](https://bg3.wiki/wiki/Shadow-Cursed_Vine_Blight) with their [Constrict](https://bg3.wiki/wiki/Constrict) ability,
-- The [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines) left by [Shadow-Cursed Needle Blights](https://bg3.wiki/wiki/Shadow-Cursed_Needle_Blight) upon death,
+- The shambling mound's own [Multiattack](../features/actions/multiattack-shadow-cursed-shambling-mound.md),
+- The two accompanying [Shadow-Cursed Vine Blights](shadow-cursed-vine-blight.md) with their [Constrict](../features/actions/constrict.md) ability,
+- The [Shadow-Cursed Vines](../core-rules/surfaces/shadow-cursed-vines.md) left by [Shadow-Cursed Needle Blights](shadow-cursed-needle-blight.md) upon death,
 - (*Tactician and above only*) Attacking the shambling mound or vine blights with a melee attack,
 - (*Honour mode only*) Ending your turn within 5 m (17 ft) of the shambling mound.
 
-All forms of restrained can be removed with the [Help](https://bg3.wiki/wiki/Help) action. Allies can also be freed from vine blight's Constrict ability by breaking the blight's [concentration](https://bg3.wiki/wiki/Concentration). Digestive sap can also be removed with water, such as throwing a water bottle or using [Create Water](https://bg3.wiki/wiki/Create_Water).
+All forms of restrained can be removed with the [Help](../features/actions/help.md) action. Allies can also be freed from vine blight's Constrict ability by breaking the blight's [concentration](../core-rules/concentration.md). Digestive sap can also be removed with water, such as throwing a water bottle or using [Create Water](../spells/level-1/create-water.md).
 
-The fight can be cheesed by engaging it from the [House in Deep Shadows](https://bg3.wiki/wiki/House_in_Deep_Shadows) with ranged attacks.
+The fight can be cheesed by engaging it from the [House in Deep Shadows](../locations/house-in-deep-shadows.md) with ranged attacks.
 
-Immunity to these restraining conditions makes this fight far less dangerous. Some sources of immunity include [Land's Stride: Plants](https://bg3.wiki/wiki/Land%27s_Stride:_Plants), [Freedom of Movement](https://bg3.wiki/wiki/Freedom_of_Movement), and [Elixir of Guileful Movement](https://bg3.wiki/wiki/Elixir_of_Guileful_Movement).
+Immunity to these restraining conditions makes this fight far less dangerous. Some sources of immunity include [Land's Stride: Plants](../features/passive/lands-stride-plants.md), [Freedom of Movement](../spells/level-4/freedom-of-movement.md), and [Elixir of Guileful Movement](../items/consumables/elixir-of-guileful-movement.md).
 
 ### Attacks and actions
 
-[Adhesive Whip](https://bg3.wiki/wiki/Adhesive_Whip) (Bonus Action)
+[Adhesive Whip](../features/actions/adhesive-whip.md) (Bonus Action)
 
-Seize a target to drag it towards you and possibly make it fall [Prone](https://bg3.wiki/wiki/Prone).
+Seize a target to drag it towards you and possibly make it fall [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 15 m (50 ft)
 - Pulls: 15 m (50 ft)
 
-[Devour](https://bg3.wiki/wiki/Devour_(Shambling_Mound)) (Action)
+[Devour](../features/actions/devour-shambling-mound.md) (Action)
 
-Devour a creature that's [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)) and marinating in your [Digestive Juices](https://bg3.wiki/wiki/Digestive_Juices).
+Devour a creature that's [Restrained](../conditions/technical/restrained-status-group.md) and marinating in your [Digestive Juices](../conditions/digestive-juices.md).
 
 - Melee: 1.5 m (5 ft)
 
-[Digestive Sap](https://bg3.wiki/wiki/Digestive_Sap) (Bonus Action)
+[Digestive Sap](../features/actions/digestive-sap.md) (Bonus Action)
 
-Regurgitate your [Digestive Juices](https://bg3.wiki/wiki/Digestive_Juices) over nearby enemies, priming them to be [Devoured](https://bg3.wiki/wiki/Devour_(Shambling_Mound)) if they are also [Restrained](https://bg3.wiki/wiki/Restrained_(condition)).
+Regurgitate your [Digestive Juices](../conditions/digestive-juices.md) over nearby enemies, priming them to be [Devoured](../features/actions/devour-shambling-mound.md) if they are also [Restrained](../conditions/restrained.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Cone
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Shadow-Cursed_Shambling_Mound)) (Action)
+[Multiattack](../features/actions/multiattack-shadow-cursed-shambling-mound.md) (Action)
 
-Aim two attacks at a target. If both hit, the target becomes [Entangled](https://bg3.wiki/wiki/Entangled).
+Aim two attacks at a target. If both hit, the target becomes [Entangled](../conditions/entangled.md).
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
 ### Immunities
 
-- [Bleeding](https://bg3.wiki/wiki/Bleeding)
-- [Blinded](https://bg3.wiki/wiki/Blinded_(status_group)) conditions, such as [Blinded](https://bg3.wiki/wiki/Blinded) and [Colour Spray](https://bg3.wiki/wiki/Colour_Spray_(condition))
-- [Difficult Terrain: Vines](https://bg3.wiki/wiki/Difficult_Terrain:_Vines)
-- [Entangled](https://bg3.wiki/wiki/Entangled)
-- [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds)
-- [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines_(condition))
-- [Surprised](https://bg3.wiki/wiki/Surprised)
+- [Bleeding](../conditions/bleeding.md)
+- [Blinded](../conditions/technical/blinded-status-group.md) conditions, such as [Blinded](../conditions/blinded.md) and [Colour Spray](../conditions/colour-spray-condition.md)
+- [Difficult Terrain: Vines](../conditions/difficult-terrain-vines.md)
+- [Entangled](../conditions/entangled.md)
+- [Gaping Wounds](../conditions/gaping-wounds.md)
+- [Shadow-Cursed Vines](../conditions/shadow-cursed-vines-condition.md)
+- [Surprised](../conditions/surprised.md)
 
 ### Allies
 
-- [Shadow-Cursed Harper](https://bg3.wiki/wiki/Shadow-Cursed_Harper) - 2x
-- [Shadow-Cursed Needle Blight](https://bg3.wiki/wiki/Shadow-Cursed_Needle_Blight) - 6x
-- [Shadow-Cursed Vine Blight](https://bg3.wiki/wiki/Shadow-Cursed_Vine_Blight) - 2x
+- [Shadow-Cursed Harper](shadow-cursed-harper.md) - 2x
+- [Shadow-Cursed Needle Blight](shadow-cursed-needle-blight.md) - 6x
+- [Shadow-Cursed Vine Blight](shadow-cursed-vine-blight.md) - 2x
 
 ### Loot
 
-- [Ironwood Club](https://bg3.wiki/wiki/Ironwood_Club)
-- [Ring of Self Immolation](https://bg3.wiki/wiki/Ring_of_Self_Immolation) (in a locked chest atop the tower behind the Shambling Mound)
-- [Shadowroot Sac](https://bg3.wiki/wiki/Shadowroot_Sac)
-- [Wood Bark](https://bg3.wiki/wiki/Wood_Bark)
+- [Ironwood Club](../equipment/weapons/ironwood-club.md)
+- [Ring of Self Immolation](../equipment/rings/ring-of-self-immolation.md) (in a locked chest atop the tower behind the Shambling Mound)
+- [Shadowroot Sac](../items/other/shadowroot-sac.md)
+- [Wood Bark](../items/other/wood-bark.md)
 
 ## Notes
 
-- Despite its similarities to the [Blights](https://bg3.wiki/wiki/Blight_(race)), Shadow-Cursed Shambling Mound is a [shambling mound](https://bg3.wiki/wiki/Shambling_mound), a separate type of [plant](https://bg3.wiki/wiki/Plant) creature.
+- Despite its similarities to the [Blights](blight-race.md), Shadow-Cursed Shambling Mound is a [shambling mound](../races/shambling-mound.md), a separate type of [plant](../races/plant.md) creature.

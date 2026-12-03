@@ -42,7 +42,7 @@ wiki_categories:
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Faction
 
@@ -52,15 +52,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Ghost](https://bg3.wiki/wiki/Ghost)
+[Ghost](../races/ghost.md)
 
 - Balanced
 - Explorer
@@ -118,16 +118,16 @@ wiki_categories:
 
 ## Conditions
 
-- [**Bhaalspawn Essence: Abazigal**](https://bg3.wiki/wiki/Bhaalspawn_Essence:_Abazigal)• When Abazigal's ghost dies, Sarevok will absorb his essence and deal maximum damage on all his attacks.
+- [**Bhaalspawn Essence: Abazigal**](../conditions/bhaalspawn-essence-abazigal.md)• When Abazigal's ghost dies, Sarevok will absorb his essence and deal maximum damage on all his attacks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Metamagic: Distant Spell**](https://bg3.wiki/wiki/Metamagic:_Distant_Spell)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Metamagic: Distant Spell**](../features/passive/metamagic-distant-spell.md)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Explorer Difficulty Stats
 
@@ -181,16 +181,16 @@ wiki_categories:
 
 ## Conditions
 
-- [**Bhaalspawn Essence: Abazigal**](https://bg3.wiki/wiki/Bhaalspawn_Essence:_Abazigal)• When Abazigal's ghost dies, Sarevok will absorb his essence and deal maximum damage on all his attacks.
+- [**Bhaalspawn Essence: Abazigal**](../conditions/bhaalspawn-essence-abazigal.md)• When Abazigal's ghost dies, Sarevok will absorb his essence and deal maximum damage on all his attacks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Metamagic: Distant Spell**](https://bg3.wiki/wiki/Metamagic:_Distant_Spell)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Metamagic: Distant Spell**](../features/passive/metamagic-distant-spell.md)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Tactician Difficulty Stats
 
@@ -244,16 +244,16 @@ wiki_categories:
 
 ## Conditions
 
-- [**Bhaalspawn Essence: Abazigal**](https://bg3.wiki/wiki/Bhaalspawn_Essence:_Abazigal)• When Abazigal's ghost dies, Sarevok will absorb his essence and deal maximum damage on all his attacks.
+- [**Bhaalspawn Essence: Abazigal**](../conditions/bhaalspawn-essence-abazigal.md)• When Abazigal's ghost dies, Sarevok will absorb his essence and deal maximum damage on all his attacks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Metamagic: Distant Spell**](https://bg3.wiki/wiki/Metamagic:_Distant_Spell)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Metamagic: Distant Spell**](../features/passive/metamagic-distant-spell.md)Can use a [sorcery points](https://bg3.wiki/wiki/Sorcery_points) to increase the range of a spell being cast.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Technical
 
@@ -277,7 +277,7 @@ wiki_categories:
 
 `LOW_MurderTribunal_Merchant`
 
-**Echo of Abazigal** is a ghost of a blue dragon [Bhaalspawn](https://bg3.wiki/wiki/Bhaalspawn). His ghost is disguised as a dragonborn. He was one of the members of [the Five](https://forgottenrealms.fandom.com/wiki/Bhaalspawn%23The_Five) during the [Bhaalspawn crisis](https://forgottenrealms.fandom.com/wiki/Bhaalspawn_crisis).
+**Echo of Abazigal** is a ghost of a blue dragon [Bhaalspawn](../unsorted/bhaalspawn.md). His ghost is disguised as a dragonborn. He was one of the members of [the Five](https://forgottenrealms.fandom.com/wiki/Bhaalspawn%23The_Five) during the [Bhaalspawn crisis](https://forgottenrealms.fandom.com/wiki/Bhaalspawn_crisis).
 
 > “...We led our worship by killing the weakest of our own line.... We hunted down his insipid fledglings in droves, until we were all that was left. All but Sarevok's own murderer, who murdered me in turn. „
 
@@ -289,38 +289,38 @@ wiki_categories:
 
 In life Abazigal was once a Bhaalspawn and a member of the Five, which was an alliance between five powerful Bhaalspawns formed by [Amelyssan](https://forgottenrealms.fandom.com/wiki/Amelyssan), Bhaal's high priestess, that sought to slaughter their siblings in exchange for power. Like the rest of the Five, he was defeated by his sibling and fellow Bhaalspawn "Gorion's Ward" and their party at his lair.
 
-[Bhaal](https://bg3.wiki/wiki/Bhaal) was [resurrected](https://forgottenrealms.fandom.com/wiki/Bhaal%23Reemergance) a century after Abazigal's death. After this [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev) was able to bring Abazigal back as an Echo to serve in the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) along with [Illasera](https://bg3.wiki/wiki/Echo_of_Illasera), [Sendai](https://bg3.wiki/wiki/Echo_of_Sendai) and [Amelyssan](https://bg3.wiki/wiki/Echo_of_Amelyssan).
+[Bhaal](bhaal.md) was [resurrected](https://forgottenrealms.fandom.com/wiki/Bhaal%23Reemergance) a century after Abazigal's death. After this [Sarevok Anchev](sarevok-anchev.md) was able to bring Abazigal back as an Echo to serve in the [Murder Tribunal](../locations/murder-tribunal.md) along with [Illasera](echo-of-illasera.md), [Sendai](echo-of-sendai.md) and [Amelyssan](echo-of-amelyssan.md).
 
 ## Involvement
 
-After completing [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal) and becoming an Unholy Assassin of Bhaal, Echo of Abazigal appears in the main chamber. There he can be traded with and further questioned about The Five and his personal history.
+After completing [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md) and becoming an Unholy Assassin of Bhaal, Echo of Abazigal appears in the main chamber. There he can be traded with and further questioned about The Five and his personal history.
 
-If killed during the fight with Sarevok his [Bhaalspawn Essence: Abazigal](https://bg3.wiki/wiki/Bhaalspawn_Essence:_Abazigal) causes Sarevok to do maximum damage with all his attacks. Also, his stock cannot be looted after the fight, since he is a spirit and thus disappears upon death.
+If killed during the fight with Sarevok his [Bhaalspawn Essence: Abazigal](../conditions/bhaalspawn-essence-abazigal.md) causes Sarevok to do maximum damage with all his attacks. Also, his stock cannot be looted after the fight, since he is a spirit and thus disappears upon death.
 
 ## Store
 
 *Corresponds to `LOW_MurderTribunal_Merchant`* Abazigal cannot be pickpocketed normally.*[See Notes]*
 
-- [Bhaalist Gloves](https://bg3.wiki/wiki/Bhaalist_Gloves)
-- [Bhaalist Armour](https://bg3.wiki/wiki/Bhaalist_Armour)
-- [Assassin of Bhaal Cowl](https://bg3.wiki/wiki/Assassin_of_Bhaal_Cowl)
-- [Craterflesh Gloves](https://bg3.wiki/wiki/Craterflesh_Gloves)
-- [Vicious Battleaxe](https://bg3.wiki/wiki/Vicious_Battleaxe)
-- [Dolor Amarus](https://bg3.wiki/wiki/Dolor_Amarus)
-- [Dread Iron Dagger](https://bg3.wiki/wiki/Dread_Iron_Dagger)
-- [Fleshrender](https://bg3.wiki/wiki/Fleshrender)
-- [Vicious Shortbow](https://bg3.wiki/wiki/Vicious_Shortbow)
-- [Crawler Mucus](https://bg3.wiki/wiki/Crawler_Mucus)
+- [Bhaalist Gloves](../equipment/handwear/bhaalist-gloves.md)
+- [Bhaalist Armour](../equipment/armour/bhaalist-armour.md)
+- [Assassin of Bhaal Cowl](../equipment/headwear/assassin-of-bhaal-cowl.md)
+- [Craterflesh Gloves](../equipment/handwear/craterflesh-gloves.md)
+- [Vicious Battleaxe](../equipment/weapons/vicious-battleaxe.md)
+- [Dolor Amarus](../equipment/weapons/dolor-amarus.md)
+- [Dread Iron Dagger](../equipment/weapons/dread-iron-dagger.md)
+- [Fleshrender](../equipment/weapons/fleshrender.md)
+- [Vicious Shortbow](../equipment/weapons/vicious-shortbow.md)
+- [Crawler Mucus](../items/consumables/crawler-mucus.md)
 
 ## Related quests
 
-- [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal)
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
+- [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md)
+- [Investigate the Murders](../quests/investigate-the-murders.md)
 
 ## Notes
 
-- There is an exploit to pickpocket Abazigal's inventory, despite not being able to pickpocket him directly. While talking to [Sarevok](https://bg3.wiki/wiki/Sarevok_Anchev), selecting the *"I'm ready to be judged"* dialog option results in the ghost of a previously killed character appearing before the tribunal. Switching to another character and pickpocketing this temporary ghost reveals a copy of Abazigal's inventory. Whether this is intentional or not is unknown, but it remains possible as of [Patch 8](https://bg3.wiki/wiki/Guide:Patch_8_preview). Failing the pickpocket check turns the entire tribunal hostile.
+- There is an exploit to pickpocket Abazigal's inventory, despite not being able to pickpocket him directly. While talking to [Sarevok](sarevok-anchev.md), selecting the *"I'm ready to be judged"* dialog option results in the ghost of a previously killed character appearing before the tribunal. Switching to another character and pickpocketing this temporary ghost reveals a copy of Abazigal's inventory. Whether this is intentional or not is unknown, but it remains possible as of [Patch 8](https://bg3.wiki/wiki/Guide:Patch_8_preview). Failing the pickpocket check turns the entire tribunal hostile.
 
 ## See also
 
-- [List of references to previous Baldur's Gate games](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur%27s_Gate_games)
+- [List of references to previous Baldur's Gate games](../lists/list-of-references-to-previous-baldurs-gate-games.md)

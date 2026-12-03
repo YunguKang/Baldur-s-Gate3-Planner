@@ -36,33 +36,33 @@ Female
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ### Hometown
 
-[Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+[Emerald Grove](../locations/emerald-grove.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
-[Wood elf](https://bg3.wiki/wiki/Wood_elf)
+[Wood elf](../races/elf.md)
 
 ### Class
 
-[Druid](https://bg3.wiki/wiki/Druid)
+[Druid](../classes/druid.md)
 
 - Balanced
 - Explorer
@@ -124,9 +124,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -184,9 +184,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -244,9 +244,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -270,7 +270,7 @@ Female
 
 `DEN_DruidServant`
 
-**Inwe** is a [Wood Elf](https://bg3.wiki/wiki/Elf#Wood_Elves) in the [Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Inwe** is a [Wood Elf](../races/elf.md) in the [Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md) in [Act One](../quests/acts/act-one.md).
 
 > “ I felt honoured when I was chosen to participate. Now I feel guilty I didn't object. „
 
@@ -280,47 +280,47 @@ Female
 
 ### Act One
 
-Inwe is at the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) performing the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)). She becomes hostile if the party interact with the [Idol of Silvanus](https://bg3.wiki/wiki/Idol_of_Silvanus). If a party member speaks with her, she reveals she is afraid of [Goblins](https://bg3.wiki/wiki/Goblins). She sees them in every shadow and continues to fear them even after the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) is cleared.
+Inwe is at the [Sacred Pool](../locations/sacred-pool.md) performing the [Rite of Thorns](../lore/rite-of-thorns-ritual.md). She becomes hostile if the party interact with the [Idol of Silvanus](../items/other/idol-of-silvanus.md). If a party member speaks with her, she reveals she is afraid of [Goblins](../races/goblin.md). She sees them in every shadow and continues to fear them even after the [Goblin Camp](../locations/goblin-camp.md) is cleared.
 
-If [Kagha](https://bg3.wiki/wiki/Kagha) is exposed in [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha), Inwe is ashamed that she never questioned her decision.
+If [Kagha](kagha.md) is exposed in [Investigate Kagha](../quests/investigate-kagha.md), Inwe is ashamed that she never questioned her decision.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Produce Flame](https://bg3.wiki/wiki/Produce_Flame) (Action)
+[Produce Flame](../spells/level-0/produce-flame.md) (Action)
 
-A flame in your hand sheds a light in a 9 m (30 ft) radius and deals 1d8 [Fire](https://bg3.wiki/wiki/Fire) damage when thrown.
+A flame in your hand sheds a light in a 9 m (30 ft) radius and deals 1d8 [Fire](../core-rules/damage-types/fire.md) damage when thrown.
 
-Throwing the flame immediately after you conjure it does not cost an [Action](https://bg3.wiki/wiki/Resources#Action). Extinguishing or throwing it on subsequent turns costs an action. The throw has a range of 9 m (30 ft).
+Throwing the flame immediately after you conjure it does not cost an [Action](../core-rules/resources.md). Extinguishing or throwing it on subsequent turns costs an action. The throw has a range of 9 m (30 ft).
 
 - Range: Self
 
-[Web](https://bg3.wiki/wiki/Web) (Action + Level 2 Spell Slot)
+[Web](../spells/level-2/web.md) (Action + Level 2 Spell Slot)
 
-Cover an area in thick, flammable webbing that can [Enweb](https://bg3.wiki/wiki/Enwebbed) creatures within.
+Cover an area in thick, flammable webbing that can [Enweb](../conditions/enwebbed.md) creatures within.
 
-An ally can use its [Help](https://bg3.wiki/wiki/Help) action to try and tear away the webs.
+An ally can use its [Help](../features/actions/help.md) action to try and tear away the webs.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 4 m (13 ft) Radius
 
-[Wild Shape: Bear](https://bg3.wiki/wiki/Wild_Shape:_Bear) (Bonus Action + Wild Shape Charge)
+[Wild Shape: Bear](../features/actions/wild-shape-bear.md) (Bonus Action + Wild Shape Charge)
 
-Assume the shape of a polar bear that can [Goad](https://bg3.wiki/wiki/Goading_Roar) enemies into attacking it. The polar bear has a starting health of 30 [hit points](https://bg3.wiki/wiki/Hit_points) that increases every two druid levels.
+Assume the shape of a polar bear that can [Goad](../features/actions/goading-roar.md) enemies into attacking it. The polar bear has a starting health of 30 [hit points](../core-rules/hit-points.md) that increases every two druid levels.
 
-While in animal shape, you can't talk or cast spells. You take on the attribution of your beast form - excluding your [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) scores.
+While in animal shape, you can't talk or cast spells. You take on the attribution of your beast form - excluding your [Intelligence](../core-rules/abilities/intelligence.md), [Wisdom](../core-rules/abilities/wisdom.md), and [Charisma](../core-rules/abilities/charisma.md) scores.
 
-When your beast form drops to 0 [hit points](https://bg3.wiki/wiki/Hit_points), you revert to your normal form.
+When your beast form drops to 0 [hit points](../core-rules/hit-points.md), you revert to your normal form.
 
 ### Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)

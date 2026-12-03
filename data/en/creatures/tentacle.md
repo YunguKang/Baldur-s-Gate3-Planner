@@ -124,7 +124,7 @@ Aberration
 
 Tentacles pop up from within the Netherbrain when a party member draws within 3m / 10ft, putting the party member immediately in danger of an opportunity attack. There are four different aesthetic variations to the tentacle, changing the number of branching limbs, but there are no functional differences between them.
 
-They will die instantaneously if landed on by the [Dominated Red Dragon](https://bg3.wiki/wiki/Dominated_Red_Dragon) after it flies.
+They will die instantaneously if landed on by the [Dominated Red Dragon](dominated-red-dragon.md) after it flies.
 
 ## Combat
 
@@ -132,7 +132,7 @@ They will die instantaneously if landed on by the [Dominated Red Dragon](https:/
 
 Tentacles have an extended melee range of 3 m (10 ft).
 
-[Grapple](https://bg3.wiki/wiki/Grapple_(Tentacle)) (Action)
+[Grapple](../features/actions/grapple-tentacle.md) (Action)
 
 Grapples a creature and deals 2d6 + Strength modifier [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage.
 

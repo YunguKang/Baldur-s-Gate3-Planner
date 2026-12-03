@@ -36,25 +36,25 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -62,7 +62,7 @@ Female
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -116,10 +116,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -169,10 +169,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -222,10 +222,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -249,7 +249,7 @@ Female
 
 `HAV_Survivor`
 
-**Aubree** is a [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) led by [Counsellor Florrick](https://bg3.wiki/wiki/Florrick) to rescue [Duke Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Aubree** is a [Flaming Fist](../lore/flaming-fist.md) led by [Counsellor Florrick](florrick.md) to rescue [Duke Ravengard](ulder-ravengard.md) during [Act Two](../quests/acts/act-two.md).
 
 > “ An extra blade could be the difference between rescuing Duke Ravengard or losing him forever. I hope you'll help us. „
 
@@ -261,25 +261,25 @@ Female
 
 #### Last Light Inn
 
-Initially on a mission led by [Florrick](https://bg3.wiki/wiki/Florrick) to rescue [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard), Aubree and the rest of the Fists were waylaid by the dangers of the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) and found refuge with the [Harpers](https://bg3.wiki/wiki/Harpers) at [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). Aubree is within the inn, in the same room as several other Fists, and [Art Cullagh](https://bg3.wiki/wiki/Art_Cullagh). She is deeply loyal to Ravengard and is concerned for his safety after hearing stories about [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).[1]
+Initially on a mission led by [Florrick](florrick.md) to rescue [Ulder Ravengard](ulder-ravengard.md), Aubree and the rest of the Fists were waylaid by the dangers of the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) and found refuge with the [Harpers](../lore/harpers.md) at [Last Light Inn](../locations/last-light-inn.md). Aubree is within the inn, in the same room as several other Fists, and [Art Cullagh](art-cullagh.md). She is deeply loyal to Ravengard and is concerned for his safety after hearing stories about [Moonrise Towers](../locations/moonrise-towers.md).[1]
 
-If Florrick is not rescued from [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) in [Act One](https://bg3.wiki/wiki/Act_One), Aubree never appears in the game.
+If Florrick is not rescued from [Waukeen's Rest](../locations/waukeens-rest.md) in [Act One](../quests/acts/act-one.md), Aubree never appears in the game.
 
 #### Resolve the Abduction
 
-When [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) attacks the inn and attempts to kidnap [Isobel](https://bg3.wiki/wiki/Isobel) during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), Aubree more often than not fails her saving throw and is [Impaled](https://bg3.wiki/wiki/Impaled) for the remainder of the battle. If Isobel is not saved, Aubree and everyone in Last Light Inn turn into a [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)), save for [Jaheira](https://bg3.wiki/wiki/Jaheira).
+When [Marcus](marcus-falgor.md) attacks the inn and attempts to kidnap [Isobel](isobel.md) during [Resolve the Abduction](../quests/resolve-the-abduction.md), Aubree more often than not fails her saving throw and is [Impaled](../conditions/impaled.md) for the remainder of the battle. If Isobel is not saved, Aubree and everyone in Last Light Inn turn into a [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md), save for [Jaheira](jaheira.md).
 
 After the battle, talking with Aubree results in her denouncing Marcus as scum, and swearing that she and the rest of the Fists are loyal to Ravengard.[2]
 
 #### Assault Moonrise Towers
 
-If Isobel is saved at the Last Light Inn and the [Nightsong](https://bg3.wiki/wiki/Aylin) is been freed from her cage and heads for Moonrise, Aubree is among the Fists left by Florrick to follow Jaheira to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). However, Aubree is killed during the initial fight against [Absolute](https://bg3.wiki/wiki/Absolute) forces before the party arrive. Her corpse is on the bridge leading to Moonrise, implying she was amongst the first to fall in battle.
+If Isobel is saved at the Last Light Inn and the [Nightsong](aylin.md) is been freed from her cage and heads for Moonrise, Aubree is among the Fists left by Florrick to follow Jaheira to [Moonrise Towers](../locations/moonrise-towers.md). However, Aubree is killed during the initial fight against [Absolute](../unsorted/absolute.md) forces before the party arrive. Her corpse is on the bridge leading to Moonrise, implying she was amongst the first to fall in battle.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -289,19 +289,19 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
-- [Scroll of Blur](https://bg3.wiki/wiki/Scroll_of_Blur) (if unused)
+- [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
+- [Scroll of Blur](../items/consumables/scroll-of-blur.md) (if unused)
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Rescue the Grand Duke](../quests/rescue-the-grand-duke.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
 
 ## Notes and references
 
 1. ↑ *"Duke Ravengard is more than our leader, he's family. I can't believe one of us would betray him."* - Aubree
 2. ↑ *"Marcus was scum. But the rest of us are loyal to Ravengard, loyal to Baldur's Gate, I swear it."* - Aubree
-3. ↑ Aubree has four level 1 [spell slots](https://bg3.wiki/wiki/Spell_Slot) and two level 2 spell slots, despite having no spell to cast.
-4. ↑ As of [Patch 7](https://bg3.wiki/wiki/Patch_7), despite having [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), Aubree is not able to attack twice during her turns.
+3. ↑ Aubree has four level 1 [spell slots](../spells/spells.md) and two level 2 spell slots, despite having no spell to cast.
+4. ↑ As of [Patch 7](../meta/patch-notes.md), despite having [Extra Attack](../features/passive/extra-attack.md), Aubree is not able to attack twice during her turns.

@@ -20,7 +20,7 @@ wiki_categories:
 
 # Civilian (High Hall)
 
-> This article is about the elven character named Civilian at [High Hall](https://bg3.wiki/wiki/High_Hall). For other uses, see [Civilian (disambiguation)](https://bg3.wiki/wiki/Civilian_(disambiguation)).
+> This article is about the elven character named Civilian at [High Hall](../locations/high-hall.md). For other uses, see [Civilian (disambiguation)](https://bg3.wiki/wiki/Civilian_(disambiguation)).
 
 ## Civilian
 
@@ -35,15 +35,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
@@ -101,9 +101,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -153,9 +153,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -205,9 +205,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -231,15 +231,15 @@ Female
 
 `BG_Commoner`
 
-**Civilian**[1] is a character behind a locked door in the courtyard of [High Hall](https://bg3.wiki/wiki/High_Hall) during the final sequence of [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Civilian**[1] is a character behind a locked door in the courtyard of [High Hall](../locations/high-hall.md) during the final sequence of [Act Three](../quests/acts/act-three.md).
 
 > “ Shut it! Both of you! I hear someone. „
 
-— Civilian, shushing [Robyn](https://bg3.wiki/wiki/Robyn) and [Tilly](https://bg3.wiki/wiki/Tilly)
+— Civilian, shushing [Robyn](robyn.md) and [Tilly](tilly.md)
 
 ## Involvement
 
-Upon approaching the locked door in the northern end of the courtyard, a cutscene plays out which reveals [Tilly](https://bg3.wiki/wiki/Tilly), [Robyn](https://bg3.wiki/wiki/Robyn), and a female elf named Civilian holed up in fear. Robyn admonishes the party to leave, believing that they are safe as long as they remain holed up. A party member can persuade, intimidate, or deceive them to open up the door; each option can only be attempted once:
+Upon approaching the locked door in the northern end of the courtyard, a cutscene plays out which reveals [Tilly](tilly.md), [Robyn](robyn.md), and a female elf named Civilian holed up in fear. Robyn admonishes the party to leave, believing that they are safe as long as they remain holed up. A party member can persuade, intimidate, or deceive them to open up the door; each option can only be attempted once:
 
 [2]
 
@@ -255,21 +255,21 @@ After attempting to lockpick the door, the options change:
 - [INTIMIDATION] Open the door. *Now.* (DC 20)
 - [BARBARIAN] [INTIMIDATION] ROAR! (DC 20)
 
-Convincing Tilly to open the door causes her to breathe a sigh of relief when she sees the party. Robyn tells her to get going and the party can then ask if they would like to die (thus beginning combat) or to get out of there, after which Tilly grants each party member the [Death Ward](https://bg3.wiki/wiki/Death_Ward_(condition)) condition.
+Convincing Tilly to open the door causes her to breathe a sigh of relief when she sees the party. Robyn tells her to get going and the party can then ask if they would like to die (thus beginning combat) or to get out of there, after which Tilly grants each party member the [Death Ward](../conditions/death-ward-condition.md) condition.
 
-However, if the interacting party member has undergone [Ceremorphosis](https://bg3.wiki/wiki/Ceremorphosis) and has become a [Mind Flayer (creature)](https://bg3.wiki/wiki/Mind_Flayer_(creature)), Tilly, Robyn and Civilian flee in terror and do not grant the Death Ward condition.
+However, if the interacting party member has undergone [Ceremorphosis](../features/actions/ceremorphosis.md) and has become a [Mind Flayer (creature)](mind-flayer-creature.md), Tilly, Robyn and Civilian flee in terror and do not grant the Death Ward condition.
 
 ## Combat
 
-[Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike) (Action)
+[Unarmed Strike](../features/actions/unarmed-strike.md) (Action)
 
 Hit a target with your bare fists.
 
 - Melee: 1.5 m (5 ft)
 
-[Dash](https://bg3.wiki/wiki/Dash) (Action)
+[Dash](../features/actions/dash.md) (Action)
 
-Cover more distance this turn: double your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [Movement Speed](../core-rules/resources.md).
 
 - Range: Self
 

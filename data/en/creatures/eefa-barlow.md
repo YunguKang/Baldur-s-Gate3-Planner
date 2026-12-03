@@ -35,15 +35,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -93,7 +93,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -139,7 +139,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -185,7 +185,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -209,7 +209,7 @@ Female
 
 `BG_Commoner`
 
-**Eefa Barlow** is in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Eefa Barlow** is in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Used to think those things were going to make me feel safer. Not anymore. „
 
@@ -219,7 +219,7 @@ Female
 
 ### Act Three
 
-Eefa Barlow witnessed a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher) knock out [Gulster Boyes](https://bg3.wiki/wiki/Gulster_Boyes) at X: 113 Y: -47. Although Eefa does not join [Baz Hopbank](https://bg3.wiki/wiki/Baz_Hopbank) and [Scribe Goosequill](https://bg3.wiki/wiki/Goosequill) in defending Gulster[1], the incident does result in Eefa questioning the safety of Steel Watchers.
+Eefa Barlow witnessed a [Steel Watcher](../races/steel-watcher.md) knock out [Gulster Boyes](gulster-boyes.md) at X: 113 Y: -47. Although Eefa does not join [Baz Hopbank](baz-hopbank.md) and [Scribe Goosequill](goosequill.md) in defending Gulster[1], the incident does result in Eefa questioning the safety of Steel Watchers.
 
 ## Notes and references
 

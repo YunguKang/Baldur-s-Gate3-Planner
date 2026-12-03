@@ -37,7 +37,7 @@ Female
 
 ### Faction
 
-[Clan Flameshade](https://bg3.wiki/wiki/Clan_Flameshade)
+[Clan Flameshade](../lore/clan-flameshade.md)
 
 ## Stats
 
@@ -130,7 +130,7 @@ Female
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 - [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
@@ -195,7 +195,7 @@ Female
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 - [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
@@ -260,7 +260,7 @@ Female
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 - [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
@@ -296,9 +296,9 @@ Female
 
 ### Act One
 
-Morgya, [Grundril](https://bg3.wiki/wiki/Grundril), and [Herdmaster Skarjall](https://bg3.wiki/wiki/Skarjall) are clearing the rubble wreckage at the far end of the Grymforge stronghold in the Underdark at X: -668 Y: 442. If the party convince the rothé via [Speak with Animals](../spells/level-1/speak-with-animals.md) to attack their captors, all three duergar turn hostile and attack. If they hit the rothé, Morgya joins the fight as a neutral participant against the animals.
+Morgya, [Grundril](grundril.md), and [Herdmaster Skarjall](skarjall.md) are clearing the rubble wreckage at the far end of the Grymforge stronghold in the Underdark at X: -668 Y: 442. If the party convince the rothé via [Speak with Animals](../spells/level-1/speak-with-animals.md) to attack their captors, all three duergar turn hostile and attack. If they hit the rothé, Morgya joins the fight as a neutral participant against the animals.
 
-Despite being labeled a "Novice of the Absolute", Morgya is a member of [Clan Flameshade](https://bg3.wiki/wiki/Clan_Flameshade). Should the party conspire with [Brithvar](brithvar.md) against [Nere](nere.md), she allies with them despite being too far from the battle to participate.
+Despite being labeled a "Novice of the Absolute", Morgya is a member of [Clan Flameshade](../lore/clan-flameshade.md). Should the party conspire with [Brithvar](brithvar.md) against [Nere](nere.md), she allies with them despite being too far from the battle to participate.
 
 ## Combat
 
@@ -306,7 +306,7 @@ Despite being labeled a "Novice of the Absolute", Morgya is a member of [Clan Fl
 
 [Frenzy](../features/actions/frenzy.md) (Bonus Action + Rage Charge)
 
-Your [Rage](../conditions/rage-condition.md) turns into a frenzy! You gain [Frenzied Strike](../features/actions/frenzied-strike.md) and [Enraged Throw](../features/actions/enraged-throw.md). You can also make an [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon_(Bonus_Action)) attack as a bonus action.
+Your [Rage](../conditions/rage-condition.md) turns into a frenzy! You gain [Frenzied Strike](../features/actions/frenzied-strike.md) and [Enraged Throw](../features/actions/enraged-throw.md). You can also make an [Improvised Melee Weapon](../features/actions/improvised-melee-weapon-bonus-action.md) attack as a bonus action.
 
 Deal 2 extra damage with melee and improvised weapons, and throwing. Gain [Resistance](../core-rules/resistances.md) to physical damage, and [Advantage](../core-rules/advantage.md) on Strength [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
@@ -336,8 +336,8 @@ The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md
 
 ### Allies
 
-- [Grundril](https://bg3.wiki/wiki/Grundril)
-- [Herdmaster Skarjall](https://bg3.wiki/wiki/Skarjall)
+- [Grundril](grundril.md)
+- [Herdmaster Skarjall](skarjall.md)
 
 ### Loot
 
@@ -346,4 +346,4 @@ The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md
 
 ## Related quests
 
-- [Get Past the Rubble](https://bg3.wiki/wiki/Get_Past_the_Rubble)
+- [Get Past the Rubble](../quests/get-past-the-rubble.md)

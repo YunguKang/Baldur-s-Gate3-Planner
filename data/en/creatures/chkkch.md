@@ -34,21 +34,21 @@ Female
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -144,7 +144,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -190,7 +190,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -214,7 +214,7 @@ Female
 
 `None`
 
-**Ch'kk'ch** is a child at the square in front of [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Ch'kk'ch** is a child at the square in front of [Sorcerous Sundries](../locations/sorcerous-sundries.md) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Cool. Seriously cool. My favourite fireworks colour is, like, dark violet, because it's the most cool. „
 
@@ -224,4 +224,4 @@ Female
 
 ### Act Three
 
-Ch'kk'ch can be encountered among the group of observers watching the magic show performed by [Astoundo the Greater](https://bg3.wiki/wiki/Astoundo_the_Greater), [Astoundo the Lesser](https://bg3.wiki/wiki/Astoundo_the_Lesser), and [Salamander](https://bg3.wiki/wiki/Salamander). If a party member interacts with her, she expresses utter amazement toward the show.
+Ch'kk'ch can be encountered among the group of observers watching the magic show performed by [Astoundo the Greater](astoundo-the-greater.md), [Astoundo the Lesser](astoundo-the-lesser.md), and [Salamander](salamander.md). If a party member interacts with her, she expresses utter amazement toward the show.

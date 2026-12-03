@@ -37,7 +37,7 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ### Occupation
 
@@ -47,15 +47,15 @@ Guard
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Drow](https://bg3.wiki/wiki/Drow)
+[Drow](../races/drow.md)
 
 ### Subrace
 
@@ -63,15 +63,15 @@ Guard
 
 ### Archetype
 
-[Zealot of the Absolute](https://bg3.wiki/wiki/Zealot_of_the_Absolute)
+[Zealot of the Absolute](zealot-of-the-absolute.md)
 
 ### Class
 
-[Paladin](https://bg3.wiki/wiki/Paladin)
+[Paladin](../classes/paladin.md)
 
 ### Subclass
 
-[Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance)
+[Oath of Vengeance](../classes/subclasses/oath-of-vengeance.md)
 
 - Balanced
 - Explorer
@@ -130,17 +130,17 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -195,17 +195,17 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -260,18 +260,18 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Relentless Avenger**](https://bg3.wiki/wiki/Relentless_Avenger)If you hit an enemy with an [Opportunity Attack](https://bg3.wiki/wiki/Opportunity_Attack), your [movement speed](https://bg3.wiki/wiki/Movement_Speed) increases by 4.5 m (15 ft) on your next turn.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Relentless Avenger**](../features/passive/relentless-avenger.md)If you hit an enemy with an [Opportunity Attack](../features/passive/opportunity-attack.md), your [movement speed](../core-rules/resources.md) increases by 4.5 m (15 ft) on your next turn.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -295,7 +295,7 @@ Guard
 
 `MOO_Cultist`
 
-**Zealot Zira** is stationed in the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Zealot Zira** is stationed in the [Moonrise Towers Prison](../locations/moonrise-towers-prison.md) in [Act Two](../quests/acts/act-two.md).
 
 > “ Don't get too close to the prisoners - they're desperate enough to try anything. „
 
@@ -307,87 +307,87 @@ Guard
 
 #### Moonrise Towers
 
-Zira is in the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), conversing with fellow drow [Zealot Soreni](https://bg3.wiki/wiki/Soreni) about the fates of the [True Souls](https://bg3.wiki/wiki/True_Soul) who have received audience from [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) and the [Absolute](https://bg3.wiki/wiki/Absolute).
+Zira is in the [Moonrise Towers Prison](../locations/moonrise-towers-prison.md), conversing with fellow drow [Zealot Soreni](soreni.md) about the fates of the [True Souls](../unsorted/absolute.md) who have received audience from [Ketheric Thorm](ketheric-thorm.md) and the [Absolute](../unsorted/absolute.md).
 
-Should the party attempt to [help the gnomes](https://bg3.wiki/wiki/Rescue_Wulbren) and [tieflings escape](https://bg3.wiki/wiki/Rescue_the_Tieflings) from the prison, Zira joins [The Warden](https://bg3.wiki/wiki/The_Warden) in pursuit of the escapees if the cells are opened (either by the party, or by the Warden). Zira then moves to engage the prisoners in combat and kill them if the party does not intervene.
+Should the party attempt to [help the gnomes](../quests/rescue-wulbren.md) and [tieflings escape](../quests/rescue-the-tieflings.md) from the prison, Zira joins [The Warden](the-warden.md) in pursuit of the escapees if the cells are opened (either by the party, or by the Warden). Zira then moves to engage the prisoners in combat and kill them if the party does not intervene.
 
 #### Defending Moonrise Towers
 
-If the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed and the [Harpers](https://bg3.wiki/wiki/Harpers) launch their assault on Moonrise Towers, Zira is killed during the subsequent battle. Her corpse is on the bridge leading into Moonrise Towers proper, at X: -153 Y: -114.
+If the [Nightsong](aylin.md) is freed and the [Harpers](../lore/harpers.md) launch their assault on Moonrise Towers, Zira is killed during the subsequent battle. Her corpse is on the bridge leading into Moonrise Towers proper, at X: -153 Y: -114.
 
 ## Combat
 
 ### Attacks and actions
 
-[Branding Smite](https://bg3.wiki/wiki/Branding_Smite) (Action + Bonus Action + Level 2 Spell Slot)
+[Branding Smite](../spells/level-2/branding-smite.md) (Action + Bonus Action + Level 2 Spell Slot)
 
-Your weapon gleams with astral radiance as you strike and possibly mark your targets with light, preventing it from turning [Invisible](https://bg3.wiki/wiki/Invisible).
+Your weapon gleams with astral radiance as you strike and possibly mark your targets with light, preventing it from turning [Invisible](../conditions/invisible.md).
 
 - Range: Normal weapon range
 
-[Lay on Hands: Greater Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Greater_Healing) (Action + 2 Lay on Hands Charge)
+[Lay on Hands: Greater Healing](../features/actions/lay-on-hands-greater-healing.md) (Action + 2 Lay on Hands Charge)
 
 Imbue your hands with divine power to heal an ally.
 
 - Melee: 1.5 m (5 ft)
 
-[Lay on Hands: Lesser Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Lesser_Healing) (Action + Lay on Hands Charge)
+[Lay on Hands: Lesser Healing](../features/actions/lay-on-hands-lesser-healing.md) (Action + Lay on Hands Charge)
 
 Imbue your hands with divine power to heal an ally.
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Halberd](https://bg3.wiki/wiki/Halberd)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Halberd](../equipment/weapons/halberd.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Void Bulb](https://bg3.wiki/wiki/Void_Bulb)
+[Throw](../features/actions/throw.md) (Action) – [Void Bulb](../items/consumables/void-bulb.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
-[Thunderous Smite](https://bg3.wiki/wiki/Thunderous_Smite) (Action + Bonus Action + Level 1 Spell Slot)
+[Thunderous Smite](../spells/level-1/thunderous-smite.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Your melee weapon rings with thunder as you strike, pushing your target 3 m (10 ft) away and possibly knocking them [Prone](https://bg3.wiki/wiki/Prone).
+Your melee weapon rings with thunder as you strike, pushing your target 3 m (10 ft) away and possibly knocking them [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
 #### Tactician only
 
-[Abjure Enemy](https://bg3.wiki/wiki/Abjure_Enemy) (Action + Channel Oath Charge)
+[Abjure Enemy](../features/actions/abjure-enemy.md) (Action + Channel Oath Charge)
 
-[Frighten](https://bg3.wiki/wiki/Abjure_Enemy:_Frightened) an enemy. They have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [ability checks](https://bg3.wiki/wiki/Ability_checks) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), and they cannot move.
+[Frighten](../conditions/abjure-enemy-frightened.md) an enemy. They have [Disadvantage](../core-rules/advantage.md) on [ability checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), and they cannot move.
 
-Fiends and undead have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on this [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Fiends and undead have [Disadvantage](../core-rules/advantage.md) on this [Saving Throw](../core-rules/saving-throws.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Halberd](https://bg3.wiki/wiki/Halberd)
-- [Moonrise Guard's Key](https://bg3.wiki/wiki/Moonrise_Guard%27s_Key)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
-- [Void Bulb](https://bg3.wiki/wiki/Void_Bulb) (if unused)
+- [Halberd](../equipment/weapons/halberd.md)
+- [Moonrise Guard's Key](../items/other/moonrise-guards-key.md)
+- [Plate Armour](../equipment/armour/plate-armour.md)
+- [Shortbow](../equipment/weapons/shortbow.md)
+- [Void Bulb](../items/consumables/void-bulb.md) (if unused)
 
 ## Idle banter
 
-Zira occasionally talks to [Soreni](https://bg3.wiki/wiki/Soreni):
+Zira occasionally talks to [Soreni](soreni.md):
 
 [1]
 

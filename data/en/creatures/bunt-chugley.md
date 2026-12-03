@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -78,7 +78,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -108,7 +108,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -138,7 +138,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -162,9 +162,9 @@ Male
 
 `None`
 
-**Bunt Chugley** wanders the area around [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Bunt Chugley** wanders the area around [Elfsong Tavern](../locations/elfsong-tavern.md) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
-> “ Every headline at the moment's about the - *hic* - late [Lord Gortash](https://bg3.wiki/wiki/Gortash). Mayhaps I'll raise a cup in his memory. „
+> “ Every headline at the moment's about the - *hic* - late [Lord Gortash](enver-gortash.md). Mayhaps I'll raise a cup in his memory. „
 
 — Bunt Chugley
 
@@ -172,9 +172,9 @@ Male
 
 ### Act Three
 
-Bunt Chugley is a drunk [human](https://bg3.wiki/wiki/Human) who wanders the area around the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern). Once [Gortash](https://bg3.wiki/wiki/Enver_Gortash) is dead, he constantly remarks about Gortash's passing.
+Bunt Chugley is a drunk [human](../races/human.md) who wanders the area around the [Elfsong Tavern](../locations/elfsong-tavern.md). Once [Gortash](enver-gortash.md) is dead, he constantly remarks about Gortash's passing.
 
-He is one of the residents of [Nortale's Hostel](https://bg3.wiki/wiki/Nortale%27s_Hostel).
+He is one of the residents of [Nortale's Hostel](../locations/nortales-hostel.md).
 
 ## Idle banter
 
@@ -183,7 +183,7 @@ He is one of the residents of [Nortale's Hostel](https://bg3.wiki/wiki/Nortale%2
 -
   - **Bunt Chugley**: Plenty of folk liked that Gortash bloke, judging by all the obituaries. *(If Gorash is defeated)*
 -
-  - **Bunt Chugley**: Can't believe Lord Gortash's shuffled off for good. S'all the [gazette's](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette) printing these days.
+  - **Bunt Chugley**: Can't believe Lord Gortash's shuffled off for good. S'all the [gazette's](../items/other/baldurs-mouth-gazette.md) printing these days.
 -
   - **Bunt Chugley**: Never much time for lords, myself - but from what I read Gortash was a stand-up bloke.
 
@@ -214,8 +214,8 @@ He is one of the residents of [Nortale's Hostel](https://bg3.wiki/wiki/Nortale%2
 
 ## Related literature
 
-- [Hostel Registry](https://bg3.wiki/wiki/Hostel_Registry)
-- [You're Right, They're Everywhere](https://bg3.wiki/wiki/You%27re_Right,_They%27re_Everywhere)
+- [Hostel Registry](../items/books/hostel-registry.md)
+- [You're Right, They're Everywhere](../items/books/youre-right-theyre-everywhere.md)
 
 ## Notes and references
 

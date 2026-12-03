@@ -31,9 +31,9 @@ Despite being the most prolific plant creatures found in the game, they are resi
 
 ## Blight enemy variants
 
-- [Shadow-Cursed Needle Blight](https://bg3.wiki/wiki/Shadow-Cursed_Needle_Blight)
-- [Shadow-Cursed Vine Blight](https://bg3.wiki/wiki/Shadow-Cursed_Vine_Blight)
+- [Shadow-Cursed Needle Blight](shadow-cursed-needle-blight.md)
+- [Shadow-Cursed Vine Blight](shadow-cursed-vine-blight.md)
 
 ## Notes
 
-- Despite its similarities to the Blights, [Shadow-Cursed Shambling Mound](https://bg3.wiki/wiki/Shadow-Cursed_Shambling_Mound) is a [Shambling mound](https://forgottenrealms.fandom.com/wiki/Shambling_mound), a separate type of [plant](../races/plant.md) creature that is also afflicted with the shadow curse.
+- Despite its similarities to the Blights, [Shadow-Cursed Shambling Mound](shadow-cursed-shambling-mound.md) is a [Shambling mound](https://forgottenrealms.fandom.com/wiki/Shambling_mound), a separate type of [plant](../races/plant.md) creature that is also afflicted with the shadow curse.

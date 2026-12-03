@@ -43,29 +43,29 @@ Female
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Drow](https://bg3.wiki/wiki/Drow)
+[Drow](../races/drow.md)
 
 ### Subrace
 
-[Lolth-sworn drow](https://bg3.wiki/wiki/Lolth-sworn_drow)
+[Lolth-sworn drow](../races/drow.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -111,14 +111,14 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -160,14 +160,14 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -209,14 +209,14 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -236,30 +236,30 @@ Female
 
 `UND_KC_ExecutedDrow_Random`
 
-**Jhaam**, named in-game as **Executed Drow**, is a dead [drow](https://bg3.wiki/wiki/Drow)[1] and [Harper](https://bg3.wiki/wiki/Harpers) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Jhaam**, named in-game as **Executed Drow**, is a dead [drow](../races/drow.md)[1] and [Harper](../lore/harpers.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ You've not failed me yet. „
 
-— [Jaheira](https://bg3.wiki/wiki/Jaheira), about Jhaam[2]
+— [Jaheira](jaheira.md), about Jhaam[2]
 
 ## Involvement
 
 ### Act One
 
-Jhaam's corpse is in [Grymforge](https://bg3.wiki/wiki/Grymforge) in one of the cages near Murmath at X: -632 Y: 388. She was sent by [Jaheira](https://bg3.wiki/wiki/Jaheira) to investigate rumours of [Absolutist activity](https://bg3.wiki/wiki/Free_True_Soul_Nere) in Grymforge as well as find out what they *"might seek amidst the ruins"*.[2] Jhaam had orders to bring word of the cult's deeds back to [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), but she was caught and killed by [Murmath](https://bg3.wiki/wiki/Murmath).
+Jhaam's corpse is in [Grymforge](../locations/grymforge.md) in one of the cages near Murmath at X: -632 Y: 388. She was sent by [Jaheira](jaheira.md) to investigate rumours of [Absolutist activity](../quests/free-true-soul-nere.md) in Grymforge as well as find out what they *"might seek amidst the ruins"*.[2] Jhaam had orders to bring word of the cult's deeds back to [Last Light Inn](../locations/last-light-inn.md), but she was caught and killed by [Murmath](murmath.md).
 
 ## Loot
 
-- [Creased Letter](https://bg3.wiki/wiki/Creased_Letter)
-- [Engraved Pin](https://bg3.wiki/wiki/Engraved_Pin)
+- [Creased Letter](../items/books/creased-letter.md)
+- [Engraved Pin](../items/other/engraved-pin.md)
 
 ## Related literature
 
-- [Creased Letter](https://bg3.wiki/wiki/Creased_Letter)
+- [Creased Letter](../items/books/creased-letter.md)
 
 ## Speak with Dead
 
-Jhaan's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Jhaan's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [3]
 
@@ -288,5 +288,5 @@ Jhaan's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wik
 ## Notes and references
 
 1. ↑ Jhaam is the only drow Harper in the entirety of the game.
-2. ↑ 2.0 2.1 See [Creased Letter](https://bg3.wiki/wiki/Creased_Letter)
+2. ↑ 2.0 2.1 See [Creased Letter](../items/books/creased-letter.md)
 3. ↑ Dialogue file: [Act1/Underdark/UND_DuergarCamp_HangedDrow_Dead](https://dialog.moxifer.com/dialog/Act1/Underdark/UND_DuergarCamp_HangedDrow_Dead.html)

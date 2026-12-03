@@ -36,21 +36,21 @@ Female
 
 ### Faction
 
-[Church of Gond](https://bg3.wiki/wiki/Church_of_Gond)
+[Church of Gond](gond.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -112,10 +112,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -169,10 +169,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -226,10 +226,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -253,7 +253,7 @@ Female
 
 `None`
 
-**Lowa** is a [rock gnome](https://bg3.wiki/wiki/Rock_gnome) member of the [Church of Gond](https://bg3.wiki/wiki/Church_of_Gond), found enslaved in the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry).
+**Lowa** is a [rock gnome](https://bg3.wiki/wiki/Rock_gnome) member of the [Church of Gond](gond.md), found enslaved in the [Steel Watch Foundry](../locations/steel-watch-foundry.md).
 
 > “ I just want my son to be safe. That's it. Please - don't let him die. Don't let any of them die. „
 
@@ -263,64 +263,64 @@ Female
 
 ### Act Three
 
-Lowa can be encountered on the lab floor of the foundry talking to Black Gauntlet [Tamia Holzt](https://bg3.wiki/wiki/Tamia_Holzt), and later battling [Black Gauntlet of Banes](https://bg3.wiki/wiki/Black_Gauntlet_of_Bane). She wears a [Kill Collar](https://bg3.wiki/wiki/Kill_Collar), which must be disabled by deactivating a [Motivator](https://bg3.wiki/wiki/Motivator) held by one of the Black Gauntlets.
+Lowa can be encountered on the lab floor of the foundry talking to Black Gauntlet [Tamia Holzt](tamia-holzt.md), and later battling [Black Gauntlet of Banes](black-gauntlet-of-bane.md). She wears a [Kill Collar](../equipment/amulets/kill-collar.md), which must be disabled by deactivating a [Motivator](../items/other/motivator.md) held by one of the Black Gauntlets.
 
-If saveing her as part of the quest [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians), she runs out of the lab and gathers with the rest of the Gondians outside of the foundry.
+If saveing her as part of the quest [Save the Gondians](../quests/save-the-gondians.md), she runs out of the lab and gathers with the rest of the Gondians outside of the foundry.
 
 ## Combat
 
 ### Attacks and actions
 
-[Burning Hands](https://bg3.wiki/wiki/Burning_Hands) (Action + Level 1 Spell Slot)
+[Burning Hands](../spells/level-1/burning-hands.md) (Action + Level 1 Spell Slot)
 
-Each flammable target is hit with 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Each flammable target is hit with 3d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 5 m (17 ft) Cone
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
 - Range: 18 m (60 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) (Action + Level 2 Spell Slot)
+[Scorching Ray](../spells/level-2/scorching-ray.md) (Action + Level 2 Spell Slot)
 
-Hurl **3** rays of fire. Each ray deals 2d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Hurl **3** rays of fire. Each ray deals 2d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
 - Range: 18 m (60 ft)
 
-[Thunderwave](https://bg3.wiki/wiki/Thunderwave) (Action + Level 1 Spell Slot)
+[Thunderwave](../spells/level-1/thunderwave.md) (Action + Level 1 Spell Slot)
 
-Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](../core-rules/damage-types/thunder.md) damage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - AoE: 5 m (17 ft) Cube
 - Pushes: 8 m (27 ft)
 
 ### Loot
 
-- [Destroyed Kill Collar](https://bg3.wiki/wiki/Destroyed_Kill_Collar)
-- [Light Hammer](https://bg3.wiki/wiki/Light_Hammer)
-- [Studded Leather Armour +1](https://bg3.wiki/wiki/Studded_Leather_Armour_%2B1)
+- [Destroyed Kill Collar](../equipment/amulets/destroyed-kill-collar.md)
+- [Light Hammer](../equipment/weapons/light-hammer.md)
+- [Studded Leather Armour +1](../equipment/armour/studded-leather-armour-plus-1.md)
 
 ### Allies
 
-- [Gondian Droo Falbo](https://bg3.wiki/wiki/Droo_Falbo)
-- [Gondian Frell Olsin](https://bg3.wiki/wiki/Frell_Olsin)
-- [Zanner Toobin](https://bg3.wiki/wiki/Zanner_Toobin)
+- [Gondian Droo Falbo](droo-falbo.md)
+- [Gondian Frell Olsin](frell-olsin.md)
+- [Zanner Toobin](zanner-toobin.md)
 
 ## Idle banter
 
-Lowa can be seen having a conversation with [Tamia Holzt](https://bg3.wiki/wiki/Tamia_Holzt):
+Lowa can be seen having a conversation with [Tamia Holzt](tamia-holzt.md):
 
 [1]
 
@@ -355,11 +355,11 @@ Lowa can be seen having a conversation with [Tamia Holzt](https://bg3.wiki/wiki/
 -
   - **Gondian Lowa**: Overseer, *please*.
 
-Witnessing this conversation grants the inspiration [The Means of Coercion](https://bg3.wiki/wiki/Noble#The_Means_of_Coercion) to party members with the [Noble](https://bg3.wiki/wiki/Noble) background.
+Witnessing this conversation grants the inspiration [The Means of Coercion](../backgrounds/noble.md) to party members with the [Noble](../backgrounds/noble.md) background.
 
 ## Related quests
 
-- [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians)
+- [Save the Gondians](../quests/save-the-gondians.md)
 
 ## Notes and references
 

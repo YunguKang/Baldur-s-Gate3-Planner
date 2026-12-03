@@ -36,29 +36,29 @@ Female
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers), [Jaheira's Family](https://bg3.wiki/wiki/Jaheira%27s_Family)
+[Harpers](../lore/harpers.md), [Jaheira's Family](../lore/jaheiras-family.md)
 
 ### Family
 
-[Jaheira](https://bg3.wiki/wiki/Jaheira) (adoptive mother)<br>[Tate](https://bg3.wiki/wiki/Tate) (adoptive brother)<br>[Jhessem](https://bg3.wiki/wiki/Jhessem) (adoptive sister)<br>[Jord](https://bg3.wiki/wiki/Jord) (adoptive brother)<br>[Fig](https://bg3.wiki/wiki/Fig) (adoptive sister)
+[Jaheira](jaheira.md) (adoptive mother)<br>[Tate](tate.md) (adoptive brother)<br>[Jhessem](jhessem.md) (adoptive sister)<br>[Jord](jord.md) (adoptive brother)<br>[Fig](fig.md) (adoptive sister)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -66,11 +66,11 @@ Female
 
 ### Class
 
-[Druid](https://bg3.wiki/wiki/Druid)
+[Druid](../classes/druid.md)
 
 ### Subclass
 
-[Circle of the Land](https://bg3.wiki/wiki/Circle_of_the_Land)
+[Circle of the Land](../classes/subclasses/circle-of-the-land.md)
 
 - Balanced
 
@@ -126,10 +126,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Nature's Ward**](https://bg3.wiki/wiki/Nature%27s_Ward)Can't be [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)) by elementals and fey. Immune to diseases.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Nature's Ward**](../features/passive/natures-ward.md)Can't be [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md) by elementals and fey. Immune to diseases.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -153,7 +153,7 @@ Female
 
 `None`
 
-**Rion** is a [high half-elf](https://bg3.wiki/wiki/High_half-elf) druid in [Lower City](https://bg3.wiki/wiki/Lower_City) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Rion** is a [high half-elf](https://bg3.wiki/wiki/High_half-elf) druid in [Lower City](../locations/lower-city.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ If I have to stay home and babysit, then it's **your** job to make sure there's still a home to look after. „
 
@@ -163,65 +163,65 @@ Female
 
 ### Act Three
 
-Rion is [Jaheira's](https://bg3.wiki/wiki/Jaheira) adoptive daughter and lives in what is now [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home) along with Jaheira's other children. Driven to taking action, she has assumed a leadership role amongst the wards in Jaheira's absence.
+Rion is [Jaheira's](jaheira.md) adoptive daughter and lives in what is now [Elerrathin's Home](../locations/elerrathins-home.md) along with Jaheira's other children. Driven to taking action, she has assumed a leadership role amongst the wards in Jaheira's absence.
 
 ## Combat
 
 ### Attacks and actions
 
-[Acid Splash](https://bg3.wiki/wiki/Acid_Splash) (Action)
+[Acid Splash](../spells/level-0/acid-splash.md) (Action)
 
 Throw a bubble of acid that damages each creature it hits.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Heat Metal](https://bg3.wiki/wiki/Heat_Metal) (Action + Level 2 Spell Slot)
+[Heat Metal](../spells/level-2/heat-metal.md) (Action + Level 2 Spell Slot)
 
-Cause a metal weapon or armour to glow red-hot and force the wearer to let go or receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Ability Checks](https://bg3.wiki/wiki/Ability_Check).
+Cause a metal weapon or armour to glow red-hot and force the wearer to let go or receive [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) and [Ability Checks](../core-rules/abilities.md).
 
-If the creature is only wearing metal armour, it always receives Disadvantage.<br>If the creature is still touching the metal, you can use a bonus action on subsequent turns to deal another 2d8 [Fire](https://bg3.wiki/wiki/Fire) and force the creature to let go or receive Disadvantage.
+If the creature is only wearing metal armour, it always receives Disadvantage.<br>If the creature is still touching the metal, you can use a bonus action on subsequent turns to deal another 2d8 [Fire](../core-rules/damage-types/fire.md) and force the creature to let go or receive Disadvantage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Poison Spray](https://bg3.wiki/wiki/Poison_Spray) (Action)
+[Poison Spray](../spells/level-0/poison-spray.md) (Action)
 
-Project a puff of noxious gas, dealing 1d12 [Poison](https://bg3.wiki/wiki/Poison) to a target.
+Project a puff of noxious gas, dealing 1d12 [Poison](../core-rules/damage-types/poison.md) to a target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Warhammer](https://bg3.wiki/wiki/Warhammer)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Warhammer](../equipment/weapons/warhammer.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Sunbeam](https://bg3.wiki/wiki/Sunbeam) (Action + Level 6 Spell Slot)
+[Sunbeam](../spells/level-6/sunbeam.md) (Action + Level 6 Spell Slot)
 
-A beam of brilliant light sears and [Blinds](https://bg3.wiki/wiki/Blinded) all creatures in its path.
+A beam of brilliant light sears and [Blinds](../conditions/blinded.md) all creatures in its path.
 
-Until the spell ends, you can recast Sunbeam without expending a [spell slot](https://bg3.wiki/wiki/Spell_Slot).
+Until the spell ends, you can recast Sunbeam without expending a [spell slot](../spells/spells.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - AoE: 18 m (60 ft) Line
 
 ### Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Warhammer](https://bg3.wiki/wiki/Warhammer)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Warhammer](../equipment/weapons/warhammer.md)
 
 ## Idle banter
 
-If the party arrives without Jaheira at Elerrathin's Home, Rion has a conversation with [Jord](https://bg3.wiki/wiki/Jord).
+If the party arrives without Jaheira at Elerrathin's Home, Rion has a conversation with [Jord](jord.md).
 
 [1]
 
@@ -235,7 +235,7 @@ If the party arrives without Jaheira at Elerrathin's Home, Rion has a conversati
 [1]
 
 -
-  - **Rion**: Throw some [cabbage](https://bg3.wiki/wiki/Cabbage) on your list for the market, Jord.
+  - **Rion**: Throw some [cabbage](../items/consumables/cabbage.md) on your list for the market, Jord.
 -
   - **Jord**: You know I could just grow it myself. Even a lowly apprentice can manage that much.
 -
@@ -243,7 +243,7 @@ If the party arrives without Jaheira at Elerrathin's Home, Rion has a conversati
 -
   - **Jord**: What do you mean, *'weird'*?
 -
-  - **Rion**: Well. [Fig](https://bg3.wiki/wiki/Fig).
+  - **Rion**: Well. [Fig](fig.md).
 -
   - **Jord**: Ah. Fig. Yeah, fair enough.
 
@@ -260,7 +260,7 @@ If the party arrives without Jaheira at Elerrathin's Home, Rion has a conversati
 -
   - **Jord**: That we have space to spare if she needs it. Aye, I passed it on.
 
-In case Jaheira enters the building, Rion and [Fig](https://bg3.wiki/wiki/Fig) exchange words on her arrival.
+In case Jaheira enters the building, Rion and [Fig](fig.md) exchange words on her arrival.
 
 [2]
 
@@ -287,7 +287,7 @@ In case Jaheira enters the building, Rion and [Fig](https://bg3.wiki/wiki/Fig) e
 -
   - **Fig**: Be serious, Rion. Who puts braids on a mop?
 
-Rion will also try and comfort [Tate](https://bg3.wiki/wiki/Tate).
+Rion will also try and comfort [Tate](tate.md).
 
 [3]
 
@@ -335,10 +335,10 @@ Rion will also try and comfort [Tate](https://bg3.wiki/wiki/Tate).
 
 ## Related literature
 
-- [Final Warning (Elerrathin's Home)](https://bg3.wiki/wiki/Final_Warning_(Elerrathin%27s_Home))
-- [Letter to Rion](https://bg3.wiki/wiki/Letter_to_Rion)
-- [Transcribed Sending](https://bg3.wiki/wiki/Transcribed_Sending) – a seven-word sending spell from Jaheira to Rion
-- [Unsent Sending](https://bg3.wiki/wiki/Unsent_Sending) – an unsent twenty-five-word sending spell from Rion back to Jaheira
+- [Final Warning (Elerrathin's Home)](../items/books/final-warning-elerrathins-home.md)
+- [Letter to Rion](../items/books/letter-to-rion.md)
+- [Transcribed Sending](../items/books/transcribed-sending.md) – a seven-word sending spell from Jaheira to Rion
+- [Unsent Sending](../items/books/unsent-sending.md) – an unsent twenty-five-word sending spell from Rion back to Jaheira
 
 ## Quotes
 

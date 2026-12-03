@@ -41,15 +41,15 @@ A Patriar's Bodyguard
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -57,7 +57,7 @@ A Patriar's Bodyguard
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -111,9 +111,9 @@ A Patriar's Bodyguard
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -163,9 +163,9 @@ A Patriar's Bodyguard
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -215,9 +215,9 @@ A Patriar's Bodyguard
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -241,9 +241,9 @@ A Patriar's Bodyguard
 
 `BG_Guard`
 
-**Lord Shattershield's Bodyguard** is a [halfling](https://bg3.wiki/wiki/Halfling) [wizard](https://bg3.wiki/wiki/Wizard) who accompanies his master to the ceremony of ordaining [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) as an Archduke of Baldur's Gate in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Lord Shattershield's Bodyguard** is a [halfling](../races/halfling.md) [wizard](../classes/wizard.md) who accompanies his master to the ceremony of ordaining [Enver Gortash](enver-gortash.md) as an Archduke of Baldur's Gate in [Act Three](../quests/acts/act-three.md).
 
-> “ Lord, archduke, god - I'll call Gortash what he wants, long as [Lord Shattershield](https://bg3.wiki/wiki/Rugger_Shattershield) pays me for all this waiting around. „
+> “ Lord, archduke, god - I'll call Gortash what he wants, long as [Lord Shattershield](rugger-shattershield.md) pays me for all this waiting around. „
 
 — Lord Shattershield's Bodyguard
 
@@ -251,7 +251,7 @@ A Patriar's Bodyguard
 
 ### Act Three
 
-Lord Shattershield's Bodyguard can be encountered at the mess hall, on the first floor of the [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress). He came with his master, [Lord Rugger Shattershield](https://bg3.wiki/wiki/Rugger_Shattershield), and while waiting for his lord to descend from Audience Hall, spends time with the retinue of other patriars.
+Lord Shattershield's Bodyguard can be encountered at the mess hall, on the first floor of the [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md). He came with his master, [Lord Rugger Shattershield](rugger-shattershield.md), and while waiting for his lord to descend from Audience Hall, spends time with the retinue of other patriars.
 
 If spoken with, he says that a bodyguard's job is a good work if one can find it. He tells the interacting party member that he would call Gortash whatever his master wants, as long as he is paid. He also tells the party not to tangle with him, because he might be small, but is able to fight back.
 
@@ -261,31 +261,31 @@ If the party confronts Gortash, Lord Shattershield's Bodyguard can be found slau
 
 ### Attacks and actions
 
-[Armour of Agathys](https://bg3.wiki/wiki/Armour_of_Agathys) (Action + Level 1 Spell Slot)
+[Armour of Agathys](../spells/level-1/armour-of-agathys.md) (Action + Level 1 Spell Slot)
 
-Gain 5 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points) and deal 5 [Cold](https://bg3.wiki/wiki/Cold) damage to any creature that hits you with a melee attack.
+Gain 5 [temporary hit points](../core-rules/hit-points.md) and deal 5 [Cold](../core-rules/damage-types/cold.md) damage to any creature that hits you with a melee attack.
 
 - Range: Self
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
-[Witch Bolt](https://bg3.wiki/wiki/Witch_Bolt) (Action + Level 1 Spell Slot)
+[Witch Bolt](../spells/level-1/witch-bolt.md) (Action + Level 1 Spell Slot)
 
-Link yourself to a target with a bolt of lightning. Deal an additional 1d12 [Lightning](https://bg3.wiki/wiki/Lightning) damage each turn by activating it.
+Link yourself to a target with a bolt of lightning. Deal an additional 1d12 [Lightning](../core-rules/damage-types/lightning.md) damage each turn by activating it.
 
 - Range: 18 m (60 ft)
 
 ### Notable loot
 
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)

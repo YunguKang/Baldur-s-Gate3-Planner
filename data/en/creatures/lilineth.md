@@ -38,29 +38,29 @@ Female
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -118,10 +118,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -175,10 +175,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -232,10 +232,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -259,7 +259,7 @@ Female
 
 `HAV_Survivor`
 
-**Harper Lilineth** is a [gold dwarven](https://bg3.wiki/wiki/Gold_dwarf) [ranger](https://bg3.wiki/wiki/Ranger) and [Harper](https://bg3.wiki/wiki/Harper). If one or more of the original Harper allies are dead, she takes their place and helps the party during the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers).
+**Harper Lilineth** is a [gold dwarven](../races/dwarf.md) [ranger](../classes/ranger.md) and [Harper](https://bg3.wiki/wiki/Harper). If one or more of the original Harper allies are dead, she takes their place and helps the party during the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md).
 
 > “ This place... stinks of blood and fear. That is all the Absolute offers. „
 
@@ -271,7 +271,7 @@ Female
 
 #### Assault Moonrise Towers
 
-If [Isobel](https://bg3.wiki/wiki/Isobel) is saved at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), and the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage to wage war against [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), Lilineth takes the place of one of the original Harper allies (either [Antony](https://bg3.wiki/wiki/Antony), [Essius](https://bg3.wiki/wiki/Essius), [Lymn](https://bg3.wiki/wiki/Lymn), or [Naysa](https://bg3.wiki/wiki/Naysa)) as a failsafe if one of them is killed before the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers). Speaking with Lilineth has her mention many [Harpers](https://bg3.wiki/wiki/Harpers) lost their lives in the first war against Ketheric Thorm, and that this time she intends on putting an end to him for good.[1]
+If [Isobel](isobel.md) is saved at the [Last Light Inn](../locations/last-light-inn.md), and the [Nightsong](aylin.md) is freed from her cage to wage war against [Ketheric Thorm](ketheric-thorm.md) at [Moonrise Towers](../locations/moonrise-towers.md), Lilineth takes the place of one of the original Harper allies (either [Antony](antony.md), [Essius](essius.md), [Lymn](lymn.md), or [Naysa](naysa.md)) as a failsafe if one of them is killed before the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md). Speaking with Lilineth has her mention many [Harpers](../lore/harpers.md) lost their lives in the first war against Ketheric Thorm, and that this time she intends on putting an end to him for good.[1]
 
 If Lilineth survives the main battle, she proceeds to guard the first floor of Moonrise Towers with the remaining Harpers.[2]
 
@@ -279,13 +279,13 @@ If Lilineth survives the main battle, she proceeds to guard the first floor of M
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -295,18 +295,18 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Longbow](https://bg3.wiki/wiki/Longbow)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Longbow](../equipment/weapons/longbow.md)
 
 ## Related quests
 
-- [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain)
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
+- [Confront the Elder Brain](../quests/confront-the-elder-brain.md)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
 
 ## Notes and references
 
 1. ↑ *"A lot of Harpers died stopping Ketheric the first time around. We'll make it stick this time."* - Lilineth
-2. ↑ Lilineth is the only surviving [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers), failsafe Harper who cannot be called in during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain) as part of the [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) variant [Silver Harp Squadron](https://bg3.wiki/wiki/Silver_Harp_Squadron), even if all the other remaining Harpers are dead. This is in direct parallel with [Essius](https://bg3.wiki/wiki/Essius), a non-failsafe Harper who cannot be called in regardless of his survival of Moonrise Towers.
-3. ↑ Lilineth has four level 1 [spell slots](https://bg3.wiki/wiki/Spell_Slot), and two level 2 spell slots, despite having no spell to cast.
-4. ↑ Unlike the original Harper allies, who are unable to attack twice during a turn despite having the [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) feature, Lilineth is not affected by this bug.
+2. ↑ Lilineth is the only surviving [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md), failsafe Harper who cannot be called in during [Confront the Elder Brain](../quests/confront-the-elder-brain.md) as part of the [Gather Your Allies](../features/actions/gather-your-allies-class-action.md) variant [Silver Harp Squadron](../features/actions/silver-harp-squadron.md), even if all the other remaining Harpers are dead. This is in direct parallel with [Essius](essius.md), a non-failsafe Harper who cannot be called in regardless of his survival of Moonrise Towers.
+3. ↑ Lilineth has four level 1 [spell slots](../spells/spells.md), and two level 2 spell slots, despite having no spell to cast.
+4. ↑ Unlike the original Harper allies, who are unable to attack twice during a turn despite having the [Extra Attack](../features/passive/extra-attack.md) feature, Lilineth is not affected by this bug.

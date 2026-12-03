@@ -37,21 +37,21 @@ Male
 
 ### Faction
 
-[Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+[Circus of the Last Days](../locations/circus-of-the-last-days.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -107,9 +107,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -125,7 +125,7 @@ Male
 
 `Halfling_Commoner`
 
-**Edmundis Magarus** is a [halfling](https://bg3.wiki/wiki/Halfling) employee of the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) found in [Rivington](https://bg3.wiki/wiki/Rivington), right before the entrance to the circus area.
+**Edmundis Magarus** is a [halfling](../races/halfling.md) employee of the [Circus of the Last Days](../locations/circus-of-the-last-days.md) found in [Rivington](../locations/rivington.md), right before the entrance to the circus area.
 
 > “ The missing redcaps will find a stray cat or two to nibble on, and be back home in a jiffy - you'll see. „
 
@@ -133,8 +133,8 @@ Male
 
 ## Involvement
 
-Edmundis can be seen being questioned by [Fist Patrick](https://bg3.wiki/wiki/Patrick) about missing [redcaps](https://bg3.wiki/wiki/Redcap), but does not consider the missing redcaps to be a concern. Patrick asks why they were being caged and how many are missing but Edmundis is evasive or defensive in his answers.
+Edmundis can be seen being questioned by [Fist Patrick](patrick.md) about missing [redcaps](../races/redcap.md), but does not consider the missing redcaps to be a concern. Patrick asks why they were being caged and how many are missing but Edmundis is evasive or defensive in his answers.
 
 ## Notes
 
-- Judging by the fact that Edmundis can recall 6 missing redcaps only after [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) is killed for good, the missing redcaps were likely taken by her.
+- Judging by the fact that Edmundis can recall 6 missing redcaps only after [Auntie Ethel](auntie-ethel.md) is killed for good, the missing redcaps were likely taken by her.

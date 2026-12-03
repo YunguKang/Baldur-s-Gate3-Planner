@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Male
 
 `BG_Commoner`
 
-**Smiley Gheef** is a human merchant who can be found negotiating with [Trader Djingo](https://bg3.wiki/wiki/Djingo) in the Grey Harbour Docks during Act Three.
+**Smiley Gheef** is a human merchant who can be found negotiating with [Trader Djingo](djingo.md) in the Grey Harbour Docks during Act Three.
 
 > “ I was *this* close to landing that deal. Next time for sure! „
 
@@ -220,9 +220,9 @@ Male
 
 ### Act Three
 
-Gheef can be encountered haggling with Djingo to purchase saltpetre, a chemical used to make explosives for the upcoming fight. Unfortunately, Gheef fails to close a deal as [Kaet Ling](https://bg3.wiki/wiki/Kaet_Ling) offers considerably more gold.
+Gheef can be encountered haggling with Djingo to purchase saltpetre, a chemical used to make explosives for the upcoming fight. Unfortunately, Gheef fails to close a deal as [Kaet Ling](kaet-ling.md) offers considerably more gold.
 
-Gheef's [attitude](https://bg3.wiki/wiki/Attitude) towards the party often changes depending on the outcome of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses).
+Gheef's [attitude](../core-rules/attitude.md) towards the party often changes depending on the outcome of [Stop the Presses](../quests/stop-the-presses.md).
 
 ## Idle banter
 

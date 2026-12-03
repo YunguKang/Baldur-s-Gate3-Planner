@@ -192,7 +192,7 @@ Lesser Hellsboars are considerably weaker than a typical [hellsboar](../races/he
 
 ### Attacks and actions
 
-[Tusk Attack](https://bg3.wiki/wiki/Tusk_Attack_(Lesser_Hellsboar)) (Action)
+[Tusk Attack](../features/actions/tusk-attack-lesser-hellsboar.md) (Action)
 
 Gore a target.
 

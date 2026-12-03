@@ -23,7 +23,7 @@ wiki_categories:
 
 # Darbonna
 
-> Not to be confused with [Bonna](https://bg3.wiki/wiki/Bonna)
+> Not to be confused with [Bonna](bonna.md)
 
 ## Fist Healer Darbonna
 
@@ -40,7 +40,7 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
@@ -58,7 +58,7 @@ Female
 
 ### Archetype
 
-[Flaming Fist Healer](https://bg3.wiki/wiki/Flaming_Fist_Healer)
+[Flaming Fist Healer](flaming-fist-healer.md)
 
 ### Class
 
@@ -199,7 +199,7 @@ Female
 
 `FlamingFist_Human_Cleric`
 
-**Fist Healer Darbonna** is a [human](../races/human.md) [cleric](../classes/cleric.md) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). She can be found in [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
+**Fist Healer Darbonna** is a [human](../races/human.md) [cleric](../classes/cleric.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). She can be found in [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Wait your turn! Complaining won't get you in any faster. „
 
@@ -207,13 +207,13 @@ Female
 
 ## Involvement
 
-Darbonna is standing watch on the far end of the bridge at the [Upper City Gate Checkpoint](https://bg3.wiki/wiki/Upper_City_Gate_Checkpoint). She watches over the queue of residents trying to make their way into the [Upper City](https://bg3.wiki/wiki/Upper_City) together with ['Deadeye' Mibbs](mibbs.md) and [Fist Granitdatter](https://bg3.wiki/wiki/Granitdatter). However, she actually has received the orders to not let anyone "unauthorized" into the Upper City. Unbeknownst to everyone around her but Mibbs, she is infected with a [Mind Flayer Tadpole](mind-flayer-tadpole.md).
+Darbonna is standing watch on the far end of the bridge at the [Upper City Gate Checkpoint](../locations/upper-city-gate-checkpoint.md). She watches over the queue of residents trying to make their way into the [Upper City](../locations/upper-city.md) together with ['Deadeye' Mibbs](mibbs.md) and [Fist Granitdatter](granitdatter.md). However, she actually has received the orders to not let anyone "unauthorized" into the Upper City. Unbeknownst to everyone around her but Mibbs, she is infected with a [Mind Flayer Tadpole](mind-flayer-tadpole.md).
 
 Should the party make it to the end of the bridge and enact dialogue with Darbonna[1], she tells the party that she does not know why they are permitted to go through, but nonetheless tells them to go on.
 
 However, if the player character approaches her fellow [Mibbs](mibbs.md) nearby, both Fists engage the party in dialogue, welcoming them into the Upper City[2], while [The Emperor](the-emperor.md) chimes in (at it repeatedly does while crossing the bridge), warning that the party are being fooled, and urging them to turn back at once.
 
-If the party return to the city after acquiring all [Netherstones](https://bg3.wiki/wiki/Netherstone), three infected refugees near the queue transform into [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)) and attack the bypassers. Darbonna is [Surprised](../conditions/surprised.md), but fights alongside the party. Once the Mind Flayers are dead, she and all the Fists around run away to warn their superiors, before completely vanishing from the game once far enough.
+If the party return to the city after acquiring all [Netherstones](https://bg3.wiki/wiki/Netherstone), three infected refugees near the queue transform into [Mind Flayers](mind-flayer-creature.md) and attack the bypassers. Darbonna is [Surprised](../conditions/surprised.md), but fights alongside the party. Once the Mind Flayers are dead, she and all the Fists around run away to warn their superiors, before completely vanishing from the game once far enough.
 
 ## Combat
 
@@ -233,7 +233,7 @@ Bolster your allies with toughness and resolve to heal and increase their [Hit P
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
-[Command: Grovel](https://bg3.wiki/wiki/Command:_Grovel) (Action + Level 4 Spell Slot)
+[Command: Grovel](../spells/level-1/command-grovel.md) (Action + Level 4 Spell Slot)
 
 Command a creature to fall [Prone](../conditions/prone.md) immediately and do nothing else.
 
@@ -268,13 +268,13 @@ Engulf a target in a flame-like radiance.
 
 ### Loot
 
-- [Metal Shield](https://bg3.wiki/wiki/Metal_Shield)
+- [Metal Shield](../equipment/shields/metal-shield.md)
 - [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
 - [Scale Mail](../equipment/armour/scale-mail.md)
-- [Upper City Access Orders](https://bg3.wiki/wiki/Upper_City_Access_Orders)
+- [Upper City Access Orders](../items/books/upper-city-access-orders.md)
 - [Warhammer](../equipment/weapons/warhammer.md)
 
 ## Notes and references
 
-1. ↑ Going on the bridge results in the [Netherbrain](the-netherbrain.md) attempting to take over the party's mind, causing them to receive [Mindbroken](https://bg3.wiki/wiki/Mindbroken) or [Stunned](../conditions/stunned.md) conditions, and potentially causes a game over screen. These conditions are applied to every member of the party, even if only one of them tries to get to the end of the bridge separately
+1. ↑ Going on the bridge results in the [Netherbrain](the-netherbrain.md) attempting to take over the party's mind, causing them to receive [Mindbroken](../conditions/mindbroken.md) or [Stunned](../conditions/stunned.md) conditions, and potentially causes a game over screen. These conditions are applied to every member of the party, even if only one of them tries to get to the end of the bridge separately
 2. ↑ The implications behind Mibbs' and Darbonna's actions is that they are being possibly mind-controlled by the Netherbrain. The latter is trying to lure the party into the Upper City, so it can overwhelm the Emperor's defences and force the party's transformation

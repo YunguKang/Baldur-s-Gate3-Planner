@@ -27,15 +27,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Kuo-toa](https://bg3.wiki/wiki/Kuo-toa)
+[Kuo-toa](../races/kuo-toa.md)
 
 - Balanced
 - Explorer
@@ -81,15 +81,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Invigorating Fanaticism**](https://bg3.wiki/wiki/Invigorating_Fanaticism)[Resistance](https://bg3.wiki/wiki/Resistance) to all physical damage, and possibly inflicts [Bleeding](https://bg3.wiki/wiki/Bleeding) upon hitting a target.
+- [**Invigorating Fanaticism**](../conditions/invigorating-fanaticism.md)[Resistance](../core-rules/resistances.md) to all physical damage, and possibly inflicts [Bleeding](../conditions/bleeding.md) upon hitting a target.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Fishfolk Faithful**](https://bg3.wiki/wiki/Fishfolk_Faithful)Chance to apply Bleeding to targets.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Fishfolk Faithful**](../features/passive/fishfolk-faithful.md)Chance to apply Bleeding to targets.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -131,15 +131,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Invigorating Fanaticism**](https://bg3.wiki/wiki/Invigorating_Fanaticism)[Resistance](https://bg3.wiki/wiki/Resistance) to all physical damage, and possibly inflicts [Bleeding](https://bg3.wiki/wiki/Bleeding) upon hitting a target.
+- [**Invigorating Fanaticism**](../conditions/invigorating-fanaticism.md)[Resistance](../core-rules/resistances.md) to all physical damage, and possibly inflicts [Bleeding](../conditions/bleeding.md) upon hitting a target.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Fishfolk Faithful**](https://bg3.wiki/wiki/Fishfolk_Faithful)Chance to apply Bleeding to targets.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Fishfolk Faithful**](../features/passive/fishfolk-faithful.md)Chance to apply Bleeding to targets.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -181,15 +181,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Invigorating Fanaticism**](https://bg3.wiki/wiki/Invigorating_Fanaticism)[Resistance](https://bg3.wiki/wiki/Resistance) to all physical damage, and possibly inflicts [Bleeding](https://bg3.wiki/wiki/Bleeding) upon hitting a target.
+- [**Invigorating Fanaticism**](../conditions/invigorating-fanaticism.md)[Resistance](../core-rules/resistances.md) to all physical damage, and possibly inflicts [Bleeding](../conditions/bleeding.md) upon hitting a target.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Fishfolk Faithful**](https://bg3.wiki/wiki/Fishfolk_Faithful)Chance to apply Bleeding to targets.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Fishfolk Faithful**](../features/passive/fishfolk-faithful.md)Chance to apply Bleeding to targets.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -279,7 +279,7 @@ wiki_categories:
 
 `Monster_KuoToa`
 
-**Proselyte of Mahkloompah** are a special [Kuo-toa](https://bg3.wiki/wiki/Kuo-toa) that can be summoned from [Kuo-Toa Acolytes](https://bg3.wiki/wiki/Kuo-Toa_Acolytes) during during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain).
+**Proselyte of Mahkloompah** are a special [Kuo-toa](../races/kuo-toa.md) that can be summoned from [Kuo-Toa Acolytes](../features/actions/kuo-toa-acolytes.md) during during [Confront the Elder Brain](../quests/confront-the-elder-brain.md).
 
 > “ Our blood to fill the great god's oceans! Our bones to build the temple in the deep! „
 
@@ -287,13 +287,13 @@ wiki_categories:
 
 ## Involvement
 
-In order to summon them, the party must kill [BOOOAL](https://bg3.wiki/wiki/BOOOAL), which reveals that he is not a god and frightens the [Kuo-Toa](https://bg3.wiki/wiki/Kuo-Toa_(creature)) into declaring the current party member "Mahkloompah", their new god. The player character must then order the Kuo-toa to raise an army for the party.
+In order to summon them, the party must kill [BOOOAL](boooal.md), which reveals that he is not a god and frightens the [Kuo-Toa](kuo-toa-creature.md) into declaring the current party member "Mahkloompah", their new god. The player character must then order the Kuo-toa to raise an army for the party.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [BOOOAL's Arms](https://bg3.wiki/wiki/BOOOAL%27s_Arms)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [BOOOAL's Arms](../equipment/weapons/boooals-arms.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -301,5 +301,5 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [BOOOAL's Arms](https://bg3.wiki/wiki/BOOOAL%27s_Arms)
-- [Fossilised Shell](https://bg3.wiki/wiki/Fossilised_Shell)
+- [BOOOAL's Arms](../equipment/weapons/boooals-arms.md)
+- [Fossilised Shell](../equipment/shields/fossilised-shell.md)

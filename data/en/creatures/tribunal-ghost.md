@@ -46,15 +46,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Ghost](https://bg3.wiki/wiki/Ghost)
+[Ghost](../races/ghost.md)
 
 - Balanced
 
@@ -98,18 +98,18 @@ wiki_categories:
 
 ## Features
 
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
-**Tribunal Ghosts** are [Undead](https://bg3.wiki/wiki/Undead) ghost creatures in *Baldur's Gate 3*. They are in the abattoir of the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal).
+**Tribunal Ghosts** are [Undead](../races/undead.md) ghost creatures in *Baldur's Gate 3*. They are in the abattoir of the [Murder Tribunal](../locations/murder-tribunal.md).
 
 ## Involvement
 
-Tribunal ghosts are within the [abattoir](https://bg3.wiki/wiki/Murder_Tribunal#Abattoir) of the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal). In this room, [Valeria](https://bg3.wiki/wiki/Valeria) can either be saved by the party, or sacrificed in order to become an Unholy Assassin of Bhaal.
+Tribunal ghosts are within the [abattoir](../locations/murder-tribunal.md) of the [Murder Tribunal](../locations/murder-tribunal.md). In this room, [Valeria](valeria.md) can either be saved by the party, or sacrificed in order to become an Unholy Assassin of Bhaal.
 
-The room can be accessed after [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev) is convinced that the party can take on his granddaughter [Orin](https://bg3.wiki/wiki/Orin).
+The room can be accessed after [Sarevok Anchev](sarevok-anchev.md) is convinced that the party can take on his granddaughter [Orin](orin.md).
 
 Sarevok states there is no better mirror in which to see the true nature of a killer than his victim. Thus, he summons the image of one of the murder victims. The spectre cannot speak, as the murderer stole its voice. Thus, a party member must speak for it. Sarevok asks how the pitiful creature was slain.
 
@@ -121,7 +121,7 @@ The following options lead to combat immediately:
 - In combat. Honourably.
 - I didn't kill this person. But I will kill you.
 
-Otherwise, if the party did not kill the victim they must pass a [Deception](https://bg3.wiki/wiki/Deception) check:
+Otherwise, if the party did not kill the victim they must pass a [Deception](../core-rules/skills/deception.md) check:
 
 [1]
 
@@ -137,41 +137,41 @@ Inside the abattoir there are twelve Tribunal Ghosts with different backgrounds 
 
 ### Attacks and actions
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Piercing Strike](https://bg3.wiki/wiki/Piercing_Strike) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Piercing Strike](../features/actions/piercing-strike.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
-Stab an enemy and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds).
+Stab an enemy and possibly inflict [Gaping Wounds](../conditions/gaping-wounds.md).
 
-[Undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs) can't receive Gaping Wounds.
+[Undead](../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs) can't receive Gaping Wounds.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Throw](../features/actions/throw.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
+- [Dagger](../equipment/weapons/dagger.md)
 
 ## Notes and references
 

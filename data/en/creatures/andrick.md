@@ -39,25 +39,25 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -115,7 +115,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -169,7 +169,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -223,7 +223,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -247,7 +247,7 @@ Male
 
 `FOR_DeathOfATrueSoul_Novice`
 
-**Andrick** is a novice of the [Absolute](https://bg3.wiki/wiki/Absolute). He is searching the Wilderness for survivors of the Nautiloid Wreck alongside his fellow believers [Edowin](https://bg3.wiki/wiki/Edowin) and [Brynna](https://bg3.wiki/wiki/Brynna).
+**Andrick** is a novice of the [Absolute](../unsorted/absolute.md). He is searching the Wilderness for survivors of the Nautiloid Wreck alongside his fellow believers [Edowin](edowin.md) and [Brynna](brynna.md).
 
 > “ What...? Are you... are you testing us? The Absolute is our goddess. She's going to rip down the old world order, start a new one. Then we'll be the ones with the power - well, you will firstly, True Soul. You don't need me to explain that. „
 
@@ -257,9 +257,9 @@ Male
 
 ### Act One
 
-Andrick is in the [Forest](https://bg3.wiki/wiki/Forest) at X: 139 Y: 446 worrying over [Edowin](https://bg3.wiki/wiki/Edowin), who is dying from the wounds sustained from an [Owlbear](https://bg3.wiki/wiki/Owlbear) attack. He is more trusting than his sister, [Brynna](https://bg3.wiki/wiki/Brynna), if the party should try to help.
+Andrick is in the [Forest](../locations/forest.md) at X: 139 Y: 446 worrying over [Edowin](edowin.md), who is dying from the wounds sustained from an [Owlbear](owlbear.md) attack. He is more trusting than his sister, [Brynna](brynna.md), if the party should try to help.
 
-Andrick has been tasked with looking for survivors of the Nautiloid Wreck. If a party member reveals that they are those survivors or are not followers of the Absolute, he and his sister become hostile. If the interacting party member passes a [Skill Check](https://bg3.wiki/wiki/Skill_Check) involving [Medicine](https://bg3.wiki/wiki/Medicine) or [Illithid Persuasion](https://bg3.wiki/wiki/Illithid_Persuasion) then Andrick and his sister do not attack:
+Andrick has been tasked with looking for survivors of the Nautiloid Wreck. If a party member reveals that they are those survivors or are not followers of the Absolute, he and his sister become hostile. If the interacting party member passes a [Skill Check](https://bg3.wiki/wiki/Skill_Check) involving [Medicine](../core-rules/skills/medicine.md) or [Illithid Persuasion](../features/illithid-powers/illithid-persuasion.md) then Andrick and his sister do not attack:
 
 [1]
 
@@ -269,7 +269,7 @@ Andrick has been tasked with looking for survivors of the Nautiloid Wreck. If a 
 - [ILLITHID] [WISDOM] I will go where I wish. (DC 2)
 - Don't you recognise a True Soul when you see one?
 
-If the interacting party member does not reveal their true allegiance, the siblings ask what they should do next. They can be convinced to continue searching for the survivors, to leave for the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp), or to seek out the owlbear that attacked them. If they are told to seek out the owlbear, they head towards the cave it inhabits and go in. Inside, they hesitate before reaching the den, and the party can convince them to press forward:
+If the interacting party member does not reveal their true allegiance, the siblings ask what they should do next. They can be convinced to continue searching for the survivors, to leave for the [Goblin Camp](../locations/goblin-camp.md), or to seek out the owlbear that attacked them. If they are told to seek out the owlbear, they head towards the cave it inhabits and go in. Inside, they hesitate before reaching the den, and the party can convince them to press forward:
 
 [2]
 
@@ -282,17 +282,17 @@ If the interacting party member does not reveal their true allegiance, the sibli
 - [BERSERKER] [INTIMIDATION] It killed your brother. FORGET FEAR. **CHOOSE FURY.** (DC 10)
 - [BARBARIAN] [INTIMIDATION] Be sure. **Attack.** (DC 10)
 
-Whatever the case, as long as the situation is resolved peacefully, the party is rewarded 70 [Experience](https://bg3.wiki/wiki/Experience). Andrick can be a useful ally against the owlbear and if he survives he can be told alongside Brynna to continue their search for survivors of the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) or return to the Goblin Camp. Afterwards, if he is spoken to again and the interacting party member states the party are the fugitives they seek, Andrick and Brynna both turn hostile.
+Whatever the case, as long as the situation is resolved peacefully, the party is rewarded 70 [Experience](../core-rules/experience.md). Andrick can be a useful ally against the owlbear and if he survives he can be told alongside Brynna to continue their search for survivors of the [Nautiloid](../locations/nautiloid.md) or return to the Goblin Camp. Afterwards, if he is spoken to again and the interacting party member states the party are the fugitives they seek, Andrick and Brynna both turn hostile.
 
-In the Goblin Camp, Andrick informs the party he is still getting used to rubbing elbows with goblins. He becomes hostile along with the rest of the camp if party members attack the leaders within the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum), either before or after the raid on the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove).
+In the Goblin Camp, Andrick informs the party he is still getting used to rubbing elbows with goblins. He becomes hostile along with the rest of the camp if party members attack the leaders within the [Shattered Sanctum](../locations/shattered-sanctum.md), either before or after the raid on the [Emerald Grove](../locations/emerald-grove.md).
 
-Killing both Brynna and Andrick after connecting minds with dying Edowin gains [Reuniting Friends](https://bg3.wiki/wiki/Haunted_One#Reuniting_Friends) for the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)).
+Killing both Brynna and Andrick after connecting minds with dying Edowin gains [Reuniting Friends](../backgrounds/haunted-one.md) for the [Dark Urge](the-dark-urge-origin.md).
 
-Brynna and Andrick's survival is not necessary for the recruitment of the [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub); as long as its mother is dead, it appears at the Goblin Camp following the next Long Rest.
+Brynna and Andrick's survival is not necessary for the recruitment of the [Owlbear Cub](owlbear-cub.md); as long as its mother is dead, it appears at the Goblin Camp following the next Long Rest.
 
 ## Companion approval
 
-When meeting Brynna and Andrick over the dying Edowin in the [Forest](https://bg3.wiki/wiki/Forest):
+When meeting Brynna and Andrick over the dying Edowin in the [Forest](../locations/forest.md):
 
 - *I'm* a survivor of that crash. Looks like you found me. +1
 - You need to find the beast and avenge your brother. +1 +1
@@ -304,27 +304,27 @@ When meeting Brynna and Andrick over the dying Edowin in the [Forest](https://bg
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Longsword](../equipment/weapons/longsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Acid Vial](https://bg3.wiki/wiki/Acid_Vial)
+[Throw](../features/actions/throw.md) (Action) – [Acid Vial](../items/consumables/acid-vial.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Acid Vial](https://bg3.wiki/wiki/Acid_Vial) (if unused)
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Longsword](https://bg3.wiki/wiki/Longsword)
+- [Acid Vial](../items/consumables/acid-vial.md) (if unused)
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Longsword](../equipment/weapons/longsword.md)
 
 ## Notes and references
 

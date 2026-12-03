@@ -33,15 +33,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -99,13 +99,13 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](https://bg3.wiki/wiki/Dexterity) Modifier.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Parry**](../features/passive/parry.md)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
 
 ## Explorer Difficulty Stats
 
@@ -159,13 +159,13 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](https://bg3.wiki/wiki/Dexterity) Modifier.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Parry**](../features/passive/parry.md)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
 
 ## Tactician Difficulty Stats
 
@@ -219,13 +219,13 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](https://bg3.wiki/wiki/Dexterity) Modifier.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Parry**](../features/passive/parry.md)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
 
 ## Technical
 
@@ -249,7 +249,7 @@ wiki_categories:
 
 `None`
 
-**Godey** is an [Undead](https://bg3.wiki/wiki/Undead) [Skeleton](https://bg3.wiki/wiki/Skeleton) in the service of [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr).
+**Godey** is an [Undead](../races/undead.md) [Skeleton](../races/skeleton.md) in the service of [Cazador Szarr](cazador-szarr.md).
 
 > “ If I had my way, I'd saw off your legs - that'd put a stop to your wandering. „
 
@@ -259,17 +259,17 @@ wiki_categories:
 
 ### Act Three
 
-Godey is in the kennels of the [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace) where he tortures the [Vampire spawn](https://bg3.wiki/wiki/Vampire_spawn) for Cazador. The kennels are on the lowest floor of the palace, just around the corner from the bottom of the stairs. The door is disguised as red and gold wallpaper in an arch on the wall. If the party fail their [Perception](https://bg3.wiki/wiki/Perception) [checks](https://bg3.wiki/wiki/Abilities#Ability_checks), the room can still be accessed by lighting the brazier immediately north of the room (to the left of the door) at X: -1293 Y: 989.
+Godey is in the kennels of the [Szarr Palace](../locations/szarr-palace.md) where he tortures the [Vampire spawn](../races/vampire-spawn.md) for Cazador. The kennels are on the lowest floor of the palace, just around the corner from the bottom of the stairs. The door is disguised as red and gold wallpaper in an arch on the wall. If the party fail their [Perception](../core-rules/skills/perception.md) [checks](../core-rules/abilities.md), the room can still be accessed by lighting the brazier immediately north of the room (to the left of the door) at X: -1293 Y: 989.
 
-If the party enter the kennels, Godey confronts them. If [Astarion](https://bg3.wiki/wiki/Astarion) is present, Godey mocks him and reminisces on all the times he tortured him. If defeated, Godey drops a [Szarr Family Ring](https://bg3.wiki/wiki/Szarr_Family_Ring), which can open various doors throughout the palace.
+If the party enter the kennels, Godey confronts them. If [Astarion](astarion.md) is present, Godey mocks him and reminisces on all the times he tortured him. If defeated, Godey drops a [Szarr Family Ring](../equipment/rings/szarr-family-ring.md), which can open various doors throughout the palace.
 
-Godey can be persuaded to hand over the ring willingly by passing a DC 15 [Deception](https://bg3.wiki/wiki/Deception) or [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check), followed by a DC 20 [Persuasion](https://bg3.wiki/wiki/Persuasion), [Deception](https://bg3.wiki/wiki/Deception), or [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check). Passing both checks awards 95 XP. If the party kill him afterwards, the full 210 XP can still be gained.
+Godey can be persuaded to hand over the ring willingly by passing a DC 15 [Deception](../core-rules/skills/deception.md) or [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md), followed by a DC 20 [Persuasion](../core-rules/skills/persuasion.md), [Deception](../core-rules/skills/deception.md), or [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md). Passing both checks awards 95 XP. If the party kill him afterwards, the full 210 XP can still be gained.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Longsword](../equipment/weapons/longsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -277,12 +277,12 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Helmet](https://bg3.wiki/wiki/Helmet)
-- [Longsword](https://bg3.wiki/wiki/Longsword)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
-- [Shield](https://bg3.wiki/wiki/Shield_(item))
-- [Szarr Family Ring](https://bg3.wiki/wiki/Szarr_Family_Ring)
+- [Helmet](../equipment/headwear/helmet.md)
+- [Longsword](../equipment/weapons/longsword.md)
+- [Plate Armour](../equipment/armour/plate-armour.md)
+- [Shield](../equipment/shields/shield-item.md)
+- [Szarr Family Ring](../equipment/rings/szarr-family-ring.md)
 
 ## Related literature
 
-- [The Ballroom Door](https://bg3.wiki/wiki/The_Ballroom_Door)
+- [The Ballroom Door](../items/books/the-ballroom-door.md)

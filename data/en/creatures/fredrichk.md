@@ -41,15 +41,15 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -57,11 +57,11 @@ Male
 
 ### Archetype
 
-[Sharran Sentry](https://bg3.wiki/wiki/Sharran_Sentry)
+[Sharran Sentry](sharran-sentry.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -119,12 +119,12 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
 
 ## Explorer Difficulty Stats
 
@@ -178,12 +178,12 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
 
 ## Tactician Difficulty Stats
 
@@ -237,12 +237,12 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Shadow Ambush**](https://bg3.wiki/wiki/Shadow_Ambush)Deals +4d8 [necrotic](https://bg3.wiki/wiki/Necrotic) damage when attacking from shadows.
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Shadow Ambush**](../features/passive/shadow-ambush.md)Deals +4d8 [necrotic](../core-rules/damage-types/necrotic.md) damage when attacking from shadows.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
 
 ## Technical
 
@@ -266,7 +266,7 @@ Male
 
 `LOW_Grotto_Sharran`
 
-**Sentry Fredrichk** is a follower of [Shar](https://bg3.wiki/wiki/Shar).
+**Sentry Fredrichk** is a follower of [Shar](shar.md).
 
 > “ Keep going - the Mother Superior is expecting you. „
 
@@ -274,46 +274,46 @@ Male
 
 ## Involvement
 
-Fredrichk guards the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace) at X: -348 Y: -1651.
+Fredrichk guards the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md) at X: -348 Y: -1651.
 
-If Shadowheart remains loyal to [Shar](https://bg3.wiki/wiki/Shar) in [Act Two](https://bg3.wiki/wiki/Act_Two), she has an option to expose [Viconia DeVir's](https://bg3.wiki/wiki/Viconia_DeVir) disobedience to their goddess. The followers of Shar inside the cloister then turn on Viconia, except for Fredrichk, who – together with [Baxta](https://bg3.wiki/wiki/Baxta), [Hendly](https://bg3.wiki/wiki/Hendly), [Hyrald](https://bg3.wiki/wiki/Hyrald), [Lamona](https://bg3.wiki/wiki/Lamona) and [Imwise](https://bg3.wiki/wiki/Imwise) – remain loyal to her.
+If Shadowheart remains loyal to [Shar](shar.md) in [Act Two](../quests/acts/act-two.md), she has an option to expose [Viconia DeVir's](viconia-devir.md) disobedience to their goddess. The followers of Shar inside the cloister then turn on Viconia, except for Fredrichk, who – together with [Baxta](baxta.md), [Hendly](hendly.md), [Hyrald](hyrald.md), [Lamona](lamona.md) and [Imwise](imwise.md) – remain loyal to her.
 
 ## Combat
 
-Fredrichk has the abilities of a [Sharran Fidelian](https://bg3.wiki/wiki/Sharran_Fidelian) and equipment of a [Sharran Sentry](https://bg3.wiki/wiki/Sharran_Sentry).
+Fredrichk has the abilities of a [Sharran Fidelian](sharran-fidelian.md) and equipment of a [Sharran Sentry](sharran-sentry.md).
 
 ### Attacks and actions
 
-[Beckoning Darkness](https://bg3.wiki/wiki/Beckoning_Darkness) (Bonus Action)
+[Beckoning Darkness](../spells/level-4/beckoning-darkness.md) (Bonus Action)
 
-Curse a creature to be haunted by darkness. It takes 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage if it enters or starts its turn in a Lightly or Heavily Obscured area.
+Curse a creature to be haunted by darkness. It takes 2d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage if it enters or starts its turn in a Lightly or Heavily Obscured area.
 
-- [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CHA](../core-rules/abilities/charisma.md) [Save](../core-rules/saving-throws.md)
 - Range: 4 m (13 ft)
 
-[Bone Chill](https://bg3.wiki/wiki/Bone_Chill) (Action)
+[Bone Chill](../spells/level-0/bone-chill.md) (Action)
 
-Prevent the target from healing until your next turn. The target cannot help [Downed](https://bg3.wiki/wiki/Downed) characters. An undead target receives [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
-
-- Range: 18 m (60 ft)
-
-[Darkness](https://bg3.wiki/wiki/Darkness) (Action + Level 2 Spell Slot)
-
-Create a cloud of magical darkness that [Heavily Obscures](https://bg3.wiki/wiki/Heavily_Obscured) and inflicts [Blind](https://bg3.wiki/wiki/Blinded) to creatures within. Creatures cannot make ranged attacks into or out of it.
+Prevent the target from healing until your next turn. The target cannot help [Downed](../conditions/downed.md) characters. An undead target receives [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).
 
 - Range: 18 m (60 ft)
 
-[Shadow Step](https://bg3.wiki/wiki/Shadow_Step) (Bonus Action)
+[Darkness](../spells/level-2/darkness.md) (Action + Level 2 Spell Slot)
+
+Create a cloud of magical darkness that [Heavily Obscures](../conditions/heavily-obscured.md) and inflicts [Blind](../conditions/blinded.md) to creatures within. Creatures cannot make ranged attacks into or out of it.
+
+- Range: 18 m (60 ft)
+
+[Shadow Step](../features/actions/shadow-step.md) (Bonus Action)
 
 Teleport from shadow to shadow.
 
-Afterwards, you have [Advantage](https://bg3.wiki/wiki/Advantage) on your next melee [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Afterwards, you have [Advantage](../core-rules/advantage.md) on your next melee [Attack Roll](../core-rules/attacks.md).
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Iron-Banded Shield](https://bg3.wiki/wiki/Iron-Banded_Shield)
-- [Lost Training Hall Key](https://bg3.wiki/wiki/Lost_Training_Hall_Key)
-- [Ring Mail Armour](https://bg3.wiki/wiki/Ring_Mail_Armour)
-- [Scimitar](https://bg3.wiki/wiki/Scimitar)
+- [Iron-Banded Shield](../equipment/shields/iron-banded-shield.md)
+- [Lost Training Hall Key](../items/other/lost-training-hall-key.md)
+- [Ring Mail Armour](../equipment/armour/ring-mail-armour.md)
+- [Scimitar](../equipment/weapons/scimitar.md)

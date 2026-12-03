@@ -37,19 +37,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-orc](https://bg3.wiki/wiki/Half-orc)
+[Half-orc](../races/half-orc.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -107,7 +107,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -161,7 +161,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -215,7 +215,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -235,7 +235,7 @@ Male
 
 `BG_Commoner_Poor`
 
-**Gronch** is a [Half-orc](https://bg3.wiki/wiki/Half-orc) in the [Rivington](https://bg3.wiki/wiki/Rivington) refugee camp at X: 86 Y: -79. He was traveling with [Gregory](https://bg3.wiki/wiki/Gregory_Bright) and [Nealos Bright](https://bg3.wiki/wiki/Nealos_Bright).
+**Gronch** is a [Half-orc](../races/half-orc.md) in the [Rivington](../locations/rivington.md) refugee camp at X: 86 Y: -79. He was traveling with [Gregory](gregory-bright.md) and [Nealos Bright](nealos-bright.md).
 
 > “ Aghkk! Whatever you need, I can't help you. Even talking is painful right now. „
 

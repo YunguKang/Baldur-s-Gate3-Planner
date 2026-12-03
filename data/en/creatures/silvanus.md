@@ -34,25 +34,25 @@ Oak Father<br>Treefather
 
 ### Race
 
-[Deity](https://bg3.wiki/wiki/Deity)
+[Deity](../lore/deities.md)
 
-**Silvanus** is the [deity](https://bg3.wiki/wiki/Deity) of nature and wilderness, neutral. He is associated with the Nature domain.
+**Silvanus** is the [deity](../lore/deities.md) of nature and wilderness, neutral. He is associated with the Nature domain.
 
 > “ Silvanus, god of all that's wild, Of nature's danger and its charm. His glory's not to be defiled, Or you yourself will come to harm. „
 
-— [A is for Azuth, and other Gods XI](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_XI)
+— [A is for Azuth, and other Gods XI](../items/books/a-is-for-azuth-and-other-gods-xi.md)
 
 ## Overview
 
-Silvanus, known also as the Treefather or Oak Father, presides over nature, specifically wild nature, in both its natural beauty and fierce savagery. He can be wild and unpredictable, much like nature itself, and is wrathful towards those who threaten wild places. He is the patron of [Druids](https://bg3.wiki/wiki/Druid).
+Silvanus, known also as the Treefather or Oak Father, presides over nature, specifically wild nature, in both its natural beauty and fierce savagery. He can be wild and unpredictable, much like nature itself, and is wrathful towards those who threaten wild places. He is the patron of [Druids](../classes/druid.md).
 
-The [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) is a druid grove dedicated to the Treefather.
+The [Emerald Grove](../locations/emerald-grove.md) is a druid grove dedicated to the Treefather.
 
 ## Teachings
 
 > “ A disease of the flower must not reach the root. Pluck the petals. Sever the branch if you must. But cut out the rot before it infects the whole of the wood. „
 
-— [Kagha](https://bg3.wiki/wiki/Kagha) shares a teaching of Silvanus
+— [Kagha](kagha.md) shares a teaching of Silvanus
 
 > “ To reject the helpless is to reject Silvanus himself. „
 
@@ -62,38 +62,38 @@ The [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) is a druid grove dedica
 
 ## Related items
 
-- [Amulet of Silvanus](https://bg3.wiki/wiki/Amulet_of_Silvanus)
-- [Elixir of Silvanus](https://bg3.wiki/wiki/Elixir_of_Silvanus)
-- [Idol of Silvanus](https://bg3.wiki/wiki/Idol_of_Silvanus)
-- [Pale Oak](https://bg3.wiki/wiki/Pale_Oak)
-- [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(scroll))
-- [The Oak Father's Embrace](https://bg3.wiki/wiki/The_Oak_Father%27s_Embrace)
+- [Amulet of Silvanus](../equipment/amulets/amulet-of-silvanus.md)
+- [Elixir of Silvanus](../items/consumables/elixir-of-silvanus.md)
+- [Idol of Silvanus](../items/other/idol-of-silvanus.md)
+- [Pale Oak](../equipment/weapons/pale-oak.md)
+- [Rite of Thorns](../items/books/rite-of-thorns-scroll.md)
+- [The Oak Father's Embrace](../equipment/armour/the-oak-fathers-embrace.md)
 
 ## Related literature
 
-- [Psalms to the Old Oak](https://bg3.wiki/wiki/Psalms_to_the_Old_Oak)
+- [Psalms to the Old Oak](../items/other/psalms-to-the-old-oak.md)
 
 ## Related characters
 
-- [Aelar](https://bg3.wiki/wiki/Aelar)
-- [Apikusis](https://bg3.wiki/wiki/Apikusis)
-- [Arron](https://bg3.wiki/wiki/Arron)
-- [Elwyn](https://bg3.wiki/wiki/Elwyn)
-- [Findal](https://bg3.wiki/wiki/Findal)
-- [Halsin](https://bg3.wiki/wiki/Halsin)
-- [Inwe](https://bg3.wiki/wiki/Inwe)
-- [Jeorna](https://bg3.wiki/wiki/Jeorna)
-- [Kagha](https://bg3.wiki/wiki/Kagha)
-- [Karrik](https://bg3.wiki/wiki/Karrik)
-- [Loic](https://bg3.wiki/wiki/Loic)
-- [Maggran](https://bg3.wiki/wiki/Maggran)
-- [Marcoryl](https://bg3.wiki/wiki/Marcoryl)
-- [Mino](https://bg3.wiki/wiki/Mino)
-- [Nettie](https://bg3.wiki/wiki/Nettie)
-- [Rath](https://bg3.wiki/wiki/Rath)
-- [Tahan](https://bg3.wiki/wiki/Tahan)
+- [Aelar](aelar.md)
+- [Apikusis](apikusis.md)
+- [Arron](arron.md)
+- [Elwyn](elwyn.md)
+- [Findal](findal.md)
+- [Halsin](halsin.md)
+- [Inwe](inwe.md)
+- [Jeorna](jeorna.md)
+- [Kagha](kagha.md)
+- [Karrik](karrik.md)
+- [Loic](loic.md)
+- [Maggran](maggran.md)
+- [Marcoryl](marcoryl.md)
+- [Mino](mino.md)
+- [Nettie](nettie.md)
+- [Rath](rath.md)
+- [Tahan](tahan.md)
 
 ## Related locations
 
-- [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
-- [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool)
+- [Emerald Grove](../locations/emerald-grove.md)
+- [Sacred Pool](../locations/sacred-pool.md)

@@ -33,15 +33,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -95,15 +95,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
-- [**Spirit Guardians Aura**](https://bg3.wiki/wiki/Spirit_Guardians_Aura)Damages enemies within 3 m (10 ft) every turn, and halves their [movement speed](https://bg3.wiki/wiki/Movement_speed).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Spirit Guardians Aura**](../conditions/spirit-guardians-aura.md)Damages enemies within 3 m (10 ft) every turn, and halves their [movement speed](../core-rules/resources.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
 
 ## Explorer Difficulty Stats
 
@@ -153,15 +153,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
-- [**Spirit Guardians Aura**](https://bg3.wiki/wiki/Spirit_Guardians_Aura)Damages enemies within 3 m (10 ft) every turn, and halves their [movement speed](https://bg3.wiki/wiki/Movement_speed).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Spirit Guardians Aura**](../conditions/spirit-guardians-aura.md)Damages enemies within 3 m (10 ft) every turn, and halves their [movement speed](../core-rules/resources.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
 
 ## Tactician Difficulty Stats
 
@@ -211,15 +211,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
-- [**Spirit Guardians Aura**](https://bg3.wiki/wiki/Spirit_Guardians_Aura)Damages enemies within 3 m (10 ft) every turn, and halves their [movement speed](https://bg3.wiki/wiki/Movement_speed).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Spirit Guardians Aura**](../conditions/spirit-guardians-aura.md)Damages enemies within 3 m (10 ft) every turn, and halves their [movement speed](../core-rules/resources.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
 
 ## Technical
 
@@ -235,21 +235,21 @@ wiki_categories:
 
 `WYR_Wyrmsway_Skeleton_Hero`
 
-A **Fallen Champion** is an [undead](https://bg3.wiki/wiki/Undead) [skeleton](https://bg3.wiki/wiki/Skeleton) creature in [Act Three](https://bg3.wiki/wiki/Act_Three).
+A **Fallen Champion** is an [undead](../races/undead.md) [skeleton](../races/skeleton.md) creature in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
-Fallen Champions appear after failing any trial in [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway) proposed by [Statues of Balduran](https://bg3.wiki/wiki/Balduran#Statues_in_The_Wyrmway). One of them appears near the party once they make a wrong decision or violate the rules of a trial, accompanied by several [Fallen Fighters](https://bg3.wiki/wiki/Fallen_Fighter), [Fallen Rangers](https://bg3.wiki/wiki/Fallen_Ranger), and a [Fallen Wizard](https://bg3.wiki/wiki/Fallen_Wizard).
+Fallen Champions appear after failing any trial in [The Wyrmway](../locations/the-wyrmway.md) proposed by [Statues of Balduran](../characters/balduran.md). One of them appears near the party once they make a wrong decision or violate the rules of a trial, accompanied by several [Fallen Fighters](fallen-fighter.md), [Fallen Rangers](fallen-ranger.md), and a [Fallen Wizard](fallen-wizard.md).
 
 The same groups of skeletons, including Fallen Champions, spawn simultaneously in every *unfinished* Chamber of Trials and also in the central hall of the Wyrmway. In the worst-case scenario there are 3 Fallen Champions to be defeated.
 
-Fallen Champions spawn with [Radiant](https://bg3.wiki/wiki/Radiant) [Spirit Guardians](https://bg3.wiki/wiki/Spirit_Guardians) already flying around them, so they might deal damage to any party member even before actually engaging in the battle.
+Fallen Champions spawn with [Radiant](../core-rules/damage-types/radiant.md) [Spirit Guardians](../spells/level-3/spirit-guardians.md) already flying around them, so they might deal damage to any party member even before actually engaging in the battle.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greatsword +1](https://bg3.wiki/wiki/Greatsword_%2B1)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatsword +1](../equipment/weapons/greatsword-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -257,11 +257,11 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Greatsword +1](https://bg3.wiki/wiki/Greatsword_%2B1)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
+- [Greatsword +1](../equipment/weapons/greatsword-plus-1.md)
+- [Plate Armour](../equipment/armour/plate-armour.md)
 
 ## See also
 
-- [Fallen Fighter](https://bg3.wiki/wiki/Fallen_Fighter)
-- [Fallen Ranger](https://bg3.wiki/wiki/Fallen_Ranger)
-- [Fallen Wizard](https://bg3.wiki/wiki/Fallen_Wizard)
+- [Fallen Fighter](fallen-fighter.md)
+- [Fallen Ranger](fallen-ranger.md)
+- [Fallen Wizard](fallen-wizard.md)

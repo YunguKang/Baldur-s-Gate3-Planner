@@ -37,7 +37,7 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ### Hometown
 
@@ -47,15 +47,15 @@ Dessarin Valley
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -113,9 +113,9 @@ Dessarin Valley
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -165,9 +165,9 @@ Dessarin Valley
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -217,9 +217,9 @@ Dessarin Valley
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -239,7 +239,7 @@ Dessarin Valley
 
 `MOO_Cultist`
 
-**Pilgrim Farimorn** is a half-elf in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Pilgrim Farimorn** is a half-elf in [Moonrise Towers](../locations/moonrise-towers.md) in [Act Two](../quests/acts/act-two.md).
 
 > “ Not all of us survived the shadows to stand here. My wife, my sons... they were unworthy. „
 
@@ -249,7 +249,7 @@ Dessarin Valley
 
 ### Act Two
 
-Farimorn is in the main hall of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -163 Y: -176. He is part a group of new [Absolutist](https://bg3.wiki/wiki/Absolute) pilgrims, consisting of him and [Iong](https://bg3.wiki/wiki/Iong), [Nalira](https://bg3.wiki/wiki/Nalira), [Sul](https://bg3.wiki/wiki/Sul_(pilgrim)), and [Taima](https://bg3.wiki/wiki/Taima). They are observed by [Belub](https://bg3.wiki/wiki/Belub), who shows contempt for the pilgrims, and remarks on their lack of skills and usefulness. The party can either convince Belub to keep the pilgrims, or tell him to get rid of them.
+Farimorn is in the main hall of [Moonrise Towers](../locations/moonrise-towers.md) at X: -163 Y: -176. He is part a group of new [Absolutist](../unsorted/absolute.md) pilgrims, consisting of him and [Iong](iong.md), [Nalira](nalira.md), [Sul](sul-pilgrim.md), and [Taima](taima.md). They are observed by [Belub](belub.md), who shows contempt for the pilgrims, and remarks on their lack of skills and usefulness. The party can either convince Belub to keep the pilgrims, or tell him to get rid of them.
 
 [1]
 
@@ -299,4 +299,4 @@ The first two options result in Belub sending them to the war camp west of [Reit
 
 ## Bugs
 
-- If the party go to camp between defeating the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute) members at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and entering the rooftop, they may find Talli fighting against Farimorn and the other pilgrims of the Absolute [Iong](https://bg3.wiki/wiki/Iong), [Nalira](https://bg3.wiki/wiki/Nalira), [Sul](https://bg3.wiki/wiki/Sul_(pilgrim)), and [Taima](https://bg3.wiki/wiki/Taima). It is not necessary to long rest at camp for this to occur; [Reported by several Steam users](https://steamcommunity.com/app/1086940/discussions/0/3819669231701481446/).
+- If the party go to camp between defeating the [Cult of the Absolute](../unsorted/absolute.md) members at [Moonrise Towers](../locations/moonrise-towers.md) and entering the rooftop, they may find Talli fighting against Farimorn and the other pilgrims of the Absolute [Iong](iong.md), [Nalira](nalira.md), [Sul](sul-pilgrim.md), and [Taima](taima.md). It is not necessary to long rest at camp for this to occur; [Reported by several Steam users](https://steamcommunity.com/app/1086940/discussions/0/3819669231701481446/).

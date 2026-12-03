@@ -42,21 +42,21 @@ Female
 
 ### Faction
 
-[Cult of Bhaal](https://bg3.wiki/wiki/Bhaal)
+[Cult of Bhaal](bhaal.md)
 
 ### Family
 
-[Orin the Red](https://bg3.wiki/wiki/Orin_the_Red) (daughter / sister)<br>[Sarevok](https://bg3.wiki/wiki/Sarevok) (father)<br>[Bhaal](https://bg3.wiki/wiki/Bhaal) ("father"/grandfather)<br>[The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge) (relative)
+[Orin the Red](https://bg3.wiki/wiki/Orin_the_Red) (daughter / sister)<br>[Sarevok](sarevok-anchev.md) (father)<br>[Bhaal](bhaal.md) ("father"/grandfather)<br>[The Dark Urge](the-dark-urge-origin.md) (relative)
 
 ### Hometown
 
-[Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Bhaal Temple](../locations/bhaal-temple.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human) / Changeling[1]
+[Human](../races/human.md) / Changeling[1]
 
 - Balanced
 - Tactician
@@ -89,11 +89,11 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -127,11 +127,11 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -147,23 +147,23 @@ Female
 
 `Stats_Placeholder`
 
-**Helena Anchev**, also known as **Orin's Mother Helena**, is the daughter of [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev) and both the mother and half-sister to [Orin the Red](https://bg3.wiki/wiki/Orin), the latter of whom was born through an incestuous relationship between Sarevok and Helena.
+**Helena Anchev**, also known as **Orin's Mother Helena**, is the daughter of [Sarevok Anchev](sarevok-anchev.md) and both the mother and half-sister to [Orin the Red](orin.md), the latter of whom was born through an incestuous relationship between Sarevok and Helena.
 
 > “ I watched the babe become a woman - Helena, my shapeshifting beauty, my daughter, and Bhaal's waiting womb. „
 
-— [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev), on his daughter Helena[2]
+— [Sarevok Anchev](sarevok-anchev.md), on his daughter Helena[2]
 
 ## Involvement
 
-The corpse of Orin's Mother Helena is found in The Chosen's Room in the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) at X: 96 Y: 991 during [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin%27s_Netherstone).
+The corpse of Orin's Mother Helena is found in The Chosen's Room in the [Bhaal Temple](../locations/bhaal-temple.md) at X: 96 Y: 991 during [Get Orin's Netherstone](../quests/get-orins-netherstone.md).
 
-Using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead), Helena reveals that Sarevok Anchev ordered her to kill Orin as a offering to Lord Bhaal. Desperately needing Sarevok's approval and wanting to become Bhaal's chosen, Helena attacked Orin when she was only seven years old, but Orin retaliated and killed Helena instead. Helena's corpse was then put on display in Orin's room.
+Using [Speak with Dead](../spells/level-3/speak-with-dead.md), Helena reveals that Sarevok Anchev ordered her to kill Orin as a offering to Lord Bhaal. Desperately needing Sarevok's approval and wanting to become Bhaal's chosen, Helena attacked Orin when she was only seven years old, but Orin retaliated and killed Helena instead. Helena's corpse was then put on display in Orin's room.
 
-With this information it is possible to prevent Orin from killing whomever she [kidnapped](https://bg3.wiki/wiki/Rescue_Orin%27s_Victim), without passing any ability checks.
+With this information it is possible to prevent Orin from killing whomever she [kidnapped](../quests/rescue-orins-victim.md), without passing any ability checks.
 
 ## Speak with Dead
 
-Helena can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Helena can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [3]
 
@@ -209,6 +209,6 @@ Helena can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_
 
 ## Notes and references
 
-1. ↑ While Helena is listed as human on her character sheet, a [memoir](https://bg3.wiki/wiki/A_page_from_Sarevok%27s_book) written by [Sarevok Anchev](https://bg3.wiki/wiki/Sarevok_Anchev) describes her as a "shapeshifting beauty", implying that she, like Orin, was a changeling or part doppelganger.
-2. ↑ From [A page from Sarevok's book](https://bg3.wiki/wiki/A_page_from_Sarevok%27s_book)
+1. ↑ While Helena is listed as human on her character sheet, a [memoir](../items/books/a-page-from-sarevoks-book.md) written by [Sarevok Anchev](sarevok-anchev.md) describes her as a "shapeshifting beauty", implying that she, like Orin, was a changeling or part doppelganger.
+2. ↑ From [A page from Sarevok's book](../items/books/a-page-from-sarevoks-book.md)
 3. ↑ Dialogue file: [Act3/LowerCity/BhaalTemple/LOW_BhaalTemple_OrinsMother_Dead](https://dialog.moxifer.com/dialog/Act3/LowerCity/BhaalTemple/LOW_BhaalTemple_OrinsMother_Dead.html)

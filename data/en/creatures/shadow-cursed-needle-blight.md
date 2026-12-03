@@ -26,15 +26,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Plant](https://bg3.wiki/wiki/Plant)
+[Plant](../races/plant.md)
 
 ### Race
 
-[Blight](https://bg3.wiki/wiki/Blight_(race))
+[Blight](blight-race.md)
 
 - Balanced
 - Explorer
@@ -80,10 +80,10 @@ wiki_categories:
 
 ## Features
 
-- [**Needle Burst**](https://bg3.wiki/wiki/Needle_Burst_(passive_feature))Explode in a [Needle Burst](https://bg3.wiki/wiki/Needle_Burst) upon dying.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Perfect Sentry**](https://bg3.wiki/wiki/Perfect_Sentry)Cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Needle Burst**](../features/passive/needle-burst-passive-feature.md)Explode in a [Needle Burst](../features/actions/needle-burst.md) upon dying.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Perfect Sentry**](../features/passive/perfect-sentry.md)Cannot be [surprised](../conditions/surprised.md).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
 
@@ -125,10 +125,10 @@ wiki_categories:
 
 ## Features
 
-- [**Needle Burst**](https://bg3.wiki/wiki/Needle_Burst_(passive_feature))Explode in a [Needle Burst](https://bg3.wiki/wiki/Needle_Burst) upon dying.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Perfect Sentry**](https://bg3.wiki/wiki/Perfect_Sentry)Cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Needle Burst**](../features/passive/needle-burst-passive-feature.md)Explode in a [Needle Burst](../features/actions/needle-burst.md) upon dying.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Perfect Sentry**](../features/passive/perfect-sentry.md)Cannot be [surprised](../conditions/surprised.md).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -170,11 +170,11 @@ wiki_categories:
 
 ## Features
 
-- [**Sprouting Necrosis**](https://bg3.wiki/wiki/Sprouting_Necrosis)At the end of its turns, [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines) will sprout at this creature's feet.
-- [**Needle Burst**](https://bg3.wiki/wiki/Needle_Burst_(passive_feature))Explode in a [Needle Burst](https://bg3.wiki/wiki/Needle_Burst) upon dying.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Perfect Sentry**](https://bg3.wiki/wiki/Perfect_Sentry)Cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Sprouting Necrosis**](../features/passive/sprouting-necrosis.md)At the end of its turns, [Shadow-Cursed Vines](../core-rules/surfaces/shadow-cursed-vines.md) will sprout at this creature's feet.
+- [**Needle Burst**](../features/passive/needle-burst-passive-feature.md)Explode in a [Needle Burst](../features/actions/needle-burst.md) upon dying.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Perfect Sentry**](../features/passive/perfect-sentry.md)Cannot be [surprised](../conditions/surprised.md).
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -194,28 +194,28 @@ wiki_categories:
 
 `Monster_Blight`
 
-**Shadow-Cursed Needle Blights** are [blight](https://bg3.wiki/wiki/Blight_(race)) creatures on the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Shadow-Cursed Needle Blights** are [blight](blight-race.md) creatures on the [Ruined Battlefield](../locations/ruined-battlefield.md) in [Act Two](../quests/acts/act-two.md).
 
 ## Overview
 
-Needle Blights, like their brethren [Shadow-Cursed Vine Blights](https://bg3.wiki/wiki/Shadow-Cursed_Vine_Blight) and the [Shadow-Cursed Shambling Mound](https://bg3.wiki/wiki/Shadow-Cursed_Shambling_Mound), conceal themselves within the surrounding vegetation to ambush passersby. Party members must pass a DC 30 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) to spot these ambush parties and avoid being surprised.
+Needle Blights, like their brethren [Shadow-Cursed Vine Blights](shadow-cursed-vine-blight.md) and the [Shadow-Cursed Shambling Mound](shadow-cursed-shambling-mound.md), conceal themselves within the surrounding vegetation to ambush passersby. Party members must pass a DC 30 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) to spot these ambush parties and avoid being surprised.
 
 Needle Blights are small, fragile, and numerous, acting as frontline enemies during their encounters. Their [Needle Burst](https://bg3.wiki/wiki/Needle_Burst_(Passive_Feature)) on death can chain together if many blights are caught in the radius, dealing massive damage to enemies and allies alike.
 
-They apply [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines_(condition)) to the terrain surrounding their corpse on death.
+They apply [Shadow-Cursed Vines](../conditions/shadow-cursed-vines-condition.md) to the terrain surrounding their corpse on death.
 
 ## Combat
 
 ### Attacks and actions
 
-[Needle Burst](https://bg3.wiki/wiki/Needle_Burst)
+[Needle Burst](../features/actions/needle-burst.md)
 
 Explode in a barrage of needles.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 4 m (13 ft) Radius
 
-[Needles](https://bg3.wiki/wiki/Needles) (Action)
+[Needles](../features/actions/needles.md) (Action)
 
 Expel the needles from your body towards a creature.
 
@@ -225,14 +225,14 @@ Expel the needles from your body towards a creature.
 
 Shadow-Cursed Needle Blights are immune to the following conditions:
 
-- All conditions under [Blinded](https://bg3.wiki/wiki/Blinded_(status_group))
-- [Bleeding](https://bg3.wiki/wiki/Bleeding)
-- [Difficult Terrain: Vines](https://bg3.wiki/wiki/Difficult_Terrain:_Vines)
-- [Entangled](https://bg3.wiki/wiki/Entangled)
-- [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds)
-- [Shadow-Cursed Vines](https://bg3.wiki/wiki/Shadow-Cursed_Vines_(condition))
+- All conditions under [Blinded](../conditions/technical/blinded-status-group.md)
+- [Bleeding](../conditions/bleeding.md)
+- [Difficult Terrain: Vines](../conditions/difficult-terrain-vines.md)
+- [Entangled](../conditions/entangled.md)
+- [Gaping Wounds](../conditions/gaping-wounds.md)
+- [Shadow-Cursed Vines](../conditions/shadow-cursed-vines-condition.md)
 
 ### Loot
 
-- [Shadowroot Sac](https://bg3.wiki/wiki/Shadowroot_Sac)
-- [Wood Bark](https://bg3.wiki/wiki/Wood_Bark)
+- [Shadowroot Sac](../items/other/shadowroot-sac.md)
+- [Wood Bark](../items/other/wood-bark.md)

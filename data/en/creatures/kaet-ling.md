@@ -36,15 +36,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Female
 
 `BG_Commoner`
 
-**Kaet Ling** is a human merchant who can be found negotiating with [Trader Djingo](https://bg3.wiki/wiki/Djingo) in the Grey Harbour Docks during Act Three.
+**Kaet Ling** is a human merchant who can be found negotiating with [Trader Djingo](djingo.md) in the Grey Harbour Docks during Act Three.
 
 > “ My father always told me, 'Kaet, commerce is like warfare. Fight for it like your life's at stake'. „
 
@@ -222,7 +222,7 @@ Female
 
 Kaet Ling can be encountered haggling with Djingo in an attempt to purchase saltpetre, a chemical used to make explosives for the upcoming fight. Kaet knows the upcoming fights will require war materials and is hoping to make a profit.
 
-Kaet's [attitude](https://bg3.wiki/wiki/Attitude) towards the party changes depending on the outcome of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses).
+Kaet's [attitude](../core-rules/attitude.md) towards the party changes depending on the outcome of [Stop the Presses](../quests/stop-the-presses.md).
 
 ## Idle banter
 

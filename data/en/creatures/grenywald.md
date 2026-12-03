@@ -36,25 +36,25 @@ Male
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -112,8 +112,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -167,8 +167,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -222,8 +222,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -247,7 +247,7 @@ Male
 
 `HAV_Survivor`
 
-**Harper Grenywald** is a [human](https://bg3.wiki/wiki/Human) [ranger](https://bg3.wiki/wiki/Ranger) and [Harper](https://bg3.wiki/wiki/Harper). Depending on if one of the original Harper allies are dead, he can take their place and help the party during the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers) and be a potential ally during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain).
+**Harper Grenywald** is a [human](../races/human.md) [ranger](../classes/ranger.md) and [Harper](https://bg3.wiki/wiki/Harper). Depending on if one of the original Harper allies are dead, he can take their place and help the party during the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md) and be a potential ally during [Confront the Elder Brain](../quests/confront-the-elder-brain.md).
 
 > “ I hope... I hope we get a chance to see to the dead. „
 
@@ -259,25 +259,25 @@ Male
 
 #### Assault Moonrise Towers
 
-If [Isobel](https://bg3.wiki/wiki/Isobel) is saved, and the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), Grenywald takes the place of one of the original [Harper](https://bg3.wiki/wiki/Harper) allies (either [Antony](https://bg3.wiki/wiki/Antony), [Essius](https://bg3.wiki/wiki/Essius), [Lymn](https://bg3.wiki/wiki/Lymn), or [Naysa](https://bg3.wiki/wiki/Naysa)) as a failsafe in the event that one the latter has been killed before the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers). Speaking with Grenywald lets him awkwardly compliment the player character.[1]
+If [Isobel](isobel.md) is saved, and the [Nightsong](aylin.md) is freed from her cage and heads for [Moonrise Towers](../locations/moonrise-towers.md), Grenywald takes the place of one of the original [Harper](https://bg3.wiki/wiki/Harper) allies (either [Antony](antony.md), [Essius](essius.md), [Lymn](lymn.md), or [Naysa](naysa.md)) as a failsafe in the event that one the latter has been killed before the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md). Speaking with Grenywald lets him awkwardly compliment the player character.[1]
 
 If he survives the fight, he guards the first floor of Moonrise Towers with the remaining Harpers.[2]
 
 ### Act Three
 
-If Grenywald survives Moonrise Towers, he can be summoned as an ally through the [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) variant [Silver Harp Squadron](https://bg3.wiki/wiki/Silver_Harp_Squadron), if [The High Harper](https://bg3.wiki/wiki/The_High_Harper) is completed with [Minsc](https://bg3.wiki/wiki/Minsc) alive, and either Antony, Naysa, or Lymn being dead.
+If Grenywald survives Moonrise Towers, he can be summoned as an ally through the [Gather Your Allies](../features/actions/gather-your-allies-class-action.md) variant [Silver Harp Squadron](../features/actions/silver-harp-squadron.md), if [The High Harper](../quests/the-high-harper.md) is completed with [Minsc](minsc.md) alive, and either Antony, Naysa, or Lymn being dead.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -287,24 +287,24 @@ Make a ranged attack with your equipped weapon.
 
 ### Items (Act 3)
 
-- [Arrow of Lightning](https://bg3.wiki/wiki/Arrow_of_Lightning)[5]
+- [Arrow of Lightning](../items/consumables/arrow-of-lightning.md)[5]
 
 ## Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)[6]
-- [Longbow](https://bg3.wiki/wiki/Longbow)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)[6]
+- [Longbow](../equipment/weapons/longbow.md)
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Confront the Elder Brain](../quests/confront-the-elder-brain.md)
 
 ## Notes and references
 
 1. ↑ *"Ilmater's ashes, but I hope you're half the fighter you look."* - Grenywald<br>The player character then proceeds to raise an eyebrow in confusion, unsure of whether or not it was a compliment.
-2. ↑ If killed during the Assault on Moonrise Towers, a replacement Harper failsafe (either [Lanni](https://bg3.wiki/wiki/Lanni) or [Olys](https://bg3.wiki/wiki/Olys)), or a generic Harper Archer takes his place as a [Silver Harp Squadron](https://bg3.wiki/wiki/Silver_Harp_Squadron) summon.
-3. ↑ Grenywald has four level 1 [spell slots](https://bg3.wiki/wiki/Spell_Slot), and two level 2 spell slots, despite having no spell to cast.
-4. ↑ Unlike the original Harper allies, who are unable to attack twice during a turn despite having the [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) feature, Grenywald is not affected by this bug.
-5. ↑ When summoned during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain), Grenywald has an unlimited [Arrow of Lightning](https://bg3.wiki/wiki/Arrow_of_Lightning) supply to use.
-6. ↑ Grenywald has a [Harp-Shaped Pin](https://bg3.wiki/wiki/Harp-Shaped_Pin) pinned on his chest.
+2. ↑ If killed during the Assault on Moonrise Towers, a replacement Harper failsafe (either [Lanni](lanni.md) or [Olys](olys.md)), or a generic Harper Archer takes his place as a [Silver Harp Squadron](../features/actions/silver-harp-squadron.md) summon.
+3. ↑ Grenywald has four level 1 [spell slots](../spells/spells.md), and two level 2 spell slots, despite having no spell to cast.
+4. ↑ Unlike the original Harper allies, who are unable to attack twice during a turn despite having the [Extra Attack](../features/passive/extra-attack.md) feature, Grenywald is not affected by this bug.
+5. ↑ When summoned during [Confront the Elder Brain](../quests/confront-the-elder-brain.md), Grenywald has an unlimited [Arrow of Lightning](../items/consumables/arrow-of-lightning.md) supply to use.
+6. ↑ Grenywald has a [Harp-Shaped Pin](../items/other/harp-shaped-pin.md) pinned on his chest.

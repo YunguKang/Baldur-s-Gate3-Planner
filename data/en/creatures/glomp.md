@@ -36,29 +36,29 @@ Male
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Brawler](https://bg3.wiki/wiki/Goblin_Brawler)
+[Goblin Brawler](goblin-brawler.md)
 
 - Balanced
 - Explorer
@@ -113,8 +113,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -164,8 +164,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -215,9 +215,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
 
 ## Honour Difficulty Stats
 
@@ -267,9 +267,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
 
 ## Technical
 
@@ -293,7 +293,7 @@ Male
 
 `GOB_AftermathTrader`
 
-**Glomp the looter** scavenges the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Glomp the looter** scavenges the [Goblin Camp](../locations/goblin-camp.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Didn't expect to see you grubbing around here in the muck and the leftovers. „
 
@@ -303,7 +303,7 @@ Male
 
 ### Act One
 
-Glomp loots the Goblin Camp after everyone departs for [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). Tasked with ensuring valuables are not left behind, Glomp claims scavenger's rights on the area, but is willing to trade. Functionally, Glomp replaces [Grat the Trader](https://bg3.wiki/wiki/Grat), though he carries a smaller selection.
+Glomp loots the Goblin Camp after everyone departs for [Moonrise Towers](../locations/moonrise-towers.md). Tasked with ensuring valuables are not left behind, Glomp claims scavenger's rights on the area, but is willing to trade. Functionally, Glomp replaces [Grat the Trader](grat.md), though he carries a smaller selection.
 
 ## Store
 
@@ -311,8 +311,8 @@ Glomp loots the Goblin Camp after everyone departs for [Moonrise Towers](https:/
 
 *Corresponds to `GOB_AftermathTrader`*
 
-- [Greatclub +1](https://bg3.wiki/wiki/Greatclub_%2B1)
-- [Greatsword +1](https://bg3.wiki/wiki/Greatsword_%2B1)
-- [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
-- [Potion of Healing](https://bg3.wiki/wiki/Potion_of_Healing)
-- [War Pick +1](https://bg3.wiki/wiki/War_Pick_%2B1)
+- [Greatclub +1](../equipment/weapons/greatclub-plus-1.md)
+- [Greatsword +1](../equipment/weapons/greatsword-plus-1.md)
+- [Longbow +1](../equipment/weapons/longbow-plus-1.md)
+- [Potion of Healing](../items/consumables/potion-of-healing.md)
+- [War Pick +1](../equipment/weapons/war-pick-plus-1.md)

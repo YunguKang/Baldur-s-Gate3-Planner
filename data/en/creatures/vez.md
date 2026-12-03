@@ -36,25 +36,25 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Brawler](https://bg3.wiki/wiki/Goblin_Brawler)
+[Goblin Brawler](goblin-brawler.md)
 
 - Balanced
 - Explorer
@@ -109,8 +109,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -160,8 +160,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -211,9 +211,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -263,9 +263,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -289,7 +289,7 @@ Female
 
 `GOB_Goblin_Generic`
 
-**Brawler Vez** is a goblin in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) in [Act Two](https://bg3.wiki/wiki/Act_Two). She stands next to [Kansif](https://bg3.wiki/wiki/Kansif) and [Warrior Gronag](https://bg3.wiki/wiki/Gronag), if they are led there by [Sharp-Eye Lora](https://bg3.wiki/wiki/Lora_(goblin)).
+**Brawler Vez** is a goblin in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) in [Act Two](../quests/acts/act-two.md). She stands next to [Kansif](kansif.md) and [Warrior Gronag](gronag.md), if they are led there by [Sharp-Eye Lora](lora-goblin.md).
 
 > “ Didn't figure something as big and ugly as you for a coward. „
 
@@ -299,39 +299,39 @@ Female
 
 ### Act Two
 
-Vez accompanies the party if they decide to be escorted by [Kar'niss](https://bg3.wiki/wiki/Kar%27niss) to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). If not, she later journeys to Moonrise Towers and stands next to Gronag and Lora.
+Vez accompanies the party if they decide to be escorted by [Kar'niss](karniss.md) to [Moonrise Towers](../locations/moonrise-towers.md). If not, she later journeys to Moonrise Towers and stands next to Gronag and Lora.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire)
+[Throw](../features/actions/throw.md) (Action) – [Alchemist's Fire](../items/consumables/alchemists-fire.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb)
+[Throw](../features/actions/throw.md) (Action) – [Smokepowder Bomb](../items/consumables/smokepowder-bomb.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -339,28 +339,28 @@ Throws a sharp stone at a foe.
 
 ### Allies
 
-- [Bedi](https://bg3.wiki/wiki/Bedi)
-- [Kansif](https://bg3.wiki/wiki/Kansif)
-- [Kar'niss](https://bg3.wiki/wiki/Kar%27niss)
-- [Sharp-Eye Lora](https://bg3.wiki/wiki/Lora_(goblin))
-- [Warrior Gronag](https://bg3.wiki/wiki/Gronag)
+- [Bedi](bedi.md)
+- [Kansif](kansif.md)
+- [Kar'niss](karniss.md)
+- [Sharp-Eye Lora](lora-goblin.md)
+- [Warrior Gronag](gronag.md)
 
 ### Loot
 
-- [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire) (if unused)
-- [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
-- [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb) (if unused)
-- [Torch](https://bg3.wiki/wiki/Torch)
+- [Alchemist's Fire](../items/consumables/alchemists-fire.md) (if unused)
+- [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
+- [Smokepowder Bomb](../items/consumables/smokepowder-bomb.md) (if unused)
+- [Torch](../equipment/weapons/torch.md)
 
 ## Related quests
 
-- [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy)
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Seek Protection from the Shadow Curse](https://bg3.wiki/wiki/Seek_Protection_from_the_Shadow_Curse)
+- [Follow the Convoy](../quests/follow-the-convoy.md)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Seek Protection from the Shadow Curse](../quests/seek-protection-from-the-shadow-curse.md)
 
 ## Idle banter
 
-While waiting for [Kar'niss](https://bg3.wiki/wiki/Kar%27niss), Lora banters with Brawler Vez.
+While waiting for [Kar'niss](karniss.md), Lora banters with Brawler Vez.
 
 [1]
 

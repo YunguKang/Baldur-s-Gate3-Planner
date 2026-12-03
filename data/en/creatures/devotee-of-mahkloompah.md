@@ -28,15 +28,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 - Balanced
 - Explorer
@@ -86,15 +86,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Invigorating Fanaticism**](https://bg3.wiki/wiki/Invigorating_Fanaticism)[Resistance](https://bg3.wiki/wiki/Resistance) to all physical damage, and possibly inflicts [Bleeding](https://bg3.wiki/wiki/Bleeding) upon hitting a target.
+- [**Invigorating Fanaticism**](../conditions/invigorating-fanaticism.md)[Resistance](../core-rules/resistances.md) to all physical damage, and possibly inflicts [Bleeding](../conditions/bleeding.md) upon hitting a target.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scenting Blood**](https://bg3.wiki/wiki/Scenting_Blood)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
-- [**Sharpshooter: All In**](https://bg3.wiki/wiki/Sharpshooter:_All_In)Ranged weapon attacks with weapons you are [proficient](https://bg3.wiki/wiki/Proficiency) with have a -5 penalty to their [attack roll](https://bg3.wiki/wiki/Attack_roll), but deal an additional 10 damage.
-- [**Sharpshooter: Low Ground**](https://bg3.wiki/wiki/Sharpshooter:_Low_Ground)Your ranged weapon attacks do not receive penalties from [High Ground Rules](https://bg3.wiki/wiki/High_Ground_Rules).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scenting Blood**](../features/passive/scenting-blood.md)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
+- [**Sharpshooter: All In**](../features/passive/sharpshooter-all-in.md)Ranged weapon attacks with weapons you are [proficient](../core-rules/proficiency.md) with have a -5 penalty to their [attack roll](../core-rules/attacks.md), but deal an additional 10 damage.
+- [**Sharpshooter: Low Ground**](../features/passive/sharpshooter-low-ground.md)Your ranged weapon attacks do not receive penalties from [High Ground Rules](../core-rules/high-ground-rules.md).
 
 ## Explorer Difficulty Stats
 
@@ -140,15 +140,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Invigorating Fanaticism**](https://bg3.wiki/wiki/Invigorating_Fanaticism)[Resistance](https://bg3.wiki/wiki/Resistance) to all physical damage, and possibly inflicts [Bleeding](https://bg3.wiki/wiki/Bleeding) upon hitting a target.
+- [**Invigorating Fanaticism**](../conditions/invigorating-fanaticism.md)[Resistance](../core-rules/resistances.md) to all physical damage, and possibly inflicts [Bleeding](../conditions/bleeding.md) upon hitting a target.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scenting Blood**](https://bg3.wiki/wiki/Scenting_Blood)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
-- [**Sharpshooter: All In**](https://bg3.wiki/wiki/Sharpshooter:_All_In)Ranged weapon attacks with weapons you are [proficient](https://bg3.wiki/wiki/Proficiency) with have a -5 penalty to their [attack roll](https://bg3.wiki/wiki/Attack_roll), but deal an additional 10 damage.
-- [**Sharpshooter: Low Ground**](https://bg3.wiki/wiki/Sharpshooter:_Low_Ground)Your ranged weapon attacks do not receive penalties from [High Ground Rules](https://bg3.wiki/wiki/High_Ground_Rules).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scenting Blood**](../features/passive/scenting-blood.md)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
+- [**Sharpshooter: All In**](../features/passive/sharpshooter-all-in.md)Ranged weapon attacks with weapons you are [proficient](../core-rules/proficiency.md) with have a -5 penalty to their [attack roll](../core-rules/attacks.md), but deal an additional 10 damage.
+- [**Sharpshooter: Low Ground**](../features/passive/sharpshooter-low-ground.md)Your ranged weapon attacks do not receive penalties from [High Ground Rules](../core-rules/high-ground-rules.md).
 
 ## Tactician Difficulty Stats
 
@@ -194,15 +194,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**Invigorating Fanaticism**](https://bg3.wiki/wiki/Invigorating_Fanaticism)[Resistance](https://bg3.wiki/wiki/Resistance) to all physical damage, and possibly inflicts [Bleeding](https://bg3.wiki/wiki/Bleeding) upon hitting a target.
+- [**Invigorating Fanaticism**](../conditions/invigorating-fanaticism.md)[Resistance](../core-rules/resistances.md) to all physical damage, and possibly inflicts [Bleeding](../conditions/bleeding.md) upon hitting a target.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scenting Blood**](https://bg3.wiki/wiki/Scenting_Blood)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
-- [**Sharpshooter: All In**](https://bg3.wiki/wiki/Sharpshooter:_All_In)Ranged weapon attacks with weapons you are [proficient](https://bg3.wiki/wiki/Proficiency) with have a -5 penalty to their [attack roll](https://bg3.wiki/wiki/Attack_roll), but deal an additional 10 damage.
-- [**Sharpshooter: Low Ground**](https://bg3.wiki/wiki/Sharpshooter:_Low_Ground)Your ranged weapon attacks do not receive penalties from [High Ground Rules](https://bg3.wiki/wiki/High_Ground_Rules).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scenting Blood**](../features/passive/scenting-blood.md)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
+- [**Sharpshooter: All In**](../features/passive/sharpshooter-all-in.md)Ranged weapon attacks with weapons you are [proficient](../core-rules/proficiency.md) with have a -5 penalty to their [attack roll](../core-rules/attacks.md), but deal an additional 10 damage.
+- [**Sharpshooter: Low Ground**](../features/passive/sharpshooter-low-ground.md)Your ranged weapon attacks do not receive penalties from [High Ground Rules](../core-rules/high-ground-rules.md).
 
 ## Technical
 
@@ -248,41 +248,41 @@ wiki_categories:
 
 `Monster_Sahuagin`
 
-The **Devotee of Mahkloompah** is a special [Sahuagin Hunter](https://bg3.wiki/wiki/Sahuagin_Hunter) that can be summoned from [Kuo-Toa Acolytes](https://bg3.wiki/wiki/Kuo-Toa_Acolytes) during during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain).
+The **Devotee of Mahkloompah** is a special [Sahuagin Hunter](sahuagin-hunter.md) that can be summoned from [Kuo-Toa Acolytes](../features/actions/kuo-toa-acolytes.md) during during [Confront the Elder Brain](../quests/confront-the-elder-brain.md).
 
 ## Involvement
 
-In order to summon them, the party must kill [BOOOAL](https://bg3.wiki/wiki/BOOOAL), which reveals that he is not a god and frightens the [Kuo-Toa](https://bg3.wiki/wiki/Kuo-Toa_(creature)) into declaring the current party member "Mahkloompah", their new god. The player character must then order the Kuo-toa to raise an army for the party.
+In order to summon them, the party must kill [BOOOAL](boooal.md), which reveals that he is not a god and frightens the [Kuo-Toa](kuo-toa-creature.md) into declaring the current party member "Mahkloompah", their new god. The player character must then order the Kuo-toa to raise an army for the party.
 
 ## Combat
 
 ### Attacks and actions
 
-[Blood Frenzy](https://bg3.wiki/wiki/Blood_Frenzy) (Bonus Action)
+[Blood Frenzy](../features/actions/blood-frenzy.md) (Bonus Action)
 
-The scent of blood sends the sahuagin into a [Blood-Scent Frenzy](https://bg3.wiki/wiki/Blood-Scent_Frenzy)!
+The scent of blood sends the sahuagin into a [Blood-Scent Frenzy](../conditions/blood-scent-frenzy.md)!
 
-[Blood-Scent Frenzy](https://bg3.wiki/wiki/Blood-Scent_Frenzy) grants the sahuagin [Advantage](https://bg3.wiki/wiki/Advantage) on melee [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against any target that doesn't have all of its [hit points](https://bg3.wiki/wiki/Hit_Points), provided it's not a construct, an ooze, a plant or an elemental.
+[Blood-Scent Frenzy](../conditions/blood-scent-frenzy.md) grants the sahuagin [Advantage](../core-rules/advantage.md) on melee [Attack Rolls](../core-rules/attacks.md) against any target that doesn't have all of its [hit points](../core-rules/hit-points.md), provided it's not a construct, an ooze, a plant or an elemental.
 
 - Range: 12 m (40 ft)
 - Recharge: Per turn
 
-[Claws](https://bg3.wiki/wiki/Claws_(action)) (Action)
+[Claws](../features/actions/claws-action.md) (Action)
 
 Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Net](https://bg3.wiki/wiki/Net) (Action)
+[Net](../features/actions/net.md) (Action)
 
-Throw a net to [Ensnare](https://bg3.wiki/wiki/Ensnared_(Net)) your target.
+Throw a net to [Ensnare](../conditions/ensnared-net.md) your target.
 
-[Helping](https://bg3.wiki/wiki/Help) the target frees them from the net.
+[Helping](../features/actions/help.md) the target frees them from the net.
 
 - Range: 8 m (27 ft)
 - Recharge: Per combat
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow +1](../equipment/weapons/longbow-plus-1.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -290,5 +290,5 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Clamshell](https://bg3.wiki/wiki/Clamshell)
-- [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
+- [Clamshell](../items/other/clamshell.md)
+- [Longbow +1](../equipment/weapons/longbow-plus-1.md)

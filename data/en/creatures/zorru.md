@@ -40,29 +40,29 @@ Male
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -116,9 +116,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -168,9 +168,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -220,9 +220,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -246,7 +246,7 @@ Male
 
 `DEN_Refugee`
 
-**Zorru** is one of the tiefling refugees seeking shelter at the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One). Originally out on a scouting mission with [Yul](https://bg3.wiki/wiki/Yul), he encountered a [githyanki](https://bg3.wiki/wiki/Githyanki) patrol on the [Risen Road](https://bg3.wiki/wiki/Risen_Road) before fleeing back to the grove.
+**Zorru** is one of the tiefling refugees seeking shelter at the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md). Originally out on a scouting mission with [Yul](yul.md), he encountered a [githyanki](../races/githyanki.md) patrol on the [Risen Road](../locations/the-risen-road.md) before fleeing back to the grove.
 
 > “ We were s-scouting the road to Baldur's Gate. It saw us 'fore we saw it. Jammed its blade through Yul's belly, straight to the other side. And I just... I just ran. „
 
@@ -262,19 +262,19 @@ He has grown to fear githyanki after watching one gut his friend.
 
 ### Act One
 
-When [Nymessa](https://bg3.wiki/wiki/Nymessa) and [Damays](https://bg3.wiki/wiki/Damays) guard a captured [Lae'zel](https://bg3.wiki/wiki/Lae%27zel), they comment that Zorru was right to describe the gith as *"Yellow as a toad, and twice as ugly"* and that one of them killed his squad. Upon arrival at the Grove, if [Zaki](https://bg3.wiki/wiki/Zaki) sees Lae'zel, she comments Lae'zel is one of the toad-people Zorru saw. Either interaction may lead to Lae'zel insisting on finding and questioning Zorru about the gith he saw, with the hopes of finding their [Crèche](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) and curing the party of their tadpoles.
+When [Nymessa](nymessa.md) and [Damays](damays.md) guard a captured [Lae'zel](laezel.md), they comment that Zorru was right to describe the gith as *"Yellow as a toad, and twice as ugly"* and that one of them killed his squad. Upon arrival at the Grove, if [Zaki](zaki.md) sees Lae'zel, she comments Lae'zel is one of the toad-people Zorru saw. Either interaction may lead to Lae'zel insisting on finding and questioning Zorru about the gith he saw, with the hopes of finding their [Crèche](../locations/creche-yllek.md) and curing the party of their tadpoles.
 
-Zorru is in [The Hollow](https://bg3.wiki/wiki/The_Hollow), next to the storage hut. If Lae'zel is present, he questions her presence, and Lae'zel orders Zorru to bow. If the player character allows this to happen, approval is gained with Lae'zel and lost with [Shadowheart](https://bg3.wiki/wiki/Shadowheart). If Zorru is not made to bow, Shadowheart gains approval instead, and Lae'zel gains disapproval.
+Zorru is in [The Hollow](../locations/the-hollow.md), next to the storage hut. If Lae'zel is present, he questions her presence, and Lae'zel orders Zorru to bow. If the player character allows this to happen, approval is gained with Lae'zel and lost with [Shadowheart](shadowheart.md). If Zorru is not made to bow, Shadowheart gains approval instead, and Lae'zel gains disapproval.
 
-The player character can question Zorru over the whereabouts of the [Githyanki Crèche](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek), which results in his giving information that updates the map with a marker. This advances [Find the Githyanki Crèche](https://bg3.wiki/wiki/Find_the_Githyanki_Cr%C3%A8che).
+The player character can question Zorru over the whereabouts of the [Githyanki Crèche](../locations/creche-yllek.md), which results in his giving information that updates the map with a marker. This advances [Find the Githyanki Crèche](../quests/find-the-githyanki-creche.md).
 
-When the party approach the Mountain Pass, they can encounter the corpse of [Yul](https://bg3.wiki/wiki/Yul), Zorru's friend and fellow scout. Using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) reveals that Zorru left Yul to die. If [Wyll](https://bg3.wiki/wiki/Wyll) is in the party, he calls Zorru a coward.
+When the party approach the Mountain Pass, they can encounter the corpse of [Yul](yul.md), Zorru's friend and fellow scout. Using [Speak with Dead](../spells/level-3/speak-with-dead.md) reveals that Zorru left Yul to die. If [Wyll](wyll.md) is in the party, he calls Zorru a coward.
 
-After defeating all three [goblin leaders](https://bg3.wiki/wiki/Defeat_the_Goblins), Zorru leaves the Grove before most of the tiefling refugees, and travels to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) on his own.
+After defeating all three [goblin leaders](../quests/defeat-the-goblins.md), Zorru leaves the Grove before most of the tiefling refugees, and travels to [Baldur's Gate](../locations/baldurs-gate.md) on his own.
 
 ### Act Three
 
-If he survives to Act Three, Zorru is with several other tieflings in the refugee camp near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn), within [Rivington](https://bg3.wiki/wiki/Rivington). His dialogue with [Cerys](https://bg3.wiki/wiki/Cerys), [Bex](https://bg3.wiki/wiki/Bex), or [Danis](https://bg3.wiki/wiki/Danis) reveals he miraculously made it to the city all on his own, but had some close calls with [Absolutist](https://bg3.wiki/wiki/Cult_of_the_Absolute) cultists on the way there; nevertheless, he acquiesces that he did not have it as hard as the rest of the remaining refugees.[2]
+If he survives to Act Three, Zorru is with several other tieflings in the refugee camp near the [Requisitioned Barn](../locations/requisitioned-barn.md), within [Rivington](../locations/rivington.md). His dialogue with [Cerys](cerys.md), [Bex](bex.md), or [Danis](danis.md) reveals he miraculously made it to the city all on his own, but had some close calls with [Absolutist](../unsorted/absolute.md) cultists on the way there; nevertheless, he acquiesces that he did not have it as hard as the rest of the remaining refugees.[2]
 
 Despite his own cowardice, he despises Zevlor for failing to act under pressure during the attack by Absolute Cultists.[3] Depending on the player character's conversation with him, he may change his point of view to understand Zevlor tried his best in an untenable situation.[4]
 
@@ -282,7 +282,7 @@ Despite his own cowardice, he despises Zevlor for failing to act under pressure 
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -290,9 +290,9 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Longbow](https://bg3.wiki/wiki/Longbow)
-- [Storage Key (Emerald Grove)](https://bg3.wiki/wiki/Storage_Key_(Emerald_Grove))
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Longbow](../equipment/weapons/longbow.md)
+- [Storage Key (Emerald Grove)](../items/other/storage-key-emerald-grove.md)
 
 ## Companion approval
 
@@ -338,9 +338,9 @@ Talking to Lae'zel after the interrogation (Some options vary depending on who d
 
 ## Related quests
 
-- [Find the Githyanki Crèche](https://bg3.wiki/wiki/Find_the_Githyanki_Cr%C3%A8che)
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Find the Githyanki Crèche](../quests/find-the-githyanki-creche.md)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## References
 

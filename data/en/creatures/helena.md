@@ -20,7 +20,7 @@ wiki_categories:
 
 # Helena
 
-> Not to be confused with [Helena Anchev](https://bg3.wiki/wiki/Helena_Anchev)
+> Not to be confused with [Helena Anchev](helena-anchev.md)
 
 ## Fist Helena
 
@@ -38,21 +38,21 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -60,7 +60,7 @@ Female
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -118,11 +118,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -176,11 +176,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -234,11 +234,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -262,7 +262,7 @@ Female
 
 `HAV_Survivor`
 
-**Fist Helena** is a [rock gnome](https://bg3.wiki/wiki/Rock_gnome) [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) in [Act Two](https://bg3.wiki/wiki/Act_Two). She can help the party during the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers).
+**Fist Helena** is a [rock gnome](https://bg3.wiki/wiki/Rock_gnome) [Flaming Fist](../lore/flaming-fist.md) in [Act Two](../quests/acts/act-two.md). She can help the party during the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md).
 
 > “ Taking on a tower with no siege engines. Wonderful. „
 
@@ -272,17 +272,17 @@ Female
 
 ### Act Two
 
-If [Isobel](https://bg3.wiki/wiki/Isobel) is saved at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), and the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), Helena, along with the Flaming Fists [Hadenwell](https://bg3.wiki/wiki/Hadenwell), [Nipawa](https://bg3.wiki/wiki/Nipawa), [Rhed](https://bg3.wiki/wiki/Rhed) and [Ulthred](https://bg3.wiki/wiki/Ulthred) survive the first assault and assist the party in the remaining battle against the [Absolute](https://bg3.wiki/wiki/Absolute) forces.[2] but she nevertheless acquiesces by making a wry remark about how [Jaheira](https://bg3.wiki/wiki/Jaheira) could help them turn the odds anyway.[3]
+If [Isobel](isobel.md) is saved at the [Last Light Inn](../locations/last-light-inn.md), and the [Nightsong](aylin.md) is freed from her cage and heads for [Moonrise Towers](../locations/moonrise-towers.md), Helena, along with the Flaming Fists [Hadenwell](hadenwell.md), [Nipawa](nipawa.md), [Rhed](rhed.md) and [Ulthred](ulthred.md) survive the first assault and assist the party in the remaining battle against the [Absolute](../unsorted/absolute.md) forces.[2] but she nevertheless acquiesces by making a wry remark about how [Jaheira](jaheira.md) could help them turn the odds anyway.[3]
 
-After the battle, provided she survives, she and the remaining Fists scout the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) and enter a second battle against the Myrkulites [Duckie Verish](https://bg3.wiki/wiki/Duckie_Verish), [Sarabayle](https://bg3.wiki/wiki/Sarabayle), and [Willinx Jindlebee](https://bg3.wiki/wiki/Willinx_Jindlebee), as well as a [Death Shepherd](https://bg3.wiki/wiki/Death_Shepherd) and a horde of [Necromites](https://bg3.wiki/wiki/Necromite). The party can assist the Fists in this optional battle. If the Fists survive, they guard the prison until [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) is defeated.
+After the battle, provided she survives, she and the remaining Fists scout the [Moonrise Towers Prison](../locations/moonrise-towers-prison.md) and enter a second battle against the Myrkulites [Duckie Verish](duckie-verish.md), [Sarabayle](sarabayle.md), and [Willinx Jindlebee](willinx-jindlebee.md), as well as a [Death Shepherd](death-shepherd.md) and a horde of [Necromites](necromite.md). The party can assist the Fists in this optional battle. If the Fists survive, they guard the prison until [Ketheric Thorm](ketheric-thorm.md) is defeated.
 
-After Ketheric Thorm is killed and the party leave for [Act Three](https://bg3.wiki/wiki/Act_Three), Helena disappears from the game entirely.
+After Ketheric Thorm is killed and the party leave for [Act Three](../quests/acts/act-three.md), Helena disappears from the game entirely.
 
 ## Combat
 
 ### Attack and abilities
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Javelin](https://bg3.wiki/wiki/Javelin)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Javelin](../equipment/weapons/javelin.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -290,15 +290,15 @@ Make a melee attack with your equipped weapon.
 
 ## Loot
 
-- [Javelin](https://bg3.wiki/wiki/Javelin)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
+- [Javelin](../equipment/weapons/javelin.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
 
 ## Notes and references
 
-1. ↑ Fist Helena, along with [Hadenwell](https://bg3.wiki/wiki/Hadenwell), [Nipawa](https://bg3.wiki/wiki/Nipawa) and [Rhed](https://bg3.wiki/wiki/Rhed), does not appear anywhere in the game before the assault on [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). [Aubree](https://bg3.wiki/wiki/Aubree), [Gretta](https://bg3.wiki/wiki/Gretta), [J'ehlar](https://bg3.wiki/wiki/J%27ehlar), [Rahir](https://bg3.wiki/wiki/Rahir) and [Ulthred](https://bg3.wiki/wiki/Ulthred) are all present and remain at [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), even after [Florrick](https://bg3.wiki/wiki/Florrick) and her retinue of Flaming Fists leave for Baldur's Gate.
+1. ↑ Fist Helena, along with [Hadenwell](hadenwell.md), [Nipawa](nipawa.md) and [Rhed](rhed.md), does not appear anywhere in the game before the assault on [Moonrise Towers](../locations/moonrise-towers.md). [Aubree](aubree.md), [Gretta](gretta.md), [J'ehlar](jehlar.md), [Rahir](rahir.md) and [Ulthred](ulthred.md) are all present and remain at [Last Light Inn](../locations/last-light-inn.md), even after [Florrick](florrick.md) and her retinue of Flaming Fists leave for Baldur's Gate.
 2. ↑ Talking with her lets her sarcastically remark on how they are assaulting a tower with no siege equipment,[1]*"Taking on a tower with no siege engines. Wonderful."*
 3. ↑ *"We have the High Harper. I suppose that's almost as good as a trebuchet."*

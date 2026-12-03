@@ -34,21 +34,21 @@ Male
 
 ### Occupation
 
-Kitchen assistant at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
+Kitchen assistant at the [Elfsong Tavern](../locations/elfsong-tavern.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Kitchen assistant at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -144,7 +144,7 @@ Kitchen assistant at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -190,7 +190,7 @@ Kitchen assistant at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -214,7 +214,7 @@ Kitchen assistant at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 `LOW_Elfsong_Waiter`
 
-**Chef's Assistant Tecochi** is an employee at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Chef's Assistant Tecochi** is an employee at the [Elfsong Tavern](../locations/elfsong-tavern.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Someday I'll be the best chef in the city - if the others all leave or die. Ha! „
 
@@ -224,7 +224,7 @@ Kitchen assistant at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ### Act Three
 
-Tecochi assists [Chef Roveer](https://bg3.wiki/wiki/Roveer) in the kitchen. They seem to have quite a few kitchen disagreements.
+Tecochi assists [Chef Roveer](roveer.md) in the kitchen. They seem to have quite a few kitchen disagreements.
 
 ## Idle banter
 

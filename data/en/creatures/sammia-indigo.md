@@ -34,21 +34,21 @@ Female
 
 ### Family
 
-[Billigan Indigo](https://bg3.wiki/wiki/Billigan_Indigo) *(husband)*<br>[Dannbo Indigo](https://bg3.wiki/wiki/Dannbo_Indigo) *(son)*
+[Billigan Indigo](billigan-indigo.md) *(husband)*<br>[Dannbo Indigo](dannbo-indigo.md) *(son)*
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -90,7 +90,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -128,7 +128,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -166,7 +166,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -186,7 +186,7 @@ Female
 
 `BG_Commoner_Poor`
 
-**Sammia Indigo** is a [human](https://bg3.wiki/wiki/Human) refugee waiting to enter [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) with her family through the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Sammia Indigo** is a [human](../races/human.md) refugee waiting to enter [Baldur's Gate](../locations/baldurs-gate.md) with her family through the [South Span Checkpoint](../locations/south-span-checkpoint.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ So much for the famed hospitality of Baldur's Gate. „
 
@@ -196,4 +196,4 @@ Female
 
 ### Act Three
 
-Sammia is with her husband [Billigan Indigo](https://bg3.wiki/wiki/Billigan_Indigo), and her son [Dannbo Indigo](https://bg3.wiki/wiki/Dannbo_Indigo). They are waiting to enter the city behind [Noira Crysst](https://bg3.wiki/wiki/Noira_Crysst) and [Horus Crysst](https://bg3.wiki/wiki/Horus_Crysst). The line however, does not appear to be moving as the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) seem to have shut down entry to refugees. Sammia refuses to go anywhere unless they let their family in.
+Sammia is with her husband [Billigan Indigo](billigan-indigo.md), and her son [Dannbo Indigo](dannbo-indigo.md). They are waiting to enter the city behind [Noira Crysst](noira-crysst.md) and [Horus Crysst](horus-crysst.md). The line however, does not appear to be moving as the [Flaming Fist](../lore/flaming-fist.md) seem to have shut down entry to refugees. Sammia refuses to go anywhere unless they let their family in.

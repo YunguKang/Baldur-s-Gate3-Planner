@@ -22,7 +22,7 @@ wiki_categories:
 
 # Krank
 
-> Not to be confused with [Klank](https://bg3.wiki/wiki/Klank)
+> Not to be confused with [Klank](klank.md)
 
 ## Krank
 
@@ -33,15 +33,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Construct](https://bg3.wiki/wiki/Construct)
+[Construct](construct.md)
 
 ### Race
 
-[Animated armour](https://bg3.wiki/wiki/Animated_armour)
+[Animated armour](../races/animated-armour.md)
 
 - Balanced
 - Explorer
@@ -99,14 +99,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Mage-Animated**](https://bg3.wiki/wiki/Mage-Animated)• Lorroakan has taken a special interest in this animated armour. As a result, this entity has an additional +5 to its Ability Scores and +20 total Hit Points.
+- [**Mage-Animated**](../conditions/mage-animated.md)• Lorroakan has taken a special interest in this animated armour. As a result, this entity has an additional +5 to its Ability Scores and +20 total Hit Points.
 
 ## Features
 
-- [**Antimagic Susceptibility**](https://bg3.wiki/wiki/Antimagic_Susceptibility)[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) by antimagic fields.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Antimagic Susceptibility**](../features/passive/antimagic-susceptibility.md)[Incapacitated](../conditions/incapacitated-condition.md) by antimagic fields.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -160,14 +160,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Mage-Animated**](https://bg3.wiki/wiki/Mage-Animated)• Lorroakan has taken a special interest in this animated armour. As a result, this entity has an additional +5 to its Ability Scores and +20 total Hit Points.
+- [**Mage-Animated**](../conditions/mage-animated.md)• Lorroakan has taken a special interest in this animated armour. As a result, this entity has an additional +5 to its Ability Scores and +20 total Hit Points.
 
 ## Features
 
-- [**Antimagic Susceptibility**](https://bg3.wiki/wiki/Antimagic_Susceptibility)[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) by antimagic fields.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Antimagic Susceptibility**](../features/passive/antimagic-susceptibility.md)[Incapacitated](../conditions/incapacitated-condition.md) by antimagic fields.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -221,14 +221,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Mage-Animated**](https://bg3.wiki/wiki/Mage-Animated)• Lorroakan has taken a special interest in this animated armour. As a result, this entity has an additional +5 to its Ability Scores and +20 total Hit Points.
+- [**Mage-Animated**](../conditions/mage-animated.md)• Lorroakan has taken a special interest in this animated armour. As a result, this entity has an additional +5 to its Ability Scores and +20 total Hit Points.
 
 ## Features
 
-- [**Antimagic Susceptibility**](https://bg3.wiki/wiki/Antimagic_Susceptibility)[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) by antimagic fields.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Antimagic Susceptibility**](../features/passive/antimagic-susceptibility.md)[Incapacitated](../conditions/incapacitated-condition.md) by antimagic fields.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -244,7 +244,7 @@ wiki_categories:
 
 `AnimatedArmor`
 
-**Krank** is a construct in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Krank** is a construct in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ **Shhk.** „
 
@@ -254,13 +254,13 @@ wiki_categories:
 
 ### Act Three
 
-Krank is an animated armour in service to [Lorroakan](https://bg3.wiki/wiki/Lorroakan) in [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower). When the party first meets Lorroakan, he uses Krank for target practice against his servant [Miklaur](https://bg3.wiki/wiki/Miklaur). If the party engages Lorroakan in combat, Krank rushes to his defence.
+Krank is an animated armour in service to [Lorroakan](lorroakan.md) in [Ramazith's Tower](../locations/ramaziths-tower.md). When the party first meets Lorroakan, he uses Krank for target practice against his servant [Miklaur](miklaur.md). If the party engages Lorroakan in combat, Krank rushes to his defence.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 

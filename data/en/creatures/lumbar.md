@@ -46,21 +46,21 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Zombie](https://bg3.wiki/wiki/Zombie)
+[Zombie](../races/zombie.md)
 
 - Balanced
 - Explorer
@@ -118,12 +118,12 @@ Male
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
-- [**Stench of Death**](https://bg3.wiki/wiki/Stench_of_Death)• Affected entity reeks of decaying matter, a sour greenish smell like a waft of unkept tombs.
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Stench of Death**](../conditions/stench-of-death.md)• Affected entity reeks of decaying matter, a sour greenish smell like a waft of unkept tombs.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -177,12 +177,12 @@ Male
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
-- [**Stench of Death**](https://bg3.wiki/wiki/Stench_of_Death)• Affected entity reeks of decaying matter, a sour greenish smell like a waft of unkept tombs.
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Stench of Death**](../conditions/stench-of-death.md)• Affected entity reeks of decaying matter, a sour greenish smell like a waft of unkept tombs.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -236,12 +236,12 @@ Male
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
-- [**Stench of Death**](https://bg3.wiki/wiki/Stench_of_Death)• Affected entity reeks of decaying matter, a sour greenish smell like a waft of unkept tombs.
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Stench of Death**](../conditions/stench-of-death.md)• Affected entity reeks of decaying matter, a sour greenish smell like a waft of unkept tombs.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -265,7 +265,7 @@ Male
 
 `Gold_Pocket_Modest`
 
-**Strange Beggar Lumbar** is a [Zombie](https://bg3.wiki/wiki/Zombie) in the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).[1]
+**Strange Beggar Lumbar** is a [Zombie](../races/zombie.md) in the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).[1]
 
 > “ Charge too much, people hit you harder. Then they take the gold back. „
 
@@ -275,9 +275,9 @@ Male
 
 ### Act Three
 
-Lumbar is near the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), being punched by ['Logs' Odoolan](https://bg3.wiki/wiki/%27Logs%27_Odoolan). After Odoolan leaves, Lumbar can be spoken with. He offers to let the talking party member punch him for a small gold fee.
+Lumbar is near the [Basilisk Gate Barracks](../locations/basilisk-gate-barracks.md) in [Baldur's Gate](../locations/baldurs-gate.md), being punched by ['Logs' Odoolan](logs-odoolan.md). After Odoolan leaves, Lumbar can be spoken with. He offers to let the talking party member punch him for a small gold fee.
 
-If the party already started [Find Mystic Carrion's Servant](https://bg3.wiki/wiki/Find_Mystic_Carrion%27s_Servant) and knows Lumbar is one of the zombies, one of them can ask him where [Thrumbo](https://bg3.wiki/wiki/Thrumbo) is:
+If the party already started [Find Mystic Carrion's Servant](../quests/find-mystic-carrions-servant.md) and knows Lumbar is one of the zombies, one of them can ask him where [Thrumbo](thrumbo.md) is:
 
 [2]
 
@@ -307,7 +307,7 @@ If the party already started [Find Mystic Carrion's Servant](https://bg3.wiki/wi
 
 ## Related quests
 
-- [Find Mystic Carrion's Servant](https://bg3.wiki/wiki/Find_Mystic_Carrion%27s_Servant)
+- [Find Mystic Carrion's Servant](../quests/find-mystic-carrions-servant.md)
 
 ## Notes and references
 
@@ -318,5 +318,5 @@ If the party already started [Find Mystic Carrion's Servant](https://bg3.wiki/wi
 
 ## See also
 
-- [Strange Beggar Sacrum](https://bg3.wiki/wiki/Sacrum)
-- [Strange Beggar Morbus](https://bg3.wiki/wiki/Morbus)
+- [Strange Beggar Sacrum](sacrum.md)
+- [Strange Beggar Morbus](morbus.md)

@@ -162,6 +162,6 @@ Beast
 
 ## Known squirrel characters
 
-- [Corinna](https://bg3.wiki/wiki/Corinna)
-- [Spar](https://bg3.wiki/wiki/Spar)
-- [Timber](https://bg3.wiki/wiki/Timber)
+- [Corinna](corinna.md)
+- [Spar](spar.md)
+- [Timber](timber.md)

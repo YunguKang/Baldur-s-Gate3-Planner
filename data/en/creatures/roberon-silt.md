@@ -37,25 +37,25 @@ Male
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Hometown
 
-[Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Wyrm's Crossing](../locations/wyrms-crossing.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -105,7 +105,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -151,7 +151,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -197,7 +197,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -221,7 +221,7 @@ Male
 
 `WYR_Bridge_Trader_Art`
 
-**Roberon Silt** is a trader in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Roberon Silt** is a trader in [Wyrm's Crossing](../locations/wyrms-crossing.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ You look like someone whose soul needs feeding. Care to buy some art? „
 
@@ -231,16 +231,16 @@ Male
 
 ### Act Three
 
-Roberon sells various [paintings](https://bg3.wiki/wiki/Valuables#Paintings) and [dyes](https://bg3.wiki/wiki/Dyes) in Wyrm's Crossing at X: 7 Y: 96.
+Roberon sells various [paintings](../items/other/valuables.md) and [dyes](../core-rules/dyes.md) in Wyrm's Crossing at X: 7 Y: 96.
 
 ## Store
 
 *Corresponds to `WYR_Bridge_Trader_Art`*
 
-- [Black and Furnace Red Dye](https://bg3.wiki/wiki/Black_and_Furnace_Red_Dye)
-- [Black and Jade Green Dye](https://bg3.wiki/wiki/Black_and_Jade_Green_Dye)
-- [Peach and Apricot Dye](https://bg3.wiki/wiki/Peach_and_Apricot_Dye)
-- [Pink and Leaf Green Dye](https://bg3.wiki/wiki/Pink_and_Leaf_Green_Dye)
+- [Black and Furnace Red Dye](../items/dyes/black-and-furnace-red-dye.md)
+- [Black and Jade Green Dye](../items/dyes/black-and-jade-green-dye.md)
+- [Peach and Apricot Dye](../items/dyes/peach-and-apricot-dye.md)
+- [Pink and Leaf Green Dye](../items/dyes/pink-and-leaf-green-dye.md)
 
 ## Idle banter
 

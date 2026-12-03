@@ -115,7 +115,7 @@ Male
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
@@ -180,7 +180,7 @@ Male
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
@@ -245,7 +245,7 @@ Male
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
@@ -285,11 +285,11 @@ Male
 
 ### Act One
 
-Anders, [Cyrel](https://bg3.wiki/wiki/Cyrel), [Trynn](https://bg3.wiki/wiki/Trynn), and an [unnamed](https://bg3.wiki/wiki/Refugee_(The_Risen_Road)) deceased companion are in the [Risen Road Toll House](../locations/the-risen-road.md).[1] The corpse of another companion [Buckle](https://bg3.wiki/wiki/Buckle) is on the bridge near the Toll House among several dead [Gnolls](../races/gnoll.md). If spoken with, Anders tells the interacting player character that the Toll House is safe under Tyr's protection. He explains they are hunting a dangerous one-horned devil responsible for slaughtering refugees, who takes the form of a [Tiefling](../races/tiefling.md). He requests aid from the party in hunting the devil, initiating the quest [Hunt the Devil](https://bg3.wiki/wiki/Hunt_the_Devil).
+Anders, [Cyrel](cyrel.md), [Trynn](trynn.md), and an [unnamed](refugee-the-risen-road.md) deceased companion are in the [Risen Road Toll House](../locations/the-risen-road.md).[1] The corpse of another companion [Buckle](buckle.md) is on the bridge near the Toll House among several dead [Gnolls](../races/gnoll.md). If spoken with, Anders tells the interacting player character that the Toll House is safe under Tyr's protection. He explains they are hunting a dangerous one-horned devil responsible for slaughtering refugees, who takes the form of a [Tiefling](../races/tiefling.md). He requests aid from the party in hunting the devil, initiating the quest [Hunt the Devil](../quests/hunt-the-devil.md).
 
 The party can discover the "Tyrran's" ruse through a number of methods, including passing a DC 15 [Religion](../core-rules/skills/religion.md) [Check](../core-rules/abilities.md) when interacting with Anders, challenging him to recite a creed as a [Cleric](../classes/cleric.md) of Tyr, or speaking to the corpse of the unnamed companion in the next room via [Speak with Dead](../spells/level-3/speak-with-dead.md). In doing so, it is revealed he is a fallen paladin of Tyr pacted to the Archdevil [Zariel](zariel.md).[2]
 
-If the party brings [Karlach's Head](https://bg3.wiki/wiki/Karlach's_Head) to Anders, he rewards them with his [Sword of Justice](../equipment/weapons/sword-of-justice.md). Otherwise, a fight breaks out, and the sword can be looted from his body. Killing Anders grants the [Warrior of the Hells](../backgrounds/soldier.md) inspiration to party members with the [Soldier](../backgrounds/soldier.md) background, which includes [Lae'zel](laezel.md), if present.
+If the party brings [Karlach's Head](../items/other/karlachs-head.md) to Anders, he rewards them with his [Sword of Justice](../equipment/weapons/sword-of-justice.md). Otherwise, a fight breaks out, and the sword can be looted from his body. Killing Anders grants the [Warrior of the Hells](../backgrounds/soldier.md) inspiration to party members with the [Soldier](../backgrounds/soldier.md) background, which includes [Lae'zel](laezel.md), if present.
 
 ## Companion approval
 
@@ -331,8 +331,8 @@ Spell ends when the Sword of Justice is unequipped.
 
 ### Allies
 
-- [Cyrel](https://bg3.wiki/wiki/Cyrel)
-- [Trynn](https://bg3.wiki/wiki/Trynn)
+- [Cyrel](cyrel.md)
+- [Trynn](trynn.md)
 
 ### Encounter details
 
@@ -354,12 +354,12 @@ The party can also begin the battle by ambushing Cyrel when she periodically wal
 
 ## Related quests
 
-- [Hunt the Devil](https://bg3.wiki/wiki/Hunt_the_Devil)
-- [Our Fiery Friend](https://bg3.wiki/wiki/Our_Fiery_Friend)
+- [Hunt the Devil](../quests/hunt-the-devil.md)
+- [Our Fiery Friend](../quests/our-fiery-friend.md)
 
 ## Idle banter
 
-Anders occasionally chats with [Trynn](https://bg3.wiki/wiki/Trynn):
+Anders occasionally chats with [Trynn](trynn.md):
 
 [3]
 
@@ -376,6 +376,6 @@ Anders occasionally chats with [Trynn](https://bg3.wiki/wiki/Trynn):
 
 ## Notes and references
 
-1. ↑ In the Early Access version of the game, they had another companion named [Rurik](https://bg3.wiki/wiki/Rurik). He was removed in the Release version.
+1. ↑ In the Early Access version of the game, they had another companion named [Rurik](rurik.md). He was removed in the Release version.
 2. ↑ In the Early Access version of the game, Anders revealed through dialogue that in exchange for power, Zariel demanded either Anders' soul or the head of an Avernus escapee, Karlach. As this dialogue is not present in the finished game, and the fourth companion says he has been sworn to Zariel so long he can no longer remember why, this is now considered [cut content](../meta/cut-and-unimplemented-content.md).
 3. ↑ Dialogue file: [Act1/Plains/PLA_KarlachRecruitmentTollhouse_AD_Refugees](https://dialog.moxifer.com/dialog/Act1/Plains/PLA_KarlachRecruitmentTollhouse_AD_Refugees.html)

@@ -33,15 +33,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -91,10 +91,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
 
 ## Explorer Difficulty Stats
 
@@ -140,10 +140,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
 
 ## Tactician Difficulty Stats
 
@@ -189,10 +189,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
 
 ## Technical
 
@@ -208,11 +208,11 @@ wiki_categories:
 
 `WYR_Wyrmsway_Skeleton_Melee`
 
-A **Fallen Fighter** is an [undead](https://bg3.wiki/wiki/Undead) [skeleton](https://bg3.wiki/wiki/Skeleton) creature in [Act Three](https://bg3.wiki/wiki/Act_Three).
+A **Fallen Fighter** is an [undead](../races/undead.md) [skeleton](../races/skeleton.md) creature in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
-Fallen Fighters appears after failing any trial in [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway) proposed by [Statues of Balduran](https://bg3.wiki/wiki/Balduran#Statues_in_The_Wyrmway). Several of them manifest near the party once they make a wrong decision or violate the rules of a trial, accompanied by [Fallen Rangers](https://bg3.wiki/wiki/Fallen_Ranger), [Fallen Wizards](https://bg3.wiki/wiki/Fallen_Wizard), and a [Fallen Champion](https://bg3.wiki/wiki/Fallen_Champion).
+Fallen Fighters appears after failing any trial in [The Wyrmway](../locations/the-wyrmway.md) proposed by [Statues of Balduran](../characters/balduran.md). Several of them manifest near the party once they make a wrong decision or violate the rules of a trial, accompanied by [Fallen Rangers](fallen-ranger.md), [Fallen Wizards](fallen-wizard.md), and a [Fallen Champion](fallen-champion.md).
 
 The same groups of skeletons, including Fallen Fighters, spawn simultaneously in every *unfinished* Chamber of Trials and also in the central hall of the Wyrmway. In the worst-case scenario there are 16 Fallen Fighters to be defeated.
 
@@ -220,7 +220,7 @@ The same groups of skeletons, including Fallen Fighters, spawn simultaneously in
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greatclub](https://bg3.wiki/wiki/Greatclub)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatclub](../equipment/weapons/greatclub.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -228,11 +228,11 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Greatclub](https://bg3.wiki/wiki/Greatclub)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
+- [Greatclub](../equipment/weapons/greatclub.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
 
 ## See also
 
-- [Fallen Champion](https://bg3.wiki/wiki/Fallen_Champion)
-- [Fallen Ranger](https://bg3.wiki/wiki/Fallen_Ranger)
-- [Fallen Wizard](https://bg3.wiki/wiki/Fallen_Wizard)
+- [Fallen Champion](fallen-champion.md)
+- [Fallen Ranger](fallen-ranger.md)
+- [Fallen Wizard](fallen-wizard.md)

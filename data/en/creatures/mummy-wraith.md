@@ -27,7 +27,7 @@ wiki_categories:
 
 # Mummy (wraith)
 
-> For the undead race of bandaged corpses, see [Mummy](https://bg3.wiki/wiki/Mummy)
+> For the undead race of bandaged corpses, see [Mummy](../races/mummy.md)
 
 ## Mummy
 
@@ -45,15 +45,15 @@ Daddy, Doggy, Oliver
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Wraith](https://bg3.wiki/wiki/Wraith)
+[Wraith](../races/wraith.md)
 
 - Balanced
 - Explorer
@@ -103,15 +103,15 @@ Daddy, Doggy, Oliver
 
 ## Conditions
 
-- [**Aura of Vile Oblivion**](https://bg3.wiki/wiki/Aura_of_Vile_Oblivion_(condition))• All nearby light sources get extinguished when the Wraith is nearby.
+- [**Aura of Vile Oblivion**](../conditions/aura-of-vile-oblivion-condition.md)• All nearby light sources get extinguished when the Wraith is nearby.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Extinguishing Malice**](https://bg3.wiki/wiki/Extinguishing_Malice)Nearby lights are extinguished in the presence of this creature's roiling darkness.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Extinguishing Malice**](../features/passive/extinguishing-malice.md)Nearby lights are extinguished in the presence of this creature's roiling darkness.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -157,15 +157,15 @@ Daddy, Doggy, Oliver
 
 ## Conditions
 
-- [**Aura of Vile Oblivion**](https://bg3.wiki/wiki/Aura_of_Vile_Oblivion_(condition))• All nearby light sources get extinguished when the Wraith is nearby.
+- [**Aura of Vile Oblivion**](../conditions/aura-of-vile-oblivion-condition.md)• All nearby light sources get extinguished when the Wraith is nearby.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Extinguishing Malice**](https://bg3.wiki/wiki/Extinguishing_Malice)Nearby lights are extinguished in the presence of this creature's roiling darkness.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Extinguishing Malice**](../features/passive/extinguishing-malice.md)Nearby lights are extinguished in the presence of this creature's roiling darkness.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -211,15 +211,15 @@ Daddy, Doggy, Oliver
 
 ## Conditions
 
-- [**Aura of Vile Oblivion**](https://bg3.wiki/wiki/Aura_of_Vile_Oblivion_(condition))• All nearby light sources get extinguished when the Wraith is nearby.
+- [**Aura of Vile Oblivion**](../conditions/aura-of-vile-oblivion-condition.md)• All nearby light sources get extinguished when the Wraith is nearby.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Extinguishing Malice**](https://bg3.wiki/wiki/Extinguishing_Malice)Nearby lights are extinguished in the presence of this creature's roiling darkness.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Extinguishing Malice**](../features/passive/extinguishing-malice.md)Nearby lights are extinguished in the presence of this creature's roiling darkness.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -243,37 +243,37 @@ Daddy, Doggy, Oliver
 
 `None`
 
-**Mummy** is a unique [Wraith](https://bg3.wiki/wiki/Wraith) in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands). It is bound in service to the cursed child [Oliver](https://bg3.wiki/wiki/Oliver).
+**Mummy** is a unique [Wraith](../races/wraith.md) in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md). It is bound in service to the cursed child [Oliver](oliver.md).
 
 ## Involvement
 
 ### Act Two
 
-'Mommy' appears together with ['Daddy'](https://bg3.wiki/wiki/Daddy) and ['Doggy'](https://bg3.wiki/wiki/Doggy) during the second game of hide-and-seek with [Oliver](https://bg3.wiki/wiki/Oliver), requiring the party members to [Hide](https://bg3.wiki/wiki/Hide) if they wish to avoid a fight. Also Turn-Based Mode is started when 'Daddy' and the rest of Oliver's shadow famnily appear. The party members must then either sneak their way into the ruined house where Oliver reappears in two turns or attempt to fight the shadows.
+'Mommy' appears together with ['Daddy'](daddy.md) and ['Doggy'](doggy.md) during the second game of hide-and-seek with [Oliver](oliver.md), requiring the party members to [Hide](../features/actions/hide.md) if they wish to avoid a fight. Also Turn-Based Mode is started when 'Daddy' and the rest of Oliver's shadow famnily appear. The party members must then either sneak their way into the ruined house where Oliver reappears in two turns or attempt to fight the shadows.
 
-The whole shadow family appears again during the final confrontation with Oliver at the heart of [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town), even if defeated earlier.
+The whole shadow family appears again during the final confrontation with Oliver at the heart of [Reithwin Town](../locations/reithwin-town.md), even if defeated earlier.
 
 ## Combat
 
 ### Attacks and actions
 
-[Dark Currents](https://bg3.wiki/wiki/Dark_Currents) (Movement Speed)
+[Dark Currents](../features/actions/dark-currents.md) (Movement Speed)
 
 Dissolve into the ground and emerge from the shadows at a different location.
 
 - Range: 8 m (27 ft)
 - Recharge: Per turn
 
-[Life Drain](https://bg3.wiki/wiki/Life_Drain) (Action)
+[Life Drain](../features/actions/life-drain.md) (Action)
 
 Possibly drain a target's hit points by 2d8. The target dies if its hit points are reduced to 0.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Mummy's Lullaby](https://bg3.wiki/wiki/Mummy%27s_Lullaby) (Action + Level 1 Spell Slot)
+[Mummy's Lullaby](../features/actions/mummys-lullaby.md) (Action + Level 1 Spell Slot)
 
-Mummy sings a soothing lullaby that puts creatures up to a combined 120 [hit points](https://bg3.wiki/wiki/Hit_points) into a magical slumber.
+Mummy sings a soothing lullaby that puts creatures up to a combined 120 [hit points](../core-rules/hit-points.md) into a magical slumber.
 
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius

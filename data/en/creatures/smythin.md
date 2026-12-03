@@ -37,15 +37,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -99,7 +99,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -149,7 +149,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -199,7 +199,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -215,7 +215,7 @@ Male
 
 `Human_Commoner`
 
-**Smythin** is a human captive in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Smythin** is a human captive in the [Goblin Camp](../locations/goblin-camp.md) during [Act One](../quests/acts/act-one.md).
 
 > “ At least give me a sword! „
 
@@ -225,15 +225,15 @@ Male
 
 ### Act One
 
-As the party approach the area above the spider pit in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) of the Goblin Camp, they encounter goblin warriors [Druk](https://bg3.wiki/wiki/Druk) and [Bez](https://bg3.wiki/wiki/Bez) planning to push Smythin into the pit. If left alone, Smythin is shoved in and dies on impact.
+As the party approach the area above the spider pit in the [Shattered Sanctum](../locations/shattered-sanctum.md) of the Goblin Camp, they encounter goblin warriors [Druk](druk.md) and [Bez](bez.md) planning to push Smythin into the pit. If left alone, Smythin is shoved in and dies on impact.
 
-It is possible to save Smythin if Druk and Bez are killed or removed from the room. This can be done in a number of ways, such as pushing or throwing the goblins themselves into the pit. To prevent the entire camp from becoming hostile toward the party, it is possible to throw a [Potion of Invisibility](https://bg3.wiki/wiki/Potion_of_Invisibility) at Smythin. Alternatively, a party member can cast [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion), lure them into [Dror Ragzlin's](https://bg3.wiki/wiki/Dror_Ragzlin) room and then close the gate.
+It is possible to save Smythin if Druk and Bez are killed or removed from the room. This can be done in a number of ways, such as pushing or throwing the goblins themselves into the pit. To prevent the entire camp from becoming hostile toward the party, it is possible to throw a [Potion of Invisibility](../items/consumables/potion-of-invisibility.md) at Smythin. Alternatively, a party member can cast [Minor Illusion](../spells/level-0/minor-illusion.md), lure them into [Dror Ragzlin's](dror-ragzlin.md) room and then close the gate.
 
-If Smythin is saved, he flees and disappears permanently; party members with the [Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background gain the [Saved by a Thread](https://bg3.wiki/wiki/Folk_Hero#Saved_by_a_Thread) inspiration.
+If Smythin is saved, he flees and disappears permanently; party members with the [Folk Hero](../backgrounds/folk-hero.md) background gain the [Saved by a Thread](../backgrounds/folk-hero.md) inspiration.
 
-Escorting [Sazza](https://bg3.wiki/wiki/Sazza) out of the grove prevents Smythin from spawning and also prevents party members from getting any inspiration involving him. However, it is possible to escort her out after rescuing Smythin at the goblin camp.
+Escorting [Sazza](sazza.md) out of the grove prevents Smythin from spawning and also prevents party members from getting any inspiration involving him. However, it is possible to escort her out after rescuing Smythin at the goblin camp.
 
 ## Notes
 
-- Smythin can be drawn toward the party with [Command: Approach](https://bg3.wiki/wiki/Command:_Approach); however, if he does not move far enough away from the goblins, Druk runs up to him and shoves him anyway.
+- Smythin can be drawn toward the party with [Command: Approach](../spells/level-1/command-approach.md); however, if he does not move far enough away from the goblins, Druk runs up to him and shoves him anyway.
 - Regardless of whether Smythin falls, once he is shoved, he dies.

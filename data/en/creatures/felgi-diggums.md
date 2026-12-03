@@ -39,19 +39,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -101,9 +101,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -149,9 +149,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -197,9 +197,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -219,7 +219,7 @@ Male
 
 `None`
 
-**Felgi Diggums** is attempting to make deliveries in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Felgi Diggums** is attempting to make deliveries in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Even before they got those big metal bruisers, the Fists were obnoxious, but now... „
 
@@ -229,7 +229,7 @@ Male
 
 ### Act Three
 
-Felgi, [Earno Diggums](https://bg3.wiki/wiki/Earno_Diggums), and [Kolobeg](https://bg3.wiki/wiki/Kolobeg) are dockworkers near [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks). They are trying to deliver their crates, but are prevented from accessing the area by [Fist Gneiss](https://bg3.wiki/wiki/Gneiss) and [Fist Pantella](https://bg3.wiki/wiki/Pantella).
+Felgi, [Earno Diggums](earno-diggums.md), and [Kolobeg](kolobeg.md) are dockworkers near [Grey Harbour Docks](../locations/grey-harbour-docks.md). They are trying to deliver their crates, but are prevented from accessing the area by [Fist Gneiss](gneiss.md) and [Fist Pantella](pantella.md).
 
 ## Idle banter
 
@@ -251,7 +251,7 @@ Felgi, [Earno Diggums](https://bg3.wiki/wiki/Earno_Diggums), and [Kolobeg](https
 -
   - **Kolobeg**: We've got a job to do. These goods need to get delivered.
 -
-  - **Fist Pantella**: And I have a duty to the city and to [Lord Gortash](https://bg3.wiki/wiki/Enver_Gortash). So halt right there.
+  - **Fist Pantella**: And I have a duty to the city and to [Lord Gortash](enver-gortash.md). So halt right there.
 -
   - **Felgi Diggums**: Why this sudden restriction on visiting the docks, though?
 -
@@ -266,14 +266,14 @@ Felgi, [Earno Diggums](https://bg3.wiki/wiki/Earno_Diggums), and [Kolobeg](https
 -
   - **Felgi Diggums**: Talk straight. Are you really just looking for a bribe?
 -
-  - **Fist Gneiss**: Are you looking to get stomped flat by a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher)?
+  - **Fist Gneiss**: Are you looking to get stomped flat by a [Steel Watcher](../races/steel-watcher.md)?
 
 ### If the Steel Watch Foundry is destroyed
 
 [2]
 
 -
-  - **Kolobeg**: The [foundry's](https://bg3.wiki/wiki/Steel_Watch_Foundry) a wreck! There's nothing left to guard! Can we deliver our goods to the docks now?
+  - **Kolobeg**: The [foundry's](../locations/steel-watch-foundry.md) a wreck! There's nothing left to guard! Can we deliver our goods to the docks now?
 -
   - **Fist Pantella**: Not just yet, citizen. The whole place is a crime scene.
 -
@@ -314,7 +314,7 @@ Felgi, [Earno Diggums](https://bg3.wiki/wiki/Earno_Diggums), and [Kolobeg](https
 -
   - **Fist Gneiss**: Urgent, is it? Why, you could be trying to sneak Gortash's assassins out in your cargo. I'd better search your goods.
 -
-  - **Kolobeg**: You're joking, right? You couldn't fit a [kobold](https://bg3.wiki/wiki/Kobold) in our cargo!
+  - **Kolobeg**: You're joking, right? You couldn't fit a [kobold](../races/kobold.md) in our cargo!
 
 ## Notes and references
 

@@ -43,11 +43,11 @@ Medium
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Vampire spawn](https://bg3.wiki/wiki/Vampire_spawn)
+[Vampire spawn](../races/vampire-spawn.md)
 
 - Balanced
 - Explorer
@@ -105,9 +105,9 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Explorer Difficulty Stats
 
@@ -161,9 +161,9 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Tactician Difficulty Stats
 
@@ -217,9 +217,9 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Technical
 
@@ -243,26 +243,26 @@ Medium
 
 `None`
 
-**Chamberlain Dufay** is a deceased vampire spawn in the service of [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr).
+**Chamberlain Dufay** is a deceased vampire spawn in the service of [Cazador Szarr](cazador-szarr.md).
 
 ## Involvement
 
 ### Act Three
 
-Chamberlain Dufay can be found deceased in the chamberlain suite of the [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace). According to his diary, he was ordered to be a stand in for the missing [Astarion](https://bg3.wiki/wiki/Astarion) for [Cazador Szarr's](https://bg3.wiki/wiki/Cazador_Szarr) ritual. Suspecting the fate of all who participate in the ritual, he decided to fake his death using a potion purchased from [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) and an identical looking acid potion to explain his apparent death.
+Chamberlain Dufay can be found deceased in the chamberlain suite of the [Szarr Palace](../locations/szarr-palace.md). According to his diary, he was ordered to be a stand in for the missing [Astarion](astarion.md) for [Cazador Szarr's](cazador-szarr.md) ritual. Suspecting the fate of all who participate in the ritual, he decided to fake his death using a potion purchased from [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md) and an identical looking acid potion to explain his apparent death.
 
-Unfortunately, it appears that he drank the wrong potion, as his body appears to be corroded with acid[*verify*] and a Mysterious Elixir that bestows Feign Death can be found in his desk. His lover [Lurianna Sauvage](https://bg3.wiki/wiki/Lurianna_Sauvage), upon finding his body, later chose to join him in death by drinking a similar acid potion.
+Unfortunately, it appears that he drank the wrong potion, as his body appears to be corroded with acid[*verify*] and a Mysterious Elixir that bestows Feign Death can be found in his desk. His lover [Lurianna Sauvage](lurianna-sauvage.md), upon finding his body, later chose to join him in death by drinking a similar acid potion.
 
 ## Related literature
 
-- [Dufay's Diary](https://bg3.wiki/wiki/Dufay%27s_Diary)
-- [Ledger: Blood Donors](https://bg3.wiki/wiki/Ledger:_Blood_Donors)
-- [My Darling Dufay](https://bg3.wiki/wiki/My_Darling_Dufay)
-- [Party Planner](https://bg3.wiki/wiki/Party_Planner)
-- [Szarr Palace Servant Etiquette](https://bg3.wiki/wiki/Szarr_Palace_Servant_Etiquette)
-- [The Ballroom Door](https://bg3.wiki/wiki/The_Ballroom_Door)
+- [Dufay's Diary](../items/books/dufays-diary.md)
+- [Ledger: Blood Donors](../items/books/ledger-blood-donors.md)
+- [My Darling Dufay](../items/books/my-darling-dufay.md)
+- [Party Planner](../items/books/party-planner.md)
+- [Szarr Palace Servant Etiquette](../items/books/szarr-palace-servant-etiquette.md)
+- [The Ballroom Door](../items/books/the-ballroom-door.md)
 
 ## Related quests
 
-- [Investigate Cazador's Palace](https://bg3.wiki/wiki/Investigate_Cazador%27s_Palace)
-- [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+- [Investigate Cazador's Palace](../quests/investigate-cazadors-palace.md)
+- [The Pale Elf](../quests/the-pale-elf.md)

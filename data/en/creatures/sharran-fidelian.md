@@ -41,15 +41,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human) or [Elf](https://bg3.wiki/wiki/Elf)
+[Human](../races/human.md) or [Elf](../races/elf.md)
 
 - Balanced
 - Explorer
@@ -99,9 +99,9 @@ wiki_categories:
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -147,9 +147,9 @@ wiki_categories:
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -195,13 +195,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Radiant Retort**](https://bg3.wiki/wiki/Radiant_Retort_(condition))Whenever you take [Radiant](https://bg3.wiki/wiki/Radiant) damage, reflect it back at your attacker twofold as [Force](https://bg3.wiki/wiki/Force) damage.
+- [**Radiant Retort**](../conditions/radiant-retort-condition.md)Whenever you take [Radiant](../core-rules/damage-types/radiant.md) damage, reflect it back at your attacker twofold as [Force](../core-rules/damage-types/force.md) damage.
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -221,63 +221,63 @@ wiki_categories:
 
 `LOW_HouseOfGrief_Cultist_Caster_Elf`
 
-**Sharran Fidelian** is the generic title given to arcane spellcasters who worship [Shar](https://bg3.wiki/wiki/Shar).
+**Sharran Fidelian** is the generic title given to arcane spellcasters who worship [Shar](shar.md).
 
 ## Involvement
 
-Five Sharran Fidelians are in the [Cloister of Sombre Embrace](https://bg3.wiki/wiki/Cloister_of_Sombre_Embrace).
+Five Sharran Fidelians are in the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md).
 
-Two friendly Sharran Fidelians are summoned by using [Gather Your Allies:](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) [Nightbringer's Shadow Adepts](https://bg3.wiki/wiki/Nightbringer%27s_Shadow_Adepts).
+Two friendly Sharran Fidelians are summoned by using [Gather Your Allies:](../features/actions/gather-your-allies-class-action.md) [Nightbringer's Shadow Adepts](../features/actions/nightbringers-shadow-adepts.md).
 
 ## Combat
 
-The Sharran Fidelians summoned with [Nightbringer's Shadow Adepts](https://bg3.wiki/wiki/Nightbringer%27s_Shadow_Adepts) are permanently affected by [Bless](https://bg3.wiki/wiki/Bless_(condition)), [Protection from Energy: Fire](https://bg3.wiki/wiki/Protection_from_Energy:_Fire_(condition)), and [Protection from Evil and Good](https://bg3.wiki/wiki/Protection_from_Evil_and_Good_(condition)). They are otherwise identical to those found in the cloister.
+The Sharran Fidelians summoned with [Nightbringer's Shadow Adepts](../features/actions/nightbringers-shadow-adepts.md) are permanently affected by [Bless](../conditions/bless-condition.md), [Protection from Energy: Fire](../conditions/protection-from-energy-fire-condition.md), and [Protection from Evil and Good](../conditions/protection-from-evil-and-good-condition.md). They are otherwise identical to those found in the cloister.
 
 ### Attacks and actions
 
-[Beckoning Darkness](https://bg3.wiki/wiki/Beckoning_Darkness) (Bonus Action)
+[Beckoning Darkness](../spells/level-4/beckoning-darkness.md) (Bonus Action)
 
-Curse a creature to be haunted by darkness. It takes 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage if it enters or starts its turn in a Lightly or Heavily Obscured area.
+Curse a creature to be haunted by darkness. It takes 2d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage if it enters or starts its turn in a Lightly or Heavily Obscured area.
 
-- [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CHA](../core-rules/abilities/charisma.md) [Save](../core-rules/saving-throws.md)
 - Range: 4 m (13 ft)
 
-[Bone Chill](https://bg3.wiki/wiki/Bone_Chill) (Action)
+[Bone Chill](../spells/level-0/bone-chill.md) (Action)
 
-Prevent the target from healing until your next turn. The target cannot help [Downed](https://bg3.wiki/wiki/Downed) characters. An undead target receives [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
-
-- Range: 18 m (60 ft)
-
-[Darkness](https://bg3.wiki/wiki/Darkness) (Action + Level 3 Spell Slot)
-
-Create a cloud of magical darkness that [Heavily Obscures](https://bg3.wiki/wiki/Heavily_Obscured) and inflicts [Blind](https://bg3.wiki/wiki/Blinded) to creatures within. Creatures cannot make ranged attacks into or out of it.
+Prevent the target from healing until your next turn. The target cannot help [Downed](../conditions/downed.md) characters. An undead target receives [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).
 
 - Range: 18 m (60 ft)
 
-[Shadow Step](https://bg3.wiki/wiki/Shadow_Step) (Bonus Action)
+[Darkness](../spells/level-2/darkness.md) (Action + Level 3 Spell Slot)
+
+Create a cloud of magical darkness that [Heavily Obscures](../conditions/heavily-obscured.md) and inflicts [Blind](../conditions/blinded.md) to creatures within. Creatures cannot make ranged attacks into or out of it.
+
+- Range: 18 m (60 ft)
+
+[Shadow Step](../features/actions/shadow-step.md) (Bonus Action)
 
 Teleport from shadow to shadow.
 
-Afterwards, you have [Advantage](https://bg3.wiki/wiki/Advantage) on your next melee [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Afterwards, you have [Advantage](../core-rules/advantage.md) on your next melee [Attack Roll](../core-rules/attacks.md).
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)
 
 ## Named Sharran Fidelians
 
-- [Mirie](https://bg3.wiki/wiki/Mirie)
-- [Sharran Fidelian Gloommask](https://bg3.wiki/wiki/Gloommask)
-- [Sharran Fidelian Gydd](https://bg3.wiki/wiki/Gydd)
-- [Sharran Fidelian Hyrald](https://bg3.wiki/wiki/Hyrald)
-- [Sharran Fidelian Lamona](https://bg3.wiki/wiki/Lamona)
-- [Sharran Fidelian Uttermask](https://bg3.wiki/wiki/Uttermask)
+- [Mirie](mirie.md)
+- [Sharran Fidelian Gloommask](gloommask.md)
+- [Sharran Fidelian Gydd](gydd.md)
+- [Sharran Fidelian Hyrald](hyrald.md)
+- [Sharran Fidelian Lamona](lamona.md)
+- [Sharran Fidelian Uttermask](uttermask.md)
 
 ## Related quests
 
-- [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain)
-- [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness)
-- [Investigate the House of Grief](https://bg3.wiki/wiki/Investigate_the_House_of_Grief)
+- [Confront the Elder Brain](../quests/confront-the-elder-brain.md)
+- [Daughter of Darkness](../quests/daughter-of-darkness.md)
+- [Investigate the House of Grief](../quests/investigate-the-house-of-grief.md)

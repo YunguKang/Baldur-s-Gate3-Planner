@@ -36,7 +36,7 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ### Occupation
 
@@ -46,23 +46,23 @@ Guard
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Zealot of the Absolute](https://bg3.wiki/wiki/Zealot_of_the_Absolute)
+[Zealot of the Absolute](zealot-of-the-absolute.md)
 
 ### Class
 
-[Paladin](https://bg3.wiki/wiki/Paladin)
+[Paladin](../classes/paladin.md)
 
 - Balanced
 - Explorer
@@ -125,14 +125,14 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -191,14 +191,14 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -257,14 +257,14 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Great Weapon Fighting**](https://bg3.wiki/wiki/Great_Weapon_Fighting)When rolling [two-handed](https://bg3.wiki/wiki/Two-Handed) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -288,7 +288,7 @@ Guard
 
 `MOO_Cultist`
 
-**Zealot Bennel** is a seasoned [human](https://bg3.wiki/wiki/Human) [Zealot of the Absolute](https://bg3.wiki/wiki/Zealot_of_the_Absolute) and officer[1] in [Act Two](https://bg3.wiki/wiki/Act_Two). He is on the first floor balcony of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).
+**Zealot Bennel** is a seasoned [human](../races/human.md) [Zealot of the Absolute](zealot-of-the-absolute.md) and officer[1] in [Act Two](../quests/acts/act-two.md). He is on the first floor balcony of [Moonrise Towers](../locations/moonrise-towers.md).
 
 > “ We are blessed, True Soul - to stand so close to General Thorm. „
 
@@ -298,75 +298,75 @@ Guard
 
 ### Moonrise Towers
 
-Bennel is in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), on a balcony on the eastern side of the first floor playing cards with [Acolyte Daine](https://bg3.wiki/wiki/Daine). Bennel correctly deducts that Daine is a former [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) after noticing that she cheats,[2] and explains the blood-stained cards are a result of him killing his brother.[3][4]
+Bennel is in [Moonrise Towers](../locations/moonrise-towers.md), on a balcony on the eastern side of the first floor playing cards with [Acolyte Daine](daine.md). Bennel correctly deducts that Daine is a former [Flaming Fist](../lore/flaming-fist.md) after noticing that she cheats,[2] and explains the blood-stained cards are a result of him killing his brother.[3][4]
 
 ### Defending Moonrise Towers
 
-If the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed and the Harpers launch their assault on Moonrise Towers, Bennel is killed during the subsequent battle. His corpse is on the bridge leading into Moonrise Towers proper, at X: -152 Y: -112.
+If the [Nightsong](aylin.md) is freed and the Harpers launch their assault on Moonrise Towers, Bennel is killed during the subsequent battle. His corpse is on the bridge leading into Moonrise Towers proper, at X: -152 Y: -112.
 
 ## Combat
 
 ### Attacks and actions
 
-[Branding Smite](https://bg3.wiki/wiki/Branding_Smite) (Action + Bonus Action + Level 2 Spell Slot)
+[Branding Smite](../spells/level-2/branding-smite.md) (Action + Bonus Action + Level 2 Spell Slot)
 
-Your weapon gleams with astral radiance as you strike and possibly mark your targets with light, preventing it from turning [Invisible](https://bg3.wiki/wiki/Invisible).
+Your weapon gleams with astral radiance as you strike and possibly mark your targets with light, preventing it from turning [Invisible](../conditions/invisible.md).
 
 - Range: Normal weapon range
 
-[Lay on Hands: Greater Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Greater_Healing) (Action + 2 Lay on Hands Charge)
+[Lay on Hands: Greater Healing](../features/actions/lay-on-hands-greater-healing.md) (Action + 2 Lay on Hands Charge)
 
 Imbue your hands with divine power to heal an ally.
 
 - Melee: 1.5 m (5 ft)
 
-[Lay on Hands: Lesser Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Lesser_Healing) (Action + Lay on Hands Charge)
+[Lay on Hands: Lesser Healing](../features/actions/lay-on-hands-lesser-healing.md) (Action + Lay on Hands Charge)
 
 Imbue your hands with divine power to heal an ally.
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Halberd](https://bg3.wiki/wiki/Halberd)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Halberd](../equipment/weapons/halberd.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Thunderous Smite](https://bg3.wiki/wiki/Thunderous_Smite) (Action + Bonus Action + Level 1 Spell Slot)
+[Thunderous Smite](../spells/level-1/thunderous-smite.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Your melee weapon rings with thunder as you strike, pushing your target 3 m (10 ft) away and possibly knocking them [Prone](https://bg3.wiki/wiki/Prone).
+Your melee weapon rings with thunder as you strike, pushing your target 3 m (10 ft) away and possibly knocking them [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
 #### Tactician only
 
-[Abjure Enemy](https://bg3.wiki/wiki/Abjure_Enemy) (Action + Channel Oath Charge)
+[Abjure Enemy](../features/actions/abjure-enemy.md) (Action + Channel Oath Charge)
 
-[Frighten](https://bg3.wiki/wiki/Abjure_Enemy:_Frightened) an enemy. They have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [ability checks](https://bg3.wiki/wiki/Ability_checks) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), and they cannot move.
+[Frighten](../conditions/abjure-enemy-frightened.md) an enemy. They have [Disadvantage](../core-rules/advantage.md) on [ability checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), and they cannot move.
 
-Fiends and undead have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on this [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Fiends and undead have [Disadvantage](../core-rules/advantage.md) on this [Saving Throw](../core-rules/saving-throws.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Caustic Bulb](https://bg3.wiki/wiki/Caustic_Bulb)
-- [Halberd](https://bg3.wiki/wiki/Halberd)
-- [Moonrise Guard's Key](https://bg3.wiki/wiki/Moonrise_Guard%27s_Key)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)[5]
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
+- [Caustic Bulb](../items/consumables/caustic-bulb.md)
+- [Halberd](../equipment/weapons/halberd.md)
+- [Moonrise Guard's Key](../items/other/moonrise-guards-key.md)
+- [Plate Armour](../equipment/armour/plate-armour.md)[5]
+- [Shortbow](../equipment/weapons/shortbow.md)
 
 ## Idle banter
 
-Bennel occassionally chats with fellow acolyte [Daine](https://bg3.wiki/wiki/Daine):
+Bennel occassionally chats with fellow acolyte [Daine](daine.md):
 
 [6]
 
@@ -399,7 +399,7 @@ Bennel occassionally chats with fellow acolyte [Daine](https://bg3.wiki/wiki/Dai
 -
   - **Zealot Bennel**: *God.* We belong to just the one now, remember.
 
-Bennel reports to [Z'rell](https://bg3.wiki/wiki/Z%27rell):
+Bennel reports to [Z'rell](zrell.md):
 
 [7]
 
@@ -441,9 +441,9 @@ Bennel reports to [Z'rell](https://bg3.wiki/wiki/Z%27rell):
 ## Notes and references
 
 1. ↑ Devnotes:<br>*An Absolute guard on the upper floor. An officer in the army, reverent and deferential to General Thorm.*
-2. ↑ Dialogue with [Daine](https://bg3.wiki/wiki/Daine):<br>*"You were Flaming Fist before this, weren't you lass?"* - Bennel<br>*"Save your 'lasses' for when you're courting. But aye - how d'you know?"* - Daine<br>*"You cheat. Badly."*
-3. ↑ Bennel killed his brother over him hitting a [True Soul](https://bg3.wiki/wiki/True_Soul), accusing the latter of being "some kind of monster". Nevertheless, it appears that his brother was a former [Absolutist](https://bg3.wiki/wiki/Cult_of_the_Absolute), as Bennel had to toss him off of Moonrise Towers.
+2. ↑ Dialogue with [Daine](daine.md):<br>*"You were Flaming Fist before this, weren't you lass?"* - Bennel<br>*"Save your 'lasses' for when you're courting. But aye - how d'you know?"* - Daine<br>*"You cheat. Badly."*
+3. ↑ Bennel killed his brother over him hitting a [True Soul](../unsorted/absolute.md), accusing the latter of being "some kind of monster". Nevertheless, it appears that his brother was a former [Absolutist](../unsorted/absolute.md), as Bennel had to toss him off of Moonrise Towers.
 4. ↑ Dialogue with Daine:<br>*"Ugh. There's blood on these cards."* - Daine<br>*"Aye. My brother's. Had to deal with him after he struck a True Soul - claimed she was some kind of monster.<br>Had to toss him over that terrace there."* - Bennel<br>*"Gods."*<br>*"God. We belong to just the one now, remember."*
-5. ↑ Unlike most [Zealots of the Absolute](https://bg3.wiki/wiki/Zealot_of_the_Absolute), Bennel's armour is adorned with gold highlights that are not found in any other Zealots' outfits.
+5. ↑ Unlike most [Zealots of the Absolute](zealot-of-the-absolute.md), Bennel's armour is adorned with gold highlights that are not found in any other Zealots' outfits.
 6. ↑ 6.0 6.1 6.2 Dialogue file: [Act2/MoonriseTowers/MOO_UpperFloor_AD_ImpatientGuards](https://dialog.moxifer.com/dialog/Act2/MoonriseTowers/MOO_UpperFloor_AD_ImpatientGuards.html)
 7. ↑ 7.0 7.1 7.2 Dialogue file: [Act2/MoonriseTowers/MOO_ZrellBriefing_AD_WithGuard001](https://dialog.moxifer.com/dialog/Act2/MoonriseTowers/MOO_ZrellBriefing_AD_WithGuard001.html)

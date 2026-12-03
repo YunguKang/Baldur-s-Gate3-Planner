@@ -36,25 +36,25 @@ Male
 
 ### Faction
 
-[Zhentarim](https://bg3.wiki/wiki/Zhentarim)
+[Zhentarim](../lore/zhentarim.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger), [Rogue](https://bg3.wiki/wiki/Rogue)
+[Ranger](../classes/ranger.md), [Rogue](../classes/rogue.md)
 
 - Balanced
 - Explorer
@@ -112,7 +112,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -166,7 +166,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -220,7 +220,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -244,7 +244,7 @@ Male
 
 `PLA_ZhentHideout_Guard`
 
-**Jarg** is a human in the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Jarg** is a human in the [Zhentarim Basement](../locations/zhentarim-basement.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Wanna pick out the true Zhent? Tell 'em they're going down into the Underdark. While everyone else is bawling, they'll be the ones asking about hazard pay. „
 
@@ -254,57 +254,57 @@ Male
 
 ### Act One
 
-Jarg takes pride in being a [Zhentarim](https://bg3.wiki/wiki/Zhentarim). While patrolling the Zhentarim Basement, Jarg is always closely accompanied by [Isbeth](https://bg3.wiki/wiki/Isbeth), who feels responsible for Jarg's safety.
+Jarg takes pride in being a [Zhentarim](../lore/zhentarim.md). While patrolling the Zhentarim Basement, Jarg is always closely accompanied by [Isbeth](isbeth.md), who feels responsible for Jarg's safety.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Off-Hand Attack (Ranged)](https://bg3.wiki/wiki/Off-Hand_Attack_(Ranged)) (Bonus Action) – [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
+[Off-Hand Attack (Ranged)](../features/actions/off-hand-attack-ranged.md) (Bonus Action) – [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
 
 Make a ranged attack with your off-hand weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee)) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Sneak Attack (Melee)](../features/actions/sneak-attack-melee.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
-[Sneak Attack (Ranged)](https://bg3.wiki/wiki/Sneak_Attack_(Ranged)) (Action) – [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
+[Sneak Attack (Ranged)](../features/actions/sneak-attack-ranged.md) (Action) – [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
 ### Loot
 
-- [Basic Poison](https://bg3.wiki/wiki/Basic_Poison)
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Hand Crossbow](https://bg3.wiki/wiki/Hand_Crossbow)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Zhentarim Key](https://bg3.wiki/wiki/Zhentarim_Key)
+- [Basic Poison](../items/consumables/basic-poison.md)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Hand Crossbow](../equipment/weapons/hand-crossbow.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Zhentarim Key](../items/other/zhentarim-key.md)
 
 ## Notes
 
-- Despite being a [ranger](https://bg3.wiki/wiki/Ranger), and having 3 [spell slots](https://bg3.wiki/wiki/Spell_Slot), Jarg does not have any ranger abilities or spells to make use of.
-  - Nevertheless, Jarg has access to [Sneak Attack](https://bg3.wiki/wiki/Sneak_Attack_(Melee)).
+- Despite being a [ranger](../classes/ranger.md), and having 3 [spell slots](../spells/spells.md), Jarg does not have any ranger abilities or spells to make use of.
+  - Nevertheless, Jarg has access to [Sneak Attack](../features/actions/sneak-attack-melee.md).

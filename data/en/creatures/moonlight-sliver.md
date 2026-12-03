@@ -86,18 +86,18 @@ Celestial
 
 ## Conditions
 
-- [**Brand of the Silverlight**](https://bg3.wiki/wiki/Brand_of_the_Silverlight)Weapon attacks deal +5d8 [Radiant](../core-rules/damage-types/radiant.md) damage.
-- [**Lunar Legionary**](https://bg3.wiki/wiki/Lunar_Legionary)Grants [Brand of the Silverlight](https://bg3.wiki/wiki/Brand_of_the_Silverlight_(condition)) to all allies and [Lunar Radiance](https://bg3.wiki/wiki/Lunar_Radiance_(condition)) to all foes within 18 m (60 ft).
-- [**Selûne's Ire**](https://bg3.wiki/wiki/Sel%C3%BBne's_Ire_(condition))Can deal 12d12 [Radiant](../core-rules/damage-types/radiant.md) as a [reaction](../core-rules/resources.md) to an attacker.
+- [**Brand of the Silverlight**](../conditions/brand-of-the-silverlight.md)Weapon attacks deal +5d8 [Radiant](../core-rules/damage-types/radiant.md) damage.
+- [**Lunar Legionary**](../conditions/lunar-legionary.md)Grants [Brand of the Silverlight](https://bg3.wiki/wiki/Brand_of_the_Silverlight_(condition)) to all allies and [Lunar Radiance](https://bg3.wiki/wiki/Lunar_Radiance_(condition)) to all foes within 18 m (60 ft).
+- [**Selûne's Ire**](../conditions/selunes-ire-condition.md)Can deal 12d12 [Radiant](../core-rules/damage-types/radiant.md) as a [reaction](../core-rules/resources.md) to an attacker.
 
 ## Features
 
 - [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
-- [**Selûne's Ire**](https://bg3.wiki/wiki/Sel%C3%BBne's_Ire)Can deal 12d12 [Radiant](../core-rules/damage-types/radiant.md) as a [reaction](../core-rules/resources.md) to an attacker.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
+- [**Selûne's Ire**](../features/passive/selunes-ire.md)Can deal 12d12 [Radiant](../core-rules/damage-types/radiant.md) as a [reaction](../core-rules/resources.md) to an attacker.
 
 ## Explorer Difficulty Stats
 
@@ -139,17 +139,17 @@ Celestial
 
 ## Conditions
 
-- [**Brand of the Silverlight**](https://bg3.wiki/wiki/Brand_of_the_Silverlight)Weapon attacks deal +5d8 [Radiant](../core-rules/damage-types/radiant.md) damage.
-- [**Lunar Legionary**](https://bg3.wiki/wiki/Lunar_Legionary)Grants [Brand of the Silverlight](https://bg3.wiki/wiki/Brand_of_the_Silverlight_(condition)) to all allies and [Lunar Radiance](https://bg3.wiki/wiki/Lunar_Radiance_(condition)) to all foes within 18 m (60 ft).
-- [**Selûne's Ire**](https://bg3.wiki/wiki/Sel%C3%BBne's_Ire_(condition))Can deal 12d12 [Radiant](../core-rules/damage-types/radiant.md) as a [reaction](../core-rules/resources.md) to an attacker.
+- [**Brand of the Silverlight**](../conditions/brand-of-the-silverlight.md)Weapon attacks deal +5d8 [Radiant](../core-rules/damage-types/radiant.md) damage.
+- [**Lunar Legionary**](../conditions/lunar-legionary.md)Grants [Brand of the Silverlight](https://bg3.wiki/wiki/Brand_of_the_Silverlight_(condition)) to all allies and [Lunar Radiance](https://bg3.wiki/wiki/Lunar_Radiance_(condition)) to all foes within 18 m (60 ft).
+- [**Selûne's Ire**](../conditions/selunes-ire-condition.md)Can deal 12d12 [Radiant](../core-rules/damage-types/radiant.md) as a [reaction](../core-rules/resources.md) to an attacker.
 
 ## Features
 
 - [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
-- [**Selûne's Ire**](https://bg3.wiki/wiki/Sel%C3%BBne's_Ire)Can deal 12d12 [Radiant](../core-rules/damage-types/radiant.md) as a [reaction](../core-rules/resources.md) to an attacker.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
+- [**Selûne's Ire**](../features/passive/selunes-ire.md)Can deal 12d12 [Radiant](../core-rules/damage-types/radiant.md) as a [reaction](../core-rules/resources.md) to an attacker.
 
 ## Tactician Difficulty Stats
 
@@ -191,18 +191,18 @@ Celestial
 
 ## Conditions
 
-- [**Brand of the Silverlight**](https://bg3.wiki/wiki/Brand_of_the_Silverlight)Weapon attacks deal +5d8 [Radiant](../core-rules/damage-types/radiant.md) damage.
-- [**Lunar Legionary**](https://bg3.wiki/wiki/Lunar_Legionary)Grants [Brand of the Silverlight](https://bg3.wiki/wiki/Brand_of_the_Silverlight_(condition)) to all allies and [Lunar Radiance](https://bg3.wiki/wiki/Lunar_Radiance_(condition)) to all foes within 18 m (60 ft).
-- [**Selûne's Ire**](https://bg3.wiki/wiki/Sel%C3%BBne's_Ire_(condition))Can deal 12d12 [Radiant](../core-rules/damage-types/radiant.md) as a [reaction](../core-rules/resources.md) to an attacker.
+- [**Brand of the Silverlight**](../conditions/brand-of-the-silverlight.md)Weapon attacks deal +5d8 [Radiant](../core-rules/damage-types/radiant.md) damage.
+- [**Lunar Legionary**](../conditions/lunar-legionary.md)Grants [Brand of the Silverlight](https://bg3.wiki/wiki/Brand_of_the_Silverlight_(condition)) to all allies and [Lunar Radiance](https://bg3.wiki/wiki/Lunar_Radiance_(condition)) to all foes within 18 m (60 ft).
+- [**Selûne's Ire**](../conditions/selunes-ire-condition.md)Can deal 12d12 [Radiant](../core-rules/damage-types/radiant.md) as a [reaction](../core-rules/resources.md) to an attacker.
 
 ## Features
 
 - [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
-- [**Selûne's Ire**](https://bg3.wiki/wiki/Sel%C3%BBne's_Ire)Can deal 12d12 [Radiant](../core-rules/damage-types/radiant.md) as a [reaction](../core-rules/resources.md) to an attacker.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
+- [**Selûne's Ire**](../features/passive/selunes-ire.md)Can deal 12d12 [Radiant](../core-rules/damage-types/radiant.md) as a [reaction](../core-rules/resources.md) to an attacker.
 - [**War Caster: Concentration**](../features/passive/war-caster-concentration.md)You have [Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) to maintain [Concentration](../core-rules/concentration.md) on a spell.
 
 ## Technical
@@ -219,17 +219,17 @@ Celestial
 
 `LOW_RamazithsTower_Nightsong_Shard`
 
-**Moonlight Slivers** are a type of [Celestial](../races/celestial.md) creature who can be encountered in [Act Three](../quests/acts/act-three.md) as part of the quest [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong).
+**Moonlight Slivers** are a type of [Celestial](../races/celestial.md) creature who can be encountered in [Act Three](../quests/acts/act-three.md) as part of the quest [Find the Nightsong](../quests/find-the-nightsong.md).
 
 ## Involvement
 
-If the party chooses to help [Lorroakan](lorroakan.md) capture [Dame Aylin](aylin.md) then she summons four Moonlight Slivers to aid her. They cast [Silvered Bulwark](https://bg3.wiki/wiki/Silvered_Bulwark) on her and can be dangerous enemies for an unprepared party.
+If the party chooses to help [Lorroakan](lorroakan.md) capture [Dame Aylin](aylin.md) then she summons four Moonlight Slivers to aid her. They cast [Silvered Bulwark](../spells/level-6/silvered-bulwark.md) on her and can be dangerous enemies for an unprepared party.
 
 ## Combat
 
 ### Attacks and actions
 
-[Banishing Smite (Melee)](https://bg3.wiki/wiki/Banishing_Smite_(Melee)) (Bonus Action)
+[Banishing Smite (Melee)](../spells/level-5/banishing-smite-melee.md) (Bonus Action)
 
 Possibly [Banish](../conditions/banished.md) your target to another plane of existence.
 
@@ -237,18 +237,18 @@ Possibly [Banish](../conditions/banished.md) your target to another plane of exi
 
 [Lunar Smite](../spells/level-1/lunar-smite.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Engulf your weapon in Selûne's light, dealing an additional 1d6 [Radiant](../core-rules/damage-types/radiant.md) damage and inflicting [Holy Fire](https://bg3.wiki/wiki/Holy_Fire_(condition)) on a hit.
+Engulf your weapon in Selûne's light, dealing an additional 1d6 [Radiant](../core-rules/damage-types/radiant.md) damage and inflicting [Holy Fire](../conditions/holy-fire-condition.md) on a hit.
 
 - Range: Normal weapon range
 
-[Selûne's Ire](https://bg3.wiki/wiki/Sel%C3%BBne's_Ire_(spell)) (Action)
+[Selûne's Ire](../spells/level-5/selunes-ire-spell.md) (Action)
 
 Strike back at an attacker with holy righteousness. It can use Selûne's Ire again after its next turn.
 
 - [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Silvered Bulwark](https://bg3.wiki/wiki/Silvered_Bulwark) (Bonus Action)
+[Silvered Bulwark](../spells/level-6/silvered-bulwark.md) (Bonus Action)
 
 Form an impenetrable barrier of moonlight around a target that follows them and makes all creatures within [Immune](../core-rules/resistances.md) to damage.
 
@@ -256,10 +256,10 @@ Form an impenetrable barrier of moonlight around a target that follows them and 
 
 ### Immunities
 
-- [Charmed](../conditions/technical/charmed-status-group.md) conditions, such as [Charmed](../conditions/charmed.md) and [Dominated](https://bg3.wiki/wiki/Dominated)
-- [Frightened](../conditions/technical/frightened-status-group.md) conditions, such as [Frightened](../conditions/frightened.md) and [Phantasmal Killer](https://bg3.wiki/wiki/Phantasmal_Killer_(condition))
+- [Charmed](../conditions/technical/charmed-status-group.md) conditions, such as [Charmed](../conditions/charmed.md) and [Dominated](../conditions/dominated.md)
+- [Frightened](../conditions/technical/frightened-status-group.md) conditions, such as [Frightened](../conditions/frightened.md) and [Phantasmal Killer](../conditions/phantasmal-killer-condition.md)
 
 ## Notes
 
-- Moonlight Silvers can target only [elementals](https://bg3.wiki/wiki/Elementals) with [Banishing Smite (Melee)](https://bg3.wiki/wiki/Banishing_Smite_(Melee)) and bypass the 50 HP threshold associated with the spell.
+- Moonlight Silvers can target only [elementals](https://bg3.wiki/wiki/Elementals) with [Banishing Smite (Melee)](../spells/level-5/banishing-smite-melee.md) and bypass the 50 HP threshold associated with the spell.
 - While Moonlight Silvers are winged creatures, they lack the ability to [Fly](../features/actions/fly-class-action.md) and are not immune to fall damage.

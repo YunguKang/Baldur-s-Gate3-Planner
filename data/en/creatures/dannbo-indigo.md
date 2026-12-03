@@ -35,21 +35,21 @@ Male
 
 ### Family
 
-[Sammia Indigo](https://bg3.wiki/wiki/Sammia_Indigo) *(mother)*<br>[Billigan Indigo](https://bg3.wiki/wiki/Billigan_Indigo) *(father)*
+[Sammia Indigo](sammia-indigo.md) *(mother)*<br>[Billigan Indigo](billigan-indigo.md) *(father)*
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -91,7 +91,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -129,7 +129,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -167,7 +167,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -187,7 +187,7 @@ Male
 
 `BG_Child`
 
-**Dannbo Indigo** is a [human](https://bg3.wiki/wiki/Human) child. He is waiting to get into [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) with his family at the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Dannbo Indigo** is a [human](../races/human.md) child. He is waiting to get into [Baldur's Gate](../locations/baldurs-gate.md) with his family at the [South Span Checkpoint](../locations/south-span-checkpoint.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Pa said the Flaming Fist would be nice. But they don't seem nice. „
 
@@ -197,4 +197,4 @@ Male
 
 ### Act Three
 
-Dannbo is running around with [Torin Crysst](https://bg3.wiki/wiki/Torin_Crysst) near his parents [Billigan Indigo](https://bg3.wiki/wiki/Billigan_Indigo) and [Sammia Indigo](https://bg3.wiki/wiki/Sammia_Indigo) while waiting for the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) to grant them entry. However, the checkpoint is closed and Dannbo remarks that the Fist do not seem so nice after all.
+Dannbo is running around with [Torin Crysst](torin-crysst.md) near his parents [Billigan Indigo](billigan-indigo.md) and [Sammia Indigo](sammia-indigo.md) while waiting for the [Flaming Fist](../lore/flaming-fist.md) to grant them entry. However, the checkpoint is closed and Dannbo remarks that the Fist do not seem so nice after all.

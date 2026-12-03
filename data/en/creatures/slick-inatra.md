@@ -38,21 +38,21 @@ Female
 
 ### Faction
 
-[Zhentarim](https://bg3.wiki/wiki/Zhentarim)
+[Zhentarim](../lore/zhentarim.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -60,11 +60,11 @@ Female
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 ### Subclass
 
-[Beast Master](https://bg3.wiki/wiki/Beast_Master)
+[Beast Master](../classes/subclasses/beast-master.md)
 
 - Balanced
 - Explorer
@@ -118,11 +118,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
 
 ## Explorer Difficulty Stats
 
@@ -172,11 +172,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
 
 ## Tactician Difficulty Stats
 
@@ -226,11 +226,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
 
 ## Technical
 
@@ -250,7 +250,7 @@ Female
 
 `EQP_Longbow_B_StuddedLeather`
 
-**Slick Inatra** is a [high half elven](https://bg3.wiki/wiki/High_half-elf) [ranger](https://bg3.wiki/wiki/Ranger) and sergeant of the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) in the [Guildhall](https://bg3.wiki/wiki/Guildhall), during [Act Three](https://bg3.wiki/wiki/Act_Three).[1] She is the local leader of the Zhent mercenaries, protecting the Guildhall against [Stone Lord](https://bg3.wiki/wiki/Stone_Lord) intrusions.
+**Slick Inatra** is a [high half elven](https://bg3.wiki/wiki/High_half-elf) [ranger](../classes/ranger.md) and sergeant of the [Zhentarim](../lore/zhentarim.md) in the [Guildhall](../locations/guildhall.md), during [Act Three](../quests/acts/act-three.md).[1] She is the local leader of the Zhent mercenaries, protecting the Guildhall against [Stone Lord](https://bg3.wiki/wiki/Stone_Lord) intrusions.
 
 > “ We're all on the same side, friend. Nine-Fingers invited us herself. „
 
@@ -260,63 +260,63 @@ Female
 
 ### Protecting the Guildhall
 
-Inatra is in the [Guildhall](https://bg3.wiki/wiki/Guildhall), where she can be first observed talking with [The Professor](https://bg3.wiki/wiki/The_Professor), reassuring them of their loyalty in regards to their alliance with the [Guild](https://bg3.wiki/wiki/The_Guild).[2] Afterward, Inatra patrols the pit, southern and southwesthern half of the Guildhall, occasionally stopping to chat with other [Zhentarim](https://bg3.wiki/wiki/Zhentarim) members. The [Caravan Strongbox](https://bg3.wiki/wiki/Caravan_Strongbox) can be given to her for a reward if the party decided to deliver it themselves. However, if the party gave the chest to [Zarys](https://bg3.wiki/wiki/Zarys) back in [Act One](https://bg3.wiki/wiki/Act_One), it can instead be pickpocketed from her or looted from her corpse. The [Iron Flask](https://bg3.wiki/wiki/Iron_Flask) will still be inside.
+Inatra is in the [Guildhall](../locations/guildhall.md), where she can be first observed talking with [The Professor](the-professor.md), reassuring them of their loyalty in regards to their alliance with the [Guild](../lore/the-guild.md).[2] Afterward, Inatra patrols the pit, southern and southwesthern half of the Guildhall, occasionally stopping to chat with other [Zhentarim](../lore/zhentarim.md) members. The [Caravan Strongbox](../items/other/caravan-strongbox.md) can be given to her for a reward if the party decided to deliver it themselves. However, if the party gave the chest to [Zarys](zarys.md) back in [Act One](../quests/acts/act-one.md), it can instead be pickpocketed from her or looted from her corpse. The [Iron Flask](../items/consumables/iron-flask.md) will still be inside.
 
-During her patrol, she occasionally talks to her subordinates,[3] telling them to be careful,[4] and that they are still waiting for orders.[5] She frequently stops by to chat with and chastise [Phase](https://bg3.wiki/wiki/Phase) in particular, for his unflattering hygiene and his tendencies to play betting games.[6]
+During her patrol, she occasionally talks to her subordinates,[3] telling them to be careful,[4] and that they are still waiting for orders.[5] She frequently stops by to chat with and chastise [Phase](phase.md) in particular, for his unflattering hygiene and his tendencies to play betting games.[6]
 
 ### Battle for the Guildhall
 
-If [Roah Moonglow](https://bg3.wiki/wiki/Roah_Moonglow), [Boss Friol](https://bg3.wiki/wiki/Friol), or [Trinoda](https://bg3.wiki/wiki/Trinoda) attempts to take over the Guildhall, Inatra joins the fight alongside her Zhentarim allies against the Guild. Siding against the Zhentarim ends in Inatra's demise, or in her disappearance if she is knocked out.
+If [Roah Moonglow](roah-moonglow.md), [Boss Friol](friol.md), or [Trinoda](trinoda.md) attempts to take over the Guildhall, Inatra joins the fight alongside her Zhentarim allies against the Guild. Siding against the Zhentarim ends in Inatra's demise, or in her disappearance if she is knocked out.
 
-If the party aids the Zhentarim to win the battle, and if she survives the fight in [Guildhall](https://bg3.wiki/wiki/Guildhall), Inatra takes position at the door leading into the guildmaster's office. She remarks that she did truly respect [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene), but nevertheless had no qualms following orders to attack her.[7]
+If the party aids the Zhentarim to win the battle, and if she survives the fight in [Guildhall](../locations/guildhall.md), Inatra takes position at the door leading into the guildmaster's office. She remarks that she did truly respect [Nine-Fingers Keene](nine-fingers-keene.md), but nevertheless had no qualms following orders to attack her.[7]
 
-Inatra can be summoned with [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) variant [Black Fist Enforcers](https://bg3.wiki/wiki/Black_Fist_Enforcers), if the party completes [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke) and sides with the [Zhentarim](https://bg3.wiki/wiki/Zhentarim).
+Inatra can be summoned with [Gather Your Allies](../features/actions/gather-your-allies-class-action.md) variant [Black Fist Enforcers](../features/actions/black-fist-enforcers.md), if the party completes [Aid the Underduke](../quests/aid-the-underduke.md) and sides with the [Zhentarim](../lore/zhentarim.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Cunning Action: Dash](https://bg3.wiki/wiki/Cunning_Action:_Dash) (Bonus Action)
+[Cunning Action: Dash](../features/actions/cunning-action-dash.md) (Bonus Action)
 
-Cover more distance this turn: double your [movement speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [movement speed](../core-rules/resources.md).
 
 - Range: Self
 
-[Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) (Action + Bonus Action + Level 1 Spell Slot) – [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
+[Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md) (Action + Bonus Action + Level 1 Spell Slot) – [Longbow +1](../equipment/weapons/longbow-plus-1.md)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow +1](../equipment/weapons/longbow-plus-1.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Sneak Attack (Ranged)](https://bg3.wiki/wiki/Sneak_Attack_(Ranged)) (Action) – [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
+[Sneak Attack (Ranged)](../features/actions/sneak-attack-ranged.md) (Action) – [Longbow +1](../equipment/weapons/longbow-plus-1.md)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
-[Wolf Companion](https://bg3.wiki/wiki/Wolf_Companion) (Action)
+[Wolf Companion](../features/actions/wolf-companion.md) (Action)
 
-Summon a wolf that can inflict devastating wounds and knock down enemies with its [Lunging Bite](https://bg3.wiki/wiki/Lunging_Bite).
+Summon a wolf that can inflict devastating wounds and knock down enemies with its [Lunging Bite](../features/actions/lunging-bite.md).
 
 - Range: 18 m (60 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ## Loot
 
-- [Caravan Strongbox](https://bg3.wiki/wiki/Caravan_Strongbox) - only if the Caravan Strongbox has been delivered to Zarys back in [Act One](https://bg3.wiki/wiki/Act_One)
-- [Drow Poison](https://bg3.wiki/wiki/Drow_Poison)
-- [Longbow +1](https://bg3.wiki/wiki/Longbow_%2B1)
-- [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour)
+- [Caravan Strongbox](../items/other/caravan-strongbox.md) - only if the Caravan Strongbox has been delivered to Zarys back in [Act One](../quests/acts/act-one.md)
+- [Drow Poison](../items/consumables/drow-poison.md)
+- [Longbow +1](../equipment/weapons/longbow-plus-1.md)
+- [Studded Leather Armour](../equipment/armour/studded-leather-armour.md)
 
 ## Idle banter
 
@@ -408,16 +408,16 @@ Summon a wolf that can inflict devastating wounds and knock down enemies with it
 
 ## Related quests
 
-- [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment)
-- [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke)
-- [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain)
+- [Find the Missing Shipment](../quests/find-the-missing-shipment.md)
+- [Aid the Underduke](../quests/aid-the-underduke.md)
+- [Confront the Elder Brain](../quests/confront-the-elder-brain.md)
 
 ## Notes and references
 
-1. ↑ Slick Inatra uses the same hairstyle as [Minthara](https://bg3.wiki/wiki/Minthara), [Fentamia Viney](https://bg3.wiki/wiki/Fentamia_Viney), and [Glynda Oltower](https://bg3.wiki/wiki/Glynda_Oltower).
-2. ↑ "Dialogue with [The Professor](https://bg3.wiki/wiki/The_Professor):<br>*"We're all on the same side, friend. [Nine-Fingers](https://bg3.wiki/wiki/Nine-Fingers_Keene) invited us herself."* - Slick Inatra <br>*"The guildmaster hired you, yes - but I think it's best if your Zhentarim keep to themselves. There's not a lot of trust in the Guildhall of late."* - The Professor <br>*"You're all scared shitless of the Stone Lord, you mean. Which is exactly why your boss hired us."*
-3. ↑ Slick Inatra acts as the leader of the group of Zhentarim in the Guildhall, until [Roah](https://bg3.wiki/wiki/Roah_Moonglow) or [Boss Friol](https://bg3.wiki/wiki/Friol) arrives. She appears to be the one giving orders to the rest of the Zhentarim, and [Phase](https://bg3.wiki/wiki/Phase) refers to her as a Sergeant. It is not clear if Slick Inatra was aware of the Zhents' true purpose at the Guildhall before the takeover, as she mentions to Phase she has yet to receive any further orders, yet at the same time [Carlorina the Wolf](https://bg3.wiki/wiki/Carlorina_the_Wolf) and [Gravedigger Karcen](https://bg3.wiki/wiki/Gravedigger_Karcen) are seemingly meant to be on alert for an unexplained signal.
-4. ↑ "Dialogue with [Phase](https://bg3.wiki/wiki/Phase):<br>*"Make sure the others keep to themselves. This place is jumpy - better to give the Guildies their space."* - Slick Inatra<br> *"'S not like we're bloody diseased, boss."* - Phase<br> *"Worst, Phase - we're Zhentarim."*
+1. ↑ Slick Inatra uses the same hairstyle as [Minthara](minthara.md), [Fentamia Viney](fentamia-viney.md), and [Glynda Oltower](glynda-oltower.md).
+2. ↑ "Dialogue with [The Professor](the-professor.md):<br>*"We're all on the same side, friend. [Nine-Fingers](nine-fingers-keene.md) invited us herself."* - Slick Inatra <br>*"The guildmaster hired you, yes - but I think it's best if your Zhentarim keep to themselves. There's not a lot of trust in the Guildhall of late."* - The Professor <br>*"You're all scared shitless of the Stone Lord, you mean. Which is exactly why your boss hired us."*
+3. ↑ Slick Inatra acts as the leader of the group of Zhentarim in the Guildhall, until [Roah](roah-moonglow.md) or [Boss Friol](friol.md) arrives. She appears to be the one giving orders to the rest of the Zhentarim, and [Phase](phase.md) refers to her as a Sergeant. It is not clear if Slick Inatra was aware of the Zhents' true purpose at the Guildhall before the takeover, as she mentions to Phase she has yet to receive any further orders, yet at the same time [Carlorina the Wolf](carlorina-the-wolf.md) and [Gravedigger Karcen](gravedigger-karcen.md) are seemingly meant to be on alert for an unexplained signal.
+4. ↑ "Dialogue with [Phase](phase.md):<br>*"Make sure the others keep to themselves. This place is jumpy - better to give the Guildies their space."* - Slick Inatra<br> *"'S not like we're bloody diseased, boss."* - Phase<br> *"Worst, Phase - we're Zhentarim."*
 5. ↑ "Dialogue with Phase:<br>*"What are we waiting for, Inatra? If we're meant to fight this Stone Lord, then let's bloody be about it."* - Phase <br> *"See my uniform, Phase? It's nicer than yours, agreed? And not just because I don't sleep in it. That's because I outrank you. So when I say that I haven't even been told our orders yet, I want you to believe me."* - Slick Inatra <br>*"Yes. Sergeant."* - Phase <br>*"I'd also like you to bathe sometime this tenday."*<br> *"Yes, sergeant."*
 6. ↑ "Dialogue with Phase:<br>*"The locals going to kick us out, sergeant?"* - Phase <br>*"Just you, Phase. You rob the place of its glamour."* - Slick Inatra <br>*"No loss. Last time I was here they had dice, blood-bouts, the works. Now it's just a lot of sulking pickpockets."*<br> *"Those sulks are paying us, Phase. So chin up, make your coin, and you can lose it somewhere else. Aye?"*
 7. ↑ *"I meant it when I said I respected Keene. I don't have to like my orders, just follow 'em."*

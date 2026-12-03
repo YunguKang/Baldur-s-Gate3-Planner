@@ -49,7 +49,7 @@ Male
 
 ### Hometown
 
-[Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn)
+[Faerûn](../locations/faerun.md)
 
 ## Stats
 
@@ -247,11 +247,11 @@ Male
 
 `GOB_Volo_Imprisoned_Trade`
 
-**Volothamp Geddarm**, or **Volo**, for short, is a [Camp Follower](../characters/camp-followers.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. He is first located at the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) during [Act One](../quests/acts/act-one.md), interviewing a bear. Volo is a recurring character in [Forgotten Realms](https://forgottenrealms.fandom.com/wiki/Forgotten_Realms) media and a returning character from *Baldur's Gate* and *Baldur's Gate II: Throne of Bhaal*.
+**Volothamp Geddarm**, or **Volo**, for short, is a [Camp Follower](../characters/camp-followers.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. He is first located at the [Sacred Pool](../locations/sacred-pool.md) during [Act One](../quests/acts/act-one.md), interviewing a bear. Volo is a recurring character in [Forgotten Realms](https://forgottenrealms.fandom.com/wiki/Forgotten_Realms) media and a returning character from *Baldur's Gate* and *Baldur's Gate II: Throne of Bhaal*.
 
 > “ Our fates are bound, my wisdom vast, I dearly hope our kinship lasts! „
 
-— Volo's dedication written in [Volo's Guide to Baldur's Gate (Signed)](https://bg3.wiki/wiki/Volo's_Guide_to_Baldur's_Gate_(Signed))
+— Volo's dedication written in [Volo's Guide to Baldur's Gate (Signed)](../items/books/volos-guide-to-baldurs-gate-signed.md)
 
 ## Overview
 
@@ -261,7 +261,7 @@ Volothamp Geddarm is a widely travelled wizard, most known for his guidebooks su
 
 ### Act One
 
-Volo is first located at the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) in the [Emerald Grove](../locations/emerald-grove.md). If the player character interacts with him there, he requests an interview on the recent [goblin](../races/goblin.md) assault against the Grove. Telling him a false story results in the [A Very Tall Tale](../backgrounds/entertainer.md) inspiration to characters with the [Entertainer](../backgrounds/entertainer.md) background. He then departs for the [Goblin Camp](../locations/goblin-camp.md), intent on documenting goblin behaviour from the inside.
+Volo is first located at the [Sacred Pool](../locations/sacred-pool.md) in the [Emerald Grove](../locations/emerald-grove.md). If the player character interacts with him there, he requests an interview on the recent [goblin](../races/goblin.md) assault against the Grove. Telling him a false story results in the [A Very Tall Tale](../backgrounds/entertainer.md) inspiration to characters with the [Entertainer](../backgrounds/entertainer.md) background. He then departs for the [Goblin Camp](../locations/goblin-camp.md), intent on documenting goblin behaviour from the inside.
 
 The party later finds Volo as a captive to the goblins, who force him to act as their jester and "entertainment". After faltering his performance, Volo is locked in a cage inside the [Shattered Sanctum](../locations/shattered-sanctum.md). If rescued, the party can invite him to their [Campsite](../locations/campsite.md) and the following inspiration is gained:
 
@@ -272,7 +272,7 @@ If he is not freed before the conclusion of the Grove's quest line, Volo remains
 
 If Volo is pickpocketed during his dialogue after opening the cage door, he does not drink a [Potion of Invisibility](../items/consumables/potion-of-invisibility.md). Instead, he stands still and initiates combat with any patrolling goblin who sees him. The party members are not forced into combat, even after Volo dies.
 
-If Volo arrives at the party's campsite, he offers to remove the [Mind Flayer Tadpole](mind-flayer-tadpole.md) from the player character's skull via a highly questionable eye surgery. Agreeing to his eye surgery ends in catastrophe, but the player character receives [Volo's Ersatz Eye](../items/other/volos-ersatz-eye.md) as compensation, granting a [permanent enhancement](https://bg3.wiki/wiki/Volo's_Ersatz_Eye_(passive_feature)). This offer is only available during [Act One](../quests/acts/act-one.md) and [Act Two](../quests/acts/act-two.md). If the player character accepts Volo's surgery, he leaves afterwards. If [Wyll](wyll.md) speaks with him, selecting the option *"Sorry, but I have no eyes left to spare"* causes him to leave camp as well, with no compensation.
+If Volo arrives at the party's campsite, he offers to remove the [Mind Flayer Tadpole](mind-flayer-tadpole.md) from the player character's skull via a highly questionable eye surgery. Agreeing to his eye surgery ends in catastrophe, but the player character receives [Volo's Ersatz Eye](../items/other/volos-ersatz-eye.md) as compensation, granting a [permanent enhancement](../features/passive/volos-ersatz-eye-passive-feature.md). This offer is only available during [Act One](../quests/acts/act-one.md) and [Act Two](../quests/acts/act-two.md). If the player character accepts Volo's surgery, he leaves afterwards. If [Wyll](wyll.md) speaks with him, selecting the option *"Sorry, but I have no eyes left to spare"* causes him to leave camp as well, with no compensation.
 
 At the conclusion of the Emerald Grove questline, Volo attends the celebratory party regardless of which side the party aligned with. If the Grove was protected, he sings a song. If the Grove was attacked, he is kept in a cage (for his own protection) and asks the player character pointed questions as to how they justify slaughtering the [refugees](../lore/tiefling-refugees.md).
 
@@ -280,7 +280,7 @@ If the player character does not allow Volo to perform eye surgery, he remains i
 
 ### Act Three
 
-In [Baldur's Gate](../locations/baldurs-gate.md), Volo is trapped in front of the [Steel Watch Foundry](../locations/steel-watch-foundry.md) near the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks), [Restrained](https://bg3.wiki/wiki/Restrained_(chair)) to a rail cart loaded with eight [Smokepowder Barrels](https://bg3.wiki/wiki/Smokepowder_Barrel) and with an angry mob ready to execute him. If the party rescues and speaks with him after, he appears again at camp and offers the book [Regarding the Slayer](../items/books/regarding-the-slayer.md).
+In [Baldur's Gate](../locations/baldurs-gate.md), Volo is trapped in front of the [Steel Watch Foundry](../locations/steel-watch-foundry.md) near the [Grey Harbour Docks](../locations/grey-harbour-docks.md), [Restrained](../conditions/restrained-chair.md) to a rail cart loaded with eight [Smokepowder Barrels](../items/consumables/smokepowder-barrel.md) and with an angry mob ready to execute him. If the party rescues and speaks with him after, he appears again at camp and offers the book [Regarding the Slayer](../items/books/regarding-the-slayer.md).
 
 Saving Volo again grants the inspiration [Saving a Fellow Tale-Spinner](../backgrounds/charlatan.md) to party members with the [Charlatan](../backgrounds/charlatan.md) background.
 
@@ -369,29 +369,29 @@ Volo's corpse can be communed with using [Speak with Dead](../spells/level-3/spe
 
 Volo also sells items from the following treasure tables
 
-- [Poor Trader Table](https://bg3.wiki/wiki/Poor_Trader_Table)
-- [Scroll Table](https://bg3.wiki/wiki/Scroll_Table)
-- [Common Music Instrument Subtable](https://bg3.wiki/wiki/Common_Music_Instrument_Subtable)
+- [Poor Trader Table](../items/tables/poor-trader-table.md)
+- [Scroll Table](../items/tables/scroll-table.md)
+- [Common Music Instrument Subtable](../items/tables/common-music-instrument-subtable.md)
 
 In addition, he sells a random Scholar/Travel/Monster/Politics/Entertainment book.
 
 ## Related Quests
 
-- [Rescue Volo](https://bg3.wiki/wiki/Rescue_Volo)
+- [Rescue Volo](../quests/rescue-volo.md)
 - [Gather Your Allies](../quests/gather-your-allies-quest.md)
 
 ## Related literature
 
-- [Balthazar Personal Notes: 3](https://bg3.wiki/wiki/Balthazar_Personal_Notes:_3)
-- [Born to be Wild](https://bg3.wiki/wiki/Born_to_be_Wild)
-- [Dearest Elminster](https://bg3.wiki/wiki/Dearest_Elminster)
-- [For the Attention of Volothamp Geddarm](https://bg3.wiki/wiki/For_the_Attention_of_Volothamp_Geddarm)
-- [On Goblins: My Life Among the Conquering Host](https://bg3.wiki/wiki/On_Goblins:_My_Life_Among_the_Conquering_Host)
-- [Volo's Complete Guide to the Behaviour of Nymphs](https://bg3.wiki/wiki/Volo's_Complete_Guide_to_the_Behaviour_of_Nymphs)
-- [Volo's Guide to Baldur's Gate](https://bg3.wiki/wiki/Volo's_Guide_to_Baldur's_Gate)
-- [Volo's Guide to Baldur's Gate (Signed)](https://bg3.wiki/wiki/Volo's_Guide_to_Baldur's_Gate_(Signed))
-- [Volo's Guide to Spirits and Spectres](https://bg3.wiki/wiki/Volo's_Guide_to_Spirits_and_Spectres)
-- [Volo's Note](https://bg3.wiki/wiki/Volo's_Note)
+- [Balthazar Personal Notes: 3](../items/books/balthazar-personal-notes-3.md)
+- [Born to be Wild](../items/books/born-to-be-wild.md)
+- [Dearest Elminster](../items/books/dearest-elminster.md)
+- [For the Attention of Volothamp Geddarm](../items/books/for-the-attention-of-volothamp-geddarm.md)
+- [On Goblins: My Life Among the Conquering Host](../items/books/on-goblins-my-life-among-the-conquering-host.md)
+- [Volo's Complete Guide to the Behaviour of Nymphs](../items/books/volos-complete-guide-to-the-behaviour-of-nymphs.md)
+- [Volo's Guide to Baldur's Gate](../items/books/volos-guide-to-baldurs-gate.md)
+- [Volo's Guide to Baldur's Gate (Signed)](../items/books/volos-guide-to-baldurs-gate-signed.md)
+- [Volo's Guide to Spirits and Spectres](../items/books/volos-guide-to-spirits-and-spectres.md)
+- [Volo's Note](../items/books/volos-note.md)
 
 ## Notes
 
@@ -410,4 +410,4 @@ In addition, he sells a random Scholar/Travel/Monster/Politics/Entertainment boo
 
 ## See also
 
-- [List of references to previous Baldur's Gate games](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur's_Gate_games)
+- [List of references to previous Baldur's Gate games](../lists/list-of-references-to-previous-baldurs-gate-games.md)

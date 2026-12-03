@@ -42,11 +42,11 @@ Livestock
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 - Balanced
 - Explorer
@@ -104,8 +104,8 @@ Livestock
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -159,8 +159,8 @@ Livestock
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -214,8 +214,8 @@ Livestock
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -231,7 +231,7 @@ Livestock
 
 `Ox`
 
-**Frightened Ox** is an [ox](https://bg3.wiki/wiki/Ox) which can be found near the entrance to the [Zhentarim Basement](https://bg3.wiki/wiki/Zhentarim_Basement) at [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Frightened Ox** is an [ox](../races/ox.md) which can be found near the entrance to the [Zhentarim Basement](../locations/zhentarim-basement.md) at [Waukeen's Rest](../locations/waukeens-rest.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Monsters... everywhere... kill... „
 
@@ -248,7 +248,7 @@ Approaching the Frightened Ox in the barn behind the inn triggers a conversation
 - *Back away.*
 - *Defend yourself.*
 
-Otherwise, the party can try to perform an [Ability Check](https://bg3.wiki/wiki/Ability_Check) to pacify him:
+Otherwise, the party can try to perform an [Ability Check](../core-rules/abilities.md) to pacify him:
 
 [1]
 
@@ -259,7 +259,7 @@ Otherwise, the party can try to perform an [Ability Check](https://bg3.wiki/wiki
   - [BARBARIAN] [PERFORMANCE] *Stare him down, as you have so many beasts in the wild.* (DC 5)
   - [RANGER] [DRUID] [PERFORMANCE] *Bow deeply - a submissive gesture.* (DC 5)
 
-If using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), the check is slightly easier and no animal handling check is required:
+If using [Speak with Animals](../spells/level-1/speak-with-animals.md), the check is slightly easier and no animal handling check is required:
 
 [1]
 
@@ -269,7 +269,7 @@ If using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), the che
 - [BERSERKER] [INTIMIDATION] **BACK DOWN, BEAST.** (DC 5)
 - [BARBARIAN] [INTIMIDATION] Back down. **Or else.** (DC 5)
 
-However, he attacks [Drow](https://bg3.wiki/wiki/Drow) on sight, if using Speak with Animals.
+However, he attacks [Drow](../races/drow.md) on sight, if using Speak with Animals.
 
 ## Notes and references
 

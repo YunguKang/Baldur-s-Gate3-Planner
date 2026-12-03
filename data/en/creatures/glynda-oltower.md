@@ -31,11 +31,11 @@ wiki_categories:
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -45,15 +45,15 @@ Tools Trader
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -107,7 +107,7 @@ Tools Trader
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -157,7 +157,7 @@ Tools Trader
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -207,7 +207,7 @@ Tools Trader
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -231,7 +231,7 @@ Tools Trader
 
 `WYR_Bridge_Trader_Tools`
 
-**Glynda Oltower** is a trader in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Glynda Oltower** is a trader in [Wyrm's Crossing](../locations/wyrms-crossing.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Need something? I got the tools for *any* job. *Any* job. „
 
@@ -247,11 +247,11 @@ Glynda is one of many merchants located along the bridge of Wyrm's Crossing at X
 
 *Corresponds to `WYR_Bridge_Trader_Tools`*
 
-- [Scrap and Shrapnel Grenade](https://bg3.wiki/wiki/Scrap_and_Shrapnel_Grenade)
-- [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb)
-- [Thieves' Tools](https://bg3.wiki/wiki/Thieves%27_Tools)
-- [Trap Disarm Toolkit](https://bg3.wiki/wiki/Trap_Disarm_Toolkit)
-- [Water](https://bg3.wiki/wiki/Water)
+- [Scrap and Shrapnel Grenade](../items/consumables/scrap-and-shrapnel-grenade.md)
+- [Smokepowder Bomb](../items/consumables/smokepowder-bomb.md)
+- [Thieves' Tools](../items/consumables/thieves-tools.md)
+- [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md)
+- [Water](../items/other/water.md)
 
 ## Idle banter
 

@@ -40,15 +40,15 @@ Looter
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Kobold](https://bg3.wiki/wiki/Kobold)
+[Kobold](../races/kobold.md)
 
 - Balanced
 - Explorer
@@ -106,11 +106,11 @@ Looter
 
 ## Features
 
-- [**Cauteriser**](https://bg3.wiki/wiki/Cauteriser)Deals an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire). On a hit, the target starts [Burning](https://bg3.wiki/wiki/Burning_(condition)) unless it succeeds a Constitution [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Cauteriser**](../features/passive/cauteriser.md)Deals an additional 1d4 [Fire](../core-rules/damage-types/fire.md). On a hit, the target starts [Burning](../conditions/burning.md) unless it succeeds a Constitution [Saving Throw](../core-rules/saving-throws.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -164,11 +164,11 @@ Looter
 
 ## Features
 
-- [**Cauteriser**](https://bg3.wiki/wiki/Cauteriser)Deals an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire). On a hit, the target starts [Burning](https://bg3.wiki/wiki/Burning_(condition)) unless it succeeds a Constitution [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Cauteriser**](../features/passive/cauteriser.md)Deals an additional 1d4 [Fire](../core-rules/damage-types/fire.md). On a hit, the target starts [Burning](../conditions/burning.md) unless it succeeds a Constitution [Saving Throw](../core-rules/saving-throws.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -222,12 +222,12 @@ Looter
 
 ## Features
 
-- [**Cauteriser**](https://bg3.wiki/wiki/Cauteriser)Deals an additional 1d4 [Fire](https://bg3.wiki/wiki/Fire). On a hit, the target starts [Burning](https://bg3.wiki/wiki/Burning_(condition)) unless it succeeds a Constitution [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Cauteriser**](../features/passive/cauteriser.md)Deals an additional 1d4 [Fire](../core-rules/damage-types/fire.md). On a hit, the target starts [Burning](../conditions/burning.md) unless it succeeds a Constitution [Saving Throw](../core-rules/saving-throws.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
 
 ## Technical
 
@@ -251,7 +251,7 @@ Looter
 
 `None`
 
-**Bugthimble** is a [kobold](https://bg3.wiki/wiki/Kobold) who appears if a [Dirt Mound](https://bg3.wiki/wiki/Dirt_Mound) in the [Lower City graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)) at X: 8 Y: 24 is dug.
+**Bugthimble** is a [kobold](../races/kobold.md) who appears if a [Dirt Mound](../core-rules/dirt-mound.md) in the [Lower City graveyard](../locations/graveyard-lower-city.md) at X: 8 Y: 24 is dug.
 
 > “ 'ere! Whatcha doing? Get them sausage fingers off my crate! „
 
@@ -261,7 +261,7 @@ Looter
 
 ### Act Three
 
-If a party member digs up the [Dirt Mound](https://bg3.wiki/wiki/Dirt_Mound), Bugthimble pops out and tells the interacting player character to get their hands off her 'crate' which she found first. They can respond a number of different ways. [Gnome](https://bg3.wiki/wiki/Gnome) and [Dragonborn](https://bg3.wiki/wiki/Dragonborn) characters get special dialogue.
+If a party member digs up the [Dirt Mound](../core-rules/dirt-mound.md), Bugthimble pops out and tells the interacting player character to get their hands off her 'crate' which she found first. They can respond a number of different ways. [Gnome](../races/gnome.md) and [Dragonborn](../races/dragonborn.md) characters get special dialogue.
 
 [1]
 
@@ -293,9 +293,9 @@ Trying to leave causes Bugthimble to stop the party and try to get an extortion 
 - [DRAGONBORN] You'd ask this of me? We're practically kin.
 - *Attack.* [4]
 
-If Bugthimble is killed in combat, [Kurwin's Cauteriser](https://bg3.wiki/wiki/Kurwin%27s_Cauteriser) can be looted from her corpse. Making Bugthimble flee or burying her alive prevents the party from obtaining Kurwin's Cauteriser. If Bugthimble is convinced the 'crate' is owned by [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene) and the extortion intimidation check is passed, Bugthimble throws Kurwin's Cauteriser at the party before fleeing.
+If Bugthimble is killed in combat, [Kurwin's Cauteriser](../equipment/weapons/kurwins-cauteriser.md) can be looted from her corpse. Making Bugthimble flee or burying her alive prevents the party from obtaining Kurwin's Cauteriser. If Bugthimble is convinced the 'crate' is owned by [Nine-Fingers Keene](nine-fingers-keene.md) and the extortion intimidation check is passed, Bugthimble throws Kurwin's Cauteriser at the party before fleeing.
 
-Regardless of the option chosen, looting the gold from the 'crate' grants the inspiration [Grave Prospector](https://bg3.wiki/wiki/Charlatan#Grave_Prospector) to party members with the [Charlatan](https://bg3.wiki/wiki/Charlatan) background.
+Regardless of the option chosen, looting the gold from the 'crate' grants the inspiration [Grave Prospector](../backgrounds/charlatan.md) to party members with the [Charlatan](../backgrounds/charlatan.md) background.
 
 ### Companion approval
 
@@ -309,17 +309,17 @@ Paying her extortion fee:
 
 ## Combat
 
-When the fight starts six [Kobold Holes](https://bg3.wiki/wiki/Kobold_Hole) open up - they spawn kobolds unless the party blocks them by standing on them. The holes remain until five kobolds have spawned from each (a random mixture of kobolds, kobold scouts, or kobold inventors) or the hole is destroyed.
+When the fight starts six [Kobold Holes](../world/kobold-hole.md) open up - they spawn kobolds unless the party blocks them by standing on them. The holes remain until five kobolds have spawned from each (a random mixture of kobolds, kobold scouts, or kobold inventors) or the hole is destroyed.
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Kurwin's Cauteriser](https://bg3.wiki/wiki/Kurwin%27s_Cauteriser)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Kurwin's Cauteriser](../equipment/weapons/kurwins-cauteriser.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone_(Kobold)) (Action)
+[Throw Stone](../features/actions/throw-stone-kobold.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -327,16 +327,16 @@ Throws a sharp stone at a foe.
 
 ### Loot
 
-- [Kurwin's Cauteriser](https://bg3.wiki/wiki/Kurwin%27s_Cauteriser)
-- [Kobold's Chest Key](https://bg3.wiki/wiki/Kobold%27s_Chest_Key)
+- [Kurwin's Cauteriser](../equipment/weapons/kurwins-cauteriser.md)
+- [Kobold's Chest Key](../items/other/kobolds-chest-key.md)
 
 ## Related literature
 
-- [Map of the Sewers](https://bg3.wiki/wiki/Map_of_the_Sewers)
+- [Map of the Sewers](../items/books/map-of-the-sewers.md)
 
 ## Notes and references
 
 1. ↑ 1.0 1.1 Dialogue file: [Act3/LowerCity/LOW_KurwinCoffin_KoboldLooter](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_KurwinCoffin_KoboldLooter.html)
 2. ↑ 2.0 2.1 2.2 Causes Bugthimble to flee.
-3. ↑ Buries Bugthimble alive and causes [Paladins](https://bg3.wiki/wiki/Paladin) to break their Oath.
+3. ↑ Buries Bugthimble alive and causes [Paladins](../classes/paladin.md) to break their Oath.
 4. ↑ 4.0 4.1 4.2 4.3 4.4 4.5 4.6 Bugthimble attacks the party

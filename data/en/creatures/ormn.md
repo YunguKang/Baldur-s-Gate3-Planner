@@ -35,25 +35,25 @@ Male
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ### Hometown
 
-[Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+[Emerald Grove](../locations/emerald-grove.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Bear](https://bg3.wiki/wiki/Bear)
+[Bear](../races/bear.md)
 
 - Balanced
 - Explorer
@@ -103,7 +103,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -149,7 +149,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -195,7 +195,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -211,7 +211,7 @@ Male
 
 `Bear_Black`
 
-**Ormn** is a [Bear](https://bg3.wiki/wiki/Bear) in the [Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Ormn** is a [Bear](../races/bear.md) in the [Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md) in [Act One](../quests/acts/act-one.md).
 
 > “ He didn't come back, did he? His smell is gone. He's gone... „
 
@@ -221,15 +221,15 @@ Male
 
 ### Act One
 
-Ormn, one of [Halsin's](https://bg3.wiki/wiki/Halsin) animal companions, is down the hill from the elevator in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove). He continuously throw fish onto the ground if a party member picks them up, meaning he can slowly provide an unlimited amount of camp supplies.
+Ormn, one of [Halsin's](halsin.md) animal companions, is down the hill from the elevator in the [Emerald Grove](../locations/emerald-grove.md). He continuously throw fish onto the ground if a party member picks them up, meaning he can slowly provide an unlimited amount of camp supplies.
 
-The party can use [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) to interact with Ormn after rescuing Halsin, which grants 15 [XP](https://bg3.wiki/wiki/Experience). The [Amulet of Silvanus](https://bg3.wiki/wiki/Amulet_of_Silvanus) is nearby beneath a rock.
+The party can use [Speak with Animals](../spells/level-1/speak-with-animals.md) to interact with Ormn after rescuing Halsin, which grants 15 [XP](../core-rules/experience.md). The [Amulet of Silvanus](../equipment/amulets/amulet-of-silvanus.md) is nearby beneath a rock.
 
 ## Combat
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Bear)) (Action)
+[Claws](../features/actions/claws-bear.md) (Action)
 
 Lash out with deadly claws.
 

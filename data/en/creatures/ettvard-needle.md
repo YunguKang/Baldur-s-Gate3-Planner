@@ -35,25 +35,25 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
-Editor in chief for the *[Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette)*
+Editor in chief for the *[Baldur's Mouth Gazette](../items/other/baldurs-mouth-gazette.md)*
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 
@@ -97,7 +97,7 @@ Editor in chief for the *[Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%2
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -121,7 +121,7 @@ Editor in chief for the *[Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%2
 
 `BG_Commoner_Wealthy`
 
-**Ettvard Needle** is the human editor in chief for the *[Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette).* He is in the main building, the [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth), in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Ettvard Needle** is the human editor in chief for the *[Baldur's Mouth Gazette](../items/other/baldurs-mouth-gazette.md).* He is in the main building, the [Baldur's Mouth](../locations/baldurs-mouth.md), in the [Lower City](../locations/lower-city.md).
 
 > “ Gods, the untold depravity... it is unprintable. I'll be out of syndication if I publish your gore-smut confessional. „
 
@@ -129,15 +129,15 @@ Editor in chief for the *[Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%2
 
 ## Overview
 
-Needle claims to be close with [Lord Gortash](https://bg3.wiki/wiki/Enver_Gortash) and abuses his position of power in journalism to print propaganda for him.
+Needle claims to be close with [Lord Gortash](enver-gortash.md) and abuses his position of power in journalism to print propaganda for him.
 
 ## Involvement
 
-Talking to Ettvard starts the quest [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses) if the party has not already started it elsewhere. After conversing with him, Ettvard calls the guards to evict the party from the Baldur's Mouth, which makes the entire building a restricted area, making it harder to complete the quest. The quest also *only* becomes time sensitive after the party has spoken to Ettvard.
+Talking to Ettvard starts the quest [Stop the Presses](../quests/stop-the-presses.md) if the party has not already started it elsewhere. After conversing with him, Ettvard calls the guards to evict the party from the Baldur's Mouth, which makes the entire building a restricted area, making it harder to complete the quest. The quest also *only* becomes time sensitive after the party has spoken to Ettvard.
 
-If Gortash is dead, Ettvard loses interest in the party and exclusively publishes articles about Gortash's death, which makes the quest [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses) unavailable. Ettvard even calls the party "old news" and shoos them away, but this does not make the building a restricted area.
+If Gortash is dead, Ettvard loses interest in the party and exclusively publishes articles about Gortash's death, which makes the quest [Stop the Presses](../quests/stop-the-presses.md) unavailable. Ettvard even calls the party "old news" and shoos them away, but this does not make the building a restricted area.
 
-If Ettvard is killed, [Malek Stones](https://bg3.wiki/wiki/Malek_Stones) is promoted to editor in chief. If Malek Stones is also killed, then a new character called [Syril Valdemar](https://bg3.wiki/wiki/Syril_Valdemar) takes their place after a long rest.
+If Ettvard is killed, [Malek Stones](malek-stones.md) is promoted to editor in chief. If Malek Stones is also killed, then a new character called [Syril Valdemar](syril-valdemar.md) takes their place after a long rest.
 
 According to the Sword Coast Couriers address book, Ettvard has requested a full-time courier for shipping purposes.
 
@@ -145,7 +145,7 @@ According to the Sword Coast Couriers address book, Ettvard has requested a full
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Mace](https://bg3.wiki/wiki/Mace)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Mace](../equipment/weapons/mace.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -153,27 +153,27 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Silver Key](https://bg3.wiki/wiki/Silver_Key_(Baldur%27s_Mouth))[1]
-- [Ink-Spattered Key](https://bg3.wiki/wiki/Ink-Spattered_Key)[2]
+- [Silver Key](../items/other/silver-key-baldurs-mouth.md)[1]
+- [Ink-Spattered Key](../items/other/ink-spattered-key.md)[2]
 
 ## Related literature
 
-- [Address Book](https://bg3.wiki/wiki/Address_Book)
-- [Embrace Modernity](https://bg3.wiki/wiki/Embrace_Modernity)
-- [It's NOT Funny](https://bg3.wiki/wiki/It%27s_NOT_Funny)
-- [KEEP OUT](https://bg3.wiki/wiki/KEEP_OUT)
-- [Letter from Ettvard](https://bg3.wiki/wiki/Letter_from_Ettvard)
-- [My Good Friend Ettvard](https://bg3.wiki/wiki/My_Good_Friend_Ettvard)
-- [Needle's Points: Tips for Top Stories](https://bg3.wiki/wiki/Needle%27s_Points:_Tips_for_Top_Stories)
-- [News Hawker Float](https://bg3.wiki/wiki/News_Hawker_Float)
-- [Note from Estra](https://bg3.wiki/wiki/Note_from_Estra)
-- [Note to Self (Baldur's Mouth)](https://bg3.wiki/wiki/Note_to_Self_(Baldur%27s_Mouth))
-- [Notice of Termination](https://bg3.wiki/wiki/Notice_of_Termination)
-- [Pivot to New Target](https://bg3.wiki/wiki/Pivot_to_New_Target)
-- [Regarding Portrait Production](https://bg3.wiki/wiki/Regarding_Portrait_Production)
-- [Reminder to fire Malek](https://bg3.wiki/wiki/Reminder_to_fire_Malek)
-- [Skeletons in Patriar Closets](https://bg3.wiki/wiki/Skeletons_in_Patriar_Closets)
-- [To the Puzzle Editor](https://bg3.wiki/wiki/To_the_Puzzle_Editor)
+- [Address Book](../items/books/address-book.md)
+- [Embrace Modernity](../items/books/embrace-modernity.md)
+- [It's NOT Funny](../items/books/its-not-funny.md)
+- [KEEP OUT](../items/books/keep-out.md)
+- [Letter from Ettvard](../items/books/letter-from-ettvard.md)
+- [My Good Friend Ettvard](../items/books/my-good-friend-ettvard.md)
+- [Needle's Points: Tips for Top Stories](../items/books/needles-points-tips-for-top-stories.md)
+- [News Hawker Float](../items/books/news-hawker-float.md)
+- [Note from Estra](../items/books/note-from-estra.md)
+- [Note to Self (Baldur's Mouth)](../items/books/note-to-self-baldurs-mouth.md)
+- [Notice of Termination](../items/books/notice-of-termination.md)
+- [Pivot to New Target](../items/books/pivot-to-new-target.md)
+- [Regarding Portrait Production](../items/books/regarding-portrait-production.md)
+- [Reminder to fire Malek](../items/books/reminder-to-fire-malek.md)
+- [Skeletons in Patriar Closets](../items/books/skeletons-in-patriar-closets.md)
+- [To the Puzzle Editor](../items/books/to-the-puzzle-editor.md)
 
 ## Idle banter
 
@@ -213,7 +213,7 @@ Make a melee attack with your equipped weapon.
 -
   - **Ettvard Needle**: Boots-on-the-group interviews with victims of the miscreants. Yes, excellent.
 -
-  - **Ettvard Needle**: 'Local Tavernkeep HATES Adventurers: Here's Why'. Yes, [Alan](https://bg3.wiki/wiki/Alan_Alyth) owes me a favour.
+  - **Ettvard Needle**: 'Local Tavernkeep HATES Adventurers: Here's Why'. Yes, [Alan](alan-alyth.md) owes me a favour.
 
 ## Notes and references
 

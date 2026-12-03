@@ -35,21 +35,21 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Hyena](https://bg3.wiki/wiki/Hyena)
+[Hyena](../races/hyena.md)
 
 - Balanced
 - Tactician
@@ -94,8 +94,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Tactician Difficulty Stats
 
@@ -137,8 +137,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Technical
 
@@ -158,19 +158,19 @@ Male
 
 `Monster_Hyena`
 
-**Hyena** is an unnamed [hyena](https://bg3.wiki/wiki/Hyena) travelling with a caravan of [Absolutists](https://bg3.wiki/wiki/Cult_of_the_Absolute) in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Hyena** is an unnamed [hyena](../races/hyena.md) travelling with a caravan of [Absolutists](../unsorted/absolute.md) in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) during [Act Two](../quests/acts/act-two.md).
 
 > “ They beat me because I am weak. Because I am soft. Even though I try my best. „
 
-— [Hyena](https://bg3.wiki/wiki/Hyena), on the goblins
+— [Hyena](../races/hyena.md), on the goblins
 
 ## Involvement
 
 ### Act Two
 
-As the party approach the Shadow-Cursed Lands from [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail), they come across a group of Absolute cultists awaiting [Minthara](https://bg3.wiki/wiki/Minthara). At the edges of the camp, [Warrior Gronag](https://bg3.wiki/wiki/Gronag) is attempting to play fetch with a hyena, using him to test if the shadow curse is as dangerous as it is rumoured to be. If the party do not intervene, the hyena runs into the bushes and becomes shadow-cursed. Otherwise, Gronag can be forced to fetch the bone and becomes cursed himself.
+As the party approach the Shadow-Cursed Lands from [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md), they come across a group of Absolute cultists awaiting [Minthara](minthara.md). At the edges of the camp, [Warrior Gronag](gronag.md) is attempting to play fetch with a hyena, using him to test if the shadow curse is as dangerous as it is rumoured to be. If the party do not intervene, the hyena runs into the bushes and becomes shadow-cursed. Otherwise, Gronag can be forced to fetch the bone and becomes cursed himself.
 
-Afterwards, a party member can approach the hyena, with or without [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) and convince him to leave:
+Afterwards, a party member can approach the hyena, with or without [Speak with Animals](../spells/level-1/speak-with-animals.md) and convince him to leave:
 
 #### With Speak with Animals
 
@@ -201,7 +201,7 @@ A party member can examine him instead to reveal that he is underweight and fear
 
 - *Examine the animal.*
 
-The talking party member can then attempt to befriend the Hyena with an [Animal Handling](https://bg3.wiki/wiki/Animal_Handling) check first, and then attempt to tell him to leave:
+The talking party member can then attempt to befriend the Hyena with an [Animal Handling](../core-rules/skills/animal-handling.md) check first, and then attempt to tell him to leave:
 
 [1]
 
@@ -211,7 +211,7 @@ The talking party member can then attempt to befriend the Hyena with an [Animal 
   - [PERSUASION] You deserve to be out in the wild, not tormented by a goblin with a bone. Go on - go! (DC 10) *(after bone was thrown)*
   - [INTIMIDATION] Get out of here, or I'll beat you senseless - stupid mutt. (DC 16)
 
-If both ability checks are passed, the hyena flees toward the monastery trail towards the exit to [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail). As he runs, the shadow curse begins to take hold, but he disappears from the area before succumbing.
+If both ability checks are passed, the hyena flees toward the monastery trail towards the exit to [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md). As he runs, the shadow curse begins to take hold, but he disappears from the area before succumbing.
 
 ## Companion approval
 

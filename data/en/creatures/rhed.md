@@ -37,25 +37,25 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gold dwarf](https://bg3.wiki/wiki/Gold_dwarf)
+[Gold dwarf](../races/dwarf.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -109,10 +109,10 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -162,10 +162,10 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -215,10 +215,10 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -242,27 +242,27 @@ Male
 
 `HAV_Survivor`
 
-**Fist Rhed** is a [gold dwarf](https://bg3.wiki/wiki/Gold_dwarf) [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) in [Act Two](https://bg3.wiki/wiki/Act_Two). He can help the party during the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers).
+**Fist Rhed** is a [gold dwarf](../races/dwarf.md) [Flaming Fist](../lore/flaming-fist.md) in [Act Two](../quests/acts/act-two.md). He can help the party during the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md).
 
 > “ That thing cut a trail for us... I almost forgot what true light looked like. „
 
-— Rhed, about the [Nightsong](https://bg3.wiki/wiki/Aylin).
+— Rhed, about the [Nightsong](aylin.md).
 
 ## Involvement
 
 ### Act Two
 
-If [Isobel](https://bg3.wiki/wiki/Isobel) is saved at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), and the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for Moonrise; Rhed, along with Flaming Fist [Hadenwell](https://bg3.wiki/wiki/Hadenwell), [Helena](https://bg3.wiki/wiki/Helena), [Nipawa](https://bg3.wiki/wiki/Nipawa) and [Ulthred](https://bg3.wiki/wiki/Ulthred) survive the first assault and assist the party in the remaining battle against [Absolute](https://bg3.wiki/wiki/Absolute) forces.[1]
+If [Isobel](isobel.md) is saved at the [Last Light Inn](../locations/last-light-inn.md), and the [Nightsong](aylin.md) is freed from her cage and heads for Moonrise; Rhed, along with Flaming Fist [Hadenwell](hadenwell.md), [Helena](helena.md), [Nipawa](nipawa.md) and [Ulthred](ulthred.md) survive the first assault and assist the party in the remaining battle against [Absolute](../unsorted/absolute.md) forces.[1]
 
-After the battle, provided he survives, he and the remaining Flaming Fists scout the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison) and enter a second battle against the Myrkulites [Duckie Verish](https://bg3.wiki/wiki/Duckie_Verish), [Sarabayle](https://bg3.wiki/wiki/Sarabayle), and [Willinx Jindlebee](https://bg3.wiki/wiki/Willinx_Jindlebee), as well as a [Death Shepherd](https://bg3.wiki/wiki/Death_Shepherd) and a horde of [Necromites](https://bg3.wiki/wiki/Necromite). The party can assist the Fists in this optional battle. If the Fists survive, they guard the prison until [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) is defeated.
+After the battle, provided he survives, he and the remaining Flaming Fists scout the [Moonrise Towers Prison](../locations/moonrise-towers-prison.md) and enter a second battle against the Myrkulites [Duckie Verish](duckie-verish.md), [Sarabayle](sarabayle.md), and [Willinx Jindlebee](willinx-jindlebee.md), as well as a [Death Shepherd](death-shepherd.md) and a horde of [Necromites](necromite.md). The party can assist the Fists in this optional battle. If the Fists survive, they guard the prison until [Ketheric Thorm](ketheric-thorm.md) is defeated.
 
-After Ketheric Thorm is killed and the party leave for [Act Three](https://bg3.wiki/wiki/Act_Three), Rhed disappears from the game entirely.
+After Ketheric Thorm is killed and the party leave for [Act Three](../quests/acts/act-three.md), Rhed disappears from the game entirely.
 
 ## Combat
 
 ### Attack and abilities
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Warhammer](https://bg3.wiki/wiki/Warhammer)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Warhammer](../equipment/weapons/warhammer.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -270,13 +270,13 @@ Make a melee attack with your equipped weapon.
 
 ## Loot
 
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
-- [Warhammer](https://bg3.wiki/wiki/Warhammer)
+- [Scale Mail](../equipment/armour/scale-mail.md)
+- [Warhammer](../equipment/weapons/warhammer.md)
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
 
 ## Notes and references
 
-1. ↑ Fist Rhed, along with [Hadenwell](https://bg3.wiki/wiki/Hadenwell), [Helena](https://bg3.wiki/wiki/Helena) and [Nipawa](https://bg3.wiki/wiki/Nipawa), does not appear anywhere in the game before the assault on [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). The Fists [Aubree](https://bg3.wiki/wiki/Aubree), [Gretta](https://bg3.wiki/wiki/Gretta), [J'ehlar](https://bg3.wiki/wiki/J%27ehlar), [Rahir](https://bg3.wiki/wiki/Rahir) and [Ulthred](https://bg3.wiki/wiki/Ulthred) are all present and remain at [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), even after [Florrick](https://bg3.wiki/wiki/Florrick) and her retinue of Flaming Fists leave for Baldur's Gate.
+1. ↑ Fist Rhed, along with [Hadenwell](hadenwell.md), [Helena](helena.md) and [Nipawa](nipawa.md), does not appear anywhere in the game before the assault on [Moonrise Towers](../locations/moonrise-towers.md). The Fists [Aubree](aubree.md), [Gretta](gretta.md), [J'ehlar](jehlar.md), [Rahir](rahir.md) and [Ulthred](ulthred.md) are all present and remain at [Last Light Inn](../locations/last-light-inn.md), even after [Florrick](florrick.md) and her retinue of Flaming Fists leave for Baldur's Gate.

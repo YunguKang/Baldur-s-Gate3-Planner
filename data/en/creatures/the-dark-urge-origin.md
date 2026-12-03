@@ -22,7 +22,7 @@ wiki_categories:
 
 # The Dark Urge (Origin)
 
-> This article is about the Dark Urge as an [origin](../character-creation/origins.md) character. For the appearance of the Dark Urge in the game, if another origin is chosen by the player, see [Fallen Bhaalspawn](https://bg3.wiki/wiki/Fallen_Bhaalspawn).
+> This article is about the Dark Urge as an [origin](../character-creation/origins.md) character. For the appearance of the Dark Urge in the game, if another origin is chosen by the player, see [Fallen Bhaalspawn](fallen-bhaalspawn.md).
 
 |  | This article contains sensitive content, including brief descriptions of realistic or graphic violence, and cruelty toward animals. |
 |---|---|
@@ -110,7 +110,7 @@ Any / [Storm Sorcery](../classes/subclasses/storm-sorcery.md) (default)
 |---|---|---|---|---|---|
 | -1 | +1 | **+4** | +1 | 0 | **+5** |
 
-| The Dark Urge (Origin) | [Fallen Bhaalspawn](https://bg3.wiki/wiki/Fallen_Bhaalspawn) |
+| The Dark Urge (Origin) | [Fallen Bhaalspawn](fallen-bhaalspawn.md) |
 |---|---|
 
 **The Dark Urge** is a special [origin](../character-creation/origins.md) in *Baldur's Gate 3*. It can be customised to any [race](../races/races.md), [class](../classes/classes.md), and gender, and will not be part of player's party if they use any other origin character.
@@ -144,7 +144,7 @@ The Dark Urge grew up outside the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_
 
 Eventually, the Dark Urge became the leader of the Cult of Bhaal, and pledged to end all life in existence for their father Bhaal.[4] At some point, Orin the Red joined and became their second-in-command.[13]
 
-[Enver Gortash](enver-gortash.md) contacted the Dark Urge after reestablishing worship of [Bane](https://bg3.wiki/wiki/Bane_(deity)), and the two formed an alliance upon discovering common goals. They were visited in their dreams by Bhaal and Bane, who named them their Chosen and commanded them to ally with [Ketheric Thorm](ketheric-thorm.md), the Chosen of [Myrkul](https://bg3.wiki/wiki/Myrkul). Gortash and the Dark Urge hatched a plan to steal the [Crown of Karsus](../items/other/crown-of-karsus.md) in a heist at Mephistopheles' Vault by having [Helsik](helsik.md) open a gate to Mephistar for them.[13][14]
+[Enver Gortash](enver-gortash.md) contacted the Dark Urge after reestablishing worship of [Bane](bane-deity.md), and the two formed an alliance upon discovering common goals. They were visited in their dreams by Bhaal and Bane, who named them their Chosen and commanded them to ally with [Ketheric Thorm](ketheric-thorm.md), the Chosen of [Myrkul](myrkul.md). Gortash and the Dark Urge hatched a plan to steal the [Crown of Karsus](../items/other/crown-of-karsus.md) in a heist at Mephistopheles' Vault by having [Helsik](helsik.md) open a gate to Mephistar for them.[13][14]
 
 After the heist was successful, Gortash suggested that they use the Crown on the elder brain located in the illithid colony below [Moonrise Towers](../locations/moonrise-towers.md). The Dark Urge agreed to the plan so that they could fulfil their pledge to their Lord: They would create an army of soulless mind flayers, and with the help of this army they would exterminate all life — including, as the last being alive, their own. Fully intent on eventually betraying the other Chosen, the Dark Urge joined Enver Gortash and Ketheric Thorm at Moonrise Towers.[4][13][15]
 
@@ -154,15 +154,15 @@ At Moonrise Towers, the Dark Urge was treated like a god,[16] and although nobod
 
 After the Dark Urge put the Crown on the elder brain, they were soon betrayed by their "sister" Orin the Red, who was jealous of Bhaal's favouritism.[19][20] Orin pierced and opened the Dark Urge's skull with a dagger, and infected them with a tadpole which began to eat their liquidating brain, resulting in their amnesia, as well as them becoming the first True Soul.[21][22][23][24]
 
-The Dark Urge was found by [Kressa Bonedaughter](https://bg3.wiki/wiki/Kressa_Bonedaughter) who, impressed with their willpower and resistance to the elder brain's influence, began to study them. She cut them open and put them back together repeatedly over the course of several days in the [Mind Flayer Colony](../locations/mind-flayer-colony.md), during which the Dark Urge was unable to speak or do anything but attempt to inflict violence on themselves or others.[25][24]
+The Dark Urge was found by [Kressa Bonedaughter](kressa-bonedaughter.md) who, impressed with their willpower and resistance to the elder brain's influence, began to study them. She cut them open and put them back together repeatedly over the course of several days in the [Mind Flayer Colony](../locations/mind-flayer-colony.md), during which the Dark Urge was unable to speak or do anything but attempt to inflict violence on themselves or others.[25][24]
 
-Noticing his wife's obsession and hoping to snap her out of it, Kressa's husband, [Maghtew Budj](https://bg3.wiki/wiki/Maghtew_Budj), arranged for the broken and amnesiac Dark Urge to be sent off on the [Nautiloid Ship](../locations/nautiloid.md), where they would soon wake up with no memories of themselves, or of their past.[26][27]
+Noticing his wife's obsession and hoping to snap her out of it, Kressa's husband, [Maghtew Budj](maghtew-budj.md), arranged for the broken and amnesiac Dark Urge to be sent off on the [Nautiloid Ship](../locations/nautiloid.md), where they would soon wake up with no memories of themselves, or of their past.[26][27]
 
 ## Past relationships
 
 ### The Absolute
 
-The Absolute, an [Illithid](https://bg3.wiki/wiki/Mind_Flayer_(creature)) [Elder Brain](https://bg3.wiki/wiki/Elder_Brain) evolved into a [Netherbrain](the-netherbrain.md) from the power of the [Crown of Karsus](../items/other/crown-of-karsus.md), actually had a positive relationship with the Dark Urge before they were betrayed. The Dark Urge was the one who placed the Crown on the brain's head, and as such it revered them for giving it so much power.[28][29] The brain especially respected the Dark Urge for the calculated cruelty of their plan to kill all living beings. It intended to follow the plan and let the Dark Urge control the army it would amass.[30] When the Dark Urge disappeared, the brain felt like it was abandoned as a slave to the other Chosen.[31] The Chosen fought like children without the Dark Urge's presence, so the brain changed its plan which would eventually lead to its freedom.[32]
+The Absolute, an [Illithid](mind-flayer-creature.md) [Elder Brain](elder-brain.md) evolved into a [Netherbrain](the-netherbrain.md) from the power of the [Crown of Karsus](../items/other/crown-of-karsus.md), actually had a positive relationship with the Dark Urge before they were betrayed. The Dark Urge was the one who placed the Crown on the brain's head, and as such it revered them for giving it so much power.[28][29] The brain especially respected the Dark Urge for the calculated cruelty of their plan to kill all living beings. It intended to follow the plan and let the Dark Urge control the army it would amass.[30] When the Dark Urge disappeared, the brain felt like it was abandoned as a slave to the other Chosen.[31] The Chosen fought like children without the Dark Urge's presence, so the brain changed its plan which would eventually lead to its freedom.[32]
 
 ### Bhaal and his Temple
 
@@ -196,7 +196,7 @@ After the Dark Urge meets him again following their fall, Sarevok encourages the
 
 ### Sceleritas Fel
 
-The fiend-like creature [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) served the Dark Urge and joined them during a series of grisly murders in Baldur's Gate.[62] He was sent by Bhaal on the day the Dark Urge reached their age of majority to guide them to their birthright as Bhaal's Chosen.[63] Sceleritas loved the Dark Urge dearly and revelled in their depravity.[64][65] He particularly wants to be killed by the Dark Urge at one occasion.[66] His regular duties included managing the Temple of Bhaal, as well as helping the Dark Urge with torture and murder.[67][68] The Dark Urge frequently needed Sceleritas' assistance, and Sceleritas believed the Dark Urge struggled to conduct themself properly without him.[69][70]
+The fiend-like creature [Sceleritas Fel](sceleritas-fel.md) served the Dark Urge and joined them during a series of grisly murders in Baldur's Gate.[62] He was sent by Bhaal on the day the Dark Urge reached their age of majority to guide them to their birthright as Bhaal's Chosen.[63] Sceleritas loved the Dark Urge dearly and revelled in their depravity.[64][65] He particularly wants to be killed by the Dark Urge at one occasion.[66] His regular duties included managing the Temple of Bhaal, as well as helping the Dark Urge with torture and murder.[67][68] The Dark Urge frequently needed Sceleritas' assistance, and Sceleritas believed the Dark Urge struggled to conduct themself properly without him.[69][70]
 
 When the Dark Urge disappeared, Sceleritas missed them greatly and was deeply worried for their health.[71] Once he finds them again, he helps guide the Dark Urge and rewards them for murdering specific targets.[72] Sceleritas despises Orin and wants nothing more than for the Dark Urge to kill her and reclaim their position as Bhaal's Chosen.[73]
 
@@ -212,25 +212,25 @@ If they resist the Urge and reject their legacy, Bhaal drains them of their unho
 
 If they embrace the Urge and accept their legacy, they become Bhaal's Chosen once again and are tasked with resuming their plan to control the Absolute and kill all other beings. If they follow through and take control of the Netherbrain, the Dark Urge is confronted afterward by either their romantic partner or the companion with the highest approval, who scolds or praises them (depending on who it is and how their companion quest ended) for bringing about the end of the world; they can either mercy-kill that companion, kiss them goodbye while stabbing them (if romanced), or release all the surviving companions, telling them to run away. The Urge then uses the Netherbrain's power to kill everyone in the city with conjured daggers, and as they do so they are given a premonition of their success, worshipping Bhaal under a blood-red moon as the last living thing in Faerûn.
 
-If they embrace the Urge but *do not* obey Bhaal's orders, Bhaal begins to shred their mind mere minutes after destroying the Netherbrain as the party is leaving to celebrate. The Dark Urge can either accept their fate, turn themselves into prison, attempt to fight back, or simply kill themselves before Bhaal gets the chance, reuniting with a proud Withers in the Fugue Plane. If the latter is not chosen, however, they show up in a shortened version of the [Epilogue](https://bg3.wiki/wiki/Epilogue), bloodsoaked and insane due to the madness Bhaal has left them with, and they plot to kill all their former companions in their sleep while licking [Bloodthirst](../equipment/weapons/bloodthirst.md).
+If they embrace the Urge but *do not* obey Bhaal's orders, Bhaal begins to shred their mind mere minutes after destroying the Netherbrain as the party is leaving to celebrate. The Dark Urge can either accept their fate, turn themselves into prison, attempt to fight back, or simply kill themselves before Bhaal gets the chance, reuniting with a proud Withers in the Fugue Plane. If the latter is not chosen, however, they show up in a shortened version of the [Epilogue](../quests/acts/epilogue.md), bloodsoaked and insane due to the madness Bhaal has left them with, and they plot to kill all their former companions in their sleep while licking [Bloodthirst](../equipment/weapons/bloodthirst.md).
 
 ### Prologue and Act One
 
-During the Prologue and the Act One, the Dark Urge has several unique interactions. Also, a camp event often occurs, resulting in them meeting [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) – a strange creature which calls itself their 'butler'.
+During the Prologue and the Act One, the Dark Urge has several unique interactions. Also, a camp event often occurs, resulting in them meeting [Sceleritas Fel](sceleritas-fel.md) – a strange creature which calls itself their 'butler'.
 
 #### Unique Interactions
 
 - Waking up on the Nautiloid, the Dark Urge, unlike all other Origins, instantly enters a unique dialogue, which gives some hints on their memory's miserable condition. The choices offered do not bear any consequences, but vaguely outline the character concept.
 - Long resting early in the Act can give hints at the character's true nature. The hints given are dependent on the character's race and class, providing a lore-friendly explanation of each.
-- Tearing off [Gale's](https://bg3.wiki/wiki/Gale) hand through the portal when first meeting him. This prevents recruiting him.
-- Upon meeting [Timber](https://bg3.wiki/wiki/Timber) the Squirrel at the [Druid Grove](../locations/emerald-grove.md), a Dark Urge player character punts the squirrel with no input. The player character can only control this choice if they have [Speak with Animals](../spells/level-1/speak-with-animals.md) active.
-- Breaking [Pandirna's](https://bg3.wiki/wiki/Pandirna) legs in the storage room in the Druid Grove.
+- Tearing off [Gale's](gale.md) hand through the portal when first meeting him. This prevents recruiting him.
+- Upon meeting [Timber](timber.md) the Squirrel at the [Druid Grove](../locations/emerald-grove.md), a Dark Urge player character punts the squirrel with no input. The player character can only control this choice if they have [Speak with Animals](../spells/level-1/speak-with-animals.md) active.
+- Breaking [Pandirna's](pandirna.md) legs in the storage room in the Druid Grove.
 - Tearing off the Wings from the Wounded Bird that is being treated by [Nettie](nettie.md) (must be done before prodding it)
 - Encouraging [Arabella](arabella.md) to leave by flicking their eyes towards the exit, leading to her death.
 - Eating the [Noblestalk](../items/other/noblestalk.md) mushroom as Dark Urge unlocks one of two memories:
   - If eaten before meeting Sceleritas Fel, they remember acts of cannibalism.
   - If eaten after meeting Sceleritas Fel, they remember the torture and murder of one of their victims.
-- Consuming one of the many [Roasted Dwarf Bellies](https://bg3.wiki/wiki/Roasted_Dwarf_Belly) available in the Goblin Camp. Doing so awards the player character the "Good Ol' Long Pig" [Inspiration](../core-rules/inspiration.md).
+- Consuming one of the many [Roasted Dwarf Bellies](../items/other/roasted-dwarf-belly.md) available in the Goblin Camp. Doing so awards the player character the "Good Ol' Long Pig" [Inspiration](../core-rules/inspiration.md).
 - Biting off [Crusher's](crusher.md) toe when he demands The Urge kiss his feet.
 - Killing [Minthara](minthara.md) after sleeping with her if the Dark Urge sided with the Goblin Camp against the Grove.
 - During one of the gnoll encounters at Risen Road, the Dark Urge is ecstatic at watching a gnoll being born.
@@ -244,7 +244,7 @@ During the Prologue and the Act One, the Dark Urge has several unique interactio
 
 During a long rest event, The Dark Urge will be given the task of killing [Isobel](isobel.md) at the [Last Light Inn](../locations/last-light-inn.md).
 
-Should the player character forego killing Isobel, then at a later long rest[74] [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) appears and informs them they will kill one of their companions once they close their eyes to sleep. If the player character is currently in romantic relationship, this will be their paramour; otherwise, it will be the one with whom they have highest [approval](../core-rules/approval.md). Companions recruited in Act Two and [Gale](https://bg3.wiki/wiki/Gale) if his Orb is not stabilised are excluded among the potential targets.
+Should the player character forego killing Isobel, then at a later long rest[74] [Sceleritas Fel](sceleritas-fel.md) appears and informs them they will kill one of their companions once they close their eyes to sleep. If the player character is currently in romantic relationship, this will be their paramour; otherwise, it will be the one with whom they have highest [approval](../core-rules/approval.md). Companions recruited in Act Two and [Gale](gale.md) if his Orb is not stabilised are excluded among the potential targets.
 
 After the butler disappears, the cutscene continues as the player character approaches their possible victim. They have several options: try and save their companion, kill them deliberately, or to return to sleep ignorant to any consequences.
 
@@ -259,18 +259,18 @@ Although not all-inclusive, known options which are helpful in passing this chec
   - [Cloak of Protection](../equipment/cloaks/cloak-of-protection.md)
   - [Helmet of Autonomy](../equipment/headwear/helmet-of-autonomy.md)
   - [Ring of Protection](../equipment/rings/ring-of-protection.md)
-  - [Safeguard Shield](https://bg3.wiki/wiki/Safeguard_Shield)
+  - [Safeguard Shield](../equipment/shields/safeguard-shield.md)
 
 - Items which assist with Saving Throws,[75] *if the bearer meets certain additional conditions*:
-  - [Absolute's Warboard](https://bg3.wiki/wiki/Absolute's_Warboard) (if the bearer is [branded](../features/passive/brand-of-the-absolute.md))
+  - [Absolute's Warboard](../equipment/shields/absolutes-warboard.md) (if the bearer is [branded](../features/passive/brand-of-the-absolute.md))
   - [Circlet of Psionic Revenge](../equipment/headwear/circlet-of-psionic-revenge.md) (if the wearer is Githyanki)
   - [Elixir of Heroism](../items/consumables/elixir-of-heroism.md), which can be consumed through the *add bonus* menu. The elixir must be in the Dark Urge's inventory before going to sleep to be available
   - [The Whispering Promise](../equipment/rings/the-whispering-promise.md) (any health potion must be drunk *just before* going to sleep to retain its activated [Bless](../spells/level-1/bless.md) effect)
 
 - Class actions, spells, and feats
   - The [Aura of Protection](../features/actions/aura-of-protection.md) available to Paladins (only if the Dark Urge is a Paladin themselves)
-  - The [Basking in Loviatar's Love](https://bg3.wiki/wiki/Basking_in_Loviatar's_Love) condition, if it is active before going to sleep
-  - The [Bliss Spores](https://bg3.wiki/wiki/Bliss_Spores) condition, if it is still present
+  - The [Basking in Loviatar's Love](../conditions/basking-in-loviatars-love.md) condition, if it is active before going to sleep
+  - The [Bliss Spores](../conditions/bliss-spores.md) condition, if it is still present
   - The [Forbidden Knowledge](../features/passive/forbidden-knowledge.md) passive feat, if it was obtained earlier in Act One
   - The [Heroes' Feast](../spells/level-6/heroes-feast.md) spell, if it is cast before going to sleep[76]
   - The [Improved Bardic Inspiration](../features/actions/improved-bardic-inspiration-class-action.md) class action (bugged[*verify*] see notes)[77]
@@ -278,7 +278,7 @@ Although not all-inclusive, known options which are helpful in passing this chec
 
 [Inspirations](../core-rules/inspiration.md) can be used to reroll a failed saving throw as usual. The [Lucky](../feats/feats.md) feat can be only be used to deceive the rest of the party after the save to resist killing a close companion has failed (see below).
 
-Some items such as [Risky Ring](../equipment/rings/risky-ring.md) or [Resonance Stone](../unsorted/resonance-stone.md) provide [Disadvantage](../core-rules/advantage.md) on Saving Throws (including Wisdom), and may decrease the odds of success.
+Some items such as [Risky Ring](../equipment/rings/risky-ring.md) or [Resonance Stone](../items/other/resonance-stone.md) provide [Disadvantage](../core-rules/advantage.md) on Saving Throws (including Wisdom), and may decrease the odds of success.
 
 If the player character succeeds,
 
@@ -303,13 +303,13 @@ The Dark Urge has unique dialogue and interactions with multiple characters in v
 - Killing Isobel. The player character can choose whether or not to do this, but sparing her leads to a different event. Killing Isobel rewards the Dark Urge with the Slayer form.
 - Killing the player character's lover or closest companion, as described above. The player character can choose to warn their companion of this, or choose to kill them. Doing this rewards the Dark Urge with the Slayer form.
 - Walking by the graves of the [Last Light Inn](../locations/last-light-inn.md) is supposed to trigger a voiceline, but due to a bug, a Tav line plays instead. In the past, the voiceline meant to play at Lower City's Graveyard would play instead.
-- The player character can confront and murder the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox) while taunting it for choosing to keep its docile ox form rather than fight back.
+- The player character can confront and murder the [Strange Ox](strange-ox.md) while taunting it for choosing to keep its docile ox form rather than fight back.
 - After freeing the trapped [pixie](dolly-dolly-dolly.md) from the [Moonlantern](../equipment/weapons/moonlantern.md), the player character can choose to crush her, earning a specific [Inspiration](../core-rules/inspiration.md).
 - Some [guards](https://bg3.wiki/wiki/Malik) at [Moonrise Towers](../locations/moonrise-towers.md) remark that the Dark Urge seems familiar, and [The Warden](the-warden.md) of the prison despises them.
 - The scene of [Ketheric's](ketheric-thorm.md) trial alters for the Dark Urge, showing that the general undoubtedly recognized them, but takes some pleasure in keeping the secret.
 - After the trial, a Dark Urge player character can torture a group of goblins in a variety of ways.
 - At Moonrise Towers' kitchen, the [gnolls](barnabus.md) recognise the Dark Urge, and no check is needed for them to become friendly. They will not show up during the Assault on Moonrise, however.
-- The Dark Urge can kill the cat [Steelclaw](https://bg3.wiki/wiki/Steelclaw) when trying to remember what was forgotten.
+- The Dark Urge can kill the cat [Steelclaw](steelclaw.md) when trying to remember what was forgotten.
 
 ### Act Three
 
@@ -317,7 +317,7 @@ The Dark Urge has unique dialogue and interactions with multiple characters in v
 
 — [Withers](withers.md), speaking to the player character after saving them from their fate of Bhaal's execution
 
-During a long rest in [Rivington](../locations/rivington.md), a dream sequence reveals that the Dark Urge is a [Bhaalspawn](https://bg3.wiki/wiki/Bhaalspawn), and was once the leader of the Cult of [Bhaal](bhaal.md), before being betrayed by [Orin](orin.md). This dream can be queued by other pending nighttime cutscenes. If this happens, the Dark Urge character faints and sees the scene right after crossing the bridge into the [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md). If Jaheira is in the party and the dream occurs in camp, a cutscene plays with her and the Dark Urge. If it happens after crossing [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md), the scene instead plays during the next Long Rest, with Minsc accompanying her if he was recruited beforehand.
+During a long rest in [Rivington](../locations/rivington.md), a dream sequence reveals that the Dark Urge is a [Bhaalspawn](../unsorted/bhaalspawn.md), and was once the leader of the Cult of [Bhaal](bhaal.md), before being betrayed by [Orin](orin.md). This dream can be queued by other pending nighttime cutscenes. If this happens, the Dark Urge character faints and sees the scene right after crossing the bridge into the [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md). If Jaheira is in the party and the dream occurs in camp, a cutscene plays with her and the Dark Urge. If it happens after crossing [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md), the scene instead plays during the next Long Rest, with Minsc accompanying her if he was recruited beforehand.
 
 Further conversation with [Enver Gortash](enver-gortash.md) during his coronation reveals they were one of the original members of the Chosen of the Dead Three, and alongside Gortash, had originally schemed to use the [Crown of Karsus](../items/other/crown-of-karsus.md) on the Elder Brain to falsify the religion of the [Absolute](../unsorted/absolute.md). In this sense, the Dark Urge is the catalyst for the main story's events.
 
@@ -342,35 +342,35 @@ After rejecting Bhaal, Dark Urge options remain available in dialogue. Additiona
   - The Dark Urge has unique dialogue and interactions in the majority of quests in Act Three
 - After learning of their true self, Oathbreaker Paladins can confront the [Oathbreaker Knight](oathbreaker-knight.md), and learn that it is not the first time they have broken their oath.
 - In one of the long rests after discovering their true nature, [Jaheira](jaheira.md) (if she has been recruited) comes to them, awakened by their nightmare screams. She asks whether they are able to control themselves and stays to guard them through the night. If [Minsc](minsc.md) has been recruited, they stand watch together. If the Dark Urge managed to stay their hand and not kill their closest companion, she comforts and encourages them to overcome their urges. If the Dark Urge obtained the [Slayer Form](slayer.md), their interaction is much more hostile, declaring that she should have killed them when she had the chance, knowing what they did to obtain it. The Urge can then intimidate Jaheira (and Minsc as well) into leaving the party for good.
-- When the party encounters [Bugthimble](https://bg3.wiki/wiki/Bugthimble) in the [Lower City Graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)), the Dark Urge has the option to ponder whether they have ever buried anyone alive before; doing so causes them to bury Bugthimble and the treasure she found.
+- When the party encounters [Bugthimble](bugthimble.md) in the [Lower City Graveyard](../locations/graveyard-lower-city.md), the Dark Urge has the option to ponder whether they have ever buried anyone alive before; doing so causes them to bury Bugthimble and the treasure she found.
 - There is a cut-scene interaction at the graveyard. If the party unearths one of the graves, other characters are horrified about the state of the dug up body, while the Dark Urge remarks on it being a victim of theirs from before the game.
 - The Dark Urge is supposed to remark that the gate was their hunting ground when entering the lower city graveyard. However, this interaction is bugged and a voiceline meant to play at Last Light's Graveyard plays instead.
 - The Dark Urge has unique dialogue with [Volo](volo.md), if the party saves him from the aggressive mob near the [Steel Watch Foundry](../locations/steel-watch-foundry.md). Volo recognizes them as a Bhaalspawn without any introductions, and may possibly discuss their unique interactions with Orin, [Sarevok](sarevok-anchev.md), and their gaining the [Slayer](slayer.md) form (if any of this has happened already). The Dark Urge can also deceive Volo of not being a progeny of Bhaal (requires DC 25 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md)).
-- If the Dark Urge speaks to [Tarhun Mnemonis](https://bg3.wiki/wiki/Tarhun_Mnemonis) about [Lady Jannath's](https://bg3.wiki/wiki/Fireliia_Jannath) art festival, they can ask whether there is any art depicting Bhaal.
+- If the Dark Urge speaks to [Tarhun Mnemonis](tarhun-mnemonis.md) about [Lady Jannath's](fireliia-jannath.md) art festival, they can ask whether there is any art depicting Bhaal.
 - [Helsik](helsik.md) recognizes the Dark Urge from when they and Gortash dealt with her before, and gives them [Gibus of the Worshipful Servant](../equipment/headwear/gibus-of-the-worshipful-servant.md) which Sceleritas Fel left behind. For the price of 100 or 1000 gold she reveals some of their past, including the fact that she helped them break into Mephistopheles' vault to steal the Crown of Karsus.
-- If the Dark Urge accepts their fate of Bhaal's Chosen in the [Bhaal Temple](../locations/bhaal-temple.md), upon exiting it Jaheira (and possibly Minsc) wait for them with a small group of [Harpers](https://bg3.wiki/wiki/Harpers) in an attempt to stop the repetition of the history. They also try to sway some of the party members to their side, and the fight is inevitable.
-- If the [Heal](../spells/level-6/heal.md) spell is is cast on [The Dark Urge](the-dark-urge-origin.md) while they are in the [Lower City](../locations/lower-city.md), [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers), or the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins), it unlocks a unique memory flashback. A childhood recollection plays if Heal is cast before the Urge confronts [Orin](orin.md), while one of two other variations triggers after her defeat.
+- If the Dark Urge accepts their fate of Bhaal's Chosen in the [Bhaal Temple](../locations/bhaal-temple.md), upon exiting it Jaheira (and possibly Minsc) wait for them with a small group of [Harpers](../lore/harpers.md) in an attempt to stop the repetition of the history. They also try to sway some of the party members to their side, and the fight is inevitable.
+- If the [Heal](../spells/level-6/heal.md) spell is is cast on [The Dark Urge](the-dark-urge-origin.md) while they are in the [Lower City](../locations/lower-city.md), [Lower City Sewers](../locations/lower-city-sewers.md), or the [Undercity Ruins](../locations/undercity-ruins.md), it unlocks a unique memory flashback. A childhood recollection plays if Heal is cast before the Urge confronts [Orin](orin.md), while one of two other variations triggers after her defeat.
   - If cast after rejecting Bhaal, they remember playing with friends in childhood, after being taken in by their foster parents. Otherwise, they remember that they killed their foster parents.
   - This flashback can only be experienced once per playthrough; unlocking the childhood memory prior to the duel prevents the Urge from obtaining either choice-dependent variation afterward.
-- The Dark Urge can enter the [Temple of Bhaal](../locations/bhaal-temple.md) without needing the [Amulet of Bhaal](../equipment/amulets/amulet-of-bhaal.md) due to [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) opening the door for them.
+- The Dark Urge can enter the [Temple of Bhaal](../locations/bhaal-temple.md) without needing the [Amulet of Bhaal](../equipment/amulets/amulet-of-bhaal.md) due to [Sceleritas Fel](sceleritas-fel.md) opening the door for them.
   - Approaching [Sarevok](sarevok-anchev.md) after confronting [Orin](orin.md) changes his dialogue accordingly based on the choice that the Dark Urge made.
 
 ## Related literature
 
-- [Bhaal Butler's Checklist – Morning](https://bg3.wiki/wiki/Bhaal_Butler's_Checklist_%E2%80%93_Morning)
-- [Blood-Envy for the Unworthy](https://bg3.wiki/wiki/Blood-Envy_for_the_Unworthy)
-- [Clasped Book (Moonrise Towers)](https://bg3.wiki/wiki/Clasped_Book_(Moonrise_Towers))
-- [Concerning Orin the Red](https://bg3.wiki/wiki/Concerning_Orin_the_Red)
-- [Devil's Fee Observer's Report](https://bg3.wiki/wiki/Devil's_Fee_Observer's_Report)
-- [Journal of Magthew Budj](https://bg3.wiki/wiki/Journal_of_Magthew_Budj)
-- [Letter from Alfira](https://bg3.wiki/wiki/Letter_from_Alfira)
-- [Letter from Sarevok](https://bg3.wiki/wiki/Letter_from_Sarevok)
-- [Memoir Notes with Recent Addenda](https://bg3.wiki/wiki/Memoir_Notes_with_Recent_Addenda)
-- [Mistress of Souls' Research Log](https://bg3.wiki/wiki/Mistress_of_Souls'_Research_Log)
-- [Prayer for Forgiveness](https://bg3.wiki/wiki/Prayer_for_Forgiveness)
-- [Report on Activities of Enver Gortash](https://bg3.wiki/wiki/Report_on_Activities_of_Enver_Gortash)
-- [Scrapbook of Letters](https://bg3.wiki/wiki/Scrapbook_of_Letters)
-- [Test Mission with Gortash](https://bg3.wiki/wiki/Test_Mission_with_Gortash)
+- [Bhaal Butler's Checklist – Morning](../items/books/bhaal-butlers-checklist-morning.md)
+- [Blood-Envy for the Unworthy](../items/books/blood-envy-for-the-unworthy.md)
+- [Clasped Book (Moonrise Towers)](../items/books/clasped-book-moonrise-towers.md)
+- [Concerning Orin the Red](../items/books/concerning-orin-the-red.md)
+- [Devil's Fee Observer's Report](../items/books/devils-fee-observers-report.md)
+- [Journal of Magthew Budj](../items/books/journal-of-magthew-budj.md)
+- [Letter from Alfira](../items/books/letter-from-alfira.md)
+- [Letter from Sarevok](../items/books/letter-from-sarevok.md)
+- [Memoir Notes with Recent Addenda](../items/books/memoir-notes-with-recent-addenda.md)
+- [Mistress of Souls' Research Log](../items/books/mistress-of-souls-research-log.md)
+- [Prayer for Forgiveness](../items/books/prayer-for-forgiveness.md)
+- [Report on Activities of Enver Gortash](../items/books/report-on-activities-of-enver-gortash.md)
+- [Scrapbook of Letters](../items/books/scrapbook-of-letters.md)
+- [Test Mission with Gortash](../items/books/test-mission-with-gortash.md)
 
 ## Achievements
 
@@ -380,10 +380,10 @@ After rejecting Bhaal, Dark Urge options remain available in dialogue. Additiona
 
 ## Trivia
 
-- The final origin character was revealed through [Blood in Baldur's Gate ARG](https://bloodinbaldursgate.larian.com/). The players controlled a detective investigating a chain of murders. On the final day of the ARG, the Dark Urge was revealed, along with [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel). The ARG ends with the white-scaled dragonborn killing the detective.
+- The final origin character was revealed through [Blood in Baldur's Gate ARG](https://bloodinbaldursgate.larian.com/). The players controlled a detective investigating a chain of murders. On the final day of the ARG, the Dark Urge was revealed, along with [Sceleritas Fel](sceleritas-fel.md). The ARG ends with the white-scaled dragonborn killing the detective.
 - The Dark Urge is nicknamed **Durge** by the community.
 - The Dark Urge is a cannibal.[80] They can also eat the cooked dwarf meat from the [Goblin Camp](../locations/goblin-camp.md).
-- According to [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel), the Dark Urge is a necrophiliac.[81]
+- According to [Sceleritas Fel](sceleritas-fel.md), the Dark Urge is a necrophiliac.[81]
 - Some of The Dark Urge's unique voice lines for moving, attacking, etc., make reference to their origin even if they have not learned about it yet. For instance, they may say *"Father, they will die for you"* upon being given a command, despite not yet knowing of their connection to Bhaal.
 - The Dark Urge has much in common with the protagonists of many other party-based RPGs, such as being an amnesiac and having a hidden connection to the villains of the game which is revealed over time.
   - Notably, the protagonist of the previous Baldur's Gate games was also a Bhaalspawn.
@@ -393,47 +393,47 @@ After rejecting Bhaal, Dark Urge options remain available in dialogue. Additiona
 - Even if the Dark Urge gets rid of their father's blood, the [Netherbrain](the-netherbrain.md) still refers to the Dark Urge as "murder incarnate".[83] This may be in reference to Ed Greenwood's - the creator of the setting - revelation, prior to the game's release, that a Bhaalspawn can never fully remove Bhaal's essence. ([https://twitter.com/TheEdVerse/status/1396624159363448832](https://twitter.com/TheEdVerse/status/1396624159363448832)). Or, otherwise, the Netherbrain just does not know, at this particular moment, that the Dark Urge was freed from Bhaal's essence.
 - If recruited, [Minsc](minsc.md) considers himself to be the Dark Urge's uncle.[84]
 - A [Paladin](../classes/paladin.md) who voluntarily succumbs to their Urge causes their Oath to break regardless of the subclass chosen. This includes:
-  - Chopping off [Gale's](https://bg3.wiki/wiki/Gale) hand while he's trapped in the portal
-  - Breaking [Pandirna's](https://bg3.wiki/wiki/Pandirna) legs
-  - Tearing off the wings of the [Exhausted Bird](https://bg3.wiki/wiki/Wounded_Bird)
+  - Chopping off [Gale's](gale.md) hand while he's trapped in the portal
+  - Breaking [Pandirna's](pandirna.md) legs
+  - Tearing off the wings of the [Exhausted Bird](wounded-bird.md)
   - Kicking the [Githyanki egg](https://bg3.wiki/wiki/Githyanki_egg) off the cliffside in front [Lady Esther](esther.md)
   - Throwing [Baelen's](baelen-bonecloak.md) bag in the midst of spores at the bibberbang field
   - Admiring [Alfira's](alfira.md) / [Quil's](quil-grootslang.md) unwitting murder at their hand
   - Crushing [Dolly Thrice](dolly-dolly-dolly.md) after being released
-  - Revealing their depravity to the [Strange Ox](https://bg3.wiki/wiki/Strange_Ox)
-  - Trying to remember what the player character did previously to [Steelclaw](https://bg3.wiki/wiki/Steelclaw)
-  - Burying [Bugthimble](https://bg3.wiki/wiki/Bugthimble) alive in the [Graveyard](https://bg3.wiki/wiki/Graveyard)
+  - Revealing their depravity to the [Strange Ox](strange-ox.md)
+  - Trying to remember what the player character did previously to [Steelclaw](steelclaw.md)
+  - Burying [Bugthimble](bugthimble.md) alive in the [Graveyard](https://bg3.wiki/wiki/Graveyard)
   - Accepting [Bhaal's](bhaal.md) gifts and blessings
 
 ## Notes and references
 
 1. ↑ 1.0 1.1 The Dark Urge's dialogue with Gortash during his coronation. <br>*"Unlike you, [Orin] cannot control herself. [...] Look at you - cold-blooded as ever."*
 2. ↑ Dialogue with Orin, when she reveals she has kidnapped a party member and the Dark Urge tells her she is being melodramatic. <br>*"Better to be dull and brittle? A mind-mangled beast, no talent, no beauty in your atrocities."*
-3. ↑ 3.0 3.1 3.2 [Concerning Orin the Red](https://bg3.wiki/wiki/Concerning_Orin_the_Red).
-4. ↑ 4.0 4.1 4.2 4.3 [Prayer for Forgiveness](https://bg3.wiki/wiki/Prayer_for_Forgiveness).
+3. ↑ 3.0 3.1 3.2 [Concerning Orin the Red](../items/books/concerning-orin-the-red.md).
+4. ↑ 4.0 4.1 4.2 4.3 [Prayer for Forgiveness](../items/books/prayer-for-forgiveness.md).
 5. ↑ Dialogue with Sceleritas Fel, after being told to kill [Isobel](isobel.md). <br>*"You were never disobedient before your little accident."*
 6. ↑ *"You have always struggled to conduct yourself properly without me."* - to the Dark Urge by Sceleritas Fel
-7. ↑ Dialogue option with [Naaber](https://bg3.wiki/wiki/Naaber), after he wishes the Dark Urge a happy birthday. <br>*"I was sculpted from a slice of Bhaal's own dead flesh. I have no birthday."*
+7. ↑ Dialogue option with [Naaber](naaber.md), after he wishes the Dark Urge a happy birthday. <br>*"I was sculpted from a slice of Bhaal's own dead flesh. I have no birthday."*
 8. ↑ Dialogue with Sceleritas Fel, after becoming Bhaal's Chosen. <br>*"You were not conceived. Bhaal sculpted you from a drop of his own gore."*
 9. ↑ Dialogue option with [Devella Fountainhead](devella-fountainhead.md) after she asks the Dark Urge if they know who their mother is, once they tell her that Sarevok is Orin's father. <br>*"I have a gut feeling Bhaal made me. I don't have a mother."*
 10. ↑ Dialogue with Sceleritas Fel, after becoming Bhaal's Chosen. <br>*"No Bhaalspawn has ever borne the Urge, the holy guarantee of murder. It was woven into your blood alone."*
 11. ↑ Memories regained after casting Heal on the Dark Urge after rejecting Bhaal. <br>*"Children darting their way through the city streets of the Gate, chasing one another. [...] Foster parents who cared for a lost Bhaalspawn?"*
 12. ↑ Memories regained from casting Heal on the Dark Urge without rejecting Bhaal. <br>*"A little Urge - not even an adolescent - stands with a tiny dagger atop a bloody heap. Two-bedroom cottage. Relative squalor. Poor part of the city. Indiscriminate whole-family kill. Baby's first murder spree."*
-13. ↑ 13.0 13.1 13.2 13.3 13.4 13.5 13.6 [Memoir Notes with Recent Addenda](https://bg3.wiki/wiki/Memoir_Notes_with_Recent_Addenda).
-14. ↑ 14.0 14.1 [Scrapbook of Letters](https://bg3.wiki/wiki/Scrapbook_of_Letters).
+13. ↑ 13.0 13.1 13.2 13.3 13.4 13.5 13.6 [Memoir Notes with Recent Addenda](../items/books/memoir-notes-with-recent-addenda.md).
+14. ↑ 14.0 14.1 [Scrapbook of Letters](../items/books/scrapbook-of-letters.md).
 15. ↑ The Dark Urge's dialogue with Gortash during his coronation. <br>*"We understood that if we were to unite, no one could stand in the way of the Dead Three. So unite we did. First we obtained the crown; then we enslaved the brain. From there, it was but a small step to the most successful religious hoax ever perpetrated."*
 16. ↑ The narrator's statements when the Dark Urge enters the throne room in Moonrise Towers. <br>*"In another lifetime, you were greeted in this throne room like a God, not the living wreck you are now."*
 17. ↑ Dialogue with [The Warden](the-warden.md). <br>*"Your name, your place was kept from all of us last time, but you were to be shown the utmost of respect."*
 18. ↑ Dialogue with the Netherbrain at the Morphic Pool. <br>*"I respected Bhaal's child once, but not you, Gortash. [...] Your plan was devious, your cruelty unparalleled. I would have followed it, were your mind not destroyed by your sister."*
-19. ↑ 19.0 19.1 19.2 19.3 [Blood-Envy for the Unworthy](https://bg3.wiki/wiki/Blood-Envy_for_the_Unworthy)
+19. ↑ 19.0 19.1 19.2 19.3 [Blood-Envy for the Unworthy](../items/books/blood-envy-for-the-unworthy.md)
 20. ↑ Dialogue with Orin, when she is confronted by the Dark Urge in the Temple of Bhaal. <br>*"Husk. Maggot. A Bhaalspawn, slip-sliding in filth with these pigs. You don't deserve the Murder Lord's blessing."*
 21. ↑ 21.0 21.1 Dialogue with Orin, when she is confronted by the Dark Urge in the Temple of Bhaal. <br>*"How you screamed as my knife slit your skull, your brain juices sticky and sweet. A little hole, big enough for the worm, your body a blood sack to feed it."*
 22. ↑ The narrator's statements when the Dark Urge confronts Orin in the Temple of Bhaal. <br>*"The day your tyranny should have engulfed this world, it was you who were the first to be enslaved. Orin's smile was the last thing you saw, her bright blade glinting as she chiselled into your skull. Her reckless digging left your mind shattered."*
 23. ↑ Dialogue with Kressa Bonedaughter. <br>*"You were my very first, after all. I learnt everything about the parasites from you."*
-24. ↑ 24.0 24.1 [Mistress of Souls' Research Log](https://bg3.wiki/wiki/Mistress_of_Souls'_Research_Log).
+24. ↑ 24.0 24.1 [Mistress of Souls' Research Log](../items/books/mistress-of-souls-research-log.md).
 25. ↑ 25.0 25.1 Dialogue with Kressa Bonedaughter. <br>*"I remember finding you close to death, beaten black and blue on the floor of this sanctum. It must have been a few hours after the tadpole was placed in your skull. How you got here was a total mystery, but I stitched you up just enough to keep you alive, then placed you within your crib. [...] We had such a close bond. I opened you up endlessly with my scalpels, and got lost in your insides. [...] It has never been the same with another... All the other victims who come here just meekly obey. You thrashed, you fought, you were indomitable."*
-26. ↑ [Journal of Magthew Budj](https://bg3.wiki/wiki/Journal_of_Magthew_Budj).
-27. ↑ [Clasped Book (Moonrise Towers)](https://bg3.wiki/wiki/Clasped_Book_(Moonrise_Towers)).
+26. ↑ [Journal of Magthew Budj](../items/books/journal-of-magthew-budj.md).
+27. ↑ [Clasped Book (Moonrise Towers)](../items/books/clasped-book-moonrise-towers.md).
 28. ↑ Dialogue with the Netherbrain at the Morphic Pool. <br>*"You placed the Crown upon me in the depths of Moonrise Towers, and there I was born."*
 29. ↑ Dialogue with the Absolute through the wall-tentacle in Moonrise Towers. <br>*"-Gave- ---us- -EVERYTHING--- ---disappeared-- [...] ---KINGMAKER-- ---returns-"*
 30. ↑ Dialogue with the Netherbrain at the Morphic Pool, when Gortash is not there. <br>*"You brought the Crown to me, Bhaalspawn, thinking the army I amassed with it would become yours. Your plan was devious, your cruelty unparalleled. I would have followed it, were your mind not destroyed by your sister."*
@@ -453,7 +453,7 @@ After rejecting Bhaal, Dark Urge options remain available in dialogue. Additiona
 44. ↑ Dialogue with Gortash in his office after killing Orin. <br>*"I always preferred your methods to hers. You have mastery over your Urges, Orin was consumed by her gruesome obsessions."*
 45. ↑ Dialogue with Gortash during his coronation. <br>*"I tolerated Orin, but I liked you."*
 46. ↑ Dialogue option with Gortash in his office after the Iron Throne is destroyed. <br>*"For what it's worth, I think I always liked you, too. But this is how it must be."*
-47. ↑ [Test Mission with Gortash](https://bg3.wiki/wiki/Test_Mission_with_Gortash).
+47. ↑ [Test Mission with Gortash](../items/books/test-mission-with-gortash.md).
 48. ↑ The Dark Urge's dialogue with Gortash during his coronation.<br>*"We discussed in depth the failures of our predeccessors and how to avoid them."*
 49. ↑ Dialogue with Gortash during his coronation. <br>*"You and I initiated this plot."*
 50. ↑ Dialogue with Gortash during his coronation. <br>*"Orin told me she made a fool of you, but I should've known you wouldn't go down that easy. [...] It was all going so well - until you vanished. Orin informed us that henceforth she would speak for the temple of Bhaal, and act on their behalf."*
@@ -473,7 +473,7 @@ After rejecting Bhaal, Dark Urge options remain available in dialogue. Additiona
 64. ↑ Dialogue with Sceleritas Fel, after killing Isobel or a party member. <br>*"I love you so dearly, Master."*
 65. ↑ Dialogue with Sceleritas Fel, after killing Alfira or Quil. <br>*"I cannot wait until your next act of shameless barbarity."*
 66. ↑ Dialogue with Sceleritas Fel, after killing Isobel or a party member. <br>*"Please, wondrous manslaughterer. Kill me."*
-67. ↑ [Bhaal Butler's Checklist – Morning](https://bg3.wiki/wiki/Bhaal_Butler's_Checklist_%E2%80%93_Morning).
+67. ↑ [Bhaal Butler's Checklist – Morning](../items/books/bhaal-butlers-checklist-morning.md).
 68. ↑ Eating a Noblestalk Mushroom after meeting Sceleritas Fel. <br>*"You see a grand collection: shelves of jarred floating pickled organs neatly labelled. Taxidermied beasts and men, elegantly displayed from your killings. A study no doubt arranged neatly by your gentleman's gentlegoblin. As you and your Butler perform a vivisection, Sceleritas' claw slips, calipers cutting the aorta of the living, screaming victim..."*
 69. ↑ Dialogue with Sceleritas Fel, after becoming Bhaal's Chosen. <br>*"The only way for a Butler to die is if we are not of use to our Master. But you have always needed abundant assistance."*
 70. ↑ Dialogue with Sceleritas Fel, after killing Alfira or Quil. <br>*"You have always struggled to conduct yourself properly without me."*

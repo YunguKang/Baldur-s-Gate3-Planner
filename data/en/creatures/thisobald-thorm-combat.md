@@ -17,7 +17,7 @@ wiki_categories:
 
 # Thisobald Thorm/Combat
 
-| [Overview](https://bg3.wiki/wiki/Thisobald_Thorm) | Combat |
+| [Overview](thisobald-thorm.md) | Combat |
 |---|---|
 
 ## Thisobald Thorm
@@ -35,11 +35,11 @@ Wretched Distiller
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 - Balanced
 - Explorer
@@ -86,16 +86,16 @@ Wretched Distiller
 
 ## Conditions
 
-- [**Gaseous Reflux**](https://bg3.wiki/wiki/Gaseous_Reflux)Can use [Roaring Belch](https://bg3.wiki/wiki/Roaring_Belch).
-- [**Numb**](https://bg3.wiki/wiki/Numb)[Immune](https://bg3.wiki/wiki/Immune) to [Slashing](https://bg3.wiki/wiki/Slashing), [Piercing](https://bg3.wiki/wiki/Piercing), [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), and [Thunder](https://bg3.wiki/wiki/Thunder).
+- [**Gaseous Reflux**](../conditions/gaseous-reflux.md)Can use [Roaring Belch](../features/actions/roaring-belch.md).
+- [**Numb**](../conditions/numb.md)[Immune](../core-rules/resistances.md) to [Slashing](../core-rules/damage-types/slashing.md), [Piercing](../core-rules/damage-types/piercing.md), [Bludgeoning](../core-rules/damage-types/bludgeoning.md), and [Thunder](../core-rules/damage-types/thunder.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Immune to Control Undead**](https://bg3.wiki/wiki/Immune_to_Control_Undead)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Immune to Control Undead**](../features/passive/immune-to-control-undead.md)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Explorer Difficulty Stats
 
@@ -137,16 +137,16 @@ Wretched Distiller
 
 ## Conditions
 
-- [**Gaseous Reflux**](https://bg3.wiki/wiki/Gaseous_Reflux)Can use [Roaring Belch](https://bg3.wiki/wiki/Roaring_Belch).
-- [**Numb**](https://bg3.wiki/wiki/Numb)[Immune](https://bg3.wiki/wiki/Immune) to [Slashing](https://bg3.wiki/wiki/Slashing), [Piercing](https://bg3.wiki/wiki/Piercing), [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), and [Thunder](https://bg3.wiki/wiki/Thunder).
+- [**Gaseous Reflux**](../conditions/gaseous-reflux.md)Can use [Roaring Belch](../features/actions/roaring-belch.md).
+- [**Numb**](../conditions/numb.md)[Immune](../core-rules/resistances.md) to [Slashing](../core-rules/damage-types/slashing.md), [Piercing](../core-rules/damage-types/piercing.md), [Bludgeoning](../core-rules/damage-types/bludgeoning.md), and [Thunder](../core-rules/damage-types/thunder.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Immune to Control Undead**](https://bg3.wiki/wiki/Immune_to_Control_Undead)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Immune to Control Undead**](../features/passive/immune-to-control-undead.md)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Tactician Difficulty Stats
 
@@ -188,17 +188,17 @@ Wretched Distiller
 
 ## Conditions
 
-- [**Gaseous Reflux**](https://bg3.wiki/wiki/Gaseous_Reflux)Can use [Roaring Belch](https://bg3.wiki/wiki/Roaring_Belch).
-- [**Legendary Resistance: Incapacitation**](https://bg3.wiki/wiki/Legendary_Resistance:_Incapacitation)+10 to next [saving throw](https://bg3.wiki/wiki/Saving_throw) against any incapacitating condition. Can be used thrice.
-- [**Numb**](https://bg3.wiki/wiki/Numb)[Immune](https://bg3.wiki/wiki/Immune) to [Slashing](https://bg3.wiki/wiki/Slashing), [Piercing](https://bg3.wiki/wiki/Piercing), [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), and [Thunder](https://bg3.wiki/wiki/Thunder).
+- [**Gaseous Reflux**](../conditions/gaseous-reflux.md)Can use [Roaring Belch](../features/actions/roaring-belch.md).
+- [**Legendary Resistance: Incapacitation**](../conditions/legendary-resistance-incapacitation.md)+10 to next [saving throw](../core-rules/saving-throws.md) against any incapacitating condition. Can be used thrice.
+- [**Numb**](../conditions/numb.md)[Immune](../core-rules/resistances.md) to [Slashing](../core-rules/damage-types/slashing.md), [Piercing](../core-rules/damage-types/piercing.md), [Bludgeoning](../core-rules/damage-types/bludgeoning.md), and [Thunder](../core-rules/damage-types/thunder.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Immune to Control Undead**](https://bg3.wiki/wiki/Immune_to_Control_Undead)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Immune to Control Undead**](../features/passive/immune-to-control-undead.md)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Honour Difficulty Stats
 
@@ -240,19 +240,19 @@ Wretched Distiller
 
 ## Conditions
 
-- [**Gaseous Reflux**](https://bg3.wiki/wiki/Gaseous_Reflux)Can use [Roaring Belch](https://bg3.wiki/wiki/Roaring_Belch).
-- [**Legendary Resistance: Incapacitation**](https://bg3.wiki/wiki/Legendary_Resistance:_Incapacitation)+10 to next [saving throw](https://bg3.wiki/wiki/Saving_throw) against any incapacitating condition. Can be used thrice.
-- [**Legendary Action: Overflowing Brew**](https://bg3.wiki/wiki/Legendary_Action:_Overflowing_Brew_(condition))• When Thisobald Thorm's brew changes, it can overflow, dealing 3d6 of the corresponding damage type and empowering his allies.
-- [**Numb**](https://bg3.wiki/wiki/Numb)[Immune](https://bg3.wiki/wiki/Immune) to [Slashing](https://bg3.wiki/wiki/Slashing), [Piercing](https://bg3.wiki/wiki/Piercing), [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), and [Thunder](https://bg3.wiki/wiki/Thunder).
+- [**Gaseous Reflux**](../conditions/gaseous-reflux.md)Can use [Roaring Belch](../features/actions/roaring-belch.md).
+- [**Legendary Resistance: Incapacitation**](../conditions/legendary-resistance-incapacitation.md)+10 to next [saving throw](../core-rules/saving-throws.md) against any incapacitating condition. Can be used thrice.
+- [**Legendary Action: Overflowing Brew**](../conditions/legendary-action-overflowing-brew-condition.md)• When Thisobald Thorm's brew changes, it can overflow, dealing 3d6 of the corresponding damage type and empowering his allies.
+- [**Numb**](../conditions/numb.md)[Immune](../core-rules/resistances.md) to [Slashing](../core-rules/damage-types/slashing.md), [Piercing](../core-rules/damage-types/piercing.md), [Bludgeoning](../core-rules/damage-types/bludgeoning.md), and [Thunder](../core-rules/damage-types/thunder.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Legendary Action: Overflowing Brew**](https://bg3.wiki/wiki/Legendary_Action:_Overflowing_Brew)Once per round, Thisobald Thorm can use his Legendary Action when his brew is changed by a foe's attack to make it overflow, dealing 3d6 of the corresponding damage type.
-- [**Immune to Control Undead**](https://bg3.wiki/wiki/Immune_to_Control_Undead)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against any effect that turns undead.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Legendary Action: Overflowing Brew**](../features/passive/legendary-action-overflowing-brew.md)Once per round, Thisobald Thorm can use his Legendary Action when his brew is changed by a foe's attack to make it overflow, dealing 3d6 of the corresponding damage type.
+- [**Immune to Control Undead**](../features/passive/immune-to-control-undead.md)This creature is so powerful, it simply cannot be controlled by the magical whim of others.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Technical
 
@@ -268,17 +268,17 @@ Wretched Distiller
 
 `Brewer`
 
-This page focuses on Thisobald's behaviour during his combat encounter. Thisobald can be fought at [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon), where he is joined by four undead patrons.
+This page focuses on Thisobald's behaviour during his combat encounter. Thisobald can be fought at [The Waning Moon](../locations/the-waning-moon.md), where he is joined by four undead patrons.
 
 ## Attacks and actions
 
-[Roaring Belch](https://bg3.wiki/wiki/Roaring_Belch) (Action)
+[Roaring Belch](../features/actions/roaring-belch.md) (Action)
 
 Let out a colossal burp and possibly push nearby objects and creatures back 5 m (17 ft).
 
-On a successful Constitution [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), target still takes half damage.
+On a successful Constitution [Saving Throw](../core-rules/saving-throws.md), target still takes half damage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 4 m (13 ft) Cone
 - Pushes: 5 m (17 ft)
@@ -286,22 +286,22 @@ On a successful Constitution [Saving Throw](https://bg3.wiki/wiki/Saving_Throw),
 
 ### Weapon
 
-[Concussive Smash](https://bg3.wiki/wiki/Concussive_Smash) (Action) – [Brewing Ladle](https://bg3.wiki/wiki/Brewing_Ladle)
+[Concussive Smash](../features/actions/concussive-smash.md) (Action) – [Brewing Ladle](../equipment/weapons/brewing-ladle.md)
 
-Hit an enemy with all your might to deal damage and possibly [Daze](https://bg3.wiki/wiki/Dazed) them.
+Hit an enemy with all your might to deal damage and possibly [Daze](../conditions/dazed.md) them.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Ladle Sweet Anguish](https://bg3.wiki/wiki/Ladle_Sweet_Anguish) (Action)
+[Ladle Sweet Anguish](../features/actions/ladle-sweet-anguish.md) (Action)
 
 The Brewer slams his foes with his enormous ladle.
 
 - AoE: 3 m (10 ft) Cone
 - Recharge: Per turn
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Brewing Ladle](https://bg3.wiki/wiki/Brewing_Ladle)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Brewing Ladle](../equipment/weapons/brewing-ladle.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -309,70 +309,70 @@ Make a melee attack with your equipped weapon.
 
 ### Regurgitation
 
-[Acidic Regurgitation](https://bg3.wiki/wiki/Acidic_Regurgitation) (Action)
+[Acidic Regurgitation](../features/actions/acidic-regurgitation.md) (Action)
 
 A sip from the Brewer's special booze causes him to vomit acid, covering creatures and creating an acid puddle.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 4 m (13 ft)
 - Recharge: Per turn
 
-[Electrified Regurgitation](https://bg3.wiki/wiki/Electrified_Regurgitation) (Action)
+[Electrified Regurgitation](../features/actions/electrified-regurgitation.md) (Action)
 
-A sip from the Brewer's special booze causes him to vomit an electrified fluid that can [Stun](https://bg3.wiki/wiki/Stunned) those it hits.
+A sip from the Brewer's special booze causes him to vomit an electrified fluid that can [Stun](../conditions/stunned.md) those it hits.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 4 m (13 ft)
 - Recharge: Per turn
 
-[Fiery Regurgitation](https://bg3.wiki/wiki/Fiery_Regurgitation) (Action)
+[Fiery Regurgitation](../features/actions/fiery-regurgitation.md) (Action)
 
 A sip from the Brewer's special booze causes him to vomit fire.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 4 m (13 ft)
 - AoE: 2 m (7 ft) Radius
 - Recharge: Per turn
 
-[Icy Regurgitation](https://bg3.wiki/wiki/Icy_Regurgitation) (Action)
+[Icy Regurgitation](../features/actions/icy-regurgitation.md) (Action)
 
-A sip from the Brewer's special booze causes him to vomit ice that can [Chill](https://bg3.wiki/wiki/Chilled) those it hits.
+A sip from the Brewer's special booze causes him to vomit ice that can [Chill](../conditions/chilled.md) those it hits.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 4 m (13 ft)
 - Recharge: Per turn
 
-[Rotting Regurgitation](https://bg3.wiki/wiki/Rotting_Regurgitation) (Action)
+[Rotting Regurgitation](../features/actions/rotting-regurgitation.md) (Action)
 
 A sip from the Brewer's special booze causes him to vomit a necrotic fluid.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 4 m (13 ft)
 - AoE: 3 m (10 ft) Radius
 - Recharge: Per turn
 
-[Venomous Regurgitation](https://bg3.wiki/wiki/Venomous_Regurgitation) (Action)
+[Venomous Regurgitation](../features/actions/venomous-regurgitation.md) (Action)
 
-A sip from the Brewer's special booze causes him to vomit a toxic fluid that can [Poison](https://bg3.wiki/wiki/Poisoned) those it hits.
+A sip from the Brewer's special booze causes him to vomit a toxic fluid that can [Poison](../conditions/poisoned.md) those it hits.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 4 m (13 ft)
 - Recharge: Per turn
 
 ### Honour mode
 
-[Legendary Action: Overflowing Brew](https://bg3.wiki/wiki/Legendary_Action:_Overflowing_Brew)
+[Legendary Action: Overflowing Brew](../features/passive/legendary-action-overflowing-brew.md)
 
 Once per round, Thisobald Thorm can use his Legendary Action when his brew is changed by a foe's attack to make it overflow, dealing 3d6 of the corresponding damage type.
 
-The overflow also grants his allies +5 bonus to [Strength](https://bg3.wiki/wiki/Strength) or an additional +1d6 damage of the corresponding damage type.
+The overflow also grants his allies +5 bonus to [Strength](../core-rules/abilities/strength.md) or an additional +1d6 damage of the corresponding damage type.
 
 ## Allies
 
-- [Blighted Actor](https://bg3.wiki/wiki/Blighted_Actor)
-- [Blighted Barman](https://bg3.wiki/wiki/Blighted_Barman)
-- [Blighted Patron](https://bg3.wiki/wiki/Blighted_Patron)
-- [Blighted Troubador](https://bg3.wiki/wiki/Blighted_Troubador)
+- [Blighted Actor](blighted-actor.md)
+- [Blighted Barman](blighted-barman.md)
+- [Blighted Patron](blighted-patron.md)
+- [Blighted Troubador](blighted-troubador.md)
 
 ## Conditions
 
@@ -380,61 +380,61 @@ The overflow also grants his allies +5 bonus to [Strength](https://bg3.wiki/wiki
 
 Initially:
 
-- [Numb](https://bg3.wiki/wiki/Numb) - Grants [Immunity](https://bg3.wiki/wiki/Immune) to Piercing, Slashing, and Bludgeoning damage.
+- [Numb](../conditions/numb.md) - Grants [Immunity](../core-rules/resistances.md) to Piercing, Slashing, and Bludgeoning damage.
 
 After regurgitating, Thisobald Thorm becomes more drunk:
 
-- [Moderately Inebriated](https://bg3.wiki/wiki/Moderately_Inebriated) - Gained after regurgitating the first time
-- [Profoundly Intoxicated](https://bg3.wiki/wiki/Profoundly_Intoxicated) - Gained after regurgitating the second time
-- [Blacked Out](https://bg3.wiki/wiki/Blacked_Out) - Replaces *Numb* after Thisobald regurgitates three times.
-- [Recovering](https://bg3.wiki/wiki/Recovering) - Replaces *Blacked Out* and lasts for 1 turn. At the end of the turn, reapplies *Numb* to Thisobald Thorm and the cycle begins again.
+- [Moderately Inebriated](../conditions/moderately-inebriated.md) - Gained after regurgitating the first time
+- [Profoundly Intoxicated](../conditions/profoundly-intoxicated.md) - Gained after regurgitating the second time
+- [Blacked Out](../conditions/blacked-out.md) - Replaces *Numb* after Thisobald regurgitates three times.
+- [Recovering](../conditions/recovering.md) - Replaces *Blacked Out* and lasts for 1 turn. At the end of the turn, reapplies *Numb* to Thisobald Thorm and the cycle begins again.
 
 ### Reflux
 
-After receiving damage (except for [Psychic](https://bg3.wiki/wiki/Psychic) or [Force](https://bg3.wiki/wiki/Force)), Thisobald Thorm receives:
+After receiving damage (except for [Psychic](../core-rules/damage-types/psychic.md) or [Force](../core-rules/damage-types/force.md)), Thisobald Thorm receives:
 
-- [Gaseous Reflux](https://bg3.wiki/wiki/Gaseous_Reflux) - Thisobald begins with this condition, but also receives it after being hit with [Slashing](https://bg3.wiki/wiki/Slashing), [Piercing](https://bg3.wiki/wiki/Piercing), or [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage if hit with no elemental damage after a regurgitation. This is replaced by the following after being hit with elemental damage:
-- [Burning Reflux](https://bg3.wiki/wiki/Burning_Reflux) - After being hit with [Fire](https://bg3.wiki/wiki/Fire) or [Radiant](https://bg3.wiki/wiki/Radiant) damage
-- [Acid Reflux](https://bg3.wiki/wiki/Acid_Reflux) - After being hit with [Acid](https://bg3.wiki/wiki/Acid) damage
-- [Cold Reflux](https://bg3.wiki/wiki/Cold_Reflux) After being hit with [Cold](https://bg3.wiki/wiki/Cold) damage
-- [Electrified Reflux](https://bg3.wiki/wiki/Electrified_Reflux) After being hit with [Lightning](https://bg3.wiki/wiki/Lightning) or [Thunder](https://bg3.wiki/wiki/Thunder) damage
-- [Toxic Reflux](https://bg3.wiki/wiki/Toxic_Reflux) After being hit with [Poison](https://bg3.wiki/wiki/Poison) damage
-- [Rotten Reflux](https://bg3.wiki/wiki/Rotten_Reflux) - After dealing two different types of damage in the same round, or [Necrotic](https://bg3.wiki/wiki/Necrotic) damage
+- [Gaseous Reflux](../conditions/gaseous-reflux.md) - Thisobald begins with this condition, but also receives it after being hit with [Slashing](../core-rules/damage-types/slashing.md), [Piercing](../core-rules/damage-types/piercing.md), or [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage if hit with no elemental damage after a regurgitation. This is replaced by the following after being hit with elemental damage:
+- [Burning Reflux](../conditions/burning-reflux.md) - After being hit with [Fire](../core-rules/damage-types/fire.md) or [Radiant](../core-rules/damage-types/radiant.md) damage
+- [Acid Reflux](../conditions/acid-reflux.md) - After being hit with [Acid](../core-rules/damage-types/acid.md) damage
+- [Cold Reflux](../conditions/cold-reflux.md) After being hit with [Cold](../core-rules/damage-types/cold.md) damage
+- [Electrified Reflux](../conditions/electrified-reflux.md) After being hit with [Lightning](../core-rules/damage-types/lightning.md) or [Thunder](../core-rules/damage-types/thunder.md) damage
+- [Toxic Reflux](../conditions/toxic-reflux.md) After being hit with [Poison](../core-rules/damage-types/poison.md) damage
+- [Rotten Reflux](../conditions/rotten-reflux.md) - After dealing two different types of damage in the same round, or [Necrotic](../core-rules/damage-types/necrotic.md) damage
 
 In Honour mode, when hit with an attack, Thisobold can use a legendary action to overflow his brew, causing *6d6* damage to surrounding enemies, based on the damage type he was struck with.
 
-- [Bolstering Overflow](https://bg3.wiki/wiki/Bolstering_Overflow) - 6d6 [Force](https://bg3.wiki/wiki/Force) after being hit by [Slashing](https://bg3.wiki/wiki/Slashing), [Piercing](https://bg3.wiki/wiki/Piercing), or [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage.
-- [Burning Overflow](https://bg3.wiki/wiki/Burning_Overflow) - 6d6 [Fire](https://bg3.wiki/wiki/Fire) after being hit by [Fire](https://bg3.wiki/wiki/Fire) or [Radiant](https://bg3.wiki/wiki/Radiant) damage.
-- [Caustic Overflow](https://bg3.wiki/wiki/Caustic_Overflow) - 6d6 [Acid](https://bg3.wiki/wiki/Acid) after being hit by [Acid](https://bg3.wiki/wiki/Acid) damage.
-- [Chilling Overflow](https://bg3.wiki/wiki/Chilling_Overflow) - 6d6 [Cold](https://bg3.wiki/wiki/Cold) after being hit by [Cold](https://bg3.wiki/wiki/Cold) damage.
-- [Shocking Overflow](https://bg3.wiki/wiki/Shocking_Overflow) - 6d6 [Lightning](https://bg3.wiki/wiki/Lightning) after being hit by [Lightning](https://bg3.wiki/wiki/Lightning) or [Thunder](https://bg3.wiki/wiki/Thunder) damage.
-- [Venomous Overflow](https://bg3.wiki/wiki/Venomous_Overflow) - 6d6 [Poison](https://bg3.wiki/wiki/Poison) after being hit by [Poison](https://bg3.wiki/wiki/Poison) damage.
-- [Wasting Overflow](https://bg3.wiki/wiki/Wasting_Overflow) - 6d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) after being hit by [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+- [Bolstering Overflow](../features/actions/bolstering-overflow.md) - 6d6 [Force](../core-rules/damage-types/force.md) after being hit by [Slashing](../core-rules/damage-types/slashing.md), [Piercing](../core-rules/damage-types/piercing.md), or [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage.
+- [Burning Overflow](../features/actions/burning-overflow.md) - 6d6 [Fire](../core-rules/damage-types/fire.md) after being hit by [Fire](../core-rules/damage-types/fire.md) or [Radiant](../core-rules/damage-types/radiant.md) damage.
+- [Caustic Overflow](../features/actions/caustic-overflow.md) - 6d6 [Acid](../core-rules/damage-types/acid.md) after being hit by [Acid](../core-rules/damage-types/acid.md) damage.
+- [Chilling Overflow](../features/actions/chilling-overflow.md) - 6d6 [Cold](../core-rules/damage-types/cold.md) after being hit by [Cold](../core-rules/damage-types/cold.md) damage.
+- [Shocking Overflow](../features/actions/shocking-overflow.md) - 6d6 [Lightning](../core-rules/damage-types/lightning.md) after being hit by [Lightning](../core-rules/damage-types/lightning.md) or [Thunder](../core-rules/damage-types/thunder.md) damage.
+- [Venomous Overflow](../features/honour-mode/venomous-overflow.md) - 6d6 [Poison](../core-rules/damage-types/poison.md) after being hit by [Poison](../core-rules/damage-types/poison.md) damage.
+- [Wasting Overflow](../features/honour-mode/wasting-overflow.md) - 6d6 [Necrotic](../core-rules/damage-types/necrotic.md) after being hit by [Necrotic](../core-rules/damage-types/necrotic.md) damage.
 
 ### Tactician
 
-**[Legendary Resistance: Incapacitation](https://bg3.wiki/wiki/Legendary_Resistance:_Incapacitation)**
+**[Legendary Resistance: Incapacitation](../conditions/legendary-resistance-incapacitation.md)**
 
-- You have a +10 bonus to your next [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against an Incapacitating Condition. You can use this 3 times.
+- You have a +10 bonus to your next [Saving Throw](../core-rules/saving-throws.md) against an Incapacitating Condition. You can use this 3 times.
 
 ## Encounter details
 
-Thisobald begins combat with the [Numb](https://bg3.wiki/wiki/Numb) condition, making him immune to [Slashing](https://bg3.wiki/wiki/Slashing), [Piercing](https://bg3.wiki/wiki/Piercing), and [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage. He will become progressively more drunk ([Moderately Inebriated](https://bg3.wiki/wiki/Moderately_Inebriated) and [Profoundly Intoxicated](https://bg3.wiki/wiki/Profoundly_Intoxicated)) as he uses more of his regurgitation attacks until he becomes [Blacked Out](https://bg3.wiki/wiki/Blacked_Out) after the third attack. This condition gives him -5 AC and makes him vulnerable to all types of damage.
+Thisobald begins combat with the [Numb](../conditions/numb.md) condition, making him immune to [Slashing](../core-rules/damage-types/slashing.md), [Piercing](../core-rules/damage-types/piercing.md), and [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage. He will become progressively more drunk ([Moderately Inebriated](../conditions/moderately-inebriated.md) and [Profoundly Intoxicated](../conditions/profoundly-intoxicated.md)) as he uses more of his regurgitation attacks until he becomes [Blacked Out](../conditions/blacked-out.md) after the third attack. This condition gives him -5 AC and makes him vulnerable to all types of damage.
 
 Occassionally, after using his regurgitation attack he may summon one of five elemental hallucinations that look like imps:
 
-- [Acid Hallucination](https://bg3.wiki/wiki/Acid_Hallucination_(creature))
-- [Cold Hallucination](https://bg3.wiki/wiki/Cold_Hallucination_(creature))
-- [Fire Hallucination](https://bg3.wiki/wiki/Fire_Hallucination_(creature))
-- [Lightning Hallucination](https://bg3.wiki/wiki/Lightning_Hallucination)
-- [Poison Hallucination](https://bg3.wiki/wiki/Poison_Hallucination_(creature))
+- [Acid Hallucination](acid-hallucination-creature.md)
+- [Cold Hallucination](cold-hallucination-creature.md)
+- [Fire Hallucination](fire-hallucination-creature.md)
+- [Lightning Hallucination](lightning-hallucination.md)
+- [Poison Hallucination](poison-hallucination-creature.md)
 
 These hallucinations are not dangerous, and even provide resistance to their element to your party if they are close enough.
 
 ## Tactics
 
-The key to defeating Thisobald is to force him to become [Blacked Out](https://bg3.wiki/wiki/Blacked_Out). This generally involves allowing a party member or summoned creature to tank three of his high-damage regurgitation attacks while the rest of the party maintains a healthy distance. Disposable summons such as [Find Familiar](https://bg3.wiki/wiki/Find_Familiar) or [Conjure Minor Elemental](https://bg3.wiki/wiki/Conjure_Minor_Elemental) are perfect for this job.
+The key to defeating Thisobald is to force him to become [Blacked Out](../conditions/blacked-out.md). This generally involves allowing a party member or summoned creature to tank three of his high-damage regurgitation attacks while the rest of the party maintains a healthy distance. Disposable summons such as [Find Familiar](../spells/level-1/find-familiar.md) or [Conjure Minor Elemental](../spells/level-4/conjure-minor-elemental.md) are perfect for this job.
 
-Once Thisobald has [Blacked Out](https://bg3.wiki/wiki/Blacked_Out), the party should unload all of their highest damaging attacks on him at once, likely killing him in one turn due to his vulnerability to all damage.
+Once Thisobald has [Blacked Out](../conditions/blacked-out.md), the party should unload all of their highest damaging attacks on him at once, likely killing him in one turn due to his vulnerability to all damage.
 
 The four Blighted zombies will slowly approach the party after the fight begins and can be safely dispatched with ranged attacks before they have much of a chance to do anything.

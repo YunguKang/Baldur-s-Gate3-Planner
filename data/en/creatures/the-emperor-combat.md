@@ -17,7 +17,7 @@ wiki_categories:
 
 # The Emperor/Combat
 
-| [Overview<br>The Emperor](https://bg3.wiki/wiki/The_Emperor) | Combat<br>The Emperor | [Overview<br>Dream Guardian](https://bg3.wiki/wiki/Dream_Guardian) | [Combat<br>Dream Guardian](https://bg3.wiki/wiki/Dream_Guardian/Combat) |
+| [Overview<br>The Emperor](the-emperor.md) | Combat<br>The Emperor | [Overview<br>Dream Guardian](dream-guardian.md) | [Combat<br>Dream Guardian](dream-guardian-combat.md) |
 |---|---|---|---|
 
 ## The Emperor
@@ -29,11 +29,11 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 - Balanced
 - Explorer
@@ -83,10 +83,10 @@ wiki_categories:
 
 ## Features
 
-- [**Arcane Enchantment**](https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1))+1 to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) and [Spell Attack](https://bg3.wiki/wiki/Spell_Attack) rolls.
-- [**Imperial Retaliation**](https://bg3.wiki/wiki/Imperial_Retaliation)Upon a successful [save](https://bg3.wiki/wiki/Saving_throw), the foe that forced the save must pass an [INT](https://bg3.wiki/wiki/INT) [save](https://bg3.wiki/wiki/Saving_throw) or be [Stunned](https://bg3.wiki/wiki/Stunned_(condition)) for 1 turn.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Arcane Enchantment**](../features/passive/arcane-enchantment-plus-1.md)+1 to [Spell Save DC](../core-rules/dice-rolls.md) and [Spell Attack](../core-rules/attacks.md) rolls.
+- [**Imperial Retaliation**](../features/passive/imperial-retaliation.md)Upon a successful [save](../core-rules/saving-throws.md), the foe that forced the save must pass an [INT](https://bg3.wiki/wiki/INT) [save](../core-rules/saving-throws.md) or be [Stunned](../conditions/stunned.md) for 1 turn.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -132,14 +132,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Difficulty: Explorer**](https://bg3.wiki/wiki/Difficulty:_Explorer_(allied_NPC))+50% hp, cannot be moved by any external force.
+- [**Difficulty: Explorer**](../conditions/difficulty-explorer-allied-npc.md)+50% hp, cannot be moved by any external force.
 
 ## Features
 
-- [**Arcane Enchantment**](https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1))+1 to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) and [Spell Attack](https://bg3.wiki/wiki/Spell_Attack) rolls.
-- [**Imperial Retaliation**](https://bg3.wiki/wiki/Imperial_Retaliation)Upon a successful [save](https://bg3.wiki/wiki/Saving_throw), the foe that forced the save must pass an [INT](https://bg3.wiki/wiki/INT) [save](https://bg3.wiki/wiki/Saving_throw) or be [Stunned](https://bg3.wiki/wiki/Stunned_(condition)) for 1 turn.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Arcane Enchantment**](../features/passive/arcane-enchantment-plus-1.md)+1 to [Spell Save DC](../core-rules/dice-rolls.md) and [Spell Attack](../core-rules/attacks.md) rolls.
+- [**Imperial Retaliation**](../features/passive/imperial-retaliation.md)Upon a successful [save](../core-rules/saving-throws.md), the foe that forced the save must pass an [INT](https://bg3.wiki/wiki/INT) [save](../core-rules/saving-throws.md) or be [Stunned](../conditions/stunned.md) for 1 turn.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -185,10 +185,10 @@ wiki_categories:
 
 ## Features
 
-- [**Arcane Enchantment**](https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1))+1 to [Spell Save DC](https://bg3.wiki/wiki/Spell_Save_DC) and [Spell Attack](https://bg3.wiki/wiki/Spell_Attack) rolls.
-- [**Imperial Retaliation**](https://bg3.wiki/wiki/Imperial_Retaliation)Upon a successful [save](https://bg3.wiki/wiki/Saving_throw), the foe that forced the save must pass an [INT](https://bg3.wiki/wiki/INT) [save](https://bg3.wiki/wiki/Saving_throw) or be [Stunned](https://bg3.wiki/wiki/Stunned_(condition)) for 1 turn.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Arcane Enchantment**](../features/passive/arcane-enchantment-plus-1.md)+1 to [Spell Save DC](../core-rules/dice-rolls.md) and [Spell Attack](../core-rules/attacks.md) rolls.
+- [**Imperial Retaliation**](../features/passive/imperial-retaliation.md)Upon a successful [save](../core-rules/saving-throws.md), the foe that forced the save must pass an [INT](https://bg3.wiki/wiki/INT) [save](../core-rules/saving-throws.md) or be [Stunned](../conditions/stunned.md) for 1 turn.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -260,123 +260,123 @@ wiki_categories:
 
 `MindFlayer`
 
-This page focuses on the [Emperor's](https://bg3.wiki/wiki/The_Emperor) behavior during turn-based combat gameplay. This page is a list of information, rather than a guide. Please refer to separate pages for full combat guides.
+This page focuses on the [Emperor's](the-emperor.md) behavior during turn-based combat gameplay. This page is a list of information, rather than a guide. Please refer to separate pages for full combat guides.
 
-The Emperor possesses a number of [illithid](https://bg3.wiki/wiki/Illithid) abilities commonly used by other mind flayers, and in some encounters will have other unique abilities with special functions.
+The Emperor possesses a number of [illithid](../races/mind-flayer.md) abilities commonly used by other mind flayers, and in some encounters will have other unique abilities with special functions.
 
 ## Attacks and actions
 
 ### Class Actions
 
-[Extract Brain](https://bg3.wiki/wiki/Extract_Brain) (Action)
+[Extract Brain](../features/actions/extract-brain.md) (Action)
 
-Try to extract the brain of a [Stunned](https://bg3.wiki/wiki/Stunned_(status_group)) or [Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group)) creature.
+Try to extract the brain of a [Stunned](../conditions/technical/stunned-status-group.md) or [Unconscious](../conditions/technical/unconscious-status-group.md) creature.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Levitate](https://bg3.wiki/wiki/Levitate_(Illithid_Power)) (Movement Speed)
+[Levitate](../features/actions/levitate-illithid-power.md) (Movement Speed)
 
 Float effortlessly to a destination.
 
 - Range: 18 m (60 ft)
 
-[Mind Blast](https://bg3.wiki/wiki/Mind_Blast) (Action)
+[Mind Blast](../features/illithid-powers/mind-blast.md) (Action)
 
-Spew forth a conical wave of psychic energy and possibly [Stun](https://bg3.wiki/wiki/Stunned) targets within.
+Spew forth a conical wave of psychic energy and possibly [Stun](../conditions/stunned.md) targets within.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - AoE: 14 m (47 ft) Cone
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Mind Flayer Domination](https://bg3.wiki/wiki/Mind_Flayer_Domination) (Action)
+[Mind Flayer Domination](../spells/level-4/mind-flayer-domination.md) (Action)
 
 Dominate a nearby humanoid. Allies are unaffected.
 
-Each time the dominated creature takes damage, it may repeat the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against your domination.
+Each time the dominated creature takes damage, it may repeat the [Saving Throw](../core-rules/saving-throws.md) against your domination.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Potent Concentrated Blast](https://bg3.wiki/wiki/Potent_Concentrated_Blast) (Action)
+[Potent Concentrated Blast](../features/illithid-powers/potent-concentrated-blast.md) (Action)
 
 Blast a creature with sapping psychic energy. If the target was concentrating on a spell, you heal equal to the damage dealt.
 
 - Range: 9 m (30 ft)
 - Recharge: Per turn
 
-[Shield of Thralls](https://bg3.wiki/wiki/Shield_of_Thralls) (Action)
+[Shield of Thralls](../features/illithid-powers/shield-of-thralls.md) (Action)
 
-Conjure a volatile shield around yourself or an ally, granting the target 10 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+Conjure a volatile shield around yourself or an ally, granting the target 10 [temporary hit points](../core-rules/hit-points.md).
 
-If these temporary hit points are lost due to incoming damage, the shield bursts, possibly [Stunning](https://bg3.wiki/wiki/Stunned) nearby foes.
+If these temporary hit points are lost due to incoming damage, the shield bursts, possibly [Stunning](../conditions/stunned.md) nearby foes.
 
 - Range: 9 m (30 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Tentacle Whip](https://bg3.wiki/wiki/Tentacle_Whip_(Mind_Flayer)) (Action)
+[Tentacle Whip](../features/actions/tentacle-whip-mind-flayer.md) (Action)
 
 Lash out with your tentacles and possibly Stun your target.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
 ### Spells
 
-[Chain Lightning](https://bg3.wiki/wiki/Chain_Lightning) (Action + Level 6 Spell Slot)
+[Chain Lightning](../spells/level-6/chain-lightning.md) (Action + Level 6 Spell Slot)
 
 Strike an enemy with lightning. Three more bolts will leap from the target, electrifying as many as three other enemies within range.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Evard's Black Tentacles](https://bg3.wiki/wiki/Evard%27s_Black_Tentacles) (Action + Level 4 Spell Slot)
+[Evard's Black Tentacles](../spells/level-4/evards-black-tentacles.md) (Action + Level 4 Spell Slot)
 
-Tentacles sprout from the ground, turning the area into [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), attacking and [Smothering](https://bg3.wiki/wiki/Black_Tentacles_(condition)) creatures within.
+Tentacles sprout from the ground, turning the area into [Difficult Terrain](../conditions/difficult-terrain.md), attacking and [Smothering](../conditions/black-tentacles-condition.md) creatures within.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Sleep](https://bg3.wiki/wiki/Sleep) (Action + Level 1 Spell Slot)
+[Sleep](../spells/level-1/sleep.md) (Action + Level 1 Spell Slot)
 
-Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](https://bg3.wiki/wiki/Hit_Points).
+Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](../core-rules/hit-points.md).
 
 - Range: 18 m (60 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Slow](https://bg3.wiki/wiki/Slow) (Action + Level 3 Spell Slot)
+[Slow](../spells/level-3/slow.md) (Action + Level 3 Spell Slot)
 
 Alter time around up to 6 enemies to Slow them. They won't get far, they can't do much, and they're easier to hit.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Telekinesis](https://bg3.wiki/wiki/Telekinesis) (Action + Level 5 Spell Slot)
+[Telekinesis](../spells/level-5/telekinesis.md) (Action + Level 5 Spell Slot)
 
-Throw a creature or object up to 18 m (60 ft) with a thought. Once per turn, you can use Telekinesis again without expending a [Spell Slot](https://bg3.wiki/wiki/Spells#Spell_Slots).
+Throw a creature or object up to 18 m (60 ft) with a thought. Once per turn, you can use Telekinesis again without expending a [Spell Slot](../spells/spells.md).
 
 Heavier items deal more damage.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-If the party chose to give the [Triune Netherstone](https://bg3.wiki/wiki/Triune_Netherstone) to the Emperor:
+If the party chose to give the [Triune Netherstone](../items/other/triune-netherstone.md) to the Emperor:
 
-[Karsus' Compulsion](https://bg3.wiki/wiki/Karsus%27_Compulsion) (Action)
+[Karsus' Compulsion](../spells/level-9/karsus-compulsion.md) (Action)
 
-Channel the stones' magic to control the Crown of Karsus and dominate the [Netherbrain](https://bg3.wiki/wiki/Netherbrain).
+Channel the stones' magic to control the Crown of Karsus and dominate the [Netherbrain](the-netherbrain.md).
 
-The caster must [channel](https://bg3.wiki/wiki/Channelling_Karsus%27_Compulsion) this spell until their next turn for it to take effect.
+The caster must [channel](../conditions/channelling-karsus-compulsion.md) this spell until their next turn for it to take effect.
 
 - Range: 6 m (20 ft)
 
 ## Conditions
 
-This information is not specified on the [Emperor's](https://bg3.wiki/wiki/The_Emperor) Examine page, but has resulted from testing. If this information varies depending on whether the Emperor is hostile, allied, or neutral, then please *specify* this in the applicable section.
+This information is not specified on the [Emperor's](the-emperor.md) Examine page, but has resulted from testing. If this information varies depending on whether the Emperor is hostile, allied, or neutral, then please *specify* this in the applicable section.
 
 ### Vulnerabilities
 
@@ -384,9 +384,9 @@ This information is not specified on the [Emperor's](https://bg3.wiki/wiki/The_E
 
 *The Emperor can be affected by all of the following Conditions:*
 
-- [Shredded Armour](https://bg3.wiki/wiki/Shredded_Armour)
-- [Sleeping](https://bg3.wiki/wiki/Sleeping)
-- [Sluggardly](https://bg3.wiki/wiki/Sluggardly)
+- [Shredded Armour](../conditions/shredded-armour.md)
+- [Sleeping](../conditions/sleeping.md)
+- [Sluggardly](../conditions/sluggardly.md)
 
 ## Encounter details
 
@@ -394,16 +394,16 @@ This section is a list of specific combat encounters where The Emperor gets adde
 
 ### Astral Plane
 
-This encounter is triggered by the quest [Help Your Protector](https://bg3.wiki/wiki/Help_Your_Protector) during Act Three.
+This encounter is triggered by the quest [Help Your Protector](../quests/help-your-protector.md) during Act Three.
 
 - Even if friendly, the player cannot *control* his actions like a companion or summon.
-- When the Emperor takes enough damage, they will use at least one [Potion of Superior Healing](https://bg3.wiki/wiki/Potion_of_Superior_Healing). Up to 2 of these potions are available but using them here means the Emperor will not have them during later encounters.
+- When the Emperor takes enough damage, they will use at least one [Potion of Superior Healing](../items/consumables/potion-of-superior-healing.md). Up to 2 of these potions are available but using them here means the Emperor will not have them during later encounters.
 
 **Note:** If The Emperor's hit points reach 0, the combat encounter immediately ends and a cutscene triggers. This results in a "Game Over" screen.
 
 ### The Upper City
 
-When it is finally time to [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain), the Emperor can proceed as the player's ally during this final mixture of open-world and combat gameplay. The Emperor will be attached to one character like a summon for the duration of this battle.
+When it is finally time to [Confront the Elder Brain](../quests/confront-the-elder-brain.md), the Emperor can proceed as the player's ally during this final mixture of open-world and combat gameplay. The Emperor will be attached to one character like a summon for the duration of this battle.
 
 - When The Emperor's hit points reach 0, they will become "downed" like any other controllable ally, and will make death saving throws.
 
@@ -416,8 +416,8 @@ When it is finally time to [Confront the Elder Brain](https://bg3.wiki/wiki/Conf
 
 #### Enemy
 
-- As an enemy, the Emperor will start combat with the [Volatile Shield](https://bg3.wiki/wiki/Volatile_Shield) condition.
+- As an enemy, the Emperor will start combat with the [Volatile Shield](../conditions/volatile-shield.md) condition.
 
 ### Bugs
 
-- The Emperor possesses [Counterspell](https://bg3.wiki/wiki/Counterspell), but due to a coding error can never actually cast the spell.
+- The Emperor possesses [Counterspell](../spells/level-3/counterspell.md), but due to a coding error can never actually cast the spell.

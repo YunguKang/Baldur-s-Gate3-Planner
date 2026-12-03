@@ -36,21 +36,21 @@ Female
 
 ### Faction
 
-[Githyanki (faction)](https://bg3.wiki/wiki/Githyanki_(faction))
+[Githyanki (faction)](../lore/githyanki-faction.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 - Balanced
 
@@ -98,7 +98,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -114,7 +114,7 @@ Female
 
 `Githyanki_Child`
 
-**Jheruth** is a [githyanki](https://bg3.wiki/wiki/Githyanki) child who can be found in [Act One](https://bg3.wiki/wiki/Act_One). She is a member of a new githyanki generation hatched and raised in the Crèche Y’llek.
+**Jheruth** is a [githyanki](../races/githyanki.md) child who can be found in [Act One](../quests/acts/act-one.md). She is a member of a new githyanki generation hatched and raised in the Crèche Y’llek.
 
 > “ During cere - ceremorphosis, the brain stem is reconnected to the circul - culatory system - Ugh. I'll never remember everything. Why am I so stupid? „
 
@@ -122,6 +122,6 @@ Female
 
 ## Involvement
 
-Jheruth together with several other githyanki youths and children can be found in the [Classroom](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Classroom) of the Crèche, watching their teacher, [Sa'varsh Kethk](https://bg3.wiki/wiki/Kethk), mocking and kicking another trainee, [Youth Varrl](https://bg3.wiki/wiki/Varrl).
+Jheruth together with several other githyanki youths and children can be found in the [Classroom](../locations/creche-yllek.md) of the Crèche, watching their teacher, [Sa'varsh Kethk](kethk.md), mocking and kicking another trainee, [Youth Varrl](varrl.md).
 
 If spoken with, Jheruth recites her lessons on illithid anatomy, reprimand herself for not being able to remember everything, and ask the party to speak to the *sa’varsh* instead of distracting her.

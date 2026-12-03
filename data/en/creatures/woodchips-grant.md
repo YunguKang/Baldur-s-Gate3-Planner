@@ -38,15 +38,15 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -102,31 +102,31 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
-**Woodchips Grant** is a character in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Woodchips Grant** is a character in the [Lower City Sewers](../locations/lower-city-sewers.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-Woodchips is a dead thug whose corpse is in [Arabella's Cave](https://bg3.wiki/wiki/Lower_City_Sewers#Arabella's_Cave) inside the Lower City Sewers together with [Brigand Harrold](https://bg3.wiki/wiki/Brigand_Harrold), [Livin' Large Timbo](https://bg3.wiki/wiki/Livin%27_Large_Timbo) and [Ogreboy Colum](https://bg3.wiki/wiki/Ogreboy_Colum). They were likely killed by [Arabella](https://bg3.wiki/wiki/Arabella).[1]
+Woodchips is a dead thug whose corpse is in [Arabella's Cave](../locations/lower-city-sewers.md) inside the Lower City Sewers together with [Brigand Harrold](brigand-harrold.md), [Livin' Large Timbo](livin-large-timbo.md) and [Ogreboy Colum](ogreboy-colum.md). They were likely killed by [Arabella](arabella.md).[1]
 
 If Arabella does not survive to Act Three, the cave is empty instead and the corpses are not present.
 
 ## Loot
 
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Mace](https://bg3.wiki/wiki/Mace)
-- [Studded Shield](https://bg3.wiki/wiki/Studded_Shield)
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Mace](../equipment/weapons/mace.md)
+- [Studded Shield](../equipment/shields/studded-shield.md)
 
 ## Notes
 

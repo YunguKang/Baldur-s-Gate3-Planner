@@ -13,7 +13,7 @@ wiki_categories:
 
 # Mind Flayer Tadpole
 
-**Mind Flayer Tadpoles** are [Aberrations](../lists/list-of-creature-types.md) used by the [Illithid](../races/mind-flayer.md) to transform [humanoids](../races/humanoid.md) into Illithids through the process of [Ceremorphosis](https://forgottenrealms.fandom.com/wiki/Ceremorphosis). The player character and the origin companions of *Baldur's Gate 3* are infected with tadpoles. One of the first main [Quests](../quests/quests.md) is to [Find a Cure](https://bg3.wiki/wiki/Find_a_Cure).
+**Mind Flayer Tadpoles** are [Aberrations](../lists/list-of-creature-types.md) used by the [Illithid](../races/mind-flayer.md) to transform [humanoids](../races/humanoid.md) into Illithids through the process of [Ceremorphosis](https://forgottenrealms.fandom.com/wiki/Ceremorphosis). The player character and the origin companions of *Baldur's Gate 3* are infected with tadpoles. One of the first main [Quests](../quests/quests.md) is to [Find a Cure](../quests/find-a-cure.md).
 
 ## Involvement
 
@@ -31,7 +31,7 @@ Towards the end of Act Two, it is revealed that the tadpoles are largely produce
 
 ## See also
 
-- [Mind Flayer Tadpole (creature)](https://bg3.wiki/wiki/Mind_Flayer_Tadpole_(creature))
+- [Mind Flayer Tadpole (creature)](mind-flayer-tadpole-creature.md)
 - [Mind Flayer Parasite Locations](../features/illithid-powers/illithid-powers.md)
 - [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
 - [Illithid Powers](../features/illithid-powers/illithid-powers.md)

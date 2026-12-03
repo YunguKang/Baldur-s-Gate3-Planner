@@ -27,7 +27,7 @@ wiki_categories:
 
 # Astarion
 
-| Overview | [Approval](https://bg3.wiki/wiki/Astarion/Approval) | [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval) | [Banter](../characters/banter/astarion-banter.md) | [Location Remarks](https://bg3.wiki/wiki/Astarion/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Astarion/Romance) | [Cinematics](https://bg3.wiki/wiki/Astarion/Cinematics) |
+| Overview | [Approval](../characters/subpages/astarion-approval.md) | [Disapproval](../characters/subpages/astarion-disapproval.md) | [Banter](../characters/banter/astarion-banter.md) | [Location Remarks](../characters/subpages/astarion-location-remarks.md) | [Romance](../characters/subpages/astarion-romance.md) | [Cinematics](../characters/subpages/astarion-cinematics.md) |
 |---|---|---|---|---|---|---|
 
 ## Astarion
@@ -193,26 +193,26 @@ Before he is recruited, Astarion is a level 1 rogue with the following [Ability 
 
 ### Special features
 
-- Astarion receives the [Happy](https://bg3.wiki/wiki/Happy) condition after using his [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite) on a humanoid.[2]
-- While not strictly labelled in-game as such, Astarion is immune to conditions and effects that most [undead](../races/undead.md) are, such as [Mummy Rot](https://bg3.wiki/wiki/Mummy_Rot), yet thanks to the side-effects of his [tadpole](mind-flayer-tadpole.md), he is also immune to spells that would normally affect undead, such as [Daylight](../spells/level-3/daylight.md).
+- Astarion receives the [Happy](../conditions/happy.md) condition after using his [Vampire Bite](../features/actions/vampire-bite.md) on a humanoid.[2]
+- While not strictly labelled in-game as such, Astarion is immune to conditions and effects that most [undead](../races/undead.md) are, such as [Mummy Rot](../conditions/mummy-rot.md), yet thanks to the side-effects of his [tadpole](mind-flayer-tadpole.md), he is also immune to spells that would normally affect undead, such as [Daylight](../spells/level-3/daylight.md).
 
 ### Companion quest
 
-Astarion's personal quest as a companion is [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf). As an origin, his personal quest is [Call of the Blood](https://bg3.wiki/wiki/Call_of_the_Blood). His personal quest spans all acts of the game. In it, he explores his newfound freedom, how he can keep it, and the consequences of doing so. He also can choose how to come to terms with the abuse inflicted on him – and the harm he has caused to others.
+Astarion's personal quest as a companion is [The Pale Elf](../quests/the-pale-elf.md). As an origin, his personal quest is [Call of the Blood](../quests/call-of-the-blood.md). His personal quest spans all acts of the game. In it, he explores his newfound freedom, how he can keep it, and the consequences of doing so. He also can choose how to come to terms with the abuse inflicted on him – and the harm he has caused to others.
 
 ### Recruitment
 
 > Recruitable in [Act One](../quests/acts/act-one.md).
 
-Astarion is standing on the southern loop of the circular road west of the crashed [Nautiloid](../locations/nautiloid.md) and northwest of the broken pier in the [Wilderness](https://bg3.wiki/wiki/Wilderness). When approached, a scene plays where he feigns asking for help in defeating an [Intellect Devourer](intellect-devourer.md). Afterwards, he can be asked to join the party.
+Astarion is standing on the southern loop of the circular road west of the crashed [Nautiloid](../locations/nautiloid.md) and northwest of the broken pier in the [Wilderness](../locations/wilderness.md). When approached, a scene plays where he feigns asking for help in defeating an [Intellect Devourer](intellect-devourer.md). Afterwards, he can be asked to join the party.
 
 #### Leaving the party
 
-Handing Astarion over to [Gandrel](gandrel.md) in the [Sunlit Wetlands](../locations/sunlit-wetlands.md), staking him when he attempts to bite the player character (but failing the Strength check), [breaking Yurgir's contract](https://bg3.wiki/wiki/Break_Yurgir's_Contract) instead of killing him (and then failing to convince Astarion to stay), or interrupting his attempt to hijack the Ritual of Profane Ascension (without successfully talking him down) results in Astarion permanently leaving the party.
+Handing Astarion over to [Gandrel](gandrel.md) in the [Sunlit Wetlands](../locations/sunlit-wetlands.md), staking him when he attempts to bite the player character (but failing the Strength check), [breaking Yurgir's contract](../quests/break-yurgirs-contract.md) instead of killing him (and then failing to convince Astarion to stay), or interrupting his attempt to hijack the Ritual of Profane Ascension (without successfully talking him down) results in Astarion permanently leaving the party.
 
 ### Approval
 
-> Main article: [Astarion/Approval](https://bg3.wiki/wiki/Astarion/Approval)
+> Main article: [Astarion/Approval](../characters/subpages/astarion-approval.md)
 
 Astarion approves of displays of power, degradation, and cruelty, and appreciates sarcasm and wit. He approves of the player character gaining access to areas or information by deceiving others, or when they avoid combat through persuasion or deception. The player character does not have to be "evil" to gain his approval, however: he approves when the player character is understanding of his past, makes choices that help him, supports his independence and autonomy, and helps certain people or animals he is fond of.
 
@@ -220,7 +220,7 @@ Astarion disapproves of displays that imply weakness, as well as acts of kindnes
 
 ### Romance
 
-> See main article: [Astarion/Romance](https://bg3.wiki/wiki/Astarion/Romance)
+> See main article: [Astarion/Romance](../characters/subpages/astarion-romance.md)
 
 Astarion can be romanced by characters of any gender. His romance deals heavily with his personal character growth, his relationship with intimacy, reclaiming his autonomy, and navigation of his newly found freedom. Astarion's romance has sharply different outcomes depending on the choices made at the end of his companion quest.
 
@@ -248,7 +248,7 @@ Conversely, if Astarion is encouraged to pursue power at the cost of others and 
 
 ## Gameplay
 
-Astarion's default class is [rogue](../classes/rogue.md). His default high elven cantrip is [Fire Bolt](../spells/level-0/fire-bolt.md), but if selected as an origin character, the player can choose any high elf cantrip they wish. As a vampire spawn, he has access to a unique [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite). However, this action does not appear as a companion until after the party finds out about his vampirism. If played as origin, this ability becomes available after waking up from the [Nautiloid](../locations/nautiloid.md) crash. Astarion's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
+Astarion's default class is [rogue](../classes/rogue.md). His default high elven cantrip is [Fire Bolt](../spells/level-0/fire-bolt.md), but if selected as an origin character, the player can choose any high elf cantrip they wish. As a vampire spawn, he has access to a unique [Vampire Bite](../features/actions/vampire-bite.md). However, this action does not appear as a companion until after the party finds out about his vampirism. If played as origin, this ability becomes available after waking up from the [Nautiloid](../locations/nautiloid.md) crash. Astarion's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 ### Proficiencies
 
@@ -289,7 +289,7 @@ The following bonuses and actions can be unlocked through certain decisions in A
 
 ### Pre-Vampirism
 
-Astarion was a young nobleman[9] magistrate in [Baldur's Gate](../locations/baldurs-gate.md), until one day he was assaulted and almost killed by a gang of [Gur](https://bg3.wiki/wiki/Gur) because of a ruling he had handed down. The vampire lord, [Cazador Szarr](cazador-szarr.md), approached Astarion while he was dying and turned him into one of his slaves – a vampire spawn.
+Astarion was a young nobleman[9] magistrate in [Baldur's Gate](../locations/baldurs-gate.md), until one day he was assaulted and almost killed by a gang of [Gur](../lore/gur.md) because of a ruling he had handed down. The vampire lord, [Cazador Szarr](cazador-szarr.md), approached Astarion while he was dying and turned him into one of his slaves – a vampire spawn.
 
 ### Life as Cazador's Spawn
 
@@ -310,61 +310,61 @@ However, while out in a city tavern seducing a young noble to bring back to Caza
 
 ## Involvement
 
-> See main article: [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+> See main article: [The Pale Elf](../quests/the-pale-elf.md)
 
 *The Pale Elf* is Astarion's personal quest. It is added to the journal upon recruiting him and spans all three acts of the game.
 
 ### Act One
 
-Astarion begins the story in Act One on the ravaged beach by the crashed Nautiloid, where he beckons the player character over to assist him in fighting an Intellect Devourer nearby in the bushes. However, it quickly becomes apparent that it is just a [Boar](../races/boar.md). Depending on the player character's Perception, Astarion either pulls a knife on them or tackles them to the ground with his knife at their throat while they are distracted, believing the player character to be in league with the mind flayers on the ship, as he saw them walking freely and speaking with the mind flayers while he was tadpoled and trapped in a pod. Astarion demands answers about what happened on the ship from the player character, who can explain the reality of the situation to him. Regardless of the outcome, Astarion ultimately backs off, apologises, and introduces himself. If the player character attacks Astarion and kills him before the introductory cutscene and then revivifies him, a slightly different greeting (without knife-threatening) takes place. Afterwards, Astarion can be recruited as a party member, and his companion quest, [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf), is added to the journal.
+Astarion begins the story in Act One on the ravaged beach by the crashed Nautiloid, where he beckons the player character over to assist him in fighting an Intellect Devourer nearby in the bushes. However, it quickly becomes apparent that it is just a [Boar](../races/boar.md). Depending on the player character's Perception, Astarion either pulls a knife on them or tackles them to the ground with his knife at their throat while they are distracted, believing the player character to be in league with the mind flayers on the ship, as he saw them walking freely and speaking with the mind flayers while he was tadpoled and trapped in a pod. Astarion demands answers about what happened on the ship from the player character, who can explain the reality of the situation to him. Regardless of the outcome, Astarion ultimately backs off, apologises, and introduces himself. If the player character attacks Astarion and kills him before the introductory cutscene and then revivifies him, a slightly different greeting (without knife-threatening) takes place. Afterwards, Astarion can be recruited as a party member, and his companion quest, [The Pale Elf](../quests/the-pale-elf.md), is added to the journal.
 
 A few nights into adventuring, the player character wakes from a long rest to Astarion, hunched over them and preparing to bite their neck. Caught in the act, Astarion stops and tries to explain himself, but the player character successfully deduces he is a vampire. If allowing Astarion to live after this reveal, he asks the player character if they are willing to let him drink some blood to gain his strength. If they refuse, he stalks off into the night to hunt for animals. If they acquiesce, Astarion lays the player character down and begins to drink blood from their neck.[10] Immersed in his hunger, Astarion must then be persuaded or shoved off to end his feeding. If unsuccessful, the player character dies and must be [revived](../spells/level-3/revivify.md). If successful, Astarion stops feeding and thanks the player profusely for helping him.
 
-The morning following either the attempted or successful feeding, the player character can talk to Astarion about a variety of topics. He divulges his past, revealing that he is a [vampire spawn](../races/vampire-spawn.md) sired by the vampire lord [Cazador Szarr](cazador-szarr.md) over 200 years prior in [Baldur's Gate](../locations/baldurs-gate.md). It was then that he handed down a ruling as a magistrate that a group of local [Gur](https://bg3.wiki/wiki/Gur) people took issue with. They attacked and beat him until he was near death in the street. Cazador Szarr then approached, offering him a second chance at life, which Astarion took in a moment of desperation. Cazador then turned Astarion into his vampire spawn and slave. Astarion also explains how vampire spawn are subservient to the vampires who created them, having all of the weaknesses of a full vampire but few of their powers. Amongst them is hypersensitivity to the sun, which Astarion has not experienced since the Nautiloid crash. He speculates that the tadpole has given him immunity to the sunlight and Cazador's compulsion. During this conversation, the player character can also discuss how Astarion may feed in the future. They can either agree to let him feed on the player character, let him feed on humanoid enemies, or relegate him to feeding on animals.
+The morning following either the attempted or successful feeding, the player character can talk to Astarion about a variety of topics. He divulges his past, revealing that he is a [vampire spawn](../races/vampire-spawn.md) sired by the vampire lord [Cazador Szarr](cazador-szarr.md) over 200 years prior in [Baldur's Gate](../locations/baldurs-gate.md). It was then that he handed down a ruling as a magistrate that a group of local [Gur](../lore/gur.md) people took issue with. They attacked and beat him until he was near death in the street. Cazador Szarr then approached, offering him a second chance at life, which Astarion took in a moment of desperation. Cazador then turned Astarion into his vampire spawn and slave. Astarion also explains how vampire spawn are subservient to the vampires who created them, having all of the weaknesses of a full vampire but few of their powers. Amongst them is hypersensitivity to the sun, which Astarion has not experienced since the Nautiloid crash. He speculates that the tadpole has given him immunity to the sunlight and Cazador's compulsion. During this conversation, the player character can also discuss how Astarion may feed in the future. They can either agree to let him feed on the player character, let him feed on humanoid enemies, or relegate him to feeding on animals.
 
 In the [Sunlit Wetlands](../locations/sunlit-wetlands.md) (or [Putrid Bog](../locations/sunlit-wetlands.md)), the party can encounter a Gur monster hunter, [Gandrel](gandrel.md). If previously revealed as a vampire, Gandrel explains he is looking for a vampire spawn named Astarion on behalf of his tribe, and Astarion becomes visibly agitated. He argues with and insults Gandrel, ready to kill him in an act of self-preservation. The player character can let Astarion reveal himself and attack Gandrel or encourage Astarion to let it go, sparing his life. If Astarion's vampiric nature has not been discovered, Gandrel does not mention Astarion by name and instead says that he is looking for a vampire spawn. Astarion may kill Gandrel unprompted in this scenario if he is not talked down while agitated. The player character can also turn Astarion in to Gandrel, thus making him leave the party permanently.
 
 ### Act Two
 
-In Act Two, Astarion explores the markings carved into his back by Cazador long ago and ponders their meaning. If his approval with the player character is high enough, or he is romanced, he reveals the scars to them. The player character may identify them as Infernal markings. If they are not identified, Astarion eventually comes to this conclusion on his own by slowly feeling them out. Either way, he says that he wants to discuss the subject with [Raphael](https://bg3.wiki/wiki/Raphael), who may be able to explain the scars to him.
+In Act Two, Astarion explores the markings carved into his back by Cazador long ago and ponders their meaning. If his approval with the player character is high enough, or he is romanced, he reveals the scars to them. The player character may identify them as Infernal markings. If they are not identified, Astarion eventually comes to this conclusion on his own by slowly feeling them out. Either way, he says that he wants to discuss the subject with [Raphael](raphael.md), who may be able to explain the scars to him.
 
 When talking to Raphael at the [Last Light Inn](../locations/last-light-inn.md), Raphael points out Astarion[11] and says he senses he has something to talk to him about. Astarion then confirms this fact. If Astarion has not revealed his scars, Raphael uses infernal magic to bare Astarion from the waist up and forces him to show his scars before continuing the conversation about Astarion's request. If Astarion has already revealed his scars to the player character, Raphael instead proceeds to think about Astarion's request. Raphael says he believes he can help explain his scars, but needs to think of something Astarion can do for him first. He then departs, leaving Astarion to wait until they meet again.
 
-Astarion and the party encounter Raphael again in front of the [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum), where Raphael may[12] state he has thought of a way for Astarion to pay him for his services. Raphael tasks Astarion and the party to kill an old enemy of his, the orthon [Yurgir](https://bg3.wiki/wiki/Yurgir), and affirms that if they do this, he will interpret Astarion's Infernal scars.
+Astarion and the party encounter Raphael again in front of the [Grand Mausoleum](../locations/grand-mausoleum.md), where Raphael may[12] state he has thought of a way for Astarion to pay him for his services. Raphael tasks Astarion and the party to kill an old enemy of his, the orthon [Yurgir](yurgir.md), and affirms that if they do this, he will interpret Astarion's Infernal scars.
 
-If Yurgir is defeated per Raphael's request, Raphael comes to the [Campsite](../locations/campsite.md) and explains Astarion's scars. He reveals they are a part of a contract Cazador Szarr made with [Mephistopheles](https://bg3.wiki/wiki/Mephistopheles), binding Astarion to the Rite of Profane Ascension. It is through this ritual that Cazador must sacrifice the souls of all of his vampiric spawn, including Astarion, to ascend to a new type of being, the Vampire Ascendant. The Vampire Ascendant will gain a new set of powers and lose all vampiric weaknesses, including the sensitivity to sunlight. However, the rite cannot be performed if any of the carriers of the scars are missing, and so Cazador cannot complete it while Astarion is gone. Astarion then realises that Cazador will never stop hunting him, and asks the player character to join him in taking the fight to Cazador in Baldur's Gate.
+If Yurgir is defeated per Raphael's request, Raphael comes to the [Campsite](../locations/campsite.md) and explains Astarion's scars. He reveals they are a part of a contract Cazador Szarr made with [Mephistopheles](mephistopheles.md), binding Astarion to the Rite of Profane Ascension. It is through this ritual that Cazador must sacrifice the souls of all of his vampiric spawn, including Astarion, to ascend to a new type of being, the Vampire Ascendant. The Vampire Ascendant will gain a new set of powers and lose all vampiric weaknesses, including the sensitivity to sunlight. However, the rite cannot be performed if any of the carriers of the scars are missing, and so Cazador cannot complete it while Astarion is gone. Astarion then realises that Cazador will never stop hunting him, and asks the player character to join him in taking the fight to Cazador in Baldur's Gate.
 
 On the road to Baldur's Gate, Astarion ponders the options he believes he will have in the city. He tells the player character that if they are to find Cazador, they should first find his "siblings", Cazador's other vampiric spawn. He states they will likely be found in the taverns and flophouses of the city, looking for prey for Cazador as per his orders. Astarion also speculates about the possibility of usurping the Rite of Profane Ascension for himself to gain its power, rather than Cazador.
 
 ### Act Three
 
-In [Rivington](../locations/rivington.md), Astarion and the party may encounter [Ulma](https://bg3.wiki/wiki/Ulma) and the other members of the local Gur tribe. Ulma recognises Astarion and reveals him as one of the vampire spawn who stole their children away in the night under Cazador's orders. She offers Astarion a chance for redemption: save their children from Cazador's clutches and bring them home. Agreeing starts the quest [Investigate Cazador's Palace](https://bg3.wiki/wiki/Investigate_Cazador's_Palace), while refusing has Ulma and the other members of the Gur tribe become hostile.
+In [Rivington](../locations/rivington.md), Astarion and the party may encounter [Ulma](ulma.md) and the other members of the local Gur tribe. Ulma recognises Astarion and reveals him as one of the vampire spawn who stole their children away in the night under Cazador's orders. She offers Astarion a chance for redemption: save their children from Cazador's clutches and bring them home. Agreeing starts the quest [Investigate Cazador's Palace](../quests/investigate-cazadors-palace.md), while refusing has Ulma and the other members of the Gur tribe become hostile.
 
-Later, in [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo's_Flophouse), Astarion encounters two of his "siblings", [Dalyria](https://bg3.wiki/wiki/Dalyria) and [Petras](https://bg3.wiki/wiki/Petras).[13] They discuss Cazador's ritual, falsely believing it will set them free. Astarion interrupts, calls them foolish for believing Cazador's lies, and demands to know where the ritual will happen. Dalyria and Petras reveal it will happen in a secret defiled chapel underneath Cazador's Palace before returning to Cazador. Astarion then continues to ponder if he can usurp the ritual for himself.
+Later, in [Fraygo's Flophouse](../locations/fraygos-flophouse.md), Astarion encounters two of his "siblings", [Dalyria](dalyria.md) and [Petras](petras.md).[13] They discuss Cazador's ritual, falsely believing it will set them free. Astarion interrupts, calls them foolish for believing Cazador's lies, and demands to know where the ritual will happen. Dalyria and Petras reveal it will happen in a secret defiled chapel underneath Cazador's Palace before returning to Cazador. Astarion then continues to ponder if he can usurp the ritual for himself.
 
-Upon reaching the [Lower City](../locations/lower-city.md), some of Astarion's other "siblings," [Leon](https://bg3.wiki/wiki/Leon), [Aurelia](https://bg3.wiki/wiki/Aurelia), [Violet](https://bg3.wiki/wiki/Violet), and [Yousen](https://bg3.wiki/wiki/Yousen), come to the party's camp in the night to capture Astarion. Astarion attempts to sway them to his side by lying and saying that if he controls the ritual, they can all name him their new master, and they will be set free. The player character can intervene and reveal the truth, but either way, Cazador's compulsion takes control of the spawn, and they become hostile. If Astarion is downed in combat, he is taken to Cazador's Palace and must be rescued, while if the spawn are defeated, Astarion remains with the party and emphasises the need to find Cazador.
+Upon reaching the [Lower City](../locations/lower-city.md), some of Astarion's other "siblings," [Leon](leon.md), [Aurelia](aurelia.md), [Violet](violet.md), and [Yousen](yousen.md), come to the party's camp in the night to capture Astarion. Astarion attempts to sway them to his side by lying and saying that if he controls the ritual, they can all name him their new master, and they will be set free. The player character can intervene and reveal the truth, but either way, Cazador's compulsion takes control of the spawn, and they become hostile. If Astarion is downed in combat, he is taken to Cazador's Palace and must be rescued, while if the spawn are defeated, Astarion remains with the party and emphasises the need to find Cazador.
 
-After finding and entering Cazador's Palace through a side entrance protected by charmed guards, Astarion finds out the ritual is already underway, and presumes the way to the ritual is via the ballroom. However, the ballroom is sealed by an [Arcane Lock](https://bg3.wiki/wiki/Arcane_Lock_(condition)) spell, which only opens if a key is inserted and a set of words is spoken to it. Astarion then concludes that [Godey](https://bg3.wiki/wiki/Godey), one of Cazador's servants, has the key, and suggests the party find him along with something that will help discover the passphrase. After obtaining the [Szarr Family Ring](../equipment/rings/szarr-family-ring.md) from Godey and the [Kozakuran Dictionary](https://bg3.wiki/wiki/Kozakuran_Dictionary) from one of Cazador's guest rooms, Astarion and the rest of the party may proceed into the ballroom, where they encounter a multitude of [lycanthropes](../races/werewolf.md), [wolves](../races/wolf.md), [bats](../races/bat.md), and [rats](../races/rat.md). The creatures are hostile, as they wish to turn in Astarion to Cazador to gain favour with him. After defeating them, Astarion and the rest of the party can proceed to Cazador's study, where they find a nearby lift.
+After finding and entering Cazador's Palace through a side entrance protected by charmed guards, Astarion finds out the ritual is already underway, and presumes the way to the ritual is via the ballroom. However, the ballroom is sealed by an [Arcane Lock](../conditions/arcane-lock-condition.md) spell, which only opens if a key is inserted and a set of words is spoken to it. Astarion then concludes that [Godey](godey.md), one of Cazador's servants, has the key, and suggests the party find him along with something that will help discover the passphrase. After obtaining the [Szarr Family Ring](../equipment/rings/szarr-family-ring.md) from Godey and the [Kozakuran Dictionary](../items/books/kozakuran-dictionary.md) from one of Cazador's guest rooms, Astarion and the rest of the party may proceed into the ballroom, where they encounter a multitude of [lycanthropes](../races/werewolf.md), [wolves](../races/wolf.md), [bats](../races/bat.md), and [rats](../races/rat.md). The creatures are hostile, as they wish to turn in Astarion to Cazador to gain favour with him. After defeating them, Astarion and the rest of the party can proceed to Cazador's study, where they find a nearby lift.
 
-Upon entering the lift, it descends into [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador's_Dungeon), which was kept secret from all in the palace, including Astarion. Here, Astarion and the rest of the party encounter a large number of prisoners held in cells. One prisoner, [Sebastian](https://bg3.wiki/wiki/Sebastian), recognises Astarion and speaks up. He says he remembers Astarion luring him back to the palace, where he was then turned into a vampire spawn by Cazador alongside many others there. In another cell, [Chessa](https://bg3.wiki/wiki/Chessa), one of the Gur children, also recognises him and speaks of how Astarion and other spawn kidnapped them from their camp and brought them to the palace, where Cazador turned them into spawn. Astarion then identifies others in cells who bear his mark, previous victims he brought to Cazador (either through lure or capture), but thought of as long dead, as Cazador told them he was feeding on those they brought back. It is after meeting the prisoners and seeing how they are marked with the same Infernal runes that Astarion realises Cazador means to sacrifice not just him and his "siblings", but the 7,000 souls suborned to his command. He starts to fully understand the true scope of the Rite of Profane Ascension, as well as struggle with the implications of his previous plans to usurp the ritual.
+Upon entering the lift, it descends into [Cazador's Dungeon](../locations/cazadors-dungeon.md), which was kept secret from all in the palace, including Astarion. Here, Astarion and the rest of the party encounter a large number of prisoners held in cells. One prisoner, [Sebastian](sebastian.md), recognises Astarion and speaks up. He says he remembers Astarion luring him back to the palace, where he was then turned into a vampire spawn by Cazador alongside many others there. In another cell, [Chessa](chessa.md), one of the Gur children, also recognises him and speaks of how Astarion and other spawn kidnapped them from their camp and brought them to the palace, where Cazador turned them into spawn. Astarion then identifies others in cells who bear his mark, previous victims he brought to Cazador (either through lure or capture), but thought of as long dead, as Cazador told them he was feeding on those they brought back. It is after meeting the prisoners and seeing how they are marked with the same Infernal runes that Astarion realises Cazador means to sacrifice not just him and his "siblings", but the 7,000 souls suborned to his command. He starts to fully understand the true scope of the Rite of Profane Ascension, as well as struggle with the implications of his previous plans to usurp the ritual.
 
 After leaving the main part of the dungeon, Astarion and the party confront Cazador in his lair, where the ritual is being prepared. Cazador gains control of Astarion through blood magic during the confrontation, forcing him into the ritual, and combat begins. If not rescued, Cazador ascends, and Astarion's essence, bound by an Archdevil's Infernal Contract, is consumed (along with 7000 others), killing him. If saved, Astarion joins combat.
 
-If defeated, Cazador retreats to his sarcophagus to regenerate. Astarion then rips him away and confronts him once and for all. Here, the player character can either talk Astarion down from usurping the Rite of Profane Ascension or assist him in completing it for himself. Either choice and its outcome complete [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf).
+If defeated, Cazador retreats to his sarcophagus to regenerate. Astarion then rips him away and confronts him once and for all. Here, the player character can either talk Astarion down from usurping the Rite of Profane Ascension or assist him in completing it for himself. Either choice and its outcome complete [The Pale Elf](../quests/the-pale-elf.md).
 
 ### Endings
 
 #### Zombie Astarion
 
-If given to the [Gur](https://bg3.wiki/wiki/Gur) in Act One, killed by the player character without recruiting him, or not freed during the fight with Cazador, Astarion is transformed into a [zombie](../races/zombie.md) with red skin, exposed bones, and all of his otherwise defining physical traits gone.[14]
+If given to the [Gur](../lore/gur.md) in Act One, killed by the player character without recruiting him, or not freed during the fight with Cazador, Astarion is transformed into a [zombie](../races/zombie.md) with red skin, exposed bones, and all of his otherwise defining physical traits gone.[14]
 
 #### Life as a spawn vigilante
 
 If the party stopped the ritual peacefully by persuading him to be better than Cazador or by killing one or more trapped "siblings" during the battle, Astarion's sunlight vulnerability spontaneously returns a few minutes after defeating the Netherbrain, ending the hope that his immunity via the tadpole might be permanent. After quickly saying goodbye, he is forced to run and find shade as another companion calls out to him, although the narrator reassures the player character that he will be safe. Back to a normal vampire spawn, Astarion continues adventuring on his own as a nighttime assassin, but a heroic one who only kills "the right people" who deserve it. Instead of grieving over his inability to be in the sun, he develops a renewed sense of self, accepting the dark as a part of him and being driven by his newfound inspiration of hope rather than fear.
 
-If spawn Astarion is romanced, the player character can join him in his adventures and explore [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn) together. At the reunion party, he happily encourages the player character to mingle with their old friends and check in on their well-being. He reaffirms to the player character that he loves them and will always be there for them.
+If spawn Astarion is romanced, the player character can join him in his adventures and explore [Faerûn](../locations/faerun.md) together. At the reunion party, he happily encourages the player character to mingle with their old friends and check in on their well-being. He reaffirms to the player character that he loves them and will always be there for them.
 
-If origin [Karlach](karlach.md) romances Astarion, he instead offers to join her in [Avernus](https://bg3.wiki/wiki/Avernus). If a spawn origin Astarion romances Karlach, however, he cannot convince her to go to Avernus because he is forced to run away from the sunlight before her ending cutscene; she dies while Astarion adventures alone.
+If origin [Karlach](karlach.md) romances Astarion, he instead offers to join her in [Avernus](../locations/avernus.md). If a spawn origin Astarion romances Karlach, however, he cannot convince her to go to Avernus because he is forced to run away from the sunlight before her ending cutscene; she dies while Astarion adventures alone.
 
 #### Life as a vampire spawn leader
 
@@ -390,14 +390,14 @@ However, if Astarion reconciled with the Gur they join forces against Cazador an
 
 *If Cazador is defeated:*
 
-- [High Security Vault nº3 Key](https://bg3.wiki/wiki/High_Security_Vault_n%C2%BA3_Key)
+- [High Security Vault nº3 Key](../items/other/high-security-vault-no3-key.md)
 - [Rhapsody](../equipment/weapons/rhapsody.md) as loot from Cazador
 - [Szarr Family Ring](../equipment/rings/szarr-family-ring.md)
 - [Woe](../equipment/weapons/woe.md) as loot from Cazador (unless the ritual was stopped by force and Astarion left the party, in which case he destroys Woe)
 
 *If Cazador is defeated and Astarion does not complete the Rite of Profane Ascension:*
 
-- Aid of [Ulma](https://bg3.wiki/wiki/Ulma) and the [Gur](https://bg3.wiki/wiki/Gur) for [Gather Your Allies](../quests/gather-your-allies-quest.md)
+- Aid of [Ulma](ulma.md) and the [Gur](../lore/gur.md) for [Gather Your Allies](../quests/gather-your-allies-quest.md)
 
 *If Cazador is defeated and Astarion completes the Rite of Profane Ascension:*
 
@@ -524,24 +524,24 @@ Either as an [origin](../character-creation/origins.md), or in the party as a [c
 #### Act Two
 
 - [Araj Oblodra](araj-oblodra.md)
-- [Raphael](https://bg3.wiki/wiki/Raphael)
-- [Yurgir](https://bg3.wiki/wiki/Yurgir)
+- [Raphael](raphael.md)
+- [Yurgir](yurgir.md)
 
 #### Act Three
 
-- [Aurelia](https://bg3.wiki/wiki/Aurelia)
+- [Aurelia](aurelia.md)
 - [Cazador Szarr](cazador-szarr.md)
-- [Chessa](https://bg3.wiki/wiki/Chessa)
-- [Dalyria](https://bg3.wiki/wiki/Dalyria)
-- [Leon](https://bg3.wiki/wiki/Leon)
-- [Nym Orlith](https://bg3.wiki/wiki/Nym_Orlith)
-- [Petras](https://bg3.wiki/wiki/Petras)
-- [Sebastian](https://bg3.wiki/wiki/Sebastian)
-- [Sorn Orlith](https://bg3.wiki/wiki/Sorn_Orlith)
-- [Ulma](https://bg3.wiki/wiki/Ulma)
-- [Violet](https://bg3.wiki/wiki/Violet)
-- [Yousen](https://bg3.wiki/wiki/Yousen)
-- [Zethino](https://bg3.wiki/wiki/Zethino)
+- [Chessa](chessa.md)
+- [Dalyria](dalyria.md)
+- [Leon](leon.md)
+- [Nym Orlith](nym-orlith.md)
+- [Petras](petras.md)
+- [Sebastian](sebastian.md)
+- [Sorn Orlith](sorn-orlith.md)
+- [Ulma](ulma.md)
+- [Violet](violet.md)
+- [Yousen](yousen.md)
+- [Zethino](zethino.md)
 
 ### Speak with Dead
 
@@ -591,21 +591,21 @@ Either as an [origin](../character-creation/origins.md), or in the party as a [c
 
 ## Related literature
 
-- [To be bitten](https://bg3.wiki/wiki/To_be_bitten)
+- [To be bitten](../items/books/to-be-bitten.md)
 
 ## Loot
 
 If Astarion is killed, then he has the same loot as his starting equipment except the underwear.
 
 - [Alchemy Pouch](../items/other/alchemy-pouch.md)
-- [Astarion's Eccentric Clothes](https://bg3.wiki/wiki/Astarion's_Eccentric_Clothes)
+- [Astarion's Eccentric Clothes](../items/other/astarions-eccentric-clothes.md)
 - [Astarion's Padded Armour](../equipment/armour/padded-armour.md)
-- [Astarions's Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
-- [Astarion's Underwear](https://bg3.wiki/wiki/Astarion's_Underwear)
-- [Camp Supply Sack](https://bg3.wiki/wiki/Camp_Supply_Sack)
+- [Astarions's Tasteful Boots](../items/other/tasteful-boots.md)
+- [Astarion's Underwear](../items/other/astarions-underwear.md)
+- [Camp Supply Sack](../items/other/camp-supply-sack.md)
 - [Dagger](../equipment/weapons/dagger.md)
 - [Grease Bottle](../items/consumables/grease-bottle.md) x2
-- [Keychain](https://bg3.wiki/wiki/Keychain)
+- [Keychain](../items/other/keychain.md)
 - [Leather Boots](../equipment/footwear/leather-boots.md)
 - [Potion of Healing](../items/consumables/potion-of-healing.md) x2
 - [Scroll of Revivify](../items/consumables/scroll-of-revivify.md)
@@ -626,12 +626,12 @@ If Astarion is killed, then he has the same loot as his starting equipment excep
 5. ↑ While preparing for a long rest in Act Two, after Astarion has drunk the blood of [Araj Oblodra](araj-oblodra.md), the player character can speak with Astarion about that event. If spoken to with certain dialogue choices, he may express regret over having given in to her demands and state, *"....I have bedded thousands of people. Half of them I barely remember. Most of them didn't even grant me temporary bliss."*
 6. ↑ Further conversation with Astarion at camp about complying with Araj's desire may result in his sharing, *"There's nothing more desirable in the world than a vampire, is there? And when you've been through all I have, you damn well are going to fight with what few assets the gods give you."*
 7. ↑ Near the end of the conversation at camp with Astarion about being pressed into his bargain with Araj, certain dialogue choices result in his revealing, *"I thought it would be nothing at all to sell myself to that drow's fantasies. But the price was higher than I imagined. I don't want to do it again.... It isn't worth the scars anymore."* He also cites his fear of bodily sacrifice as the reason he does not want to take the Astral-Touched Tadpole.
-8. ↑ Astarion states he wants to create a city of spawn and cast a fog over the world for his children; he tells the player character they could have *"everything"*, that *"the world is ours for the taking"*, and similarly wants to subdue the Netherbrain for reasons which may be seen as intent on world domination. When Astarion is told by [The Dark Urge](the-dark-urge-origin.md) that they will spare him when they conquer the world, he says, *"Not if I get there first".* In the [Epilogue](https://bg3.wiki/wiki/Epilogue), Astarion also remarks there is an entire world out there, ready for the taking. If the player character recognises Astarion aims to conquer the world, he acknowledges with appreciation. Finally, when the player character who has transformed into a mind flayer says they are thinking about taking over the world, Astarion refers to it as a mutual interest.
+8. ↑ Astarion states he wants to create a city of spawn and cast a fog over the world for his children; he tells the player character they could have *"everything"*, that *"the world is ours for the taking"*, and similarly wants to subdue the Netherbrain for reasons which may be seen as intent on world domination. When Astarion is told by [The Dark Urge](the-dark-urge-origin.md) that they will spare him when they conquer the world, he says, *"Not if I get there first".* In the [Epilogue](../quests/acts/epilogue.md), Astarion also remarks there is an entire world out there, ready for the taking. If the player character recognises Astarion aims to conquer the world, he acknowledges with appreciation. Finally, when the player character who has transformed into a mind flayer says they are thinking about taking over the world, Astarion refers to it as a mutual interest.
 9. ↑ Referred to as a "noble high elf" on this [Magic: The Gathering advertisement.](https://bg3.wiki/wiki/File:Advertising_for_Secret_Lair.jpg)
-10. ↑ If [Gale](https://bg3.wiki/wiki/Gale) is chosen as [origin](../character-creation/origins.md), Astarion describes Gale's blood as tasting like bile, and the option for Astarion to drink the player character's blood does not appear. However, Astarion can still bite an [Origin](../character-creation/origins.md) Gale during his first romance scene.
-11. ↑ If Astarion is [disguised](../spells/level-1/disguise-self.md) when the conversation with [Raphael](https://bg3.wiki/wiki/Raphael) begins at the Last Light Inn, Raphael does not speak with him.
-12. ↑ If Astarion is [disguised](../spells/level-1/disguise-self.md) when the conversation with [Raphael](https://bg3.wiki/wiki/Raphael) begins at the Grand Mausoleum, Raphael does not speak with him or extend the offer to interpret his scars *unless* Astarion is the only one speaking with him *and* all other active party members are far enough away to not be brought into the conversation cutscene when it begins.
+10. ↑ If [Gale](gale.md) is chosen as [origin](../character-creation/origins.md), Astarion describes Gale's blood as tasting like bile, and the option for Astarion to drink the player character's blood does not appear. However, Astarion can still bite an [Origin](../character-creation/origins.md) Gale during his first romance scene.
+11. ↑ If Astarion is [disguised](../spells/level-1/disguise-self.md) when the conversation with [Raphael](raphael.md) begins at the Last Light Inn, Raphael does not speak with him.
+12. ↑ If Astarion is [disguised](../spells/level-1/disguise-self.md) when the conversation with [Raphael](raphael.md) begins at the Grand Mausoleum, Raphael does not speak with him or extend the offer to interpret his scars *unless* Astarion is the only one speaking with him *and* all other active party members are far enough away to not be brought into the conversation cutscene when it begins.
 13. ↑ If a party member is wielding [The Blood of Lathander](../equipment/weapons/the-blood-of-lathander.md) when the encounter with spawn Dalyria and spawn Petras begins, it causes them to vanish, cancelling the cutscene.
 14. ↑ Carrying Zombie Astarion back to camp and casting [Revivify](../spells/level-3/revivify.md) on him turns him into a camp follower with the same tent and idle animations as his living self; however, he can no longer be spoken with or re-recruited, and does not appear in the Epilogue.
 15. ↑ Dialogue file: [Companions/Astarion_Dead](https://dialog.moxifer.com/dialog/Companions/Astarion_Dead.html)
-16. ↑ Astarion is the subject of BG3 themed [Magic The Gathering](https://bg3.wiki/wiki/Magic_The_Gathering) cards
+16. ↑ Astarion is the subject of BG3 themed [Magic The Gathering](../unsorted/magic-the-gathering.md) cards

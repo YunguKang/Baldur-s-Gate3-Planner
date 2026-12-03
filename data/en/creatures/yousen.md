@@ -35,7 +35,7 @@ wiki_categories:
 
 ### Hometown
 
-[Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Szarr Palace](../locations/szarr-palace.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
@@ -45,11 +45,11 @@ Medium
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Vampire spawn](https://bg3.wiki/wiki/Vampire_spawn)
+[Vampire spawn](../races/vampire-spawn.md)
 
 - Balanced
 - Explorer
@@ -103,9 +103,9 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Explorer Difficulty Stats
 
@@ -155,9 +155,9 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Tactician Difficulty Stats
 
@@ -207,9 +207,9 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Technical
 
@@ -233,17 +233,17 @@ Medium
 
 `None`
 
-**Yousen** is a [vampire spawn](https://bg3.wiki/wiki/Vampire_spawn) enslaved to [Cazador](https://bg3.wiki/wiki/Cazador), and one of [Astarion's](https://bg3.wiki/wiki/Astarion) siblings. He may appear at camp or [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Yousen** is a [vampire spawn](../races/vampire-spawn.md) enslaved to [Cazador](cazador-szarr.md), and one of [Astarion's](astarion.md) siblings. He may appear at camp or [Cazador's Dungeon](../locations/cazadors-dungeon.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Cazador, dead. I was his slave for only 60 years, but it seems like an eternity. „
 
-— Yousen, if [Cazador](https://bg3.wiki/wiki/Cazador) is defeated
+— Yousen, if [Cazador](cazador-szarr.md) is defeated
 
 ## Involvement
 
 ### Act Three
 
-After reaching the [Lower City](https://bg3.wiki/wiki/Lower_City), Yousen, [Violet](https://bg3.wiki/wiki/Violet), [Aurelia](https://bg3.wiki/wiki/Aurelia) and [Leon](https://bg3.wiki/wiki/Leon) visit the party's campsite at night and attempt to kidnap Astarion. He and his fellow spawn can be persuaded that Astarion will help them, but regardless they are compelled to attack. Failing to defeat them before Astarion reaches 1HP results in their abducting him back to [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace).
+After reaching the [Lower City](../locations/lower-city.md), Yousen, [Violet](violet.md), [Aurelia](aurelia.md) and [Leon](leon.md) visit the party's campsite at night and attempt to kidnap Astarion. He and his fellow spawn can be persuaded that Astarion will help them, but regardless they are compelled to attack. Failing to defeat them before Astarion reaches 1HP results in their abducting him back to [Szarr Palace](../locations/szarr-palace.md).
 
 Yousen and the other spawn can be encountered in Cazador's Dungeon, trapped by ritual ruins as Cazador prepares for his ascension.
 
@@ -251,35 +251,35 @@ Yousen and the other spawn can be encountered in Cazador's Dungeon, trapped by r
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Vampire_Spawn)) (Action)
+[Bite](../features/actions/bite-vampire-spawn.md) (Action)
 
-Sink your fangs into a target and [Sap](https://bg3.wiki/wiki/Blood-Sapped) its blood.
+Sink your fangs into a target and [Sap](../conditions/blood-sapped.md) its blood.
 
 Subsequent attacks that sap blood will further reduce the target's maximum hit points.
 
 - Melee: 1.5 m (5 ft)
 
-[Claws](https://bg3.wiki/wiki/Claws_(action)) (Action)
+[Claws](../features/actions/claws-action.md) (Action)
 
 Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Vampire_Spawn)) (Action)
+[Multiattack](../features/actions/multiattack-vampire-spawn.md) (Action)
 
-Aim multiple attacks at a target. Each attack deals 2d4 [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+Aim multiple attacks at a target. Each attack deals 2d4 [Slashing](../core-rules/damage-types/slashing.md) damage.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
 ## Related quests
 
-- [Call of the Blood](https://bg3.wiki/wiki/Call_of_the_Blood)
-- [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+- [Call of the Blood](../quests/call-of-the-blood.md)
+- [The Pale Elf](../quests/the-pale-elf.md)
 
 ## Related literature
 
-- [Violet's Diary](https://bg3.wiki/wiki/Violet%27s_Diary)
+- [Violet's Diary](../items/books/violets-diary.md)
 
 ## Notes
 

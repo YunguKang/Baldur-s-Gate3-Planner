@@ -22,7 +22,7 @@ wiki_categories:
 
 # Mirie
 
-> Not to be confused with [Mirileth](https://bg3.wiki/wiki/Mirileth)
+> Not to be confused with [Mirileth](mirileth.md)
 
 ## Mirie
 
@@ -48,23 +48,23 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
-[Wood elf](https://bg3.wiki/wiki/Wood_elf)
+[Wood elf](../races/elf.md)
 
 ### Archetype
 
-[Sharran Fidelian](https://bg3.wiki/wiki/Sharran_Fidelian)
+[Sharran Fidelian](sharran-fidelian.md)
 
 - Balanced
 - Explorer
@@ -122,9 +122,9 @@ Female
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -178,9 +178,9 @@ Female
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -234,13 +234,13 @@ Female
 
 ## Conditions
 
-- [**Radiant Retort**](https://bg3.wiki/wiki/Radiant_Retort_(condition))Whenever you take [Radiant](https://bg3.wiki/wiki/Radiant) damage, reflect it back at your attacker twofold as [Force](https://bg3.wiki/wiki/Force) damage.
+- [**Radiant Retort**](../conditions/radiant-retort-condition.md)Whenever you take [Radiant](../core-rules/damage-types/radiant.md) damage, reflect it back at your attacker twofold as [Force](../core-rules/damage-types/force.md) damage.
 
 ## Features
 
-- [**Born into Darkness**](https://bg3.wiki/wiki/Born_into_Darkness)Can see through magical and non-magical darkness, and cannot be [blinded](https://bg3.wiki/wiki/Blinded).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Born into Darkness**](../features/passive/born-into-darkness.md)Can see through magical and non-magical darkness, and cannot be [blinded](../conditions/blinded.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -264,7 +264,7 @@ Female
 
 `LOW_Grotto_Sharran`
 
-**Mirie** is a [Sharran Fidelian](https://bg3.wiki/wiki/Sharran_Fidelian) who manages the front desk at the [House of Grief](https://bg3.wiki/wiki/House_of_Grief) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Mirie** is a [Sharran Fidelian](sharran-fidelian.md) who manages the front desk at the [House of Grief](../locations/house-of-grief.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Please enter. The Mapping of the Heart will begin once you are seated. „
 
@@ -274,9 +274,9 @@ Female
 
 ### Act Three
 
-> Main article: [Investigate the House of Grief](https://bg3.wiki/wiki/Investigate_the_House_of_Grief)
+> Main article: [Investigate the House of Grief](../quests/investigate-the-house-of-grief.md)
 
-When approached, Mirie asks the interacting party member if they are here to become Unburdened. She senses they need help and recommends The Unburdening to ease them of their woes. Passing a DC 10 [Insight](https://bg3.wiki/wiki/Insight) [Check](https://bg3.wiki/wiki/Ability_check) reveals that she genuinely wants to help, but there may be caveats:
+When approached, Mirie asks the interacting party member if they are here to become Unburdened. She senses they need help and recommends The Unburdening to ease them of their woes. Passing a DC 10 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) reveals that she genuinely wants to help, but there may be caveats:
 
 [1]
 
@@ -284,63 +284,63 @@ When approached, Mirie asks the interacting party member if they are here to bec
 
 To become Unburdened, the interacting party member must pay 1,000 gold. Mirie then leads the party through the locked doors to the **Mapping Room**.
 
-If [Shadowheart](https://bg3.wiki/wiki/Shadowheart) is present, Mirie recognizes her[2] and greets her differently depending whether she rejected or embraced [Shar](https://bg3.wiki/wiki/Shar) in [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar). Shadowheart voices her desire to see the Mother Superior, but Mirie interjects that she must submit to a Mapping of the Heart first. Mirie then leads the party to the Mapping Room without requiring a fee.
+If [Shadowheart](shadowheart.md) is present, Mirie recognizes her[2] and greets her differently depending whether she rejected or embraced [Shar](shar.md) in [The Chosen of Shar](../quests/the-chosen-of-shar.md). Shadowheart voices her desire to see the Mother Superior, but Mirie interjects that she must submit to a Mapping of the Heart first. Mirie then leads the party to the Mapping Room without requiring a fee.
 
-After killing or banishing [Viconia DeVir](https://bg3.wiki/wiki/Viconia_DeVir), Mirie remains neutral and does not trade with any party member except Shadowheart, provided she remains loyal to Shar. If Shadowheart's parents are freed or killed, the three followers of Shar next to her become hostile and attack the party.
+After killing or banishing [Viconia DeVir](viconia-devir.md), Mirie remains neutral and does not trade with any party member except Shadowheart, provided she remains loyal to Shar. If Shadowheart's parents are freed or killed, the three followers of Shar next to her become hostile and attack the party.
 
 ## Combat
 
 ### Attacks and actions
 
-[Beckoning Darkness](https://bg3.wiki/wiki/Beckoning_Darkness) (Bonus Action)
+[Beckoning Darkness](../spells/level-4/beckoning-darkness.md) (Bonus Action)
 
-Curse a creature to be haunted by darkness. It takes 2d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage if it enters or starts its turn in a Lightly or Heavily Obscured area.
+Curse a creature to be haunted by darkness. It takes 2d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage if it enters or starts its turn in a Lightly or Heavily Obscured area.
 
-- [CHA](https://bg3.wiki/wiki/Charisma) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CHA](../core-rules/abilities/charisma.md) [Save](../core-rules/saving-throws.md)
 - Range: 4 m (13 ft)
 
-[Bone Chill](https://bg3.wiki/wiki/Bone_Chill) (Action)
+[Bone Chill](../spells/level-0/bone-chill.md) (Action)
 
-Prevent the target from healing until your next turn. The target cannot help [Downed](https://bg3.wiki/wiki/Downed) characters. An undead target receives [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
-
-- Range: 18 m (60 ft)
-
-[Darkness](https://bg3.wiki/wiki/Darkness) (Action + Level 2 Spell Slot)
-
-Create a cloud of magical darkness that [Heavily Obscures](https://bg3.wiki/wiki/Heavily_Obscured) and inflicts [Blind](https://bg3.wiki/wiki/Blinded) to creatures within. Creatures cannot make ranged attacks into or out of it.
+Prevent the target from healing until your next turn. The target cannot help [Downed](../conditions/downed.md) characters. An undead target receives [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).
 
 - Range: 18 m (60 ft)
 
-[Shadow Step](https://bg3.wiki/wiki/Shadow_Step) (Bonus Action)
+[Darkness](../spells/level-2/darkness.md) (Action + Level 2 Spell Slot)
+
+Create a cloud of magical darkness that [Heavily Obscures](../conditions/heavily-obscured.md) and inflicts [Blind](../conditions/blinded.md) to creatures within. Creatures cannot make ranged attacks into or out of it.
+
+- Range: 18 m (60 ft)
+
+[Shadow Step](../features/actions/shadow-step.md) (Bonus Action)
 
 Teleport from shadow to shadow.
 
-Afterwards, you have [Advantage](https://bg3.wiki/wiki/Advantage) on your next melee [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Afterwards, you have [Advantage](../core-rules/advantage.md) on your next melee [Attack Roll](../core-rules/attacks.md).
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Absolving the Wayward Heart](https://bg3.wiki/wiki/Absolving_the_Wayward_Heart)
-- [Confronting the False Heart](https://bg3.wiki/wiki/Confronting_the_False_Heart)
-- [Denying the Prying Heart](https://bg3.wiki/wiki/Denying_the_Prying_Heart)
-- [Emboldening the Craven Heart](https://bg3.wiki/wiki/Emboldening_the_Craven_Heart)
-- [Grief Key](https://bg3.wiki/wiki/Grief_Key)
-- [Lockbox Key](https://bg3.wiki/wiki/Lockbox_Key)
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
-- [Reconciling the Jealous Heart](https://bg3.wiki/wiki/Reconciling_the_Jealous_Heart)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
-- [Soothing the Violent Heart](https://bg3.wiki/wiki/Soothing_the_Violent_Heart)
-- [The Ways of the Heart: An Introduction](https://bg3.wiki/wiki/The_Ways_of_the_Heart:_An_Introduction)
-- [Warming the Melancholy Heart](https://bg3.wiki/wiki/Warming_the_Melancholy_Heart)
+- [Absolving the Wayward Heart](../items/books/absolving-the-wayward-heart.md)
+- [Confronting the False Heart](../items/books/confronting-the-false-heart.md)
+- [Denying the Prying Heart](../items/books/denying-the-prying-heart.md)
+- [Emboldening the Craven Heart](../items/books/emboldening-the-craven-heart.md)
+- [Grief Key](../items/other/grief-key.md)
+- [Lockbox Key](../items/other/lockbox-key.md)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
+- [Reconciling the Jealous Heart](../items/books/reconciling-the-jealous-heart.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)
+- [Soothing the Violent Heart](../items/books/soothing-the-violent-heart.md)
+- [The Ways of the Heart: An Introduction](../items/books/the-ways-of-the-heart-an-introduction.md)
+- [Warming the Melancholy Heart](../items/books/warming-the-melancholy-heart.md)
 
 ## Related quests
 
-- [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain)
-- [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness)
-- [Investigate the House of Grief](https://bg3.wiki/wiki/Investigate_the_House_of_Grief)
+- [Confront the Elder Brain](../quests/confront-the-elder-brain.md)
+- [Daughter of Darkness](../quests/daughter-of-darkness.md)
+- [Investigate the House of Grief](../quests/investigate-the-house-of-grief.md)
 
 ## Notes and references
 
 1. ↑ Dialogue file: [Act3/LowerCity/LOW_HouseOfGrief_GriefAttendant](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_HouseOfGrief_GriefAttendant.html)
-2. ↑ Mirie always recognises Shadowheart, even if she is [disguised](https://bg3.wiki/wiki/Disguise_Self_(condition)).
+2. ↑ Mirie always recognises Shadowheart, even if she is [disguised](../conditions/disguise-self-condition.md).

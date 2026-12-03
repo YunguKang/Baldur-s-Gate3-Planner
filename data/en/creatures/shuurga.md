@@ -37,29 +37,29 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-orc](https://bg3.wiki/wiki/Half-orc) [1]
+[Half-orc](../races/half-orc.md) [1]
 
 ### Archetype
 
-[Flaming Fist Wizard](https://bg3.wiki/wiki/Flaming_Fist_Wizard) [2]
+[Flaming Fist Wizard](flaming-fist-wizard.md) [2]
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 
@@ -111,7 +111,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -127,7 +127,7 @@ Female
 
 `COL_TadpolingCenter_Prisoner_HalfOrc_Caster`
 
-**Manip Shuurga** is a [half-orc](https://bg3.wiki/wiki/Half-orc) [wizard](https://bg3.wiki/wiki/Wizard) and an officer of the Flaming Fist. She can be encountered in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Manip Shuurga** is a [half-orc](../races/half-orc.md) [wizard](../classes/wizard.md) and an officer of the Flaming Fist. She can be encountered in the [Mind Flayer Colony](../locations/mind-flayer-colony.md) in [Act Two](../quests/acts/act-two.md).
 
 > “ Hurr, what a stench. I'm beginning to think I should have stayed in that pod. In there it only smelled like me. „
 
@@ -137,17 +137,17 @@ Female
 
 ### Act Two
 
-In the end of the [Act Two](https://bg3.wiki/wiki/Act_Two), Shuurga can be found in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony), imprisoned in a [pod](https://bg3.wiki/wiki/Mind_Flayer_Pod) within the [Tadpoling Centre](https://bg3.wiki/wiki/Tadpoling_Centre). Upon interacting with the Neural Apparatus controlling the pods, it is revealed that Shuurga has been captured and consigned to the future transformation, but is still not tadpoled (as well as [Zevlor](https://bg3.wiki/wiki/Zevlor) and [Gauntlet Yeva](https://bg3.wiki/wiki/Yeva) in other pods around the room).
+In the end of the [Act Two](../quests/acts/act-two.md), Shuurga can be found in the [Mind Flayer Colony](../locations/mind-flayer-colony.md), imprisoned in a [pod](../world/mind-flayer-pod.md) within the [Tadpoling Centre](../locations/tadpoling-centre.md). Upon interacting with the Neural Apparatus controlling the pods, it is revealed that Shuurga has been captured and consigned to the future transformation, but is still not tadpoled (as well as [Zevlor](zevlor.md) and [Gauntlet Yeva](yeva.md) in other pods around the room).
 
-Choosing to release Shuurga and other pod captives immediately leads to a battle with several victims already transformed into [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)) and all [Intellect Devourers](https://bg3.wiki/wiki/Intellect_Devourer) that spot the fight. Provided she survives, Shuurga expresses the strongest concern about [Duke Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard), whom she obviously came here to rescue. Afterwards, she presumably escapes the colony with Zevlor and Yeva, and is never met again throughout the game (as well as anywhere before exploring the colony).
+Choosing to release Shuurga and other pod captives immediately leads to a battle with several victims already transformed into [Mind Flayers](mind-flayer-creature.md) and all [Intellect Devourers](intellect-devourer.md) that spot the fight. Provided she survives, Shuurga expresses the strongest concern about [Duke Ravengard](ulder-ravengard.md), whom she obviously came here to rescue. Afterwards, she presumably escapes the colony with Zevlor and Yeva, and is never met again throughout the game (as well as anywhere before exploring the colony).
 
-Shuurga is presumably the Manip that [Counsellor Florrick](https://bg3.wiki/wiki/Florrick) ordered Gauntlet Yeva to report to for reinforcements in order to rescue Ravengard. The only other plausible alternative is [Manip Vidor](https://bg3.wiki/wiki/Vidor), who remains at Florrick's side throughout her presence in [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands).
+Shuurga is presumably the Manip that [Counsellor Florrick](florrick.md) ordered Gauntlet Yeva to report to for reinforcements in order to rescue Ravengard. The only other plausible alternative is [Manip Vidor](vidor.md), who remains at Florrick's side throughout her presence in [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -155,11 +155,11 @@ Make a melee attack with your equipped weapon.
 
 ## Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
+- [Dagger](../equipment/weapons/dagger.md)
 
 ## Related quests
 
-- [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke)
+- [Rescue the Grand Duke](../quests/rescue-the-grand-duke.md)
 
 ## Notes and references
 

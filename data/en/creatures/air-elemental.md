@@ -97,7 +97,7 @@ wiki_categories:
 
 ## Features
 
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -148,27 +148,27 @@ wiki_categories:
 
 ## Features
 
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 **Air Elementals** are a type of [Elemental](../races/elemental.md) creature in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 ## Involvement
 
-Air Elementals can be summoned via the spell [Conjure Elemental](../spells/level-5/conjure-elemental.md). They are also in [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway).
+Air Elementals can be summoned via the spell [Conjure Elemental](../spells/level-5/conjure-elemental.md). They are also in [The Wyrmway](../locations/the-wyrmway.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Gushing Air](https://bg3.wiki/wiki/Gushing_Air) (Action)
+[Gushing Air](../features/actions/gushing-air.md) (Action)
 
 Launch 2 jets of thunderous, billowing air.
 
 - [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Primordial Gales](https://bg3.wiki/wiki/Primordial_Gales) (Action)
+[Primordial Gales](../features/actions/primordial-gales.md) (Action)
 
 Gales of cackling stormy wind swirl around you, battering at nearby creatures and [Shocking](../conditions/shocked.md) them.
 
@@ -176,7 +176,7 @@ Gales of cackling stormy wind swirl around you, battering at nearby creatures an
 - Range: Self
 - AoE: 4 m (13 ft) Radius
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Air_Elemental)) (Action)
+[Multiattack](../features/actions/multiattack-air-elemental.md) (Action)
 
 Descend on a creature to buffet it with charged swipes.
 
@@ -185,7 +185,7 @@ Descend on a creature to buffet it with charged swipes.
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)
+[Elemental Warp](../features/actions/elemental-warp.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 

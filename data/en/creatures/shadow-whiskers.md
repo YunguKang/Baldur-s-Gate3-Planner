@@ -37,21 +37,21 @@ Female
 
 ### Faction
 
-[Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+[Circus of the Last Days](../locations/circus-of-the-last-days.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Displacer beast](https://bg3.wiki/wiki/Displacer_beast)
+[Displacer beast](../races/displacer-beast.md)
 
 - Balanced
 - Explorer
@@ -105,10 +105,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -158,10 +158,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -211,10 +211,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -230,7 +230,7 @@ Female
 
 `DisplacerBeast`
 
-**Shadow-Whiskers** is a [displacer beast](https://bg3.wiki/wiki/Displacer_beast) at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days).
+**Shadow-Whiskers** is a [displacer beast](../races/displacer-beast.md) at the [Circus of the Last Days](../locations/circus-of-the-last-days.md).
 
 > “ My time comes. I will show you. All of you. „
 
@@ -240,7 +240,7 @@ Female
 
 ### History
 
-Before Shadow-Whiskers became a circus attraction, she lived in the wild with her cubs and mate. However, hunters murdered her mate and some of her cubs, stealing others, a trauma which she has yet to recover from. [Dribbles](https://bg3.wiki/wiki/Dribbles) was working to help Shadow-Whiskers "see life anew", but his efforts were not yet completed before he was murdered.[1][2]
+Before Shadow-Whiskers became a circus attraction, she lived in the wild with her cubs and mate. However, hunters murdered her mate and some of her cubs, stealing others, a trauma which she has yet to recover from. [Dribbles](dribbles.md) was working to help Shadow-Whiskers "see life anew", but his efforts were not yet completed before he was murdered.[1][2]
 
 ## Involvement
 
@@ -248,7 +248,7 @@ If spoken to, Shadow-Whiskers appears to be particularly resentful and violent.
 
 ### Speak with Animals
 
-If spoken to with [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), the party can inquire or mock her:
+If spoken to with [Speak with Animals](../spells/level-1/speak-with-animals.md), the party can inquire or mock her:
 
 [3]
 
@@ -276,11 +276,11 @@ Successfully passing the check reveals the lock is old and can be jammed. The ta
 - [ROGUE] *Break the lock with a well-time jab.*
 - *Break the lock, ensuring the cage can't be opened.*
 
-Later, when [Dribbles'](https://bg3.wiki/wiki/Dribbles) true nature is revealed and the doppelgangers attempt to release Shadow-Whiskers, she remains locked in her cage.
+Later, when [Dribbles'](dribbles.md) true nature is revealed and the doppelgangers attempt to release Shadow-Whiskers, she remains locked in her cage.
 
 ### Without Speak with Animals
 
-If speaking without Speak with Animals, Shadow-Whiskers attention is instead focused on the crowd, thus the party must instead pass an [Animal Handling](https://bg3.wiki/wiki/Animal_Handling) check to catch her attention to realize her true intention:
+If speaking without Speak with Animals, Shadow-Whiskers attention is instead focused on the crowd, thus the party must instead pass an [Animal Handling](../core-rules/skills/animal-handling.md) check to catch her attention to realize her true intention:
 
 [3]
 
@@ -301,9 +301,9 @@ Finally, the party can also opt to leave her alone, doing nothing but garnering 
 - Sure thing, pussycat. Later.
 - Kill them all, kitty.
 
-If Shadow-Whiskers' cage is unlocked and opened before a fight, for example, by an [Invisible](https://bg3.wiki/wiki/Invisible) [rogue](https://bg3.wiki/wiki/Rogue), she immediately runs away and does not start a fight on her own. Her cage can be lockpicked or opened with a key stolen either from beast keepers [Keren](https://bg3.wiki/wiki/Keren) or [Ryland](https://bg3.wiki/wiki/Ryland).
+If Shadow-Whiskers' cage is unlocked and opened before a fight, for example, by an [Invisible](../conditions/invisible.md) [rogue](../classes/rogue.md), she immediately runs away and does not start a fight on her own. Her cage can be lockpicked or opened with a key stolen either from beast keepers [Keren](keren.md) or [Ryland](ryland.md).
 
-Together with freeing [Crimson](https://bg3.wiki/wiki/Crimson), the dilophosaurus in the cage next to her, this grants the inspiration [Running Wild](https://bg3.wiki/wiki/Outlander#Running_Wild) to characters with [Outlander](https://bg3.wiki/wiki/Outlander) background.[4]
+Together with freeing [Crimson](crimson.md), the dilophosaurus in the cage next to her, this grants the inspiration [Running Wild](../backgrounds/outlander.md) to characters with [Outlander](../backgrounds/outlander.md) background.[4]
 
 ## Companion approval
 
@@ -315,13 +315,13 @@ Together with freeing [Crimson](https://bg3.wiki/wiki/Crimson), the dilophosauru
 
 ### Attacks and actions
 
-[Illusory Copy](https://bg3.wiki/wiki/Illusory_Copy) (Action)
+[Illusory Copy](../features/actions/illusory-copy.md) (Action)
 
 Create an illusory displacer beast to attack nearby enemies.
 
 - Range: 18 m (60 ft)
 
-[Tentacle Whip](https://bg3.wiki/wiki/Tentacle_Whip_(Displacer_Beast)) (Action)
+[Tentacle Whip](../features/actions/tentacle-whip-displacer-beast.md) (Action)
 
 Lash out with a sleek, spinous tentacle.
 
@@ -330,6 +330,6 @@ Lash out with a sleek, spinous tentacle.
 ## Notes and references
 
 1. ↑ Dialogue with Shadow-Whiskers
-2. ↑ Dialogue with [Crimson](https://bg3.wiki/wiki/Crimson) after the attack.
+2. ↑ Dialogue with [Crimson](crimson.md) after the attack.
 3. ↑ 3.0 3.1 3.2 3.3 3.4 3.5 3.6 Dialogue file: [Act3/Wyrm/WYR_Circus_Beast_01](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_Circus_Beast_01.html)
-4. ↑ This inspiration is mutually exclusive with another one, [Primary Needs](https://bg3.wiki/wiki/Outlander#Primary_Needs), also for Oultander characters. If fed to earn this one, Crimson deliberately stays in his cage even after it is unlocked, and cannot be convinced to flee.
+4. ↑ This inspiration is mutually exclusive with another one, [Primary Needs](../backgrounds/outlander.md), also for Oultander characters. If fed to earn this one, Crimson deliberately stays in his cage even after it is unlocked, and cannot be convinced to flee.

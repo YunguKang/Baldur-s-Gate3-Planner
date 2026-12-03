@@ -35,21 +35,21 @@ Male
 
 ### Family
 
-[Noira Crysst](https://bg3.wiki/wiki/Noira_Crysst) *(wife)*<br>[Torin Crysst](https://bg3.wiki/wiki/Torin_Crysst) *(son)*
+[Noira Crysst](noira-crysst.md) *(wife)*<br>[Torin Crysst](torin-crysst.md) *(son)*
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -91,7 +91,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -129,7 +129,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -167,7 +167,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -187,7 +187,7 @@ Male
 
 `BG_Commoner_Poor`
 
-**Horus Crysst** is a [human](https://bg3.wiki/wiki/Human) refugee. He is attempting to enter [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) with his family through the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Horus Crysst** is a [human](../races/human.md) refugee. He is attempting to enter [Baldur's Gate](../locations/baldurs-gate.md) with his family through the [South Span Checkpoint](../locations/south-span-checkpoint.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Heartless bastards. If they'd just listen. „
 
@@ -197,7 +197,7 @@ Male
 
 ### Act Three
 
-Horus is with his wife [Noira Crysst](https://bg3.wiki/wiki/Noira_Crysst), and his son [Torin Crysst](https://bg3.wiki/wiki/Torin_Crysst) attempting to convince [Fist Kepso](https://bg3.wiki/wiki/Kepso) and [Fist Silena](https://bg3.wiki/wiki/Silena) to let them in. Unfortunately, the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) soldiers refuse to let refugees in, even though they have family members inside Baldur's Gate, because they are outsiders.
+Horus is with his wife [Noira Crysst](noira-crysst.md), and his son [Torin Crysst](torin-crysst.md) attempting to convince [Fist Kepso](kepso.md) and [Fist Silena](silena.md) to let them in. Unfortunately, the [Flaming Fist](../lore/flaming-fist.md) soldiers refuse to let refugees in, even though they have family members inside Baldur's Gate, because they are outsiders.
 
 ## Idle banter
 

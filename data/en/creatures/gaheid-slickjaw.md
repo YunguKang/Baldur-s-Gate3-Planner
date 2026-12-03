@@ -36,21 +36,21 @@ Male
 
 ### Family
 
-[Hunkers Boolean](https://bg3.wiki/wiki/Hunkers_Boolean) *(husband)*
+[Hunkers Boolean](hunkers-boolean.md) *(husband)*
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dragonborn](https://bg3.wiki/wiki/Dragonborn)
+[Dragonborn](../races/dragonborn.md)
 
 - Balanced
 - Explorer
@@ -103,8 +103,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Explorer Difficulty Stats
 
@@ -154,8 +154,8 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Toggle Non-Lethal Attacks**](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks)Knock someone [Unconscious](https://bg3.wiki/wiki/Knocked_Out) instead of killing them.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Toggle Non-Lethal Attacks**](../features/passive/toggle-non-lethal-attacks.md)Knock someone [Unconscious](../conditions/knocked-out.md) instead of killing them.
 
 ## Technical
 
@@ -171,15 +171,15 @@ Male
 
 `Dragonborn_Commoner`
 
-**Gaheid Slickjaw** is a [dragonborn](https://bg3.wiki/wiki/Dragonborn) close to the well opposite of the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Gaheid Slickjaw** is a [dragonborn](../races/dragonborn.md) close to the well opposite of the [Open Hand Temple](../locations/open-hand-temple.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
-> “ I'm not 'scared' of the authorities... but it'd be stupid to pick a fight with the [Fist](https://bg3.wiki/wiki/Flaming_Fist), right? „
+> “ I'm not 'scared' of the authorities... but it'd be stupid to pick a fight with the [Fist](../lore/flaming-fist.md), right? „
 
 — Gaheid Slickjaw
 
 ## Involvement
 
-Gaheid is near the well opposite of the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) in [Rivington](https://bg3.wiki/wiki/Rivington). He is trying to convince his partner [Hunkers Boolean](https://bg3.wiki/wiki/Hunkers_Boolean) not to sneak into [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Gaheid is near the well opposite of the [Open Hand Temple](../locations/open-hand-temple.md) in [Rivington](../locations/rivington.md). He is trying to convince his partner [Hunkers Boolean](hunkers-boolean.md) not to sneak into [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Idle banter
 
@@ -190,7 +190,7 @@ Gaheid is near the well opposite of the [Open Hand Temple](https://bg3.wiki/wiki
 -
   - **Hunkers Boolean**: You promised you'd get us inside the city. Said you'd do whatever it takes!
 -
-  - **Gaheid Slickjaw**: That was before I saw the [giant metal monsters](https://bg3.wiki/wiki/Steel_Watcher) guarding the checkpoint.
+  - **Gaheid Slickjaw**: That was before I saw the [giant metal monsters](../races/steel-watcher.md) guarding the checkpoint.
 -
   - **Hunkers Boolean**: What's the worst that can happen if we get caught sneaking in? A few days in a jail cell? At least we'd have a bed!
 -

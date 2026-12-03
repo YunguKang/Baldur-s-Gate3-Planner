@@ -38,25 +38,25 @@ Male
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -110,7 +110,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -160,7 +160,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -210,7 +210,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -226,7 +226,7 @@ Male
 
 `LOW_Undercellar_Entrance_Human_Caster`
 
-**Sparks Musgravel** is a human member of [The Guild](https://bg3.wiki/wiki/The_Guild).
+**Sparks Musgravel** is a human member of [The Guild](../lore/the-guild.md).
 
 > “ You'll find things much safer back the way you came. Trust me. „
 
@@ -234,35 +234,35 @@ Male
 
 ## Involvement
 
-Sparks guards the [Guildhall](https://bg3.wiki/wiki/Guildhall) entrance in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+Sparks guards the [Guildhall](../locations/guildhall.md) entrance in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire) (Action + Level 1 Spell Slot)
+[Faerie Fire](../spells/level-1/faerie-fire.md) (Action + Level 1 Spell Slot)
 
-All targets within the light turn visible, and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against them have [Advantage](https://bg3.wiki/wiki/Advantage).
+All targets within the light turn visible, and [Attack Rolls](../core-rules/attacks.md) against them have [Advantage](../core-rules/advantage.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
-[Invisibility](https://bg3.wiki/wiki/Invisibility_(spell)) (Action + Level 2 Spell Slot)
+[Invisibility](../spells/level-2/invisibility-spell.md) (Action + Level 2 Spell Slot)
 
-Touch a creature to turn it [Invisible](https://bg3.wiki/wiki/Invisible). Attacks against it have [Disadvantage](https://bg3.wiki/wiki/Disadvantage). It attacks with [Advantage](https://bg3.wiki/wiki/Advantage).
+Touch a creature to turn it [Invisible](../conditions/invisible.md). Attacks against it have [Disadvantage](../core-rules/advantage.md). It attacks with [Advantage](../core-rules/advantage.md).
 
-[Invisibility](https://bg3.wiki/wiki/Invisible_(condition)) ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged.*[[See Notes](https://bg3.wiki/wiki/Invisibility_(spell)#Notes)]*
+[Invisibility](../conditions/invisible.md) ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged.*[[See Notes](../spells/level-2/invisibility-spell.md)]*
 
 - Melee: 1.5 m (5 ft)
 
-[Magic Missile](https://bg3.wiki/wiki/Magic_Missile) (Action + Level 1 Spell Slot)
+[Magic Missile](../spells/level-1/magic-missile.md) (Action + Level 1 Spell Slot)
 
-Shoot 3 magical darts, each dealing 1d4 + 1 [Force](https://bg3.wiki/wiki/Force) damage. They always hit their target.
+Shoot 3 magical darts, each dealing 1d4 + 1 [Force](../core-rules/damage-types/force.md) damage. They always hit their target.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -270,15 +270,15 @@ Make a melee attack with your equipped weapon.
 
 ### Notable loot
 
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 ### Allies
 
-- [Don't-Call-Me-Runt](https://bg3.wiki/wiki/Don%27t-Call-Me-Runt)
-- [Skeeve Stabwell](https://bg3.wiki/wiki/Skeeve_Stabwell)
-- [Sledge Pettifeet](https://bg3.wiki/wiki/Sledge_Pettifeet)
-- [Terse Torvalt](https://bg3.wiki/wiki/Terse_Torvalt)
-- [Tusgront](https://bg3.wiki/wiki/Tusgront)
+- [Don't-Call-Me-Runt](dont-call-me-runt.md)
+- [Skeeve Stabwell](skeeve-stabwell.md)
+- [Sledge Pettifeet](sledge-pettifeet.md)
+- [Terse Torvalt](terse-torvalt.md)
+- [Tusgront](tusgront.md)
 
 ## Idle banter
 

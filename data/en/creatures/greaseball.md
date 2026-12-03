@@ -192,19 +192,19 @@ Ooze
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 
-**Greaseball** is an [Ooze](ooze.md) creature and [non-playable race](https://bg3.wiki/wiki/Non-playable_race) found in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers), where they guard [Aelis Siryasius](aelis-siryasius.md).
+**Greaseball** is an [Ooze](ooze.md) creature and [non-playable race](https://bg3.wiki/wiki/Non-playable_race) found in the [Lower City Sewers](../locations/lower-city-sewers.md), where they guard [Aelis Siryasius](aelis-siryasius.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Ochre Sputum](https://bg3.wiki/wiki/Ochre_Sputum_(grease)) (Action)
+[Ochre Sputum](../features/actions/ochre-sputum-grease.md) (Action)
 
 Spit out an acidic substance and create a [Grease](../core-rules/surfaces/grease-surface.md) surface on impact.
 
 - Range: 18 m (60 ft)
 
-[Pseudopod](https://bg3.wiki/wiki/Pseudopod_(Greaseball)) (Action)
+[Pseudopod](../features/actions/pseudopod-greaseball.md) (Action)
 
 Lash out with a slimy grey tentacle.
 

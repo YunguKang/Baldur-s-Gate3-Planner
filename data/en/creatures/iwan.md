@@ -36,21 +36,21 @@ Male
 
 ### Hometown
 
-[Rivington](https://bg3.wiki/wiki/Rivington)
+[Rivington](../locations/rivington.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -92,7 +92,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -130,7 +130,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -168,7 +168,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -184,7 +184,7 @@ Male
 
 `Human_Commoner`
 
-**Iwan** is a [human](https://bg3.wiki/wiki/Human) member of a local militia found in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Iwan** is a [human](../races/human.md) member of a local militia found in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ You can leave, or I can make you - I'm happy either way. „
 
@@ -194,7 +194,7 @@ Male
 
 ### Act Three
 
-Iwan is just outside the [Rivington General](https://bg3.wiki/wiki/Rivington_General) alongside [Gethin](https://bg3.wiki/wiki/Gethin) and [Rhett](https://bg3.wiki/wiki/Rhett). The three of them are on the lookout for lone refugees outside the camp to round up and bully. They fear Rivington being outnumbered and taken over by refugees.
+Iwan is just outside the [Rivington General](../locations/rivington-general.md) alongside [Gethin](gethin.md) and [Rhett](rhett.md). The three of them are on the lookout for lone refugees outside the camp to round up and bully. They fear Rivington being outnumbered and taken over by refugees.
 
 If the speaking party member does not have the [Baldurian](https://bg3.wiki/wiki/Baldurian) tag, Iwan reacts negatively and tells them to stick to the refugee camp. Otherwise, Iwan is content, and claims there are lots of unfamiliar faces around now.
 

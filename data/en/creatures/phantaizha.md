@@ -36,15 +36,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,7 +148,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -198,7 +198,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -222,7 +222,7 @@ Female
 
 `BG_Commoner_Wealthy`
 
-**Phantaizha** is a [human](https://bg3.wiki/wiki/Human) patron at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Phantaizha** is a [human](../races/human.md) patron at the [Elfsong Tavern](../locations/elfsong-tavern.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ You're not really listening to this clown, are you? The lights are much more interesting. „
 
@@ -232,7 +232,7 @@ Female
 
 ### Act Three
 
-Phantaizha can be encountered inside the Elfsong Tavern in the [Lower City](https://bg3.wiki/wiki/Lower_City) as part of the audience in the *Laff Riot* contest. When spoken with, the talking party member realizes that she is a [Silkroot](https://bg3.wiki/wiki/Silkroot) abuser and can use the following dialogue options:
+Phantaizha can be encountered inside the Elfsong Tavern in the [Lower City](../locations/lower-city.md) as part of the audience in the *Laff Riot* contest. When spoken with, the talking party member realizes that she is a [Silkroot](../items/consumables/silkroot.md) abuser and can use the following dialogue options:
 
 [1]
 
@@ -250,7 +250,7 @@ Phantaizha can be encountered inside the Elfsong Tavern in the [Lower City](http
 
 ## Loot
 
-- [Silkroot](https://bg3.wiki/wiki/Silkroot)
+- [Silkroot](../items/consumables/silkroot.md)
 
 ## Notes and references
 

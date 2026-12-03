@@ -39,21 +39,21 @@ Male
 
 ### Faction
 
-[Dead Eyes](https://bg3.wiki/wiki/Dead_Eyes)
+[Dead Eyes](../lore/dead-eyes.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -61,7 +61,7 @@ Male
 
 ### Class
 
-[Warlock](https://bg3.wiki/wiki/Warlock)
+[Warlock](../classes/warlock.md)
 
 - Balanced
 - Explorer
@@ -119,10 +119,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -176,10 +176,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -233,10 +233,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -260,7 +260,7 @@ Male
 
 `None`
 
-**Jivin Mizzrym** is a member of the [Dead Eyes](https://bg3.wiki/wiki/Dead_Eyes), a bandit group in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Jivin Mizzrym** is a member of the [Dead Eyes](../lore/dead-eyes.md), a bandit group in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ For once, I agree with the luddite. This 'dump' is a perfect hideout. „
 
@@ -270,72 +270,72 @@ Male
 
 ### Act Three
 
-Jivin resides in [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) with the Dead Eyes. If [Save Mayrina](https://bg3.wiki/wiki/Save_Mayrina) was not completed in [Act One](https://bg3.wiki/wiki/Act_One), the Dead Eyes replace [Mayrina](https://bg3.wiki/wiki/Mayrina) and her [Anti-Hag Support Group](https://bg3.wiki/wiki/Anti-Hag_Support_Group). The group is immediately hostile to the party.
+Jivin resides in [Old Garlow's Place](../locations/old-garlows-place.md) with the Dead Eyes. If [Save Mayrina](../quests/save-mayrina.md) was not completed in [Act One](../quests/acts/act-one.md), the Dead Eyes replace [Mayrina](mayrina.md) and her [Anti-Hag Support Group](../lore/anti-hag-support-group.md). The group is immediately hostile to the party.
 
 ## Combat
 
 ### Attacks and actions
 
-[Acid Splash](https://bg3.wiki/wiki/Acid_Splash) (Action)
+[Acid Splash](../spells/level-0/acid-splash.md) (Action)
 
 Throw a bubble of acid that damages each creature it hits.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) (Action)
+[Eldritch Blast](../spells/level-0/eldritch-blast.md) (Action)
 
-Conjure a beam of crackling energy. Deals 1d10 [Force](https://bg3.wiki/wiki/Force) damage to a target.
+Conjure a beam of crackling energy. Deals 1d10 [Force](../core-rules/damage-types/force.md) damage to a target.
 
 - Range: 18 m (60 ft)
 - Pushes: 4.5 m (15 ft)
 
-[Fear](https://bg3.wiki/wiki/Fear) (Action + Level 3 Spell Slot)
+[Fear](../spells/level-3/fear.md) (Action + Level 3 Spell Slot)
 
-Hostile targets drop everything and become [Fearful](https://bg3.wiki/wiki/Fearful): they have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+Hostile targets drop everything and become [Fearful](../conditions/fearful.md): they have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md).
 
-If the target ends their turn where they can't see you, they can make another [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) to shake off their fear.
+If the target ends their turn where they can't see you, they can make another [Saving Throw](../core-rules/saving-throws.md) to shake off their fear.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 9 m (30 ft) Cone
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Shatter](https://bg3.wiki/wiki/Shatter) (Action + Level 2 Spell Slot)
+[Shatter](../spells/level-2/shatter.md) (Action + Level 2 Spell Slot)
 
 Damages all nearby creatures and objects.
 
-Creatures made of inorganic material such as stone have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on their [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Creatures made of inorganic material such as stone have [Disadvantage](../core-rules/advantage.md) on their [Saving Throw](../core-rules/saving-throws.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 3 m (10 ft) Radius
 
 ### Allies
 
-- [Aideen Ni Chuirc](https://bg3.wiki/wiki/Aideen_Ni_Chuirc)
-- [Hiero Lue](https://bg3.wiki/wiki/Hiero_Lue)
-- [Inku Neza](https://bg3.wiki/wiki/Inku_Neza)
-- [Maggie Ni Chuirc](https://bg3.wiki/wiki/Maggie_Ni_Chuirc)
-- [Ulumpha](https://bg3.wiki/wiki/Ulumpha)
+- [Aideen Ni Chuirc](aideen-ni-chuirc.md)
+- [Hiero Lue](hiero-lue.md)
+- [Inku Neza](inku-neza.md)
+- [Maggie Ni Chuirc](maggie-ni-chuirc.md)
+- [Ulumpha](ulumpha.md)
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)
 
 ## Idle banter
 
 [1]
 
 -
-  - **Aideen Ni Chuirc**: Since you're all too cowardly to say it, I will - what if the [Steel Watch](https://bg3.wiki/wiki/Steel_Watcher) storm this place?
+  - **Aideen Ni Chuirc**: Since you're all too cowardly to say it, I will - what if the [Steel Watch](../races/steel-watcher.md) storm this place?
 -
   - **Hiero Lue**: We run for our lives - I'm not dancing with one of those murder machines.
 -
@@ -367,7 +367,7 @@ Creatures made of inorganic material such as stone have [Disadvantage](https://b
 -
   - **Maggie Ni Chuirc**: It wasn't me who blew our cover, it was the bloody warlock.
 -
-  - **Jivin Mizzrym**: *Me?* A feral [gnoll](https://bg3.wiki/wiki/Gnoll) in the throes of mating is quieter than you, you blundering luddite!
+  - **Jivin Mizzrym**: *Me?* A feral [gnoll](../races/gnoll.md) in the throes of mating is quieter than you, you blundering luddite!
 -
   - **Aideen Ni Chuirc**: My friends, do you wish to bring a Steel Watcher down on our heads? Then *shut up.*
 

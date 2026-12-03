@@ -30,7 +30,7 @@ wiki_categories:
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
@@ -40,11 +40,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Cat](https://bg3.wiki/wiki/Cat)
+[Cat](../races/cat.md)
 
 - Balanced
 - Explorer
@@ -102,9 +102,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -158,9 +158,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -214,9 +214,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -240,7 +240,7 @@ wiki_categories:
 
 `None`
 
-**Myshka**[1] is a medium haired white [Cat](https://bg3.wiki/wiki/Cat) with blue eyes in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Myshka**[1] is a medium haired white [Cat](../races/cat.md) with blue eyes in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ Are yerrr mer mermer? „
 
@@ -250,9 +250,9 @@ wiki_categories:
 
 ### Act Three
 
-Myshka can be found in an alley east of [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary). The party can speak with Myshka using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals). He speaks in a feline dialect called Mriaer, which comes across as a corrupted version of Common when communicating using Speak with Animals. While Myshka thinks a character is his mother (or that they know his mother), Myshka will follow them for a period of time while they remain in the area, and can be asked to follow again in subsequent conversations.
+Myshka can be found in an alley east of [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md). The party can speak with Myshka using [Speak with Animals](../spells/level-1/speak-with-animals.md). He speaks in a feline dialect called Mriaer, which comes across as a corrupted version of Common when communicating using Speak with Animals. While Myshka thinks a character is his mother (or that they know his mother), Myshka will follow them for a period of time while they remain in the area, and can be asked to follow again in subsequent conversations.
 
-Along with [Barsik](https://bg3.wiki/wiki/Barsik) and [Malta](https://bg3.wiki/wiki/Malta), Myshka is one of three different cats located near [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary) that can be asked to keep [Derryth Bonecloak](https://bg3.wiki/wiki/Derryth_Bonecloak) company if [Baelen Bonecloak](https://bg3.wiki/wiki/Baelen_Bonecloak) died in [Act One](https://bg3.wiki/wiki/Act_One), and the party has spoken to her about how she feels lonely without him.
+Along with [Barsik](barsik.md) and [Malta](malta.md), Myshka is one of three different cats located near [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md) that can be asked to keep [Derryth Bonecloak](derryth-bonecloak.md) company if [Baelen Bonecloak](baelen-bonecloak.md) died in [Act One](../quests/acts/act-one.md), and the party has spoken to her about how she feels lonely without him.
 
 ## Dialogue
 

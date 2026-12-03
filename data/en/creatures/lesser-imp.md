@@ -237,7 +237,7 @@ All the Lesser Imps encountered in the Nautiloid have a hidden modifier that pre
 
 ### Attacks and actions
 
-[Fiery Bolt](https://bg3.wiki/wiki/Fiery_Bolt) (Action)
+[Fiery Bolt](../spells/level-0/fiery-bolt.md) (Action)
 
 Hurl a mote of fire.
 

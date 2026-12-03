@@ -37,29 +37,29 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Warrior](https://bg3.wiki/wiki/Goblin_Warrior)
+[Goblin Warrior](goblin-warrior.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -113,10 +113,10 @@ Male
 
 ## Features
 
-- [**Adrenaline Rush**](https://bg3.wiki/wiki/Adrenaline_Rush)When you [Dash](https://bg3.wiki/wiki/Dash) you gain [Wrath](https://bg3.wiki/wiki/Wrath_(condition)) for 3 turns.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Two-Weapon Fighting**](https://bg3.wiki/wiki/Two-Weapon_Fighting)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to the damage of the attack.
+- [**Adrenaline Rush**](../features/passive/adrenaline-rush.md)When you [Dash](../features/actions/dash.md) you gain [Wrath](../conditions/wrath.md) for 3 turns.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Two-Weapon Fighting**](../features/passive/two-weapon-fighting.md)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](../core-rules/abilities.md) to the damage of the attack.
 
 ## Explorer Difficulty Stats
 
@@ -166,10 +166,10 @@ Male
 
 ## Features
 
-- [**Adrenaline Rush**](https://bg3.wiki/wiki/Adrenaline_Rush)When you [Dash](https://bg3.wiki/wiki/Dash) you gain [Wrath](https://bg3.wiki/wiki/Wrath_(condition)) for 3 turns.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Two-Weapon Fighting**](https://bg3.wiki/wiki/Two-Weapon_Fighting)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to the damage of the attack.
+- [**Adrenaline Rush**](../features/passive/adrenaline-rush.md)When you [Dash](../features/actions/dash.md) you gain [Wrath](../conditions/wrath.md) for 3 turns.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Two-Weapon Fighting**](../features/passive/two-weapon-fighting.md)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](../core-rules/abilities.md) to the damage of the attack.
 
 ## Tactician Difficulty Stats
 
@@ -219,11 +219,11 @@ Male
 
 ## Features
 
-- [**Adrenaline Rush**](https://bg3.wiki/wiki/Adrenaline_Rush)When you [Dash](https://bg3.wiki/wiki/Dash) you gain [Wrath](https://bg3.wiki/wiki/Wrath_(condition)) for 3 turns.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Two-Weapon Fighting**](https://bg3.wiki/wiki/Two-Weapon_Fighting)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](https://bg3.wiki/wiki/Ability_Score_Modifier) to the damage of the attack.
+- [**Adrenaline Rush**](../features/passive/adrenaline-rush.md)When you [Dash](../features/actions/dash.md) you gain [Wrath](../conditions/wrath.md) for 3 turns.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Two-Weapon Fighting**](../features/passive/two-weapon-fighting.md)When you make an attack with your off-hand weapon, you can add your [Ability Score Modifier](../core-rules/abilities.md) to the damage of the attack.
 
 ## Technical
 
@@ -243,41 +243,41 @@ Male
 
 `GOB_Beastmaster`
 
-**Beastmaster Zurk** is a goblin stationed at the [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) during [Act One](https://bg3.wiki/wiki/Act_One). He is responsible for care of the [Worgs](https://bg3.wiki/wiki/Worg).
+**Beastmaster Zurk** is a goblin stationed at the [Worg Pens](../locations/worg-pens.md) in the [Goblin Camp](../locations/goblin-camp.md) during [Act One](../quests/acts/act-one.md). He is responsible for care of the [Worgs](worg.md).
 
 ## Involvement
 
 ### Act One
 
-Beastmaster Zurk is by the side of the worg pens next to a table, cutting up [elf](https://bg3.wiki/wiki/Elf) meat to feed the captive Worgs.
+Beastmaster Zurk is by the side of the worg pens next to a table, cutting up [elf](../races/elf.md) meat to feed the captive Worgs.
 
-If the talking party member has [War Paint](https://bg3.wiki/wiki/War_Paint) on their face, Zurk laughs and comments that they smell like [Klaw](https://bg3.wiki/wiki/Klaw).
+If the talking party member has [War Paint](../conditions/war-paint.md) on their face, Zurk laughs and comments that they smell like [Klaw](klaw.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die) – [Handaxe](https://bg3.wiki/wiki/Handaxe)
+[Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md) (Action + Superiority Die) – [Handaxe](../equipment/weapons/handaxe.md)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Handaxe](https://bg3.wiki/wiki/Handaxe)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Handaxe](../equipment/weapons/handaxe.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Shooting Spider Companion](https://bg3.wiki/wiki/Shooting_Spider_Companion) (Action)
+[Shooting Spider Companion](../features/actions/shooting-spider-companion.md) (Action)
 
 Gain a beast companion that accompanies you on your adventures and fights alongside you.
 
 - Range: 18 m (60 ft)
 - Recharge: Per combat
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -285,5 +285,5 @@ Throws a sharp stone at a foe.
 
 ### Loot
 
-- [Handaxe](https://bg3.wiki/wiki/Handaxe)
-- [Linebreaker Boots](https://bg3.wiki/wiki/Linebreaker_Boots)
+- [Handaxe](../equipment/weapons/handaxe.md)
+- [Linebreaker Boots](../equipment/footwear/linebreaker-boots.md)

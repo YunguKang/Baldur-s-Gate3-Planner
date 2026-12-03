@@ -33,7 +33,7 @@ wiki_categories:
 
 ### Hometown
 
-[Underdark](https://bg3.wiki/wiki/Underdark)
+[Underdark](../locations/underdark.md)
 
 ### Occupation
 
@@ -47,7 +47,7 @@ Working animal
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
@@ -55,7 +55,7 @@ Beast
 
 ### Archetype
 
-[Deep Rothé](https://bg3.wiki/wiki/Deep_Roth%C3%A9)
+[Deep Rothé](deep-rothe.md)
 
 - Balanced
 - Explorer
@@ -113,7 +113,7 @@ Beast
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -167,7 +167,7 @@ Beast
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -221,7 +221,7 @@ Beast
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -237,15 +237,15 @@ Beast
 
 `Deep_Rothe_Elder`
 
-The **Elder Rothé** is in [Grymforge](https://bg3.wiki/wiki/Grymforge) during [Act One](https://bg3.wiki/wiki/Act_One). It can be spoken to using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals).
+The **Elder Rothé** is in [Grymforge](../locations/grymforge.md) during [Act One](../quests/acts/act-one.md). It can be spoken to using [Speak with Animals](../spells/level-1/speak-with-animals.md).
 
 > “ Rest, little one. But do not take long - I feel his shadow. „
 
-— Elder Rothé warning the party about [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm)
+— Elder Rothé warning the party about [Ketheric Thorm](ketheric-thorm.md)
 
 ## Involvement
 
-The Elder Rothé is a particularly long-lived rothé. It claims to have outlived its *"mother, and her mother's mother, and many mothers beyond"*. Speaking to either Elder Rothé or Deep Rothé Calf starts a joint conversation with them both. The rothé communicate using the spell [Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights), which (if not using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals)) the party can observe to discern the emotions of the Elder Rothé: pain, sadness, and a fear stretching back generations:
+The Elder Rothé is a particularly long-lived rothé. It claims to have outlived its *"mother, and her mother's mother, and many mothers beyond"*. Speaking to either Elder Rothé or Deep Rothé Calf starts a joint conversation with them both. The rothé communicate using the spell [Dancing Lights](../spells/level-0/dancing-lights.md), which (if not using [Speak with Animals](../spells/level-1/speak-with-animals.md)) the party can observe to discern the emotions of the Elder Rothé: pain, sadness, and a fear stretching back generations:
 
 [1]
 
@@ -253,31 +253,31 @@ The Elder Rothé is a particularly long-lived rothé. It claims to have outlived
   - [NATURE] *Pay attention to the lights.* (DC 15)
   - [UNDERDARK] [NATURE] *Pay attention to the lights.* (DC 15)
 
-With [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), the party can join in on the conversation. The Rothé speaks of [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) and his [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar) army, who have left their mark on the area: *"the rock shivers from the sound. The Ketheric Thorm."* The Elder Rothé has lived long enough that it worked during the time of Ketheric's war. It recounts the bloody battle and Thorm's army, and [Yurgir](https://bg3.wiki/wiki/Yurgir), the *"hellbeast that broke them."*
+With [Speak with Animals](../spells/level-1/speak-with-animals.md), the party can join in on the conversation. The Rothé speaks of [Ketheric Thorm](ketheric-thorm.md) and his [Dark Justiciar](../races/dark-justiciar.md) army, who have left their mark on the area: *"the rock shivers from the sound. The Ketheric Thorm."* The Elder Rothé has lived long enough that it worked during the time of Ketheric's war. It recounts the bloody battle and Thorm's army, and [Yurgir](yurgir.md), the *"hellbeast that broke them."*
 
 ## Combat
 
 ### Attacks and actions
 
-[Dancing Lights](https://bg3.wiki/wiki/Dancing_Lights) (Action)
+[Dancing Lights](../spells/level-0/dancing-lights.md) (Action)
 
 Illuminate a 9 m (30 ft) radius.
 
 - Range: 18 m (60 ft)
 - AoE: 9 m (30 ft) Radius
 
-[Frenzied Charge](https://bg3.wiki/wiki/Frenzied_Charge) (Action)
+[Frenzied Charge](../features/actions/frenzied-charge.md) (Action)
 
 Charge forward, attacking all enemies in the way and pushing them back 3 m (10 ft).
 
 - AoE: 9 m (30 ft) Line
 - Recharge: Per turn
 
-[Gore](https://bg3.wiki/wiki/Gore_(Deep_Roth%C3%A9)) (Action)
+[Gore](../features/actions/gore-deep-rothe.md) (Action)
 
 Impale a target
 
-Deals an additional 11 [Force](https://bg3.wiki/wiki/Force) damage to targets with [Lesser](https://bg3.wiki/wiki/Sturdy), [Medium](https://bg3.wiki/wiki/Medium_Toughness), or [Greater Toughness](https://bg3.wiki/wiki/Greater_Toughness).
+Deals an additional 11 [Force](../core-rules/damage-types/force.md) damage to targets with [Lesser](../conditions/sturdy.md), [Medium](../conditions/medium-toughness.md), or [Greater Toughness](../conditions/greater-toughness.md).
 
 - Melee: 1.5 m (5 ft)
 - Pushes: 1.5 m (5 ft)

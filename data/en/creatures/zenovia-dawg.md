@@ -37,7 +37,7 @@ Female
 
 ### Faction
 
-[Rivington Rats](https://bg3.wiki/wiki/Rivington_Rats), [The Guild](../lore/the-guild.md)
+[Rivington Rats](../lore/rivington-rats.md), [The Guild](../lore/the-guild.md)
 
 ## Stats
 
@@ -269,17 +269,17 @@ Female
 
 > “ Arfur, **sweetheart** - you paid me and my boys to be caravan guards, not cattle wranglers. If you want us to get our hands dirty, it'd be our **pleasure** - but that'll be extra. „
 
-— Zenovia Dawg, to [Arfur](https://bg3.wiki/wiki/Arfur_Gregorio)[2]
+— Zenovia Dawg, to [Arfur](arfur-gregorio.md)[2]
 
 ## Involvement
 
-Zenovia is arguing with [Arfur Gregorio](https://bg3.wiki/wiki/Arfur_Gregorio), who hired her to bring him safely home. However, he now demands that she also eject the squatters from his mansion. Zenovia reminds him that she and her group were only paid to act as caravan guards and anything more will cost extra.
+Zenovia is arguing with [Arfur Gregorio](arfur-gregorio.md), who hired her to bring him safely home. However, he now demands that she also eject the squatters from his mansion. Zenovia reminds him that she and her group were only paid to act as caravan guards and anything more will cost extra.
 
-Zenovia is accompanied by her fellow Guild members: [Gleeful Clong](gleeful-clong.md), [Scarpers](https://bg3.wiki/wiki/Scarpers), and [Dimples Backster](https://bg3.wiki/wiki/Dimples_Backster).
+Zenovia is accompanied by her fellow Guild members: [Gleeful Clong](gleeful-clong.md), [Scarpers](scarpers.md), and [Dimples Backster](dimples-backster.md).
 
 The party can help Arfur remove the squatters, or insist he leave them be. If they help the squatters, Arfur offers Zenovia's crew gold to attack the party. She can be [intimidated](../core-rules/skills/intimidation.md) to abandon Arfur's side and leave peacefully.
 
-If a party member uses [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts_(condition)) they learn Arfur is afraid of something being discovered in his basement. If they then choose the dialogue option *"Mind if I take a look?"*, Arfur immediately pays Zenovia and she attacks without any [Intimidation](../core-rules/skills/intimidation.md) check, unless Arfur was pickpocketed before the cutscene started – in which case Zenovia departs as Arfur is unable to pay for her services.
+If a party member uses [Detect Thoughts](../conditions/detect-thoughts-condition.md) they learn Arfur is afraid of something being discovered in his basement. If they then choose the dialogue option *"Mind if I take a look?"*, Arfur immediately pays Zenovia and she attacks without any [Intimidation](../core-rules/skills/intimidation.md) check, unless Arfur was pickpocketed before the cutscene started – in which case Zenovia departs as Arfur is unable to pay for her services.
 
 ## Combat
 
@@ -291,7 +291,7 @@ Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Trip Attack (Melee)](https://bg3.wiki/wiki/Trip_Attack_(Melee)) (Action + Superiority Die) – [Scimitar](../equipment/weapons/scimitar.md)
+[Trip Attack (Melee)](../features/actions/trip-attack-melee.md) (Action + Superiority Die) – [Scimitar](../equipment/weapons/scimitar.md)
 
 A powerful attack that possibly knocks the target [Prone](../conditions/prone.md).
 
@@ -300,9 +300,9 @@ A powerful attack that possibly knocks the target [Prone](../conditions/prone.md
 
 ### Allies
 
-- [Dimples Backster](https://bg3.wiki/wiki/Dimples_Backster)
+- [Dimples Backster](dimples-backster.md)
 - [Gleeful Clong](gleeful-clong.md)
-- [Scarpers](https://bg3.wiki/wiki/Scarpers)
+- [Scarpers](scarpers.md)
 
 ### Loot
 
@@ -313,5 +313,5 @@ A powerful attack that possibly knocks the target [Prone](../conditions/prone.md
 
 ## Notes and references
 
-1. ↑ Mentioned later by [Arfur Gregorio](https://bg3.wiki/wiki/Arfur_Gregorio) if Zenovia is successfully hired by Arfur to deal with the squatters.
+1. ↑ Mentioned later by [Arfur Gregorio](arfur-gregorio.md) if Zenovia is successfully hired by Arfur to deal with the squatters.
 2. ↑ Quote source: WYR_MerchantsHouse_Merchant_Conflict

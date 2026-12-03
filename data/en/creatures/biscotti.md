@@ -32,21 +32,21 @@ wiki_categories:
 
 ### Family
 
-[Fortuno Dibbs](https://bg3.wiki/wiki/Fortuno_Dibbs)<br>[Grisselda Dibbs](https://bg3.wiki/wiki/Grisselda_Dibbs)
+[Fortuno Dibbs](fortuno-dibbs.md)<br>[Grisselda Dibbs](grisselda-dibbs.md)
 
 ### Hometown
 
-[Rivington](https://bg3.wiki/wiki/Rivington)
+[Rivington](../locations/rivington.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
@@ -54,7 +54,7 @@ Beast
 
 ### Archetype
 
-[Dog](https://bg3.wiki/wiki/Dog)
+[Dog](dog.md)
 
 - Balanced
 - Explorer
@@ -224,7 +224,7 @@ Beast
 
 `Dog`
 
-**Biscotti** is a dog in the [Rivington](https://bg3.wiki/wiki/Rivington) refugee camp in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Biscotti** is a dog in the [Rivington](../locations/rivington.md) refugee camp in [Act Three](../quests/acts/act-three.md).
 
 > “ YES! OH GOODNESS YES! I am a good dog... Fantastic stuff. „
 
@@ -234,9 +234,9 @@ Beast
 
 ### Act Three
 
-Biscotti can be found with his owners [Fortuno](https://bg3.wiki/wiki/Fortuno_Dibbs) and [Grisselda](https://bg3.wiki/wiki/Grisselda_Dibbs). The family became refugees after the cult burned down their farm.
+Biscotti can be found with his owners [Fortuno](fortuno-dibbs.md) and [Grisselda](grisselda-dibbs.md). The family became refugees after the cult burned down their farm.
 
-The party can talk to Biscotti and, depending on their actions, make him happy or angry. If speaking via [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), one of the following options can be chosen:
+The party can talk to Biscotti and, depending on their actions, make him happy or angry. If speaking via [Speak with Animals](../spells/level-1/speak-with-animals.md), one of the following options can be chosen:
 
 [1]
 
@@ -250,7 +250,7 @@ The latter makes Biscotti happy, while the rest makes him angry. If making him a
 
 - You're a good dog, Biscotti.
 
-Without Speak with Animals, the talking party member must pass an [Animal Handling](https://bg3.wiki/wiki/Animal_Handling) check to make Biscotti like them:
+Without Speak with Animals, the talking party member must pass an [Animal Handling](../core-rules/skills/animal-handling.md) check to make Biscotti like them:
 
 [1]
 

@@ -37,29 +37,29 @@ Male
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -117,10 +117,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -174,10 +174,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -231,10 +231,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -258,7 +258,7 @@ Male
 
 `Gold_Pocket_Random`
 
-**Harper Darragh** is a [gold dwarven](https://bg3.wiki/wiki/Gold_dwarf) [fighter](https://bg3.wiki/wiki/Fighter) and [Harper](https://bg3.wiki/wiki/Harper) who guards the entrance to [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Harper Darragh** is a [gold dwarven](../races/dwarf.md) [fighter](../classes/fighter.md) and [Harper](https://bg3.wiki/wiki/Harper) who guards the entrance to [Last Light Inn](../locations/last-light-inn.md) in [Act Two](../quests/acts/act-two.md).
 
 > “ If Jaheira trusts you, I trust you. But I'll be damned if a bug-brain doesn't creep me out. „
 
@@ -270,23 +270,23 @@ Male
 
 #### Last Light Inn
 
-Darragh is at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), where he guards the entrance to the sanctuary and main plaza from behind the main barricade, below [Terradissia](https://bg3.wiki/wiki/Terradissia) and a few steps away from [Elifer](https://bg3.wiki/wiki/Elifer).
+Darragh is at the [Last Light Inn](../locations/last-light-inn.md), where he guards the entrance to the sanctuary and main plaza from behind the main barricade, below [Terradissia](terradissia.md) and a few steps away from [Elifer](elifer.md).
 
-If the party is vouched for by [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) but exposes him as a [True Soul](https://bg3.wiki/wiki/True_Soul), Darragh is [Stunned](https://bg3.wiki/wiki/Stunned) and joins the fight against his summoned [Crawling Claws](https://bg3.wiki/wiki/Crawling_Claw).
+If the party is vouched for by [Marcus](marcus-falgor.md) but exposes him as a [True Soul](../unsorted/absolute.md), Darragh is [Stunned](../conditions/stunned.md) and joins the fight against his summoned [Crawling Claws](https://bg3.wiki/wiki/Crawling_Claw).
 
 #### Resolve the Abduction
 
-When Marcus attacks the inn and attempts to kidnap [Isobel](https://bg3.wiki/wiki/Isobel) during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), Darragh usually fails the saving throw and is [Impaled](https://bg3.wiki/wiki/Impaled) for the remainder of the battle. If Isobel is not saved, he and everyone in Last Light Inn turn into a [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)), save for [Jaheira](https://bg3.wiki/wiki/Jaheira).
+When Marcus attacks the inn and attempts to kidnap [Isobel](isobel.md) during [Resolve the Abduction](../quests/resolve-the-abduction.md), Darragh usually fails the saving throw and is [Impaled](../conditions/impaled.md) for the remainder of the battle. If Isobel is not saved, he and everyone in Last Light Inn turn into a [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md), save for [Jaheira](jaheira.md).
 
 #### Assault Moonrise Towers
 
-If Isobel is saved at the Last Light Inn, and the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for Moonrise, Darragh follows Jaheira to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). However, Darragh is killed during the fight against [Absolute](https://bg3.wiki/wiki/Absolute) forces before the party members can arrive. His corpse is in Moonrise Towers, down the staircase leading down from the entrance, in front of [Disciple Z'rell](https://bg3.wiki/wiki/Z%27rell).
+If Isobel is saved at the Last Light Inn, and the [Nightsong](aylin.md) is freed from her cage and heads for Moonrise, Darragh follows Jaheira to [Moonrise Towers](../locations/moonrise-towers.md). However, Darragh is killed during the fight against [Absolute](../unsorted/absolute.md) forces before the party members can arrive. His corpse is in Moonrise Towers, down the staircase leading down from the entrance, in front of [Disciple Z'rell](zrell.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Club](https://bg3.wiki/wiki/Club)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Club](../equipment/weapons/club.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -296,15 +296,15 @@ Make a melee attack with your equipped weapon.
 
 ## Loot
 
-- [Club](https://bg3.wiki/wiki/Club)
-- [Ring Mail Armour](https://bg3.wiki/wiki/Ring_Mail_Armour)
-- [Studded Shield](https://bg3.wiki/wiki/Studded_Shield)
+- [Club](../equipment/weapons/club.md)
+- [Ring Mail Armour](../equipment/armour/ring-mail-armour.md)
+- [Studded Shield](../equipment/shields/studded-shield.md)
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
 
 ## Nots and references
 
-1. ↑ As of [Patch 6](https://bg3.wiki/wiki/Patch_Notes) and after, despite having [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), Darragh is not able to attack twice during his turns.
+1. ↑ As of [Patch 6](../meta/patch-notes.md) and after, despite having [Extra Attack](../features/passive/extra-attack.md), Darragh is not able to attack twice during his turns.

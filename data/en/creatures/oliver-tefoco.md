@@ -19,7 +19,7 @@ wiki_categories:
 
 # Oliver Tefoco
 
-> For the mysterious child in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) See [Oliver](https://bg3.wiki/wiki/Oliver).
+> For the mysterious child in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) See [Oliver](oliver.md).
 
 ## Oliver Tefoco
 
@@ -45,7 +45,7 @@ Male
 
 ### Occupation
 
-Owner of [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods)
+Owner of [Beehive General Goods](../locations/beehive-general-goods.md)
 
 ## Stats
 
@@ -221,7 +221,7 @@ Owner of [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods)
 
 `LOW_SteepsTrader_Consumables`
 
-**Oliver Tefoco** is a merchant who works at the [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods). He sells an assortment of potions and camp supplies.
+**Oliver Tefoco** is a merchant who works at the [Beehive General Goods](../locations/beehive-general-goods.md). He sells an assortment of potions and camp supplies.
 
 > “ Best vittles and cures in the Lower City, guaranteed. What'll it be? „
 
@@ -233,7 +233,7 @@ Owner of [Beehive General Goods](https://bg3.wiki/wiki/Beehive_General_Goods)
 
 Notes and letters scattered around the Beehive General Goods reveal that Oliver stayed behind in Baldur's Gate while his family moved to [Beregost](https://baldursgate.fandom.com/wiki/Beregost).
 
-Oliver Tefoco's [attitude](../core-rules/attitude.md) towards the party often changes depending on the outcome of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses).
+Oliver Tefoco's [attitude](../core-rules/attitude.md) towards the party often changes depending on the outcome of [Stop the Presses](../quests/stop-the-presses.md).
 
 ## Store
 
@@ -244,11 +244,11 @@ Oliver Tefoco's [attitude](../core-rules/attitude.md) towards the party often ch
 
 ## Related literature
 
-- [Anything Spare?](https://bg3.wiki/wiki/Anything_Spare%3F)
-- [Congratulations (And a Surprise!)](https://bg3.wiki/wiki/Congratulations_(And_a_Surprise!))
-- [Flaming Fist Company Applications Approved](https://bg3.wiki/wiki/Flaming_Fist_Company_Applications_Approved)
-- [Hi from Boareskyr Bridge! (We're alright)](https://bg3.wiki/wiki/Hi_from_Boareskyr_Bridge!_(We're_alright))
-- [House Rules of the Bee Hive](https://bg3.wiki/wiki/House_Rules_of_the_Bee_Hive)
-- [Maggie's Recipe for Perfect Cookies](https://bg3.wiki/wiki/Maggie's_Recipe_for_Perfect_Cookies)
-- [Memory Book](https://bg3.wiki/wiki/Memory_Book)
-- [To Oliver Tefoco, The Bee Hive, Stormshore Street, Baldur's Gate](https://bg3.wiki/wiki/To_Oliver_Tefoco,_The_Bee_Hive,_Stormshore_Street,_Baldur's_Gate)
+- [Anything Spare?](../items/books/anything-spare.md)
+- [Congratulations (And a Surprise!)](../items/books/congratulations-and-a-surprise.md)
+- [Flaming Fist Company Applications Approved](../items/books/flaming-fist-company-applications-approved.md)
+- [Hi from Boareskyr Bridge! (We're alright)](../items/books/hi-from-boareskyr-bridge-were-alright.md)
+- [House Rules of the Bee Hive](../items/books/house-rules-of-the-bee-hive.md)
+- [Maggie's Recipe for Perfect Cookies](../items/books/maggies-recipe-for-perfect-cookies.md)
+- [Memory Book](../items/books/memory-book.md)
+- [To Oliver Tefoco, The Bee Hive, Stormshore Street, Baldur's Gate](../items/books/to-oliver-tefoco-the-bee-hive-stormshore-street-baldurs-gate.md)

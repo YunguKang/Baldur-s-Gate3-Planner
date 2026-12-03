@@ -35,25 +35,25 @@ Female
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -111,8 +111,8 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -166,8 +166,8 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -221,8 +221,8 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -246,7 +246,7 @@ Female
 
 `HAV_Survivor`
 
-**Harper Meygan** is part of a small group of [Harpers](https://bg3.wiki/wiki/Harpers) on a patrol expedition to the hills east of [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) during [Act Two](https://bg3.wiki/wiki/Act_Two).[1][2]
+**Harper Meygan** is part of a small group of [Harpers](../lore/harpers.md) on a patrol expedition to the hills east of [Last Light Inn](../locations/last-light-inn.md) during [Act Two](../quests/acts/act-two.md).[1][2]
 
 > “ I'd rather die myself than see another Harper taken. „
 
@@ -256,36 +256,36 @@ Female
 
 ### Act Two
 
-Meygan can be encountered near the entrance to the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) from the [Grymforge](https://bg3.wiki/wiki/Grymforge) lift as part of a Harper expedition led by [Lassandra](https://bg3.wiki/wiki/Lassandra), which consists of herself, [Karrow](https://bg3.wiki/wiki/Karrow), and [Yonas](https://bg3.wiki/wiki/Yonas). Shortly after meeting the party, Yonas is ambushed and corrupted by a [Shadow](https://bg3.wiki/wiki/Shadow), causing him to become a [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)). Immediately after Yonas' demise, a battle with the ambushing Shadows begins.
+Meygan can be encountered near the entrance to the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) from the [Grymforge](../locations/grymforge.md) lift as part of a Harper expedition led by [Lassandra](lassandra.md), which consists of herself, [Karrow](karrow.md), and [Yonas](yonas.md). Shortly after meeting the party, Yonas is ambushed and corrupted by a [Shadow](../races/shadow.md), causing him to become a [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md). Immediately after Yonas' demise, a battle with the ambushing Shadows begins.
 
 #### Last Light Inn
 
-If Lassandra survives the fight, she speaks with the party again and marks a safe location on their map, known as [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). If Lassandra dies in the fight, Meygan speaks with the party. However, she does not offer to mark the party's map. Instead, she instructs them to follow her to the Inn's safety.
+If Lassandra survives the fight, she speaks with the party again and marks a safe location on their map, known as [Last Light Inn](../locations/last-light-inn.md). If Lassandra dies in the fight, Meygan speaks with the party. However, she does not offer to mark the party's map. Instead, she instructs them to follow her to the Inn's safety.
 
-If the party enter the Shadow-Cursed Lands through the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) and start [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy) instead, the party can reach Last Light Inn and observe Meygan returning to the sanctuary with Lassandra and Karrow.
+If the party enter the Shadow-Cursed Lands through the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) and start [Follow the Convoy](../quests/follow-the-convoy.md) instead, the party can reach Last Light Inn and observe Meygan returning to the sanctuary with Lassandra and Karrow.
 
 If the party visit the Last Light Inn, Karrow is mourning Yonas on a rocky ledge south of the docks. If Meygan survives the ambush, she is also kneeling before Yonas' shrine. Speaking with her reveals she had developed feelings towards Yonas, but he lost his life before she could confess to him.
 
 Talking to her grants the following inspiration:
 
-- [Tragic Love](https://bg3.wiki/wiki/Acolyte#Tragic_Love) ([Acolyte](https://bg3.wiki/wiki/Acolyte) background)
-- [Memento Mori](https://bg3.wiki/wiki/Entertainer#Memento_Mori) ([Entertainer](https://bg3.wiki/wiki/Entertainer) background)
+- [Tragic Love](../backgrounds/acolyte.md) ([Acolyte](../backgrounds/acolyte.md) background)
+- [Memento Mori](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background)
 
-A party member can offer her Yonas' [Harper Blade](https://bg3.wiki/wiki/Harper_Blade). If they do, she provides [gold](https://bg3.wiki/wiki/Gold) in return for this memento. However, after [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) assaults the Last Light Inn, the option to return the blade to Meygan is no longer available.
+A party member can offer her Yonas' [Harper Blade](../equipment/weapons/harper-blade.md). If they do, she provides [gold](../items/other/gold.md) in return for this memento. However, after [Marcus](marcus-falgor.md) assaults the Last Light Inn, the option to return the blade to Meygan is no longer available.
 
 #### Resolve the Abduction
 
-When [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) attacks the inn and attempts to kidnap [Isobel](https://bg3.wiki/wiki/Isobel) during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), Meygan is too far away from the action to provide any help in the ensuing fight. If Isobel is not saved, Meygan and everyone else at the Last Light Inn, save for [Jaheira](https://bg3.wiki/wiki/Jaheira), turn into [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)).
+When [Marcus](marcus-falgor.md) attacks the inn and attempts to kidnap [Isobel](isobel.md) during [Resolve the Abduction](../quests/resolve-the-abduction.md), Meygan is too far away from the action to provide any help in the ensuing fight. If Isobel is not saved, Meygan and everyone else at the Last Light Inn, save for [Jaheira](jaheira.md), turn into [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md).
 
 #### Assault Moonrise Towers
 
-Meygan, along with Lassandra, [Mijah](https://bg3.wiki/wiki/Mijah), and Karrow do not join the assault against [Absolute](https://bg3.wiki/wiki/Absolute) forces. She remains at the Last Light Inn to patrol its outskirts, before completely disappearing once [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) is defeated.
+Meygan, along with Lassandra, [Mijah](mijah.md), and Karrow do not join the assault against [Absolute](../unsorted/absolute.md) forces. She remains at the Last Light Inn to patrol its outskirts, before completely disappearing once [Ketheric Thorm](ketheric-thorm.md) is defeated.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Shortsword](https://bg3.wiki/wiki/Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Shortsword](../equipment/weapons/shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -295,26 +295,26 @@ Make a melee attack with your equipped weapon.
 
 ### Allies
 
-- [Harper Karrow](https://bg3.wiki/wiki/Karrow)
-- [Harper Lassandra](https://bg3.wiki/wiki/Lassandra)
+- [Harper Karrow](karrow.md)
+- [Harper Lassandra](lassandra.md)
 
 ### Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)[5]
-- [Shortsword](https://bg3.wiki/wiki/Shortsword)
-- [Torch](https://bg3.wiki/wiki/Torch)
+- [Leather Armour](../equipment/armour/leather-armour.md)[5]
+- [Shortsword](../equipment/weapons/shortsword.md)
+- [Torch](../equipment/weapons/torch.md)
 
 ## Related quests
 
-- [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy)
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
-- [Seek Protection from the Shadow Curse](https://bg3.wiki/wiki/Seek_Protection_from_the_Shadow_Curse)
+- [Follow the Convoy](../quests/follow-the-convoy.md)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
+- [Seek Protection from the Shadow Curse](../quests/seek-protection-from-the-shadow-curse.md)
 
 ## Notes and references
 
 1. ↑ Meygan has three different, albeit very faint tattoos on her face despite player characters only being able to have one: Cursed Rose, Migration, and Sharp Candelabra.
-2. ↑ Meygan, much like [Karrow](https://bg3.wiki/wiki/Karrow), [Lassandra](https://bg3.wiki/wiki/Lassandra), and [Yonas](https://bg3.wiki/wiki/Yonas), are the only level 5 Harpers in [Act Two](https://bg3.wiki/wiki/Act_Two). All other Harpers in [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) are level 6, except for [Jaheira](https://bg3.wiki/wiki/Jaheira), who is level 8. However, it is possible to have Lassandra, Karrow and Meygan "level up" to level 6 by using fast travel to a waypoint in the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail), for example Rosymorn Monastery.
-3. ↑ Meygan has four level 1 [spell slots](https://bg3.wiki/wiki/Spell_Slot) and two level 2 spell slots, despite having no spell to cast.
-4. ↑ As of [Patch 6](https://bg3.wiki/wiki/Patch_Notes) and after, despite having [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), Meygan is not able to attack twice during her turns.
-5. ↑ Meygan wears a set of armor similar to the [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour) set, but with a scarf covering the collar of the outfit. She also wears a circlet identical in appearance to the [Scabby Pugilist Circlet](https://bg3.wiki/wiki/Scabby_Pugilist_Circlet).
+2. ↑ Meygan, much like [Karrow](karrow.md), [Lassandra](lassandra.md), and [Yonas](yonas.md), are the only level 5 Harpers in [Act Two](../quests/acts/act-two.md). All other Harpers in [Last Light Inn](../locations/last-light-inn.md) are level 6, except for [Jaheira](jaheira.md), who is level 8. However, it is possible to have Lassandra, Karrow and Meygan "level up" to level 6 by using fast travel to a waypoint in the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md), for example Rosymorn Monastery.
+3. ↑ Meygan has four level 1 [spell slots](../spells/spells.md) and two level 2 spell slots, despite having no spell to cast.
+4. ↑ As of [Patch 6](../meta/patch-notes.md) and after, despite having [Extra Attack](../features/passive/extra-attack.md), Meygan is not able to attack twice during her turns.
+5. ↑ Meygan wears a set of armor similar to the [Studded Leather Armour](../equipment/armour/studded-leather-armour.md) set, but with a scarf covering the collar of the outfit. She also wears a circlet identical in appearance to the [Scabby Pugilist Circlet](../equipment/headwear/scabby-pugilist-circlet.md).

@@ -32,19 +32,19 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -102,9 +102,9 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**War Caster: Concentration**](https://bg3.wiki/wiki/War_Caster:_Concentration)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) to maintain [Concentration](https://bg3.wiki/wiki/Concentration) on a spell.
-- [**War Caster: Opportunity Spell**](https://bg3.wiki/wiki/War_Caster:_Opportunity_Spell)You can also use a [reaction](https://bg3.wiki/wiki/Reaction) to cast [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) at a target moving out of melee range.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**War Caster: Concentration**](../features/passive/war-caster-concentration.md)You have [Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) to maintain [Concentration](../core-rules/concentration.md) on a spell.
+- [**War Caster: Opportunity Spell**](../features/passive/war-caster-opportunity-spell.md)You can also use a [reaction](../core-rules/resources.md) to cast [Shocking Grasp](../spells/level-0/shocking-grasp.md) at a target moving out of melee range.
 
 ## Explorer Difficulty Stats
 
@@ -158,9 +158,9 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**War Caster: Concentration**](https://bg3.wiki/wiki/War_Caster:_Concentration)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) to maintain [Concentration](https://bg3.wiki/wiki/Concentration) on a spell.
-- [**War Caster: Opportunity Spell**](https://bg3.wiki/wiki/War_Caster:_Opportunity_Spell)You can also use a [reaction](https://bg3.wiki/wiki/Reaction) to cast [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) at a target moving out of melee range.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**War Caster: Concentration**](../features/passive/war-caster-concentration.md)You have [Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) to maintain [Concentration](../core-rules/concentration.md) on a spell.
+- [**War Caster: Opportunity Spell**](../features/passive/war-caster-opportunity-spell.md)You can also use a [reaction](../core-rules/resources.md) to cast [Shocking Grasp](../spells/level-0/shocking-grasp.md) at a target moving out of melee range.
 
 ## Tactician Difficulty Stats
 
@@ -214,9 +214,9 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**War Caster: Concentration**](https://bg3.wiki/wiki/War_Caster:_Concentration)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) to maintain [Concentration](https://bg3.wiki/wiki/Concentration) on a spell.
-- [**War Caster: Opportunity Spell**](https://bg3.wiki/wiki/War_Caster:_Opportunity_Spell)You can also use a [reaction](https://bg3.wiki/wiki/Reaction) to cast [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) at a target moving out of melee range.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**War Caster: Concentration**](../features/passive/war-caster-concentration.md)You have [Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) to maintain [Concentration](../core-rules/concentration.md) on a spell.
+- [**War Caster: Opportunity Spell**](../features/passive/war-caster-opportunity-spell.md)You can also use a [reaction](../core-rules/resources.md) to cast [Shocking Grasp](../spells/level-0/shocking-grasp.md) at a target moving out of melee range.
 
 ## Technical
 
@@ -240,71 +240,71 @@ Female
 
 `BG_Guard`
 
-**Wanda Tullermoor** is a [human](https://bg3.wiki/wiki/Human) [wizard](https://bg3.wiki/wiki/Wizard) and ally of [Counsellor Florrick](https://bg3.wiki/wiki/Florrick). She is part of the retinue which confronts the party after [Wyll](https://bg3.wiki/wiki/Wyll) breaks his pact with [Mizora](https://bg3.wiki/wiki/Mizora).
+**Wanda Tullermoor** is a [human](../races/human.md) [wizard](../classes/wizard.md) and ally of [Counsellor Florrick](florrick.md). She is part of the retinue which confronts the party after [Wyll](wyll.md) breaks his pact with [Mizora](mizora.md).
 
 ## Involvement
 
-After Wyll breaks his pact his Mizora during [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers) and forsakes his father, Mizora manipulates Counsellor Florrick (or her replacement, [Cordula Eltan](https://bg3.wiki/wiki/Cordula_Eltan)) into believing Wyll intentionally killed his father [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard); this subsequently results in Wanda Tullermoor and the rest of the retinue under Florrick approaching and confronting the party the next time they are in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+After Wyll breaks his pact his Mizora during [The Blade of Frontiers](../quests/the-blade-of-frontiers.md) and forsakes his father, Mizora manipulates Counsellor Florrick (or her replacement, [Cordula Eltan](cordula-eltan.md)) into believing Wyll intentionally killed his father [Ulder Ravengard](ulder-ravengard.md); this subsequently results in Wanda Tullermoor and the rest of the retinue under Florrick approaching and confronting the party the next time they are in the [Lower City](../locations/lower-city.md).
 
-A party member can then convince Florrick (or Eltan) to stand down through dialogue checks, and receive the [The Legend of Ansur](https://bg3.wiki/wiki/The_Legend_of_Ansur). Failing any of the checks results, or attacking the retinue, turns Wanda and the rest hostile.
+A party member can then convince Florrick (or Eltan) to stand down through dialogue checks, and receive the [The Legend of Ansur](../items/books/the-legend-of-ansur.md). Failing any of the checks results, or attacking the retinue, turns Wanda and the rest hostile.
 
 ## Combat
 
 ### Attacks and actions
 
-[Conjure Elemental: Water Elemental](https://bg3.wiki/wiki/Conjure_Elemental:_Water_Elemental) (Action + Level 5 Spell Slot)
+[Conjure Elemental: Water Elemental](../spells/level-5/conjure-elemental-water-elemental.md) (Action + Level 5 Spell Slot)
 
-The water elemental can use [Winter's Breath](https://bg3.wiki/wiki/Winter%27s_Breath), [Slam](https://bg3.wiki/wiki/Slam_(Water_Elemental)), and can mete out cold punishment upon foes with its fists.
+The water elemental can use [Winter's Breath](../features/actions/winters-breath.md), [Slam](../features/actions/slam-water-elemental.md), and can mete out cold punishment upon foes with its fists.
 
 - Range: 18 m (60 ft)
 
-[Counterspell](https://bg3.wiki/wiki/Counterspell) (Reaction + Level 3 Spell Slot)
+[Counterspell](../spells/level-3/counterspell.md) (Reaction + Level 3 Spell Slot)
 
 Try to stop a spell being cast.
 
-If it is higher level than the spell slot you used to Counterspell, you must make a [check](https://bg3.wiki/wiki/Ability_Check) using your spellcasting ability*[[See: Bugs](https://bg3.wiki/wiki/Counterspell#Bugs)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
+If it is higher level than the spell slot you used to Counterspell, you must make a [check](../core-rules/abilities.md) using your spellcasting ability*[[See: Bugs](../spells/level-3/counterspell.md)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-[Ice Storm](https://bg3.wiki/wiki/Ice_Storm) (Action + Level 4 Spell Slot)
+[Ice Storm](../spells/level-4/ice-storm.md) (Action + Level 4 Spell Slot)
 
-Impel a storm of hail and ice to crash from the sky, covering the ground and striking all objects and creatures within range, dealing [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) and [Cold](https://bg3.wiki/wiki/Cold) damage. It also creates an [Ice](https://bg3.wiki/wiki/Ice) surface that lasts 2 turns.
+Impel a storm of hail and ice to crash from the sky, covering the ground and striking all objects and creatures within range, dealing [Bludgeoning](../core-rules/damage-types/bludgeoning.md) and [Cold](../core-rules/damage-types/cold.md) damage. It also creates an [Ice](../core-rules/surfaces/ice.md) surface that lasts 2 turns.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
-[Invisibility](https://bg3.wiki/wiki/Invisibility_(spell)) (Action + Level 2 Spell Slot)
+[Invisibility](../spells/level-2/invisibility-spell.md) (Action + Level 2 Spell Slot)
 
-Touch a creature to turn it [Invisible](https://bg3.wiki/wiki/Invisible). Attacks against it have [Disadvantage](https://bg3.wiki/wiki/Disadvantage). It attacks with [Advantage](https://bg3.wiki/wiki/Advantage).
+Touch a creature to turn it [Invisible](../conditions/invisible.md). Attacks against it have [Disadvantage](../core-rules/advantage.md). It attacks with [Advantage](../core-rules/advantage.md).
 
-[Invisibility](https://bg3.wiki/wiki/Invisible_(condition)) ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged.*[[See Notes](https://bg3.wiki/wiki/Invisibility_(spell)#Notes)]*
+[Invisibility](../conditions/invisible.md) ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged.*[[See Notes](../spells/level-2/invisibility-spell.md)]*
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
 ### Allies
 
-- [Cordula Eltan](https://bg3.wiki/wiki/Cordula_Eltan) or [Counsellor Florrick](https://bg3.wiki/wiki/Florrick)
-- [Pollo the Muscle](https://bg3.wiki/wiki/Pollo_the_Muscle)
+- [Cordula Eltan](cordula-eltan.md) or [Counsellor Florrick](florrick.md)
+- [Pollo the Muscle](pollo-the-muscle.md)
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
-- [Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)
+- [Potion of Greater Healing](../items/consumables/potion-of-greater-healing.md)
 
 ## Related quests
 
-- [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers)
+- [The Blade of Frontiers](../quests/the-blade-of-frontiers.md)

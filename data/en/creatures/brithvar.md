@@ -38,7 +38,7 @@ Male
 
 ### Faction
 
-[Clan Flameshade](https://bg3.wiki/wiki/Clan_Flameshade)
+[Clan Flameshade](../lore/clan-flameshade.md)
 
 ## Stats
 
@@ -123,7 +123,7 @@ Male
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
@@ -183,7 +183,7 @@ Male
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
@@ -243,7 +243,7 @@ Male
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
@@ -278,13 +278,13 @@ Male
 
 ### Act One
 
-Brithvar is discussing events with his lieutenant [Kur](https://bg3.wiki/wiki/Kur) at the duergar encampment in [Grymforge](../locations/grymforge.md) at X: -624 Y: 355. Like many duergar at Grymforge, Brithvar holds no loyalty towards the Absolute and resents Nere for withholding their promised payment.
+Brithvar is discussing events with his lieutenant [Kur](kur.md) at the duergar encampment in [Grymforge](../locations/grymforge.md) at X: -624 Y: 355. Like many duergar at Grymforge, Brithvar holds no loyalty towards the Absolute and resents Nere for withholding their promised payment.
 
-While initially suspicious of the player character, as his ability as a duergar to detect [Illithid](../races/mind-flayer.md) presences makes him believe they are a [True Soul](../unsorted/absolute.md), he can be convinced otherwise and talked into leading a mutiny against Nere through advancing [Blind the Absolute](https://bg3.wiki/wiki/Blind_the_Absolute), causing half the duergar to fight against Nere if the [drow](../races/drow.md) is freed.
+While initially suspicious of the player character, as his ability as a duergar to detect [Illithid](../races/mind-flayer.md) presences makes him believe they are a [True Soul](../unsorted/absolute.md), he can be convinced otherwise and talked into leading a mutiny against Nere through advancing [Blind the Absolute](../quests/blind-the-absolute.md), causing half the duergar to fight against Nere if the [drow](../races/drow.md) is freed.
 
 If the party convinced Brithvar to act against Nere, characters with the [Criminal](../backgrounds/criminal.md) are awarded with the [Perfect Cut](../backgrounds/criminal.md) inspiration after Nere and the duergar Absolutists are defeated, and the issue with the captive gnomes is resolved.
 
-If Brithvar dies in the fight, a replacement character [Kirgrath](https://bg3.wiki/wiki/Kirgrath) takes his place to tie up all related quests.
+If Brithvar dies in the fight, a replacement character [Kirgrath](kirgrath.md) takes his place to tie up all related quests.
 
 After leaving the area or taking a long rest, he and the surviving duergar leave Grymforge before [Absolute](../unsorted/absolute.md) reinforcements arrive. He can be persuaded or intimidated into leaving the enslaved deep gnomes behind, allowing them to return to [Baldur's Gate](../locations/baldurs-gate.md).[1]
 
@@ -319,8 +319,8 @@ The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md
 ### Loot
 
 - [Deep Delver](../equipment/weapons/deep-delver.md)
-- [Elder's Journal](https://bg3.wiki/wiki/Elder's_Journal)
-- [Hammer](https://bg3.wiki/wiki/Hammer)
+- [Elder's Journal](../items/books/elders-journal.md)
+- [Hammer](../items/other/hammer.md)
 - [Javelin](../equipment/weapons/javelin.md) - 2x (if unused)
 - [Potion of Healing](../items/consumables/potion-of-healing.md) (if unused)
 - [Ring Mail Armour](../equipment/armour/ring-mail-armour.md)
@@ -385,15 +385,15 @@ The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md
 
 ## Related literature
 
-- [Elder's Journal](https://bg3.wiki/wiki/Elder's_Journal)
+- [Elder's Journal](../items/books/elders-journal.md)
 
 ## Related quests
 
-- [Blind the Absolute](https://bg3.wiki/wiki/Blind_the_Absolute)
-- [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere's_Head)
+- [Blind the Absolute](../quests/blind-the-absolute.md)
+- [Deliver Nere's Head](../quests/deliver-neres-head.md)
 - [Free True Soul Nere](../quests/free-true-soul-nere.md)
 - [Rescue the Gnomes in Moonrise Towers](https://bg3.wiki/wiki/Rescue_the_Gnomes_in_Moonrise_Towers)
-- [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes)
+- [Save the Grymforge Gnomes](../quests/save-the-grymforge-gnomes.md)
 
 ## Notes and references
 

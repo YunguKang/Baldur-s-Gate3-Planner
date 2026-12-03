@@ -30,7 +30,7 @@ Tiny
 
 ### Type
 
-[Construct](https://bg3.wiki/wiki/Construct)
+[Construct](construct.md)
 
 ### Race
 
@@ -78,7 +78,7 @@ Construct
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -94,23 +94,23 @@ Construct
 
 `CheeseWheel_Polymorph`
 
-The **Cheese Wheel** is a special "creature" in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3) that the player can be transformed into by [Akabi](https://bg3.wiki/wiki/Akabi) using [Careful What You Wish For](https://bg3.wiki/wiki/Careful_What_You_Wish_For).
+The **Cheese Wheel** is a special "creature" in [Baldur's Gate 3](../meta/baldurs-gate-3.md) that the player can be transformed into by [Akabi](akabi.md) using [Careful What You Wish For](../spells/level-4/careful-what-you-wish-for.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Cheesy Smell](https://bg3.wiki/wiki/Cheesy_Smell) (Action)
+[Cheesy Smell](../spells/level-3/cheesy-smell.md) (Action)
 
 Create a cloud of gas so pungent it prevents creatures within it from taking actions.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 
-[Jump](https://bg3.wiki/wiki/Jump) (Bonus Action + Movement Speed)
+[Jump](../features/actions/jump.md) (Bonus Action + Movement Speed)
 
 Jump to a destination.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how far you can jump.
+Your [Strength](../core-rules/abilities/strength.md) affects how far you can jump.
 
 - Range: 4.5 m (15 ft)

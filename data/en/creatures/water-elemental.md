@@ -152,28 +152,28 @@ wiki_categories:
 
 ## Involvement
 
-Water Elementals can be summoned via the spell [Conjure Elemental](../spells/level-5/conjure-elemental.md). They are also found in the [Sorcerous Sundries](../locations/sorcerous-sundries.md) and [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway).
+Water Elementals can be summoned via the spell [Conjure Elemental](../spells/level-5/conjure-elemental.md). They are also found in the [Sorcerous Sundries](../locations/sorcerous-sundries.md) and [The Wyrmway](../locations/the-wyrmway.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Slam](https://bg3.wiki/wiki/Slam_(Water_Elemental)) (Action)
+[Slam](../features/actions/slam-water-elemental.md) (Action)
 
 Slam into a foe and create a puddle of water around the impact site.
 
 - Melee: 1.5 m (5 ft)
 - AoE: 1 m (3 ft) Radius
 
-[Winter's Breath](https://bg3.wiki/wiki/Winter's_Breath) (Action)
+[Winter's Breath](../features/actions/winters-breath.md) (Action)
 
-Exhale a freezing torrent of ice. [Burning](../conditions/burning.md) creatures undergo rapid cooling and become [Brittle](https://bg3.wiki/wiki/Brittle). Has no effect on inanimate objects.
+Exhale a freezing torrent of ice. [Burning](../conditions/burning.md) creatures undergo rapid cooling and become [Brittle](../conditions/brittle.md). Has no effect on inanimate objects.
 
 - [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 6 m (20 ft) Cone
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Water_Elemental)) (Action)
+[Multiattack](../features/actions/multiattack-water-elemental.md) (Action)
 
 Descend on a creature to buffet it with your hardy aqueous fists.
 
@@ -182,7 +182,7 @@ Descend on a creature to buffet it with your hardy aqueous fists.
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)
+[Elemental Warp](../features/actions/elemental-warp.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 

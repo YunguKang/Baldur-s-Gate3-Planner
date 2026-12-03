@@ -47,11 +47,11 @@ Medium
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Cat](https://bg3.wiki/wiki/Cat)
+[Cat](../races/cat.md)
 
 - Balanced
 - Explorer
@@ -148,12 +148,12 @@ Medium
 |---|---|---|---|---|---|
 | -5 | -5 | -5 | -5 | -5 | -5 |
 
-## Resistances [(info)](https://bg3.wiki/wiki/Resistances)
+## Resistances [(info)](../core-rules/resistances.md)
 
-The **Cat (Minor Illusion)** is a [cat](https://bg3.wiki/wiki/Cat) summoned via the spell [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion).
+The **Cat (Minor Illusion)** is a [cat](../races/cat.md) summoned via the spell [Minor Illusion](../spells/level-0/minor-illusion.md).
 
 ## Involvement
 
-The cat is an illusion cast via the spell [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion) and lasts 10 turns. When cast outside of combat, it causes most NPCs to walk towards the illusion and surround it. During combat, it causes enemies to turn towards the illusion.
+The cat is an illusion cast via the spell [Minor Illusion](../spells/level-0/minor-illusion.md) and lasts 10 turns. When cast outside of combat, it causes most NPCs to walk towards the illusion and surround it. During combat, it causes enemies to turn towards the illusion.
 
 The illusion activates traps if placed on top of them and if placed on top of a vent, the illusion prevents gas from coming out, just as if a physical item were placed there.

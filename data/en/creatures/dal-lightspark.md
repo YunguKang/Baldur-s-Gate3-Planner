@@ -45,29 +45,29 @@ Male
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -121,13 +121,13 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -177,13 +177,13 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -233,13 +233,13 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -259,17 +259,17 @@ Male
 
 `SCL_HarpersDuty_Body1`
 
-**Harper Lightspark**[1] is a dead [gold dwarven](https://bg3.wiki/wiki/Gold_dwarf) [Harper](https://bg3.wiki/wiki/Harper) whose corpse is in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) at X: 92 Y: 107, close to [He Who Was](https://bg3.wiki/wiki/He_Who_Was). He, and two other Harpers,[2] went on an expedition to scout the boundaries of the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse), before eventually getting lost and succumbing to it before they could make it back to the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn).
+**Harper Lightspark**[1] is a dead [gold dwarven](../races/dwarf.md) [Harper](https://bg3.wiki/wiki/Harper) whose corpse is in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) at X: 92 Y: 107, close to [He Who Was](he-who-was.md). He, and two other Harpers,[2] went on an expedition to scout the boundaries of the [Shadow Curse](../lore/shadow-curse.md), before eventually getting lost and succumbing to it before they could make it back to the [Last Light Inn](../locations/last-light-inn.md).
 
 ## History
 
 ### Scouting Expedition
 
-Lightspark, along with two other [Harpers](https://bg3.wiki/wiki/Harpers), went on to scout the hills east of the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) in an attempt to find the borders of the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse), discovering an abandoned house just east of the inn at (X: 33 Y: 145) and an eery [ruined home](https://bg3.wiki/wiki/House_in_Deep_Shadows) on a nearby hillock.
+Lightspark, along with two other [Harpers](../lore/harpers.md), went on to scout the hills east of the [Last Light Inn](../locations/last-light-inn.md) in an attempt to find the borders of the [Shadow Curse](../lore/shadow-curse.md), discovering an abandoned house just east of the inn at (X: 33 Y: 145) and an eery [ruined home](../locations/house-in-deep-shadows.md) on a nearby hillock.
 
-One of the Harpers he was with mentioned hearing a [child's](https://bg3.wiki/wiki/Oliver) laughter from the ruined home, and observing [Githyanki](https://bg3.wiki/wiki/Githyanki) warriors approaching the house, to which Lightspark noted incredulously in his journal that he hoped his fellow scout was imagining things.[3]
+One of the Harpers he was with mentioned hearing a [child's](oliver.md) laughter from the ruined home, and observing [Githyanki](../races/githyanki.md) warriors approaching the house, to which Lightspark noted incredulously in his journal that he hoped his fellow scout was imagining things.[3]
 
-However, Lightspark and his scouting party eventually fall prey to the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse) before bringing the [Harper Journal](https://bg3.wiki/wiki/Harper_Journal) back to the Inn.
+However, Lightspark and his scouting party eventually fall prey to the [Shadow Curse](../lore/shadow-curse.md) before bringing the [Harper Journal](../items/books/harper-journal.md) back to the Inn.
 
 ## Speak with Dead
 
@@ -300,17 +300,17 @@ However, Lightspark and his scouting party eventually fall prey to the [Shadow C
 
 ## Loot
 
-- [Arrow of Fire](https://bg3.wiki/wiki/Arrow_of_Fire)
-- [Harper Journal](https://bg3.wiki/wiki/Harper_Journal)
+- [Arrow of Fire](../items/consumables/arrow-of-fire.md)
+- [Harper Journal](../items/books/harper-journal.md)
 - *Spoiled Food*
 
 ## Related literature
 
-- [Harper Journal](https://bg3.wiki/wiki/Harper_Journal)
+- [Harper Journal](../items/books/harper-journal.md)
 
 ## Notes and references
 
-1. ↑ His full name is revealed when spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead)[[File:{{{icon}}}|20x20px|link=Speak with Dead|alt=Speak with Dead|class=bg3wiki-icon]] [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
-2. ↑ Two other Dead Harpers are next to Lightspark's body. Lightspark, and his two other Harper scouts, are the only dead level 5 Harpers in Act Two. [Lassandra](https://bg3.wiki/wiki/Lassandra), [Karrow](https://bg3.wiki/wiki/Karrow), [Meygan](https://bg3.wiki/wiki/Meygan), and [Yonas](https://bg3.wiki/wiki/Yonas), are the only other level 5 Harpers in the game, although they are alive.
-3. ↑ [*Harper Journal*](https://bg3.wiki/wiki/Harper_Journal)
+1. ↑ His full name is revealed when spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md)[[File:{{{icon}}}|20x20px|link=Speak with Dead|alt=Speak with Dead|class=bg3wiki-icon]] [Speak with Dead](../spells/level-3/speak-with-dead.md).
+2. ↑ Two other Dead Harpers are next to Lightspark's body. Lightspark, and his two other Harper scouts, are the only dead level 5 Harpers in Act Two. [Lassandra](lassandra.md), [Karrow](karrow.md), [Meygan](meygan.md), and [Yonas](yonas.md), are the only other level 5 Harpers in the game, although they are alive.
+3. ↑ [*Harper Journal*](../items/books/harper-journal.md)
 4. ↑ Dialogue file: [Act2/Shadowland/SCL_HarpersDuty_DeadHarper](https://dialog.moxifer.com/dialog/Act2/Shadowland/SCL_HarpersDuty_DeadHarper.html)

@@ -36,21 +36,21 @@ Female
 
 ### Family
 
-[Asumi](https://bg3.wiki/wiki/Asumi) *(mother)*
+[Asumi](asumi.md) *(mother)*
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -104,7 +104,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -154,7 +154,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -204,7 +204,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -224,15 +224,15 @@ Female
 
 `BG_Child`
 
-**Becca** is a [human](https://bg3.wiki/wiki/Human) child. He is visiting the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Becca** is a [human](../races/human.md) child. He is visiting the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md) in [Act Three](../quests/acts/act-three.md).
 
-> “ No, no, we can't go! I want to see [Dribbles](https://bg3.wiki/wiki/Dribbles)! „
+> “ No, no, we can't go! I want to see [Dribbles](dribbles.md)! „
 
 — Becca
 
 ## Involvement
 
-Becca is visiting the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington) together with her mother [Asumi](https://bg3.wiki/wiki/Asumi). She is watching the beasts [Crimson](https://bg3.wiki/wiki/Crimson) and [Shadow-Whiskers](https://bg3.wiki/wiki/Shadow-Whiskers) while waiting for [Dribbles'](https://bg3.wiki/wiki/Dribbles) next performance.
+Becca is visiting the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md) together with her mother [Asumi](asumi.md). She is watching the beasts [Crimson](crimson.md) and [Shadow-Whiskers](shadow-whiskers.md) while waiting for [Dribbles'](dribbles.md) next performance.
 
 ## Idle banter
 

@@ -39,15 +39,15 @@ Female
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -97,7 +97,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -143,7 +143,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -189,7 +189,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -213,7 +213,7 @@ Female
 
 `None`
 
-**Cyrella** leads two other children into [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Cyrella** leads two other children into [Bloomridge Park](../locations/bloomridge-park.md) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Waaaah! Waaah! I'm Skip, and I'm a little baaaabyyyyy. „
 
@@ -223,7 +223,7 @@ Female
 
 ### Act Three
 
-Cyrella, [Skip](https://bg3.wiki/wiki/Skip), and [Tam](https://bg3.wiki/wiki/Tam) are three children who appear in Bloomridge Park after the [Bhaal cultist](https://bg3.wiki/wiki/Bhaal#Cult_of_Bhaal) attack. Cyrella teases Skip for feeling wary and claims that their brother thwarted the attack in the park, regardless of the party's intervention.
+Cyrella, [Skip](skip.md), and [Tam](tam.md) are three children who appear in Bloomridge Park after the [Bhaal cultist](bhaal.md) attack. Cyrella teases Skip for feeling wary and claims that their brother thwarted the attack in the park, regardless of the party's intervention.
 
 ## Idle banter
 

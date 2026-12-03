@@ -41,7 +41,7 @@ Morninglord<br>Bringer of the Dawn
 
 > “ 'Twas only a moment, but my shining adherents, what a moment it was. The entire riverbank aflame with a soothing radiance - the same rosy light of a summer dawn. I could practically hear his morning song bouncing between the valley walls. „
 
-— [His Holy Blood, Vol. 2, Paladin Vaseid](https://bg3.wiki/wiki/His_Holy_Blood,_Vol._2,_Paladin_Vaseid)
+— [His Holy Blood, Vol. 2, Paladin Vaseid](../items/books/his-holy-blood-vol-2-paladin-vaseid.md)
 
 ## Overview
 
@@ -58,33 +58,33 @@ The Morninglord is the god of the dawn and spring, of birth and beginnings. He i
 - [Ceremonial Longsword](../equipment/weapons/ceremonial-longsword.md)
 - [Ceremonial Mace](../equipment/weapons/ceremonial-mace.md)
 - [Ceremonial Warhammer](../equipment/weapons/ceremonial-warhammer.md)
-- [Dawnmaster's Crest](https://bg3.wiki/wiki/Dawnmaster's_Crest)
+- [Dawnmaster's Crest](../items/other/dawnmasters-crest.md)
 - [Holy Lance Helm](../equipment/headwear/holy-lance-helm.md)
 - [Sentient Amulet](../disambiguation/sentient-amulet.md)
 - [The Blood of Lathander](../equipment/weapons/the-blood-of-lathander.md)
 
 ## Related literature
 
-- [Bloodied Note](https://bg3.wiki/wiki/Bloodied_Note)
-- [Dusty Prayerbook](https://bg3.wiki/wiki/Dusty_Prayerbook)
-- [Guestbook of Rosymorn Abbey](https://bg3.wiki/wiki/Guestbook_of_Rosymorn_Abbey)
-- [His Holy Blood, Vol. 1, Dawnmaster Dovaer](https://bg3.wiki/wiki/His_Holy_Blood,_Vol._1,_Dawnmaster_Dovaer)
-- [His Holy Blood, Vol. 2, Paladin Vaseid](https://bg3.wiki/wiki/His_Holy_Blood,_Vol._2,_Paladin_Vaseid)
-- [His Holy Blood, Vol. 3, Dawnmaster Vaseid](https://bg3.wiki/wiki/His_Holy_Blood,_Vol._3,_Dawnmaster_Vaseid)
-- [Household Prayer](https://bg3.wiki/wiki/Household_Prayer)
-- [Journal of a Novice Monk](https://bg3.wiki/wiki/Journal_of_a_Novice_Monk)
-- [Last Notes of a Monk](https://bg3.wiki/wiki/Last_Notes_of_a_Monk)
-- [Letter of Apology](https://bg3.wiki/wiki/Letter_of_Apology)
-- [Log of Visitors to Rosymorn Monastery](https://bg3.wiki/wiki/Log_of_Visitors_to_Rosymorn_Monastery)
-- [Mantras and Meditations of the Sun Soul](https://bg3.wiki/wiki/Mantras_and_Meditations_of_the_Sun_Soul)
-- [Memoirs, Vol 1, Sister Clarwen](https://bg3.wiki/wiki/Memoirs,_Vol_1,_Sister_Clarwen)
-- [Observations on the Shadow Curse](https://bg3.wiki/wiki/Observations_on_the_Shadow_Curse)
-- [Pilgrim's Prayer (Harrison)](https://bg3.wiki/wiki/Pilgrim's_Prayer_(Harrison))
-- [Pilgrim's Prayer (Woman)](https://bg3.wiki/wiki/Pilgrim's_Prayer_(Woman))
-- [Prayer to Lathander](https://bg3.wiki/wiki/Prayer_to_Lathander)
-- [Record of Complaints](https://bg3.wiki/wiki/Record_of_Complaints)
-- [The Parables of Dawnmaster Vaseid](https://bg3.wiki/wiki/The_Parables_of_Dawnmaster_Vaseid)
-- [Winery Records](https://bg3.wiki/wiki/Winery_Records)
+- [Bloodied Note](../items/books/bloodied-note.md)
+- [Dusty Prayerbook](../items/books/dusty-prayerbook.md)
+- [Guestbook of Rosymorn Abbey](../items/books/guestbook-of-rosymorn-abbey.md)
+- [His Holy Blood, Vol. 1, Dawnmaster Dovaer](../items/books/his-holy-blood-vol-1-dawnmaster-dovaer.md)
+- [His Holy Blood, Vol. 2, Paladin Vaseid](../items/books/his-holy-blood-vol-2-paladin-vaseid.md)
+- [His Holy Blood, Vol. 3, Dawnmaster Vaseid](../items/books/his-holy-blood-vol-3-dawnmaster-vaseid.md)
+- [Household Prayer](../items/books/household-prayer.md)
+- [Journal of a Novice Monk](../items/books/journal-of-a-novice-monk.md)
+- [Last Notes of a Monk](../items/books/last-notes-of-a-monk.md)
+- [Letter of Apology](../items/books/letter-of-apology.md)
+- [Log of Visitors to Rosymorn Monastery](../items/books/log-of-visitors-to-rosymorn-monastery.md)
+- [Mantras and Meditations of the Sun Soul](../items/books/mantras-and-meditations-of-the-sun-soul.md)
+- [Memoirs, Vol 1, Sister Clarwen](../items/books/memoirs-vol-1-sister-clarwen.md)
+- [Observations on the Shadow Curse](../items/books/observations-on-the-shadow-curse.md)
+- [Pilgrim's Prayer (Harrison)](../items/books/pilgrims-prayer-harrison.md)
+- [Pilgrim's Prayer (Woman)](../items/books/pilgrims-prayer-woman.md)
+- [Prayer to Lathander](../items/books/prayer-to-lathander.md)
+- [Record of Complaints](../items/books/record-of-complaints.md)
+- [The Parables of Dawnmaster Vaseid](../items/books/the-parables-of-dawnmaster-vaseid.md)
+- [Winery Records](../items/books/winery-records.md)
 
 ## Related locations
 

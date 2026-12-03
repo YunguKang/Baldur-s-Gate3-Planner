@@ -35,21 +35,21 @@ Male
 
 ### Faction
 
-[Church of Umberlee](https://bg3.wiki/wiki/Umberlee)
+[Church of Umberlee](umberlee.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -107,13 +107,13 @@ Male
 
 ## Conditions
 
-- [**Bless**](https://bg3.wiki/wiki/Bless_(condition))Has +1d4 bonus to [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws)
+- [**Bless**](../conditions/bless-condition.md)Has +1d4 bonus to [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -163,13 +163,13 @@ Male
 
 ## Conditions
 
-- [**Bless**](https://bg3.wiki/wiki/Bless_(condition))Has +1d4 bonus to [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws)
+- [**Bless**](../conditions/bless-condition.md)Has +1d4 bonus to [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -219,13 +219,13 @@ Male
 
 ## Conditions
 
-- [**Bless**](https://bg3.wiki/wiki/Bless_(condition))Has +1d4 bonus to [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws)
+- [**Bless**](../conditions/bless-condition.md)Has +1d4 bonus to [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -249,7 +249,7 @@ Male
 
 `BG_Commoner`
 
-**Doctor Fairwise** is a [high half-elf](https://bg3.wiki/wiki/High_half-elf) follower of [Umberlee](https://bg3.wiki/wiki/Umberlee), in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Doctor Fairwise** is a [high half-elf](https://bg3.wiki/wiki/High_half-elf) follower of [Umberlee](umberlee.md), in [Act Three](../quests/acts/act-three.md).
 
 > “ Not sure what kind of offering you'd make to keep a giant beast at bay - a bit more than just gold, probably. „
 
@@ -259,8 +259,8 @@ Male
 
 ### Act Three
 
-Doctor Fairwise is near the donation chest in the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House). He is donating in hopes of keeping a sea beast at bay.
+Doctor Fairwise is near the donation chest in the [Water Queen's House](../locations/water-queens-house.md). He is donating in hopes of keeping a sea beast at bay.
 
 ## Related literature
 
-- [Got the Shivering Fantods](https://bg3.wiki/wiki/Got_the_Shivering_Fantods)
+- [Got the Shivering Fantods](../items/books/got-the-shivering-fantods.md)

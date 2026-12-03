@@ -37,11 +37,11 @@ Finally, as most constructs are not sentient, mental effects like [Charmed](../c
 
 — In-game racial description
 
-Adamantine golems are enormous, nearly indestructible golems constructed from pure [adamantine](../disambiguation/adamantine.md). Nearly any attack against the solid adamantine structure of the golem will deflect harmlessly. To damage a golem, its adamantine structure must be softened first by [Superheating](https://bg3.wiki/wiki/Superheated) it.
+Adamantine golems are enormous, nearly indestructible golems constructed from pure [adamantine](../disambiguation/adamantine.md). Nearly any attack against the solid adamantine structure of the golem will deflect harmlessly. To damage a golem, its adamantine structure must be softened first by [Superheating](../conditions/superheated.md) it.
 
 **Adamantine golems in Baldur's Gate 3**
 
-- [Grym](https://bg3.wiki/wiki/Grym)
+- [Grym](grym.md)
 
 ### Animated armour
 
@@ -55,10 +55,10 @@ Animated armours are minimally intelligent and capable of following only simple 
 
 **Animated armours in Baldur's Gate 3**
 
-- [Animated Armour](https://bg3.wiki/wiki/Animated_Armour_(creature))
-- [Hollow Armour](https://bg3.wiki/wiki/Hollow_Armour)
-- [Klank](https://bg3.wiki/wiki/Klank)
-- [Krank](https://bg3.wiki/wiki/Krank)
+- [Animated Armour](animated-armour-creature.md)
+- [Hollow Armour](hollow-armour.md)
+- [Klank](klank.md)
+- [Krank](krank.md)
 
 ### Automaton
 
@@ -72,11 +72,11 @@ Automatons are clockwork mechanical constructions designed to resemble humanoids
 
 **Automatons in Baldur's Gate 3**
 
-- [Bernard](https://bg3.wiki/wiki/Bernard)
+- [Bernard](bernard.md)
 
 ### Flesh golem
 
-> Main articles: [Flesh golem](https://bg3.wiki/wiki/Flesh_golem) and [Flesh golem](https://forgottenrealms.fandom.com/wiki/Flesh_golem) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Flesh golem](../races/flesh-golem.md) and [Flesh golem](https://forgottenrealms.fandom.com/wiki/Flesh_golem) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ The powerful enchantments that have stitched together this assortment of body parts have imbued it with both a strong defence and formidable strength. „
 
@@ -86,11 +86,11 @@ Flesh golems are assembled by stitching together disparate body parts from diffe
 
 **Flesh golems in Baldur's Gate 3**
 
-- [Flesh](https://bg3.wiki/wiki/Flesh)
+- [Flesh](flesh.md)
 
 ### Scrying eye
 
-> Main articles: [Scrying eye](https://bg3.wiki/wiki/Scrying_eye) and [Scrying eye](https://forgottenrealms.fandom.com/wiki/Scrying_eye) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
+> Main articles: [Scrying eye](../races/scrying-eye.md) and [Scrying eye](https://forgottenrealms.fandom.com/wiki/Scrying_eye) on the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page)
 
 > “ These levitating eyes transmit all that they see to the one who created them. „
 
@@ -100,7 +100,7 @@ The leaders of the [Cult of the Absolute](../unsorted/absolute.md) frequently us
 
 **Scrying eyes in Baldur's Gate 3**
 
-- [Scrying Eye (creature)](https://bg3.wiki/wiki/Scrying_Eye_(creature))
+- [Scrying Eye (creature)](scrying-eye-creature.md)
 
 ### Steel watcher
 
@@ -116,61 +116,61 @@ The design of the Steel Watchers was based on a [Gondian](https://bg3.wiki/wiki/
 
 **Steel Watchers in Baldur's Gate 3**
 
-- [Hellfire Watcher](https://bg3.wiki/wiki/Hellfire_Watcher)
-- [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature))
-- [Steel Watcher Titan](https://bg3.wiki/wiki/Steel_Watcher_Titan)
+- [Hellfire Watcher](hellfire-watcher.md)
+- [Steel Watcher](steel-watcher-creature.md)
+- [Steel Watcher Titan](steel-watcher-titan.md)
 
 ### Other
 
-- [Arcane Cannon](https://bg3.wiki/wiki/Arcane_Cannon)
+- [Arcane Cannon](arcane-cannon.md)
 - [Arcane Turret](arcane-turret.md)
-- [Blast Cannon](https://bg3.wiki/wiki/Blast_Cannon)
-- [Cheese Wheel](https://bg3.wiki/wiki/Cheese_Wheel)
-- [Doggy](https://bg3.wiki/wiki/Doggy)
+- [Blast Cannon](blast-cannon.md)
+- [Cheese Wheel](cheese-wheel.md)
+- [Doggy](doggy.md)
 - [Elminster](elminster.md) as a [simulacrum](https://forgottenrealms.fandom.com/wiki/simulacrum)
 - [Guardian of Faith (creature)](guardian-of-faith-creature.md)
 - [Manifestation of Tyranny](manifestation-of-tyranny.md)
 - [Ptaris' Mental Image](ptaris-mental-image.md)
-- [Spiritual Weapon](https://bg3.wiki/wiki/Spiritual_Weapon_(greataxe))
+- [Spiritual Weapon](spiritual-weapon-greataxe.md)
 
 #### Animated objects
 
-- [Amaps' Memoirs](https://bg3.wiki/wiki/Amaps'_Memoirs), [Stedd's Virtues of Unions](https://bg3.wiki/wiki/Stedd's_Virtues_of_Unions), and [Suelto's Ethics of War](https://bg3.wiki/wiki/Suelto's_Ethics_of_War) as [animated objects](https://forgottenrealms.fandom.com/wiki/Animated_object) in [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway).
+- [Amaps' Memoirs](../items/books/amaps-memoirs.md), [Stedd's Virtues of Unions](../items/books/stedds-virtues-of-unions.md), and [Suelto's Ethics of War](../items/books/sueltos-ethics-of-war.md) as [animated objects](https://forgottenrealms.fandom.com/wiki/Animated_object) in [The Wyrmway](../locations/the-wyrmway.md).
 
 ## Related items
 
-- [Arrow of Construct Slaying](https://bg3.wiki/wiki/Arrow_of_Construct_Slaying) - Consumable arrow that deals double damage against construct targets.
-- [Gloves of the Automaton](https://bg3.wiki/wiki/Gloves_of_the_Automaton) - After activating [Circuitry Interface](https://bg3.wiki/wiki/Circuitry_Interface), the wearer is considered to be a construct for 10 turns.
+- [Arrow of Construct Slaying](../items/consumables/arrow-of-construct-slaying.md) - Consumable arrow that deals double damage against construct targets.
+- [Gloves of the Automaton](../equipment/handwear/gloves-of-the-automaton.md) - After activating [Circuitry Interface](../features/actions/circuitry-interface.md), the wearer is considered to be a construct for 10 turns.
 - [Light of Creation](../equipment/weapons/light-of-creation.md) - Non-construct wielders have a chance of being [Stunned](../conditions/stunned.md) when attacking with this weapon.
-- [Resonance Stone](../unsorted/resonance-stone.md) does not affect constructs
+- [Resonance Stone](../items/other/resonance-stone.md) does not affect constructs
 - [Sword of Life Stealing](../equipment/weapons/sword-of-life-stealing.md) does not work against constructs
-- [Summon Golem Bell](https://bg3.wiki/wiki/Summon_Golem_Bell) - Summon the flesh golem [Flesh](https://bg3.wiki/wiki/Flesh) while inside the [Gauntlet of Shar](../locations/gauntlet-of-shar.md).
+- [Summon Golem Bell](../items/other/summon-golem-bell.md) - Summon the flesh golem [Flesh](flesh.md) while inside the [Gauntlet of Shar](../locations/gauntlet-of-shar.md).
 
 ## Related spells and abilities
 
-- [Ascendant Bite](../features/actions/ascendant-bite.md), [Bite (Mother's Loathing)](https://bg3.wiki/wiki/Bite_(Mother's_Loathing)), [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite) - cannot target constructs
-- [Balm of the Moonmaiden](https://bg3.wiki/wiki/Balm_of_the_Moonmaiden) - does not work on constructs
+- [Ascendant Bite](../features/actions/ascendant-bite.md), [Bite (Mother's Loathing)](../features/actions/bite-mothers-loathing.md), [Vampire Bite](../features/actions/vampire-bite.md) - cannot target constructs
+- [Balm of the Moonmaiden](../features/actions/balm-of-the-moonmaiden.md) - does not work on constructs
 - [Blight](../spells/level-4/blight.md) - does not work on constructs
 - [Cure Wounds](../spells/level-1/cure-wounds.md) - does not work on constructs
-- [Daddy's Lecture](https://bg3.wiki/wiki/Daddy's_Lecture) - does not work on constructs
+- [Daddy's Lecture](../features/actions/daddys-lecture.md) - does not work on constructs
 - [Divine Intervention: Opulent Revival](../features/actions/divine-intervention-opulent-revival.md) - does not work on constructs
 - [Heal](../spells/level-6/heal.md) - does not work on constructs
 - [Healing Incense Aura](../features/actions/healing-incense-aura.md) - does not work on constructs
 - [Healing Radiance](../features/actions/healing-radiance.md) - does not work on constructs
 - [Healing Word](../spells/level-1/healing-word.md) - does not work on constructs
 - [Lay on Hands](../features/actions/lay-on-hands.md) - does not work on constructs
-- [Lay on Hands: Cure](https://bg3.wiki/wiki/Lay_on_Hands:_Cure) - does not work on constructs
-- [Lay on Hands: Greater Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Greater_Healing) - does not work on constructs
-- [Lay on Hands: Lesser Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Lesser_Healing) - does not work on constructs
+- [Lay on Hands: Cure](../features/actions/lay-on-hands-cure.md) - does not work on constructs
+- [Lay on Hands: Greater Healing](../features/actions/lay-on-hands-greater-healing.md) - does not work on constructs
+- [Lay on Hands: Lesser Healing](../features/actions/lay-on-hands-lesser-healing.md) - does not work on constructs
 - [Mass Cure Wounds](../spells/level-5/mass-cure-wounds.md) - does not work on constructs
 - [Mass Healing Word](../spells/level-3/mass-healing-word.md) - does not work on constructs
 - [Prayer of Healing](../spells/level-2/prayer-of-healing.md) - does not work on constructs
 - [Preserve Life](../features/actions/preserve-life.md) - does not work on constructs
-- [Soul Reaper](https://bg3.wiki/wiki/Soul_Reaper) - Raphael ability does not work on constructs
-- [Static Overdrive](https://bg3.wiki/wiki/Static_Overdrive) - all constructs within range deal an additional 1d6+2 [Lightning](../core-rules/damage-types/lightning.md) to weapon attacks
-- [Toggle Non-Lethal Attacks](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks) - does not work on constructs
-- [Vampiric Shout](https://bg3.wiki/wiki/Vampiric_Shout) - does not work on constructs
+- [Soul Reaper](../features/passive/soul-reaper.md) - Raphael ability does not work on constructs
+- [Static Overdrive](../features/actions/static-overdrive.md) - all constructs within range deal an additional 1d6+2 [Lightning](../core-rules/damage-types/lightning.md) to weapon attacks
+- [Toggle Non-Lethal Attacks](../features/passive/toggle-non-lethal-attacks.md) - does not work on constructs
+- [Vampiric Shout](../features/actions/vampiric-shout.md) - does not work on constructs
 
 ## Notes and references
 
-1. ↑ [How to Build a Watcher](https://bg3.wiki/wiki/How_to_Build_a_Watcher)
+1. ↑ [How to Build a Watcher](../items/books/how-to-build-a-watcher.md)

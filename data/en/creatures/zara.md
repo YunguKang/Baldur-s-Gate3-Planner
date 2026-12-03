@@ -43,25 +43,25 @@ Female
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Faction
 
-[Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+[Circus of the Last Days](../locations/circus-of-the-last-days.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Mummy](https://bg3.wiki/wiki/Mummy)
+[Mummy](../races/mummy.md)
 
 - Balanced
 - Tactician
@@ -110,9 +110,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Frightened**](https://bg3.wiki/wiki/Multiattack:_Frightened)The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Frightened**](../features/passive/multiattack-frightened.md)The Mummy can [Multiattack](../features/actions/multiattack-mummy.md) if the target is [Frightened](../conditions/frightened.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -158,9 +158,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Frightened**](https://bg3.wiki/wiki/Multiattack:_Frightened)The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Frightened**](../features/passive/multiattack-frightened.md)The Mummy can [Multiattack](../features/actions/multiattack-mummy.md) if the target is [Frightened](../conditions/frightened.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -180,7 +180,7 @@ Female
 
 `WYR_Circus_FacePainter`
 
-**Zara the Mummy** is a [Mummy](https://bg3.wiki/wiki/Mummy_(race)) [trader](https://bg3.wiki/wiki/Trader) at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days). She sells dyes and disguise kits, though her intentions as a trader are hidden behind muffled grunts.
+**Zara the Mummy** is a [Mummy](https://bg3.wiki/wiki/Mummy_(race)) [trader](../core-rules/traders.md) at the [Circus of the Last Days](../locations/circus-of-the-last-days.md). She sells dyes and disguise kits, though her intentions as a trader are hidden behind muffled grunts.
 
 > “ Mmhm. Mmmhm? „
 
@@ -188,7 +188,7 @@ Female
 
 ## Involvement
 
-Zara is at her tent at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington) at X: -52 Y: -75. The words that attempt to escape her desiccated, undead, presumably tongueless mouth are indecipherable.
+Zara is at her tent at the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md) at X: -52 Y: -75. The words that attempt to escape her desiccated, undead, presumably tongueless mouth are indecipherable.
 
 Understanding her requires passing one of the following ability checks:
 
@@ -207,40 +207,40 @@ Neither of these checks are actually required in order to access her trade inven
 
 *Corresponds to `WYR_Circus_FacePainter`*
 
-- [Disguise Kit](https://bg3.wiki/wiki/Disguise_Kit)
-- [Face-Painting Kit](https://bg3.wiki/wiki/Face-Painting_Kit) - 4x - one for every present party member should they go directly into fighting [Dribbles](https://bg3.wiki/wiki/Dribbles).
-- [Scroll of Disguise Self](https://bg3.wiki/wiki/Scroll_of_Disguise_Self)
+- [Disguise Kit](../items/consumables/disguise-kit.md)
+- [Face-Painting Kit](../items/consumables/face-painting-kit.md) - 4x - one for every present party member should they go directly into fighting [Dribbles](dribbles.md).
+- [Scroll of Disguise Self](../items/consumables/scroll-of-disguise-self.md)
 
-She also pulls additional stock from the [Dye Subtable](https://bg3.wiki/wiki/Dye_Subtable).
+She also pulls additional stock from the [Dye Subtable](../items/dyes/dye-subtable.md).
 
-Zara behaves exactly like [Withers](https://bg3.wiki/wiki/Withers) when it comes to [stealing](https://bg3.wiki/wiki/Sleight_of_hand): whether successful or not, Zara does not react or search for the offending character, nor does she call upon authorities to do so; if a [dexterity](https://bg3.wiki/wiki/Dexterity) skill check is failed at any time while trying to steal from her, she does not react, and the player character can continue trying until they succeed.
+Zara behaves exactly like [Withers](withers.md) when it comes to [stealing](../core-rules/skills/sleight-of-hand.md): whether successful or not, Zara does not react or search for the offending character, nor does she call upon authorities to do so; if a [dexterity](../core-rules/abilities/dexterity.md) skill check is failed at any time while trying to steal from her, she does not react, and the player character can continue trying until they succeed.
 
 ## Combat
 
-Zara has abilities typical of a regular [Mummy](https://bg3.wiki/wiki/Mummy).
+Zara has abilities typical of a regular [Mummy](../races/mummy.md).
 
 ### Attacks and actions
 
-[Dreadful Glare](https://bg3.wiki/wiki/Dreadful_Glare) (Action)
+[Dreadful Glare](../features/actions/dreadful-glare.md) (Action)
 
-Affix a target with your baleful gaze to [Frighten](https://bg3.wiki/wiki/Frightened) it.
+Affix a target with your baleful gaze to [Frighten](../conditions/frightened.md) it.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) (Action)
+[Multiattack](../features/actions/multiattack-mummy.md) (Action)
 
-Aim multiple attacks at a target that is [Frightened](https://bg3.wiki/wiki/Frightened). Each one deals 2d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) and 3d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+Aim multiple attacks at a target that is [Frightened](../conditions/frightened.md). Each one deals 2d6 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) and 3d6 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Rotting Fist](https://bg3.wiki/wiki/Rotting_Fist) (Action)
+[Rotting Fist](../features/actions/rotting-fist.md) (Action)
 
-Drive your fist into a foe and possibly afflict them with [Mummy Rot](https://bg3.wiki/wiki/Mummy_Rot).
+Drive your fist into a foe and possibly afflict them with [Mummy Rot](../conditions/mummy-rot.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
 ## Notes and references

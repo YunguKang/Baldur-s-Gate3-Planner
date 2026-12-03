@@ -35,29 +35,29 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Archer](https://bg3.wiki/wiki/Flaming_Fist_Archer)
+[Flaming Fist Archer](flaming-fist-archer.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -111,7 +111,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -161,7 +161,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -211,7 +211,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -235,7 +235,7 @@ Male
 
 `PLA_Tavern_Paladin`
 
-**Fist Recruit Tristan** is a [human](https://bg3.wiki/wiki/Human) [ranger](https://bg3.wiki/wiki/Ranger) and a recruit of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He can be found on the [Risen Road](https://bg3.wiki/wiki/Risen_Road) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Fist Recruit Tristan** is a [human](../races/human.md) [ranger](../classes/ranger.md) and a recruit of the [Flaming Fist](../lore/flaming-fist.md). He can be found on the [Risen Road](../locations/the-risen-road.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Please, just go. There's nothing left to do but bury our dead. „
 
@@ -243,7 +243,7 @@ Male
 
 ## Involvement
 
-Tristan is at [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest), struggling to get inside the burning inn together with his fellow Fists - [Fist Recruit Aelis](https://bg3.wiki/wiki/Aelis_(Fist_Recruit)), [Fist Recruit Ito](https://bg3.wiki/wiki/Ito) and [Fist Recruit Pavel](https://bg3.wiki/wiki/Pavel), along with [Gauntlet Yeva](https://bg3.wiki/wiki/Yeva). They are trying to rescue [Counsellor Florrick](https://bg3.wiki/wiki/Florrick) and [Duke Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard) who are said to be blocked inside the building.
+Tristan is at [Waukeen's Rest](../locations/waukeens-rest.md), struggling to get inside the burning inn together with his fellow Fists - [Fist Recruit Aelis](aelis-fist-recruit.md), [Fist Recruit Ito](ito.md) and [Fist Recruit Pavel](pavel.md), along with [Gauntlet Yeva](yeva.md). They are trying to rescue [Counsellor Florrick](florrick.md) and [Duke Ravengard](ulder-ravengard.md) who are said to be blocked inside the building.
 
 If a party member helps the Fists to unblock the front door, Tristan with the rest of the squad runs upstairs to the room where Florrick is trapped, and descends back after the counsellor’s fate is resolved.
 
@@ -253,7 +253,7 @@ If Florrick survives, Tristan receives his orders (with the other Fists) to sear
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -261,5 +261,5 @@ Make a ranged attack with your equipped weapon.
 
 ## Loot
 
-- [Arrow of Fire](https://bg3.wiki/wiki/Arrow_of_Fire)
-- [Arrow of Roaring Thunder](https://bg3.wiki/wiki/Arrow_of_Roaring_Thunder) (Tactician only)
+- [Arrow of Fire](../items/consumables/arrow-of-fire.md)
+- [Arrow of Roaring Thunder](../items/consumables/arrow-of-roaring-thunder.md) (Tactician only)

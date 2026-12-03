@@ -25,25 +25,25 @@ Countermeasure: Druid
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Class
 
-[Druid](https://bg3.wiki/wiki/Druid)
+[Druid](../classes/druid.md)
 
 - Balanced
 - Tactician
@@ -92,12 +92,12 @@ Countermeasure: Druid
 
 ## Conditions
 
-- [**Freedom of Movement**](https://bg3.wiki/wiki/Freedom_of_Movement_(condition))The affected creature can neither be slowed by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), spells or effects nor be [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)) or [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)).
+- [**Freedom of Movement**](../conditions/freedom-of-movement-condition.md)The affected creature can neither be slowed by [Difficult Terrain](../conditions/difficult-terrain.md), spells or effects nor be [Paralyzed](../conditions/technical/paralyzed-status-group.md) or [Restrained](../conditions/technical/restrained-status-group.md).
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Nature's Ward**](https://bg3.wiki/wiki/Nature%27s_Ward)Can't be [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)) by elementals and fey. Immune to diseases.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Nature's Ward**](../features/passive/natures-ward.md)Can't be [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md) by elementals and fey. Immune to diseases.
 
 ## Tactician Difficulty Stats
 
@@ -143,12 +143,12 @@ Countermeasure: Druid
 
 ## Conditions
 
-- [**Freedom of Movement**](https://bg3.wiki/wiki/Freedom_of_Movement_(condition))The affected creature can neither be slowed by [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), spells or effects nor be [Paralyzed](https://bg3.wiki/wiki/Paralyzed_(status_group)) or [Restrained](https://bg3.wiki/wiki/Restrained_(status_group)).
+- [**Freedom of Movement**](../conditions/freedom-of-movement-condition.md)The affected creature can neither be slowed by [Difficult Terrain](../conditions/difficult-terrain.md), spells or effects nor be [Paralyzed](../conditions/technical/paralyzed-status-group.md) or [Restrained](../conditions/technical/restrained-status-group.md).
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Nature's Ward**](https://bg3.wiki/wiki/Nature%27s_Ward)Can't be [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)) by elementals and fey. Immune to diseases.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Nature's Ward**](../features/passive/natures-ward.md)Can't be [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md) by elementals and fey. Immune to diseases.
 
 ## Technical
 
@@ -164,55 +164,55 @@ Countermeasure: Druid
 
 `KillerReplica_Druid`
 
-**Unnatural Blot** is a hostile [Countermeasure](https://bg3.wiki/wiki/Countermeasure) Aberration in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Unnatural Blot** is a hostile [Countermeasure](countermeasure.md) Aberration in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Involvement
 
-The Unnatural Blot may appear during the final battle [Atop the Netherbrain](https://bg3.wiki/wiki/Confront_the_Elder_Brain#Atop_the_Netherbrain) if the party side with [the Emperor](https://bg3.wiki/wiki/The_Emperor) and a [Druid](https://bg3.wiki/wiki/Druid) is present.
+The Unnatural Blot may appear during the final battle [Atop the Netherbrain](../quests/confront-the-elder-brain.md) if the party side with [the Emperor](the-emperor.md) and a [Druid](../classes/druid.md) is present.
 
 ## Combat
 
 ### Attacks and actions
 
-[Blight](https://bg3.wiki/wiki/Blight) (Action + Level 4 Spell Slot)
+[Blight](../spells/level-4/blight.md) (Action + Level 4 Spell Slot)
 
-Deals 8d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against it.
+Deals 8d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage to a target. Plants take maximum damage from this spell, and have [Disadvantage](../core-rules/advantage.md) on the [Saving Throw](../core-rules/saving-throws.md) against it.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Cloudkill](https://bg3.wiki/wiki/Cloudkill) (Action + Level 5 Spell Slot)
+[Cloudkill](../spells/level-5/cloudkill.md) (Action + Level 5 Spell Slot)
 
-Craft a large cloud that inflicts 5d8 [Poison](https://bg3.wiki/wiki/Poison) damage per turn. You can reposition the cloud every turn.
+Craft a large cloud that inflicts 5d8 [Poison](../core-rules/damage-types/poison.md) damage per turn. You can reposition the cloud every turn.
 
 The cloud Heavily Obscures everything within it.
 
 - Range: 18 m (60 ft)
 
-[Dominate Beast](https://bg3.wiki/wiki/Dominate_Beast) (Action + Level 4 Spell Slot)
+[Dominate Beast](../spells/level-4/dominate-beast.md) (Action + Level 4 Spell Slot)
 
-Make a [beast](https://bg3.wiki/wiki/Beast) fight alongside you. Every time the Beast takes damage, it makes a [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against your domination.
+Make a [beast](beast.md) fight alongside you. Every time the Beast takes damage, it makes a [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) against your domination.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Flame Blade](https://bg3.wiki/wiki/Flame_Blade) (Bonus Action + Level 2 Spell Slot)
+[Flame Blade](../spells/level-2/flame-blade.md) (Bonus Action + Level 2 Spell Slot)
 
-Conjure a flaming [Scimitar](https://bg3.wiki/wiki/Flame_Blade_(weapon)) in your hand for 10 turns that deals 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage. It sheds a bright light in a 3 m (10 ft) radius and a dim light in a 6 m (20 ft) radius.
+Conjure a flaming [Scimitar](../equipment/weapons/flame-blade-weapon.md) in your hand for 10 turns that deals 3d6 [Fire](../core-rules/damage-types/fire.md) damage. It sheds a bright light in a 3 m (10 ft) radius and a dim light in a 6 m (20 ft) radius.
 
 The blade can be unequipped and equipped again, but must stay on the spellcaster's person.
 
 - Range: Self
 
-[Insect Plague](https://bg3.wiki/wiki/Insect_Plague) (Action + Level 5 Spell Slot)
+[Insect Plague](../spells/level-5/insect-plague.md) (Action + Level 5 Spell Slot)
 
-Locusts attack everyone within range, make the area [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain), and impose [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Perception](https://bg3.wiki/wiki/Perception) [Checks](https://bg3.wiki/wiki/Ability_Check).
+Locusts attack everyone within range, make the area [Difficult Terrain](../conditions/difficult-terrain.md), and impose [Disadvantage](../core-rules/advantage.md) on [Perception](../core-rules/skills/perception.md) [Checks](../core-rules/abilities.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 6 m (20 ft) Radius
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Scimitar +2](https://bg3.wiki/wiki/Scimitar_%2B2)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Scimitar +2](../equipment/weapons/scimitar-plus-2.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -220,4 +220,4 @@ Make a melee attack with your equipped weapon.
 
 ## Loot
 
-- [Scimitar +2](https://bg3.wiki/wiki/Scimitar_%2B2)
+- [Scimitar +2](../equipment/weapons/scimitar-plus-2.md)

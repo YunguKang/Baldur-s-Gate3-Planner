@@ -39,33 +39,33 @@ Female
 
 ### Faction
 
-[Church of Umberlee](https://bg3.wiki/wiki/Umberlee)
+[Church of Umberlee](umberlee.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Savage Seawind](https://bg3.wiki/wiki/Savage_Seawind)
+[Savage Seawind](savage-seawind.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Battle Master](https://bg3.wiki/wiki/Battle_Master)
+[Battle Master](../classes/subclasses/battle-master.md)
 
 - Balanced
 - Explorer
@@ -119,13 +119,13 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
-- [**Savage Attacker**](https://bg3.wiki/wiki/Savage_Attacker)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
+- [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
 
 ## Explorer Difficulty Stats
 
@@ -175,13 +175,13 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
-- [**Savage Attacker**](https://bg3.wiki/wiki/Savage_Attacker)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
+- [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
 
 ## Tactician Difficulty Stats
 
@@ -231,13 +231,13 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
-- [**Savage Attacker**](https://bg3.wiki/wiki/Savage_Attacker)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
+- [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
 
 ## Technical
 
@@ -261,25 +261,25 @@ Female
 
 `None`
 
-**Holli Dylford** is a deceased human, found in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Holli Dylford** is a deceased human, found in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Praise her for this most holy death! „
 
-— [Allandra Grey](https://bg3.wiki/wiki/Allandra_Grey), during Holli Dylford's funeral
+— [Allandra Grey](allandra-grey.md), during Holli Dylford's funeral
 
 ## Involvement
 
 ### Act Three
 
-Holli Dylford was blessed with the "divine mercy" of drowning. When the party first arrive at the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House), Holli's funeral is underway. The party may avenge Holli by completing the quest [Avenge the Drowned](https://bg3.wiki/wiki/Avenge_the_Drowned).
+Holli Dylford was blessed with the "divine mercy" of drowning. When the party first arrive at the [Water Queen's House](../locations/water-queens-house.md), Holli's funeral is underway. The party may avenge Holli by completing the quest [Avenge the Drowned](../quests/avenge-the-drowned.md).
 
 ### Loot
 
-- [Pearl](https://bg3.wiki/wiki/Pearl)
+- [Pearl](../items/other/pearl.md)
 
 ## Speak with Dead
 
-Holli's corpse can be spoken to via [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead):
+Holli's corpse can be spoken to via [Speak with Dead](../spells/level-3/speak-with-dead.md):
 
 [1]
 
@@ -309,7 +309,7 @@ Holli's corpse can be spoken to via [Speak with Dead](https://bg3.wiki/wiki/Spea
 
 ## Related quests
 
-- [Avenge the Drowned](https://bg3.wiki/wiki/Avenge_the_Drowned)
+- [Avenge the Drowned](../quests/avenge-the-drowned.md)
 
 ## Notes and references
 

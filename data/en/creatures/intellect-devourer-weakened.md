@@ -20,7 +20,7 @@ wiki_categories:
 
 # Intellect Devourer (Weakened)
 
-> This article is about the weakened variation. For the normal version, see [Intellect Devourer](https://bg3.wiki/wiki/Intellect_Devourer).
+> This article is about the weakened variation. For the normal version, see [Intellect Devourer](intellect-devourer.md).
 
 ## Stats
 
@@ -30,7 +30,7 @@ Small
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
@@ -76,9 +76,9 @@ Aberration
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Weakened**](https://bg3.wiki/wiki/Weakened)Its journey through hell has severely weakened this creature's defences.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Weakened**](../features/passive/weakened.md)Its journey through hell has severely weakened this creature's defences.
 
 ## Explorer Difficulty Stats
 
@@ -116,9 +116,9 @@ Aberration
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Weakened**](https://bg3.wiki/wiki/Weakened)Its journey through hell has severely weakened this creature's defences.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Weakened**](../features/passive/weakened.md)Its journey through hell has severely weakened this creature's defences.
 
 ## Tactician Difficulty Stats
 
@@ -156,27 +156,27 @@ Aberration
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Blindsight**](https://bg3.wiki/wiki/Blindsight)This creature can perceive its surroundings without relying on sight.
-- [**Weakened**](https://bg3.wiki/wiki/Weakened)Its journey through hell has severely weakened this creature's defences.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Blindsight**](../features/passive/blindsight.md)This creature can perceive its surroundings without relying on sight.
+- [**Weakened**](../features/passive/weakened.md)Its journey through hell has severely weakened this creature's defences.
 
-**Intellect Devourers** are a creature and a type of [Aberration](https://bg3.wiki/wiki/List_of_Creature_Types#Aberration) created by the [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)).
+**Intellect Devourers** are a creature and a type of [Aberration](../lists/list-of-creature-types.md) created by the [Mind Flayers](mind-flayer-creature.md).
 
 ## About
 
-Resembling glistening brains with four short clawed legs, they are drawn to, and feed on [Intelligence](https://bg3.wiki/wiki/Intelligence), serving as guard dogs for their [Illithid](https://bg3.wiki/wiki/Illithid) masters.
+Resembling glistening brains with four short clawed legs, they are drawn to, and feed on [Intelligence](../core-rules/abilities/intelligence.md), serving as guard dogs for their [Illithid](../races/mind-flayer.md) masters.
 
-The ones encountered on the [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach) are greatly weakened, lacking their full abilities and having much lower attributes. However, they can still be dangerous if they group up on a single character.
+The ones encountered on the [Ravaged Beach](../locations/ravaged-beach.md) are greatly weakened, lacking their full abilities and having much lower attributes. However, they can still be dangerous if they group up on a single character.
 
 ## Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Intellect_Devourer)) (Action)
+[Claws](../features/actions/claws-intellect-devourer.md) (Action)
 
 Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Synaptic Discharge](https://bg3.wiki/wiki/Synaptic_Discharge) (Action)
+[Synaptic Discharge](../features/actions/synaptic-discharge.md) (Action)
 
 Expel a wave of telepathic energy.
 
@@ -185,4 +185,4 @@ Expel a wave of telepathic energy.
 
 ### See Also
 
-- [Intellect Devourer](https://bg3.wiki/wiki/Intellect_Devourer)
+- [Intellect Devourer](intellect-devourer.md)

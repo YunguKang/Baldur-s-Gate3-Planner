@@ -38,15 +38,15 @@ Female
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -54,7 +54,7 @@ Female
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -108,9 +108,9 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -160,9 +160,9 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -212,9 +212,9 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -238,7 +238,7 @@ Female
 
 `DEN_Refugee`
 
-**Trynn** is a halfling, formerly dedicated to [Tyr](https://bg3.wiki/wiki/Tyr) during [Act One](https://bg3.wiki/wiki/Act_One). She is hunting for [Karlach](https://bg3.wiki/wiki/Karlach) with her companions along [The Risen Road](https://bg3.wiki/wiki/The_Risen_Road).
+**Trynn** is a halfling, formerly dedicated to [Tyr](tyr.md) during [Act One](../quests/acts/act-one.md). She is hunting for [Karlach](karlach.md) with her companions along [The Risen Road](../locations/the-risen-road.md).
 
 > “ If you want to go poking around in the cellar, be my guest. Plug your nose first though. „
 
@@ -248,39 +248,39 @@ Female
 
 ### Act One
 
-Trynn is in the [Risen Road Toll House](https://bg3.wiki/wiki/The_Risen_Road#Toll_House) with her companions, [Anders](https://bg3.wiki/wiki/Anders) and [Cyrel](https://bg3.wiki/wiki/Cyrel), all of whom claim allegiance to Tyr.[1][2]
+Trynn is in the [Risen Road Toll House](../locations/the-risen-road.md) with her companions, [Anders](anders.md) and [Cyrel](cyrel.md), all of whom claim allegiance to Tyr.[1][2]
 
 If questioned about gold in the Toll House, Trynn reveals a locked door to the basement.
 
-If [Karlach](https://bg3.wiki/wiki/Karlach) is present in the party, then Trynn, Anders, and Cyrel become hostile.
+If [Karlach](karlach.md) is present in the party, then Trynn, Anders, and Cyrel become hostile.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ensnaring Strike](https://bg3.wiki/wiki/Ensnaring_Strike) (Action + Bonus Action + Level 1 Spell Slot)
+[Ensnaring Strike](../spells/level-1/ensnaring-strike.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-Ensnared creatures cannot move and take 1d6 [Piercing](https://bg3.wiki/wiki/Piercing) damage at the start of each turn. An ally can use their [Help](https://bg3.wiki/wiki/Help) action to try and tear away the vines.
+Ensnared creatures cannot move and take 1d6 [Piercing](../core-rules/damage-types/piercing.md) damage at the start of each turn. An ally can use their [Help](../features/actions/help.md) action to try and tear away the vines.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 
-[Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark) (Bonus Action + Level 1 Spell Slot)
+[Hunter's Mark](../spells/level-1/hunters-mark.md) (Bonus Action + Level 1 Spell Slot)
 
-Mark a creature as your quarry to deal an additional 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) damage whenever you hit it with a weapon attack.
+Mark a creature as your quarry to deal an additional 1d6 [Weapon](../equipment/weapons/weapons.md) damage whenever you hit it with a weapon attack.
 
-If the target dies before the spell ends, you can use [Reapply Hunter's Mark](https://bg3.wiki/wiki/Reapply_Hunter%27s_Mark) to mark a new creature.
+If the target dies before the spell ends, you can use [Reapply Hunter's Mark](../spells/level-1/reapply-hunters-mark.md) to mark a new creature.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -288,19 +288,19 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Arrow of Lightning](https://bg3.wiki/wiki/Arrow_of_Lightning) (if unused)
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
+- [Arrow of Lightning](../items/consumables/arrow-of-lightning.md) (if unused)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Shortbow](../equipment/weapons/shortbow.md)
 
 ## Related quests
 
-- [Hunt the Devil](https://bg3.wiki/wiki/Hunt_the_Devil)
-- [Our Fiery Friend](https://bg3.wiki/wiki/Our_Fiery_Friend)
+- [Hunt the Devil](../quests/hunt-the-devil.md)
+- [Our Fiery Friend](../quests/our-fiery-friend.md)
 
 ## Idle banter
 
-Trynn will occasionally chat with [Anders](https://bg3.wiki/wiki/Anders):
+Trynn will occasionally chat with [Anders](anders.md):
 
 [3]
 
@@ -317,6 +317,6 @@ Trynn will occasionally chat with [Anders](https://bg3.wiki/wiki/Anders):
 
 ## Notes and references
 
-1. ↑ In the Early Access version of the game, there was another companion of Anders, named [Rurik](https://bg3.wiki/wiki/Rurik). He was removed in the Release version.
-2. ↑ In the Early Access version of the game, Anders revealed through dialogue that in exchange for power, Zariel demanded either Anders' soul or the head of an Avernus escapee, Karlach. As this dialogue is not present in the finished game, and the fourth companion says he has been sworn to Zariel so long he can no longer remember why, this is now considered [cut content](https://bg3.wiki/wiki/Cut_and_unimplemented_content).
+1. ↑ In the Early Access version of the game, there was another companion of Anders, named [Rurik](rurik.md). He was removed in the Release version.
+2. ↑ In the Early Access version of the game, Anders revealed through dialogue that in exchange for power, Zariel demanded either Anders' soul or the head of an Avernus escapee, Karlach. As this dialogue is not present in the finished game, and the fourth companion says he has been sworn to Zariel so long he can no longer remember why, this is now considered [cut content](../meta/cut-and-unimplemented-content.md).
 3. ↑ Dialogue file: [Act1/Plains/PLA_KarlachRecruitmentTollhouse_AD_Refugees](https://dialog.moxifer.com/dialog/Act1/Plains/PLA_KarlachRecruitmentTollhouse_AD_Refugees.html)

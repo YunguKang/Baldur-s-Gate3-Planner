@@ -42,27 +42,27 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Black Gauntlet of Bane](https://bg3.wiki/wiki/Black_Gauntlet_of_Bane)
+[Black Gauntlet of Bane](black-gauntlet-of-bane.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 ### Deity
 
-[Bane](https://bg3.wiki/wiki/Bane_(deity))
+[Bane](bane-deity.md)
 
 - Balanced
 - Explorer
@@ -120,9 +120,9 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Explorer Difficulty Stats
 
@@ -176,9 +176,9 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Tactician Difficulty Stats
 
@@ -232,9 +232,9 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Technical
 
@@ -258,7 +258,7 @@ Female
 
 `BG_Guard`
 
-**Stijin** is a [Black Gauntlet of Bane](https://bg3.wiki/wiki/Black_Gauntlet_of_Bane) and one of [Lord Enver Gortash's](https://bg3.wiki/wiki/Enver_Gortash) bodyguards during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Stijin** is a [Black Gauntlet of Bane](black-gauntlet-of-bane.md) and one of [Lord Enver Gortash's](enver-gortash.md) bodyguards during [Act Three](../quests/acts/act-three.md).
 
 > “ You walk these halls as a guest. You will show respect. „
 
@@ -268,43 +268,43 @@ Female
 
 ### Act Three
 
-Stijin replaces [Iron Consul Jaxbock](https://bg3.wiki/wiki/Jaxbock) at X: -29 Y: 220 if she is killed before Gortash retreats to his office on the top floor of [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+Stijin replaces [Iron Consul Jaxbock](jaxbock.md) at X: -29 Y: 220 if she is killed before Gortash retreats to his office on the top floor of [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Aura of Terror](https://bg3.wiki/wiki/Aura_of_Terror) (Action)
+[Aura of Terror](../features/actions/aura-of-terror.md) (Action)
 
-Give enemies [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attacks](https://bg3.wiki/wiki/Attack) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in your oppressive presence.
+Give enemies [disadvantage](../core-rules/advantage.md) on [Attacks](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in your oppressive presence.
 
-Creatures that can't be [Frightened](https://bg3.wiki/wiki/Frightened_(condition)) are immune to this aura.
+Creatures that can't be [Frightened](../conditions/frightened.md) are immune to this aura.
 
 - Range: Self
 - AoE: 3 m (10 ft) Radius
 - Recharge: Per combat
 
-[Command: Grovel](https://bg3.wiki/wiki/Command:_Grovel) (Action + Level 1 Spell Slot)
+[Command: Grovel](../spells/level-1/command-grovel.md) (Action + Level 1 Spell Slot)
 
-Command a creature to fall [Prone](https://bg3.wiki/wiki/Prone) immediately and do nothing else.
+Command a creature to fall [Prone](../conditions/prone.md) immediately and do nothing else.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Command: Halt](https://bg3.wiki/wiki/Command:_Halt) (Action + Level 1 Spell Slot)
+[Command: Halt](../spells/level-1/command-halt.md) (Action + Level 1 Spell Slot)
 
 Command a creature to halt, preventing it from moving or taking any type of action.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt) (Action + Level 1 Spell Slot)
+[Guiding Bolt](../spells/level-1/guiding-bolt.md) (Action + Level 1 Spell Slot)
 
-The next attack roll against this target has [Advantage](https://bg3.wiki/wiki/Advantage).
+The next attack roll against this target has [Advantage](../core-rules/advantage.md).
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Mace +2](https://bg3.wiki/wiki/Mace_%2B2)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Mace +2](../equipment/weapons/mace-plus-2.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -312,6 +312,6 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Helmet](https://bg3.wiki/wiki/Helmet)
-- [Mace +2](https://bg3.wiki/wiki/Mace_%2B2)
-- [Plate Armour](https://bg3.wiki/wiki/Plate_Armour)
+- [Helmet](../equipment/headwear/helmet.md)
+- [Mace +2](../equipment/weapons/mace-plus-2.md)
+- [Plate Armour](../equipment/armour/plate-armour.md)

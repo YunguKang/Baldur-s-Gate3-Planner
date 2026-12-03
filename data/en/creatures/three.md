@@ -36,25 +36,25 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ### Hometown
 
-[Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp)
+[Goblin Camp](../locations/goblin-camp.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 - Balanced
 - Explorer
@@ -104,8 +104,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -151,8 +151,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -198,9 +198,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -220,7 +220,7 @@ Female
 
 `GOB_Goblin_Kid`
 
-**Three** is a goblin child in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Three** is a goblin child in the [Goblin Camp](../locations/goblin-camp.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Gimme that rock. I'll show ya! „
 
@@ -230,23 +230,23 @@ Female
 
 ### Act One
 
-Three is in the [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) of the Goblin Camp, eagerly pelting a [Cave Bear](https://bg3.wiki/wiki/Halsin) with rocks, together with [One](https://bg3.wiki/wiki/One).
+Three is in the [Worg Pens](../locations/worg-pens.md) of the Goblin Camp, eagerly pelting a [Cave Bear](halsin.md) with rocks, together with [One](one.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Nimble Escape](https://bg3.wiki/wiki/Nimble_Escape) (Bonus Action)
+[Nimble Escape](../features/actions/nimble-escape.md) (Bonus Action)
 
-Retreat safely: moving won't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+Retreat safely: moving won't provoke [Opportunity Attacks](../features/passive/opportunity-attack.md).
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action)
+[Throw](../features/actions/throw.md) (Action)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
@@ -254,9 +254,9 @@ The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property i
 
 - Three alongside One can be actively fought and killed by the party in plain sight.
 
-- This is a rare exception to the game's standard treatment of minor NPCs; human and tiefling children can only be [Knocked Out](https://bg3.wiki/wiki/Knocked_Out), and any narrative deaths they suffer (such as during the [Raid on the Emerald Grove](https://bg3.wiki/wiki/Raid_the_Emerald_Grove)) occur strictly off-screen.
+- This is a rare exception to the game's standard treatment of minor NPCs; human and tiefling children can only be [Knocked Out](../conditions/knocked-out.md), and any narrative deaths they suffer (such as during the [Raid on the Emerald Grove](../quests/raid-the-emerald-grove.md)) occur strictly off-screen.
 
 - In combat, if One or Three are able to flee through the Worg Pen's exit, reinforcements enter the area. However, this does not cause the entire Goblin Camp to become hostile.
-- If the party has an animal with them such as a [Ranger's Companion](https://bg3.wiki/wiki/Ranger%27s_Companion), One and Three chuck rocks at it. This can be facilitated by luring them away from the cave bear's cage with [Perform](https://bg3.wiki/wiki/Perform_(Violin)) or a similar action.
-  - Each rock deals 1d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning).
-- As a Small Humanoid of 10 kg, Three's corpse is one of the lightest that can be used for both [Fungal Infestation](https://bg3.wiki/wiki/Fungal_Infestation) and [Animate Dead](https://bg3.wiki/wiki/Animate_Dead).
+- If the party has an animal with them such as a [Ranger's Companion](../features/actions/rangers-companion.md), One and Three chuck rocks at it. This can be facilitated by luring them away from the cave bear's cage with [Perform](https://bg3.wiki/wiki/Perform_(Violin)) or a similar action.
+  - Each rock deals 1d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md).
+- As a Small Humanoid of 10 kg, Three's corpse is one of the lightest that can be used for both [Fungal Infestation](../features/actions/fungal-infestation.md) and [Animate Dead](../spells/level-3/animate-dead.md).

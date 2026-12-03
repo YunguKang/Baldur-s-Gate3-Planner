@@ -21,7 +21,7 @@ wiki_categories:
 
 # Klank
 
-> Not to be confused with [Krank](https://bg3.wiki/wiki/Krank)
+> Not to be confused with [Krank](krank.md)
 
 ## Klank
 
@@ -32,15 +32,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Construct](https://bg3.wiki/wiki/Construct)
+[Construct](construct.md)
 
 ### Race
 
-[Animated armour](https://bg3.wiki/wiki/Animated_armour)
+[Animated armour](../races/animated-armour.md)
 
 - Balanced
 - Explorer
@@ -98,14 +98,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Mage-Animated**](https://bg3.wiki/wiki/Mage-Animated)• Lorroakan has taken a special interest in this animated armour. As a result, this entity has an additional +5 to its Ability Scores and +20 total Hit Points.
+- [**Mage-Animated**](../conditions/mage-animated.md)• Lorroakan has taken a special interest in this animated armour. As a result, this entity has an additional +5 to its Ability Scores and +20 total Hit Points.
 
 ## Features
 
-- [**Antimagic Susceptibility**](https://bg3.wiki/wiki/Antimagic_Susceptibility)[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) by antimagic fields.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Antimagic Susceptibility**](../features/passive/antimagic-susceptibility.md)[Incapacitated](../conditions/incapacitated-condition.md) by antimagic fields.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -159,14 +159,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Mage-Animated**](https://bg3.wiki/wiki/Mage-Animated)• Lorroakan has taken a special interest in this animated armour. As a result, this entity has an additional +5 to its Ability Scores and +20 total Hit Points.
+- [**Mage-Animated**](../conditions/mage-animated.md)• Lorroakan has taken a special interest in this animated armour. As a result, this entity has an additional +5 to its Ability Scores and +20 total Hit Points.
 
 ## Features
 
-- [**Antimagic Susceptibility**](https://bg3.wiki/wiki/Antimagic_Susceptibility)[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) by antimagic fields.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Antimagic Susceptibility**](../features/passive/antimagic-susceptibility.md)[Incapacitated](../conditions/incapacitated-condition.md) by antimagic fields.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -220,14 +220,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Mage-Animated**](https://bg3.wiki/wiki/Mage-Animated)• Lorroakan has taken a special interest in this animated armour. As a result, this entity has an additional +5 to its Ability Scores and +20 total Hit Points.
+- [**Mage-Animated**](../conditions/mage-animated.md)• Lorroakan has taken a special interest in this animated armour. As a result, this entity has an additional +5 to its Ability Scores and +20 total Hit Points.
 
 ## Features
 
-- [**Antimagic Susceptibility**](https://bg3.wiki/wiki/Antimagic_Susceptibility)[Incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)) by antimagic fields.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Antimagic Susceptibility**](../features/passive/antimagic-susceptibility.md)[Incapacitated](../conditions/incapacitated-condition.md) by antimagic fields.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -251,7 +251,7 @@ wiki_categories:
 
 `None`
 
-**Klank** is an [animated armour](https://bg3.wiki/wiki/Animated_armour) construct that works for [Lorroakan](https://bg3.wiki/wiki/Lorroakan) in the city of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).[1]
+**Klank** is an [animated armour](../races/animated-armour.md) construct that works for [Lorroakan](lorroakan.md) in the city of [Baldur's Gate](../locations/baldurs-gate.md).[1]
 
 > “ Znrrrrrrrrr. „
 
@@ -261,7 +261,7 @@ wiki_categories:
 
 ### Act Three
 
-Klank serves as a guardian and greeter at the door of [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) in the [Lower City](https://bg3.wiki/wiki/Lower_City). Although party members can talk to him, he does not have any dialogue that can be understood. Party members can also make an [Arcana](https://bg3.wiki/wiki/Arcana) check to examine him:
+Klank serves as a guardian and greeter at the door of [Sorcerous Sundries](../locations/sorcerous-sundries.md) in the [Lower City](../locations/lower-city.md). Although party members can talk to him, he does not have any dialogue that can be understood. Party members can also make an [Arcana](../core-rules/skills/arcana.md) check to examine him:
 
 [2]
 
@@ -273,7 +273,7 @@ Passing the check reveals that he is a construct animated with powerful magic.
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greatsword](https://bg3.wiki/wiki/Greatsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatsword](../equipment/weapons/greatsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -281,5 +281,5 @@ Make a melee attack with your equipped weapon.
 
 ## Notes and references
 
-1. ↑ Klank is a mentioned character in *[Baldur's Gate: Descent into Avernus](https://forgottenrealms.fandom.com/wiki/Baldur%27s_Gate:_Descent_into_Avernus)*, where he is functioning as a bouncer for the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) instead.
+1. ↑ Klank is a mentioned character in *[Baldur's Gate: Descent into Avernus](https://forgottenrealms.fandom.com/wiki/Baldur%27s_Gate:_Descent_into_Avernus)*, where he is functioning as a bouncer for the [Elfsong Tavern](../locations/elfsong-tavern.md) instead.
 2. ↑ Dialogue file: [Act3/LowerCity/LOW_SorcerousSundries_Klank](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_SorcerousSundries_Klank.html)

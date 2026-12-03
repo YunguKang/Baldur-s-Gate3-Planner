@@ -38,23 +38,23 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Booyahg](https://bg3.wiki/wiki/Goblin_Booyahg)
+[Goblin Booyahg](goblin-booyahg.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -109,8 +109,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -160,8 +160,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -211,9 +211,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -263,9 +263,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -289,7 +289,7 @@ Male
 
 `GOB_Goblin_Generic`
 
-**Booyahg Piddle** is a [Goblin Booyahg](https://bg3.wiki/wiki/Goblin_Booyahg) reading a book in one of the ruined towers of the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Booyahg Piddle** is a [Goblin Booyahg](goblin-booyahg.md) reading a book in one of the ruined towers of the [Goblin Camp](../locations/goblin-camp.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Sez here that 'goblinoids are obstreperous and malodorous'. What's that mean? „
 
@@ -299,7 +299,7 @@ Male
 
 ### Act One
 
-Piddle is quite intelligent and has an interest in books; he is currently reading the book [Volo](https://bg3.wiki/wiki/Volo) was working on about the [Absolute](https://bg3.wiki/wiki/Absolute) and goblin-kind. He also gives insights on about goblin magic, *booyahg.* When approached, Piddle questions about Volo's meaning behind his complicated choice of words. He further explains how the famed chronicler was captured as he arrived and asked questions, being quickly accused of being a spy before being used as entertainment. He also shares how since the tribe converted to the [Absolute](https://bg3.wiki/wiki/Absolute) the power of their leaders such as [Priestess Gut](https://bg3.wiki/wiki/Gut) and [Dror Ragzlin](https://bg3.wiki/wiki/Dror_Ragzlin) has increased.
+Piddle is quite intelligent and has an interest in books; he is currently reading the book [Volo](volo.md) was working on about the [Absolute](../unsorted/absolute.md) and goblin-kind. He also gives insights on about goblin magic, *booyahg.* When approached, Piddle questions about Volo's meaning behind his complicated choice of words. He further explains how the famed chronicler was captured as he arrived and asked questions, being quickly accused of being a spy before being used as entertainment. He also shares how since the tribe converted to the [Absolute](../unsorted/absolute.md) the power of their leaders such as [Priestess Gut](gut.md) and [Dror Ragzlin](dror-ragzlin.md) has increased.
 
 If a party member asks about getting Volo's manuscript, he refuses, stating has not finished reading it, though he can be convinced to hand it over:
 
@@ -316,7 +316,7 @@ If a party member asks about getting Volo's manuscript, he refuses, stating has 
 - [DETECT THOUGHTS] [WISDOM] *Scan his mind.*
   - You're an authority on the Absolute - *you* should be the one writing about it.
 
-Whatever the method used, if successful, he hands over [On Goblins: My Life Among the Conquering Host](https://bg3.wiki/wiki/On_Goblins:_My_Life_Among_the_Conquering_Host) and then departs.
+Whatever the method used, if successful, he hands over [On Goblins: My Life Among the Conquering Host](../items/books/on-goblins-my-life-among-the-conquering-host.md) and then departs.
 
 If the party fights the whole goblin camp, he makes his escape and runs away – never to be seen again.
 
@@ -324,45 +324,45 @@ If the party fights the whole goblin camp, he makes his escape and runs away –
 
 ### Attacks and actions
 
-[Acid Splash](https://bg3.wiki/wiki/Acid_Splash) (Action)
+[Acid Splash](../spells/level-0/acid-splash.md) (Action)
 
 Throw a bubble of acid that damages each creature it hits.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Grease](https://bg3.wiki/wiki/Grease) (Action + Level 1 Spell Slot) – [Scroll of Grease](https://bg3.wiki/wiki/Scroll_of_Grease)
+[Grease](../spells/level-1/grease.md) (Action + Level 1 Spell Slot) – [Scroll of Grease](../items/consumables/scroll-of-grease.md)
 
-Cover the ground in flammable grease. It becomes [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) and creatures within can fall [Prone](https://bg3.wiki/wiki/Prone).
+Cover the ground in flammable grease. It becomes [Difficult Terrain](../conditions/difficult-terrain.md) and creatures within can fall [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Ritual Staff](https://bg3.wiki/wiki/Ritual_Staff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Ritual Staff](../equipment/weapons/ritual-staff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) (Action + Level 1 Spell Slot)
+[Ray of Sickness](../spells/level-1/ray-of-sickness.md) (Action + Level 1 Spell Slot)
 
-Possibly [Poisons](https://bg3.wiki/wiki/Poisoned) the target.
+Possibly [Poisons](../conditions/poisoned.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Sleep](https://bg3.wiki/wiki/Sleep) (Action + Level 1 Spell Slot)
+[Sleep](../spells/level-1/sleep.md) (Action + Level 1 Spell Slot)
 
-Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](https://bg3.wiki/wiki/Hit_Points).
+Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](../core-rules/hit-points.md).
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [On Goblins: My Life Among the Conquering Host](https://bg3.wiki/wiki/On_Goblins:_My_Life_Among_the_Conquering_Host)
-- [Ritual Staff](https://bg3.wiki/wiki/Ritual_Staff)
-- [Scroll of Grease](https://bg3.wiki/wiki/Scroll_of_Grease) (if unused)
+- [On Goblins: My Life Among the Conquering Host](../items/books/on-goblins-my-life-among-the-conquering-host.md)
+- [Ritual Staff](../equipment/weapons/ritual-staff.md)
+- [Scroll of Grease](../items/consumables/scroll-of-grease.md) (if unused)
 
 ## Notes and references
 

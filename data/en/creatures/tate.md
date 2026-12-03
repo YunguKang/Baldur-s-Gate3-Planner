@@ -35,29 +35,29 @@ Male
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers), [Jaheira's Family](https://bg3.wiki/wiki/Jaheira%27s_Family)
+[Harpers](../lore/harpers.md), [Jaheira's Family](../lore/jaheiras-family.md)
 
 ### Family
 
-[Jaheira](https://bg3.wiki/wiki/Jaheira) (adoptive mother)<br>[Jord](https://bg3.wiki/wiki/Jord) (adoptive brother)<br>[Jhessem](https://bg3.wiki/wiki/Jhessem) (adoptive sister)<br>[Rion](https://bg3.wiki/wiki/Rion) (adoptive sister)<br>[Fig](https://bg3.wiki/wiki/Fig) (adoptive sister)
+[Jaheira](jaheira.md) (adoptive mother)<br>[Jord](jord.md) (adoptive brother)<br>[Jhessem](jhessem.md) (adoptive sister)<br>[Rion](rion.md) (adoptive sister)<br>[Fig](fig.md) (adoptive sister)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -99,7 +99,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -137,7 +137,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -175,7 +175,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -199,7 +199,7 @@ Male
 
 `None`
 
-**Tate** is a [human](https://bg3.wiki/wiki/Human) child in [Lower City](https://bg3.wiki/wiki/Lower_City) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Tate** is a [human](../races/human.md) child in [Lower City](../locations/lower-city.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 > “ Jaheira! I d-didn't... didn't w-want to see. If you were r-really dead. They said...<...> Jord and Rion. They didn't think I c-could hear... „
 
@@ -209,11 +209,11 @@ Male
 
 ### Act Three
 
-Tate is [Jaheira's](https://bg3.wiki/wiki/Jaheira) adoptive child and lives in what is now [Elerrathin's Home](https://bg3.wiki/wiki/Elerrathin%27s_Home) along with Jaheira's other children. Tate is described as a "little sneak-thief" by Jaheira.[1] He keeps to himself upstairs, eavesdropping on conversations. Tate can give the party a [Harp-Shaped Pin](https://bg3.wiki/wiki/Harp-Shaped_Pin) that can be used to access [Jaheira's Basement](https://bg3.wiki/wiki/Jaheira%27s_Basement).
+Tate is [Jaheira's](jaheira.md) adoptive child and lives in what is now [Elerrathin's Home](../locations/elerrathins-home.md) along with Jaheira's other children. Tate is described as a "little sneak-thief" by Jaheira.[1] He keeps to himself upstairs, eavesdropping on conversations. Tate can give the party a [Harp-Shaped Pin](../items/other/harp-shaped-pin.md) that can be used to access [Jaheira's Basement](https://bg3.wiki/wiki/Jaheira's_Basement).
 
 ## Idle banter
 
-[Rion](https://bg3.wiki/wiki/Rion) occasionally tries to comfort Tate:
+[Rion](rion.md) occasionally tries to comfort Tate:
 
 [2]
 
@@ -261,7 +261,7 @@ Tate is [Jaheira's](https://bg3.wiki/wiki/Jaheira) adoptive child and lives in w
 
 ## Related literature
 
-- [Harper Report: No Leads](https://bg3.wiki/wiki/Harper_Report:_No_Leads)
+- [Harper Report: No Leads](../items/books/harper-report-no-leads.md)
 
 ## Notes and references
 

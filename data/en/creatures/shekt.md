@@ -38,29 +38,29 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Booyahg](https://bg3.wiki/wiki/Goblin_Booyahg)
+[Goblin Booyahg](goblin-booyahg.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -115,12 +115,12 @@ Female
 
 ## Conditions
 
-- [**Drunk**](https://bg3.wiki/wiki/Drunk)Has Disadvantage on Dexterity and Charisma checks.
+- [**Drunk**](../conditions/drunk.md)Has Disadvantage on Dexterity and Charisma checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -170,12 +170,12 @@ Female
 
 ## Conditions
 
-- [**Drunk**](https://bg3.wiki/wiki/Drunk)Has Disadvantage on Dexterity and Charisma checks.
+- [**Drunk**](../conditions/drunk.md)Has Disadvantage on Dexterity and Charisma checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -225,13 +225,13 @@ Female
 
 ## Conditions
 
-- [**Drunk**](https://bg3.wiki/wiki/Drunk)Has Disadvantage on Dexterity and Charisma checks.
+- [**Drunk**](../conditions/drunk.md)Has Disadvantage on Dexterity and Charisma checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -281,13 +281,13 @@ Female
 
 ## Conditions
 
-- [**Drunk**](https://bg3.wiki/wiki/Drunk)Has Disadvantage on Dexterity and Charisma checks.
+- [**Drunk**](../conditions/drunk.md)Has Disadvantage on Dexterity and Charisma checks.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -311,7 +311,7 @@ Female
 
 `GOB_Goblin_Generic`
 
-**Booyahg Shekt** is a goblin stationed at the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Booyahg Shekt** is a goblin stationed at the [Goblin Camp](../locations/goblin-camp.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Been boozin'? If ya need to clear yer head, priestess can help. „
 
@@ -321,52 +321,52 @@ Female
 
 ### Act One
 
-Booyahg Shekt is positioned in the main hall of the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum), east of the throne.
+Booyahg Shekt is positioned in the main hall of the [Shattered Sanctum](../locations/shattered-sanctum.md), east of the throne.
 
 ## Combat
 
 ### Attacks and actions
 
-[Acid Splash](https://bg3.wiki/wiki/Acid_Splash) (Action)
+[Acid Splash](../spells/level-0/acid-splash.md) (Action)
 
 Throw a bubble of acid that damages each creature it hits.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Grease](https://bg3.wiki/wiki/Grease) (Action + Level 1 Spell Slot)
+[Grease](../spells/level-1/grease.md) (Action + Level 1 Spell Slot)
 
-Cover the ground in flammable grease. It becomes [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) and creatures within can fall [Prone](https://bg3.wiki/wiki/Prone).
+Cover the ground in flammable grease. It becomes [Difficult Terrain](../conditions/difficult-terrain.md) and creatures within can fall [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Ritual Staff](https://bg3.wiki/wiki/Ritual_Staff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Ritual Staff](../equipment/weapons/ritual-staff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) (Action + Level 1 Spell Slot)
+[Ray of Sickness](../spells/level-1/ray-of-sickness.md) (Action + Level 1 Spell Slot)
 
-Possibly [Poisons](https://bg3.wiki/wiki/Poisoned) the target.
+Possibly [Poisons](../conditions/poisoned.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Ritual Staff](https://bg3.wiki/wiki/Ritual_Staff)
+- [Ritual Staff](../equipment/weapons/ritual-staff.md)
 
 ## Idle banter
 
-Shekt occassionally chats with [Tracker Azak](https://bg3.wiki/wiki/Azak)
+Shekt occassionally chats with [Tracker Azak](azak.md)
 
 [1]
 
 -
-  - **Booyahg Shekt**: You ever been to the [Underdark](https://bg3.wiki/wiki/Underdark)?
+  - **Booyahg Shekt**: You ever been to the [Underdark](../locations/underdark.md)?
 -
   - **Tracker Azak**: I was born in the Underdark, mate. An' I've got the lash-marks to show fer it.
 -
@@ -374,7 +374,7 @@ Shekt occassionally chats with [Tracker Azak](https://bg3.wiki/wiki/Azak)
 -
   - **Tracker Azak**: Yeah. An' the one thing I learned down there...
 -
-  - **Tracker Azak**: ...don't matter if you're a slave or a king. [Drow'll](https://bg3.wiki/wiki/Drow) pluck out yer eyes if you look at 'em wrong.
+  - **Tracker Azak**: ...don't matter if you're a slave or a king. [Drow'll](../races/drow.md) pluck out yer eyes if you look at 'em wrong.
 
 ## Notes and references
 

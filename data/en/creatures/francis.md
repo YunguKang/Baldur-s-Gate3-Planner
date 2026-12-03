@@ -48,15 +48,15 @@ Merchant
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -106,11 +106,11 @@ Merchant
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -156,11 +156,11 @@ Merchant
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -206,11 +206,11 @@ Merchant
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -230,21 +230,21 @@ Merchant
 
 `WLD_CRA_Corpse_ThrallsReward`
 
-**Francis**, named in-game as **Abducted Nobleman**, can be found in the [Nautiloid Wreck](https://bg3.wiki/wiki/Nautiloid_Wreck) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Francis**, named in-game as **Abducted Nobleman**, can be found in the [Nautiloid Wreck](https://bg3.wiki/wiki/Nautiloid_Wreck) during [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Before his abduction by [mind flayers](https://bg3.wiki/wiki/Mind_flayer), Francis was a wealthy pottery merchant. His corpse is strewn among the Nautiloid debris near the Intellect Devourers at X: 230 Y: 271.
+Before his abduction by [mind flayers](../races/mind-flayer.md), Francis was a wealthy pottery merchant. His corpse is strewn among the Nautiloid debris near the Intellect Devourers at X: 230 Y: 271.
 
 ## Loot
 
-- [Silver Locket](https://bg3.wiki/wiki/Silver_Locket)
+- [Silver Locket](../equipment/amulets/silver-locket.md)
 
 ## Speak with Dead
 
-Francis' corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Francis' corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 

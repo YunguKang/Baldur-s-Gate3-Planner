@@ -36,21 +36,21 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -100,7 +100,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -146,7 +146,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -192,7 +192,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -208,7 +208,7 @@ Male
 
 `Human_Child`
 
-**Alembrosius** is a [Human](https://bg3.wiki/wiki/Human) child in the Eastway district of the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Alembrosius** is a [Human](../races/human.md) child in the Eastway district of the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Mum'll be back soon. I mean - *ahem* - shopkeeper'll be back soon. „
 
@@ -218,6 +218,6 @@ Male
 
 ### Act Three
 
-Alembrosius is in the street behind the [Basilisk Gate Barracks](https://bg3.wiki/wiki/Basilisk_Gate_Barracks), near the [Candulhallow's Tombstones](https://bg3.wiki/wiki/Candulhallow%27s_Tombstones). He stands near Candulhallow's, at the street vendor point obviously maintained by his mother. He is looking after their goods - various pottery arranged on a carpet - while his mum is absent.
+Alembrosius is in the street behind the [Basilisk Gate Barracks](../locations/basilisk-gate-barracks.md), near the [Candulhallow's Tombstones](../locations/candulhallows-tombstones.md). He stands near Candulhallow's, at the street vendor point obviously maintained by his mother. He is looking after their goods - various pottery arranged on a carpet - while his mum is absent.
 
 If spoken to, Alembrosius invites the interacting party member to look at his pots and choose whatever they need. He tries to look like a grown-up, but does not actually sell anything.

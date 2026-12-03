@@ -95,14 +95,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
-- [**Devilishly Strong**](https://bg3.wiki/wiki/Devilishly_Strong)While close to Raphael, weapon attacks deal an additional 3d6 [Piercing](../core-rules/damage-types/piercing.md). Advantage on Strength/Dexterity ability checks and attacks.
+- [**Fleeting Protection**](../conditions/fleeting-protection.md)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
+- [**Devilishly Strong**](../conditions/devilishly-strong.md)While close to Raphael, weapon attacks deal an additional 3d6 [Piercing](../core-rules/damage-types/piercing.md). Advantage on Strength/Dexterity ability checks and attacks.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
-- [**Fiendish Blessing**](https://bg3.wiki/wiki/Fiendish_Blessing)+2 to [AC](../core-rules/armour-class.md).
+- [**Fiendish Blessing**](../features/passive/fiendish-blessing.md)+2 to [AC](../core-rules/armour-class.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -149,13 +149,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
+- [**Fleeting Protection**](../conditions/fleeting-protection.md)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
-- [**Fiendish Blessing**](https://bg3.wiki/wiki/Fiendish_Blessing)+2 to [AC](../core-rules/armour-class.md).
+- [**Fiendish Blessing**](../features/passive/fiendish-blessing.md)+2 to [AC](../core-rules/armour-class.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
@@ -202,16 +202,16 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fleeting Protection**](https://bg3.wiki/wiki/Fleeting_Protection)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
-- [**Devilishly Strong**](https://bg3.wiki/wiki/Devilishly_Strong)While close to Raphael, weapon attacks deal an additional 3d6 [Piercing](../core-rules/damage-types/piercing.md). Advantage on Strength/Dexterity ability checks and attacks.
+- [**Fleeting Protection**](../conditions/fleeting-protection.md)Reflects [Radiant](../core-rules/damage-types/radiant.md) damage back to attacker as 2x [Fire](../core-rules/damage-types/fire.md) damage, only once.
+- [**Devilishly Strong**](../conditions/devilishly-strong.md)While close to Raphael, weapon attacks deal an additional 3d6 [Piercing](../core-rules/damage-types/piercing.md). Advantage on Strength/Dexterity ability checks and attacks.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
-- [**Fiendish Blessing**](https://bg3.wiki/wiki/Fiendish_Blessing)+2 to [AC](../core-rules/armour-class.md).
+- [**Fiendish Blessing**](../features/passive/fiendish-blessing.md)+2 to [AC](../core-rules/armour-class.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Stygian Empowerment**](https://bg3.wiki/wiki/Stygian_Empowerment)Affected entity's weapon attacks deal an additional 3d6 [Piercing](../core-rules/damage-types/piercing.md) damage while within 18 m (60 ft) of Raphael
+- [**Stygian Empowerment**](../features/passive/stygian-empowerment.md)Affected entity's weapon attacks deal an additional 3d6 [Piercing](../core-rules/damage-types/piercing.md) damage while within 18 m (60 ft) of Raphael
 
 ## Technical
 
@@ -261,7 +261,7 @@ wiki_categories:
 
 ## About Vengeful Cambions
 
-Typically found in the Hells, Vengeful Cambions are half-fiend, half-mortal, and are resistant to many types of damage. They assist [Raphael](https://bg3.wiki/wiki/Raphael) in defending the [House of Hope](../locations/house-of-hope.md).
+Typically found in the Hells, Vengeful Cambions are half-fiend, half-mortal, and are resistant to many types of damage. They assist [Raphael](raphael.md) in defending the [House of Hope](../locations/house-of-hope.md).
 
 ## Combat
 
@@ -273,7 +273,7 @@ Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Rays of Fire](https://bg3.wiki/wiki/Rays_of_Fire) (Action)
+[Rays of Fire](../spells/level-2/rays-of-fire.md) (Action)
 
 Hurl 3 rays of fire. Each ray deals 3d6 [Fire](../core-rules/damage-types/fire.md) damage.
 

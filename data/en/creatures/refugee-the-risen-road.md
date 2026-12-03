@@ -33,19 +33,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 - Balanced
 - Tactician
@@ -86,11 +86,11 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -132,11 +132,11 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -160,17 +160,17 @@ Male
 
 `DEN_Refugee`
 
-**Refugee** is an unnamed corpse in the [Risen Road Toll House](https://bg3.wiki/wiki/Risen_Road#Toll_House) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Refugee** is an unnamed corpse in the [Risen Road Toll House](../locations/the-risen-road.md) during [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-The corpse of the unnamed refugee is in the same room as [Cyrel](https://bg3.wiki/wiki/Cyrel). He was part of [Anders'](https://bg3.wiki/wiki/Anders) group sent to kill [Karlach](https://bg3.wiki/wiki/Karlach). Although his living companions claim allegiance to [Tyr](https://bg3.wiki/wiki/Tyr), speaking to him via [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) reveals their ruse.
+The corpse of the unnamed refugee is in the same room as [Cyrel](cyrel.md). He was part of [Anders'](anders.md) group sent to kill [Karlach](karlach.md). Although his living companions claim allegiance to [Tyr](tyr.md), speaking to him via [Speak with Dead](../spells/level-3/speak-with-dead.md) reveals their ruse.
 
 ## Speak with Dead
 
-The refugee can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+The refugee can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 
@@ -180,9 +180,9 @@ The refugee can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_
 
 - How did you die?
   -
-    - **Refugee**: ... [Zariel's](https://bg3.wiki/wiki/Zariel) brute... destroyed me...
+    - **Refugee**: ... [Zariel's](zariel.md) brute... destroyed me...
 
-- You killed a pack of [gnolls](https://bg3.wiki/wiki/Gnoll). How?
+- You killed a pack of [gnolls](../races/gnoll.md). How?
   -
     - **Refugee**: ... the pact... power...
     - A pact? Which devil did you deal with?

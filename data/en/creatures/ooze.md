@@ -30,15 +30,15 @@ Oozes are typically amorphous blobs, or cubes, with very minimal intelligence. T
 - [Fetid Ooze](fetid-ooze.md)
 - [Greaseball](greaseball.md)
 - [Ochre Jelly](ochre-jelly.md)
-- [Zlorb](https://bg3.wiki/wiki/Strange_Ox)[1]
+- [Zlorb](strange-ox.md)[1]
 
 ## Related spells and abilities
 
 - [Accursed Spectre](../features/passive/accursed-spectre-passive-feature.md) – Cannot be used on constructs, elementals, oozes, or plants
-- [Blood-Scent Frenzy](https://bg3.wiki/wiki/Blood-Scent_Frenzy) – Does not grant advantage against constructs, elementals, oozes, or plants
+- [Blood-Scent Frenzy](../conditions/blood-scent-frenzy.md) – Does not grant advantage against constructs, elementals, oozes, or plants
 - [Bursting Sinew](../spells/level-0/bursting-sinew.md) – Cannot be used on constructs, elementals, oozes, or plants
-- [Slam (Zombie)](https://bg3.wiki/wiki/Slam_(Zombie)) – Constructs, elementals, oozes, plants, and undead aren't affected.
-- [Vampire Bite](https://bg3.wiki/wiki/Vampire_Bite) – Cannot be used on constructs, elementals, oozes, plants, and undead
+- [Slam (Zombie)](../features/actions/slam-zombie.md) – Constructs, elementals, oozes, plants, and undead aren't affected.
+- [Vampire Bite](../features/actions/vampire-bite.md) – Cannot be used on constructs, elementals, oozes, plants, and undead
 
 ## Notes
 

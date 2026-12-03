@@ -38,21 +38,21 @@ Male
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -60,7 +60,7 @@ Male
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)[1]
+[Fighter](../classes/fighter.md)[1]
 
 - Balanced
 - Explorer
@@ -118,11 +118,11 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -176,11 +176,11 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -234,11 +234,11 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -258,7 +258,7 @@ Male
 
 `EQP_Rapier_Studded`
 
-**Harper Essius** is a confident[2] [Harper](https://bg3.wiki/wiki/Harper) at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) in [Act Two](https://bg3.wiki/wiki/Act_Two). Depending on party choices in Act Two, he assists the party during the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers).
+**Harper Essius** is a confident[2] [Harper](https://bg3.wiki/wiki/Harper) at the [Last Light Inn](../locations/last-light-inn.md) in [Act Two](../quests/acts/act-two.md). Depending on party choices in Act Two, he assists the party during the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md).
 
 > “ Jaheira will see us through this matter. She always does. „
 
@@ -270,31 +270,31 @@ Male
 
 #### Last Light Inn
 
-Essius is at the Last Light Inn's plaza, chatting with [Fist Ulthred](https://bg3.wiki/wiki/Ulthred) next to the fountain. Whereas Ulthred is initially skeptical and doubtful of the party, Essius attempts to talk him down and be open to the party's help. As Ulthred displays some nervousness at being in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands), Essius tells him he has seen worse alleyways in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).[3]
+Essius is at the Last Light Inn's plaza, chatting with [Fist Ulthred](ulthred.md) next to the fountain. Whereas Ulthred is initially skeptical and doubtful of the party, Essius attempts to talk him down and be open to the party's help. As Ulthred displays some nervousness at being in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md), Essius tells him he has seen worse alleyways in [Baldur's Gate](../locations/baldurs-gate.md).[3]
 
-If [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) is exposed as a [True Soul](https://bg3.wiki/wiki/True_Soul), Essius is [Surprised](https://bg3.wiki/wiki/Surprised) and joins the fight against his summoned [Crawling Claws](https://bg3.wiki/wiki/Crawling_Claw_(creature)).
+If [Marcus](marcus-falgor.md) is exposed as a [True Soul](../unsorted/absolute.md), Essius is [Surprised](../conditions/surprised.md) and joins the fight against his summoned [Crawling Claws](crawling-claw-creature.md).
 
 #### Resolve the Abduction
 
-When Marcus attacks the inn and attempts to kidnap [Isobel](https://bg3.wiki/wiki/Isobel) during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), Essius frequently is amongst the Harpers who avoid being [Impaled](https://bg3.wiki/wiki/Impaled), and runs up to fight the [Winged Horrors](https://bg3.wiki/wiki/Winged_Horror). If Isobel is not saved, Essius and everyone in Last Light Inn turn into a [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)), save for [Jaheira](https://bg3.wiki/wiki/Jaheira).
+When Marcus attacks the inn and attempts to kidnap [Isobel](isobel.md) during [Resolve the Abduction](../quests/resolve-the-abduction.md), Essius frequently is amongst the Harpers who avoid being [Impaled](../conditions/impaled.md), and runs up to fight the [Winged Horrors](winged-horror.md). If Isobel is not saved, Essius and everyone in Last Light Inn turn into a [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md), save for [Jaheira](jaheira.md).
 
 #### Assault Moonrise Towers
 
-If Isobel is saved at the Last Light Inn, and the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), Essius follow Jaheira to the assault on Moonrise Towers, where he, along with Harper [Antony](https://bg3.wiki/wiki/Antony), [Lymn](https://bg3.wiki/wiki/Lymn), and [Naysa](https://bg3.wiki/wiki/Naysa) survive the first assault and assists the party in the remaining fight against [Absolute](https://bg3.wiki/wiki/Absolute) forces.
+If Isobel is saved at the Last Light Inn, and the [Nightsong](aylin.md) is freed from her cage and heads for [Moonrise Towers](../locations/moonrise-towers.md), Essius follow Jaheira to the assault on Moonrise Towers, where he, along with Harper [Antony](antony.md), [Lymn](lymn.md), and [Naysa](naysa.md) survive the first assault and assists the party in the remaining fight against [Absolute](../unsorted/absolute.md) forces.
 
-After the main battle, if Essius survive the fight, he guards the first floor of Moonrise with the remaining [Harpers](https://bg3.wiki/wiki/Harpers). Once [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) is defeated and the party progress to [Act Three](https://bg3.wiki/wiki/Act_Three), Essius completely disappears.[4][5]
+After the main battle, if Essius survive the fight, he guards the first floor of Moonrise with the remaining [Harpers](../lore/harpers.md). Once [Ketheric Thorm](ketheric-thorm.md) is defeated and the party progress to [Act Three](../quests/acts/act-three.md), Essius completely disappears.[4][5]
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Rapier](https://bg3.wiki/wiki/Rapier)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Rapier](../equipment/weapons/rapier.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -304,9 +304,9 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Longbow](https://bg3.wiki/wiki/Longbow)[7]
-- [Rapier](https://bg3.wiki/wiki/Rapier)
-- [Studded Leather Armour](https://bg3.wiki/wiki/Studded_Leather_Armour)
+- [Longbow](../equipment/weapons/longbow.md)[7]
+- [Rapier](../equipment/weapons/rapier.md)
+- [Studded Leather Armour](../equipment/armour/studded-leather-armour.md)
 
 ## Idle banter
 
@@ -315,7 +315,7 @@ Make a ranged attack with your equipped weapon.
 -
   - **Ulthred**: I wish we'd gear up and head out. All this standing around is making me antsy.
 -
-  - **Essius**: Got to have a plan first. Got to trust [Jaheira](https://bg3.wiki/wiki/Jaheira) to come up with one.
+  - **Essius**: Got to have a plan first. Got to trust [Jaheira](jaheira.md) to come up with one.
 -
   - **Ulthred**: I don't.
 -
@@ -326,7 +326,7 @@ Make a ranged attack with your equipped weapon.
 [8]
 
 -
-  - **Essius**: [Duke Ravengard's](https://bg3.wiki/wiki/Ulder_Ravengard) still alive, you reckon?
+  - **Essius**: [Duke Ravengard's](ulder-ravengard.md) still alive, you reckon?
 -
   - **Ulthred**: He better be, or I'm a dead man walking.
 -
@@ -341,7 +341,7 @@ Make a ranged attack with your equipped weapon.
 -
   - **Ulthred**: This place gives me the creeps.
 -
-  - **Essius**: Seen alleyways in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) that are plenty worse in their way.
+  - **Essius**: Seen alleyways in [Baldur's Gate](../locations/baldurs-gate.md) that are plenty worse in their way.
 -
   - **Ulthred**: Yeah?
 -
@@ -353,16 +353,16 @@ Make a ranged attack with your equipped weapon.
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
 
 ## Notes and references
 
-1. ↑ Essius does not have the same stat block as [Antony](https://bg3.wiki/wiki/Antony), [Lymn](https://bg3.wiki/wiki/Lymn), or [Naysa](https://bg3.wiki/wiki/Naysa), nor does he share the [ranger](https://bg3.wiki/wiki/Ranger) class with them. Instead, Essius seems to be have a non-descript DEX-based melee archetype.
-2. ↑ According to devnotes, Essius is a rather long-lived [gnome](https://bg3.wiki/wiki/Gnome) and experienced Harper. Devnotes:<br>*Default dialogue for the confident and experienced harper when standing guard at the fountain.*<br>*Two guards standing by a fountain, one a long-lived gnome Harper and one a rough-and-ready Flaming Fist human. The Fist is on edge and none too friendly, the Harper is calmer and more forthcoming.*
-3. ↑ Dialogue with [Ulthred](https://bg3.wiki/wiki/Ulthred):<br>*"This place gives me the creeps."* - Ulthred<br>*"Seen alleyways in Baldur's Gate that are plenty worse in their way."* - Essius<br>*"Yeah?"*<br>*"Heapside narrows at night time? Two steps in and you're likely to become some dagger's new sheath."*<br>*"Ain't my neck of the woods."*<br>*"Count your lucky stars."*
-4. ↑ If Essius is killed at any point before the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers), a replacement Harper (either [Olys](https://bg3.wiki/wiki/Olys), [Grenywald](https://bg3.wiki/wiki/Grenywald), [Lanni](https://bg3.wiki/wiki/Lanni), or [Lilineth](https://bg3.wiki/wiki/Lilineth)) will take Essius' place.
-5. ↑ Essius is the only surviving [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers), non-failsafe Harper who is not able to be called in during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain) as part of the [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) variant [Silver Harp Squadron](https://bg3.wiki/wiki/Silver_Harp_Squadron), even if all the other remaining Harpers are dead.
-6. ↑ As of [Patch 6](https://bg3.wiki/wiki/Patch_Notes) and after, despite having [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), Essius is not able to attack twice during his turns.
-7. ↑ Unlike the other Harpers during the Assault on Moonrise, Essius does not naturally spawn with a [Longbow](https://bg3.wiki/wiki/Longbow), and is instead given one at the start of the battle.
+1. ↑ Essius does not have the same stat block as [Antony](antony.md), [Lymn](lymn.md), or [Naysa](naysa.md), nor does he share the [ranger](../classes/ranger.md) class with them. Instead, Essius seems to be have a non-descript DEX-based melee archetype.
+2. ↑ According to devnotes, Essius is a rather long-lived [gnome](../races/gnome.md) and experienced Harper. Devnotes:<br>*Default dialogue for the confident and experienced harper when standing guard at the fountain.*<br>*Two guards standing by a fountain, one a long-lived gnome Harper and one a rough-and-ready Flaming Fist human. The Fist is on edge and none too friendly, the Harper is calmer and more forthcoming.*
+3. ↑ Dialogue with [Ulthred](ulthred.md):<br>*"This place gives me the creeps."* - Ulthred<br>*"Seen alleyways in Baldur's Gate that are plenty worse in their way."* - Essius<br>*"Yeah?"*<br>*"Heapside narrows at night time? Two steps in and you're likely to become some dagger's new sheath."*<br>*"Ain't my neck of the woods."*<br>*"Count your lucky stars."*
+4. ↑ If Essius is killed at any point before the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md), a replacement Harper (either [Olys](olys.md), [Grenywald](grenywald.md), [Lanni](lanni.md), or [Lilineth](lilineth.md)) will take Essius' place.
+5. ↑ Essius is the only surviving [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md), non-failsafe Harper who is not able to be called in during [Confront the Elder Brain](../quests/confront-the-elder-brain.md) as part of the [Gather Your Allies](../features/actions/gather-your-allies-class-action.md) variant [Silver Harp Squadron](../features/actions/silver-harp-squadron.md), even if all the other remaining Harpers are dead.
+6. ↑ As of [Patch 6](../meta/patch-notes.md) and after, despite having [Extra Attack](../features/passive/extra-attack.md), Essius is not able to attack twice during his turns.
+7. ↑ Unlike the other Harpers during the Assault on Moonrise, Essius does not naturally spawn with a [Longbow](../equipment/weapons/longbow.md), and is instead given one at the start of the battle.
 8. ↑ 8.0 8.1 8.2 Dialogue file: [Outcasts/HAV_HavenOutcasts_AD_FountainGuards_ThreeWay.html Act2/Haven/Haven Outcasts/HAV_HavenOutcasts_AD_FountainGuards_ThreeWay](https://dialog.moxifer.com/dialog/Act2/Haven/Haven)

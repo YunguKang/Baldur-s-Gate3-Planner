@@ -41,7 +41,7 @@ Male
 
 ### Faction
 
-[Zhentarim](https://bg3.wiki/wiki/Zhentarim)
+[Zhentarim](../lore/zhentarim.md)
 
 ## Stats
 
@@ -138,7 +138,7 @@ Male
 - [**Martial Arts: Dextrous Attacks**](../features/passive/martial-arts-dextrous-attacks.md)Attacks with [Monk weapons](../classes/monk.md) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Purity of Body**](../features/passive/purity-of-body.md)You are [Immune](../core-rules/resistances.md) to Poison damage and can't be Poisoned or affected by disease thanks to the purifying ki flowing through your meridians.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 - [**Slow Fall**](../features/passive/slow-fall.md)When you fall, you can use your reaction to gain [Resistance](../core-rules/resistances.md) to Falling damage.
 - [**Stillness of Mind**](../features/passive/stillness-of-mind-passive-feature.md)If [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md), automatically cast [Stillness of Mind](../features/actions/stillness-of-mind.md) to remove them.
 - [**Unarmoured Defence**](../features/passive/unarmoured-defence-monk.md)Your reflexes are as effective as any [armour](../equipment/armour/armour.md). While not wearing armour, you add your [Wisdom Modifier](../core-rules/abilities/wisdom.md) to your [Armour Class](../core-rules/armour-class.md).
@@ -209,7 +209,7 @@ Male
 - [**Martial Arts: Dextrous Attacks**](../features/passive/martial-arts-dextrous-attacks.md)Attacks with [Monk weapons](../classes/monk.md) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Purity of Body**](../features/passive/purity-of-body.md)You are [Immune](../core-rules/resistances.md) to Poison damage and can't be Poisoned or affected by disease thanks to the purifying ki flowing through your meridians.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 - [**Slow Fall**](../features/passive/slow-fall.md)When you fall, you can use your reaction to gain [Resistance](../core-rules/resistances.md) to Falling damage.
 - [**Stillness of Mind**](../features/passive/stillness-of-mind-passive-feature.md)If [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md), automatically cast [Stillness of Mind](../features/actions/stillness-of-mind.md) to remove them.
 - [**Unarmoured Defence**](../features/passive/unarmoured-defence-monk.md)Your reflexes are as effective as any [armour](../equipment/armour/armour.md). While not wearing armour, you add your [Wisdom Modifier](../core-rules/abilities/wisdom.md) to your [Armour Class](../core-rules/armour-class.md).
@@ -280,7 +280,7 @@ Male
 - [**Martial Arts: Dextrous Attacks**](../features/passive/martial-arts-dextrous-attacks.md)Attacks with [Monk weapons](../classes/monk.md) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Purity of Body**](../features/passive/purity-of-body.md)You are [Immune](../core-rules/resistances.md) to Poison damage and can't be Poisoned or affected by disease thanks to the purifying ki flowing through your meridians.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 - [**Slow Fall**](../features/passive/slow-fall.md)When you fall, you can use your reaction to gain [Resistance](../core-rules/resistances.md) to Falling damage.
 - [**Stillness of Mind**](../features/passive/stillness-of-mind-passive-feature.md)If [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md), automatically cast [Stillness of Mind](../features/actions/stillness-of-mind.md) to remove them.
 - [**Unarmoured Defence**](../features/passive/unarmoured-defence-monk.md)Your reflexes are as effective as any [armour](../equipment/armour/armour.md). While not wearing armour, you add your [Wisdom Modifier](../core-rules/abilities/wisdom.md) to your [Armour Class](../core-rules/armour-class.md).
@@ -304,7 +304,7 @@ Male
 
 `EQP_Dagger_B`
 
-**Phase** is a [rock gnome](https://bg3.wiki/wiki/Rock_gnome) [monk](../classes/monk.md) and [Zhent](https://bg3.wiki/wiki/Zhentarim) working as a mercenary for the [Guild](../lore/the-guild.md) and [Nine-Fingers Keene](nine-fingers-keene.md). He is at the southwestern corner of the [Guildhall](https://bg3.wiki/wiki/Guildhall), standing guard in the event of an attack by the [Stone Lord](minsc.md).
+**Phase** is a [rock gnome](https://bg3.wiki/wiki/Rock_gnome) [monk](../classes/monk.md) and [Zhent](../lore/zhentarim.md) working as a mercenary for the [Guild](../lore/the-guild.md) and [Nine-Fingers Keene](nine-fingers-keene.md). He is at the southwestern corner of the [Guildhall](../locations/guildhall.md), standing guard in the event of an attack by the [Stone Lord](minsc.md).
 
 > “ The Guild's no army, however tough they act. Just twenty different thieving crews, come to hide behind Nine-Fingers' skirts. „
 
@@ -314,15 +314,15 @@ Male
 
 ### Protecting the Guildhall
 
-Phase is first seen at the [Guildhall](https://bg3.wiki/wiki/Guildhall), working as a mercenary for the [Guild](../lore/the-guild.md) and guarding the Guildhall in the event of a potential attack by the [Stone Lord](minsc.md). He is not blind to [Nine-Fingers Keene](nine-fingers-keene.md) looking down upon him and the rest of the Zhentarim, but despite this, he is certain that the guildmaster would nonetheless be glad to have him once the Stone Lord attacks,[1] and is eager to take the fight to the Stone Lord.[2]
+Phase is first seen at the [Guildhall](../locations/guildhall.md), working as a mercenary for the [Guild](../lore/the-guild.md) and guarding the Guildhall in the event of a potential attack by the [Stone Lord](minsc.md). He is not blind to [Nine-Fingers Keene](nine-fingers-keene.md) looking down upon him and the rest of the Zhentarim, but despite this, he is certain that the guildmaster would nonetheless be glad to have him once the Stone Lord attacks,[1] and is eager to take the fight to the Stone Lord.[2]
 
-Phase stands guard at X: -40 Y: 738, occasionally chatting with [Slick Inatra](https://bg3.wiki/wiki/Slick_Inatra) whenever she stops by. In fact, he is often chastised by her for his lack of hygiene and his tendencies for placing bets.[3][4] He also seems completely unaware of the Zhents' true purpose at the Guildhall.
+Phase stands guard at X: -40 Y: 738, occasionally chatting with [Slick Inatra](slick-inatra.md) whenever she stops by. In fact, he is often chastised by her for his lack of hygiene and his tendencies for placing bets.[3][4] He also seems completely unaware of the Zhents' true purpose at the Guildhall.
 
 ### Battle for the Guildhall
 
-When [Roah Moonglow](roah-moonglow.md), [Boss Friol](friol.md), or [Trinoda](https://bg3.wiki/wiki/Trinoda) attempts to take over the Guildhall, Phase joins the fight alongside his Zhentarim allies against the Guild. Siding against the Zhentarim ends in Phase's demise, or in his disappearance if he is knocked out.[5]
+When [Roah Moonglow](roah-moonglow.md), [Boss Friol](friol.md), or [Trinoda](trinoda.md) attempts to take over the Guildhall, Phase joins the fight alongside his Zhentarim allies against the Guild. Siding against the Zhentarim ends in Phase's demise, or in his disappearance if he is knocked out.[5]
 
-If the party members side with the Zhentarim, win the battle, and he survives the fight in [Guildhall](https://bg3.wiki/wiki/Guildhall), Phase moves to guard the door leading into the guildmaster's office.
+If the party members side with the Zhentarim, win the battle, and he survives the fight in [Guildhall](../locations/guildhall.md), Phase moves to guard the door leading into the guildmaster's office.
 
 ## Combat
 
@@ -360,7 +360,7 @@ Afterwards, you have [Advantage](../core-rules/advantage.md) on your next melee 
 
 ## Related quests
 
-- [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke)
+- [Aid the Underduke](../quests/aid-the-underduke.md)
 
 ## Idle banter
 
@@ -411,7 +411,7 @@ Afterwards, you have [Advantage](../core-rules/advantage.md) on your next melee 
 ## Notes and references
 
 1. ↑ *"Keene might look down on the Zhentarim, but she'll be glad of us once the Stone Lord comes knocking."*
-2. ↑ "Dialogue with [Slick Inatra](https://bg3.wiki/wiki/Slick_Inatra):<br>*"What are we waiting for, Inatra? If we're meant to fight this Stone Lord, then let's bloody be about it."* - Phase <br> *"See my uniform, Phase? It's nicer than yours, agreed? And not just because I don't sleep in it. That's because I outrank you. So when I say that I haven't even been told our orders yet, I want you to believe me."* - Slick Inatra <br>*"Yes. Sergeant."* - Phase <br>*"I'd also like you to bathe sometime this tenday."*<br> *"Yes, sergeant."*
+2. ↑ "Dialogue with [Slick Inatra](slick-inatra.md):<br>*"What are we waiting for, Inatra? If we're meant to fight this Stone Lord, then let's bloody be about it."* - Phase <br> *"See my uniform, Phase? It's nicer than yours, agreed? And not just because I don't sleep in it. That's because I outrank you. So when I say that I haven't even been told our orders yet, I want you to believe me."* - Slick Inatra <br>*"Yes. Sergeant."* - Phase <br>*"I'd also like you to bathe sometime this tenday."*<br> *"Yes, sergeant."*
 3. ↑ "Dialogue with Slick Inatra:<br>*"The locals going to kick us out, sergeant?"* - Phase <br>*"Just you, Phase. You rob the place of its glamour."* - Slick Inatra <br>*"No loss. Last time I was here they had dice, blood-bouts, the works. Now it's just a lot of sulking pickpockets."*<br> *"Those sulks are paying us, Phase. So chin up, make your coin, and you can lose it somewhere else. Aye?"*
 4. ↑ According to Slick Inatra, Phase has questionable hygiene, and sleeps in his uniform.
 5. ↑ If sided with, Phase is one of the most powerful Zhents during the battle despite his low damage output, as much of the Zhents' survival during their encounter with [the Guild](../lore/the-guild.md) rest on Phase being able to stun their enemies' biggest damage-dealers.

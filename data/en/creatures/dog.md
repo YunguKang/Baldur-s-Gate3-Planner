@@ -85,13 +85,13 @@ wiki_categories:
 
 ## Involvement
 
-Dogs can be spoken to using [Speak with Animals](../spells/level-1/speak-with-animals.md). [Scratch](scratch.md) the dog is also available as a [camp follower](../characters/camp-followers.md), after adopting him in the [Wilderness](https://bg3.wiki/wiki/Wilderness) and receiving his item [Scratch's Ball](../items/other/scratchs-ball.md).
+Dogs can be spoken to using [Speak with Animals](../spells/level-1/speak-with-animals.md). [Scratch](scratch.md) the dog is also available as a [camp follower](../characters/camp-followers.md), after adopting him in the [Wilderness](../locations/wilderness.md) and receiving his item [Scratch's Ball](../items/other/scratchs-ball.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(dog)) (Action)
+[Bite](../features/actions/bite-dog.md) (Action)
 
 Bite a target.
 
@@ -99,24 +99,24 @@ Bite a target.
 
 ## Dog characters
 
-- [Biscotti](https://bg3.wiki/wiki/Biscotti)
-- [Gustav](https://bg3.wiki/wiki/Gustav)
+- [Biscotti](biscotti.md)
+- [Gustav](gustav.md)
 - [Scratch](scratch.md)
-- [Sparky](https://bg3.wiki/wiki/Sparky)
-- [Zola](https://bg3.wiki/wiki/Zola)
+- [Sparky](sparky.md)
+- [Zola](zola.md)
 
 ### Undead
 
-- [Gordis](https://bg3.wiki/wiki/Gordis)
-- [Rocky](https://bg3.wiki/wiki/Rocky)
-- [Zina](https://bg3.wiki/wiki/Zina)
+- [Gordis](gordis.md)
+- [Rocky](rocky.md)
+- [Zina](zina.md)
 
 ## Dog-like creatures
 
-- [Bitey Buddy](https://bg3.wiki/wiki/Bitey_Buddy)
-- [Doggy](https://bg3.wiki/wiki/Doggy)
-- [Nimbus](https://bg3.wiki/wiki/Nimbus)
-- [Squire](https://bg3.wiki/wiki/Squire)
+- [Bitey Buddy](bitey-buddy.md)
+- [Doggy](doggy.md)
+- [Nimbus](nimbus.md)
+- [Squire](squire.md)
 
 ## Dog-themed items
 

@@ -49,7 +49,7 @@ Male
 
 ### Family
 
-[Bhaal](bhaal.md) (progenitor)<br>[Orin](orin.md) (granddaughter, daughter)<br>[Helena Anchev](https://bg3.wiki/wiki/Helena_Anchev) (daughter)<br>[The Dark Urge](the-dark-urge-origin.md) (relative)
+[Bhaal](bhaal.md) (progenitor)<br>[Orin](orin.md) (granddaughter, daughter)<br>[Helena Anchev](helena-anchev.md) (daughter)<br>[The Dark Urge](the-dark-urge-origin.md) (relative)
 
 ### Hometown
 
@@ -101,10 +101,10 @@ Male
 
 `LOW_Sarevok`
 
-| Overview | [Combat](https://bg3.wiki/wiki/Sarevok_Anchev/Combat) |
+| Overview | [Combat](sarevok-anchev-combat.md) |
 |---|---|
 
-**Sarevok Anchev** is a legendary [Bhaalspawn](https://bg3.wiki/wiki/Bhaalspawn). He was the main antagonist of *Baldur's Gate* and a possible companion in *Baldur's Gate II: Throne of Bhaal*. He can be found in the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) under [Candulhallow's Tombstones](https://bg3.wiki/wiki/Candulhallow's_Tombstones) during [Act Three](../quests/acts/act-three.md).
+**Sarevok Anchev** is a legendary [Bhaalspawn](../unsorted/bhaalspawn.md). He was the main antagonist of *Baldur's Gate* and a possible companion in *Baldur's Gate II: Throne of Bhaal*. He can be found in the [Murder Tribunal](../locations/murder-tribunal.md) under [Candulhallow's Tombstones](../locations/candulhallows-tombstones.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Our lord does not care for beauty. Bhaal cares only for death. Death in numbers. Death in droves. „
 
@@ -124,25 +124,25 @@ Over time, he developed an interest in his bhaalspawn heritage, ultimately setti
 
 He convinced his father that his plan would bring them immense wealth and influence. They sabotaged the iron ore production by Nashkel Mines and blamed it on Amn. When Sarevok's sibling, another bhaalspawn -- Gorion's Ward (the main protagonist of the first *Baldur's Gate* games) -- learned of his plan, Sarevok killed the Iron Throne leaders, including Rieltar, and framed Gorion's Ward for it.
 
-Terrified with the possibility of coming war, the people of Baldur's Gate nominated Sarevok as one of the new Grand Dukes of the city. During his coronation, Sarevok was confronted by his sibling and exposed in front of Baldurian nobility. Having fled to the [Temple of Bhaal](../locations/bhaal-temple.md) located in the [Undercity](https://bg3.wiki/wiki/Undercity_Ruins), a final battle took place between the Ward's and Sarevok's respective groups, ending in Sarevok's defeat and death.
+Terrified with the possibility of coming war, the people of Baldur's Gate nominated Sarevok as one of the new Grand Dukes of the city. During his coronation, Sarevok was confronted by his sibling and exposed in front of Baldurian nobility. Having fled to the [Temple of Bhaal](../locations/bhaal-temple.md) located in the [Undercity](../locations/undercity-ruins.md), a final battle took place between the Ward's and Sarevok's respective groups, ending in Sarevok's defeat and death.
 
 In death Sarevok lost his bhaalspawn divine spark. Some time later, Sarevok's essence manifested in the pocket plane of Bhaal's Throne of Blood. He offered Gorion's Ward vital information in exchange for a part of their divine soul so that he might live again. This time Sarevok traveled alongside his sibling as an ally.
 
 ### Recent events
 
-Sarevok eventually returned to Baldur's Gate and started a new cult of Bhaal. He became a judge of the Murder Tribunal, assisted by echoes of Bhaal's other servants -- [Abazigal](https://bg3.wiki/wiki/Echo_of_Abazigal), [Amelyssan](https://bg3.wiki/wiki/Echo_of_Amelyssan), [Illasera](https://bg3.wiki/wiki/Echo_of_Illasera), and [Sendai](https://bg3.wiki/wiki/Echo_of_Sendai).
+Sarevok eventually returned to Baldur's Gate and started a new cult of Bhaal. He became a judge of the Murder Tribunal, assisted by echoes of Bhaal's other servants -- [Abazigal](echo-of-abazigal.md), [Amelyssan](echo-of-amelyssan.md), [Illasera](echo-of-illasera.md), and [Sendai](echo-of-sendai.md).
 
-He had a daughter named [Helena Anchev](https://bg3.wiki/wiki/Helena_Anchev), and with her, he had [Orin](orin.md). Thus, Orin is Sarevok's daughter and also his granddaughter. Orin, unaware of this fact, views Sarevok only as her grandfather. Sarevok eventually told Helena that she must sacrifice Orin to Bhaal. However, Orin killed Helena in the attempt.
+He had a daughter named [Helena Anchev](helena-anchev.md), and with her, he had [Orin](orin.md). Thus, Orin is Sarevok's daughter and also his granddaughter. Orin, unaware of this fact, views Sarevok only as her grandfather. Sarevok eventually told Helena that she must sacrifice Orin to Bhaal. However, Orin killed Helena in the attempt.
 
 ## Involvement
 
-The party can meet Sarevok at the Murder Tribunal as part of the [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders) and [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md) quests, along with the Echo of Amelyssan, Echo of Sendai, and Echo of Illasera. Later the Echo of Abazigal can also be encountered under certain circumstances. Meeting him grants the [Villain of the Ages](../backgrounds/entertainer.md) to party members with the [Entertainer](../backgrounds/entertainer.md) background.
+The party can meet Sarevok at the Murder Tribunal as part of the [Investigate the Murders](../quests/investigate-the-murders.md) and [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md) quests, along with the Echo of Amelyssan, Echo of Sendai, and Echo of Illasera. Later the Echo of Abazigal can also be encountered under certain circumstances. Meeting him grants the [Villain of the Ages](../backgrounds/entertainer.md) to party members with the [Entertainer](../backgrounds/entertainer.md) background.
 
 If the party wish to impress the Murder Tribunal, Sarevok proclaims there is no better mirror in which to see the true nature of a killer than his victim. Thus, he summons the image of one of the murder victims. The spectre cannot speak, as the murderer stole its voice; the party must speak for it. Sarevok asks how the pitiful creature was slain.
 
-If the soul was slain by the party, no deception checks are needed. Saying, that the details do not matter, or the victim was honourably killed in combat, makes Sarevok and the echoes hostile. Otherwise, Sarevok leads the party to the Dread Lord's Abattoir for the next challenge. Inside the abattoir is the hollyphant investigator, [Valeria](https://bg3.wiki/wiki/Valeria). The party must kill Valeria, which results in the player character becoming an unholy assassin of Bhaal, or slay Sarevok.
+If the soul was slain by the party, no deception checks are needed. Saying, that the details do not matter, or the victim was honourably killed in combat, makes Sarevok and the echoes hostile. Otherwise, Sarevok leads the party to the Dread Lord's Abattoir for the next challenge. Inside the abattoir is the hollyphant investigator, [Valeria](valeria.md). The party must kill Valeria, which results in the player character becoming an unholy assassin of Bhaal, or slay Sarevok.
 
-If the party kill Valeria, Sarevok congratulates and rewards them with the [Map to Bhaal Temple](https://bg3.wiki/wiki/Map_to_Bhaal_Temple) as well as the [Amulet of Bhaal](../equipment/amulets/amulet-of-bhaal.md) which can unlock the path to Orin.
+If the party kill Valeria, Sarevok congratulates and rewards them with the [Map to Bhaal Temple](../items/books/map-to-bhaal-temple.md) as well as the [Amulet of Bhaal](../equipment/amulets/amulet-of-bhaal.md) which can unlock the path to Orin.
 
 An additional scene plays if either [Minsc](minsc.md) or [Jaheira](jaheira.md) is in the party during the tribunal. Sarevok instantly recognizes them and declares them traitors. The party can respond by stating they are sacrifices offered up to Bhaal and kill them, or go through Intimidation or Performance checks to make Jaheira and / or Minsc kneel before the Tribunal. Doing the latter satisfies Sarevok enough to allow the Tribunal to continue, and both Minsc and Jaheira can be baptised as unholy assassins. The party also gain an option to initiate combat by asking Jaheira and / or Minsc whether either of them would like to kill Sarevok again. They then defer to the player character, saying they do not need to repeat the experience. If only Jaheira and / or Minsc are present when interacting with the Murder Tribunal, there are no dialogue options or checks: Sarevok and the echoes become hostile after the cut-scene conversation is complete.
 
@@ -152,35 +152,35 @@ Killing Sarevok (regardless of the circumstances) grants the inspiration [Spawn 
 
 ## Combat
 
-> Main article: [Sarevok Anchev/Combat](https://bg3.wiki/wiki/Sarevok_Anchev/Combat)
+> Main article: [Sarevok Anchev/Combat](sarevok-anchev-combat.md)
 
 ### Notable loot
 
-- [Abattoir Key](https://bg3.wiki/wiki/Abattoir_Key)
+- [Abattoir Key](../items/other/abattoir-key.md)
 - [Amulet of Bhaal](../equipment/amulets/amulet-of-bhaal.md)
-- [Map to Bhaal Temple](https://bg3.wiki/wiki/Map_to_Bhaal_Temple)
+- [Map to Bhaal Temple](../items/books/map-to-bhaal-temple.md)
 - [Sarevok's Horned Helmet](../equipment/headwear/sarevoks-horned-helmet.md)
 - [Sword of Chaos](../equipment/weapons/sword-of-chaos.md)
 
 ## Related quests
 
-- [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin's_Netherstone)
+- [Get Orin's Netherstone](../quests/get-orins-netherstone.md)
   - [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md)
-  - [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
-  - [Rescue Orin's Victim](https://bg3.wiki/wiki/Rescue_Orin's_Victim)
+  - [Investigate the Murders](../quests/investigate-the-murders.md)
+  - [Rescue Orin's Victim](../quests/rescue-orins-victim.md)
 
 ## Related literature
 
-- [A page from Sarevok's book](https://bg3.wiki/wiki/A_page_from_Sarevok's_book)
-- [Bhaal Cult Resurgence](https://bg3.wiki/wiki/Bhaal_Cult_Resurgence)
-- [Disorders of the Nerves and Mind: A Treatise](https://bg3.wiki/wiki/Disorders_of_the_Nerves_and_Mind:_A_Treatise)
-- [Downfall of the Iron Throne](https://bg3.wiki/wiki/Downfall_of_the_Iron_Throne)
-- [Keeping Up Appearances](https://bg3.wiki/wiki/Keeping_Up_Appearances)
-- [Letter from Sarevok](https://bg3.wiki/wiki/Letter_from_Sarevok)
-- [Memoirs of My Death](https://bg3.wiki/wiki/Memoirs_of_My_Death)
+- [A page from Sarevok's book](../items/books/a-page-from-sarevoks-book.md)
+- [Bhaal Cult Resurgence](../items/books/bhaal-cult-resurgence.md)
+- [Disorders of the Nerves and Mind: A Treatise](../items/books/disorders-of-the-nerves-and-mind-a-treatise.md)
+- [Downfall of the Iron Throne](../items/books/downfall-of-the-iron-throne.md)
+- [Keeping Up Appearances](../items/books/keeping-up-appearances.md)
+- [Letter from Sarevok](../items/books/letter-from-sarevok.md)
+- [Memoirs of My Death](../items/books/memoirs-of-my-death.md)
 - [Regarding the Slayer](../items/books/regarding-the-slayer.md)
-- [Sarevok Anchev: A Study in Suffering](https://bg3.wiki/wiki/Sarevok_Anchev:_A_Study_in_Suffering)
-- [The Mortal View: Eyewitness Accounts of the Bhaalspawn Crisis](https://bg3.wiki/wiki/The_Mortal_View:_Eyewitness_Accounts_of_the_Bhaalspawn_Crisis)
+- [Sarevok Anchev: A Study in Suffering](../items/books/sarevok-anchev-a-study-in-suffering.md)
+- [The Mortal View: Eyewitness Accounts of the Bhaalspawn Crisis](../items/books/the-mortal-view-eyewitness-accounts-of-the-bhaalspawn-crisis.md)
 
 ## Quotes
 
@@ -202,4 +202,4 @@ Killing Sarevok (regardless of the circumstances) grants the inspiration [Spawn 
 
 ## See also
 
-- [List of references to previous Baldur's Gate games](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur's_Gate_games)
+- [List of references to previous Baldur's Gate games](../lists/list-of-references-to-previous-baldurs-gate-games.md)

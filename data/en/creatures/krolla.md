@@ -36,25 +36,25 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Tracker](https://bg3.wiki/wiki/Goblin_Tracker)
+[Goblin Tracker](goblin-tracker.md)
 
 - Balanced
 - Explorer
@@ -109,8 +109,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -160,8 +160,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -211,9 +211,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -263,9 +263,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -289,7 +289,7 @@ Female
 
 `GOB_Goblin_Generic`
 
-**Krolla** is a [goblin](https://bg3.wiki/wiki/Goblin) stationed in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) in [Act One](https://bg3.wiki/wiki/Act_One). She is just left of the stage [Volo](https://bg3.wiki/wiki/Volo) is performing on, trying to organize a game of chicken chasing. If certain events have played out across the [Wilderness](https://bg3.wiki/wiki/Wilderness), her 'chicken' will instead be the [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub).
+**Krolla** is a [goblin](../races/goblin.md) stationed in the [Goblin Camp](../locations/goblin-camp.md) in [Act One](../quests/acts/act-one.md). She is just left of the stage [Volo](volo.md) is performing on, trying to organize a game of chicken chasing. If certain events have played out across the [Wilderness](../locations/wilderness.md), her 'chicken' will instead be the [Owlbear Cub](owlbear-cub.md).
 
 > “ Well now - you look like a tough'un. But 'ave you got smarts? Skill? Guts? „
 
@@ -299,18 +299,18 @@ Female
 
 ### Act One
 
-Krolla manages the chicken chasing game at the camp with the [Dishevelled Chicken](https://bg3.wiki/wiki/Dishevelled_Chicken). If the [Owlbear](https://bg3.wiki/wiki/Owlbear) is dead and its cub is spared, Krolla alongside some other goblins capture it and debate if they should use it for their game. Considering it ate their only chicken, she sees it as a good replacement since it has feathers and a beak. When approached she invites the party to take part of the game with her setting a few ground rules.
+Krolla manages the chicken chasing game at the camp with the [Dishevelled Chicken](dishevelled-chicken.md). If the [Owlbear](owlbear.md) is dead and its cub is spared, Krolla alongside some other goblins capture it and debate if they should use it for their game. Considering it ate their only chicken, she sees it as a good replacement since it has feathers and a beak. When approached she invites the party to take part of the game with her setting a few ground rules.
 
 - The chicken or owlbear must be lead between the posts across the obstacle filled courtyard to win the game.
 - The course must be completed within 10 turns.
 - The course must be completed alone by the creature. Buffs can be cast before they enter the course, but if anyone interrupts afterwards, the game is lost.
-- A wager of 30 or 300 [gold](https://bg3.wiki/wiki/Gold) is required to start.
+- A wager of 30 or 300 [gold](../items/other/gold.md) is required to start.
 
-If a party member agrees to play the game, the [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub) runs to X: -125 Y: 441 and Krolla climbs onto a nearby trunk. Once the party member approaches the owlbear in this spot, the game begins and a timer appears on the screen for 10 turns. It is recommended go into turn based mode as soon as it starts to plan movements, positioning and the use of [jumps](https://bg3.wiki/wiki/Jump) in a timely manner. The interacting party member must stay behind the chicken or owlbear cub to guide their direction. It is permitted to displace the [trunks](https://bg3.wiki/wiki/Trunk), [crates](https://bg3.wiki/wiki/Crate), [barrels](https://bg3.wiki/wiki/Wooden_Barrel) and urns around the track to block the dead ends to force the owlbear towards the finish line.
+If a party member agrees to play the game, the [Owlbear Cub](owlbear-cub.md) runs to X: -125 Y: 441 and Krolla climbs onto a nearby trunk. Once the party member approaches the owlbear in this spot, the game begins and a timer appears on the screen for 10 turns. It is recommended go into turn based mode as soon as it starts to plan movements, positioning and the use of [jumps](../features/actions/jump.md) in a timely manner. The interacting party member must stay behind the chicken or owlbear cub to guide their direction. It is permitted to displace the [trunks](../disambiguation/trunk.md), [crates](../disambiguation/crate.md), [barrels](../items/other/wooden-barrel.md) and urns around the track to block the dead ends to force the owlbear towards the finish line.
 
-If a party member interacts with the [Dishevelled Chicken](https://bg3.wiki/wiki/Dishevelled_Chicken#Act_One) or [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub#Goblin_Camp) directly it is possible to bypass the game.
+If a party member interacts with the [Dishevelled Chicken](dishevelled-chicken.md) or [Owlbear Cub](owlbear-cub.md) directly it is possible to bypass the game.
 
-Winning the game grants 35 [Experience](https://bg3.wiki/wiki/Experience). Krolla congratulates the victor, but when she asked about winnings, she claims that only a *goblin* can win a chicken chasing, and refuses to give even return party's betting stake. A variety of skill checks can be made to convince her otherwise:
+Winning the game grants 35 [Experience](../core-rules/experience.md). Krolla congratulates the victor, but when she asked about winnings, she claims that only a *goblin* can win a chicken chasing, and refuses to give even return party's betting stake. A variety of skill checks can be made to convince her otherwise:
 
 [1]
 
@@ -330,13 +330,13 @@ If a party member convinces the chicken or owlbear cub to attack the goblins (li
 - [BERSERKER] [INTIMIDATION] ***ROAR.*** (DC 10)
 - [LOLTH-SWORN] My people use goblin slaves for their games. They always die too.
 
-If a party member wages 300 gold, wins enough times or uses [Illithid Powers](https://bg3.wiki/wiki/Illithid_Powers) on Krolla, then the game is closed. If they then interact with the owlbear cub and offer it to come to [camp](https://bg3.wiki/wiki/Campsite), it is possible to demand the cub itself as well as a prize without issue.
+If a party member wages 300 gold, wins enough times or uses [Illithid Powers](../features/illithid-powers/illithid-powers.md) on Krolla, then the game is closed. If they then interact with the owlbear cub and offer it to come to [camp](../locations/campsite.md), it is possible to demand the cub itself as well as a prize without issue.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -344,7 +344,7 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+- [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 ## Notes and references
 

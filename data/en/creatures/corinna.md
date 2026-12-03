@@ -38,11 +38,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Squirrel](https://bg3.wiki/wiki/Squirrel)
+[Squirrel](squirrel.md)
 
 - Balanced
 - Explorer
@@ -100,7 +100,7 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
 ## Explorer Difficulty Stats
 
@@ -154,7 +154,7 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
 ## Tactician Difficulty Stats
 
@@ -208,7 +208,7 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
 ## Technical
 
@@ -224,7 +224,7 @@ wiki_categories:
 
 `Rat`
 
-**Corinna** is a [Squirrel](https://bg3.wiki/wiki/Squirrel) who can be found in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One), next to [Alfira](https://bg3.wiki/wiki/Alfira), painfully listening to her sing alongside [Spar](https://bg3.wiki/wiki/Spar).
+**Corinna** is a [Squirrel](squirrel.md) who can be found in the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md), next to [Alfira](alfira.md), painfully listening to her sing alongside [Spar](spar.md).
 
 > “ It hurts! It hurts! „
 
@@ -234,7 +234,7 @@ wiki_categories:
 
 ### Act One
 
-If the party talk to Corinna and Spar without [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), they both screech and run away.
+If the party talk to Corinna and Spar without [Speak with Animals](../spells/level-1/speak-with-animals.md), they both screech and run away.
 
 If the party ask the pair what is wrong, they describe how awful Alfira's singing is; the party can respond with a few options, all of which cause them to leave:[1]
 

@@ -36,29 +36,29 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Acolyte of the Absolute](https://bg3.wiki/wiki/Acolyte_of_the_Absolute)
+[Acolyte of the Absolute](acolyte-of-the-absolute.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric), [Paladin](https://bg3.wiki/wiki/Paladin)
+[Cleric](../classes/cleric.md), [Paladin](../classes/paladin.md)
 
 - Balanced
 - Explorer
@@ -120,7 +120,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -178,7 +178,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -236,7 +236,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -260,7 +260,7 @@ Male
 
 `HAV_Survivor`
 
-**Acolyte Marls** is an [Acolyte of the Absolute](https://bg3.wiki/wiki/Acolyte_of_the_Absolute) at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), located on the [Docks](https://bg3.wiki/wiki/Moonrise_Towers#Docks) at X: -78 Y: -186.
+**Acolyte Marls** is an [Acolyte of the Absolute](acolyte-of-the-absolute.md) at [Moonrise Towers](../locations/moonrise-towers.md), located on the [Docks](../locations/moonrise-towers.md) at X: -78 Y: -186.
 
 > “ W-worms. Worms in their *heads. Worms all over!* „
 
@@ -270,7 +270,7 @@ Male
 
 ### Act Two
 
-When speaking with Marls, the interacting party member can ask him about the crates being shipped. If they discover that there are crates filled with a thousand tadpoles, they can use [Illithid Persuasion](https://bg3.wiki/wiki/Illithid_Persuasion) to break down a mental wall Marls put up to block his own knowledge of the contents of the crates. Then, the interacting party member can either convince him to jump off the docks to his death, or rebuild the mental wall:
+When speaking with Marls, the interacting party member can ask him about the crates being shipped. If they discover that there are crates filled with a thousand tadpoles, they can use [Illithid Persuasion](../features/illithid-powers/illithid-persuasion.md) to break down a mental wall Marls put up to block his own knowledge of the contents of the crates. Then, the interacting party member can either convince him to jump off the docks to his death, or rebuild the mental wall:
 
 [1]
 
@@ -278,11 +278,11 @@ When speaking with Marls, the interacting party member can ask him about the cra
 - [WISDOM] Guard duty's boring. You're letting your imagination run away with you. (DC 14)
 - *Leave.*
 
-Telling him to wash off the tadpoles causes him to jump off the dock to his death, which grants [Swimming with the Shadows](https://bg3.wiki/wiki/Haunted_One#Swimming_with_the_Shadows) inspiration for the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)). All options except the second option cause non-Vengeance paladins to break their oath.
+Telling him to wash off the tadpoles causes him to jump off the dock to his death, which grants [Swimming with the Shadows](../backgrounds/haunted-one.md) inspiration for the [Dark Urge](the-dark-urge-origin.md). All options except the second option cause non-Vengeance paladins to break their oath.
 
 #### Defending Moonrise Towers
 
-If the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed and the [Harpers](https://bg3.wiki/wiki/Harpers) launch their assault on [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), Marls (if alive) is part of the remaining forces defending it. Marls then moves to the rafters above the ground floor's main hall, where he can harass the party and their allies.
+If the [Nightsong](aylin.md) is freed and the [Harpers](../lore/harpers.md) launch their assault on [Moonrise Towers](../locations/moonrise-towers.md), Marls (if alive) is part of the remaining forces defending it. Marls then moves to the rafters above the ground floor's main hall, where he can harass the party and their allies.
 
 His combat dialogue varies, depending on if the party previously tore down his mental defences.[2]
 
@@ -290,66 +290,66 @@ His combat dialogue varies, depending on if the party previously tore down his m
 
 ### Attacks and actions
 
-[Bless](https://bg3.wiki/wiki/Bless) (Action + Level 1 Spell Slot)
+[Bless](../spells/level-1/bless.md) (Action + Level 1 Spell Slot)
 
-Bless up to 3 creatures. They gain a **+1d4** bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Bless up to 3 creatures. They gain a **+1d4** bonus to [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md).
 
 - Range: 9 m (30 ft)
 
-[Branding Smite (Melee)](https://bg3.wiki/wiki/Branding_Smite_(Melee)) (Action + Bonus Action + Level 2 Spell Slot)
+[Branding Smite (Melee)](../spells/level-2/branding-smite-melee.md) (Action + Bonus Action + Level 2 Spell Slot)
 
-Your melee weapon gleams with astral radiance as you strike and possibly mark your targets with light, preventing it from turning [Invisible](https://bg3.wiki/wiki/Invisible).
+Your melee weapon gleams with astral radiance as you strike and possibly mark your targets with light, preventing it from turning [Invisible](../conditions/invisible.md).
 
 - Range: Normal weapon range
 
-[Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) (Action + Level 1 Spell Slot)
+[Cure Wounds](../spells/level-1/cure-wounds.md) (Action + Level 1 Spell Slot)
 
 Heal a creature you can touch.
 
 - Melee: 1.5 m (5 ft)
 
-[Lay on Hands: Greater Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Greater_Healing) (Action + 2 Lay on Hands Charge)
+[Lay on Hands: Greater Healing](../features/actions/lay-on-hands-greater-healing.md) (Action + 2 Lay on Hands Charge)
 
 Imbue your hands with divine power to heal an ally.
 
 - Melee: 1.5 m (5 ft)
 
-[Lay on Hands: Lesser Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Lesser_Healing) (Action + Lay on Hands Charge)
+[Lay on Hands: Lesser Healing](../features/actions/lay-on-hands-lesser-healing.md) (Action + Lay on Hands Charge)
 
 Imbue your hands with divine power to heal an ally.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Sacred Flame](https://bg3.wiki/wiki/Sacred_Flame) (Action)
+[Sacred Flame](../spells/level-0/sacred-flame.md) (Action)
 
 Engulf a target in a flame-like radiance.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Thunderous Smite](https://bg3.wiki/wiki/Thunderous_Smite) (Action + Bonus Action + Level 1 Spell Slot)
+[Thunderous Smite](../spells/level-1/thunderous-smite.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Your melee weapon rings with thunder as you strike, pushing your target 3 m (10 ft) away and possibly knocking them [Prone](https://bg3.wiki/wiki/Prone).
+Your melee weapon rings with thunder as you strike, pushing your target 3 m (10 ft) away and possibly knocking them [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
 [3]
 
 ### Loot
 
-- [Arrow of Ice](https://bg3.wiki/wiki/Arrow_of_Ice) (if unused)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+- [Arrow of Ice](../items/consumables/arrow-of-ice.md) (if unused)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
 ## Notes and references
 
 1. ↑ Dialogue file: [Act2/MoonriseTowers/MOO_Docks_GuardJumper](https://dialog.moxifer.com/dialog/Act2/MoonriseTowers/MOO_Docks_GuardJumper.html)
 2. ↑ *"Can't believe you'd betray the Absolute. Idiot."* (Regular line}<br>*"Believe - can't. Idiot! The Absolute... be-tray."* (Garbled line)
-3. ↑ Marls also has the abilities of a [Zealot of the Absolute](https://bg3.wiki/wiki/Zealot_of_the_Absolute), but he is not able to use any Smites since he does not carry a melee weapon.
+3. ↑ Marls also has the abilities of a [Zealot of the Absolute](zealot-of-the-absolute.md), but he is not able to use any Smites since he does not carry a melee weapon.

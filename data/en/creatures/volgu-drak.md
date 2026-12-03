@@ -41,23 +41,23 @@ Male
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Fist of Bane](https://bg3.wiki/wiki/Fist_of_Bane)
+[Fist of Bane](fist-of-bane.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 ### Deity
 
-[Bane](https://bg3.wiki/wiki/Bane_(deity))
+[Bane](bane-deity.md)
 
 - Balanced
 - Explorer
@@ -103,10 +103,10 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Infernal Weapon**](https://bg3.wiki/wiki/Infernal_Weapon)On a hit, this weapon deals an additional 3 [Poison](https://bg3.wiki/wiki/Poison) damage and can possibly [Poison](https://bg3.wiki/wiki/Poisoned_(condition)) its target.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Infernal Weapon**](../features/passive/infernal-weapon.md)On a hit, this weapon deals an additional 3 [Poison](../core-rules/damage-types/poison.md) damage and can possibly [Poison](../conditions/poisoned.md) its target.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Explorer Difficulty Stats
 
@@ -148,10 +148,10 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Infernal Weapon**](https://bg3.wiki/wiki/Infernal_Weapon)On a hit, this weapon deals an additional 3 [Poison](https://bg3.wiki/wiki/Poison) damage and can possibly [Poison](https://bg3.wiki/wiki/Poisoned_(condition)) its target.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Infernal Weapon**](../features/passive/infernal-weapon.md)On a hit, this weapon deals an additional 3 [Poison](../core-rules/damage-types/poison.md) damage and can possibly [Poison](../conditions/poisoned.md) its target.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Tactician Difficulty Stats
 
@@ -193,10 +193,10 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Infernal Weapon**](https://bg3.wiki/wiki/Infernal_Weapon)On a hit, this weapon deals an additional 3 [Poison](https://bg3.wiki/wiki/Poison) damage and can possibly [Poison](https://bg3.wiki/wiki/Poisoned_(condition)) its target.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tactical Discipline**](https://bg3.wiki/wiki/Tactical_Discipline)[Advantage](https://bg3.wiki/wiki/Advantage) on all [ability checks](https://bg3.wiki/wiki/Ability_check) and [saving throws](https://bg3.wiki/wiki/Saving_throws) during combat.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Infernal Weapon**](../features/passive/infernal-weapon.md)On a hit, this weapon deals an additional 3 [Poison](../core-rules/damage-types/poison.md) damage and can possibly [Poison](../conditions/poisoned.md) its target.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tactical Discipline**](../features/passive/tactical-discipline.md)[Advantage](../core-rules/advantage.md) on all [ability checks](../core-rules/abilities.md) and [saving throws](../core-rules/saving-throws.md) during combat.
 
 ## Technical
 
@@ -220,7 +220,7 @@ Male
 
 `BG_Guard`
 
-**Fist of Bane Volgu Drak** is [human](https://bg3.wiki/wiki/Human) follower of [Bane](https://bg3.wiki/wiki/Bane_(deity)), He is next to a ledge on the second floor of [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Fist of Bane Volgu Drak** is [human](../races/human.md) follower of [Bane](bane-deity.md), He is next to a ledge on the second floor of [Felogyr's Fireworks](../locations/felogyrs-fireworks.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ I like trespassers -- I like the sounds they make when I break their bones. „
 
@@ -230,15 +230,15 @@ Male
 
 ### Act Three
 
-Volgu Drak is on the second floor of [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks).
+Volgu Drak is on the second floor of [Felogyr's Fireworks](../locations/felogyrs-fireworks.md).
 
-The second floor of Felogyr's Fireworks is considered a restricted area, so he and other laboratory workers and guards such as [Fist of Bane Hyrriet](https://bg3.wiki/wiki/Hyrriet) and [Limeburn Sphagwood](https://bg3.wiki/wiki/Limeburn_Sphagwood) immediately become hostile upon seeing any party member there, or if he is spoken to. Also, he joins the fight as soon as he notices any commotion, siding with other followers of [Bane](https://bg3.wiki/wiki/Bane_(deity)).
+The second floor of Felogyr's Fireworks is considered a restricted area, so he and other laboratory workers and guards such as [Fist of Bane Hyrriet](hyrriet.md) and [Limeburn Sphagwood](limeburn-sphagwood.md) immediately become hostile upon seeing any party member there, or if he is spoken to. Also, he joins the fight as soon as he notices any commotion, siding with other followers of [Bane](bane-deity.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Infernal Mace (Uncommon)](https://bg3.wiki/wiki/Infernal_Mace_(Uncommon))
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Infernal Mace (Uncommon)](../equipment/weapons/infernal-mace-uncommon.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -246,17 +246,17 @@ Make a melee attack with your equipped weapon.
 
 ### Tactician/Honour mode only
 
-[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (Action + Superiority Die)
+[Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md) (Action + Superiority Die)
 
-Possibly [Frighten](https://bg3.wiki/wiki/Frightened) your target. They'll have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and be unable to move.
+Possibly [Frighten](../conditions/frightened.md) your target. They'll have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md) and be unable to move.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-Volgu Drak receives 5 [Superiority Dice](https://bg3.wiki/wiki/Superiority_Die) in order to use Menacing Attack.
+Volgu Drak receives 5 [Superiority Dice](../features/other/superiority-die.md) in order to use Menacing Attack.
 
 ### Loot
 
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Infernal Mace (Uncommon)](https://bg3.wiki/wiki/Infernal_Mace_(Uncommon))
-- [Shield](https://bg3.wiki/wiki/Shield_(item))
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Infernal Mace (Uncommon)](../equipment/weapons/infernal-mace-uncommon.md)
+- [Shield](../equipment/shields/shield-item.md)

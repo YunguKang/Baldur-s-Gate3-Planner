@@ -33,11 +33,11 @@ wiki_categories:
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ### Hometown
 
-[Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+[Emerald Grove](../locations/emerald-grove.md)
 
 ## Stats
 
@@ -47,11 +47,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Bird](https://bg3.wiki/wiki/Bird)
+[Bird](../races/bird.md)
 
 - Balanced
 - Explorer
@@ -209,7 +209,7 @@ wiki_categories:
 
 `BlueJay`
 
-**Tingmiaq** is a blue jay that can be found next to [Apikusis](https://bg3.wiki/wiki/Apikusis) in the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Tingmiaq** is a blue jay that can be found next to [Apikusis](apikusis.md) in the [Sacred Pool](../locations/sacred-pool.md) of the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
@@ -217,17 +217,17 @@ wiki_categories:
 
 Upon entering the Sacred Pool, Apikusis can be seen speaking to Tingmiaq. As the party approach, Tingmiaq flies off to complete a mission.
 
-If the Grove is raided and all druids are killed, Tingmiaq's corpse is at the party's campsite during the [night celebration](https://bg3.wiki/wiki/Goblin_Celebration) with the goblins and [Minthara](https://bg3.wiki/wiki/Minthara). A Goblin Tracker confirms having killed it with an arrow through the neck.
+If the Grove is raided and all druids are killed, Tingmiaq's corpse is at the party's campsite during the [night celebration](../locations/goblin-celebration.md) with the goblins and [Minthara](minthara.md). A Goblin Tracker confirms having killed it with an arrow through the neck.
 
 ## Speak with Animals
 
-Tingmiaq can be spoken to via [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals). However, he is in a hurry and only answers one question.
+Tingmiaq can be spoken to via [Speak with Animals](../spells/level-1/speak-with-animals.md). However, he is in a hurry and only answers one question.
 
 [1]
 
 - Where are you going?
   -
-    - **Tingmiaq**: To find [Halsin](https://bg3.wiki/wiki/Halsin). There's not a moment to lose!
+    - **Tingmiaq**: To find [Halsin](halsin.md). There's not a moment to lose!
 
 - What's the rush?
   -
@@ -244,7 +244,7 @@ Tingmiaq can be spoken to via [Speak with Animals](https://bg3.wiki/wiki/Speak_w
       -
         - **Tingmiaq**: Goblins. Gnolls. Even a couple of your underground cousins. *(if speaker is an Elf or Half-Elf)*
 
-- Do you know [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)? Is the city far? *(if speaker is Baldurian)*
+- Do you know [Baldur's Gate](../locations/baldurs-gate.md)? Is the city far? *(if speaker is Baldurian)*
   -
     - **Tingmiaq**: I know these hills, and there's no city here.
 

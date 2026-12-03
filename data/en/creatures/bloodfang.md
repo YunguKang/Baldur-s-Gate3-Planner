@@ -27,15 +27,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Wolf](https://bg3.wiki/wiki/Wolf)
+[Wolf](../races/wolf.md)
 
 - Balanced
 - Explorer
@@ -93,9 +93,9 @@ wiki_categories:
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Explorer Difficulty Stats
 
@@ -149,9 +149,9 @@ wiki_categories:
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Tactician Difficulty Stats
 
@@ -205,9 +205,9 @@ wiki_categories:
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](https://bg3.wiki/wiki/Advantage) on attack rolls against enemies adjacent to you.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Technical
 
@@ -231,27 +231,27 @@ wiki_categories:
 
 `None`
 
-**Bloodfang** is a Dire [Wolf](https://bg3.wiki/wiki/Wolf) in the ballroom of [Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Bloodfang** is a Dire [Wolf](../races/wolf.md) in the ballroom of [Szarr Palace](../locations/szarr-palace.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 ## Involvement
 
 ### Act Three
 
-Bloodfang is initially munching on the remains of a half-elf party guest. He joins combat against the party after they speak to [Blaise Hhune](https://bg3.wiki/wiki/Blaise_Hhune) upon entering the ballroom.
+Bloodfang is initially munching on the remains of a half-elf party guest. He joins combat against the party after they speak to [Blaise Hhune](blaise-hhune.md) upon entering the ballroom.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Dire_Wolf)) (Action)
+[Bite](../features/actions/bite-dire-wolf.md) (Action)
 
 Bite a target.
 
 - Melee: 1.5 m (5 ft)
 
-[Savage Howl](https://bg3.wiki/wiki/Savage_Howl) (Action)
+[Savage Howl](../features/actions/savage-howl.md) (Action)
 
-Gather your pack. Each ally within earshot can move an additional 5 m (17 ft) during their next turn, and gains 20 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points)
+Gather your pack. Each ally within earshot can move an additional 5 m (17 ft) during their next turn, and gains 20 [temporary hit points](../core-rules/hit-points.md)
 
 - Range: Self
 - AoE: 9 m (30 ft) Radius

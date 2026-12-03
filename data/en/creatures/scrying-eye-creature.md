@@ -42,15 +42,15 @@ wiki_categories:
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Construct](https://bg3.wiki/wiki/Construct)
+[Construct](construct.md)
 
 ### Race
 
-[Construct](https://bg3.wiki/wiki/Construct)
+[Construct](construct.md)
 
 - Balanced
 - Tactician
@@ -103,12 +103,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Levitating**](https://bg3.wiki/wiki/Levitating)Levitates in the air continuously.
-- [**See Invisibility**](https://bg3.wiki/wiki/See_Invisibility_(condition))Can see Invisible creatures within 9m (30ft).
+- [**Levitating**](../conditions/levitating.md)Levitates in the air continuously.
+- [**See Invisibility**](../conditions/see-invisibility-condition.md)Can see Invisible creatures within 9m (30ft).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
 ## Tactician Difficulty Stats
 
@@ -158,34 +158,34 @@ wiki_categories:
 
 ## Conditions
 
-- [**Levitating**](https://bg3.wiki/wiki/Levitating)Levitates in the air continuously.
-- [**See Invisibility**](https://bg3.wiki/wiki/See_Invisibility_(condition))Can see Invisible creatures within 9m (30ft).
+- [**Levitating**](../conditions/levitating.md)Levitates in the air continuously.
+- [**See Invisibility**](../conditions/see-invisibility-condition.md)Can see Invisible creatures within 9m (30ft).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal Form**](https://bg3.wiki/wiki/Ethereal_Form)All incoming damage is reduced by 8.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal Form**](../features/passive/ethereal-form.md)All incoming damage is reduced by 8.
 
 **Scrying Eyes** are constructs, typically serving the Cult of the Absolute. They are shaped like giant floating eyes.
 
 ## Involvement
 
-Scrying Eyes are at outposts of the Absolute, including the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum), [Grymforge](https://bg3.wiki/wiki/Grymforge), and [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).
+Scrying Eyes are at outposts of the Absolute, including the [Shattered Sanctum](../locations/shattered-sanctum.md), [Grymforge](../locations/grymforge.md), and [Moonrise Towers](../locations/moonrise-towers.md).
 
-If a party member is caught committing a crime against the Absolute by a Scrying Eye, then the [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher) guarding the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) in [Rivington](https://bg3.wiki/wiki/Rivington) becomes hostile if it examines the party.[*verify*]
+If a party member is caught committing a crime against the Absolute by a Scrying Eye, then the [Steel Watcher](../races/steel-watcher.md) guarding the [South Span Checkpoint](../locations/south-span-checkpoint.md) in [Rivington](../locations/rivington.md) becomes hostile if it examines the party.[*verify*]
 
 ## Combat
 
 ### Attacks and actions
 
-[Psychic Resonance](https://bg3.wiki/wiki/Psychic_Resonance) (Action)
+[Psychic Resonance](../features/actions/psychic-resonance.md) (Action)
 
 As its allies draw near, the creature informs them of its exact location.
 
 - Range: Self
 - Recharge: Per turn
 
-[Psychic Scream](https://bg3.wiki/wiki/Psychic_Scream) (Action)
+[Psychic Scream](../features/actions/psychic-scream.md) (Action)
 
 The creature cries out in alarm to alert its allies.
 
@@ -194,13 +194,13 @@ The creature cries out in alarm to alert its allies.
 
 ### Loot
 
-- [Crystalline Lens](https://bg3.wiki/wiki/Crystalline_Lens)
+- [Crystalline Lens](../items/other/crystalline-lens.md)
 
 ### Tactics
 
-- In Tactician and Honour Mode, [Ethereal Form's](https://bg3.wiki/wiki/Ethereal_Form) damage reduction (-8) is applied after resistances.
-- Scrying Eyes are especially vulnerable to [Shatter](https://bg3.wiki/wiki/Shatter) since it deals Thunder damage and additional bonus damage against creatures made of inorganic material. It can easily destroy a Scrying Eye in a single hit. [Booming Blade](https://bg3.wiki/wiki/Booming_Blade) can also be used to destroy Scrying Eyes.
+- In Tactician and Honour Mode, [Ethereal Form's](../features/passive/ethereal-form.md) damage reduction (-8) is applied after resistances.
+- Scrying Eyes are especially vulnerable to [Shatter](../spells/level-2/shatter.md) since it deals Thunder damage and additional bonus damage against creatures made of inorganic material. It can easily destroy a Scrying Eye in a single hit. [Booming Blade](../spells/level-0/booming-blade.md) can also be used to destroy Scrying Eyes.
 - Shoving a Scrying Eye into a chasm is another option, and does not use resources.
-- Using [Improvised Melee Weapon](https://bg3.wiki/wiki/Improvised_Melee_Weapon) allows for moving a Scrying Eye to a position which allows other party members to shove or throw them into a chasm.
+- Using [Improvised Melee Weapon](../features/actions/improvised-melee-weapon.md) allows for moving a Scrying Eye to a position which allows other party members to shove or throw them into a chasm.
   - Many shoving points of Moonrise Towers have low walls that prevent successful shoving/throwing of Scrying Eyes. Stacking boxes from nearby can allow a party member to reach a height that permit throwing them over the walls.
   - Characters with sufficiently high Strength can often throw Scrying Eyes directly over these walls without needing to stack boxes.

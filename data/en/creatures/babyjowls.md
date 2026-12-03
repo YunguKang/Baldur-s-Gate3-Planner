@@ -39,21 +39,21 @@ Female
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -109,9 +109,9 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -127,7 +127,7 @@ Female
 
 `Halfling_Commoner`
 
-**Babyjowls** is a member of the [Guild](https://bg3.wiki/wiki/The_Guild) that can sometimes be found in the [Guildhall](https://bg3.wiki/wiki/Guildhall) in the [Undercity](https://bg3.wiki/wiki/Undercity) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Babyjowls** is a member of the [Guild](../lore/the-guild.md) that can sometimes be found in the [Guildhall](../locations/guildhall.md) in the [Undercity](../locations/undercity.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ You're looking a little lost. You want my advice? Leave this place and get lost for good. „
 
@@ -135,8 +135,8 @@ Female
 
 ## Involvement
 
-Babyjowls only appears in the Guildhall if [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras) was not saved from [Brem](https://bg3.wiki/wiki/Brem) in [Act One](https://bg3.wiki/wiki/Act_One). She can be found watching [Lyrux Goldthroat](https://bg3.wiki/wiki/Lyrux_Goldthroat) performing on the far end of the [Guildhall](https://bg3.wiki/wiki/Guildhall).
+Babyjowls only appears in the Guildhall if [Oskar Fevras](oskar-fevras.md) was not saved from [Brem](brem.md) in [Act One](../quests/acts/act-one.md). She can be found watching [Lyrux Goldthroat](lyrux-goldthroat.md) performing on the far end of the [Guildhall](../locations/guildhall.md).
 
 ## Related literature
 
-- [Upcoming Knife Fights](https://bg3.wiki/wiki/Upcoming_Knife_Fights)
+- [Upcoming Knife Fights](../items/books/upcoming-knife-fights.md)

@@ -25,7 +25,7 @@ wiki_categories:
 
 ### Faction
 
-[Githyanki (faction)](https://bg3.wiki/wiki/Githyanki_(faction))
+[Githyanki (faction)](../lore/githyanki-faction.md)
 
 ## Stats
 
@@ -35,11 +35,11 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 - Balanced
 - Explorer
@@ -93,12 +93,12 @@ Medium
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
-- [**Astral Conduit**](https://bg3.wiki/wiki/Astral_Conduit)Can't move, take actions, bonus actions, or reactions while holding open the [Astral Rift](https://bg3.wiki/wiki/Astral_Rift), but can [Summon](https://bg3.wiki/wiki/Extraplanar_Summons) an ally every other turn.
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
+- [**Astral Conduit**](../conditions/astral-conduit.md)Can't move, take actions, bonus actions, or reactions while holding open the [Astral Rift](../spells/level-3/astral-rift.md), but can [Summon](../features/actions/extraplanar-summons.md) an ally every other turn.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,12 +148,12 @@ Medium
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
-- [**Astral Conduit**](https://bg3.wiki/wiki/Astral_Conduit)Can't move, take actions, bonus actions, or reactions while holding open the [Astral Rift](https://bg3.wiki/wiki/Astral_Rift), but can [Summon](https://bg3.wiki/wiki/Extraplanar_Summons) an ally every other turn.
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
+- [**Astral Conduit**](../conditions/astral-conduit.md)Can't move, take actions, bonus actions, or reactions while holding open the [Astral Rift](../spells/level-3/astral-rift.md), but can [Summon](../features/actions/extraplanar-summons.md) an ally every other turn.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -203,13 +203,13 @@ Medium
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
-- [**Astral Conduit**](https://bg3.wiki/wiki/Astral_Conduit)Can't move, take actions, bonus actions, or reactions while holding open the [Astral Rift](https://bg3.wiki/wiki/Astral_Rift), but can [Summon](https://bg3.wiki/wiki/Extraplanar_Summons) an ally every other turn.
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
+- [**Astral Conduit**](../conditions/astral-conduit.md)Can't move, take actions, bonus actions, or reactions while holding open the [Astral Rift](../spells/level-3/astral-rift.md), but can [Summon](../features/actions/extraplanar-summons.md) an ally every other turn.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 
 ## Technical
 
@@ -233,13 +233,13 @@ Medium
 
 `CRE_Gith_Generic`
 
-**Gate Master Zyrlak** is a [githyanki](https://bg3.wiki/wiki/Githyanki) in the [Knights of the Shield Hideout](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Gate Master Zyrlak** is a [githyanki](../races/githyanki.md) in the [Knights of the Shield Hideout](../locations/knights-of-the-shield-hideout.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Involvement
 
 ### Act Three
 
-Zyrlak concentrates on holding an [Astral Rift](https://bg3.wiki/wiki/Astral_Rift) open to summon the githyanki reinforcements [Kharyk](https://bg3.wiki/wiki/Kharyk), [Ma'aryk](https://bg3.wiki/wiki/Ma%27aryk), and [Ni'ima](https://bg3.wiki/wiki/Ni%27ima).
+Zyrlak concentrates on holding an [Astral Rift](../spells/level-3/astral-rift.md) open to summon the githyanki reinforcements [Kharyk](kharyk.md), [Ma'aryk](maaryk.md), and [Ni'ima](niima.md).
 
 If she loses concentration during the fight, or after she has summoned all three aforementioned githyanki, and the fight is still going on, she can participate in it.
 
@@ -247,32 +247,32 @@ If she loses concentration during the fight, or after she has summoned all three
 
 ### Attacks and actions
 
-[Extraplanar Summons](https://bg3.wiki/wiki/Extraplanar_Summons)
+[Extraplanar Summons](../features/actions/extraplanar-summons.md)
 
-Pull an ally into battle through the open [Astral Rift](https://bg3.wiki/wiki/Astral_Rift).
+Pull an ally into battle through the open [Astral Rift](../spells/level-3/astral-rift.md).
 
 - Recharge: Every other turn
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Githyanki Shortsword (+1)](https://bg3.wiki/wiki/Githyanki_Shortsword_(%2B1))
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Githyanki Shortsword (+1)](../equipment/weapons/githyanki-shortsword-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Psychic Rend](https://bg3.wiki/wiki/Psychic_Rend) (Action)
+[Psychic Rend](../spells/level-0/psychic-rend.md) (Action)
 
-Reach into an enemy's mind. Tear it to pieces and inflict [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Intelligence](https://bg3.wiki/wiki/Intelligence) and [Wisdom](https://bg3.wiki/wiki/Wisdom) [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Reach into an enemy's mind. Tear it to pieces and inflict [Disadvantage](../core-rules/advantage.md) on [Intelligence](../core-rules/abilities/intelligence.md) and [Wisdom](../core-rules/abilities/wisdom.md) [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
 ### Tactician only
 
@@ -280,22 +280,22 @@ On Tactician and Honour mode difficulty, Zyrlak gets an additional +2 to attack 
 
 ### Allies
 
-- [Ch'r'ai Har'rak](https://bg3.wiki/wiki/Har%27rak)
-- [Gate Master Ri'zel](https://bg3.wiki/wiki/Ri%27zel)
-- [Veteran Gish Ghush'ins](https://bg3.wiki/wiki/Ghush%27ins)
-- [Veteran Gish Zhendila](https://bg3.wiki/wiki/Zhendila)
-- [Veteran Raider Ly'iss](https://bg3.wiki/wiki/Ly%27iss)
+- [Ch'r'ai Har'rak](harrak.md)
+- [Gate Master Ri'zel](rizel.md)
+- [Veteran Gish Ghush'ins](ghushins.md)
+- [Veteran Gish Zhendila](zhendila.md)
+- [Veteran Raider Ly'iss](lyiss.md)
 
-Additional [Veteran Warriors](https://bg3.wiki/wiki/Veteran_Warrior) and [Veteran Raiders](https://bg3.wiki/wiki/Veteran_Raider) are summoned each turn as long as the Astral Rifts remain open:
+Additional [Veteran Warriors](veteran-warrior.md) and [Veteran Raiders](veteran-raider.md) are summoned each turn as long as the Astral Rifts remain open:
 
-- [Raider Kharyk](https://bg3.wiki/wiki/Kharyk)
-- [Raider Zeddi'in](https://bg3.wiki/wiki/Zeddi%27in)
-- [Raider Zerentha](https://bg3.wiki/wiki/Zerentha)
-- [Warrior Dor'il](https://bg3.wiki/wiki/Dor%27il)
-- [Warrior Ma'aryk](https://bg3.wiki/wiki/Ma%27aryk)
-- [Warrior Ni'ima](https://bg3.wiki/wiki/Ni%27ima)
+- [Raider Kharyk](kharyk.md)
+- [Raider Zeddi'in](zeddiin.md)
+- [Raider Zerentha](zerentha.md)
+- [Warrior Dor'il](doril.md)
+- [Warrior Ma'aryk](maaryk.md)
+- [Warrior Ni'ima](niima.md)
 
 ### Loot
 
-- [Githyanki Shortsword (+1)](https://bg3.wiki/wiki/Githyanki_Shortsword_(%2B1))
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Githyanki Shortsword (+1)](../equipment/weapons/githyanki-shortsword-plus-1.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)

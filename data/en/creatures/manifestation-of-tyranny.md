@@ -86,11 +86,11 @@ wiki_categories:
 
 ## Conditions
 
-- [**Aura of Brutality**](https://bg3.wiki/wiki/Aura_of_Brutality)Nearby servants of [Bane](https://bg3.wiki/wiki/Bane_(deity)) gain +1 [Strength](../core-rules/abilities/strength.md). This effect can stack.
+- [**Aura of Brutality**](../conditions/aura-of-brutality.md)Nearby servants of [Bane](bane-deity.md) gain +1 [Strength](../core-rules/abilities/strength.md). This effect can stack.
 
 ## Features
 
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -133,11 +133,11 @@ wiki_categories:
 
 ## Conditions
 
-- [**Aura of Brutality**](https://bg3.wiki/wiki/Aura_of_Brutality)Nearby servants of [Bane](https://bg3.wiki/wiki/Bane_(deity)) gain +1 [Strength](../core-rules/abilities/strength.md). This effect can stack.
+- [**Aura of Brutality**](../conditions/aura-of-brutality.md)Nearby servants of [Bane](bane-deity.md) gain +1 [Strength](../core-rules/abilities/strength.md). This effect can stack.
 
 ## Features
 
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
@@ -180,27 +180,27 @@ wiki_categories:
 
 ## Conditions
 
-- [**Aura of Brutality**](https://bg3.wiki/wiki/Aura_of_Brutality)Nearby servants of [Bane](https://bg3.wiki/wiki/Bane_(deity)) gain +1 [Strength](../core-rules/abilities/strength.md). This effect can stack.
+- [**Aura of Brutality**](../conditions/aura-of-brutality.md)Nearby servants of [Bane](bane-deity.md) gain +1 [Strength](../core-rules/abilities/strength.md). This effect can stack.
 - [**Legendary Resistance**](../conditions/legendary-resistance.md)+10 to next 3 [saving throws](../core-rules/saving-throws.md)
 
 ## Features
 
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 **Manifestation of Tyranny** is a summoned entity.
 
 ## Involvement
 
-Manifestations of Tyranny are summoned by [Enver Gortash](enver-gortash.md) during [his combat encounter](https://bg3.wiki/wiki/Enver_Gortash/Combat) in [Act Three](../quests/acts/act-three.md).
+Manifestations of Tyranny are summoned by [Enver Gortash](enver-gortash.md) during [his combat encounter](enver-gortash-combat.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Combat
 
-Their basic melee attack, [Black Hand Strike](https://bg3.wiki/wiki/Black_Hand_Strike), which they also use for [Opportunity Attacks](../features/passive/opportunity-attack.md), deals [Force](../core-rules/damage-types/force.md) damage.
+Their basic melee attack, [Black Hand Strike](../features/actions/black-hand-strike.md), which they also use for [Opportunity Attacks](../features/passive/opportunity-attack.md), deals [Force](../core-rules/damage-types/force.md) damage.
 
 ### Attacks and actions
 
-[Black Hand Strike](https://bg3.wiki/wiki/Black_Hand_Strike) (Action)
+[Black Hand Strike](../features/actions/black-hand-strike.md) (Action)
 
 Attack with the closed fist of Bane.
 

@@ -34,7 +34,7 @@ Female
 
 ### Occupation
 
-Kennel master of the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers)
+Kennel master of the [Sword Coast Couriers](../locations/sword-coast-couriers.md)
 
 ## Stats
 
@@ -44,11 +44,11 @@ Medium
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Tactician
@@ -105,7 +105,7 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -159,7 +159,7 @@ Medium
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -183,7 +183,7 @@ Medium
 
 `BG_Commoner`
 
-**Angry Mar'hyah** is a [human](https://bg3.wiki/wiki/Human) kennel master in [Rivington](https://bg3.wiki/wiki/Rivington). She is very abusive to people and animals.
+**Angry Mar'hyah** is a [human](../races/human.md) kennel master in [Rivington](../locations/rivington.md). She is very abusive to people and animals.
 
 > “ Shut up, Dringo. And get back to work! „
 
@@ -191,11 +191,11 @@ Medium
 
 ## Involvement
 
-Mar'hyah is verbally abusing her apprentice [Dringo](https://bg3.wiki/wiki/Dringo) in the kennel of [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) where she trains courier dogs to follow orders, read maps, and protect their owners.[1]
+Mar'hyah is verbally abusing her apprentice [Dringo](dringo.md) in the kennel of [Sword Coast Couriers](../locations/sword-coast-couriers.md) where she trains courier dogs to follow orders, read maps, and protect their owners.[1]
 
 Upon striking up conversation with her, she turns to the party and says "Woof", derisively demanding to know why a living thing other than a dog is wandering into her kennel. It is possible to ask to buy the dogs but she refuses. The party can also chide her for being too harsh to Dringo, but she dismissively says it is the only way to teach him because he *"behaves worse than the dogs"*. Mar'hyah only shows interest in the party when they mention they may have a dog that once came from this kennel - Scratch. She deceptively asks the party to bring him here so she can check him for *"worms and so on"*.
 
-If the party summons Scratch to the kennel, Mar'hyah demands he be returned to her. She explains that [Gomwick](https://bg3.wiki/wiki/Gomwick) was merely his handler but she is his rightful owner since he is property of Sword Coast Couriers. The talking party member can choose to give up Scratch, attack Angry Mar'hyah, or attempt to get her to stand down:
+If the party summons Scratch to the kennel, Mar'hyah demands he be returned to her. She explains that [Gomwick](gomwick.md) was merely his handler but she is his rightful owner since he is property of Sword Coast Couriers. The talking party member can choose to give up Scratch, attack Angry Mar'hyah, or attempt to get her to stand down:
 
 [2]
 
@@ -206,7 +206,7 @@ If the party summons Scratch to the kennel, Mar'hyah demands he be returned to h
 - [FIGHTER] [STRENGTH] You might be able to bully a dog and a boy, but threaten me and I'll snap you in two. (DC 18)
 - [PALADIN] I suspect she mistreats the dog *and* you, boy. Is this true? (succeeds automatically)
 
-After successfully convincing her into giving up Scratch, Oyster Boy Dringo sees his opportunity and pipes up to mention she has a history of abusing *all* the dogs including [Gustav](https://bg3.wiki/wiki/Gustav) and [Zola](https://bg3.wiki/wiki/Zola), not just Scratch. The talking party member can either tell her that they only care about Scratch, or they can threaten her:
+After successfully convincing her into giving up Scratch, Oyster Boy Dringo sees his opportunity and pipes up to mention she has a history of abusing *all* the dogs including [Gustav](gustav.md) and [Zola](zola.md), not just Scratch. The talking party member can either tell her that they only care about Scratch, or they can threaten her:
 
 [2]
 
@@ -217,7 +217,7 @@ After successfully convincing her into giving up Scratch, Oyster Boy Dringo sees
 
 Failing the checks causes her to refuse and then fire Dringo, making him leave. Succeeding the check results in her leaving the kennel for good while Dringo releases all the dogs from their cages.
 
-Another option is to use non-lethal attacks to knock her out. Dringo then takes control of the kennel and releases the dogs from their cages and the unconcious Mar'hyah disappears after a long rest. Dringo and the dogs all say they are glad Mar'hyah is gone. If the party attacks Mar'hyah, the crowd flees, but as long as the [local Fist patrol](https://bg3.wiki/wiki/Ingram) is not alerted, there are no actual negative consequences to this.
+Another option is to use non-lethal attacks to knock her out. Dringo then takes control of the kennel and releases the dogs from their cages and the unconcious Mar'hyah disappears after a long rest. Dringo and the dogs all say they are glad Mar'hyah is gone. If the party attacks Mar'hyah, the crowd flees, but as long as the [local Fist patrol](ingram.md) is not alerted, there are no actual negative consequences to this.
 
 ## Companion approval
 

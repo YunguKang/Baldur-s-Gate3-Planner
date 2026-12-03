@@ -110,13 +110,13 @@ Female
 
 ## Conditions
 
-- [**Ready to Parry**](https://bg3.wiki/wiki/Ready_to_Parry)Can parry as long as they have a [Reaction](../core-rules/resources.md), and wield a [greatsword](../equipment/weapons/greatsword.md), and they aren't [Blinded](../conditions/blinded.md), [Incapacitated](../conditions/incapacitated-condition.md), or [Restrained](../conditions/restrained.md).
+- [**Ready to Parry**](../conditions/ready-to-parry.md)Can parry as long as they have a [Reaction](../core-rules/resources.md), and wield a [greatsword](../equipment/weapons/greatsword.md), and they aren't [Blinded](../conditions/blinded.md), [Incapacitated](../conditions/incapacitated-condition.md), or [Restrained](../conditions/restrained.md).
 
 ## Features
 
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Githborn Psionic Weapon**](../features/passive/githborn-psionic-weapon.md)When wielded by a [githyanki](../races/githyanki.md) this weapon deals an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -167,13 +167,13 @@ Female
 
 ## Conditions
 
-- [**Ready to Parry**](https://bg3.wiki/wiki/Ready_to_Parry)Can parry as long as they have a [Reaction](../core-rules/resources.md), and wield a [greatsword](../equipment/weapons/greatsword.md), and they aren't [Blinded](../conditions/blinded.md), [Incapacitated](../conditions/incapacitated-condition.md), or [Restrained](../conditions/restrained.md).
+- [**Ready to Parry**](../conditions/ready-to-parry.md)Can parry as long as they have a [Reaction](../core-rules/resources.md), and wield a [greatsword](../equipment/weapons/greatsword.md), and they aren't [Blinded](../conditions/blinded.md), [Incapacitated](../conditions/incapacitated-condition.md), or [Restrained](../conditions/restrained.md).
 
 ## Features
 
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Githborn Psionic Weapon**](../features/passive/githborn-psionic-weapon.md)When wielded by a [githyanki](../races/githyanki.md) this weapon deals an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
@@ -224,18 +224,18 @@ Female
 
 ## Conditions
 
-- [**Ready to Parry**](https://bg3.wiki/wiki/Ready_to_Parry)Can parry as long as they have a [Reaction](../core-rules/resources.md), and wield a [greatsword](../equipment/weapons/greatsword.md), and they aren't [Blinded](../conditions/blinded.md), [Incapacitated](../conditions/incapacitated-condition.md), or [Restrained](../conditions/restrained.md).
+- [**Ready to Parry**](../conditions/ready-to-parry.md)Can parry as long as they have a [Reaction](../core-rules/resources.md), and wield a [greatsword](../equipment/weapons/greatsword.md), and they aren't [Blinded](../conditions/blinded.md), [Incapacitated](../conditions/incapacitated-condition.md), or [Restrained](../conditions/restrained.md).
 
 ## Features
 
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Githborn Psionic Weapon**](../features/passive/githborn-psionic-weapon.md)When wielded by a [githyanki](../races/githyanki.md) this weapon deals an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage.
-- [**Githyanki Parry**](https://bg3.wiki/wiki/Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 10.
+- [**Githyanki Parry**](../features/passive/githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 10.
 - [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
 - [**Great Weapon Master: All In**](../features/passive/great-weapon-master-all-in.md)When attacking with a melee weapon you are [proficient](../core-rules/proficiency.md) with and are wielding in both hands, [attack rolls](../core-rules/attacks.md) take a -5 penalty, but their damage increases by 10.
 - [**Great Weapon Master: Bonus Attack**](../features/passive/great-weapon-master-bonus-attack.md)Upon landing a [crit](../core-rules/critical-hit.md) or killing a target with a melee weapon attack, can make another melee weapon attack as a [bonus action](../core-rules/resources.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 
 ## Technical
 
@@ -259,7 +259,7 @@ Female
 
 `CRE_Gith_Elite`
 
-**Sarth Baretha** can be found along the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) during [Act One](../quests/acts/act-one.md).
+**Sarth Baretha** can be found along the [Mountain Pass](../locations/mountain-pass.md) during [Act One](../quests/acts/act-one.md).
 
 > “ No, look up. That was **your** last chance, istik. Now burn! „
 
@@ -269,7 +269,7 @@ Female
 
 ### Act One
 
-Baretha is part of a githyanki patrol searching the [Wilderness](https://bg3.wiki/wiki/Wilderness) for a powerful weapon. As the [*sarth*](https://bg3.wiki/wiki/Githyanki_vocabulary) in the group, she reports directly to [Kith'rak Voss](voss.md). As the party approach Baretha and the githyanki patrol near the entrance to the Mountain Pass, they find a group of [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist) demanding they lay down their weapons. The Fists are swiftly defeated in a bath of [dragon](../races/dragon.md) flames.
+Baretha is part of a githyanki patrol searching the [Wilderness](../locations/wilderness.md) for a powerful weapon. As the [*sarth*](../lore/githyanki-vocabulary.md) in the group, she reports directly to [Kith'rak Voss](voss.md). As the party approach Baretha and the githyanki patrol near the entrance to the Mountain Pass, they find a group of [Flaming Fists](../lore/flaming-fist.md) demanding they lay down their weapons. The Fists are swiftly defeated in a bath of [dragon](../races/dragon.md) flames.
 
 Baretha and her squad become hostile to the party if provoked, or if the party fail to talk their way out of Kith'rak Voss' interrogation.
 
@@ -284,13 +284,13 @@ Immediately gain an extra [Action](../core-rules/resources.md) to use this turn.
 - Range: Self
 - Recharge: [Short rest](../core-rules/resting.md)
 
-[Astral Step](https://bg3.wiki/wiki/Astral_Step) (Bonus Action)
+[Astral Step](../features/actions/astral-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die) – [Githyanki Greatsword (Psionic)](../equipment/weapons/githyanki-greatsword-psionic.md)
+[Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md) (Action + Superiority Die) – [Githyanki Greatsword (Psionic)](../equipment/weapons/githyanki-greatsword-psionic.md)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
@@ -326,13 +326,13 @@ Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit P
 
 ### Allies
 
-- [Gish For'reth](https://bg3.wiki/wiki/For'reth)
-- [Raider Chost](https://bg3.wiki/wiki/Chost)
-- [Raider Zastri](https://bg3.wiki/wiki/Zastri)
+- [Gish For'reth](forreth.md)
+- [Raider Chost](chost.md)
+- [Raider Zastri](zastri.md)
 
 ### Loot
 
-- [Elaborate Slate](https://bg3.wiki/wiki/Elaborate_Slate)
+- [Elaborate Slate](../items/other/elaborate-slate.md)
 - [Elixir of Hill Giant Strength](../items/consumables/elixir-of-hill-giant-strength.md) (if unused)
 - [Githyanki Greatsword (Psionic)](../equipment/weapons/githyanki-greatsword-psionic.md)
 - [Githyanki Half Plate](../equipment/armour/githyanki-half-plate.md)

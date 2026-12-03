@@ -42,19 +42,19 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -100,9 +100,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -144,9 +144,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -188,9 +188,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -214,7 +214,7 @@ Female
 
 `BG_Commoner`
 
-**Sister Lockhorn** is discussing the possibility of being in the [Baldur's Mouth Gazette](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette) in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Sister Lockhorn** is discussing the possibility of being in the [Baldur's Mouth Gazette](../items/other/baldurs-mouth-gazette.md) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ I'll never understand people who don't want to be famous. The more the more people like you, the more you can get away with. „
 
@@ -224,7 +224,7 @@ Female
 
 ### Act Three
 
-Sister Lockhorn and [Lolo Fuzzletoes](https://bg3.wiki/wiki/Lolo_Fuzzletoes) are near the balcony of [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth) considering their prospects for being in the newspaper.
+Sister Lockhorn and [Lolo Fuzzletoes](lolo-fuzzletoes.md) are near the balcony of [Baldur's Mouth](../locations/baldurs-mouth.md) considering their prospects for being in the newspaper.
 
 ## Idle banter
 
@@ -260,7 +260,7 @@ Sister Lockhorn and [Lolo Fuzzletoes](https://bg3.wiki/wiki/Lolo_Fuzzletoes) are
 [1]
 
 -
-  - **Sister Lockhorn**: That crier says Lord Gortash is dead! Should we get copies of the latest Mouth? You know, as souvenirs? *(If [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) is killed)*
+  - **Sister Lockhorn**: That crier says Lord Gortash is dead! Should we get copies of the latest Mouth? You know, as souvenirs? *(If [Enver Gortash](enver-gortash.md) is killed)*
 -
   - **Lolo Fuzzletoes**: Sod that, I've got a better idea - I bet they'll be doing citizen-on-the-street reaction interviews.
 -

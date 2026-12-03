@@ -41,17 +41,17 @@ Male
 
 ### Hometown
 
-[Szarr Palace](https://bg3.wiki/wiki/Szarr_Palace)
+[Szarr Palace](../locations/szarr-palace.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
@@ -109,9 +109,9 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Explorer Difficulty Stats
 
@@ -161,9 +161,9 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Tactician Difficulty Stats
 
@@ -213,9 +213,9 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Technical
 
@@ -239,17 +239,17 @@ Male
 
 `BG_Commoner_Wealthy`
 
-**Pale Petras** is a [Vampire Spawn](https://bg3.wiki/wiki/Vampire_Spawn) enslaved to [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr), and one of [Astarion's](https://bg3.wiki/wiki/Astarion) siblings. He may appear at [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse) or [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Pale Petras** is a [Vampire Spawn](https://bg3.wiki/wiki/Vampire_Spawn) enslaved to [Cazador Szarr](cazador-szarr.md), and one of [Astarion's](astarion.md) siblings. He may appear at [Fraygo's Flophouse](../locations/fraygos-flophouse.md) or [Cazador's Dungeon](../locations/cazadors-dungeon.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ You don't know what my lord is capable of. You don't know his power. „
 
-— Petras, about his master [Cazador](https://bg3.wiki/wiki/Cazador)
+— Petras, about his master [Cazador](cazador-szarr.md)
 
 ## Involvement
 
 ### Act Three
 
-Petras can first be encountered on the first floor of [Fraygo's Flophouse](https://bg3.wiki/wiki/Fraygo%27s_Flophouse) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing), where he is hunting with [Dalyria](https://bg3.wiki/wiki/Dalyria).[1] If [Astarion](https://bg3.wiki/wiki/Astarion) is present, the three have a confrontation about [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr) and his intentions for the ritual.
+Petras can first be encountered on the first floor of [Fraygo's Flophouse](../locations/fraygos-flophouse.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md), where he is hunting with [Dalyria](dalyria.md).[1] If [Astarion](astarion.md) is present, the three have a confrontation about [Cazador Szarr](cazador-szarr.md) and his intentions for the ritual.
 
 If Astarion is not present, the party can eavesdrop on their conversation:
 
@@ -266,23 +266,23 @@ Petras later can be encountered with the other spawn in Cazador's Dungeon, trapp
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Vampire_Spawn)) (Action)
+[Bite](../features/actions/bite-vampire-spawn.md) (Action)
 
-Sink your fangs into a target and [Sap](https://bg3.wiki/wiki/Blood-Sapped) its blood.
+Sink your fangs into a target and [Sap](../conditions/blood-sapped.md) its blood.
 
 Subsequent attacks that sap blood will further reduce the target's maximum hit points.
 
 - Melee: 1.5 m (5 ft)
 
-[Claws](https://bg3.wiki/wiki/Claws_(action)) (Action)
+[Claws](../features/actions/claws-action.md) (Action)
 
 Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Vampire_Spawn)) (Action)
+[Multiattack](../features/actions/multiattack-vampire-spawn.md) (Action)
 
-Aim multiple attacks at a target. Each attack deals 2d4 [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+Aim multiple attacks at a target. Each attack deals 2d4 [Slashing](../core-rules/damage-types/slashing.md) damage.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
@@ -299,7 +299,7 @@ Aim multiple attacks at a target. Each attack deals 2d4 [Slashing](https://bg3.w
 [3]
 
 -
-  - **Pale Petras**: Do you think [the master](https://bg3.wiki/wiki/Cazador) plans to expand his territory? Take [Candlekeep](https://bg3.wiki/wiki/Candlekeep) - maybe even [Amn](https://bg3.wiki/wiki/Amn)?
+  - **Pale Petras**: Do you think [the master](cazador-szarr.md) plans to expand his territory? Take [Candlekeep](../lore/candlekeep.md) - maybe even [Amn](../lore/amn.md)?
 -
   - **Dalyria**: Oh, I'm sure he has plans. But I wouldn't dare guess at them.
 
@@ -308,7 +308,7 @@ Aim multiple attacks at a target. Each attack deals 2d4 [Slashing](https://bg3.w
 -
   - **Dalyria**: Haven't we lingered long enough? We should return for the ceremony.
 -
-  - **Pale Petras**: We have time - [the runaway](https://bg3.wiki/wiki/Astarion) is still missing, after all. Nothing happens until he's found.
+  - **Pale Petras**: We have time - [the runaway](astarion.md) is still missing, after all. Nothing happens until he's found.
 
 [3]
 
@@ -317,11 +317,11 @@ Aim multiple attacks at a target. Each attack deals 2d4 [Slashing](https://bg3.w
 
 ## Related quests
 
-- [Call of the Blood](https://bg3.wiki/wiki/Call_of_the_Blood)
-- [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+- [Call of the Blood](../quests/call-of-the-blood.md)
+- [The Pale Elf](../quests/the-pale-elf.md)
 
 ## Notes and references
 
-1. ↑ Pale Petras and Dalyria vanish if they are affected by [Lathander's Light](https://bg3.wiki/wiki/Lathander%27s_Light) due to their [Sunlight Hypersensitivity](https://bg3.wiki/wiki/Sunlight_Hypersensitivity). This happens even if the player character is currently using a ranged weapon as long as the [The Blood of Lathander](https://bg3.wiki/wiki/The_Blood_of_Lathander) is equipped in their melee weapon slot.
+1. ↑ Pale Petras and Dalyria vanish if they are affected by [Lathander's Light](../features/passive/lathanders-light.md) due to their [Sunlight Hypersensitivity](../features/passive/sunlight-hypersensitivity.md). This happens even if the player character is currently using a ranged weapon as long as the [The Blood of Lathander](../equipment/weapons/the-blood-of-lathander.md) is equipped in their melee weapon slot.
 2. ↑ Dialogue file: [Act3/Wyrm/WYR_VampireSpawns_NoAstarion](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_VampireSpawns_NoAstarion.html)
 3. ↑ 3.0 3.1 3.2 3.3 Dialogue file: [Act3/Wyrm/WYR_VampireSpawns_AD_DalyriaAndPetras](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_VampireSpawns_AD_DalyriaAndPetras.html)

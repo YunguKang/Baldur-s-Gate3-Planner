@@ -24,7 +24,7 @@ wiki_categories:
 
 # The Emperor
 
-| Overview<br>The Emperor | [Combat<br>The Emperor](https://bg3.wiki/wiki/The_Emperor/Combat) | [Overview<br>Dream Guardian](dream-guardian.md) | [Combat<br>Dream Guardian](https://bg3.wiki/wiki/Dream_Guardian/Combat) |
+| Overview<br>The Emperor | [Combat<br>The Emperor](the-emperor-combat.md) | [Overview<br>Dream Guardian](dream-guardian.md) | [Combat<br>Dream Guardian](dream-guardian-combat.md) |
 |---|---|---|---|
 
 ## The Emperor
@@ -128,7 +128,7 @@ wiki_categories:
 
 `MindFlayer`
 
-**The Emperor** is a [Mind Flayer (creature)](https://bg3.wiki/wiki/Mind_Flayer_(creature)) who appears in [Baldur's Gate 3](../meta/baldurs-gate-3.md). It[1] plays a key role in the main story, but its identity is intentionally obscured until later parts of the game, allowing the player character to ultimately decide for themselves if they want to know more about it, and whether or not it is trustworthy.
+**The Emperor** is a [Mind Flayer (creature)](mind-flayer-creature.md) who appears in [Baldur's Gate 3](../meta/baldurs-gate-3.md). It[1] plays a key role in the main story, but its identity is intentionally obscured until later parts of the game, allowing the player character to ultimately decide for themselves if they want to know more about it, and whether or not it is trustworthy.
 
 > “ Don't let my form deceive you. I am the one that's been protecting you. I am the one that came to you in your dreams. Help me. „
 
@@ -146,7 +146,7 @@ Through all three Acts, the Emperor generally serves as a guide, and unlikely al
 
 ### Personal quest
 
-After reaching the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in Act Three, the Emperor will initiate the quest [Visit the Emperor's Old Hideout](https://bg3.wiki/wiki/Visit_the_Emperor's_Old_Hideout), in which the player character can better get to know the Emperor. It discloses some of its past, during its time in the city and from before it became illithid. This is shown through a variety of trinkets scatterered around the room which the Emperor becomes nostalgic over as it encounters them.
+After reaching the [Elfsong Tavern](../locations/elfsong-tavern.md) in Act Three, the Emperor will initiate the quest [Visit the Emperor's Old Hideout](../quests/visit-the-emperors-old-hideout.md), in which the player character can better get to know the Emperor. It discloses some of its past, during its time in the city and from before it became illithid. This is shown through a variety of trinkets scatterered around the room which the Emperor becomes nostalgic over as it encounters them.
 
 ### Recruitment
 
@@ -160,7 +160,7 @@ The Emperor can have a romance scene with the player character during Act Three.
 
 Details about the Emperor's personal history are intentionally obfuscated during most of the game, but the player character has the opportunity to learn more about it through conversations, interactions with other characters, reading books, and completing specific side quests.
 
-The Emperor was once [Balduran](https://bg3.wiki/wiki/Balduran), an adventurer who founded a coastal village called Grey Harbour. After securing enough money to fund the building of the Wall that led to [Baldur's Gate](../locations/baldurs-gate.md) being founded, he felt the call of the sea once more. On the voyage, and following a shipwreck, Balduran made his way to [Moonrise Towers](../locations/moonrise-towers.md) in search of fortune. There, he found a coven of mind flayers who infected him with an illithid tadpole. As a record of his interrogation by Enver Gortash during the planning phases of the Absolute Hoax states, he spent ten years under the thrall of the Moonrise Elder Brain.
+The Emperor was once [Balduran](../characters/balduran.md), an adventurer who founded a coastal village called Grey Harbour. After securing enough money to fund the building of the Wall that led to [Baldur's Gate](../locations/baldurs-gate.md) being founded, he felt the call of the sea once more. On the voyage, and following a shipwreck, Balduran made his way to [Moonrise Towers](../locations/moonrise-towers.md) in search of fortune. There, he found a coven of mind flayers who infected him with an illithid tadpole. As a record of his interrogation by Enver Gortash during the planning phases of the Absolute Hoax states, he spent ten years under the thrall of the Moonrise Elder Brain.
 
 After Balduran was reborn as an illithid and broke free from the Elder Brain before the Brain became the [Absolute](../unsorted/absolute.md), it returned to Baldur's Gate, living in the shadows and feeding on the brains of criminals. Initially struggling with its identity as a mind flayer, Balduran eventually embraced its new form.
 
@@ -178,7 +178,7 @@ Although the prism was successfully stolen, the Emperor quickly discerned the po
 
 ### Act Two finale
 
-On the way to Baldur's Gate, the party is ambushed by a group of Gish'ra warriors while resting at Wyrm's Lookout. On entering the portal to the Astral Prism, the Dream Guardian calls out for help, which starts [Help Your Protector](https://bg3.wiki/wiki/Help_Your_Protector). However, upon reaching the Dream Guardian, it is revealed that the true identity of their dream visitor is a mind flayer known as the Emperor.
+On the way to Baldur's Gate, the party is ambushed by a group of Gish'ra warriors while resting at Wyrm's Lookout. On entering the portal to the Astral Prism, the Dream Guardian calls out for help, which starts [Help Your Protector](../quests/help-your-protector.md). However, upon reaching the Dream Guardian, it is revealed that the true identity of their dream visitor is a mind flayer known as the Emperor.
 
 After defending the Emperor, it explains how it used the power of the Prism and [Orpheus](orpheus.md) to protect the party from the Absolute, and recites to the party its history as an adventurer and its urge to find freedom from the Absolute. The Emperor offers the party an [Astral Touched Tadpole](../items/other/astral-touched-tadpole.md), which causes the user to transform into a [partial-illithid](../races/partial-illithid.md). It insists on and is in favour of the player character transforming into a mind flayer freely and of their own volition - as opposed to becoming a mind flayer unwillingly and under the influence of the Elder Brain.
 
@@ -186,7 +186,7 @@ After defending the Emperor, it explains how it used the power of the Prism and 
 
 #### Elfsong Tavern
 
-As the party approach the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern), the Emperor remarks that the tavern is the location of its old hideout, which starts [Visit the Emperor's Old Hideout](https://bg3.wiki/wiki/Visit_the_Emperor's_Old_Hideout). The hideout proper is in the basement, past the Knights of the Shield's hideout. Behind the statue to the north, on the right side of an indent is a hidden button at X: -734 Y: 577 (DC 13 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md)). This leads to the [area](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout#Hidden_Room) where the Emperor kept many precious mementos of its life before transforming into a mind flayer; some of which can be uncovered by passing additional perception checks. These items include:
+As the party approach the [Elfsong Tavern](../locations/elfsong-tavern.md), the Emperor remarks that the tavern is the location of its old hideout, which starts [Visit the Emperor's Old Hideout](../quests/visit-the-emperors-old-hideout.md). The hideout proper is in the basement, past the Knights of the Shield's hideout. Behind the statue to the north, on the right side of an indent is a hidden button at X: -734 Y: 577 (DC 13 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md)). This leads to the [area](../locations/knights-of-the-shield-hideout.md) where the Emperor kept many precious mementos of its life before transforming into a mind flayer; some of which can be uncovered by passing additional perception checks. These items include:
 
 | Special item | Location | The Emperor's commentary |
 |---|---|---|
@@ -195,18 +195,18 @@ As the party approach the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 | [Dog Collar](../equipment/amulets/dog-collar.md) | X: -742 Y: 584 | *"Rascal's collar...My poor four-legged friend. Their lives are so brief, so simple, and yet - full."*[7][8] |
 | Emperor's Wardrobe | X: -727 Y: 590 | *"My old wardrobe - the home of all my disguises. We are what we appear to be, and so appearances matter."* |
 | Empty Brain Jar | X: -745 Y: 593 | *"An old container for brains. Empty - shame. It would have been nice to find one to sustain me now."* |
-| [Recipe for Fiddlehead Soup](https://bg3.wiki/wiki/Recipe_for_Fiddlehead_Soup) | X: -744 Y: 587 | *"A recipe for fiddlehead soup - a favourite meal of mine, when I had need of meals like that."*[9] |
+| [Recipe for Fiddlehead Soup](../items/books/recipe-for-fiddlehead-soup.md) | X: -744 Y: 587 | *"A recipe for fiddlehead soup - a favourite meal of mine, when I had need of meals like that."*[9] |
 | Stelmane's Portrait | X: -732 Y: 597 | *"There she is in all her glory - Duke Belynne Stelmane. My old partner."*[10] |
 | [Sword of the Emperor](../equipment/weapons/sword-of-the-emperor.md) | X: -734 Y: 589 | *"My old sword - my first purchase as an adventurer. No use to me anymore. It's yours, if you want it."*[8] |
 | Unique Shell | X: -726 Y: 586 | *"A shell - a keepsake from my final voyage. Pinched in a moment of sentimentality."* |
 
 #### The Wyrmway
 
-Once the party complete the trials during the [Wyrmway](https://bg3.wiki/wiki/Wyrmway) quest, they find the corpse of [Ansur](ansur.md) the Dragon. Interacting with his body awakens Ansur's spirit, which briefly possesses the player character in order to communicate. As Ansur's introduction concludes, he detects the Emperor within the Astral Prism.
+Once the party complete the trials during the [Wyrmway](../quests/wyrmway.md) quest, they find the corpse of [Ansur](ansur.md) the Dragon. Interacting with his body awakens Ansur's spirit, which briefly possesses the player character in order to communicate. As Ansur's introduction concludes, he detects the Emperor within the Astral Prism.
 
-Ansur reveals the Emperor was in fact formerly [Balduran](https://bg3.wiki/wiki/Balduran), the founder of [Baldur's Gate](../locations/baldurs-gate.md). Furthermore, he explains that while the Emperor initially did not want to become a mind flayer, it eventually fully embraced its new form, and its comfort with this caused a rift between the Emperor and Ansur. After "exhausting all possibility of reversing (the Emperor's) condition", Ansur agonized and the Emperor (as seen in the letter on Ansur's body) tried to convince him to leave. Ansur then attempted to murder the Emperor during its sleep as a mercy killing, and the Emperor then killed Ansur in self-defense.
+Ansur reveals the Emperor was in fact formerly [Balduran](../characters/balduran.md), the founder of [Baldur's Gate](../locations/baldurs-gate.md). Furthermore, he explains that while the Emperor initially did not want to become a mind flayer, it eventually fully embraced its new form, and its comfort with this caused a rift between the Emperor and Ansur. After "exhausting all possibility of reversing (the Emperor's) condition", Ansur agonized and the Emperor (as seen in the letter on Ansur's body) tried to convince him to leave. Ansur then attempted to murder the Emperor during its sleep as a mercy killing, and the Emperor then killed Ansur in self-defense.
 
-This development is somewhat foreshadowed when the player character first meets The Emperor in their true form, as the song that plays during the encounter is a variation of [The Elf Song](https://bg3.wiki/wiki/The_Elf_Song), which prominently features Balduran in its lyrics and also can be heard while long resting in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern).
+This development is somewhat foreshadowed when the player character first meets The Emperor in their true form, as the song that plays during the encounter is a variation of [The Elf Song](../items/books/the-elf-song.md), which prominently features Balduran in its lyrics and also can be heard while long resting in the [Elfsong Tavern](../locations/elfsong-tavern.md).
 
 ### Endings
 
@@ -218,7 +218,7 @@ This development is somewhat foreshadowed when the player character first meets 
 
 - **Orpheus is freed**: If the player character frees Orpheus, the Emperor abandons the party, and sides with the [Netherbrain](the-netherbrain.md) for the sake of its own survival, as it believes Orpheus wants to kill it.
 
-- **Attack the Emperor**: The Emperor can be attacked and killed when it first reveals itself to be a mind flayer. This results in the influence of the Netherbrain taking over control of the party, [ending the game](https://bg3.wiki/wiki/Game_Over_screens).
+- **Attack the Emperor**: The Emperor can be attacked and killed when it first reveals itself to be a mind flayer. This results in the influence of the Netherbrain taking over control of the party, [ending the game](../core-rules/game-over-screens.md).
 
 - **Devour the Emperor**: If the player character becomes a mind flayer, assimilates Orpheus, and defeats the Netherbrain, they get a dialogue option to attack the Emperor and devour his brain when talking to him in the post-battle scenes. This choice automatically succeeds and results in the Emperor's end at the hands of the player character.
 
@@ -238,7 +238,7 @@ Depending on the player character's choices, the Emperor's behaviour has many po
 
 #### Identity revealed
 
-During [Help Your Protector](https://bg3.wiki/wiki/Help_Your_Protector) at the start of Act 3, a conversation is automatically triggered when the player character ventures far enough into the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane). A combat encounter in some form is inevitable from this conversation, and then another set of conversation options are available after the combat resolves. The Emperor has nothing further to say when this conversation ends, even if the player character tries to interact with it further.
+During [Help Your Protector](../quests/help-your-protector.md) at the start of Act 3, a conversation is automatically triggered when the player character ventures far enough into the [Astral Plane](../locations/astral-plane.md). A combat encounter in some form is inevitable from this conversation, and then another set of conversation options are available after the combat resolves. The Emperor has nothing further to say when this conversation ends, even if the player character tries to interact with it further.
 
 #### Regarding Duke Stelmane
 
@@ -272,9 +272,9 @@ There are several possible ways to interact with the Emperor in the available co
 
 It is not necessary to accept the powers of the [Astral-Touched Tadpole](../items/other/astral-touched-tadpole.md) to unlock these 'romantic' options. However, the Emperor does seem to take offence to destroying the tadpole.
 
-The scene which occurs after completing [Visit the Emperor's Old Hideout](https://bg3.wiki/wiki/Visit_the_Emperor's_Old_Hideout) is generally regarded as the 'primary' romantic scene. As long as the player character is receptive to the Emperor's advances, conclusions to this scene allow the player character to engage in more intimate activities with it. In doing so, the Emperor offers the player character intimacy in its (native) illithid or [Dream Guardian](dream-guardian.md) form, stating, *"I can make this easier for you if you like. My other form might be more familiar for you to navigate."* Choosing its native form results in the narrator relaying an arguably closer relationship with the Emperor afterwards, though this is a somewhat subjective experience and either choice brings the player character to a "*romanced*" relationship with it.
+The scene which occurs after completing [Visit the Emperor's Old Hideout](../quests/visit-the-emperors-old-hideout.md) is generally regarded as the 'primary' romantic scene. As long as the player character is receptive to the Emperor's advances, conclusions to this scene allow the player character to engage in more intimate activities with it. In doing so, the Emperor offers the player character intimacy in its (native) illithid or [Dream Guardian](dream-guardian.md) form, stating, *"I can make this easier for you if you like. My other form might be more familiar for you to navigate."* Choosing its native form results in the narrator relaying an arguably closer relationship with the Emperor afterwards, though this is a somewhat subjective experience and either choice brings the player character to a "*romanced*" relationship with it.
 
-Conversation options which acknowledge this romance (after the primary scene has concluded) appear to exist in a limited number of places. For example, it is possible to tell [Raphael](https://bg3.wiki/wiki/Raphael) *"I don't want any part of this — the Emperor is my lover."* during a specific conversation, if initiated after the romance scene has happened.
+Conversation options which acknowledge this romance (after the primary scene has concluded) appear to exist in a limited number of places. For example, it is possible to tell [Raphael](raphael.md) *"I don't want any part of this — the Emperor is my lover."* during a specific conversation, if initiated after the romance scene has happened.
 
 Engaging in the primary scene has no effect on other ongoing romances, even when romancing [Lae'zel](laezel.md), who is generally quite hostile to illithids.
 
@@ -288,17 +288,17 @@ In the Full Release, the Emperor plays a similar role, in the sense that it also
 
 ## Related Literature
 
-- [Crumbling File](https://bg3.wiki/wiki/Crumbling_File)
-- [Dear Ansur](https://bg3.wiki/wiki/Dear_Ansur)
-- [Evading the Elder Brain](https://bg3.wiki/wiki/Evading_the_Elder_Brain)
-- [Journal](https://bg3.wiki/wiki/Journal)
-- [Missive from the Emperor](https://bg3.wiki/wiki/Missive_from_the_Emperor)
-- [Old notes](https://bg3.wiki/wiki/Old_notes)
-- [The Astral Prism Heist](https://bg3.wiki/wiki/The_Astral_Prism_Heist)
+- [Crumbling File](../items/books/crumbling-file.md)
+- [Dear Ansur](../items/books/dear-ansur.md)
+- [Evading the Elder Brain](../items/books/evading-the-elder-brain.md)
+- [Journal](../items/books/journal.md)
+- [Missive from the Emperor](../items/books/missive-from-the-emperor.md)
+- [Old notes](../items/books/old-notes.md)
+- [The Astral Prism Heist](../items/books/the-astral-prism-heist.md)
 
 ## Combat
 
-> Main article: [The Emperor/Combat](https://bg3.wiki/wiki/The_Emperor/Combat)
+> Main article: [The Emperor/Combat](the-emperor-combat.md)
 
 ## Achievements
 
@@ -318,7 +318,7 @@ In the Full Release, the Emperor plays a similar role, in the sense that it also
 1. ↑ The Emperor, unlike other mind flayers, is frequently addressed using the 'he' pronoun, occasionally referred to as 'it' in-game, and 'they' in the game's files. For the sake of consistency, this article uses 'it' throughout. See the talk page for discussion.
 2. ↑ Dialogue with [Ansur](ansur.md).
 3. ↑ The Emperor's vision of its control over [Belynne Stelmane](belynne-stelmane.md) is corroborated by the 5e module, *[Baldur's Gate: Descent into Avernus](https://forgottenrealms.fandom.com/wiki/Baldur%27s_Gate:_Descent_into_Avernus)*. In it, Stelmane is described as having a secret, mental battle against a mind flayer. This mind flayer is very likely the Emperor itself, and as a result, puts its entire 'alliance' with Stelmane into question. It is very possible the Emperor and Stelmane did not have a proper alliance at all, and rather, the Emperor enthralled her for its needs. Whether this was always the case, or if they had a genuine alliance beforehand, is not fully clear.
-4. ↑ [Netherbrain's](the-netherbrain.md) dialogue to the player character at the [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool).
+4. ↑ [Netherbrain's](the-netherbrain.md) dialogue to the player character at the [Morphic Pool](../locations/morphic-pool.md).
 5. ↑ With certain conversation choices in dialogue during a cut-scene with the [Dream Guardian](dream-guardian.md) in Act Two, it reveals, *"I stole it from [Vlaakith](vlaakith.md). Her continued rule depends on it. As long as the Absolute exists, I am trapped within the Prism. I can only control the power from here. We must make sure Vlaakith never gets her hands on the Prism. Nor the Absolute."*
 6. ↑ The name of the item is "Butter Fork", implicitly because of the "missing" butter knife. The [Butter Knife of Balduran](https://baldursgate.fandom.com/wiki/Butter_Knife_of_Balduran) is an item in *Baldur's Gate: Tales of the Sword Coast*.
 7. ↑ This item sometimes does not prompt a Perception check, for unknown reason.

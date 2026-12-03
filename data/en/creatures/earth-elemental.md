@@ -161,23 +161,23 @@ wiki_categories:
 
 ### Attacks and actions
 
-[Soil-Clogged Slam](https://bg3.wiki/wiki/Soil-Clogged_Slam) (Action)
+[Soil-Clogged Slam](../features/actions/soil-clogged-slam.md) (Action)
 
 Punch a foe with a landslide's worth of force, leaving behind a residue of mud.
 
 - Melee: 1.5 m (5 ft)
 - AoE: 1 m (3 ft) Radius
 
-[Seismic Strike](https://bg3.wiki/wiki/Seismic_Strike) (Action)
+[Seismic Strike](../features/actions/seismic-strike.md) (Action)
 
-Bring down your arms like stone slabs, smashing nearby creatures, pushing them back 3m / 10ft, and making them wobble on [Trembling Legs](https://bg3.wiki/wiki/Trembling_Legs).
+Bring down your arms like stone slabs, smashing nearby creatures, pushing them back 3m / 10ft, and making them wobble on [Trembling Legs](../conditions/trembling-legs.md).
 
 - [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 4 m (13 ft) Radius
 - Pushes: 3 m (10 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Earth_Elemental)) (Action)
+[Multiattack](../features/actions/multiattack-earth-elemental.md) (Action)
 
 Descend on a creature to smash it with your tectonic might.
 
@@ -186,7 +186,7 @@ Descend on a creature to smash it with your tectonic might.
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Elemental Warp](https://bg3.wiki/wiki/Elemental_Warp) (Bonus Action)
+[Elemental Warp](../features/actions/elemental-warp.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 

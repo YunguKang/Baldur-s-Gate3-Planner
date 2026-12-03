@@ -19,7 +19,7 @@ wiki_categories:
 
 # Mask of Terror (The Blushing Mermaid)
 
-> Not to be confused with [Mask of Terror (Overgrown Tunnel)](https://bg3.wiki/wiki/Mask_of_Terror_(Overgrown_Tunnel))
+> Not to be confused with [Mask of Terror (Overgrown Tunnel)](mask-of-terror-overgrown-tunnel.md)
 
 ## Mask of Terror
 
@@ -35,19 +35,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[High-Elf](https://bg3.wiki/wiki/Elf)
+[High-Elf](../races/elf.md)
 
 ### Class
 
-[Monk](https://bg3.wiki/wiki/Monk)
+[Monk](../classes/monk.md)
 
 - Balanced
 - Explorer
@@ -105,25 +105,25 @@ Male
 
 ## Conditions
 
-- [**Ephemeral Whispers**](https://bg3.wiki/wiki/Ephemeral_Whispers)• Tempted by Ethel's whispers.<br>• This creature must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the start of their turn or be inflicted with [Hag's Pawn](https://bg3.wiki/wiki/Hag%27s_Pawn).
+- [**Ephemeral Whispers**](../conditions/ephemeral-whispers.md)• Tempted by Ethel's whispers.<br>• This creature must succeed a [DC](../core-rules/dice-rolls.md) 13 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) at the start of their turn or be inflicted with [Hag's Pawn](../conditions/hags-pawn.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Deflect Missiles**](https://bg3.wiki/wiki/Deflect_Missiles)Use your reaction to reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [Modifier](https://bg3.wiki/wiki/Modifier) + your monk level.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Ki-Empowered Strikes**](https://bg3.wiki/wiki/Ki-Empowered_Strikes)Your unarmed attacks count as magical for the purpose of overcoming enemies' Resistance and Immunity to non-magical damage.
-- [**Martial Arts: Bonus Unarmed Strike**](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike)After making an attack with a melee [Monk weapon](https://bg3.wiki/wiki/Monk_weapon) or while unarmed, you can make another unarmed attack as a bonus action.
-- [**Martial Arts: Deft Strikes**](https://bg3.wiki/wiki/Martial_Arts:_Deft_Strikes)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, unless their normal damage is higher.
-- [**Martial Arts: Dextrous Attacks**](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks)Attacks with [Monk weapons](https://bg3.wiki/wiki/Monk#Monk_weapons) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Part of the Flock**](https://bg3.wiki/wiki/Part_of_the_Flock)Auntie Ethel welcomes you, dearie.
-- [**Slow Fall**](https://bg3.wiki/wiki/Slow_Fall)When you fall, you can use your reaction to gain [Resistance](https://bg3.wiki/wiki/Resistance) to Falling damage.
-- [**Stillness of Mind**](https://bg3.wiki/wiki/Stillness_of_Mind_(passive_feature))If [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)), automatically cast [Stillness of Mind](https://bg3.wiki/wiki/Stillness_of_Mind) to remove them.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(monk))Your reflexes are as effective as any [armour](https://bg3.wiki/wiki/Armour). While not wearing armour, you add your [Wisdom Modifier](https://bg3.wiki/wiki/Wisdom#Wisdom_Modifier_Chart) to your [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- [**Unarmoured Movement**](https://bg3.wiki/wiki/Unarmoured_Movement)Your movement speed increases by 3 m (10 ft) while you are not wearing armour or using a shield.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Deflect Missiles**](../features/passive/deflect-missiles.md)Use your reaction to reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [Modifier](../core-rules/abilities.md) + your monk level.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Ki-Empowered Strikes**](../features/passive/ki-empowered-strikes.md)Your unarmed attacks count as magical for the purpose of overcoming enemies' Resistance and Immunity to non-magical damage.
+- [**Martial Arts: Bonus Unarmed Strike**](../features/passive/martial-arts-bonus-unarmed-strike.md)After making an attack with a melee [Monk weapon](../classes/monk.md) or while unarmed, you can make another unarmed attack as a bonus action.
+- [**Martial Arts: Deft Strikes**](../features/passive/martial-arts-deft-strikes.md)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage, unless their normal damage is higher.
+- [**Martial Arts: Dextrous Attacks**](../features/passive/martial-arts-dextrous-attacks.md)Attacks with [Monk weapons](../classes/monk.md) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Part of the Flock**](../features/passive/part-of-the-flock.md)Auntie Ethel welcomes you, dearie.
+- [**Slow Fall**](../features/passive/slow-fall.md)When you fall, you can use your reaction to gain [Resistance](../core-rules/resistances.md) to Falling damage.
+- [**Stillness of Mind**](../features/passive/stillness-of-mind-passive-feature.md)If [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md), automatically cast [Stillness of Mind](../features/actions/stillness-of-mind.md) to remove them.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-monk.md)Your reflexes are as effective as any [armour](../equipment/armour/armour.md). While not wearing armour, you add your [Wisdom Modifier](../core-rules/abilities/wisdom.md) to your [Armour Class](../core-rules/armour-class.md).
+- [**Unarmoured Movement**](../features/passive/unarmoured-movement.md)Your movement speed increases by 3 m (10 ft) while you are not wearing armour or using a shield.
 
 ## Explorer Difficulty Stats
 
@@ -177,25 +177,25 @@ Male
 
 ## Conditions
 
-- [**Ephemeral Whispers**](https://bg3.wiki/wiki/Ephemeral_Whispers)• Tempted by Ethel's whispers.<br>• This creature must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the start of their turn or be inflicted with [Hag's Pawn](https://bg3.wiki/wiki/Hag%27s_Pawn).
+- [**Ephemeral Whispers**](../conditions/ephemeral-whispers.md)• Tempted by Ethel's whispers.<br>• This creature must succeed a [DC](../core-rules/dice-rolls.md) 13 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) at the start of their turn or be inflicted with [Hag's Pawn](../conditions/hags-pawn.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Deflect Missiles**](https://bg3.wiki/wiki/Deflect_Missiles)Use your reaction to reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [Modifier](https://bg3.wiki/wiki/Modifier) + your monk level.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Ki-Empowered Strikes**](https://bg3.wiki/wiki/Ki-Empowered_Strikes)Your unarmed attacks count as magical for the purpose of overcoming enemies' Resistance and Immunity to non-magical damage.
-- [**Martial Arts: Bonus Unarmed Strike**](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike)After making an attack with a melee [Monk weapon](https://bg3.wiki/wiki/Monk_weapon) or while unarmed, you can make another unarmed attack as a bonus action.
-- [**Martial Arts: Deft Strikes**](https://bg3.wiki/wiki/Martial_Arts:_Deft_Strikes)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, unless their normal damage is higher.
-- [**Martial Arts: Dextrous Attacks**](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks)Attacks with [Monk weapons](https://bg3.wiki/wiki/Monk#Monk_weapons) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Part of the Flock**](https://bg3.wiki/wiki/Part_of_the_Flock)Auntie Ethel welcomes you, dearie.
-- [**Slow Fall**](https://bg3.wiki/wiki/Slow_Fall)When you fall, you can use your reaction to gain [Resistance](https://bg3.wiki/wiki/Resistance) to Falling damage.
-- [**Stillness of Mind**](https://bg3.wiki/wiki/Stillness_of_Mind_(passive_feature))If [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)), automatically cast [Stillness of Mind](https://bg3.wiki/wiki/Stillness_of_Mind) to remove them.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(monk))Your reflexes are as effective as any [armour](https://bg3.wiki/wiki/Armour). While not wearing armour, you add your [Wisdom Modifier](https://bg3.wiki/wiki/Wisdom#Wisdom_Modifier_Chart) to your [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- [**Unarmoured Movement**](https://bg3.wiki/wiki/Unarmoured_Movement)Your movement speed increases by 3 m (10 ft) while you are not wearing armour or using a shield.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Deflect Missiles**](../features/passive/deflect-missiles.md)Use your reaction to reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [Modifier](../core-rules/abilities.md) + your monk level.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Ki-Empowered Strikes**](../features/passive/ki-empowered-strikes.md)Your unarmed attacks count as magical for the purpose of overcoming enemies' Resistance and Immunity to non-magical damage.
+- [**Martial Arts: Bonus Unarmed Strike**](../features/passive/martial-arts-bonus-unarmed-strike.md)After making an attack with a melee [Monk weapon](../classes/monk.md) or while unarmed, you can make another unarmed attack as a bonus action.
+- [**Martial Arts: Deft Strikes**](../features/passive/martial-arts-deft-strikes.md)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage, unless their normal damage is higher.
+- [**Martial Arts: Dextrous Attacks**](../features/passive/martial-arts-dextrous-attacks.md)Attacks with [Monk weapons](../classes/monk.md) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Part of the Flock**](../features/passive/part-of-the-flock.md)Auntie Ethel welcomes you, dearie.
+- [**Slow Fall**](../features/passive/slow-fall.md)When you fall, you can use your reaction to gain [Resistance](../core-rules/resistances.md) to Falling damage.
+- [**Stillness of Mind**](../features/passive/stillness-of-mind-passive-feature.md)If [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md), automatically cast [Stillness of Mind](../features/actions/stillness-of-mind.md) to remove them.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-monk.md)Your reflexes are as effective as any [armour](../equipment/armour/armour.md). While not wearing armour, you add your [Wisdom Modifier](../core-rules/abilities/wisdom.md) to your [Armour Class](../core-rules/armour-class.md).
+- [**Unarmoured Movement**](../features/passive/unarmoured-movement.md)Your movement speed increases by 3 m (10 ft) while you are not wearing armour or using a shield.
 
 ## Tactician Difficulty Stats
 
@@ -249,25 +249,25 @@ Male
 
 ## Conditions
 
-- [**Ephemeral Whispers**](https://bg3.wiki/wiki/Ephemeral_Whispers)• Tempted by Ethel's whispers.<br>• This creature must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the start of their turn or be inflicted with [Hag's Pawn](https://bg3.wiki/wiki/Hag%27s_Pawn).
+- [**Ephemeral Whispers**](../conditions/ephemeral-whispers.md)• Tempted by Ethel's whispers.<br>• This creature must succeed a [DC](../core-rules/dice-rolls.md) 13 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) at the start of their turn or be inflicted with [Hag's Pawn](../conditions/hags-pawn.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Deflect Missiles**](https://bg3.wiki/wiki/Deflect_Missiles)Use your reaction to reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [Modifier](https://bg3.wiki/wiki/Modifier) + your monk level.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Ki-Empowered Strikes**](https://bg3.wiki/wiki/Ki-Empowered_Strikes)Your unarmed attacks count as magical for the purpose of overcoming enemies' Resistance and Immunity to non-magical damage.
-- [**Martial Arts: Bonus Unarmed Strike**](https://bg3.wiki/wiki/Martial_Arts:_Bonus_Unarmed_Strike)After making an attack with a melee [Monk weapon](https://bg3.wiki/wiki/Monk_weapon) or while unarmed, you can make another unarmed attack as a bonus action.
-- [**Martial Arts: Deft Strikes**](https://bg3.wiki/wiki/Martial_Arts:_Deft_Strikes)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage, unless their normal damage is higher.
-- [**Martial Arts: Dextrous Attacks**](https://bg3.wiki/wiki/Martial_Arts:_Dextrous_Attacks)Attacks with [Monk weapons](https://bg3.wiki/wiki/Monk#Monk_weapons) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Part of the Flock**](https://bg3.wiki/wiki/Part_of_the_Flock)Auntie Ethel welcomes you, dearie.
-- [**Slow Fall**](https://bg3.wiki/wiki/Slow_Fall)When you fall, you can use your reaction to gain [Resistance](https://bg3.wiki/wiki/Resistance) to Falling damage.
-- [**Stillness of Mind**](https://bg3.wiki/wiki/Stillness_of_Mind_(passive_feature))If [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)), automatically cast [Stillness of Mind](https://bg3.wiki/wiki/Stillness_of_Mind) to remove them.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(monk))Your reflexes are as effective as any [armour](https://bg3.wiki/wiki/Armour). While not wearing armour, you add your [Wisdom Modifier](https://bg3.wiki/wiki/Wisdom#Wisdom_Modifier_Chart) to your [Armour Class](https://bg3.wiki/wiki/Armour_Class).
-- [**Unarmoured Movement**](https://bg3.wiki/wiki/Unarmoured_Movement)Your movement speed increases by 3 m (10 ft) while you are not wearing armour or using a shield.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Deflect Missiles**](../features/passive/deflect-missiles.md)Use your reaction to reduce the damage from a ranged weapon attack by 1d10 + your Dexterity [Modifier](../core-rules/abilities.md) + your monk level.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Ki-Empowered Strikes**](../features/passive/ki-empowered-strikes.md)Your unarmed attacks count as magical for the purpose of overcoming enemies' Resistance and Immunity to non-magical damage.
+- [**Martial Arts: Bonus Unarmed Strike**](../features/passive/martial-arts-bonus-unarmed-strike.md)After making an attack with a melee [Monk weapon](../classes/monk.md) or while unarmed, you can make another unarmed attack as a bonus action.
+- [**Martial Arts: Deft Strikes**](../features/passive/martial-arts-deft-strikes.md)Attacks with Monk Weapons and unarmed attacks deal 1d4 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage, unless their normal damage is higher.
+- [**Martial Arts: Dextrous Attacks**](../features/passive/martial-arts-dextrous-attacks.md)Attacks with [Monk weapons](../classes/monk.md) and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Part of the Flock**](../features/passive/part-of-the-flock.md)Auntie Ethel welcomes you, dearie.
+- [**Slow Fall**](../features/passive/slow-fall.md)When you fall, you can use your reaction to gain [Resistance](../core-rules/resistances.md) to Falling damage.
+- [**Stillness of Mind**](../features/passive/stillness-of-mind-passive-feature.md)If [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md), automatically cast [Stillness of Mind](../features/actions/stillness-of-mind.md) to remove them.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-monk.md)Your reflexes are as effective as any [armour](../equipment/armour/armour.md). While not wearing armour, you add your [Wisdom Modifier](../core-rules/abilities/wisdom.md) to your [Armour Class](../core-rules/armour-class.md).
+- [**Unarmoured Movement**](../features/passive/unarmoured-movement.md)Your movement speed increases by 3 m (10 ft) while you are not wearing armour or using a shield.
 
 ## Technical
 
@@ -291,7 +291,7 @@ Male
 
 `None`
 
-**Mask of Terror** is a [human](https://bg3.wiki/wiki/Human) member of [Auntie Ethel's](https://bg3.wiki/wiki/Auntie_Ethel) flock. He is in the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid) alongside [Mask of Vengeance](https://bg3.wiki/wiki/Mask_of_Vengeance_(The_Blushing_Mermaid)), [Mask of Servitude](https://bg3.wiki/wiki/Mask_of_Servitude_(The_Blushing_Mermaid)), and the real [Captain Grisly](https://bg3.wiki/wiki/Quenora_Grisly).
+**Mask of Terror** is a [human](../races/human.md) member of [Auntie Ethel's](auntie-ethel.md) flock. He is in the [Blushing Mermaid](../locations/the-blushing-mermaid.md) alongside [Mask of Vengeance](mask-of-vengeance-the-blushing-mermaid.md), [Mask of Servitude](mask-of-servitude-the-blushing-mermaid.md), and the real [Captain Grisly](quenora-grisly.md).
 
 > “ Auntie? AUNTIE! „
 
@@ -301,9 +301,9 @@ Male
 
 ### Act Three
 
-Like Auntie Ethel's other victims wearing masks, the Mask of Terror wanders around the basement area. If the party did not discover Ethel was impersonating Grisly, or antagonised Ethel upstairs, then they all are hostile. However, if the party agreed to Ethel's deal as part of [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies) then they are not hostile and can even be spoken to. Mask of Terror recounts making a deal with Auntie to get back at people who laughed at him.
+Like Auntie Ethel's other victims wearing masks, the Mask of Terror wanders around the basement area. If the party did not discover Ethel was impersonating Grisly, or antagonised Ethel upstairs, then they all are hostile. However, if the party agreed to Ethel's deal as part of [Gather Your Allies](../quests/gather-your-allies-quest.md) then they are not hostile and can even be spoken to. Mask of Terror recounts making a deal with Auntie to get back at people who laughed at him.
 
-If the party confront Auntie Ethel in the basement's next-door room, then she and other the other members of the flock are teleported into the battle as long as they were not previously killed or knocked out. They are hostile by virtue of the [Whispering Mask](https://bg3.wiki/wiki/Whispering_Mask), placing them under the [Charming](https://bg3.wiki/wiki/Charmed) effect of [Uncanny Dodge](https://bg3.wiki/wiki/Uncanny_Dodge).
+If the party confront Auntie Ethel in the basement's next-door room, then she and other the other members of the flock are teleported into the battle as long as they were not previously killed or knocked out. They are hostile by virtue of the [Whispering Mask](../equipment/headwear/whispering-mask.md), placing them under the [Charming](../conditions/charmed.md) effect of [Uncanny Dodge](../features/passive/uncanny-dodge.md).
 
 If the party encounters the Mask of Terror after Ethel is dead, he is no longer hostile but his sanity is broken.
 
@@ -311,28 +311,28 @@ If the party encounters the Mask of Terror after Ethel is dead, he is no longer 
 
 ### Attacks and actions
 
-[Curse of Terror](https://bg3.wiki/wiki/Curse_of_Terror) (Bonus Action)
+[Curse of Terror](../spells/level-0/curse-of-terror.md) (Bonus Action)
 
-Strike terror into a creature's heart and [Frighten](https://bg3.wiki/wiki/Frightened) it.
+Strike terror into a creature's heart and [Frighten](../conditions/frightened.md) it.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Fist of Unbroken Air](https://bg3.wiki/wiki/Fist_of_Unbroken_Air) (Action + 2 Ki Point)
+[Fist of Unbroken Air](../features/actions/fist-of-unbroken-air.md) (Action + 2 Ki Point)
 
-Push the target back 6 m (20 ft) and knock it [Prone](https://bg3.wiki/wiki/Prone).
+Push the target back 6 m (20 ft) and knock it [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 - Pushes: 6 m (20 ft)
 
 ### Loot
 
-- [It's A Deal](https://bg3.wiki/wiki/It%27s_A_Deal)
-- [Mottled Key](https://bg3.wiki/wiki/Mottled_Key)
+- [It's A Deal](../items/books/its-a-deal.md)
+- [Mottled Key](../items/other/mottled-key.md)
 
 ## Related quests
 
-- [Avenge the Hag Survivors](https://bg3.wiki/wiki/Avenge_the_Hag_Survivors)
-- [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors)
-- [Save Vanra](https://bg3.wiki/wiki/Save_Vanra)
+- [Avenge the Hag Survivors](../quests/avenge-the-hag-survivors.md)
+- [Help the Hag Survivors](../quests/help-the-hag-survivors.md)
+- [Save Vanra](../quests/save-vanra.md)

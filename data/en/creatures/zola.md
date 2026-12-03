@@ -33,15 +33,15 @@ Courier dog
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Dog](https://bg3.wiki/wiki/Dog)
+[Dog](dog.md)
 
 - Balanced
 - Explorer
@@ -199,7 +199,7 @@ Courier dog
 
 `Dog`
 
-**Zola** is a courier dog employed by [Angry Mar'hyah](https://bg3.wiki/wiki/Mar%27hyah) at the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Zola** is a courier dog employed by [Angry Mar'hyah](marhyah.md) at the [Sword Coast Couriers](../locations/sword-coast-couriers.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Even though mistress is gone, I promise to be a good dog. No - the BEST dog. „
 
@@ -209,13 +209,13 @@ Courier dog
 
 ### Act Three
 
-In [Rivington](https://bg3.wiki/wiki/Rivington), the party can visit Zola at the [Sword Coast Couriers](https://bg3.wiki/wiki/Sword_Coast_Couriers), the messenger service that employed Scratch. The dog kennels adjoined to the building are overseen by the abusive [Angry Mar'hyah](https://bg3.wiki/wiki/Mar%27hyah) and her put-upon assistant [Oyster Boy Dringo](https://bg3.wiki/wiki/Dringo).
+In [Rivington](../locations/rivington.md), the party can visit Zola at the [Sword Coast Couriers](../locations/sword-coast-couriers.md), the messenger service that employed Scratch. The dog kennels adjoined to the building are overseen by the abusive [Angry Mar'hyah](marhyah.md) and her put-upon assistant [Oyster Boy Dringo](dringo.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(dog)) (Action)
+[Bite](../features/actions/bite-dog.md) (Action)
 
 Bite a target.
 

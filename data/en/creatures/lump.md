@@ -107,7 +107,7 @@ Male
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre's_Mark)Damage is increased by 1d6.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
@@ -168,7 +168,7 @@ Male
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre's_Mark)Damage is increased by 1d6.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
@@ -229,7 +229,7 @@ Male
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre's_Mark)Damage is increased by 1d6.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
@@ -265,7 +265,7 @@ Male
 
 ### Act One
 
-Lump is in the Blighted Village with [Chock](https://bg3.wiki/wiki/Chock) and [Fank](https://bg3.wiki/wiki/Fank). If a party member approaches Lump, he asks to see their [Brand of the Absolute](../features/passive/brand-of-the-absolute.md). If the brand has not been received, Lump attacks unless he is convinced otherwise:
+Lump is in the Blighted Village with [Chock](chock.md) and [Fank](fank.md). If a party member approaches Lump, he asks to see their [Brand of the Absolute](../features/passive/brand-of-the-absolute.md). If the brand has not been received, Lump attacks unless he is convinced otherwise:
 
 [2]
 
@@ -292,7 +292,7 @@ Lump can be convinced to work for the party instead of the Absolute:
 - [PERSUASION] I'll pay you in the flesh of the fallen - you'll have your fill. (DC 20)[3]
 - [PALADIN] [INTIMIDATION] Fight for me and my oath or I'll cut the last meal from your belly. (DC 20)
 
-If Lump agrees to work for the party, he offers [Lump's War Horn](https://bg3.wiki/wiki/Lump's_War_Horn), which can be used three times to summon Lump and his two ogre companions. He and his ogre companions leave Blighted Village and can be called upon if the party do not stray too far. For example, the horn cannot be used in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md). If a party member [pickpockets](../core-rules/skills/sleight-of-hand.md) the horn from him, blowing it leads to combat with the ogres, as Lump correctly deduces the horn was stolen from him.
+If Lump agrees to work for the party, he offers [Lump's War Horn](../items/other/lumps-war-horn.md), which can be used three times to summon Lump and his two ogre companions. He and his ogre companions leave Blighted Village and can be called upon if the party do not stray too far. For example, the horn cannot be used in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md). If a party member [pickpockets](../core-rules/skills/sleight-of-hand.md) the horn from him, blowing it leads to combat with the ogres, as Lump correctly deduces the horn was stolen from him.
 
 Successful recruiting the ogres may grant one or more of the following inspirations:
 
@@ -354,14 +354,14 @@ If the spell misses, the target still takes half the initial damage, but no dama
 
 ### Loot
 
-- [Lump's War Horn](https://bg3.wiki/wiki/Lump's_War_Horn)
-- [Scroll of Blur](https://bg3.wiki/wiki/Scroll_of_Blur) (if unused)
-- [The Diary of Lump the Enlightened](https://bg3.wiki/wiki/The_Diary_of_Lump_the_Enlightened)
+- [Lump's War Horn](../items/other/lumps-war-horn.md)
+- [Scroll of Blur](../items/consumables/scroll-of-blur.md) (if unused)
+- [The Diary of Lump the Enlightened](../items/books/the-diary-of-lump-the-enlightened.md)
 - [Warped Headband of Intellect](../equipment/headwear/warped-headband-of-intellect.md)
 
 ### Tactics
 
-Lump is vulnerable to many spells due to his low [Wisdom](../core-rules/abilities/wisdom.md). His AC is also quite low, despite being higher than most ogres. Bursting him with powerful spells and strong melee attacks like [Divine Smite](../features/actions/divine-smite.md) prevents him from unleashing too much damage. [Smokepowder](https://bg3.wiki/wiki/Smokepowder_(surface)) is also effective against him.
+Lump is vulnerable to many spells due to his low [Wisdom](../core-rules/abilities/wisdom.md). His AC is also quite low, despite being higher than most ogres. Bursting him with powerful spells and strong melee attacks like [Divine Smite](../features/actions/divine-smite.md) prevents him from unleashing too much damage. [Smokepowder](../core-rules/surfaces/smokepowder-surface.md) is also effective against him.
 
 If the party members are a sufficient distance away, Lump casts [Blur](../spells/level-2/blur.md) which makes him more difficult to hit. Breaking his [Concentration](../core-rules/concentration.md) can be difficult due to his high [Constitution](../core-rules/abilities/constitution.md). He also shoots Acid Arrows to create [Acid](../core-rules/surfaces/acid-surface.md) surfaces. Similar to other ogres, Lump excels at melee combat and is capable of dealing significant damage. He also exploits a party member's use of [Grease](../spells/level-1/grease.md) with [Fire Bolt](../spells/level-0/fire-bolt.md), lighting the area on fire.
 

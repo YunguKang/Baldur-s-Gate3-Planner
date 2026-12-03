@@ -30,21 +30,21 @@ wiki_categories:
 
 ### Faction
 
-[Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+[Circus of the Last Days](../locations/circus-of-the-last-days.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -102,7 +102,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -156,7 +156,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -210,7 +210,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -226,23 +226,23 @@ wiki_categories:
 
 `WYR_Circus_Skeletons`
 
-**Lucille** is a named [Skeleton](https://bg3.wiki/wiki/Skeleton) employed in the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Lucille** is a named [Skeleton](../races/skeleton.md) employed in the [Circus of the Last Days](../locations/circus-of-the-last-days.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Lucille, it's posé, grapevine, then pivot step. „
 
-— [Lucretious](https://bg3.wiki/wiki/Lucretious), on Lucille
+— [Lucretious](lucretious.md), on Lucille
 
 ## Involvement
 
 ### Act Three
 
-Lucille was likely raised by [Lucretious](https://bg3.wiki/wiki/Lucretious) to perform duties for the circus. The party can talk to her, but she does not respond.
+Lucille was likely raised by [Lucretious](lucretious.md) to perform duties for the circus. The party can talk to her, but she does not respond.
 
 ## Combat
 
 ### Attacks and actions
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
@@ -250,5 +250,5 @@ Hurl a mote of fire.
 
 ### Loot
 
-- [Ball](https://bg3.wiki/wiki/Ball)
-- [Bone](https://bg3.wiki/wiki/Bone)
+- [Ball](../items/other/ball.md)
+- [Bone](../items/other/bone.md)

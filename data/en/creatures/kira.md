@@ -33,7 +33,7 @@ wiki_categories:
 
 ### Hometown
 
-[Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress), [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing)
+[Sharess' Caress](../locations/sharess-caress.md), [Wyrm's Crossing](../locations/wyrms-crossing.md)
 
 ## Stats
 
@@ -43,11 +43,11 @@ wiki_categories:
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Cat](https://bg3.wiki/wiki/Cat)
+[Cat](../races/cat.md)
 
 - Balanced
 - Explorer
@@ -105,9 +105,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -161,9 +161,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -217,9 +217,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -243,7 +243,7 @@ wiki_categories:
 
 `None`
 
-**Kira the Cat** is a medium haired brown [cat](https://bg3.wiki/wiki/Cat) with blue eyes. She is in [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing).[1]
+**Kira the Cat** is a medium haired brown [cat](../races/cat.md) with blue eyes. She is in [Sharess' Caress](../locations/sharess-caress.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md).[1]
 
 > “ It's your lucky day. I am receiving compliments at this time, and you are most welcome to make an offering. „
 
@@ -253,7 +253,7 @@ wiki_categories:
 
 ### Act Three
 
-If spoken with by using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), Kira gives the party information on the customers of [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress). If a party member compliments her, or if they leave the initial conversation without saying anything, then a party member can speak her again. If the party insults or tries to pet her, she does not converse with them anymore.
+If spoken with by using [Speak with Animals](../spells/level-1/speak-with-animals.md), Kira gives the party information on the customers of [Sharess' Caress](../locations/sharess-caress.md). If a party member compliments her, or if they leave the initial conversation without saying anything, then a party member can speak her again. If the party insults or tries to pet her, she does not converse with them anymore.
 
 ## Notes and references
 

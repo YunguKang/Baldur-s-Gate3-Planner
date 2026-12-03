@@ -30,21 +30,21 @@ wiki_categories:
 
 ### Faction
 
-[Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+[Circus of the Last Days](../locations/circus-of-the-last-days.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -102,7 +102,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -156,7 +156,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -210,7 +210,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -226,23 +226,23 @@ wiki_categories:
 
 `WYR_Circus_Skeletons`
 
-**Jacob** is a named [Skeleton](https://bg3.wiki/wiki/Skeleton) employed in the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days).
+**Jacob** is a named [Skeleton](../races/skeleton.md) employed in the [Circus of the Last Days](../locations/circus-of-the-last-days.md).
 
 ## Involvement
 
-Jacob was likely raised by [Lucretious](https://bg3.wiki/wiki/Lucretious) to perform duties for the circus. The party can talk to him, but he does not respond.
+Jacob was likely raised by [Lucretious](lucretious.md) to perform duties for the circus. The party can talk to him, but he does not respond.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bone Chill](https://bg3.wiki/wiki/Bone_Chill) (Action)
+[Bone Chill](../spells/level-0/bone-chill.md) (Action)
 
-Prevent the target from healing until your next turn. The target cannot help [Downed](https://bg3.wiki/wiki/Downed) characters. An undead target receives [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll).
+Prevent the target from healing until your next turn. The target cannot help [Downed](../conditions/downed.md) characters. An undead target receives [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md).
 
 - Range: 18 m (60 ft)
 
 ### Notable loot
 
-- [Bone](https://bg3.wiki/wiki/Bone)
-- [Emerald Ring](https://bg3.wiki/wiki/Emerald_Ring)
+- [Bone](../items/other/bone.md)
+- [Emerald Ring](../equipment/rings/emerald-ring.md)

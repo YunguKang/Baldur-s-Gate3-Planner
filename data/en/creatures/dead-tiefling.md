@@ -39,29 +39,29 @@ Female
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Hometown
 
-[Elturel](https://bg3.wiki/wiki/Elturel)
+[Elturel](../lore/elturel.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -111,13 +111,13 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -163,13 +163,13 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -215,13 +215,13 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -245,27 +245,27 @@ Female
 
 `FOR_SchoolOgre_DeadTiefling`
 
-**Dead Tiefling** is a corpse in the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) next to [Lump the Enlightened](https://bg3.wiki/wiki/Lump).
+**Dead Tiefling** is a corpse in the [Blighted Village](../meta/blighted-village.md) next to [Lump the Enlightened](lump.md).
 
 ## Involvement
 
 ### Act One
 
-If the party commune with the tiefling using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) and pass a DC 5 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check), they learn that the corpse was torn open by huge hands, presumably by Lump and his companions.
+If the party commune with the tiefling using [Speak with Dead](../spells/level-3/speak-with-dead.md) and pass a DC 5 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md), they learn that the corpse was torn open by huge hands, presumably by Lump and his companions.
 
-The tiefling claims to be a friend of [Zorru](https://bg3.wiki/wiki/Zorru). The ogres state that she came from the east calling for [Yul](https://bg3.wiki/wiki/Yul). She reveals that she arrived in the Blighted Village because she saw [gith](https://bg3.wiki/wiki/Githyanki). [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) may comment that she must have been quick of foot to avoid gith hunters.
+The tiefling claims to be a friend of [Zorru](zorru.md). The ogres state that she came from the east calling for [Yul](yul.md). She reveals that she arrived in the Blighted Village because she saw [gith](../races/githyanki.md). [Lae'zel](laezel.md) may comment that she must have been quick of foot to avoid gith hunters.
 
 ## Loot
 
-- [Gold](https://bg3.wiki/wiki/Gold)
-- [Handaxe](https://bg3.wiki/wiki/Handaxe)
-- [Rope](https://bg3.wiki/wiki/Rope)
-- [Tarnished Locket](https://bg3.wiki/wiki/Tarnished_Locket)
-- [Thieves' Tools](https://bg3.wiki/wiki/Thieves%27_Tools)
+- [Gold](../items/other/gold.md)
+- [Handaxe](../equipment/weapons/handaxe.md)
+- [Rope](../items/other/rope.md)
+- [Tarnished Locket](../equipment/amulets/tarnished-locket.md)
+- [Thieves' Tools](../items/consumables/thieves-tools.md)
 
 ## Speak with Dead
 
-Dead Tiefling can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Dead Tiefling can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 

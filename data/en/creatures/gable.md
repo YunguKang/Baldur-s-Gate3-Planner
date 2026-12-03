@@ -36,21 +36,21 @@ Male
 
 ### Family
 
-[Emmet](https://bg3.wiki/wiki/Emmet) *(father)*
+[Emmet](emmet.md) *(father)*
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -92,7 +92,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -130,7 +130,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -168,7 +168,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -188,7 +188,7 @@ Male
 
 `BG_Child`
 
-**Gable** is a [human](https://bg3.wiki/wiki/Human) child. He wants to visit the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Gable** is a [human](../races/human.md) child. He wants to visit the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ The monster thing is scary. Will you go first? Thanks. „
 
@@ -198,7 +198,7 @@ Male
 
 ### Act Three
 
-Gable is just outside the entrance to the circus. Gable wishes to see [Dribbles](https://bg3.wiki/wiki/Dribbles), but is afraid of [Benji](https://bg3.wiki/wiki/Benji). His father [Emmet](https://bg3.wiki/wiki/Emmet) tries to encourage him to enter, claiming that Benji is just a man in a costume, but Gable is not convinced.
+Gable is just outside the entrance to the circus. Gable wishes to see [Dribbles](dribbles.md), but is afraid of [Benji](benji.md). His father [Emmet](emmet.md) tries to encourage him to enter, claiming that Benji is just a man in a costume, but Gable is not convinced.
 
 ## Idle banter
 

@@ -35,33 +35,33 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Flaming Fist Wizard](https://bg3.wiki/wiki/Flaming_Fist_Wizard)
+[Flaming Fist Wizard](flaming-fist-wizard.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -119,11 +119,11 @@ Male
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -177,11 +177,11 @@ Male
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -235,11 +235,11 @@ Male
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -263,7 +263,7 @@ Male
 
 `BG_Guard`
 
-**Fist Moss** is a [human](https://bg3.wiki/wiki/Human) [wizard](https://bg3.wiki/wiki/Wizard) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He can be found in the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Fist Moss** is a [human](../races/human.md) [wizard](../classes/wizard.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). He can be found in the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Step back! You can't be trusted - anyone here could be a cultist. Back, I say! „
 
@@ -273,9 +273,9 @@ Male
 
 ### Act Three
 
-Moss is guarding the [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) with [Fist Brottor](https://bg3.wiki/wiki/Brottor), [Fist Elda](https://bg3.wiki/wiki/Elda_(Flaming_Fist)), [Fist Ulinn](https://bg3.wiki/wiki/Ulinn) and a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher_(creature)). His patrolling route runs forth and back from the western entrance to the park to the backside of the [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique), approximately from X: -131 Y: -50 to X: -154 Y: -34.
+Moss is guarding the [Bloomridge Park](../locations/bloomridge-park.md) with [Fist Brottor](brottor.md), [Fist Elda](elda-flaming-fist.md), [Fist Ulinn](ulinn.md) and a [Steel Watcher](steel-watcher-creature.md). His patrolling route runs forth and back from the western entrance to the park to the backside of the [Facemaker's Boutique](../locations/facemakers-boutique.md), approximately from X: -131 Y: -50 to X: -154 Y: -34.
 
-Moss can only be encountered if the party members take a long rest after dispatching the Bhaalists’ ambush near the park fountain, replacing [Fist Bella](https://bg3.wiki/wiki/Bella_(Bloomridge_Park)) and [Fist Pard](https://bg3.wiki/wiki/Pard), who patrolled the location prior.
+Moss can only be encountered if the party members take a long rest after dispatching the Bhaalists’ ambush near the park fountain, replacing [Fist Bella](bella-bloomridge-park.md) and [Fist Pard](pard.md), who patrolled the location prior.
 
 If spoken with, Moss is extremely cautious to everyone. He deems the party suspicious and orders them to stay back from him.
 
@@ -283,56 +283,56 @@ If spoken with, Moss is extremely cautious to everyone. He deems the party suspi
 
 ### Attacks and actions
 
-[Conjure Elemental](https://bg3.wiki/wiki/Conjure_Elemental) (Action + Level 5 Spell Slot)
+[Conjure Elemental](../spells/level-5/conjure-elemental.md) (Action + Level 5 Spell Slot)
 
 Bend the barrier between the Planes until they disgorge an elemental ally to follow and fight for you.
 
 - Range: 18 m (60 ft)
 
-[Counterspell](https://bg3.wiki/wiki/Counterspell) (Reaction + Level 3 Spell Slot)
+[Counterspell](../spells/level-3/counterspell.md) (Reaction + Level 3 Spell Slot)
 
 Try to stop a spell being cast.
 
-If it is higher level than the spell slot you used to Counterspell, you must make a [check](https://bg3.wiki/wiki/Ability_Check) using your spellcasting ability*[[See: Bugs](https://bg3.wiki/wiki/Counterspell#Bugs)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
+If it is higher level than the spell slot you used to Counterspell, you must make a [check](../core-rules/abilities.md) using your spellcasting ability*[[See: Bugs](../spells/level-3/counterspell.md)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow) (Action + Level 2 Spell Slot)
+[Melf's Acid Arrow](../spells/level-2/melfs-acid-arrow.md) (Action + Level 2 Spell Slot)
 
-Shoot a green arrow that bursts in a spray of acid. Deals 4d4 [Acid](https://bg3.wiki/wiki/Acid) damage immediately and 2d4 [Acid](https://bg3.wiki/wiki/Acid) damage at the end of the target's next turn.
+Shoot a green arrow that bursts in a spray of acid. Deals 4d4 [Acid](../core-rules/damage-types/acid.md) damage immediately and 2d4 [Acid](../core-rules/damage-types/acid.md) damage at the end of the target's next turn.
 
 If the spell misses, the target still takes half the initial damage, but no damage at the end of its next turn.
 
 - Range: 18 m (60 ft)
 
-[See Invisibility](https://bg3.wiki/wiki/See_Invisibility) (Action + Level 2 Spell Slot)
+[See Invisibility](../spells/level-2/see-invisibility.md) (Action + Level 2 Spell Slot)
 
-Become able to see [Invisible](https://bg3.wiki/wiki/Invisible) creatures, and possibly reveal them to others.
+Become able to see [Invisible](../conditions/invisible.md) creatures, and possibly reveal them to others.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 9 m (30 ft) Radius
 
-[Slow](https://bg3.wiki/wiki/Slow) (Action + Level 3 Spell Slot)
+[Slow](../spells/level-3/slow.md) (Action + Level 3 Spell Slot)
 
 Alter time around up to 6 enemies to Slow them. They won't get far, they can't do much, and they're easier to hit.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)

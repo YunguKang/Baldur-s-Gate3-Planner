@@ -42,7 +42,7 @@ Male
 
 ### Faction
 
-[Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance)
+[Society of Brilliance](../lore/society-of-brilliance.md)
 
 ## Stats
 
@@ -137,7 +137,7 @@ Male
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 - [**Elemental Affinity: Damage**](../features/passive/elemental-affinity-damage.md)When you cast a spell that deals damage of the type associated with your draconic ancestry, you add your [Charisma](../core-rules/abilities/charisma.md) [Modifier](../core-rules/abilities.md) to the damage.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
@@ -203,7 +203,7 @@ Male
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 - [**Elemental Affinity: Damage**](../features/passive/elemental-affinity-damage.md)When you cast a spell that deals damage of the type associated with your draconic ancestry, you add your [Charisma](../core-rules/abilities/charisma.md) [Modifier](../core-rules/abilities.md) to the damage.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
@@ -269,7 +269,7 @@ Male
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 - [**Elemental Affinity: Damage**](../features/passive/elemental-affinity-damage.md)When you cast a spell that deals damage of the type associated with your draconic ancestry, you add your [Charisma](../core-rules/abilities/charisma.md) [Modifier](../core-rules/abilities.md) to the damage.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
@@ -286,7 +286,7 @@ Male
 
 `LOW_TheLodge_Havkelaag`
 
-**Havkelaag** is a member of the [Society of Brilliance](https://bg3.wiki/wiki/Society_of_Brilliance) in the Lower City in [Baldur's Gate 3](../meta/baldurs-gate-3.md). He can be found at [The Lodge](../locations/the-lodge.md) in [Act Three](../quests/acts/act-three.md).
+**Havkelaag** is a member of the [Society of Brilliance](../lore/society-of-brilliance.md) in the Lower City in [Baldur's Gate 3](../meta/baldurs-gate-3.md). He can be found at [The Lodge](../locations/the-lodge.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ You find yourself in the cradle of all knowledge relating to the Underdark: the *Society of Brilliance* „
 
@@ -294,9 +294,9 @@ Male
 
 ## Involvement
 
-In Baldur's Gate, he can be found inside [The Lodge](../locations/the-lodge.md) just past the main door. If completing the [Steal a Githyanki Egg](../quests/steal-a-githyanki-egg.md) quest and having the egg in the inventory, then Havkelaag offers to purchase it for 1000 gold to perform an experiment on raising a githyanki child from birth. If having given the egg to his colleague [Lady Esther](esther.md), Havkelaag is dead along with the rest of the members of the Society of Brilliance, having been killed by [Ptaris](https://bg3.wiki/wiki/Ptaris) - the child he raised from the egg.
+In Baldur's Gate, he can be found inside [The Lodge](../locations/the-lodge.md) just past the main door. If completing the [Steal a Githyanki Egg](../quests/steal-a-githyanki-egg.md) quest and having the egg in the inventory, then Havkelaag offers to purchase it for 1000 gold to perform an experiment on raising a githyanki child from birth. If having given the egg to his colleague [Lady Esther](esther.md), Havkelaag is dead along with the rest of the members of the Society of Brilliance, having been killed by [Ptaris](ptaris.md) - the child he raised from the egg.
 
-According to the Sword Coast Couriers address book, Havkelaag has a 'philosophical objection' to postal service, and all letters must be address to [Golbraith](https://bg3.wiki/wiki/Golbraith_Stredivas) instead.
+According to the Sword Coast Couriers address book, Havkelaag has a 'philosophical objection' to postal service, and all letters must be address to [Golbraith](golbraith-stredivas.md) instead.
 
 The party can ask Havkelaag to become a member, however he will decline and say new memberships are on hold due to the [Absolute](../unsorted/absolute.md). Party members with the [Sage](../backgrounds/sage.md) background will nevertheless gain the inspiration [Membership Admittance](../backgrounds/sage.md).
 
@@ -336,16 +336,16 @@ Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft)
 
 ### Notable Loot
 
-- [Havkelaag's Key](https://bg3.wiki/wiki/Havkelaag's_Key)
+- [Havkelaag's Key](../items/other/havkelaags-key.md)
 - [Quarterstaff +2](../equipment/weapons/quarterstaff-plus-2.md)
 - [Simple Robe](../equipment/armour/simple-robe.md)
-- [The Ptarian Code](https://bg3.wiki/wiki/The_Ptarian_Code)
+- [The Ptarian Code](../items/books/the-ptarian-code.md)
 
 ## Related literature
 
-- [Address Book](https://bg3.wiki/wiki/Address_Book)
-- [Havkelaag's Journal](https://bg3.wiki/wiki/Havkelaag's_Journal)
-- [Havkelaag's Notes](https://bg3.wiki/wiki/Havkelaag's_Notes)
+- [Address Book](../items/books/address-book.md)
+- [Havkelaag's Journal](../items/books/havkelaags-journal.md)
+- [Havkelaag's Notes](../items/books/havkelaags-notes.md)
 
 ## Speak with Dead
 

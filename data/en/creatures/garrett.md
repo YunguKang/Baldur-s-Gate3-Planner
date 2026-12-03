@@ -23,7 +23,7 @@ wiki_categories:
 
 # Garrett
 
-> Not to be confused with [Garret Dortmell](https://bg3.wiki/wiki/Garret_Dortmell)
+> Not to be confused with [Garret Dortmell](garret-dortmell.md)
 
 ## Garrett
 
@@ -40,21 +40,21 @@ Male
 
 ### Family
 
-[Dairow Vin](https://bg3.wiki/wiki/Dairow_Vin) (brother-in-law)
+[Dairow Vin](dairow-vin.md) (brother-in-law)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -108,11 +108,11 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -162,11 +162,11 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -216,11 +216,11 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -240,25 +240,25 @@ Male
 
 `Gold_Meager`
 
-**Garrett** is a human refugee in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+**Garrett** is a human refugee in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 ## Involvement
 
-Garrett was killed in the refugee camp in [Rivington](https://bg3.wiki/wiki/Rivington) after he created a scene.
+Garrett was killed in the refugee camp in [Rivington](../locations/rivington.md) after he created a scene.
 
-Garrett's brother and his husband [Dairow Vin](https://bg3.wiki/wiki/Dairow_Vin) fled [Elturel](https://bg3.wiki/wiki/Elturel) for a better life. At some point they separated, Dairow taking work with the [Guild](https://bg3.wiki/wiki/Guild), and his husband travelling with a group of refugees.[1]
+Garrett's brother and his husband [Dairow Vin](dairow-vin.md) fled [Elturel](../lore/elturel.md) for a better life. At some point they separated, Dairow taking work with the [Guild](../lore/the-guild.md), and his husband travelling with a group of refugees.[1]
 
-After losing contact with his husband, Dairow contacted guildmaster [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene) to try and find information on his whereabouts. The Guild were able to track the latest refugees he was travelling with, but after crossing paths with the [Absolute's](https://bg3.wiki/wiki/Cult_of_the_Absolute) forces, the entire group went missing without a trace.[1]
+After losing contact with his husband, Dairow contacted guildmaster [Nine-Fingers Keene](nine-fingers-keene.md) to try and find information on his whereabouts. The Guild were able to track the latest refugees he was travelling with, but after crossing paths with the [Absolute's](../unsorted/absolute.md) forces, the entire group went missing without a trace.[1]
 
-Grieving the loss and probable death of his husband, Dairow consumed a large quantity of [Potions of Sleep](https://bg3.wiki/wiki/Potion_of_Sleep), falling into an impenetrable slumber in the city sewers.
+Grieving the loss and probable death of his husband, Dairow consumed a large quantity of [Potions of Sleep](../items/consumables/potion-of-sleep.md), falling into an impenetrable slumber in the city sewers.
 
-Information supporting the assertion that Garrett's brother was the husband of Dairow can be learned by using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) Dairow through which he reveals that he fled from the [Absolute's](https://bg3.wiki/wiki/Absolute) army with his brother. Additional evidence includes the [Our Offer Remains Open](https://bg3.wiki/wiki/Our_Offer_Remains_Open) note on Dairow Vin's body, which shows his husband was also a refugee. Also on the refugee's body is the [Gemless Ring](https://bg3.wiki/wiki/Gemless_Ring) which, when combined with the [Ringless Gem](https://bg3.wiki/wiki/Ringless_Gem) held by [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher), creates a [Tarnished Ring](https://bg3.wiki/wiki/Tarnished_Ring).
+Information supporting the assertion that Garrett's brother was the husband of Dairow can be learned by using [Speak with Dead](../spells/level-3/speak-with-dead.md) Dairow through which he reveals that he fled from the [Absolute's](../unsorted/absolute.md) army with his brother. Additional evidence includes the [Our Offer Remains Open](../items/books/our-offer-remains-open.md) note on Dairow Vin's body, which shows his husband was also a refugee. Also on the refugee's body is the [Gemless Ring](../items/other/gemless-ring.md) which, when combined with the [Ringless Gem](../items/other/ringless-gem.md) held by [Ferg Drogher](ferg-drogher.md), creates a [Tarnished Ring](../equipment/rings/tarnished-ring.md).
 
 If Garrett is asked about the ring using Speak with Dead, he answers that the ring belonged to his brother – who died on the road. Finally, if a party member pickpocks or kills Dairow Vin, a similar tarnished ring can be found. All of these details lend credence to the theory that Garrett’s brother was Dairow’s husband, and the Tarnished Rings are their wedding bands.
 
 ## Loot
 
-- [Gemless Ring](https://bg3.wiki/wiki/Gemless_Ring)
+- [Gemless Ring](../items/other/gemless-ring.md)
 
 ## Speak with Dead
 
@@ -290,5 +290,5 @@ If Garrett is asked about the ring using Speak with Dead, he answers that the ri
 
 ## Notes and references
 
-1. ↑ 1.0 1.1 *[Our Offer Remains Open](https://bg3.wiki/wiki/Our_Offer_Remains_Open)* by [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene)
+1. ↑ 1.0 1.1 *[Our Offer Remains Open](../items/books/our-offer-remains-open.md)* by [Nine-Fingers Keene](nine-fingers-keene.md)
 2. ↑ Dialogue file: [Act3/Wyrm/WYR_RefugeeCamp_Dead_MurderVictim](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_RefugeeCamp_Dead_MurderVictim.html)

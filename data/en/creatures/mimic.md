@@ -300,14 +300,14 @@ A total of five Mimics can be encountered in-game, three of them are at [Grymfor
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Mimic)) (Action)
+[Bite](../features/actions/bite-mimic.md) (Action)
 
 Bite a target and possibly swallow its weapon.
 
 - [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Pseudopod Lash](https://bg3.wiki/wiki/Pseudopod_Lash) (Action)
+[Pseudopod Lash](../features/actions/pseudopod-lash.md) (Action)
 
 Lash out with a tongue-like appendage to reduce the target's [Armour Class](../core-rules/armour-class.md) by 2 and pull it 6 m (20 ft) closer.
 
@@ -318,7 +318,7 @@ Lash out with a tongue-like appendage to reduce the target's [Armour Class](../c
 
 Mimics are ambushers, using their ability to disguise to take their enemies by surprise. Upon approaching a Mimic while disguised, a DC 20 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) is made. If failed, that character is [Surprised](../conditions/surprised.md) as the fight begins.
 
-It is advisable to fight Mimics with ranged attacks, as they have only half the movement speed of most enemies, and most of their attacks are made at close range, where their [Pseudopod Lash](https://bg3.wiki/wiki/Pseudopod_Lash) attacks can pull a party member down a chasm or off a cliff face (e.g., while fighting them in [Grymforge](../locations/grymforge.md)). It is also wise to keep extra weapons on hand in case a character is eaten by their [Bite](https://bg3.wiki/wiki/Bite_(Mimic)) attack. Weapons eaten by mimics can be retrieved upon looting their bodies after killing them.
+It is advisable to fight Mimics with ranged attacks, as they have only half the movement speed of most enemies, and most of their attacks are made at close range, where their [Pseudopod Lash](../features/actions/pseudopod-lash.md) attacks can pull a party member down a chasm or off a cliff face (e.g., while fighting them in [Grymforge](../locations/grymforge.md)). It is also wise to keep extra weapons on hand in case a character is eaten by their [Bite](../features/actions/bite-mimic.md) attack. Weapons eaten by mimics can be retrieved upon looting their bodies after killing them.
 
 Because of their low [Intelligence](../core-rules/abilities/intelligence.md), [Wisdom](../core-rules/abilities/wisdom.md) and [Charisma](../core-rules/abilities/charisma.md), Mimics are vulnerable to the many spells involving such [Saving Throws](../core-rules/saving-throws.md).
 

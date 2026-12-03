@@ -26,7 +26,7 @@ wiki_categories:
 
 # Lae'zel
 
-| Overview | [Approval](https://bg3.wiki/wiki/Lae'zel/Approval) | [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval) | [Banter](../characters/banter/laezel-banter.md) | [Location Remarks](https://bg3.wiki/wiki/Lae'zel/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Lae'zel/Romance) | [Cinematics](https://bg3.wiki/wiki/Lae'zel/Cinematics) |
+| Overview | [Approval](../characters/subpages/laezel-approval.md) | [Disapproval](../characters/subpages/laezel-disapproval.md) | [Banter](../characters/banter/laezel-banter.md) | [Location Remarks](../characters/subpages/laezel-location-remarks.md) | [Romance](../meta/laezel-romance.md) | [Cinematics](../characters/subpages/laezel-cinematics.md) |
 |---|---|---|---|---|---|---|
 
 ## Lae'zel
@@ -63,7 +63,7 @@ Female
 
 ### Hometown
 
-[Crèche K'liir](https://bg3.wiki/wiki/Cr%C3%A8che_K'liir)
+[Crèche K'liir](../lore/creche-kliir.md)
 
 ## Stats
 
@@ -138,7 +138,7 @@ Female
 ## Features
 
 - [**Great Weapon Fighting**](../features/passive/great-weapon-fighting.md)When rolling [two-handed](../equipment/weapon-properties/two-handed.md) melee damage, any die rolling 1 or 2 is rerolled once.
-- [**Martial Prodigy**](https://bg3.wiki/wiki/Martial_Prodigy)Gain proficiency in [Light Armour](../equipment/armour/armour.md), [Medium Armour](../equipment/armour/armour.md), [Shortswords](../equipment/other/shortswords.md), [Longswords](../equipment/other/longswords.md), and [Greatswords](../equipment/other/greatswords.md).
+- [**Martial Prodigy**](../features/passive/martial-prodigy.md)Gain proficiency in [Light Armour](../equipment/armour/armour.md), [Medium Armour](../equipment/armour/armour.md), [Shortswords](../equipment/other/shortswords.md), [Longswords](../equipment/other/longswords.md), and [Greatswords](../equipment/other/greatswords.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -177,7 +177,7 @@ Female
 
 `EQ_Laezel`
 
-**Lae'zel of Crèche K'liir** is an [Origin Character](../character-creation/origins.md) and a recruitable [Companion](../characters/companions.md) who can be [romanced](../world/romance.md) by characters of any gender. She is a [Githyanki](../races/githyanki.md) [Fighter](../classes/fighter.md) with the [Soldier](../backgrounds/soldier.md) background. Unless played as an origin character, Lae'zel is first encountered on the [Nautiloid](../locations/nautiloid.md) during the prologue, where she serves as a temporary companion, and can be properly recruited on the [Roadside Cliffs](https://bg3.wiki/wiki/Wilderness) in [Act One](../quests/acts/act-one.md).
+**Lae'zel of Crèche K'liir** is an [Origin Character](../character-creation/origins.md) and a recruitable [Companion](../characters/companions.md) who can be [romanced](../world/romance.md) by characters of any gender. She is a [Githyanki](../races/githyanki.md) [Fighter](../classes/fighter.md) with the [Soldier](../backgrounds/soldier.md) background. Unless played as an origin character, Lae'zel is first encountered on the [Nautiloid](../locations/nautiloid.md) during the prologue, where she serves as a temporary companion, and can be properly recruited on the [Roadside Cliffs](../locations/wilderness.md) in [Act One](../quests/acts/act-one.md).
 
 A ferocious warrior zealously devoted to the Lich Queen [Vlaakith](vlaakith.md), Lae'zel will do whatever is necessary to end the terror of the [Illithid](../races/mind-flayer.md) and prove herself to her queen.
 
@@ -203,9 +203,9 @@ Lae'zel does not have any special features unique to her. However, being the onl
 
 ### Personal quest
 
-Lae'zel's personal quest as companion is [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior). As an origin her personal quest is [The Githyanki Warrior (Origin)](https://bg3.wiki/wiki/The_Githyanki_Warrior_(Origin)). Her personal quest spans all acts of the game. In it, she explores her strong feelings of duty for her people, her zealous devotion to her queen, and where her loyalties should truly lie.
+Lae'zel's personal quest as companion is [The Githyanki Warrior](../quests/the-githyanki-warrior.md). As an origin her personal quest is [The Githyanki Warrior (Origin)](../quests/the-githyanki-warrior-origin.md). Her personal quest spans all acts of the game. In it, she explores her strong feelings of duty for her people, her zealous devotion to her queen, and where her loyalties should truly lie.
 
-Lae'zel's companion quest ties into two further, separate quests. In [Free Lae'zel](https://bg3.wiki/wiki/Free_Lae'zel), the party finds her trapped in a cage by a pair of tieflings, and must decide how to proceed. During [Help Kith'rak Voss](https://bg3.wiki/wiki/Help_Kith'rak_Voss), Lae'zel must consider a proposition that promises to change the fate of her people forever.
+Lae'zel's companion quest ties into two further, separate quests. In [Free Lae'zel](../quests/free-laezel.md), the party finds her trapped in a cage by a pair of tieflings, and must decide how to proceed. During [Help Kith'rak Voss](../quests/help-kithrak-voss.md), Lae'zel must consider a proposition that promises to change the fate of her people forever.
 
 ### Recruitment
 
@@ -213,22 +213,22 @@ Lae'zel is recruited as a temporary companion during the [Prologue](../quests/es
 
 #### Prologue
 
-- Lae'zel is first encountered on the nautiloid while escaping from the ship; she joins the party as a temporary companion and leaves after successfully escaping. If Lae'zel is chosen as an Origin, she will be accompanied by [Losiir](https://bg3.wiki/wiki/Losiir) in this encounter instead.
+- Lae'zel is first encountered on the nautiloid while escaping from the ship; she joins the party as a temporary companion and leaves after successfully escaping. If Lae'zel is chosen as an Origin, she will be accompanied by [Losiir](losiir.md) in this encounter instead.
 
 #### Act One
 
-- If Lae'zel survives the Nautiloid prologue, she can be encountered again in the [Wilderness](https://bg3.wiki/wiki/Wilderness) near the [Roadside Cliffs](https://bg3.wiki/wiki/Roadside_Cliffs) at X: 242 Y: 370. She has been captured and is being held in a wooden cage by two [tieflings](../races/tiefling.md), [Damays](https://bg3.wiki/wiki/Damays) and [Nymessa](https://bg3.wiki/wiki/Nymessa). If the party is able to free her, she can be invited to join them.
+- If Lae'zel survives the Nautiloid prologue, she can be encountered again in the [Wilderness](../locations/wilderness.md) near the [Roadside Cliffs](https://bg3.wiki/wiki/Roadside_Cliffs) at X: 242 Y: 370. She has been captured and is being held in a wooden cage by two [tieflings](../races/tiefling.md), [Damays](damays.md) and [Nymessa](nymessa.md). If the party is able to free her, she can be invited to join them.
 - If Lae'zel dies aboard the Nautiloid, her body is at the beach starting area. She can be [brought back to life](../spells/level-3/revivify.md) and recruited.
 - Lae'zel remains in the cage if the party progresses to the [Emerald Grove](../locations/emerald-grove.md) and triggers the initial attack scene at the gates.
 - If the party progresses further into the game, Lae'zel breaks out of her cage and disappears, killing Damays and Nymessa if they are still alive. She can then be found later on and may still be recruited.
-- After breaking out of the cage, if she is not admitted to the party until this point, she will show up when the party encounter the githyanki near the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass). If not turned hostile during this encounter, she can be recruited at the end of the battle. If she dies during the battle as an ally or neutral, she can be revived and invited to join.
-- If the player character misses or refuses all the recruitment opportunities above, she moves to the first [waypoint](https://bg3.wiki/wiki/Ancient_Sigil_Circle) on the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) where [Crèche Y'llek](../locations/creche-yllek.md) is located for a final recruitment opportunity.
+- After breaking out of the cage, if she is not admitted to the party until this point, she will show up when the party encounter the githyanki near the [Mountain Pass](../locations/mountain-pass.md). If not turned hostile during this encounter, she can be recruited at the end of the battle. If she dies during the battle as an ally or neutral, she can be revived and invited to join.
+- If the player character misses or refuses all the recruitment opportunities above, she moves to the first [waypoint](../core-rules/ancient-sigil-circle.md) on the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) where [Crèche Y'llek](../locations/creche-yllek.md) is located for a final recruitment opportunity.
 
 Should the party proceed inside the crèche without recruiting Lae'zel, she moves on from the mountain pass. When the party proceeds to the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md), they will find her as an [Undead](../races/undead.md) there, having gone the wrong way when trying to find the crèche.
 
 ### Approval
 
-> Main article: [Lae'zel/Approval](https://bg3.wiki/wiki/Lae'zel/Approval)
+> Main article: [Lae'zel/Approval](../characters/subpages/laezel-approval.md)
 
 Lae'zel prefers direct approaches and is focused on quickly finding a solution to the tadpole infection, without undue distractions. She approves of direct solutions to problems, as well as avoiding unnecessary involvement in petty issues. Being resolute and displaying feats of martial skill also sit well with her.
 
@@ -236,7 +236,7 @@ Lae'zel generally dislikes acts of mercy and compassion as well as showing submi
 
 ### Romance
 
-> Main article: [Lae'zel/Romance](https://bg3.wiki/wiki/Lae'zel/Romance)
+> Main article: [Lae'zel/Romance](../meta/laezel-romance.md)
 
 Lae'zel can be romanced by characters of any gender. At first only about sex, the relationship will turn more serious as Lae'zel gradually learns to see the player character as an equal and then as a partner.
 
@@ -260,19 +260,19 @@ While readily willing to boast of her people, Lae'zel is decidedly reserved when
 
 She hails from crèche K'liir, also known as Stardock,[2] a githyanki enclave on an asteroid in the Tears of Selûne, an asteroid cluster near the namesake moon.[3] There, Lae'zel received the customary githyanki martial education, with lessons on how to battle, raid and plunder in the name of Vlaakith. This brutal training instilled a hatred for illithid in her, as well as turning her into a ruthless warrior, willing to do whatever is necessary to accomplish her missions. This indoctrination also reinforced her view of githyanki superiority and disdain (if not outright contempt) for other races.
 
-During her time in the crèche, she and her clutch battled beholders in a nearby asteroid and infiltrated a neogi spelljammer, slaying its entire crew.[4] Tested by battle, but still considered a youngling by her people, she sought to prove herself to Vlaakith as a worthy warrior, and be welcomed to the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane) among her kin.[5] Thus, she set out in search of mind flayers, until then only heard of by her in stories, to battle and present her queen a severed illithid head as proof of worth.[5][6] Lae'zel is captured by the nautiloid during this mission, tadpoled in a cruel mockery of their ancestral feud. Kept in a pod, she awaited [ceremorphosis](https://forgottenrealms.fandom.com/wiki/Ceremorphosis), doomed to her fate.
+During her time in the crèche, she and her clutch battled beholders in a nearby asteroid and infiltrated a neogi spelljammer, slaying its entire crew.[4] Tested by battle, but still considered a youngling by her people, she sought to prove herself to Vlaakith as a worthy warrior, and be welcomed to the [Astral Plane](../locations/astral-plane.md) among her kin.[5] Thus, she set out in search of mind flayers, until then only heard of by her in stories, to battle and present her queen a severed illithid head as proof of worth.[5][6] Lae'zel is captured by the nautiloid during this mission, tadpoled in a cruel mockery of their ancestral feud. Kept in a pod, she awaited [ceremorphosis](https://forgottenrealms.fandom.com/wiki/Ceremorphosis), doomed to her fate.
 
 ## Involvement
 
-Lae'zel's personal quest is [The Githyanki Warrior](https://bg3.wiki/wiki/The_Githyanki_Warrior). It is added to the journal upon recruiting her and spans all three acts of the game.
+Lae'zel's personal quest is [The Githyanki Warrior](../quests/the-githyanki-warrior.md). It is added to the journal upon recruiting her and spans all three acts of the game.
 
 ### Prologue
 
-Lae'zel is first encountered during the battle aboard the nautiloid. Having escaped her pod, she ambushes the player character as they attempt to find an exit. Recognizing they are also free from illithid influence, she proposes a temporary alliance until they find a way out. After the ship crashes at the [Ravaged Beach](../locations/ravaged-beach.md), she disappears leaving the party to fend for themselves until they find her again just north of the [Roadside cliffs](https://bg3.wiki/wiki/Wilderness#Roadside_cliffs) waypoint.
+Lae'zel is first encountered during the battle aboard the nautiloid. Having escaped her pod, she ambushes the player character as they attempt to find an exit. Recognizing they are also free from illithid influence, she proposes a temporary alliance until they find a way out. After the ship crashes at the [Ravaged Beach](../locations/ravaged-beach.md), she disappears leaving the party to fend for themselves until they find her again just north of the [Roadside cliffs](../locations/wilderness.md) waypoint.
 
 ### Act One
 
-Once properly recruited by the player character to the party, Lae'zel discloses that her people know a way to rid themselves of tadpoles and that they must find a creche. While exploring the [Hollow](../locations/emerald-grove.md), a tiefling named [Zorru](https://bg3.wiki/wiki/Zorru) can be encountered, who confesses to having run into a group of githyanki near the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass). Upon reaching this location for the first time, a group of githyanki led by [Kith'rak Voss](voss.md) skirmishes against a squad of [Flaming Fists](https://bg3.wiki/wiki/Flaming_Fist). The Fists are no match for [Qudenos](https://bg3.wiki/wiki/Qudenos), Voss' mighty red dragon, who quickly dispatches them. Voss then turns to the party and interrogates them on the whereabouts of a [Mysterious Artefact](../items/other/mysterious-artefact.md). [Shadowheart](shadowheart.md) and Lae'zel's presence can influence the result of this encounter, but regardless of the outcome, Lae'zel becomes angry that they are no closer to a cure for their parasites.
+Once properly recruited by the player character to the party, Lae'zel discloses that her people know a way to rid themselves of tadpoles and that they must find a creche. While exploring the [Hollow](../locations/emerald-grove.md), a tiefling named [Zorru](zorru.md) can be encountered, who confesses to having run into a group of githyanki near the [Mountain Pass](../locations/mountain-pass.md). Upon reaching this location for the first time, a group of githyanki led by [Kith'rak Voss](voss.md) skirmishes against a squad of [Flaming Fists](../lore/flaming-fist.md). The Fists are no match for [Qudenos](qudenos.md), Voss' mighty red dragon, who quickly dispatches them. Voss then turns to the party and interrogates them on the whereabouts of a [Mysterious Artefact](../items/other/mysterious-artefact.md). [Shadowheart](shadowheart.md) and Lae'zel's presence can influence the result of this encounter, but regardless of the outcome, Lae'zel becomes angry that they are no closer to a cure for their parasites.
 
 Back at camp, Lae'zel confronts Shadowheart over the artefact she carries. Shadowheart refuses to part ways with the object, and mockingly suggests a duel at dawn - a duel she has no intention of participating in - to defuse the conflict. Instead, later that night, Shadowheart's true intentions for resolving their dispute become clear as the party is woken by a struggle between Shadowheart and Lae'zel, the latter pinned to the ground and Shadowheart with a knife at her neck. If the player character passes a skill check, their argument can be defused, with both agreeing to set their differences aside, at least for a time, and Lae'zel adopting begrudging respect for Shadowheart's resolute approach to conflict.
 
@@ -298,25 +298,25 @@ Ch'r'ai W'wargaz
 
 Whatever the outcome of this encounter, Vlaakith herself appears through a projection and reveals that the object is an Astral Prism, designed to contain someone. She demands the party kill the prism's inhabitant to earn her gratitude, and opens the way inside. If the player character does not volunteer, Lae'zel becomes angry, demands they comply, and threatens violence if they leave the room without first doing as her queen commands. Within the prism, the party can chose to spare or kill the [Dream Visitor](https://bg3.wiki/wiki/Dream_Visitor). Regardless of the party's decision while there, upon exiting, W'wargaz turns on them at the behest of Vlaakith, along with the rest of the crèche.
 
-At camp, Lae'zel mulls over the events at the crèche. Betrayed by her people, she believes it must be a test of faith from Vlaakith, yet seeds of doubt have been planted in her mind. Voss appears shortly after, asking to be heard. If given the chance, he asserts his firm conviction that Vlaakith is a pretender and the true son and heir of [Gith](../disambiguation/gith.md), [Orpheus](orpheus.md), still lives. Voss leaves not long after, but not before asking the party to meet him at [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress) in [Baldur's Gate](../locations/baldurs-gate.md). Lae'zel may then be guided down one of two paths: remain loyal to Vlaakith, or reject the Lich Queen and find Orpheus. Whatever her choice, the next stop in her quest is Baldur's Gate.
+At camp, Lae'zel mulls over the events at the crèche. Betrayed by her people, she believes it must be a test of faith from Vlaakith, yet seeds of doubt have been planted in her mind. Voss appears shortly after, asking to be heard. If given the chance, he asserts his firm conviction that Vlaakith is a pretender and the true son and heir of [Gith](../disambiguation/gith.md), [Orpheus](orpheus.md), still lives. Voss leaves not long after, but not before asking the party to meet him at [Sharess' Caress](../locations/sharess-caress.md) in [Baldur's Gate](../locations/baldurs-gate.md). Lae'zel may then be guided down one of two paths: remain loyal to Vlaakith, or reject the Lich Queen and find Orpheus. Whatever her choice, the next stop in her quest is Baldur's Gate.
 
 ### Act Two
 
-At the end of Act 2, the party will be ambushed at their camp by githyanki [monks](../classes/monk.md). The Dream Visitor explains that they are under attack and opens a portal to the prism, urging the party to aid them. Inside, they find a [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(creature)) under attack by the same githyanki monks, the illithid quickly reaches out to the party, revealing that *it* is the Dream Visitor. Forced to aid it[7], the party dispatches the githyanki and the mind flayer shares that it used the guise of the Dream Visitor to support them in their travels. Calling itself the [Emperor](the-emperor.md), it explains the githyanki assaulted the prism in order to liberate its prisoner: Orpheus, and that the combined power of Orpheus and the Emperor is all that is keeping the party from becoming mindless thralls to the [Netherbrain](the-netherbrain.md). As such, they have no other option but to side with him for the moment. Lae'zel shares her disbelief, explaining all githyanki have been told the Gith's son died to battle thousands of years ago - another one of Vlaakith's lies.
+At the end of Act 2, the party will be ambushed at their camp by githyanki [monks](../classes/monk.md). The Dream Visitor explains that they are under attack and opens a portal to the prism, urging the party to aid them. Inside, they find a [Mind Flayer](mind-flayer-creature.md) under attack by the same githyanki monks, the illithid quickly reaches out to the party, revealing that *it* is the Dream Visitor. Forced to aid it[7], the party dispatches the githyanki and the mind flayer shares that it used the guise of the Dream Visitor to support them in their travels. Calling itself the [Emperor](the-emperor.md), it explains the githyanki assaulted the prism in order to liberate its prisoner: Orpheus, and that the combined power of Orpheus and the Emperor is all that is keeping the party from becoming mindless thralls to the [Netherbrain](the-netherbrain.md). As such, they have no other option but to side with him for the moment. Lae'zel shares her disbelief, explaining all githyanki have been told the Gith's son died to battle thousands of years ago - another one of Vlaakith's lies.
 
 ### Act Three
 
-Arriving at Baldur's Gate, the party can proceed to meet with Voss at Sharess' Caress as pacted. There, they find Voss pleading with [Raphael](https://bg3.wiki/wiki/Raphael), who simply dismisses him. Raphael then explains he has the means to free Orpheus and is willing to assist Lae'zel and the party, for a price. Raphael's deal can be agreed to, in which case he gives the party the [Orphic Hammer](../equipment/weapons/orphic-hammer.md). Alternatively, he can be refused and his home, the [House of Hope](../locations/house-of-hope.md), can be raided instead to find it. Whatever path chosen, Voss will await the party in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) for news of the hammer.
+Arriving at Baldur's Gate, the party can proceed to meet with Voss at Sharess' Caress as pacted. There, they find Voss pleading with [Raphael](raphael.md), who simply dismisses him. Raphael then explains he has the means to free Orpheus and is willing to assist Lae'zel and the party, for a price. Raphael's deal can be agreed to, in which case he gives the party the [Orphic Hammer](../equipment/weapons/orphic-hammer.md). Alternatively, he can be refused and his home, the [House of Hope](../locations/house-of-hope.md), can be raided instead to find it. Whatever path chosen, Voss will await the party in the [Lower City Sewers](../locations/lower-city-sewers.md) for news of the hammer.
 
 At some point in camp, Vlaakith appears once more before Lae'zel, commanding Lae'zel to bow before her and comply with her decree to kill Orpheus. If Lae'zel previously rejected Vlaakith, she can be convinced to kneel to her queen and accept her once more. Lae'zel can also be inspired to remain true to herself and reject the Lich Queen for good, siding with the true heir of the Gith.
 
-With the hammer at hand, the party must bide their time until they can access the Astral Prism and Orpheus once more, as the Emperor refuses entry. This opportunity presents itself when confronting the Netherbrain at the [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool). Attempts to control it fail, and the Emperor pulls the party inside the prism in order to save them. Here, they can decide the Prince of the Comet's fate: staying loyal to Vlaakith and allying with the Emperor results in the mind flayer consuming Orpheus' brain in order to absorb his essence. The party members then must confront the Netherbrain with the Emperor as an ally. Alternatively, the party can reject the Emperor's offer, causing him to join the Netherbrain, and free Orpheus. Orpheus is initially hostile but, sensing the dire situation the world is in, changes his mind and quickly joins the party. He can furthermore decide to sacrifice himself to become illithid, or remain githyanki if a party member sacrifices themself. Whatever the case, Orpheus joins the party against the Netherbrain in the final battle for Baldur's Gate.
+With the hammer at hand, the party must bide their time until they can access the Astral Prism and Orpheus once more, as the Emperor refuses entry. This opportunity presents itself when confronting the Netherbrain at the [Morphic Pool](../locations/morphic-pool.md). Attempts to control it fail, and the Emperor pulls the party inside the prism in order to save them. Here, they can decide the Prince of the Comet's fate: staying loyal to Vlaakith and allying with the Emperor results in the mind flayer consuming Orpheus' brain in order to absorb his essence. The party members then must confront the Netherbrain with the Emperor as an ally. Alternatively, the party can reject the Emperor's offer, causing him to join the Netherbrain, and free Orpheus. Orpheus is initially hostile but, sensing the dire situation the world is in, changes his mind and quickly joins the party. He can furthermore decide to sacrifice himself to become illithid, or remain githyanki if a party member sacrifices themself. Whatever the case, Orpheus joins the party against the Netherbrain in the final battle for Baldur's Gate.
 
 ### Endings
 
 #### War against Vlaakith
 
-If Lae'zel betrays Vlaakith, allies with Voss and frees Orpheus, she joins the revolutionaries, bringing the fight to Vlaakith. If Orpheus becomes illithid, Lae'zel will call Quulos, one of Orpheus' dragons, and join Voss as they prepare to battle the Lich Queen. In the Epilogue, when spoken with through her astral projection, she mentions she and Voss will soon be meeting [Zaerith Menyar-Ag-Gith](https://forgottenrealms.fandom.com/wiki/Zaerith_Menyar-Ag-Gith), leader of the [Githzerai](https://bg3.wiki/wiki/Githzerai), and is hopeful they can form an alliance and unify the Gith once more. If the player character romanced Lae'zel and destroyed the Netherbrain, they can choose to join her on her campaign, flying away together on a pair of red dragons. During the epilogue, both Lae'zel and the player character appear at Withers' gathering via astral projection.
+If Lae'zel betrays Vlaakith, allies with Voss and frees Orpheus, she joins the revolutionaries, bringing the fight to Vlaakith. If Orpheus becomes illithid, Lae'zel will call Quulos, one of Orpheus' dragons, and join Voss as they prepare to battle the Lich Queen. In the Epilogue, when spoken with through her astral projection, she mentions she and Voss will soon be meeting [Zaerith Menyar-Ag-Gith](https://forgottenrealms.fandom.com/wiki/Zaerith_Menyar-Ag-Gith), leader of the [Githzerai](../races/githzerai.md), and is hopeful they can form an alliance and unify the Gith once more. If the player character romanced Lae'zel and destroyed the Netherbrain, they can choose to join her on her campaign, flying away together on a pair of red dragons. During the epilogue, both Lae'zel and the player character appear at Withers' gathering via astral projection.
 
 #### Ascension
 
@@ -328,7 +328,7 @@ If Lae'zel sides with Orpheus but decides to stay in Faerûn, she launches a cru
 
 ## Quest rewards
 
-- [Silver Sword of the Astral Plane](../equipment/weapons/silver-sword-of-the-astral-plane.md) — granted by Voss for showing him the [Orphic Hammer](../equipment/weapons/orphic-hammer.md) as part of the quest [Help Kith'rak Voss](https://bg3.wiki/wiki/Help_Kith'rak_Voss).
+- [Silver Sword of the Astral Plane](../equipment/weapons/silver-sword-of-the-astral-plane.md) — granted by Voss for showing him the [Orphic Hammer](../equipment/weapons/orphic-hammer.md) as part of the quest [Help Kith'rak Voss](../quests/help-kithrak-voss.md).
 
 ## Interactions
 
@@ -358,8 +358,8 @@ Either as an origin, or in the party as a companion, Lae'zel has unique interact
 #### Act Three
 
 - [Orpheus](orpheus.md)
-- [Raphael](https://bg3.wiki/wiki/Raphael)
-- [Qudenos](https://bg3.wiki/wiki/Qudenos)
+- [Raphael](raphael.md)
+- [Qudenos](qudenos.md)
 
 ### Speak with Dead
 
@@ -410,13 +410,13 @@ If Lae'zel is killed, then she has the same loot as her starting equipment excep
 ### Starting equipment
 
 - [Alchemy Pouch](../items/other/alchemy-pouch.md)
-- [Camp Supply Sack](https://bg3.wiki/wiki/Camp_Supply_Sack)
+- [Camp Supply Sack](../items/other/camp-supply-sack.md)
 - [Githyanki Boots](../equipment/footwear/githyanki-boots.md)
 - [Githyanki Half Plate](../equipment/armour/githyanki-half-plate.md)
-- [Keychain](https://bg3.wiki/wiki/Keychain)
-- [Lae'zel's Clothes](https://bg3.wiki/wiki/Lae'zel's_Clothes)
-- [Lae'zel's Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
-- [Lae'zel's Underwear](https://bg3.wiki/wiki/Lae'zel's_Underwear)
+- [Keychain](../items/other/keychain.md)
+- [Lae'zel's Clothes](../items/other/laezels-clothes.md)
+- [Lae'zel's Tasteful Boots](../items/other/tasteful-boots.md)
+- [Lae'zel's Underwear](../items/other/laezels-underwear.md)
 - [Longsword](../equipment/weapons/longsword.md)
 - [Potion of Healing](../items/consumables/potion-of-healing.md) x2
 - [Scroll of Revivify](../items/consumables/scroll-of-revivify.md)
@@ -445,6 +445,6 @@ While either animation is active, opening Lae'zel's character sheet window displ
 4. ↑ Campsite, lines spoken by Lae'zel when asked about her hometown.<br>*"My entire clutch battled beholders within the Eye of the Sky's tunnels. We infiltrated a neogi spelljammer and laid waste to its crew."*
 5. ↑ 5.0 5.1 [Mind Flayer Colony](../locations/mind-flayer-colony.md), party banter between Lae'zel and Wyll.<br>Wyll: *"Lae'zel - did you ever fight illithid creatures in your training days?"*<br>Lae'zel: *"Never. The ghaik aboard the nautiloid was the first I ever witnessed in flesh."*<br>Wyll: *"Really? I figured you would have joined your fellow gith in a colony raid."*<br>Lae'zel: *"A young warrior is expected to fight their first ghaik with their cousins - kin hatched from the same clutch. The ones who triumph earn a place in githyanki society. The one's who don't, perish."*
 6. ↑ Various locations, party banter between Lae'zel and Gale.<br>Gale: *"Tell me, Lae'zel, what is it like on the Astral Plane? Your home realm intrigues me."*<br>Lae'zel: *"Githyanki lay their eggs on other planes. They cannot mature in the Astral. I will only be welcomed once I obtain a mind flayer's head."*
-7. ↑ Failing to aid the Emperor here results in a [game over](https://bg3.wiki/wiki/Game_Over_screens).
+7. ↑ Failing to aid the Emperor here results in a [game over](../core-rules/game-over-screens.md).
 8. ↑ Dialogue file: [Companions/Laezel_Dead](https://dialog.moxifer.com/dialog/Companions/Laezel_Dead.html)
-9. ↑ Lae'zel is the subject of BG3 themed [Magic The Gathering](https://bg3.wiki/wiki/Magic_The_Gathering) cards
+9. ↑ Lae'zel is the subject of BG3 themed [Magic The Gathering](../unsorted/magic-the-gathering.md) cards

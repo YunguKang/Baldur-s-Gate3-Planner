@@ -34,25 +34,25 @@ Fishmonger
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -102,9 +102,9 @@ Fishmonger
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -150,9 +150,9 @@ Fishmonger
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -198,9 +198,9 @@ Fishmonger
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -224,7 +224,7 @@ Fishmonger
 
 `Supplies_Vendor_Fish`
 
-**Thodric Shedeveer** is a cheery fishmonger in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing).
+**Thodric Shedeveer** is a cheery fishmonger in [Wyrm's Crossing](../locations/wyrms-crossing.md).
 
 > “ Oh, I'd rather be a fishmonger than a warmonger. „
 
@@ -249,11 +249,11 @@ Thodric sells fish in Wyrm's Crossing.
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Gold](https://bg3.wiki/wiki/Gold) [1] | [Gold](https://bg3.wiki/wiki/Gold) [1] | 144 - 576 | Always |
+| [Gold](../items/other/gold.md) [1] | [Gold](../items/other/gold.md) [1] | 144 - 576 | Always |
 
 #### Fish
 
-*Corresponds to `Supplies_Vendor_Fish`* *Rolls 10-12 times on the [Fish Supply Table](https://bg3.wiki/wiki/Fish_Supply_Table). The average drop from the [Fish Trader Table](https://bg3.wiki/wiki/Fish_Trader_Table) table is worth 49.0 [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies).*
+*Corresponds to `Supplies_Vendor_Fish`* *Rolls 10-12 times on the [Fish Supply Table](../items/tables/fish-supply-table.md). The average drop from the [Fish Trader Table](../items/tables/fish-trader-table.md) table is worth 49.0 [Camp Supplies](../items/consumables/camp-supplies.md).*
 
 | Quantity | 10 | 11 | 12 |
 |---|---|---|---|
@@ -261,9 +261,9 @@ Thodric sells fish in Wyrm's Crossing.
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Fish](https://bg3.wiki/wiki/Fish) | [Fish](https://bg3.wiki/wiki/Fish) | 1 | 1/13 |
-| [Fish](https://bg3.wiki/wiki/Fish) | [Fish](https://bg3.wiki/wiki/Fish) | 1 | 4/13 |
-| [Fish](https://bg3.wiki/wiki/Fish) | [Fish](https://bg3.wiki/wiki/Fish) | 1 | 4/13 |
-| [Fish](https://bg3.wiki/wiki/Fish) | [Fish](https://bg3.wiki/wiki/Fish) | 1 | 4/13 |
+| [Fish](../items/consumables/fish.md) | [Fish](../items/consumables/fish.md) | 1 | 1/13 |
+| [Fish](../items/consumables/fish.md) | [Fish](../items/consumables/fish.md) | 1 | 4/13 |
+| [Fish](../items/consumables/fish.md) | [Fish](../items/consumables/fish.md) | 1 | 4/13 |
+| [Fish](../items/consumables/fish.md) | [Fish](../items/consumables/fish.md) | 1 | 4/13 |
 
 1. ↑ Gold for a poor trader from levels 8 to 12

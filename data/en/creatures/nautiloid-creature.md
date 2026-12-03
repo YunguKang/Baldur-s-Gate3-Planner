@@ -170,7 +170,7 @@ Gargantuan
 
 `END_NautiloidHelper`
 
-The **Nautiloid** is a ship used by [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)) to travel between worlds and through the Astral Plane. They can be encountered at several points during the events of [Baldur's Gate 3](../meta/baldurs-gate-3.md); ridden on during the [Prologue](../quests/escape-the-nautiloid.md), sighted at the [Mind Flayer Colony](../locations/mind-flayer-colony.md), and as a combatant during [Confront the Elder Brain](../quests/confront-the-elder-brain.md).
+The **Nautiloid** is a ship used by [Mind Flayers](mind-flayer-creature.md) to travel between worlds and through the Astral Plane. They can be encountered at several points during the events of [Baldur's Gate 3](../meta/baldurs-gate-3.md); ridden on during the [Prologue](../quests/escape-the-nautiloid.md), sighted at the [Mind Flayer Colony](../locations/mind-flayer-colony.md), and as a combatant during [Confront the Elder Brain](../quests/confront-the-elder-brain.md).
 
 ## Attacks and actions
 
@@ -180,12 +180,12 @@ Nautiloid Targeting
 
 The nautiloid affixes itself aim to several targets for bombardment.
 
-[Nautiloid Airstrike](https://bg3.wiki/wiki/Nautiloid_Airstrike)
+[Nautiloid Airstrike](../features/actions/nautiloid-airstrike.md)
 
 A devastating airstrike from the illithid nautiloid in a 5m radius.
 
 - [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 
-[Mind Flayer Reinforcements](https://bg3.wiki/wiki/Mind_Flayer_Reinforcements)
+[Mind Flayer Reinforcements](../features/actions/mind-flayer-reinforcements.md)
 
 A pod containing a mind flayer plummets from the nautiloid. It creates a blast in a 2m radius, spawning one [mind flayer](https://bg3.wiki/wiki/Mind_flayers) and two [intellect devourers](intellect-devourer.md).

@@ -270,7 +270,7 @@ Male
 
 ### Act One
 
-Haseid is in the [Refectory](https://bg3.wiki/wiki/Refectory) inspecting the library for loot together with [Cefrey](https://bg3.wiki/wiki/Cefrey), [Barton](https://bg3.wiki/wiki/Barton), and [Torgga](https://bg3.wiki/wiki/Torgga), while [Mari](https://bg3.wiki/wiki/Mari) patrols the antechamber and [Andorn](andorn.md) guards Chapel Entrance. Barton and the others are instantly hostile to the party.
+Haseid is in the [Refectory](https://bg3.wiki/wiki/Refectory) inspecting the library for loot together with [Cefrey](cefrey.md), [Barton](barton.md), and [Torgga](torgga.md), while [Mari](mari.md) patrols the antechamber and [Andorn](andorn.md) guards Chapel Entrance. Barton and the others are instantly hostile to the party.
 
 ## Combat
 
@@ -308,18 +308,18 @@ The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md
 
 ### Allies
 
-- [Barton](https://bg3.wiki/wiki/Barton)
-- [Cefrey](https://bg3.wiki/wiki/Cefrey)
-- [Mari](https://bg3.wiki/wiki/Mari)
-- [Torgga](https://bg3.wiki/wiki/Torgga)
+- [Barton](barton.md)
+- [Cefrey](cefrey.md)
+- [Mari](mari.md)
+- [Torgga](torgga.md)
 
 ### Loot
 
 - [Greatclub](../equipment/weapons/greatclub.md)
 - [Javelin](../equipment/weapons/javelin.md) - x2 (if unused)
 - [Leather Boots](../equipment/footwear/leather-boots.md)
-- [Leather Gloves](https://bg3.wiki/wiki/Leather_Gloves)
+- [Leather Gloves](../equipment/handwear/leather-gloves.md)
 
 ## Related quests
 
-- [Explore the Ruins](https://bg3.wiki/wiki/Explore_the_Ruins)
+- [Explore the Ruins](../quests/explore-the-ruins.md)

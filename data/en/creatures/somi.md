@@ -29,25 +29,25 @@ wiki_categories:
 
 ### Family
 
-[Tairn](https://bg3.wiki/wiki/Tairn) (brother)
+[Tairn](tairn.md) (brother)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-orc](https://bg3.wiki/wiki/Half-orc)
+[Half-orc](../races/half-orc.md)
 
 ### Class
 
-[Barbarian](https://bg3.wiki/wiki/Barbarian)
+[Barbarian](../classes/barbarian.md)
 
 - Balanced
 - Explorer
@@ -101,8 +101,8 @@ wiki_categories:
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -152,8 +152,8 @@ wiki_categories:
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -203,8 +203,8 @@ wiki_categories:
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -228,7 +228,7 @@ wiki_categories:
 
 `BG_Guard`
 
-**Somi** is a [half-orc](https://bg3.wiki/wiki/Half-orc) guard working for [Entharl Danthelon](https://bg3.wiki/wiki/Entharl_Danthelon) in [Danthelon's Dancing Axe](https://bg3.wiki/wiki/Danthelon%27s_Dancing_Axe) in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Somi** is a [half-orc](../races/half-orc.md) guard working for [Entharl Danthelon](entharl-danthelon.md) in [Danthelon's Dancing Axe](../locations/danthelons-dancing-axe.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Welcome to Danthelon's Dancing Axe. Our stock isn't 'used' - it's tried and tested by the finest adventurers. „
 
@@ -238,26 +238,26 @@ wiki_categories:
 
 ### Act Three
 
-Somi patrols around inside Danthelon's Dancing Axe alongside [Tairn](https://bg3.wiki/wiki/Tairn). If the party talks to Danthelon and is granted access to the basement, Somi comes outside and stands guard at the entrance.
+Somi patrols around inside Danthelon's Dancing Axe alongside [Tairn](tairn.md). If the party talks to Danthelon and is granted access to the basement, Somi comes outside and stands guard at the entrance.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greataxe +1](https://bg3.wiki/wiki/Greataxe_%2B1)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greataxe +1](../equipment/weapons/greataxe-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Reckless Attack](https://bg3.wiki/wiki/Reckless_Attack) (Action)
+[Reckless Attack](../features/actions/reckless-attack.md) (Action)
 
-Until your next turn, you have [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll), but enemies also have advantage on attack rolls against you.
+Until your next turn, you have [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md), but enemies also have advantage on attack rolls against you.
 
 - Range: Normal weapon range
 
 ### Loot
 
-- [Greataxe +1](https://bg3.wiki/wiki/Greataxe_%2B1)
-- [Breastplate](https://bg3.wiki/wiki/Breastplate)
-- [Elixir of Hill Giant Strength](https://bg3.wiki/wiki/Elixir_of_Hill_Giant_Strength)
+- [Greataxe +1](../equipment/weapons/greataxe-plus-1.md)
+- [Breastplate](../equipment/armour/breastplate.md)
+- [Elixir of Hill Giant Strength](../items/consumables/elixir-of-hill-giant-strength.md)

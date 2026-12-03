@@ -40,27 +40,27 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Battle Master](https://bg3.wiki/wiki/Battle_Master)
+[Battle Master](../classes/subclasses/battle-master.md)
 
 - Balanced
 - Explorer
@@ -114,10 +114,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -167,10 +167,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -220,10 +220,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -247,11 +247,11 @@ Male
 
 `Gold_Pocket_Normal`
 
-**Redhammer** is a [dwarven](https://bg3.wiki/wiki/Dwarf) [submarine](https://bg3.wiki/wiki/Submersible) driver in [Flymm Cargo's Basement](https://bg3.wiki/wiki/Flymm_Cargo#Basement).
+**Redhammer** is a [dwarven](../races/dwarf.md) [submarine](../locations/submersible.md) driver in [Flymm Cargo's Basement](../locations/flymm-cargo.md).
 
-> “ This big boy - the Captain of [Grey Harbour](https://bg3.wiki/wiki/Grey_Harbour_Docks). Built him with my own two hands. Can take the passage between here and the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne) faster than you can say 'fuck the [Absolute](https://bg3.wiki/wiki/Absolute)'. „
+> “ This big boy - the Captain of [Grey Harbour](../locations/grey-harbour-docks.md). Built him with my own two hands. Can take the passage between here and the [Iron Throne](../locations/iron-throne.md) faster than you can say 'fuck the [Absolute](../unsorted/absolute.md)'. „
 
-— Redhammer, about the [Submersible](https://bg3.wiki/wiki/Submersible)
+— Redhammer, about the [Submersible](../locations/submersible.md)
 
 ## Involvement
 
@@ -270,11 +270,11 @@ On approach, Redhammer pulls the party into a conversation and asks what they ar
 - [BARBARIAN] [INTIMIDATION] I ask the questions. Now *talk.* (DC 10)
 - [INTIMIDATION] I have questions. You have answers. (DC 15)
 
-Passing any of these ability checks results in Redhammer telling the party about the servants of [Umberlee](https://bg3.wiki/wiki/Umberlee) getting in the way and the prisoners at the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne).
+Passing any of these ability checks results in Redhammer telling the party about the servants of [Umberlee](umberlee.md) getting in the way and the prisoners at the [Iron Throne](../locations/iron-throne.md).
 
 #### Avenge The Drowned
 
-If [Avenge the Drowned](https://bg3.wiki/wiki/Avenge_the_Drowned) has been accepted, the party can accuse him of killing a servant of Umberlee:
+If [Avenge the Drowned](../quests/avenge-the-drowned.md) has been accepted, the party can accuse him of killing a servant of Umberlee:
 
 [1]
 
@@ -283,11 +283,11 @@ If [Avenge the Drowned](https://bg3.wiki/wiki/Avenge_the_Drowned) has been accep
 
 Redhammer then asks what happens now and the party can ask him to take them to the Iron Throne, and either promise to forget they saw anything or say that they will protect him from the servants of Umberlee. The party can also demand he face justice, which begins combat.
 
-If the party decides to hand him over to [Allandra Grey](https://bg3.wiki/wiki/Allandra_Grey) when they return from the Iron Throne, his corpse can be found inside the [Water Queen's Cellar](https://bg3.wiki/wiki/Water_Queen%27s_Cellar), in a pool of water behind an iron gate.
+If the party decides to hand him over to [Allandra Grey](allandra-grey.md) when they return from the Iron Throne, his corpse can be found inside the [Water Queen's Cellar](https://bg3.wiki/wiki/Water_Queen's_Cellar), in a pool of water behind an iron gate.
 
 #### Save the Gondians
 
-If [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians) is active, there is the option to say that Redhammer is "as guilty as" the people imprisoning them. This always causes him to become hostile, no matter how the party gets there. Redhammer's other dialogue options about the Gondians otherwise mostly overlap with his dialogue about the Iron Throne.
+If [Save the Gondians](../quests/save-the-gondians.md) is active, there is the option to say that Redhammer is "as guilty as" the people imprisoning them. This always causes him to become hostile, no matter how the party gets there. Redhammer's other dialogue options about the Gondians otherwise mostly overlap with his dialogue about the Iron Throne.
 
 #### Asking for a Ride
 
@@ -308,41 +308,41 @@ Once a party member asks Redhammer for a ride to the Iron Throne, he asks why th
 
 ### Attacks and actions
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die)
+[Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md) (Action + Superiority Die)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Spear +1](https://bg3.wiki/wiki/Spear_%2B1)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Spear +1](../equipment/weapons/spear-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Second Wind](https://bg3.wiki/wiki/Second_Wind) (Bonus Action)
+[Second Wind](../features/actions/second-wind.md) (Bonus Action)
 
-Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](../core-rules/hit-points.md).
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Potion of Supreme Healing](https://bg3.wiki/wiki/Potion_of_Supreme_Healing)
-- [Shield +1](https://bg3.wiki/wiki/Shield_%2B1)
-- [Spear +1](https://bg3.wiki/wiki/Spear_%2B1)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Potion of Supreme Healing](../items/consumables/potion-of-supreme-healing.md)
+- [Shield +1](../equipment/shields/shield-plus-1.md)
+- [Spear +1](../equipment/weapons/spear-plus-1.md)
 
 ## Related literature
 
-- [Letter of Resignation](https://bg3.wiki/wiki/Letter_of_Resignation)
-- [Redhammer's Journal](https://bg3.wiki/wiki/Redhammer%27s_Journal)
-- [Reminder to Self](https://bg3.wiki/wiki/Reminder_to_Self)
-- [Scribbled Scrap](https://bg3.wiki/wiki/Scribbled_Scrap)
-- [Submersible Memorandum](https://bg3.wiki/wiki/Submersible_Memorandum)
-- [Vessel Identified](https://bg3.wiki/wiki/Vessel_Identified)
+- [Letter of Resignation](../items/books/letter-of-resignation.md)
+- [Redhammer's Journal](../items/books/redhammers-journal.md)
+- [Reminder to Self](../items/books/reminder-to-self.md)
+- [Scribbled Scrap](../items/books/scribbled-scrap.md)
+- [Submersible Memorandum](../items/books/submersible-memorandum.md)
+- [Vessel Identified](../items/books/vessel-identified.md)
 
 ## Notes and references
 

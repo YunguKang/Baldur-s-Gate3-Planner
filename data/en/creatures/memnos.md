@@ -38,29 +38,29 @@ Male
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -118,9 +118,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -174,9 +174,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -230,9 +230,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -256,7 +256,7 @@ Male
 
 `DEN_Refugee`
 
-**Memnos** is one of the tiefling refugees seeking shelter in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One). He and [Arka](https://bg3.wiki/wiki/Arka) are close friends.
+**Memnos** is one of the tiefling refugees seeking shelter in the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md). He and [Arka](arka.md) are close friends.
 
 > “ Lathander to light, Selûne to guide, Kelemvor to show mercy - „
 
@@ -266,13 +266,13 @@ Male
 
 ### Act One
 
-Memnos is initially at the gates of Emerald Grove in the aftermath of the conflict that was caused by [Aradin](https://bg3.wiki/wiki/Aradin_Beno) and his party being chased by [goblins](https://bg3.wiki/wiki/Vermit). He is consoling his friend Arka on the Emerald Grove Ramparts, who is grieving the murder of her brother [Kanon](https://bg3.wiki/wiki/Kanon). After Arka picks up a crossbow to execute the goblin prisoner [Sazza](https://bg3.wiki/wiki/Sazza), he follows her with the intent to calm her down.
+Memnos is initially at the gates of Emerald Grove in the aftermath of the conflict that was caused by [Aradin](aradin-beno.md) and his party being chased by [goblins](vermit.md). He is consoling his friend Arka on the Emerald Grove Ramparts, who is grieving the murder of her brother [Kanon](kanon.md). After Arka picks up a crossbow to execute the goblin prisoner [Sazza](sazza.md), he follows her with the intent to calm her down.
 
-If the party travel to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) before resolving [Kagha's](https://bg3.wiki/wiki/Kagha) ritual the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)), the [tieflings](https://bg3.wiki/wiki/Tiefling) are expelled from the Emerald Grove and Memnos' corpse is among the pile of refugees near the bridge to the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village).
+If the party travel to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) before resolving [Kagha's](kagha.md) ritual the [Rite of Thorns](../lore/rite-of-thorns-ritual.md), the [tieflings](../races/tiefling.md) are expelled from the Emerald Grove and Memnos' corpse is among the pile of refugees near the bridge to the [Blighted Village](../meta/blighted-village.md).
 
 #### Emerald Grove raid
 
-If [Minthara](https://bg3.wiki/wiki/Minthara) discovers the Grove's location and begins a raid on the grove, Memnos moves to pray. Passing a passive DC 10 [Religion](https://bg3.wiki/wiki/Religion) [Check](https://bg3.wiki/wiki/Ability_check) reveals he is cowering, praying in fear to [Kelemvor](https://forgottenrealms.fandom.com/wiki/Kelemvor), the god of death. If [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) is present, she chides that she smells cowardice. The party can convince him to rejoin the defence of the grove by passing one of the following checks:
+If [Minthara](minthara.md) discovers the Grove's location and begins a raid on the grove, Memnos moves to pray. Passing a passive DC 10 [Religion](../core-rules/skills/religion.md) [Check](../core-rules/abilities.md) reveals he is cowering, praying in fear to [Kelemvor](https://forgottenrealms.fandom.com/wiki/Kelemvor), the god of death. If [Lae'zel](laezel.md) is present, she chides that she smells cowardice. The party can convince him to rejoin the defence of the grove by passing one of the following checks:
 
 [1]
 
@@ -289,7 +289,7 @@ If he is successfully persuaded, Memnos leaves towards the gate and joins the fi
 
 ### Act Two
 
-If Memnos survives through Act One, his murdered corpse is in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) at X: -9 Y: 54 among the other tiefling refugees who failed to reach the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn).
+If Memnos survives through Act One, his murdered corpse is in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) at X: -9 Y: 54 among the other tiefling refugees who failed to reach the [Last Light Inn](../locations/last-light-inn.md).
 
 ## Companion approval
 
@@ -297,9 +297,9 @@ If Memnos survives through Act One, his murdered corpse is in the [Shadow-Cursed
 
 ## Related quests
 
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- [Save the Goblin Sazza](https://bg3.wiki/wiki/Save_the_Goblin_Sazza)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
+- [Save the Goblin Sazza](../quests/save-the-goblin-sazza.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Notes and references
 

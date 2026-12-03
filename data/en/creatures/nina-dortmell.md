@@ -35,25 +35,25 @@ Female
 
 ### Family
 
-[Garret Dortmell](https://bg3.wiki/wiki/Garret_Dortmell) (brother, deceased),<br>Unnamed Mother,<br>Unnamed Father
+[Garret Dortmell](garret-dortmell.md) (brother, deceased),<br>Unnamed Mother,<br>Unnamed Father
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 
@@ -97,7 +97,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -121,7 +121,7 @@ Female
 
 `None`
 
-**Nina Dortmell** is a [human](https://bg3.wiki/wiki/Human) child in the [Graveyard](https://bg3.wiki/wiki/Graveyard) of the [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Nina Dortmell** is a [human](../races/human.md) child in the [Graveyard](https://bg3.wiki/wiki/Graveyard) of the [Lower City](../locations/lower-city.md).
 
 > “ You're close, Myrkul - I can feel your shadow! Give my brother back, *please.* „
 
@@ -133,7 +133,7 @@ Nina stands by her brother's grave, and is trying to resurrect him. When approac
 
 [2]
 
-- Here - this scroll might do the trick. *(if the party member has a scroll of [Animate Dead](https://bg3.wiki/wiki/Animate_Dead))*
+- Here - this scroll might do the trick. *(if the party member has a scroll of [Animate Dead](../spells/level-3/animate-dead.md))*
 - [ARCANA] You need to focus your power - make it a sharpened point, like the tip of an arrow. (DC 18)
 - [ARCANA] The spell you're looking for is 'Raise Undead'. This is how you do it... (DC 10)
 - [SCHOOL OF NECROMANCY] [STRENGTH] You wish to raise the dead? Allow me to teach you, curious child... (DC 10)
@@ -146,19 +146,19 @@ Nina stands by her brother's grave, and is trying to resurrect him. When approac
 - [PERSUASION] Your brother deserves to rest in peace - let him. (DC 15)
 - [MONK] [PERSUASION] Your brother's soul is at rest - it is not fair to disturb it. Make peace with your dead, child. (DC 15)
 
-Successfully helping her to raise her brother summons two [Greater Zombies](https://bg3.wiki/wiki/Greater_Zombie), three [Zombies](https://bg3.wiki/wiki/Zombie), two [Skeletons](https://bg3.wiki/wiki/Skeleton_(creature)) and a unique [Death Shepherd](https://bg3.wiki/wiki/Death_Shepherd) named [Garret Dortmell](https://bg3.wiki/wiki/Garret_Dortmell). Aside from each undead providing individual XP rewards, completing the battle awards 1890 experience.
+Successfully helping her to raise her brother summons two [Greater Zombies](greater-zombie.md), three [Zombies](../races/zombie.md), two [Skeletons](skeleton-creature.md) and a unique [Death Shepherd](death-shepherd.md) named [Garret Dortmell](garret-dortmell.md). Aside from each undead providing individual XP rewards, completing the battle awards 1890 experience.
 
 Both dissuading and encouraging her to raise her brother from the dead awards the following inspiration:
 
-- [What Remains of the Dead](https://bg3.wiki/wiki/Acolyte#What_Remains_of_the_Dead) ([Acolyte](https://bg3.wiki/wiki/Acolyte) background)
-- [Good Intentions](https://bg3.wiki/wiki/Urchin#Good_Intentions) ([Urchin](https://bg3.wiki/wiki/Urchin) background)
+- [What Remains of the Dead](../backgrounds/acolyte.md) ([Acolyte](../backgrounds/acolyte.md) background)
+- [Good Intentions](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background)
 
-Alternatively, it is also possible to persuade her to let her brother rest in peace, after which the party can tell Mortarch [Gracie Scyre](https://bg3.wiki/wiki/Gracie_Scyre) about the young girl's acts of necromancy. This triggers a cutscene where the Mortarch offers to help honour Nina's brother and bring her peace. Reporting Nina, however, locks the party out of gaining any of the aforementioned inspirations.
+Alternatively, it is also possible to persuade her to let her brother rest in peace, after which the party can tell Mortarch [Gracie Scyre](gracie-scyre.md) about the young girl's acts of necromancy. This triggers a cutscene where the Mortarch offers to help honour Nina's brother and bring her peace. Reporting Nina, however, locks the party out of gaining any of the aforementioned inspirations.
 
 Either option awards 2970 experience in tactician difficulty.[3][*verify*]
 
 ## Notes and references
 
-1. ↑ According to the dialogue files, Garret was killed by [Dolor](https://bg3.wiki/wiki/Dolor).
+1. ↑ According to the dialogue files, Garret was killed by [Dolor](dolor.md).
 2. ↑ Dialogue file: [Act3/LowerCity/LOW_KurwinCoffin_KidNecromancer](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_KurwinCoffin_KidNecromancer.html)
-3. ↑ The party must wait a couple of turns so that Garret can spawn more undead on top and bottom areas of the cemetery (three [Zombies](https://bg3.wiki/wiki/Zombie), three [Skeletons](https://bg3.wiki/wiki/Skeleton_(creature)) and 1 [Greater Zombie](https://bg3.wiki/wiki/Greater_Zombie) per area.)
+3. ↑ The party must wait a couple of turns so that Garret can spawn more undead on top and bottom areas of the cemetery (three [Zombies](../races/zombie.md), three [Skeletons](skeleton-creature.md) and 1 [Greater Zombie](greater-zombie.md) per area.)

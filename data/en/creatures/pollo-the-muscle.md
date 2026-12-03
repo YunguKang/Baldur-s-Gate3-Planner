@@ -33,15 +33,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -49,11 +49,11 @@ Male
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Battle Master](https://bg3.wiki/wiki/Battle_Master)
+[Battle Master](../classes/subclasses/battle-master.md)
 
 - Balanced
 - Explorer
@@ -115,13 +115,13 @@ Male
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Duelling**](https://bg3.wiki/wiki/Duelling)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
-- [**Improved Combat Superiority**](https://bg3.wiki/wiki/Improved_Combat_Superiority)The size of your [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) increases to a d10
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Duelling**](../features/passive/duelling.md)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
+- [**Improved Combat Superiority**](../features/passive/improved-combat-superiority.md)The size of your [Superiority Die](../features/other/superiority-die.md) increases to a d10
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -179,13 +179,13 @@ Male
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Duelling**](https://bg3.wiki/wiki/Duelling)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
-- [**Improved Combat Superiority**](https://bg3.wiki/wiki/Improved_Combat_Superiority)The size of your [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) increases to a d10
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Duelling**](../features/passive/duelling.md)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
+- [**Improved Combat Superiority**](../features/passive/improved-combat-superiority.md)The size of your [Superiority Die](../features/other/superiority-die.md) increases to a d10
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -243,13 +243,13 @@ Male
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Duelling**](https://bg3.wiki/wiki/Duelling)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
-- [**Improved Combat Superiority**](https://bg3.wiki/wiki/Improved_Combat_Superiority)The size of your [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) increases to a d10
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Duelling**](../features/passive/duelling.md)When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon.
+- [**Improved Combat Superiority**](../features/passive/improved-combat-superiority.md)The size of your [Superiority Die](../features/other/superiority-die.md) increases to a d10
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -273,71 +273,71 @@ Male
 
 `BG_Guard`
 
-**Pollo the Muscle** is a [high half-elf](https://bg3.wiki/wiki/High_half-elf) [fighter](https://bg3.wiki/wiki/Fighter) and ally of [Counsellor Florrick](https://bg3.wiki/wiki/Florrick). He is part of the retinue that confronts the party after [Wyll](https://bg3.wiki/wiki/Wyll) breaks his pact with [Mizora](https://bg3.wiki/wiki/Mizora).
+**Pollo the Muscle** is a [high half-elf](https://bg3.wiki/wiki/High_half-elf) [fighter](../classes/fighter.md) and ally of [Counsellor Florrick](florrick.md). He is part of the retinue that confronts the party after [Wyll](wyll.md) breaks his pact with [Mizora](mizora.md).
 
 ## Involvement
 
-After Wyll breaks his pact his Mizora during [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers) and forsakes his father, Mizora manipulates Counsellor Florrick (or her replacement, [Cordula Eltan](https://bg3.wiki/wiki/Cordula_Eltan)) into believing Wyll intentionally killed his father [Ulder Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard); this subsequently results in Pollo and the rest of the retinue under Florrick approaching and confronting the party the next time they are in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+After Wyll breaks his pact his Mizora during [The Blade of Frontiers](../quests/the-blade-of-frontiers.md) and forsakes his father, Mizora manipulates Counsellor Florrick (or her replacement, [Cordula Eltan](cordula-eltan.md)) into believing Wyll intentionally killed his father [Ulder Ravengard](ulder-ravengard.md); this subsequently results in Pollo and the rest of the retinue under Florrick approaching and confronting the party the next time they are in the [Lower City](../locations/lower-city.md).
 
-A party member can then convince Florrick (or Eltan) to stand down through dialogue checks, and receive the [The Legend of Ansur](https://bg3.wiki/wiki/The_Legend_of_Ansur). Failing any of the checks results or attacking the retinue turns Pollo and the rest of the retinue hostile.
+A party member can then convince Florrick (or Eltan) to stand down through dialogue checks, and receive the [The Legend of Ansur](../items/books/the-legend-of-ansur.md). Failing any of the checks results or attacking the retinue turns Pollo and the rest of the retinue hostile.
 
 ## Combat
 
 ### Attacks and actions
 
-[Action Surge](https://bg3.wiki/wiki/Action_Surge)
+[Action Surge](../features/actions/action-surge.md)
 
-Immediately gain an extra [Action](https://bg3.wiki/wiki/Resources#Action) to use this turn.
+Immediately gain an extra [Action](../core-rules/resources.md) to use this turn.
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die) – [Trident](https://bg3.wiki/wiki/Trident)
+[Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md) (Action + Superiority Die) – [Trident](../equipment/weapons/trident.md)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Trident](https://bg3.wiki/wiki/Trident)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Trident](../equipment/weapons/trident.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (Action + Superiority Die) – [Trident](https://bg3.wiki/wiki/Trident)
+[Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md) (Action + Superiority Die) – [Trident](../equipment/weapons/trident.md)
 
-Possibly [Frighten](https://bg3.wiki/wiki/Frightened) your target. They'll have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and be unable to move.
+Possibly [Frighten](../conditions/frightened.md) your target. They'll have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md) and be unable to move.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Pushing Attack (Melee)](https://bg3.wiki/wiki/Pushing_Attack_(Melee)) (Action + Superiority Die) – [Trident](https://bg3.wiki/wiki/Trident)
+[Pushing Attack (Melee)](../features/actions/pushing-attack-melee.md) (Action + Superiority Die) – [Trident](../equipment/weapons/trident.md)
 
-Spend a superiority die to deal an additional 1d8 [Physical](https://bg3.wiki/wiki/Physical) damage and possibly push the target back 4.5 m (15 ft).
+Spend a superiority die to deal an additional 1d8 [Physical](../core-rules/damage.md) damage and possibly push the target back 4.5 m (15 ft).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 - Pushes: 5 m (17 ft)
 
-[Trip Attack (Melee)](https://bg3.wiki/wiki/Trip_Attack_(Melee)) (Action + Superiority Die) – [Trident](https://bg3.wiki/wiki/Trident)
+[Trip Attack (Melee)](../features/actions/trip-attack-melee.md) (Action + Superiority Die) – [Trident](../equipment/weapons/trident.md)
 
-A powerful attack that possibly knocks the target [Prone](https://bg3.wiki/wiki/Prone).
+A powerful attack that possibly knocks the target [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
 ### Allies
 
-- [Cordula Eltan](https://bg3.wiki/wiki/Cordula_Eltan) or [Counsellor Florrick](https://bg3.wiki/wiki/Florrick)
-- [Wanda Tullermoor](https://bg3.wiki/wiki/Wanda_Tullermoor)
+- [Cordula Eltan](cordula-eltan.md) or [Counsellor Florrick](florrick.md)
+- [Wanda Tullermoor](wanda-tullermoor.md)
 
 ### Loot
 
-- [Half Plate Armour](https://bg3.wiki/wiki/Half_Plate_Armour)
-- [Shield](https://bg3.wiki/wiki/Shield_(item))
-- [Trident](https://bg3.wiki/wiki/Trident)
+- [Half Plate Armour](../equipment/armour/half-plate-armour.md)
+- [Shield](../equipment/shields/shield-item.md)
+- [Trident](../equipment/weapons/trident.md)
 
 ## Related quests
 
-- [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers)
+- [The Blade of Frontiers](../quests/the-blade-of-frontiers.md)

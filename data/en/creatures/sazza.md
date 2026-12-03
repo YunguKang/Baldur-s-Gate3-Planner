@@ -45,29 +45,29 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ### Hometown
 
-[Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp)
+[Goblin Camp](../locations/goblin-camp.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Brawler](https://bg3.wiki/wiki/Goblin_Brawler)
+[Goblin Brawler](goblin-brawler.md)
 
 - Balanced
 - Explorer
@@ -122,8 +122,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -173,8 +173,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -224,9 +224,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -276,9 +276,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -298,7 +298,7 @@ Female
 
 `EQP_Unarmed`
 
-**Sazza** is a goblin follower of the [Absolute](https://bg3.wiki/wiki/Absolute). She is in the [Makeshift Prison](https://bg3.wiki/wiki/Makeshift_Prison) in [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Sazza** is a goblin follower of the [Absolute](../unsorted/absolute.md). She is in the [Makeshift Prison](https://bg3.wiki/wiki/Makeshift_Prison) in [Emerald Grove](../locations/emerald-grove.md) during [Act One](../quests/acts/act-one.md).
 
 > “ I'm gonna bite the 'eads off yer kids. An' yer birdies. An' yer dogs! „
 
@@ -308,13 +308,13 @@ Female
 
 ### Act One
 
-> Main article: [Save the Goblin Sazza](https://bg3.wiki/wiki/Save_the_Goblin_Sazza)
+> Main article: [Save the Goblin Sazza](../quests/save-the-goblin-sazza.md)
 
-When the party first approach the [Makeshift Prison](https://bg3.wiki/wiki/Makeshift_Prison) through the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) gateway, they find Sazza being held at the point of a crossbow by [Arka](https://bg3.wiki/wiki/Arka), who seeks revenge for her dead brother [Kanon](https://bg3.wiki/wiki/Kanon). Arka's friend, [Memnos](https://bg3.wiki/wiki/Memnos), attempts to dissuade her from her vengeance. A party member can choose to help Sazza by talking her down or stepping in the path of Arka's crossbow; they can also let Sazza die by Arka's hands. If Sazza is attacked after Arka and Memnos leave,[*verify*] she can call for a guard who then react as if any other neutral character was attacked. If the party help Sazza and then speak with her, she offers to introduce them to a powerful healer, [Priestess Gut](https://bg3.wiki/wiki/Gut). Sazza then joins as a [temporary companion](https://bg3.wiki/wiki/Companions#Temporary_Companions) and must be escorted out of the Grove as part of the quest [Save the Goblin Sazza](https://bg3.wiki/wiki/Save_the_Goblin_Sazza).
+When the party first approach the [Makeshift Prison](https://bg3.wiki/wiki/Makeshift_Prison) through the [Emerald Grove](../locations/emerald-grove.md) gateway, they find Sazza being held at the point of a crossbow by [Arka](arka.md), who seeks revenge for her dead brother [Kanon](kanon.md). Arka's friend, [Memnos](memnos.md), attempts to dissuade her from her vengeance. A party member can choose to help Sazza by talking her down or stepping in the path of Arka's crossbow; they can also let Sazza die by Arka's hands. If Sazza is attacked after Arka and Memnos leave,[*verify*] she can call for a guard who then react as if any other neutral character was attacked. If the party help Sazza and then speak with her, she offers to introduce them to a powerful healer, [Priestess Gut](gut.md). Sazza then joins as a [temporary companion](../characters/companions.md) and must be escorted out of the Grove as part of the quest [Save the Goblin Sazza](../quests/save-the-goblin-sazza.md).
 
 ### Act Two
 
-If Sazza lives through [Act One](https://bg3.wiki/wiki/Act_One), she moves to the audience chamber of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and is awaiting judgement with several other Goblins for their failure to secure the Artefact. The party can decide whether she is freed or executed (with varying degrees of cruelty). If Sazza is freed at Moonrise Towers, an achievement is awarded.
+If Sazza lives through [Act One](../quests/acts/act-one.md), she moves to the audience chamber of [Moonrise Towers](../locations/moonrise-towers.md) and is awaiting judgement with several other Goblins for their failure to secure the Artefact. The party can decide whether she is freed or executed (with varying degrees of cruelty). If Sazza is freed at Moonrise Towers, an achievement is awarded.
 
 #### Free the goblins
 
@@ -344,23 +344,23 @@ If Sazza lives through [Act One](https://bg3.wiki/wiki/Act_One), she moves to th
 - [BARBARIAN] An animal shows its true strength only when cornered. Show me yours. *FIGHT.*
 - [DARK URGE] I will do this with my own hands, it always feels better.
 
-If Sazza is freed at Moonrise Towers, she and the other goblins flee from the area and are not heard from again. The party then note in a dialogue option that they likely fell to the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse_(condition)) without access to a [Moonlantern](https://bg3.wiki/wiki/Moonlantern).
+If Sazza is freed at Moonrise Towers, she and the other goblins flee from the area and are not heard from again. The party then note in a dialogue option that they likely fell to the [Shadow Curse](../conditions/shadow-curse-condition.md) without access to a [Moonlantern](../equipment/weapons/moonlantern.md).
 
 ### Epilogue
 
-However, if Sazza is spared, a [scrap of a letter](https://bg3.wiki/wiki/Parchment_from_Sazza) from her is in the [Chest of Grateful Words](https://bg3.wiki/wiki/Chest_of_Grateful_Words) in the [Epilogue](https://bg3.wiki/wiki/Epilogue). It says she has been wandering to find anyone still devoted to the Absolute (ignorant of her "goddess's" fall), and ended up in a cage, captured by *ornery cat people* (probably [Tabaxi](https://forgottenrealms.fandom.com/wiki/Tabaxi)). In her letter, Sazza asks the party to save her - again.
+However, if Sazza is spared, a [scrap of a letter](../items/books/parchment-from-sazza.md) from her is in the [Chest of Grateful Words](../items/other/chest-of-grateful-words.md) in the [Epilogue](../quests/acts/epilogue.md). It says she has been wandering to find anyone still devoted to the Absolute (ignorant of her "goddess's" fall), and ended up in a cage, captured by *ornery cat people* (probably [Tabaxi](https://forgottenrealms.fandom.com/wiki/Tabaxi)). In her letter, Sazza asks the party to save her - again.
 
 ## Companion approval and Inspirations
 
 ### Act One
 
-- Dealing with captive Sazza in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) prison:
+- Dealing with captive Sazza in the [Emerald Grove](../locations/emerald-grove.md) prison:
   - Allow Arka to shoot Sazza: +1 +1
   - Stand between Arka's crossbow and Sazza: +1
   - Stop Arka from shooting Sazza (successful intimidation or persuasion check): +1 -1 +1 -1 +1
 - Killing Sazza *after* getting Arka to leave her alone does not cause any companion approval changes.
 - Talking to Sazza while she is in the cage: *"Deal. I'll get you out of there."* +1 -1 -1
-- Diffusing the situation while Gale is present results in him offering the player character a conversation, where he recounts them with a similar situation in [Waterdeep](https://bg3.wiki/wiki/Waterdeep).
+- Diffusing the situation while Gale is present results in him offering the player character a conversation, where he recounts them with a similar situation in [Waterdeep](../locations/waterdeep.md).
 - Talking to Sazza after freeing her from her cage:
   - Select *"It's a deal, signed and struck"* or *"Follow me. I'll keep you safe"*: -1 -1 -1
 - In the Goblin camp:
@@ -377,27 +377,27 @@ However, if Sazza is spared, a [scrap of a letter](https://bg3.wiki/wiki/Parchme
 
 In Act One:
 
-- [Jailbreaker](https://bg3.wiki/wiki/Criminal#Jailbreaker) ([Criminal](https://bg3.wiki/wiki/Criminal) background) - for helping Sazza escape the Emerald Grove
+- [Jailbreaker](../backgrounds/criminal.md) ([Criminal](../backgrounds/criminal.md) background) - for helping Sazza escape the Emerald Grove
 
 In Act Two (these can be obtained with or without Sazza):
 
-- [A Velvet Glove](https://bg3.wiki/wiki/Noble#A_Velvet_Glove) ([Noble](https://bg3.wiki/wiki/Noble) background)– if the goblins are spared
-- [An Iron Fist](https://bg3.wiki/wiki/Noble#An_Iron_Fist) ([Noble](https://bg3.wiki/wiki/Noble) background) – if the goblins are killed by the party
-- [Clear Conscience](https://bg3.wiki/wiki/Charlatan#Clear_Conscience) ([Charlatan](https://bg3.wiki/wiki/Charlatan) background) – spared
-- [Newly Downtrodden](https://bg3.wiki/wiki/Urchin#Newly_Downtrodden) ([Urchin](https://bg3.wiki/wiki/Urchin) background) – spared
-- [Too Easy](https://bg3.wiki/wiki/Haunted_One#Too_Easy) ([Haunted One](https://bg3.wiki/wiki/Haunted_One) background) – killed
+- [A Velvet Glove](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background)– if the goblins are spared
+- [An Iron Fist](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background) – if the goblins are killed by the party
+- [Clear Conscience](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background) – spared
+- [Newly Downtrodden](../backgrounds/urchin.md) ([Urchin](../backgrounds/urchin.md) background) – spared
+- [Too Easy](../backgrounds/haunted-one.md) ([Haunted One](../backgrounds/haunted-one.md) background) – killed
 
 ## Related literature
 
-- [Parchment from Sazza](https://bg3.wiki/wiki/Parchment_from_Sazza)
+- [Parchment from Sazza](../items/books/parchment-from-sazza.md)
 
 ## Related quests
 
-- [Save the Goblin Sazza](https://bg3.wiki/wiki/Save_the_Goblin_Sazza)
+- [Save the Goblin Sazza](../quests/save-the-goblin-sazza.md)
 
 ## Speak with Dead
 
-Sazza can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Sazza can be spoken to with [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [2]
 
@@ -417,7 +417,7 @@ Sazza can be spoken to with [Speak with Dead](https://bg3.wiki/wiki/Speak_with_D
 
 - Can anyone in your tribe heal?
   -
-    - **Sazza**: ... priestess [Gut](https://bg3.wiki/wiki/Gut)... powerful...
+    - **Sazza**: ... priestess [Gut](gut.md)... powerful...
     - Where can i find this priestess Gut?
       -
         - **Sazza**: ... West... temple ruins...

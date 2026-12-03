@@ -44,19 +44,19 @@ Lockpick
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Rogue](https://bg3.wiki/wiki/Rogue)
+[Rogue](../classes/rogue.md)
 
 - Balanced
 - Explorer
@@ -234,7 +234,7 @@ Lockpick
 
 `WLD_CHA_BanditLockpick`
 
-**Mari** is one of the bandits raiding the [Overgrown Ruins](https://bg3.wiki/wiki/Overgrown_Ruins) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Mari** is one of the bandits raiding the [Overgrown Ruins](../locations/overgrown-ruins.md) in [Act One](../quests/acts/act-one.md).
 
 > “ I know when I've got a lock beaten and I didn't beat this one. „
 
@@ -244,59 +244,59 @@ Lockpick
 
 ### Act One
 
-Mari is in the [Refectory](https://bg3.wiki/wiki/Refectory) patrolling the antechmaber to the library, while [Cefrey](https://bg3.wiki/wiki/Cefrey), [Barton](https://bg3.wiki/wiki/Barton), [Haseid](https://bg3.wiki/wiki/Haseid), and [Torgga](https://bg3.wiki/wiki/Torgga) inspect the library for loot and [Andorn](https://bg3.wiki/wiki/Andorn) guards the Chapel Entrance. Mari is instantly hostile to the party. If spotted, Mari quickly flees the area to alert the other bandits.
+Mari is in the [Refectory](https://bg3.wiki/wiki/Refectory) patrolling the antechmaber to the library, while [Cefrey](cefrey.md), [Barton](barton.md), [Haseid](haseid.md), and [Torgga](torgga.md) inspect the library for loot and [Andorn](andorn.md) guards the Chapel Entrance. Mari is instantly hostile to the party. If spotted, Mari quickly flees the area to alert the other bandits.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Sneak Attack (Melee)](https://bg3.wiki/wiki/Sneak_Attack_(Melee)) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Sneak Attack (Melee)](../features/actions/sneak-attack-melee.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+Also works if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
-[Sneak Attack (Ranged)](https://bg3.wiki/wiki/Sneak_Attack_(Ranged)) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Sneak Attack (Ranged)](../features/actions/sneak-attack-ranged.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
-Deal an extra 1d6 damage to a foe you have [Advantage](https://bg3.wiki/wiki/Advantage) against.
+Deal an extra 1d6 damage to a foe you have [Advantage](../core-rules/advantage.md) against.
 
-You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+You can also use Sneak Attack if you have an ally within 1.5 m (5 ft) of the target and you don't have [Disadvantage](../core-rules/advantage.md).
 
 - Range: Normal weapon range
 - Recharge: Per turn
 
 ### Allies
 
-- [Barton](https://bg3.wiki/wiki/Barton)
-- [Cefrey](https://bg3.wiki/wiki/Cefrey)
-- [Haseid](https://bg3.wiki/wiki/Haseid)
-- [Torgga](https://bg3.wiki/wiki/Torgga)
+- [Barton](barton.md)
+- [Cefrey](cefrey.md)
+- [Haseid](haseid.md)
+- [Torgga](torgga.md)
 
 ### Loot
 
-- [Basic Poison](https://bg3.wiki/wiki/Basic_Poison)
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Gold](https://bg3.wiki/wiki/Gold)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
-- [Thieves' Tools](https://bg3.wiki/wiki/Thieves%27_Tools)
-- [Trap Disarm Toolkit](https://bg3.wiki/wiki/Trap_Disarm_Toolkit)
+- [Basic Poison](../items/consumables/basic-poison.md)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Gold](../items/other/gold.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Shortbow](../equipment/weapons/shortbow.md)
+- [Thieves' Tools](../items/consumables/thieves-tools.md)
+- [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md)
 
 ## Related quests
 
-- [Explore the Ruins](https://bg3.wiki/wiki/Explore_the_Ruins)
+- [Explore the Ruins](../quests/explore-the-ruins.md)

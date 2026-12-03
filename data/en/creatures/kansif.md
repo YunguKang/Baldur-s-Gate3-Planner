@@ -36,29 +36,29 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-orc](https://bg3.wiki/wiki/Half-orc)
+[Half-orc](../races/half-orc.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 ### Subclass
 
-[Evocation School](https://bg3.wiki/wiki/Evocation_School)
+[Evocation School](../classes/subclasses/evocation-school.md)
 
 - Balanced
 - Explorer
@@ -116,10 +116,10 @@ Male
 
 ## Features
 
-- [**Arcane Ashes**](https://bg3.wiki/wiki/Arcane_Ashes)Whenever you deal [Fire](https://bg3.wiki/wiki/Fire) damage, you gain 2 turns of [Heat](https://bg3.wiki/wiki/Heat_(condition)).
-- [**Dark Devotion**](https://bg3.wiki/wiki/Dark_Devotion)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sculpt Spells**](https://bg3.wiki/wiki/Sculpt_Spells)Allies automatically succeed Saving Throws against the user's spells.
+- [**Arcane Ashes**](../features/passive/arcane-ashes.md)Whenever you deal [Fire](../core-rules/damage-types/fire.md) damage, you gain 2 turns of [Heat](../conditions/heat.md).
+- [**Dark Devotion**](../features/passive/dark-devotion.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sculpt Spells**](../features/passive/sculpt-spells.md)Allies automatically succeed Saving Throws against the user's spells.
 
 ## Explorer Difficulty Stats
 
@@ -173,10 +173,10 @@ Male
 
 ## Features
 
-- [**Arcane Ashes**](https://bg3.wiki/wiki/Arcane_Ashes)Whenever you deal [Fire](https://bg3.wiki/wiki/Fire) damage, you gain 2 turns of [Heat](https://bg3.wiki/wiki/Heat_(condition)).
-- [**Dark Devotion**](https://bg3.wiki/wiki/Dark_Devotion)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sculpt Spells**](https://bg3.wiki/wiki/Sculpt_Spells)Allies automatically succeed Saving Throws against the user's spells.
+- [**Arcane Ashes**](../features/passive/arcane-ashes.md)Whenever you deal [Fire](../core-rules/damage-types/fire.md) damage, you gain 2 turns of [Heat](../conditions/heat.md).
+- [**Dark Devotion**](../features/passive/dark-devotion.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sculpt Spells**](../features/passive/sculpt-spells.md)Allies automatically succeed Saving Throws against the user's spells.
 
 ## Tactician Difficulty Stats
 
@@ -230,10 +230,10 @@ Male
 
 ## Features
 
-- [**Arcane Ashes**](https://bg3.wiki/wiki/Arcane_Ashes)Whenever you deal [Fire](https://bg3.wiki/wiki/Fire) damage, you gain 2 turns of [Heat](https://bg3.wiki/wiki/Heat_(condition)).
-- [**Dark Devotion**](https://bg3.wiki/wiki/Dark_Devotion)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against [Charmed](https://bg3.wiki/wiki/Charmed_(condition)) or [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sculpt Spells**](https://bg3.wiki/wiki/Sculpt_Spells)Allies automatically succeed Saving Throws against the user's spells.
+- [**Arcane Ashes**](../features/passive/arcane-ashes.md)Whenever you deal [Fire](../core-rules/damage-types/fire.md) damage, you gain 2 turns of [Heat](../conditions/heat.md).
+- [**Dark Devotion**](../features/passive/dark-devotion.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [Charmed](../conditions/charmed.md) or [Frightened](../conditions/frightened.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sculpt Spells**](../features/passive/sculpt-spells.md)Allies automatically succeed Saving Throws against the user's spells.
 
 ## Technical
 
@@ -257,7 +257,7 @@ Male
 
 `MOO_Cultist`
 
-**Kansif** is a stoic and devoted member of the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute) encountered in [Act Two](https://bg3.wiki/wiki/Act_Two).[1]
+**Kansif** is a stoic and devoted member of the [Cult of the Absolute](../unsorted/absolute.md) encountered in [Act Two](../quests/acts/act-two.md).[1]
 
 > “ Don't you believe the Absolute will protect you? Or is your faith waning? „
 
@@ -269,17 +269,17 @@ Male
 
 #### Follow the Convoy
 
-Kansif is initially in the outskirts of the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield), nearby the entrance from the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail). He is a short jog away from the entry point, idly waiting for the arrival of a [True Soul](https://bg3.wiki/wiki/True_Soul), and leading a small group of [Absolutists](https://bg3.wiki/wiki/Absolute) composed of fellow half-orc [Bedi](https://bg3.wiki/wiki/Bedi), and the goblins [Brawler Vez](https://bg3.wiki/wiki/Vez), [Warrior Gronag](https://bg3.wiki/wiki/Gronag), and [Sharp-Eye Lora](https://bg3.wiki/wiki/Lora_(goblin)).[2] }}
+Kansif is initially in the outskirts of the [Ruined Battlefield](../locations/ruined-battlefield.md), nearby the entrance from the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md). He is a short jog away from the entry point, idly waiting for the arrival of a [True Soul](../unsorted/absolute.md), and leading a small group of [Absolutists](../unsorted/absolute.md) composed of fellow half-orc [Bedi](bedi.md), and the goblins [Brawler Vez](vez.md), [Warrior Gronag](gronag.md), and [Sharp-Eye Lora](lora-goblin.md).[2] }}
 
-Speaking with Kansif has him remark on the player character being a True Soul, and grants the opportunity to initiate [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy) by playing the [Spider's Lyre](https://bg3.wiki/wiki/Spider%27s_Lyre), which summons [Kar'niss](https://bg3.wiki/wiki/Kar%27niss). The party can attack Kansif and the cultists, or follow the convoy to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).
+Speaking with Kansif has him remark on the player character being a True Soul, and grants the opportunity to initiate [Follow the Convoy](../quests/follow-the-convoy.md) by playing the [Spider's Lyre](../items/other/spiders-lyre.md), which summons [Kar'niss](karniss.md). The party can attack Kansif and the cultists, or follow the convoy to [Moonrise Towers](../locations/moonrise-towers.md).
 
 #### Ambush
 
-Following the cultists takes them and the party through the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield), where a nearby group of [Harpers](https://bg3.wiki/wiki/Harpers) lay in wait to ambush the convoy in an attempt to acquire Kar'niss' [Moonlantern](https://bg3.wiki/wiki/Moonlantern). The Harpers immediately attack the convoy on sight, but momentarily give the party a chance to change sides and attack Kansif and the other cultists, which advances [Seek Protection from the Shadow Curse](https://bg3.wiki/wiki/Seek_Protection_from_the_Shadow_Curse). Siding with Kansif allows the party to [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers), while siding with the Harpers leads to Kansif's death and has [Branthos](https://bg3.wiki/wiki/Branthos) refer the party to [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn).
+Following the cultists takes them and the party through the [Ruined Battlefield](../locations/ruined-battlefield.md), where a nearby group of [Harpers](../lore/harpers.md) lay in wait to ambush the convoy in an attempt to acquire Kar'niss' [Moonlantern](../equipment/weapons/moonlantern.md). The Harpers immediately attack the convoy on sight, but momentarily give the party a chance to change sides and attack Kansif and the other cultists, which advances [Seek Protection from the Shadow Curse](../quests/seek-protection-from-the-shadow-curse.md). Siding with Kansif allows the party to [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md), while siding with the Harpers leads to Kansif's death and has [Branthos](branthos.md) refer the party to [Last Light Inn](../locations/last-light-inn.md).
 
-Alternatively, if the party reach the Shadow-Cursed Lands through [Grymforge](https://bg3.wiki/wiki/Grymforge), the party can encounter Kansif and his convoy for the first time mid-transit, with or without a Harper escort. The party can either ambush the convoy and seize the [Moonlantern](https://bg3.wiki/wiki/Moonlantern) for themselves, let them pass, or convince Kar'niss to give them the Moonlantern. If they wait a little longer before attacking, Kar'niss slays Lora for venturing towards where the party and Harpers are hiding, to which Kansif calls for the drider to stop, to no avail.
+Alternatively, if the party reach the Shadow-Cursed Lands through [Grymforge](../locations/grymforge.md), the party can encounter Kansif and his convoy for the first time mid-transit, with or without a Harper escort. The party can either ambush the convoy and seize the [Moonlantern](../equipment/weapons/moonlantern.md) for themselves, let them pass, or convince Kar'niss to give them the Moonlantern. If they wait a little longer before attacking, Kar'niss slays Lora for venturing towards where the party and Harpers are hiding, to which Kansif calls for the drider to stop, to no avail.
 
-Convincing the cultists to part with the Moonlantern results in their walking into the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse), only to be found later in the center of [Reithwin](https://bg3.wiki/wiki/Reithwin) as [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)). They are automatically hostile to the party in this form and can only be fought.
+Convincing the cultists to part with the Moonlantern results in their walking into the [Shadow Curse](../lore/shadow-curse.md), only to be found later in the center of [Reithwin](https://bg3.wiki/wiki/Reithwin) as [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md). They are automatically hostile to the party in this form and can only be fought.
 
 #### Arriving at Moonrise Towers
 
@@ -289,60 +289,60 @@ If the party side with Kansif and he survives, Kansif arrives alongside the part
 
 ### Attacks and actions
 
-[Cloud of Daggers](https://bg3.wiki/wiki/Cloud_of_Daggers) (Action + Level 2 Spell Slot)
+[Cloud of Daggers](../spells/level-2/cloud-of-daggers.md) (Action + Level 2 Spell Slot)
 
 Conjure a cloud of spinning daggers that attack anyone inside.
 
 - Range: 18 m (60 ft)
 
-[Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) (Action + Level 1 Spell Slot)
+[Cure Wounds](../spells/level-1/cure-wounds.md) (Action + Level 1 Spell Slot)
 
 Heal a creature you can touch.
 
 - Melee: 1.5 m (5 ft)
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
 - Range: 18 m (60 ft)
 
-[Fireball](https://bg3.wiki/wiki/Fireball) (Action + Level 3 Spell Slot)
+[Fireball](../spells/level-3/fireball.md) (Action + Level 3 Spell Slot)
 
-Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity for 8d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity for 8d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 4 m (13 ft) Radius
 
 ### Allies
 
-- [Bedi](https://bg3.wiki/wiki/Bedi)
-- [Brawler Vez](https://bg3.wiki/wiki/Vez)
-- [Kar'niss](https://bg3.wiki/wiki/Kar%27niss)
-- [Sharp-Eye Lora](https://bg3.wiki/wiki/Lora_(goblin))
-- [Warrior Gronag](https://bg3.wiki/wiki/Gronag)
+- [Bedi](bedi.md)
+- [Brawler Vez](vez.md)
+- [Kar'niss](karniss.md)
+- [Sharp-Eye Lora](lora-goblin.md)
+- [Warrior Gronag](gronag.md)
 
 ### Loot
 
-- [Lantern](https://bg3.wiki/wiki/Lantern)
-- [Thermoarcanic Gloves](https://bg3.wiki/wiki/Thermoarcanic_Gloves)
+- [Lantern](../equipment/weapons/lantern.md)
+- [Thermoarcanic Gloves](../equipment/handwear/thermoarcanic-gloves.md)
 
 ## Related quests
 
-- [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy)
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Seek Protection from the Shadow Curse](https://bg3.wiki/wiki/Seek_Protection_from_the_Shadow_Curse)
+- [Follow the Convoy](../quests/follow-the-convoy.md)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Seek Protection from the Shadow Curse](../quests/seek-protection-from-the-shadow-curse.md)
 
 ## Notes
 
 - Kansif's portrait portrays him with lush, long hair, while his in-game model has short, shaved hair.
-- Devnotes denote Kansif as a solemn leader, and as a stoic, honourable [half-orc](https://bg3.wiki/wiki/Half-orc). This is in contrast to Bedi, who is said to be a relatively new recruit that does not guard his tongue well, and Vez, who is described as a mouthy female goblin.[4][5]
+- Devnotes denote Kansif as a solemn leader, and as a stoic, honourable [half-orc](../races/half-orc.md). This is in contrast to Bedi, who is said to be a relatively new recruit that does not guard his tongue well, and Vez, who is described as a mouthy female goblin.[4][5]
 
 ## Notes and references
 
 1. ↑ Kansif's portrait portrays him with lush, long hair, while his in-game model has short, shaved hair.
-2. ↑ Devnotes denote Kansif as a solemn leader, and as a stoic, honourable [half-orc](https://bg3.wiki/wiki/Half-orc). This is in contrast to Bedi, who is said to be a relatively new recruit that does not guard his tongue well, and Vez, who is described as a mouthy female goblin.<br>Devnotes:<br>*Kansif is the solemn leaderm, the other half orc is a relatively new recruit and doesn't guard his tongue too well.*<br>*Player approaches Kansif (a stoic, honourable male half-orc) and Brawler Vez (a mouthy female goblin) after clearing a checkpoint and entering their camp in the Shadowcurse.*
+2. ↑ Devnotes denote Kansif as a solemn leader, and as a stoic, honourable [half-orc](../races/half-orc.md). This is in contrast to Bedi, who is said to be a relatively new recruit that does not guard his tongue well, and Vez, who is described as a mouthy female goblin.<br>Devnotes:<br>*Kansif is the solemn leaderm, the other half orc is a relatively new recruit and doesn't guard his tongue too well.*<br>*Player approaches Kansif (a stoic, honourable male half-orc) and Brawler Vez (a mouthy female goblin) after clearing a checkpoint and entering their camp in the Shadowcurse.*
 3. ↑ *"Delivered, safe and sound. Don't forget us as you claw your way up the ranks, True Soul."*
 4. ↑ Devnotes:<br>*Kansif is the solemn leaderm, the other half orc is a relatively new recruit and doesn't guard his tongue too well.*
 5. ↑ Devnotes:<br>*Player approaches Kansif (a stoic, honourable male half-orc) and Brawler Vez (a mouthy female goblin) after clearing a checkpoint and entering their camp in the Shadowcurse.*

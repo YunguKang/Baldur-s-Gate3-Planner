@@ -87,8 +87,8 @@ wiki_categories:
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Great Wyrm's Scales**](https://bg3.wiki/wiki/Great_Wyrm's_Scales)All incoming damage is reduced by 2.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Great Wyrm's Scales**](../features/passive/great-wyrms-scales.md)All incoming damage is reduced by 2.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -136,7 +136,7 @@ wiki_categories:
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
@@ -184,8 +184,8 @@ wiki_categories:
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Greater Wyrm's Scales**](https://bg3.wiki/wiki/Greater_Wyrm's_Scales)All incoming damage is reduced by 4.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Greater Wyrm's Scales**](../features/passive/greater-wyrms-scales.md)All incoming damage is reduced by 4.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
@@ -210,5 +210,5 @@ Red dragons are distinguished by their very large size and wingspan, possibly th
 
 ## Red Dragon characters
 
-- [Qudenos](https://bg3.wiki/wiki/Qudenos)
-- [Dominated Red Dragon](https://bg3.wiki/wiki/Dominated_Red_Dragon)
+- [Qudenos](qudenos.md)
+- [Dominated Red Dragon](dominated-red-dragon.md)

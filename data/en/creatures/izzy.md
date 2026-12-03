@@ -39,15 +39,15 @@ Female
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -89,7 +89,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -127,7 +127,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -165,7 +165,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -181,7 +181,7 @@ Female
 
 `Human_Child`
 
-**Izzy** is a [human](https://bg3.wiki/wiki/Human) child. She is trying to sneak into the circus in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Izzy** is a [human](../races/human.md) child. She is trying to sneak into the circus in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ We're gonna see the mummy, the dryad, the djinni - everything! So don't even *think* about trying to stop us. „
 
@@ -191,7 +191,7 @@ Female
 
 ### Act Three
 
-Izzy is just outside the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) alongside [Mavus](https://bg3.wiki/wiki/Mavus). She can be overheard attempting to convince Mavus to sneak into the circus to see [Zara](https://bg3.wiki/wiki/Zara), [Zethino](https://bg3.wiki/wiki/Zethino), and [Akabi](https://bg3.wiki/wiki/Akabi). Mavus is reluctant, as his dad does not want him sneaking into the circus and he is afraid of being caught, however Izzy is determined.
+Izzy is just outside the [Circus of the Last Days](../locations/circus-of-the-last-days.md) alongside [Mavus](mavus.md). She can be overheard attempting to convince Mavus to sneak into the circus to see [Zara](zara.md), [Zethino](zethino.md), and [Akabi](akabi.md). Mavus is reluctant, as his dad does not want him sneaking into the circus and he is afraid of being caught, however Izzy is determined.
 
 ## Idle banter
 

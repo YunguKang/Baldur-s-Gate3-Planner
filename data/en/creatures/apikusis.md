@@ -37,7 +37,7 @@ Female
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ### Hometown
 
@@ -257,7 +257,7 @@ Female
 
 ### Act One
 
-Apikusis is in the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool), whispering to a bird named [Tingmiaq](https://bg3.wiki/wiki/Tingmiaq) and is apart from the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)). If passing a DC 10 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md), she reveals that she disagrees with [Kagha](kagha.md) and has just sent [Tingmiaq](https://bg3.wiki/wiki/Tingmiaq) to search for their [First Druid Halsin](halsin.md). If the party attack or harass the druids in any way, she does not join the party, and helps her companions instead. After completing [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha), Apikusis is concerned for Kagha and relieved that the party prevented her actions.
+Apikusis is in the [Sacred Pool](../locations/sacred-pool.md), whispering to a bird named [Tingmiaq](tingmiaq.md) and is apart from the [Rite of Thorns](../lore/rite-of-thorns-ritual.md). If passing a DC 10 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md), she reveals that she disagrees with [Kagha](kagha.md) and has just sent [Tingmiaq](tingmiaq.md) to search for their [First Druid Halsin](halsin.md). If the party attack or harass the druids in any way, she does not join the party, and helps her companions instead. After completing [Investigate Kagha](../quests/investigate-kagha.md), Apikusis is concerned for Kagha and relieved that the party prevented her actions.
 
 ## Combat
 

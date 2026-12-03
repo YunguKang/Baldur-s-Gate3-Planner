@@ -36,25 +36,25 @@ Male
 
 ### Faction
 
-[The Gur](https://bg3.wiki/wiki/Gur)
+[The Gur](../lore/gur.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -108,9 +108,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of Fury**](https://bg3.wiki/wiki/Scar_of_Fury)Score a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) when your health is lower than 40%.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of Fury**](../features/passive/scar-of-fury.md)Score a [Critical Hit](../core-rules/critical-hit.md) when your health is lower than 40%.
 
 ## Explorer Difficulty Stats
 
@@ -160,9 +160,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of Fury**](https://bg3.wiki/wiki/Scar_of_Fury)Score a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) when your health is lower than 40%.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of Fury**](../features/passive/scar-of-fury.md)Score a [Critical Hit](../core-rules/critical-hit.md) when your health is lower than 40%.
 
 ## Tactician Difficulty Stats
 
@@ -212,9 +212,9 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Scar of Fury**](https://bg3.wiki/wiki/Scar_of_Fury)Score a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) when your health is lower than 40%.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Scar of Fury**](../features/passive/scar-of-fury.md)Score a [Critical Hit](../core-rules/critical-hit.md) when your health is lower than 40%.
 
 ## Technical
 
@@ -238,7 +238,7 @@ Male
 
 `Wyr_GurHunter`
 
-**Pumler Grejit** is one of the [Gur](https://bg3.wiki/wiki/Gur), the [human](https://bg3.wiki/wiki/Human) nomadic tribe. He is in the [Gur Camp](https://bg3.wiki/wiki/Gur_Camp) in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act 3](https://bg3.wiki/wiki/Act_3).
+**Pumler Grejit** is one of the [Gur](../lore/gur.md), the [human](../races/human.md) nomadic tribe. He is in the [Gur Camp](../locations/gur-camp.md) in [Rivington](../locations/rivington.md) in [Act 3](https://bg3.wiki/wiki/Act_3).
 
 > “ We shed tears today, so we may shed blood tomorrow. „
 
@@ -248,46 +248,46 @@ Male
 
 ### Act Three
 
-Pumler Grejit is in the Gur Camp attending a funeral for the fallen from a recent offence on Cazador's palace. Pumler with his fellow Gur, all members of a group of monster hunters lead by [Ulma](https://bg3.wiki/wiki/Ulma), are looking for their children, who have been kidnapped by [Cazador's](https://bg3.wiki/wiki/Cazador_Szarr) spawns. The nomads have camped in Rivington, and are trying to mount a rescue or seek revenge.
+Pumler Grejit is in the Gur Camp attending a funeral for the fallen from a recent offence on Cazador's palace. Pumler with his fellow Gur, all members of a group of monster hunters lead by [Ulma](ulma.md), are looking for their children, who have been kidnapped by [Cazador's](cazador-szarr.md) spawns. The nomads have camped in Rivington, and are trying to mount a rescue or seek revenge.
 
 Ulma asks the party to help defeat Cazador and discover the fate of their abducted children.
 
-Once Cazador is defeated, Pumler along with Ulma and the other Gur move near the waypoint in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon). He attacks the party if the ritual held in the dungeons is completed.
+Once Cazador is defeated, Pumler along with Ulma and the other Gur move near the waypoint in [Cazador's Dungeon](../locations/cazadors-dungeon.md). He attacks the party if the ritual held in the dungeons is completed.
 
-If [Astarion](https://bg3.wiki/wiki/Astarion) was turned in to [Gandrel](https://bg3.wiki/wiki/Gandrel) in [Act One](https://bg3.wiki/wiki/Act_One) and kidnapped, then in [Act Three](https://bg3.wiki/wiki/Act_Three) Pumler and all of his fellow Gur (except Gandrel) are dead.
+If [Astarion](astarion.md) was turned in to [Gandrel](gandrel.md) in [Act One](../quests/acts/act-one.md) and kidnapped, then in [Act Three](../quests/acts/act-three.md) Pumler and all of his fellow Gur (except Gandrel) are dead.
 
 ## Combat
 
 ### Attacks and actions
 
-[Action Surge](https://bg3.wiki/wiki/Action_Surge)
+[Action Surge](../features/actions/action-surge.md)
 
-Immediately gain an extra [Action](https://bg3.wiki/wiki/Resources#Action) to use this turn.
+Immediately gain an extra [Action](../core-rules/resources.md) to use this turn.
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greatsword](https://bg3.wiki/wiki/Greatsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatsword](../equipment/weapons/greatsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Second Wind](https://bg3.wiki/wiki/Second_Wind) (Bonus Action)
+[Second Wind](../features/actions/second-wind.md) (Bonus Action)
 
-Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](../core-rules/hit-points.md).
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Loot
 
-- [Chain Mail](https://bg3.wiki/wiki/Chain_Mail)
-- [Greatsword](https://bg3.wiki/wiki/Greatsword)
+- [Chain Mail](../equipment/armour/chain-mail.md)
+- [Greatsword](../equipment/weapons/greatsword.md)
 
 ## Idle banter
 
-Pumler Grejit talks to Ulma and [Dominica Arsetz](https://bg3.wiki/wiki/Dominica_Arsetz) in the Gur Camp:
+Pumler Grejit talks to Ulma and [Dominica Arsetz](dominica-arsetz.md) in the Gur Camp:
 
 [1]
 
@@ -327,8 +327,8 @@ Pumler Grejit talks to Ulma and [Dominica Arsetz](https://bg3.wiki/wiki/Dominica
 
 ## Related quests
 
-- [Investigate Cazador's Palace](https://bg3.wiki/wiki/Investigate_Cazador%27s_Palace)
-- [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+- [Investigate Cazador's Palace](../quests/investigate-cazadors-palace.md)
+- [The Pale Elf](../quests/the-pale-elf.md)
 
 ## Notes and references
 

@@ -33,7 +33,7 @@ Female
 
 ### Hometown
 
-[Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town)
+[Reithwin Town](../locations/reithwin-town.md)
 
 ### Occupation
 
@@ -43,23 +43,23 @@ Bartender at the [Waning Moon](https://bg3.wiki/wiki/Waning_Moon)
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 
@@ -107,14 +107,14 @@ Bartender at the [Waning Moon](https://bg3.wiki/wiki/Waning_Moon)
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -134,9 +134,9 @@ Bartender at the [Waning Moon](https://bg3.wiki/wiki/Waning_Moon)
 
 `SCL_ServantOfTheRaven_Body`
 
-**Madeline** is a deceased dwarf whose corpse is on the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) at X: 125 Y: 106.
+**Madeline** is a deceased dwarf whose corpse is on the [Ruined Battlefield](../locations/ruined-battlefield.md) in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) at X: 125 Y: 106.
 
-> “ You didn't see it. Didn't see what the [Dark Justiciar](https://bg3.wiki/wiki/Dark_Justiciar) did. „
+> “ You didn't see it. Didn't see what the [Dark Justiciar](../races/dark-justiciar.md) did. „
 
 — Madeline
 
@@ -144,11 +144,11 @@ Bartender at the [Waning Moon](https://bg3.wiki/wiki/Waning_Moon)
 
 ### Act Two
 
-Madeline tended the bar at [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon) distillery many years ago, during the time when the army of [Dark Justiciars](https://bg3.wiki/wiki/Dark_Justiciar) led by [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) occupied the town.
+Madeline tended the bar at [The Waning Moon](../locations/the-waning-moon.md) distillery many years ago, during the time when the army of [Dark Justiciars](../races/dark-justiciar.md) led by [Ketheric Thorm](ketheric-thorm.md) occupied the town.
 
-When the party first approaches [He Who Was](https://bg3.wiki/wiki/He_Who_Was), he casts [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on her corpse to try interrogating her. This begins the quest [Punish the Wicked](https://bg3.wiki/wiki/Punish_the_Wicked).[1]
+When the party first approaches [He Who Was](he-who-was.md), he casts [Speak with Dead](../spells/level-3/speak-with-dead.md) on her corpse to try interrogating her. This begins the quest [Punish the Wicked](../quests/punish-the-wicked.md).[1]
 
-He Who Was is a [shadar-kai](https://bg3.wiki/wiki/Shadar-kai) who seeks the guilty, tormented, and anguished. He fittingly found Madeline, whose spirit remains in grief and regret over her actions while she was alive. Claiming that he is seeking justice for Madeline's crimes, He Who Was asks the party to retrieve [Madeline's Ledger](https://bg3.wiki/wiki/Madeline%27s_Ledger), which is under a loose plank behind the bar at The Waning Moon.
+He Who Was is a [shadar-kai](../races/shadar-kai.md) who seeks the guilty, tormented, and anguished. He fittingly found Madeline, whose spirit remains in grief and regret over her actions while she was alive. Claiming that he is seeking justice for Madeline's crimes, He Who Was asks the party to retrieve [Madeline's Ledger](../items/books/madelines-ledger.md), which is under a loose plank behind the bar at The Waning Moon.
 
 After the ledger is brought back, He Who Was channels Madeline's spirit once again, allowing a party member to question her this time. Madeline explains how she was to report any observed dissent against Ketheric and his army to Dark Justiciar Netasha. Fearing for her life, Madeline betrayed many of her friends and patrons to Netasha, who captured and killed them in horrific ways.
 
@@ -156,11 +156,11 @@ Madeline expresses grief and regret for what she did, believing herself beyond r
 
 ## Related literature
 
-- [Madeline's Ledger](https://bg3.wiki/wiki/Madeline%27s_Ledger) – located under some hidden planks in [The Waning Moon](https://bg3.wiki/wiki/The_Waning_Moon)
+- [Madeline's Ledger](../items/books/madelines-ledger.md) – located under some hidden planks in [The Waning Moon](../locations/the-waning-moon.md)
 
 ## Related quests
 
-- [Punish the Wicked](https://bg3.wiki/wiki/Punish_the_Wicked)
+- [Punish the Wicked](../quests/punish-the-wicked.md)
 
 ## Notes and references
 

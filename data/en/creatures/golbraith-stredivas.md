@@ -37,29 +37,29 @@ Unnamed son
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 ### Subclass
 
-[Evocation School](https://bg3.wiki/wiki/Evocation_School)
+[Evocation School](../classes/subclasses/evocation-school.md)
 
 - Balanced
 
@@ -115,11 +115,11 @@ Unnamed son
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sculpt Spells**](https://bg3.wiki/wiki/Sculpt_Spells)Allies automatically succeed Saving Throws against the user's spells.
-- [**Tough**](https://bg3.wiki/wiki/Tough)Your [hit point](https://bg3.wiki/wiki/Hit_point) maximum increases by 2 for every level you have gained.
-- [**War Caster: Concentration**](https://bg3.wiki/wiki/War_Caster:_Concentration)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) to maintain [Concentration](https://bg3.wiki/wiki/Concentration) on a spell.
-- [**War Caster: Opportunity Spell**](https://bg3.wiki/wiki/War_Caster:_Opportunity_Spell)You can also use a [reaction](https://bg3.wiki/wiki/Reaction) to cast [Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) at a target moving out of melee range.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sculpt Spells**](../features/passive/sculpt-spells.md)Allies automatically succeed Saving Throws against the user's spells.
+- [**Tough**](../features/passive/tough.md)Your [hit point](../core-rules/hit-points.md) maximum increases by 2 for every level you have gained.
+- [**War Caster: Concentration**](../features/passive/war-caster-concentration.md)You have [Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) to maintain [Concentration](../core-rules/concentration.md) on a spell.
+- [**War Caster: Opportunity Spell**](../features/passive/war-caster-opportunity-spell.md)You can also use a [reaction](../core-rules/resources.md) to cast [Shocking Grasp](../spells/level-0/shocking-grasp.md) at a target moving out of melee range.
 
 ## Technical
 
@@ -143,7 +143,7 @@ Unnamed son
 
 `None`
 
-**Golbraith Stredivas** is a [human](https://bg3.wiki/wiki/Human) who can be encountered on the first floor of [his house](https://bg3.wiki/wiki/Golbraith%27s_Cellar) in the [Lower City](https://bg3.wiki/wiki/Lower_City). He is loosely based on a fan of *Baldur's Gate 3*, who has been diagnosed with Alzheimer's.[1][2]
+**Golbraith Stredivas** is a [human](../races/human.md) who can be encountered on the first floor of [his house](../locations/golbraiths-cellar.md) in the [Lower City](../locations/lower-city.md). He is loosely based on a fan of *Baldur's Gate 3*, who has been diagnosed with Alzheimer's.[1][2]
 
 > “ Golbraith Stredivas - mind flayer hunter. My son is tracking one of the beasts as we speak. „
 
@@ -153,87 +153,87 @@ Unnamed son
 
 ### Act Three
 
-Golbraith can be encountered on the first floor of his home, a building north of the [Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid) at X: -148 Y: -60. He is a retired [mind flayer](https://bg3.wiki/wiki/Mind_flayer) hunter, and leading expert on mind flayers and counter-illithid strategies. He is currently dedicating his time to tracking those that have infiltrated the city, having passed the mantle and illithid-hunting responsibilities down to his son.
+Golbraith can be encountered on the first floor of his home, a building north of the [Blushing Mermaid](../locations/the-blushing-mermaid.md) at X: -148 Y: -60. He is a retired [mind flayer](../races/mind-flayer.md) hunter, and leading expert on mind flayers and counter-illithid strategies. He is currently dedicating his time to tracking those that have infiltrated the city, having passed the mantle and illithid-hunting responsibilities down to his son.
 
-If the player character reassures him that they know how to deal with mind flayers, he gives them a shield originally gifted to him by Abdel Adrian, [Abdel's Trusted Shield](https://bg3.wiki/wiki/Abdel%27s_Trusted_Shield).[3] However, if the party tells him *"You should be out there fighting- not hiding in here!"* Golbraith laments his inability to help his son (due to his age) and demands that the party leave his house.
+If the player character reassures him that they know how to deal with mind flayers, he gives them a shield originally gifted to him by Abdel Adrian, [Abdel's Trusted Shield](../equipment/shields/abdels-trusted-shield.md).[3] However, if the party tells him *"You should be out there fighting- not hiding in here!"* Golbraith laments his inability to help his son (due to his age) and demands that the party leave his house.
 
-There is also a locked chest on the first floor with some (not-detailed) correspondence between him and his son, and a book inside a chest in the heavily-trapped basement titled [Confidant of a Duke](https://bg3.wiki/wiki/Confidant_of_a_Duke), which recounts his first encounter with Abdel on the [Elfsong's](https://bg3.wiki/wiki/Elfsong_Tavern) terrace.
+There is also a locked chest on the first floor with some (not-detailed) correspondence between him and his son, and a book inside a chest in the heavily-trapped basement titled [Confidant of a Duke](../items/books/confidant-of-a-duke.md), which recounts his first encounter with Abdel on the [Elfsong's](../locations/elfsong-tavern.md) terrace.
 
-Golbraith's mail box also has a letter from [The Lodge](https://bg3.wiki/wiki/The_Lodge), asking for a consultation on illithids, and some fanmail from someone who used his techniques to best an illithid.
+Golbraith's mail box also has a letter from [The Lodge](../locations/the-lodge.md), asking for a consultation on illithids, and some fanmail from someone who used his techniques to best an illithid.
 
 ## Combat
 
 ### Attacks and actions
 
-[Blindness](https://bg3.wiki/wiki/Blindness) (Action + Level 2 Spell Slot)
+[Blindness](../spells/level-2/blindness.md) (Action + Level 2 Spell Slot)
 
-[Blind](https://bg3.wiki/wiki/Blindness_(condition)) a creature. [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against it have [Advantage](https://bg3.wiki/wiki/Advantage) and the foe attacks with [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+[Blind](../conditions/blindness-condition.md) a creature. [Attack Rolls](../core-rules/attacks.md) against it have [Advantage](../core-rules/advantage.md) and the foe attacks with [Disadvantage](../core-rules/advantage.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Cone of Cold](https://bg3.wiki/wiki/Cone_of_Cold) (Action + Level 5 Spell Slot)
+[Cone of Cold](../spells/level-5/cone-of-cold.md) (Action + Level 5 Spell Slot)
 
 Make a flurry of frost, crisp air, and condensed snow crystals erupt from your hands.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 9 m (30 ft) Cone
 
-[Conjure Elemental: Fire Elemental](https://bg3.wiki/wiki/Conjure_Elemental:_Fire_Elemental) (Action + Level 5 Spell Slot)
+[Conjure Elemental: Fire Elemental](../spells/level-5/conjure-elemental-fire-elemental.md) (Action + Level 5 Spell Slot)
 
-The fire elemental can use [Smouldering Touch](https://bg3.wiki/wiki/Smouldering_Touch), [Erupting Cinder](https://bg3.wiki/wiki/Erupting_Cinder), and can make your foes [Burn](https://bg3.wiki/wiki/Burning).
+The fire elemental can use [Smouldering Touch](../features/actions/smouldering-touch.md), [Erupting Cinder](../features/actions/erupting-cinder.md), and can make your foes [Burn](../conditions/burning.md).
 
 - Range: 18 m (60 ft)
 
-[Disintegrate](https://bg3.wiki/wiki/Disintegrate) (Action + Level 6 Spell Slot)
+[Disintegrate](../spells/level-6/disintegrate.md) (Action + Level 6 Spell Slot)
 
-If the target fails a Dexterity [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), and the spell reduces it to 0 hit points, it disintegrates into a crumbly ash.
+If the target fails a Dexterity [Saving Throw](../core-rules/saving-throws.md), and the spell reduces it to 0 hit points, it disintegrates into a crumbly ash.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Fireball](https://bg3.wiki/wiki/Fireball) (Action + Level 3 Spell Slot)
+[Fireball](../spells/level-3/fireball.md) (Action + Level 3 Spell Slot)
 
-Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity for 8d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity for 8d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 4 m (13 ft) Radius
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
-[Shield](https://bg3.wiki/wiki/Shield_(spell)) (Reaction + Level 1 Spell Slot)
+[Shield](../spells/level-1/shield-spell.md) (Reaction + Level 1 Spell Slot)
 
-When you are about to be hit by an enemy, use your [Reaction](https://bg3.wiki/wiki/Reaction) to increase your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 5. You also take no damage from [Magic Missile](https://bg3.wiki/wiki/Magic_Missile). These effects last until the start of your next turn.
+When you are about to be hit by an enemy, use your [Reaction](../core-rules/resources.md) to increase your [Armour Class](../core-rules/armour-class.md) by 5. You also take no damage from [Magic Missile](../spells/level-1/magic-missile.md). These effects last until the start of your next turn.
 
 - Range: Self
 
 ### Loot
 
-- [Abdel's Trusted Shield](https://bg3.wiki/wiki/Abdel%27s_Trusted_Shield)
-- [Elixir of Barkskin](https://bg3.wiki/wiki/Elixir_of_Barkskin)
-- [Golbraith's Hatch Key](https://bg3.wiki/wiki/Golbraith%27s_Hatch_Key)
+- [Abdel's Trusted Shield](../equipment/shields/abdels-trusted-shield.md)
+- [Elixir of Barkskin](../items/consumables/elixir-of-barkskin.md)
+- [Golbraith's Hatch Key](../items/other/golbraiths-hatch-key.md)
 
 ## Authored literature
 
-- [Bundle of Letters (book)](https://bg3.wiki/wiki/Bundle_of_Letters_(book))
-- [Confidant of a Duke](https://bg3.wiki/wiki/Confidant_of_a_Duke)
-- [On Psionic Manipulations and Countermeasures](https://bg3.wiki/wiki/On_Psionic_Manipulations_and_Countermeasures)
+- [Bundle of Letters (book)](../items/books/bundle-of-letters-book.md)
+- [Confidant of a Duke](../items/books/confidant-of-a-duke.md)
+- [On Psionic Manipulations and Countermeasures](../items/books/on-psionic-manipulations-and-countermeasures.md)
 
 ## Related literature
 
-- [Address Book](https://bg3.wiki/wiki/Address_Book)[4]
-- [Concerning the Future of Baldur's Gate](https://bg3.wiki/wiki/Concerning_the_Future_of_Baldur%27s_Gate)
-- [Letter of Thanks](https://bg3.wiki/wiki/Letter_of_Thanks)
+- [Address Book](../items/books/address-book.md)[4]
+- [Concerning the Future of Baldur's Gate](../items/books/concerning-the-future-of-baldurs-gate.md)
+- [Letter of Thanks](../items/books/letter-of-thanks.md)
 
 ## Notes and references
 
 1. ↑ Forum post: Solfaila (2020-10-26). [[Thanks Larian - Keep it up](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=717519)]. Larian Studios Forum. [[Archived](https://web.archive.org/web/20231126112916/https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=717519&Searchpage=1&Main=93481&Words=Solfalia)] from the original on 2023-11-26.
 2. ↑ Forum post: Solfaila (2023-09-03). [[Golbraith Stredivas - Thank you Larian](https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=890963)]. Larian Studios Forum. [[Archived](https://web.archive.org/web/20231126112736/https://forums.larian.com/ubbthreads.php?ubb=showflat&Number=890963)] from the original on 2023-11-26.
-3. ↑ Apparently, Golbraith was a friend of [Abdel Adrian](https://forgottenrealms.fandom.com/wiki/Abdel_Adrian), the canonical identity of Gorion's Ward, the main character of the previous installments of the *Baldur's Gate* series. Some details about this can be read about in the book [Confidant of a Duke](https://bg3.wiki/wiki/Confidant_of_a_Duke) found on a bookshelf beside Golbraith. However, neither Golbraith nor this shield appear in any previous games.
+3. ↑ Apparently, Golbraith was a friend of [Abdel Adrian](https://forgottenrealms.fandom.com/wiki/Abdel_Adrian), the canonical identity of Gorion's Ward, the main character of the previous installments of the *Baldur's Gate* series. Some details about this can be read about in the book [Confidant of a Duke](../items/books/confidant-of-a-duke.md) found on a bookshelf beside Golbraith. However, neither Golbraith nor this shield appear in any previous games.
 4. ↑ The Sword Coast Courier's address book mentions that **Havkelaag (of the Society of Brilliance) has a** 'philosophical objection' to postal service, and that letters should be addressed to Golbraith instead.

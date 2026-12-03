@@ -38,29 +38,29 @@ Male
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -114,10 +114,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -167,10 +167,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -220,10 +220,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -247,7 +247,7 @@ Male
 
 `HAV_Survivor`
 
-**Harper Olys** is an [Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling) [ranger](https://bg3.wiki/wiki/Ranger) and [Harper](https://bg3.wiki/wiki/Harper). If one of the original Harper allies is dead, he can take their place and help the party during the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers) and be a potential ally during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain).
+**Harper Olys** is an [Asmodeus tiefling](../races/tiefling.md) [ranger](../classes/ranger.md) and [Harper](https://bg3.wiki/wiki/Harper). If one of the original Harper allies is dead, he can take their place and help the party during the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md) and be a potential ally during [Confront the Elder Brain](../quests/confront-the-elder-brain.md).
 
 > “ Wish I'd used the latrine. Always need to, before a battle. „
 
@@ -259,25 +259,25 @@ Male
 
 #### Assault Moonrise Towers
 
-If [Isobel](https://bg3.wiki/wiki/Isobel) is saved at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), and if the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage to wage war against [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) at [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), Olys takes the place of one of the original Harper allies (either [Antony](https://bg3.wiki/wiki/Antony), [Essius](https://bg3.wiki/wiki/Essius), [Lymn](https://bg3.wiki/wiki/Lymn), or [Naysa](https://bg3.wiki/wiki/Naysa)) as a failsafe if one of them has been killed before the [Assault on Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers). Speaking with with Olys results in him nervously revealing that he wished he had used the latrine before going to battle.
+If [Isobel](isobel.md) is saved at the [Last Light Inn](../locations/last-light-inn.md), and if the [Nightsong](aylin.md) is freed from her cage to wage war against [Ketheric Thorm](ketheric-thorm.md) at [Moonrise Towers](../locations/moonrise-towers.md), Olys takes the place of one of the original Harper allies (either [Antony](antony.md), [Essius](essius.md), [Lymn](lymn.md), or [Naysa](naysa.md)) as a failsafe if one of them has been killed before the [Assault on Moonrise Towers](../quests/infiltrate-moonrise-towers.md). Speaking with with Olys results in him nervously revealing that he wished he had used the latrine before going to battle.
 
 If he survives the main battle, Olys guards the first floor of Moonrise Towers with the remaining Harpers. Talking with him again reveals his signs of nausea from seeing a tadpole crawl out of a corpse,[1] and he pleads with the party to finish the fight.[2][3][4]
 
 ### Act Three
 
-Provided Olys survives Moonrise Towers, he can be summoned as an ally through the [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) variant [Silver Harp Squadron](https://bg3.wiki/wiki/Silver_Harp_Squadron), if [The High Harper](https://bg3.wiki/wiki/The_High_Harper) is completed with [Minsc](https://bg3.wiki/wiki/Minsc) alive, and either Antony, Naysa, or Lymn is dead.
+Provided Olys survives Moonrise Towers, he can be summoned as an ally through the [Gather Your Allies](../features/actions/gather-your-allies-class-action.md) variant [Silver Harp Squadron](../features/actions/silver-harp-squadron.md), if [The High Harper](../quests/the-high-harper.md) is completed with [Minsc](minsc.md) alive, and either Antony, Naysa, or Lymn is dead.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -287,25 +287,25 @@ Make a ranged attack with your equipped weapon.
 
 ### Items (Act 3)
 
-- [Arrow of Lightning](https://bg3.wiki/wiki/Arrow_of_Lightning)[7]
+- [Arrow of Lightning](../items/consumables/arrow-of-lightning.md)[7]
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Longbow](https://bg3.wiki/wiki/Longbow)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Longbow](../equipment/weapons/longbow.md)
 
 ## Related quests
 
-- [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain)
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
+- [Confront the Elder Brain](../quests/confront-the-elder-brain.md)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
 
 ## Notes and references
 
 1. ↑ *"Gods above, the tadpoles. I think I saw one crawl out of a corpse."*
 2. ↑ *"Put an end to this. Please."*
 3. ↑ According to his dialogue's devnotes, Olys' squeasy and nervous behaviour is a sign of him being very much a "rookie".
-4. ↑ If killed during the Assault on Moonrise Towers, a replacement Harper failsafe (either [Grenywald](https://bg3.wiki/wiki/Grenywald) or [Lanni](https://bg3.wiki/wiki/Lanni)), or a generic Harper Archer will take his place as a [Silver Harp Squadron](https://bg3.wiki/wiki/Silver_Harp_Squadron) summon.
-5. ↑ Olys has four level 1 [spell slots](https://bg3.wiki/wiki/Spell_Slot), and two level 2 spell slots, despite having no spell to cast.
-6. ↑ Unlike the original Harper allies, who are unable to attack twice during a turn despite having the [Extra Attack](https://bg3.wiki/wiki/Extra_Attack) feature, Olys is not affected by this bug.
-7. ↑ When summoned during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain), Olys has an unlimited [Arrow of Lightning](https://bg3.wiki/wiki/Arrow_of_Lightning) supply to use.
+4. ↑ If killed during the Assault on Moonrise Towers, a replacement Harper failsafe (either [Grenywald](grenywald.md) or [Lanni](lanni.md)), or a generic Harper Archer will take his place as a [Silver Harp Squadron](../features/actions/silver-harp-squadron.md) summon.
+5. ↑ Olys has four level 1 [spell slots](../spells/spells.md), and two level 2 spell slots, despite having no spell to cast.
+6. ↑ Unlike the original Harper allies, who are unable to attack twice during a turn despite having the [Extra Attack](../features/passive/extra-attack.md) feature, Olys is not affected by this bug.
+7. ↑ When summoned during [Confront the Elder Brain](../quests/confront-the-elder-brain.md), Olys has an unlimited [Arrow of Lightning](../items/consumables/arrow-of-lightning.md) supply to use.

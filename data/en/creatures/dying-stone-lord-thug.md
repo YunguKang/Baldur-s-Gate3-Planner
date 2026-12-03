@@ -37,15 +37,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -103,12 +103,12 @@ Male
 
 ## Conditions
 
-- [**Gravely Wounded**](https://bg3.wiki/wiki/Gravely_Wounded)• This person cannot be healed or saved.
+- [**Gravely Wounded**](../conditions/gravely-wounded.md)• This person cannot be healed or saved.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -162,12 +162,12 @@ Male
 
 ## Conditions
 
-- [**Gravely Wounded**](https://bg3.wiki/wiki/Gravely_Wounded)• This person cannot be healed or saved.
+- [**Gravely Wounded**](../conditions/gravely-wounded.md)• This person cannot be healed or saved.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -221,12 +221,12 @@ Male
 
 ## Conditions
 
-- [**Gravely Wounded**](https://bg3.wiki/wiki/Gravely_Wounded)• This person cannot be healed or saved.
+- [**Gravely Wounded**](../conditions/gravely-wounded.md)• This person cannot be healed or saved.
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -246,21 +246,21 @@ Male
 
 `BG_Bandit`
 
-The **Dying Stone Lord Thug** is a [Human](https://bg3.wiki/wiki/Human) character who is a member of the [Stone Lord's](https://bg3.wiki/wiki/Stone_lord) crew in [Act Three](https://bg3.wiki/wiki/Act_Three).
+The **Dying Stone Lord Thug** is a [Human](../races/human.md) character who is a member of the [Stone Lord's](https://bg3.wiki/wiki/Stone_lord) crew in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-The Dying Stone Lord Thug is on the shore of the [River Chionthar](https://bg3.wiki/wiki/River_Chionthar), down the cliff and almost under the monumental bridge on which [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) is located at X: -141 Y: 73. He is sitting leaned against a low hedge with a knife deep in his guts. On approaching him, the party can speak to the Thug, but only to watch him inevitably die after a couple of phrases.
+The Dying Stone Lord Thug is on the shore of the [River Chionthar](../locations/river-chionthar.md), down the cliff and almost under the monumental bridge on which [Wyrm's Crossing](../locations/wyrms-crossing.md) is located at X: -141 Y: 73. He is sitting leaned against a low hedge with a knife deep in his guts. On approaching him, the party can speak to the Thug, but only to watch him inevitably die after a couple of phrases.
 
-However, the Dying Stone Lord Thug can be one of disguises that [Orin the Red](https://bg3.wiki/wiki/Orin) takes to mock and toy with the player character.[1] In this case, the dialogue with the Thug is longer and more meaningful. Throughout the dialogue, the player character has to roll a passive DC 20 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check). If succeeded, they feel that the dying thug for some reason seems to be reveling in his miserable [Gravely Wounded](https://bg3.wiki/wiki/Gravely_Wounded) condition.
+However, the Dying Stone Lord Thug can be one of disguises that [Orin the Red](orin.md) takes to mock and toy with the player character.[1] In this case, the dialogue with the Thug is longer and more meaningful. Throughout the dialogue, the player character has to roll a passive DC 20 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md). If succeeded, they feel that the dying thug for some reason seems to be reveling in his miserable [Gravely Wounded](../conditions/gravely-wounded.md) condition.
 
-As with other cases of her taking various disguises in [Rivington](https://bg3.wiki/wiki/Rivington), Orin tries to wheedle out from the player character any hint of shared understanding with her mindset, more so in case of playing as [The Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge) origin.
+As with other cases of her taking various disguises in [Rivington](../locations/rivington.md), Orin tries to wheedle out from the player character any hint of shared understanding with her mindset, more so in case of playing as [The Dark Urge](the-dark-urge-origin.md) origin.
 
 Whatever the player character chooses to say or to do, after three or four phrases Orin transforms to her true appearance and, after another couple of spiteful phrases, disappears.
 
-If the Thug is the first Orin's impersonation encountered in the current playthrough, this also grants the [Personal Relations](https://bg3.wiki/wiki/Haunted_One#Personal_Relations) inspiration to characters with the [Haunted One](https://bg3.wiki/wiki/Haunted_One) background.
+If the Thug is the first Orin's impersonation encountered in the current playthrough, this also grants the [Personal Relations](../backgrounds/haunted-one.md) inspiration to characters with the [Haunted One](../backgrounds/haunted-one.md) background.
 
 ## Notes and references
 

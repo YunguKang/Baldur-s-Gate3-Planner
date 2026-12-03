@@ -36,15 +36,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -210,7 +210,7 @@ Female
 
 `DEN_RaidAdventurer`
 
-**Remira** is a human adventurer travelling with [Aradin](https://bg3.wiki/wiki/Aradin_Beno) and [Barth](https://bg3.wiki/wiki/Barth) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Remira** is a human adventurer travelling with [Aradin](aradin-beno.md) and [Barth](barth.md) in [Act One](../quests/acts/act-one.md).
 
 > “ We're packing up and I'd advise you do the same. Seems our kind ain't welcome here. „
 
@@ -220,17 +220,17 @@ Female
 
 ### Act One
 
-Remira is one of the adventurers who is pursued by a pack of [Goblins](https://bg3.wiki/wiki/Goblins) to the entrance of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) at the beginning of Act One and is forced to defend his life with the help of the party. If she along with Aradin and Barth survives the battle, characters with [Soldier](https://bg3.wiki/wiki/Soldier) background are awarded with [No One Left Behind](https://bg3.wiki/wiki/Soldier#No_One_Left_Behind) inspiration.
+Remira is one of the adventurers who is pursued by a pack of [Goblins](../races/goblin.md) to the entrance of the [Emerald Grove](../locations/emerald-grove.md) at the beginning of Act One and is forced to defend his life with the help of the party. If she along with Aradin and Barth survives the battle, characters with [Soldier](../backgrounds/soldier.md) background are awarded with [No One Left Behind](../backgrounds/soldier.md) inspiration.
 
-If Remira survives the battle and remains in the Grove, she can be found in the [Hollow](https://bg3.wiki/wiki/Hollow) next to [Dammon's](https://bg3.wiki/wiki/Dammon) makeshift smithy, tending to a wound on her arm. When talking to her, the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) characters have a unique interaction:
+If Remira survives the battle and remains in the Grove, she can be found in the [Hollow](../locations/the-hollow.md) next to [Dammon's](dammon.md) makeshift smithy, tending to a wound on her arm. When talking to her, the [Dark Urge](the-dark-urge-origin.md) characters have a unique interaction:
 
 [1]
 
 - [DARK URGE] *Ogle the gash in her flesh.*
 
-Using this option grants them the inspiration [Indulge Thine Appetites](https://bg3.wiki/wiki/Haunted_One#Indulge_Thine_Appetites), if it was not earned earlier in the playthrough.
+Using this option grants them the inspiration [Indulge Thine Appetites](../backgrounds/haunted-one.md), if it was not earned earlier in the playthrough.
 
-She is regretful and frustrated that they left their companion [Liam](https://bg3.wiki/wiki/Liam) behind. She believes he is dead but takes solace that he died quickly.
+She is regretful and frustrated that they left their companion [Liam](liam.md) behind. She believes he is dead but takes solace that he died quickly.
 
 ## Companion approval
 
@@ -246,13 +246,13 @@ If Remira survives the goblin attack on the Grove and remains in the sanctuary, 
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Longbow](https://bg3.wiki/wiki/Longbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Longbow](../equipment/weapons/longbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -260,10 +260,10 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Longbow](https://bg3.wiki/wiki/Longbow)
-- [Rejection Letter](https://bg3.wiki/wiki/Rejection_Letter)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Longbow](../equipment/weapons/longbow.md)
+- [Rejection Letter](../items/books/rejection-letter.md)
 
 ## Idle banter
 

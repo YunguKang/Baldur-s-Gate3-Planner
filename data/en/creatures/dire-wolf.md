@@ -90,7 +90,7 @@ Large
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Large
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Tactician Difficulty Stats
 
@@ -190,7 +190,7 @@ Large
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Pack Tactics**](https://bg3.wiki/wiki/Pack_Tactics)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
+- [**Pack Tactics**](../features/passive/pack-tactics.md)Allies within 3 m (10 ft) have [Advantage](../core-rules/advantage.md) on attack rolls against enemies adjacent to you.
 
 ## Technical
 
@@ -212,7 +212,7 @@ A **Dire Wolf** is an oversized [wolf](../races/wolf.md) which can be found thro
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Dire_Wolf)) (Action)
+[Bite](../features/actions/bite-dire-wolf.md) (Action)
 
 Bite a target.
 
@@ -220,8 +220,8 @@ Bite a target.
 
 ## Known dire wolves
 
-- [Bloodfang](https://bg3.wiki/wiki/Bloodfang)
-- [D'hak](https://bg3.wiki/wiki/D'hak)
-- [Dire Wolf (wild shape)](https://bg3.wiki/wiki/Dire_Wolf_(wild_shape))
-- [Ur'uth](https://bg3.wiki/wiki/Ur'uth)
-- [Whitemist](https://bg3.wiki/wiki/Whitemist)
+- [Bloodfang](bloodfang.md)
+- [D'hak](dhak.md)
+- [Dire Wolf (wild shape)](dire-wolf-wild-shape.md)
+- [Ur'uth](uruth.md)
+- [Whitemist](whitemist.md)

@@ -29,15 +29,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 - Balanced
 - Explorer
@@ -83,8 +83,8 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 
 ## Explorer Difficulty Stats
 
@@ -126,8 +126,8 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 
 ## Tactician Difficulty Stats
 
@@ -169,33 +169,33 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 
-**Githyanki Gish'ra (melee)** are a [class-like](https://bg3.wiki/wiki/Class) archetype of [githyanki](https://bg3.wiki/wiki/Githyanki) [NPC](https://bg3.wiki/wiki/NPC) encountered throughout *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3),* based on the [Dexterity](https://bg3.wiki/wiki/Dexterity)-based [Way of the Open Hand](https://bg3.wiki/wiki/Way_of_the_Open_Hand) [Monk](https://bg3.wiki/wiki/Monk).
+**Githyanki Gish'ra (melee)** are a [class-like](../classes/classes.md) archetype of [githyanki](../races/githyanki.md) [NPC](../core-rules/non-player-characters.md) encountered throughout *[Baldur's Gate 3](../meta/baldurs-gate-3.md),* based on the [Dexterity](../core-rules/abilities/dexterity.md)-based [Way of the Open Hand](../classes/subclasses/way-of-the-open-hand.md) [Monk](../classes/monk.md).
 
 ## Involvement
 
-Gish'ra only appear during the attack on the Astral Prism in [Act Three](https://bg3.wiki/wiki/Act_Three).
+Gish'ra only appear during the attack on the Astral Prism in [Act Three](../quests/acts/act-three.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Flurry of Blows: Topple](https://bg3.wiki/wiki/Flurry_of_Blows:_Topple) (Bonus Action + Ki Point)
+[Flurry of Blows: Topple](../features/actions/flurry-of-blows-topple.md) (Bonus Action + Ki Point)
 
-Punch twice in quick succession and potentially knock the target [Prone](https://bg3.wiki/wiki/Prone).
+Punch twice in quick succession and potentially knock the target [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Step of the Wind: Dash](https://bg3.wiki/wiki/Step_of_the_Wind:_Dash) (Bonus Action + Ki Point)
+[Step of the Wind: Dash](../features/actions/step-of-the-wind-dash.md) (Bonus Action + Ki Point)
 
-Double your movement speed. Jump no longer requires a [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action).
+Double your movement speed. Jump no longer requires a [Bonus Action](../core-rules/resources.md).
 
 - Range: Self
 
-[Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike_(Monk)) (Bonus Action)
+[Unarmed Strike](../features/actions/unarmed-strike-monk.md) (Bonus Action)
 
 Swiftly strike an enemy as a bonus action.
 
@@ -203,10 +203,10 @@ Swiftly strike an enemy as a bonus action.
 
 ## Named melee Gish'ra
 
-- [Ghik'lir](https://bg3.wiki/wiki/Ghik%27lir)
-- [G'imre](https://bg3.wiki/wiki/G%27imre)
-- [K'i'lar](https://bg3.wiki/wiki/K%27i%27lar)
-- [Nyk](https://bg3.wiki/wiki/Nyk)
-- [Prelate Lir'i'c](https://bg3.wiki/wiki/Lir%27i%27c)
-- [Sh'ari](https://bg3.wiki/wiki/Sh%27ari)
-- [Zelrin](https://bg3.wiki/wiki/Zelrin)
+- [Ghik'lir](ghiklir.md)
+- [G'imre](gimre.md)
+- [K'i'lar](kilar.md)
+- [Nyk](nyk.md)
+- [Prelate Lir'i'c](liric.md)
+- [Sh'ari](shari.md)
+- [Zelrin](zelrin.md)

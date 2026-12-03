@@ -44,25 +44,25 @@ Female
 
 ### Faction
 
-[Anti-Hag Support Group](https://bg3.wiki/wiki/Anti-Hag_Support_Group) (Act Three)
+[Anti-Hag Support Group](../lore/anti-hag-support-group.md) (Act Three)
 
 ### Family
 
-[Connor Vinderblad](https://bg3.wiki/wiki/Connor_Vinderblad) (husband)<br>[Demir](https://bg3.wiki/wiki/Demir) (brother)<br>[Johl](https://bg3.wiki/wiki/Johl) (brother)
+[Connor Vinderblad](connor-vinderblad.md) (husband)<br>[Demir](demir.md) (brother)<br>[Johl](johl.md) (brother)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -250,7 +250,7 @@ Female
 
 `None`
 
-**Mayrina** is a human in [Act One](https://bg3.wiki/wiki/Act_One). She is the widow of [Connor Vinderblad](https://bg3.wiki/wiki/Connor_Vinderblad) and sister to [Demir](https://bg3.wiki/wiki/Demir) and [Johl](https://bg3.wiki/wiki/Johl).
+**Mayrina** is a human in [Act One](../quests/acts/act-one.md). She is the widow of [Connor Vinderblad](connor-vinderblad.md) and sister to [Demir](demir.md) and [Johl](johl.md).
 
 > “ Auntie Ethel, please. One more bite and this pie is gonna come back up to say hello. „
 
@@ -260,27 +260,27 @@ Female
 
 ### Act One
 
-Mayrina, who is inside the [Riverside Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse) within the [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands), seeks the help of [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) to resurrect her deceased husband Connor. She is the objective in [Save Mayrina](https://bg3.wiki/wiki/Save_Mayrina).
+Mayrina, who is inside the [Riverside Teahouse](../locations/sunlit-wetlands.md) within the [Sunlit Wetlands](../locations/sunlit-wetlands.md), seeks the help of [Auntie Ethel](auntie-ethel.md) to resurrect her deceased husband Connor. She is the objective in [Save Mayrina](../quests/save-mayrina.md).
 
-Upon entering the Riverside Teahouse, Auntie Ethel is force-feeding Mayrina a pie. Inquiring about her or mentioning the fate of her brothers upsets the hag. She then teleports Mayrina to the end of the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel). If the party wish to save Mayrina, they must defeat Ethel. After defeating her or making a deal, Mayrina is upset and reveals that she made a deal with the hag, who she believes would have traded her unborn child to resurrect her husband.
+Upon entering the Riverside Teahouse, Auntie Ethel is force-feeding Mayrina a pie. Inquiring about her or mentioning the fate of her brothers upsets the hag. She then teleports Mayrina to the end of the [Overgrown Tunnel](../locations/overgrown-tunnel.md). If the party wish to save Mayrina, they must defeat Ethel. After defeating her or making a deal, Mayrina is upset and reveals that she made a deal with the hag, who she believes would have traded her unborn child to resurrect her husband.
 
-If a party member uses [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) on the hag prior to talking with Mayrina, Ethel reveals she planned to eat Mayrina's baby. This unlocks a [Persuasion](https://bg3.wiki/wiki/Persuasion) option when speaking with Mayrina.
+If a party member uses [Speak with Dead](../spells/level-3/speak-with-dead.md) on the hag prior to talking with Mayrina, Ethel reveals she planned to eat Mayrina's baby. This unlocks a [Persuasion](../core-rules/skills/persuasion.md) option when speaking with Mayrina.
 
-Exploring the Hag's lair [Bitter Divorce](https://bg3.wiki/wiki/Bitter_Divorce) can be found. After leaving through the mushroom circle, Mayrina can be encountered again next to the casket containing Connor's body at X: -68 Y: 224. With Bitter Divorce in their inventory, it is possible to offer to try resurrecting Connor. The 'resurrection' results in Connor being returned as a [Zombie](https://bg3.wiki/wiki/Zombie_(Animate_Dead)) controlled by the wielder of Bitter Divorce. If the wand is given to Mayrina, she sets off with zombie Connor for [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Exploring the Hag's lair [Bitter Divorce](../items/other/bitter-divorce.md) can be found. After leaving through the mushroom circle, Mayrina can be encountered again next to the casket containing Connor's body at X: -68 Y: 224. With Bitter Divorce in their inventory, it is possible to offer to try resurrecting Connor. The 'resurrection' results in Connor being returned as a [Zombie](zombie-animate-dead.md) controlled by the wielder of Bitter Divorce. If the wand is given to Mayrina, she sets off with zombie Connor for [Baldur's Gate](../locations/baldurs-gate.md).
 
-Mayrina turns hostile if the party try to kill Connor or if a [cleric](https://bg3.wiki/wiki/Cleric) party member calls on their god to "smite the undead".
+Mayrina turns hostile if the party try to kill Connor or if a [cleric](../classes/cleric.md) party member calls on their god to "smite the undead".
 
 ### Act Three
 
-If Auntie Ethel was left with Mayrina in the Sunlit Wetlands or Ethel's deal was accepted and the hag took Mayrina with her, then Mayrina is nowhere to be found in Act Three. Otherwise Mayrina moves to [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) in the [Lower City](https://bg3.wiki/wiki/Lower_City) where she works with a group of [hag survivors](https://bg3.wiki/wiki/Anti-Hag_Support_Group) and is polymorphed into a sheep. She can be returned to her original form by casting [Remove Curse](https://bg3.wiki/wiki/Remove_Curse) on either her or the cursed doll that hovers about the room.
+If Auntie Ethel was left with Mayrina in the Sunlit Wetlands or Ethel's deal was accepted and the hag took Mayrina with her, then Mayrina is nowhere to be found in Act Three. Otherwise Mayrina moves to [Old Garlow's Place](../locations/old-garlows-place.md) in the [Lower City](../locations/lower-city.md) where she works with a group of [hag survivors](../lore/anti-hag-support-group.md) and is polymorphed into a sheep. She can be returned to her original form by casting [Remove Curse](../spells/level-3/remove-curse.md) on either her or the cursed doll that hovers about the room.
 
 Alternatively, the doll can be destroyed without killing Mayrina in the process. However, Mayrina takes 1 damage every time the doll is hit. She has 8 health while the doll has 30; it is recommended to destroy the doll in less than 8 hits or to heal Mayrina in time.
 
-Mayrina rewards the party upon completing [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors). If Connor traveled with her to Baldur's Gate, she can be convinced to finally bring him peace and snap [Bitter Divorce](https://bg3.wiki/wiki/Bitter_Divorce) in two.
+Mayrina rewards the party upon completing [Help the Hag Survivors](../quests/help-the-hag-survivors.md). If Connor traveled with her to Baldur's Gate, she can be convinced to finally bring him peace and snap [Bitter Divorce](../items/other/bitter-divorce.md) in two.
 
 ## Speak with Dead
 
-Mayrina's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead), with the exact options depending on various conditions:
+Mayrina's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md), with the exact options depending on various conditions:
 
 [1]
 
@@ -350,18 +350,18 @@ Mayrina's corpse can be communed with using [Speak with Dead](https://bg3.wiki/w
 
 ## Related literature
 
-- [Helm-Embossed Journal](https://bg3.wiki/wiki/Helm-Embossed_Journal)
-- [Hoof-Trodden Diary](https://bg3.wiki/wiki/Hoof-Trodden_Diary)
-- [How to Kill a Hag](https://bg3.wiki/wiki/How_to_Kill_a_Hag)
-- [Letter from Mayrina](https://bg3.wiki/wiki/Letter_from_Mayrina)
-- [Letter from Mayrina (Epilogue)](https://bg3.wiki/wiki/Letter_from_Mayrina_(Epilogue))
-- [Report on Old Garlow's](https://bg3.wiki/wiki/Report_on_Old_Garlow%27s)
-- [Request to Join the Hag Survivors](https://bg3.wiki/wiki/Request_to_Join_the_Hag_Survivors)
+- [Helm-Embossed Journal](../items/books/helm-embossed-journal.md)
+- [Hoof-Trodden Diary](../items/books/hoof-trodden-diary.md)
+- [How to Kill a Hag](../items/books/how-to-kill-a-hag.md)
+- [Letter from Mayrina](../items/books/letter-from-mayrina.md)
+- [Letter from Mayrina (Epilogue)](../items/books/letter-from-mayrina-epilogue.md)
+- [Report on Old Garlow's](../items/books/report-on-old-garlows.md)
+- [Request to Join the Hag Survivors](../items/books/request-to-join-the-hag-survivors.md)
 
 ## Related quests
 
-- [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors)
-- [Save Mayrina](https://bg3.wiki/wiki/Save_Mayrina)
+- [Help the Hag Survivors](../quests/help-the-hag-survivors.md)
+- [Save Mayrina](../quests/save-mayrina.md)
 
 ## Notes and references
 

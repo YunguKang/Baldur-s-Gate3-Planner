@@ -31,19 +31,19 @@ Female
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Tactician
@@ -92,11 +92,11 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -142,11 +142,11 @@ Female
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -170,15 +170,15 @@ Female
 
 `DEN_Refugee`
 
-**Buckle's** corpse is near the [Risen Road Toll House](https://bg3.wiki/wiki/Risen_Road#Toll_House) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Buckle's** corpse is near the [Risen Road Toll House](../locations/the-risen-road.md) during [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Buckle's corpse is on the bridge near the Toll House among several dead [Gnolls](https://bg3.wiki/wiki/Gnoll) at X: 73 Y: 548. She was part of [Anders'](https://bg3.wiki/wiki/Anders) group sent to kill [Karlach](https://bg3.wiki/wiki/Karlach). Although her living companions claim allegiance to [Tyr](https://bg3.wiki/wiki/Tyr), speaking with the corpse of the unnamed [Refugee](https://bg3.wiki/wiki/Refugee_(The_Risen_Road)) in the Toll House via [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) reveals their ruse.
+Buckle's corpse is on the bridge near the Toll House among several dead [Gnolls](../races/gnoll.md) at X: 73 Y: 548. She was part of [Anders'](anders.md) group sent to kill [Karlach](karlach.md). Although her living companions claim allegiance to [Tyr](tyr.md), speaking with the corpse of the unnamed [Refugee](refugee-the-risen-road.md) in the Toll House via [Speak with Dead](../spells/level-3/speak-with-dead.md) reveals their ruse.
 
 ## Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Shortbow](../equipment/weapons/shortbow.md)

@@ -33,21 +33,21 @@ Female
 
 ### Faction
 
-[Shadow Druids](https://bg3.wiki/wiki/Shadow_Druids)
+[Shadow Druids](../lore/shadow-druids.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -55,7 +55,7 @@ Female
 
 ### Class
 
-[Druid](https://bg3.wiki/wiki/Druid)
+[Druid](../classes/druid.md)
 
 - Balanced
 - Explorer
@@ -113,9 +113,9 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -169,9 +169,9 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -225,9 +225,9 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -247,13 +247,13 @@ Female
 
 `EQP_Shortbow_Dagger_Leather`
 
-**Pinta** is a halfling druid in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Pinta** is a halfling druid in the [Emerald Grove](../locations/emerald-grove.md) during [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Pinta is one of the [Shadow Druids](https://bg3.wiki/wiki/Shadow_Druids) conspiring with [Kagha](https://bg3.wiki/wiki/Kagha) to overtake the Emerald Grove in the name of their violent order. Pinta is in the [Inner Sanctum](https://bg3.wiki/wiki/Inner_Sanctum) with her fellow shadow druids [Olodan](https://bg3.wiki/wiki/Olodan) and [Wren](https://bg3.wiki/wiki/Wren), all of whom are [Wild Shaped](https://bg3.wiki/wiki/Wild_Shape) as rats. If the party interact with them using [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), they remain silent and non-threatening.
+Pinta is one of the [Shadow Druids](../lore/shadow-druids.md) conspiring with [Kagha](kagha.md) to overtake the Emerald Grove in the name of their violent order. Pinta is in the [Inner Sanctum](../locations/inner-sanctum.md) with her fellow shadow druids [Olodan](olodan.md) and [Wren](wren.md), all of whom are [Wild Shaped](../features/actions/wild-shape.md) as rats. If the party interact with them using [Speak with Animals](../spells/level-1/speak-with-animals.md), they remain silent and non-threatening.
 
 When enough evidence of Kagha's schemes are exposed, Olodan and her druids reveal themselves and admit to their plans. Regardless of whether persuading Kagha to turn on them or not, Pinta fights to the death alongside the Shadow Druids.
 
@@ -261,67 +261,67 @@ When enough evidence of Kagha's schemes are exposed, Olodan and her druids revea
 
 ### Attacks and actions
 
-[Cure Wounds](https://bg3.wiki/wiki/Cure_Wounds) (Action + Level 1 Spell Slot)
+[Cure Wounds](../spells/level-1/cure-wounds.md) (Action + Level 1 Spell Slot)
 
 Heal a creature you can touch.
 
 - Melee: 1.5 m (5 ft)
 
-[Hail of Thorns](https://bg3.wiki/wiki/Hail_of_Thorns) (Action + Bonus Action + Level 1 Spell Slot)
+[Hail of Thorns](../spells/level-1/hail-of-thorns.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Shoot a volley of thorns. The thorns deal weapon damage to the target and then explode. The explosion deals an additional 1d10 [Piercing](https://bg3.wiki/wiki/Piercing) damage to the target and surrounding creatures. On miss, the thorns still explode. On save, targets still take half damage from the explosion.
+Shoot a volley of thorns. The thorns deal weapon damage to the target and then explode. The explosion deals an additional 1d10 [Piercing](../core-rules/damage-types/piercing.md) damage to the target and surrounding creatures. On miss, the thorns still explode. On save, targets still take half damage from the explosion.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Lunar Mend](https://bg3.wiki/wiki/Lunar_Mend) (Bonus Action + Level 1 Spell Slot)
+[Lunar Mend](../features/actions/lunar-mend.md) (Bonus Action + Level 1 Spell Slot)
 
-Expend [spell slots](https://bg3.wiki/wiki/Spells#Spell_slots) to regain [Hit Points](https://bg3.wiki/wiki/Hit_Points) while wild shaped.
+Expend [spell slots](../spells/spells.md) to regain [Hit Points](../core-rules/hit-points.md) while wild shaped.
 
-You regain 1d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) per spell slot level.
+You regain 1d8 [Hit Points](../core-rules/hit-points.md) per spell slot level.
 
 - Range: Self
 
-[Multiattack (Shadow Druid)](https://bg3.wiki/wiki/Multiattack_(Shadow_Druid)) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Multiattack (Shadow Druid)](../features/actions/multiattack-shadow-druid.md) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make an additional ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Pin Down](https://bg3.wiki/wiki/Pin_Down) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Pin Down](../features/actions/pin-down.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
-Deal regular damage and reduce target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Deal regular damage and reduce target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Wild Shape: Wolf](https://bg3.wiki/wiki/Wild_Shape:_Wolf) (Action + Wild Shape Charge)
+[Wild Shape: Wolf](../features/actions/wild-shape-wolf.md) (Action + Wild Shape Charge)
 
-Assume the shape of a dire wolf that can [Incite](https://bg3.wiki/wiki/Inciting_Howl_(Wolf)) allies and [Distract](https://bg3.wiki/wiki/Exposing_Bite) enemies. The dire wolf has a starting health of 18 [hit points](https://bg3.wiki/wiki/Hit_points) that increase every two druid levels.
+Assume the shape of a dire wolf that can [Incite](../features/actions/inciting-howl-wolf.md) allies and [Distract](../features/actions/exposing-bite.md) enemies. The dire wolf has a starting health of 18 [hit points](../core-rules/hit-points.md) that increase every two druid levels.
 
-While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) scores.
+While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](../core-rules/abilities/intelligence.md), [Wisdom](../core-rules/abilities/wisdom.md), and [Charisma](../core-rules/abilities/charisma.md) scores.
 
-When your beast form drops to 0 [hit points](https://bg3.wiki/wiki/Hit_Points), you revert to your normal form.
+When your beast form drops to 0 [hit points](../core-rules/hit-points.md), you revert to your normal form.
 
 ### Allies
 
-- [Olodan](https://bg3.wiki/wiki/Olodan)
-- [Wren](https://bg3.wiki/wiki/Wren)
+- [Olodan](olodan.md)
+- [Wren](wren.md)
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Shortbow](../equipment/weapons/shortbow.md)
 
 ## Related quests
 
-- [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha)
+- [Investigate Kagha](../quests/investigate-kagha.md)

@@ -39,33 +39,33 @@ Female
 
 ### Family
 
-[Dolor](https://bg3.wiki/wiki/Dolor) (Son)
+[Dolor](dolor.md) (Son)
 
 ### Hometown
 
-[Rivington](https://bg3.wiki/wiki/Rivington)
+[Rivington](../locations/rivington.md)
 
 ### Occupation
 
-Courtesan at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
+Courtesan at [Sharess' Caress](../locations/sharess-caress.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 - Balanced
 - Tactician
@@ -122,10 +122,10 @@ Courtesan at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -179,10 +179,10 @@ Courtesan at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -206,38 +206,38 @@ Courtesan at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress)
 
 `None`
 
-**Ffion Goldgrind** is a dead [Dwarf](https://bg3.wiki/wiki/Dwarf) whose corpse is in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Ffion Goldgrind** is a dead [Dwarf](../races/dwarf.md) whose corpse is in [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Shameful to be killed by your own son. That honour should fall to a daughter. „
 
-— [Minthara](https://bg3.wiki/wiki/Minthara), on speaking to Ffion's corpse
+— [Minthara](minthara.md), on speaking to Ffion's corpse
 
 ## Overview
 
-A dominatrix of renown at [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress), Ffion went missing and the party is tasked with finding her in [Find the 'Stern Librarian' Ffion](https://bg3.wiki/wiki/Find_the_%27Stern_Librarian%27_Ffion).
+A dominatrix of renown at [Sharess' Caress](../locations/sharess-caress.md), Ffion went missing and the party is tasked with finding her in [Find the 'Stern Librarian' Ffion](../quests/find-the-stern-librarian-ffion.md).
 
 ## Involvement
 
-Ffion's corpse is hidden underneath the bed in the secret room of [Fraygo's Flophouse's](https://bg3.wiki/wiki/Fraygo%27s_Flophouse) attic. It can be found after inspecting the blood on the ground and passing a DC 10 [Investigation](https://bg3.wiki/wiki/Investigation) [Check](https://bg3.wiki/wiki/Ability_check), or destroying the bed.
+Ffion's corpse is hidden underneath the bed in the secret room of [Fraygo's Flophouse's](../locations/fraygos-flophouse.md) attic. It can be found after inspecting the blood on the ground and passing a DC 10 [Investigation](../core-rules/skills/investigation.md) [Check](../core-rules/abilities.md), or destroying the bed.
 
-Reading the pieces of literature found throughout the room reveals that her death is closely related to the [Open Hand Temple Murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders) and the [spree of murders in Baldur's Gate](https://bg3.wiki/wiki/Investigate_the_Murders). She was murdered by her own son [Dolor](https://bg3.wiki/wiki/Dolor), a [Cultist of Bhaal](https://bg3.wiki/wiki/Bhaal) who aims to become an Unholy Assassin.
+Reading the pieces of literature found throughout the room reveals that her death is closely related to the [Open Hand Temple Murders](../quests/solve-the-open-hand-temple-murders.md) and the [spree of murders in Baldur's Gate](../quests/investigate-the-murders.md). She was murdered by her own son [Dolor](dolor.md), a [Cultist of Bhaal](bhaal.md) who aims to become an Unholy Assassin.
 
 ## Loot
 
-- [Ffion's Key](https://bg3.wiki/wiki/Ffion%27s_Key) - Unlocks her belongings chest downstairs in the Flophouse
-- [To the Best of Wives and Mothers](https://bg3.wiki/wiki/To_the_Best_of_Wives_and_Mothers)
+- [Ffion's Key](../items/other/ffions-key.md) - Unlocks her belongings chest downstairs in the Flophouse
+- [To the Best of Wives and Mothers](../items/other/to-the-best-of-wives-and-mothers.md)
 
 ## Related quests
 
-- [Find the 'Stern Librarian' Ffion](https://bg3.wiki/wiki/Find_the_%27Stern_Librarian%27_Ffion)
-- [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal)
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
+- [Find the 'Stern Librarian' Ffion](../quests/find-the-stern-librarian-ffion.md)
+- [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md)
+- [Investigate the Murders](../quests/investigate-the-murders.md)
 
 ## Related literature
 
-- [Diary, 1492DR, Ffion Goldgrind](https://bg3.wiki/wiki/Diary,_1492DR,_Ffion_Goldgrind)
-- [Ffion's Journal](https://bg3.wiki/wiki/Ffion%27s_Journal)
-- [Rules of the Reading Room](https://bg3.wiki/wiki/Rules_of_the_Reading_Room)
+- [Diary, 1492DR, Ffion Goldgrind](../items/books/diary-1492dr-ffion-goldgrind.md)
+- [Ffion's Journal](../items/books/ffions-journal.md)
+- [Rules of the Reading Room](../items/books/rules-of-the-reading-room.md)
 
 ## Speak with Dead
 

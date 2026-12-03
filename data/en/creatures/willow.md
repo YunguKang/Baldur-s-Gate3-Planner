@@ -36,15 +36,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -86,7 +86,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -124,7 +124,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -162,7 +162,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -186,7 +186,7 @@ Female
 
 `BG_Child`
 
-**Willow** is a human child who can be encountered inside the [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) in [Lower City](https://bg3.wiki/wiki/Lower_City) of the [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), in [Act Three](https://bg3.wiki/wiki/Act_Three) of the game, while following through the quest [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys).
+**Willow** is a human child who can be encountered inside the [Felogyr's Fireworks](../locations/felogyrs-fireworks.md) in [Lower City](../locations/lower-city.md) of the [Baldur's Gate](../locations/baldurs-gate.md), in [Act Three](../quests/acts/act-three.md) of the game, while following through the quest [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md).
 
 > “ That smokepowder smell - it smells so **good**. „
 
@@ -196,10 +196,10 @@ Female
 
 ### Act Three
 
-Willow participates in the cutscene that triggers upon first speaking to [Avery Sonshal](https://bg3.wiki/wiki/Avery_Sonshal), the shopkeeper of the Felogyr's Fireworks. Avery checks the girl's knowledge of proper usage of fireworks. After Willow answers correctly, he also proclaims a warning about his establishment not being liable for any injuries caused by not following the rules.
+Willow participates in the cutscene that triggers upon first speaking to [Avery Sonshal](avery-sonshal.md), the shopkeeper of the Felogyr's Fireworks. Avery checks the girl's knowledge of proper usage of fireworks. After Willow answers correctly, he also proclaims a warning about his establishment not being liable for any injuries caused by not following the rules.
 
 While the party members remain in the fireworks shop, Willow might run outside and return back to the ground floor. If spoken with, she tells the party that she is charmed by the smell of the pyrotechnics.
 
 ## Related quests
 
-- [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys)
+- [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md)

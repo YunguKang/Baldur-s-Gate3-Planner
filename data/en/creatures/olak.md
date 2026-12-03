@@ -35,29 +35,29 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Warrior](https://bg3.wiki/wiki/Goblin_Warrior)
+[Goblin Warrior](goblin-warrior.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -112,8 +112,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -163,8 +163,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -214,9 +214,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -266,9 +266,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -292,9 +292,9 @@ Male
 
 `Humanoid_Ranger`
 
-**Sentinel Olak** is a goblin stationed at the [checkpoint](https://bg3.wiki/wiki/Goblin_Camp#Forest_road_checkpoint) just before the entrance to the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) during [Act One](https://bg3.wiki/wiki/Act_One). Olak and [Warrior Puce](https://bg3.wiki/wiki/Warrior_Puce) constantly argue with each other.
+**Sentinel Olak** is a goblin stationed at the [checkpoint](../locations/goblin-camp.md) just before the entrance to the [Goblin Camp](../locations/goblin-camp.md) during [Act One](../quests/acts/act-one.md). Olak and [Warrior Puce](https://bg3.wiki/wiki/Warrior_Puce) constantly argue with each other.
 
-Despite the title of sentinel, Olak shares the same stats as other goblin warriors, except for a higher [AC](https://bg3.wiki/wiki/Armour_Class) granted from a [Scrapwood Shield](https://bg3.wiki/wiki/Scrapwood_Shield).
+Despite the title of sentinel, Olak shares the same stats as other goblin warriors, except for a higher [AC](../core-rules/armour-class.md) granted from a [Scrapwood Shield](../equipment/shields/scrapwood-shield.md).
 
 > “ We're celebratin' a raid. No better time in camp than this. Get yourself a bit of fun before it dries up. „
 
@@ -304,7 +304,7 @@ Despite the title of sentinel, Olak shares the same stats as other goblin warrio
 
 ### Act One
 
-Sentinel Olak questions anyone who approaches the checkpoint and attacks those who appear to be trespassing. It is possible to avoid combat by by bringing [Sazza](https://bg3.wiki/wiki/Sazza), [disguising](https://bg3.wiki/wiki/Disguise_Self) as a [drow](https://bg3.wiki/wiki/Drow), using [Illithid Persuasion](https://bg3.wiki/wiki/Illithid_Persuasion), or passing an [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check).
+Sentinel Olak questions anyone who approaches the checkpoint and attacks those who appear to be trespassing. It is possible to avoid combat by by bringing [Sazza](sazza.md), [disguising](../spells/level-1/disguise-self.md) as a [drow](../races/drow.md), using [Illithid Persuasion](../features/illithid-powers/illithid-persuasion.md), or passing an [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md).
 
 [1]
 
@@ -318,7 +318,7 @@ Sentinel Olak questions anyone who approaches the checkpoint and attacks those w
 - [DETECT THOUGHTS] [WISDOM] *Read the goblin's mind.*
   - I'm a messenger - here to see Minthara.
 
-If the interacting party member attempts to gain entry to the Goblin Camp through a skill check other than Intimidation, or they fail a check, Olak asks them to smear [Worg](https://bg3.wiki/wiki/Worg) dung on their face to show their "war colours":
+If the interacting party member attempts to gain entry to the Goblin Camp through a skill check other than Intimidation, or they fail a check, Olak asks them to smear [Worg](worg.md) dung on their face to show their "war colours":
 
 [1]
 
@@ -330,34 +330,34 @@ If the interacting party member attempts to gain entry to the Goblin Camp throug
 - *Wink, gather the dung, and fling it at all four guards.*
 - [ATHLETICS] *Scoop up the warm dung and fling it at Olak's face.* (DC 10)
 
-Smearing worg dung on their face grants the [War Paint](https://bg3.wiki/wiki/War_Paint) condition to the talking party member. Olak then laughs and lets the party through. Passing the intimidation check grants access without the condition. Lastly, flinging the dung at Olak begins combat, with Olak being [Blinded](https://bg3.wiki/wiki/Blinded).
+Smearing worg dung on their face grants the [War Paint](../conditions/war-paint.md) condition to the talking party member. Olak then laughs and lets the party through. Passing the intimidation check grants access without the condition. Lastly, flinging the dung at Olak begins combat, with Olak being [Blinded](../conditions/blinded.md).
 
-Tricking Olak to get access into Goblin Camp is one of the ways to earn the inspiration [Very Important Parasite](https://bg3.wiki/wiki/Charlatan#Very_Important_Parasite) ([Charlatan](https://bg3.wiki/wiki/Charlatan) background). In order to obtain it, the interacting party member must successfully use [Deception](https://bg3.wiki/wiki/Deception), [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts), [Intimidation](https://bg3.wiki/wiki/Intimidation) (any such line *except* class-based for [Fighters](https://bg3.wiki/wiki/Fighter)), or must be [disguised](https://bg3.wiki/wiki/Disguise_Self) as a [Drow](https://bg3.wiki/wiki/Drow).[2] Using [Illithid Persuasion](https://bg3.wiki/wiki/Illithid_Persuasion) does not count. If the party did not earn this inspiration while talking to Olak, they can try and earn it when speaking to [Warrior Trinzas](https://bg3.wiki/wiki/Trinzas) in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum).
+Tricking Olak to get access into Goblin Camp is one of the ways to earn the inspiration [Very Important Parasite](../backgrounds/charlatan.md) ([Charlatan](../backgrounds/charlatan.md) background). In order to obtain it, the interacting party member must successfully use [Deception](../core-rules/skills/deception.md), [Detect Thoughts](../spells/level-2/detect-thoughts.md), [Intimidation](../core-rules/skills/intimidation.md) (any such line *except* class-based for [Fighters](../classes/fighter.md)), or must be [disguised](../spells/level-1/disguise-self.md) as a [Drow](../races/drow.md).[2] Using [Illithid Persuasion](../features/illithid-powers/illithid-persuasion.md) does not count. If the party did not earn this inspiration while talking to Olak, they can try and earn it when speaking to [Warrior Trinzas](trinzas.md) in the [Shattered Sanctum](../locations/shattered-sanctum.md).
 
 ### War Drum
 
-The [War Drum](https://bg3.wiki/wiki/War_Drum) is an interactive environmental object located on a high rock near Olak's outpost. It is the only such item in the whole camp (including those in the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum)) which can be played by any party member without goblins considering it a transgression immediately.
+The [War Drum](../meta/war-drum.md) is an interactive environmental object located on a high rock near Olak's outpost. It is the only such item in the whole camp (including those in the [Shattered Sanctum](../locations/shattered-sanctum.md)) which can be played by any party member without goblins considering it a transgression immediately.
 
-Interacting with the drum always prompts Olak's reaction, which differs depending on whether the party was allowed to enter the camp prior, and in case they were, of how exactly they got past the guard. Also, the result of the DC 10 [Performance](https://bg3.wiki/wiki/Performance) [Check](https://bg3.wiki/wiki/Ability_check), available when interacting with the drum, has its impact. *The full scheme of interactions with the drum and its consequences is on the [its](https://bg3.wiki/wiki/War_Drum) page.*
+Interacting with the drum always prompts Olak's reaction, which differs depending on whether the party was allowed to enter the camp prior, and in case they were, of how exactly they got past the guard. Also, the result of the DC 10 [Performance](../core-rules/skills/performance.md) [Check](../core-rules/abilities.md), available when interacting with the drum, has its impact. *The full scheme of interactions with the drum and its consequences is on the [its](../meta/war-drum.md) page.*
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Handaxe](https://bg3.wiki/wiki/Handaxe)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Handaxe](../equipment/weapons/handaxe.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (Action + Superiority Die) – [Handaxe](https://bg3.wiki/wiki/Handaxe)
+[Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md) (Action + Superiority Die) – [Handaxe](../equipment/weapons/handaxe.md)
 
-Possibly [Frighten](https://bg3.wiki/wiki/Frightened) your target. They'll have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and be unable to move.
+Possibly [Frighten](../conditions/frightened.md) your target. They'll have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md) and be unable to move.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone) (Action)
+[Throw Stone](../features/actions/throw-stone.md) (Action)
 
 Throws a sharp stone at a foe.
 
@@ -365,17 +365,17 @@ Throws a sharp stone at a foe.
 
 ### Loot
 
-- [Handaxe](https://bg3.wiki/wiki/Handaxe)
-- [Scrapwood Shield](https://bg3.wiki/wiki/Scrapwood_Shield)
+- [Handaxe](../equipment/weapons/handaxe.md)
+- [Scrapwood Shield](../equipment/shields/scrapwood-shield.md)
 
 ### Allies
 
-- [Klaw](https://bg3.wiki/wiki/Klaw)
-- [Sharp-Eye Snurd](https://bg3.wiki/wiki/Snurd)
-- [Small Klaw](https://bg3.wiki/wiki/Small_Klaw)
-- [Tracker Bal](https://bg3.wiki/wiki/Bal)
-- [Tracker Rindle](https://bg3.wiki/wiki/Rindle)
-- [Warrior Puce](https://bg3.wiki/wiki/Puce)
+- [Klaw](klaw.md)
+- [Sharp-Eye Snurd](snurd.md)
+- [Small Klaw](small-klaw.md)
+- [Tracker Bal](bal.md)
+- [Tracker Rindle](rindle.md)
+- [Warrior Puce](puce.md)
 
 ## Companion approval
 

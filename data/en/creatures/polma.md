@@ -36,7 +36,7 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
@@ -46,11 +46,11 @@ Female
 
 ### Type
 
-[Giant](https://bg3.wiki/wiki/Giant)
+[Giant](../races/giant.md)
 
 ### Race
 
-[Ogre](https://bg3.wiki/wiki/Ogre)
+[Ogre](../races/ogre.md)
 
 - Balanced
 - Explorer
@@ -108,10 +108,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -165,10 +165,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -222,10 +222,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre%27s_Mark)Damage is increased by 1d6.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -249,7 +249,7 @@ Female
 
 `Supplies_Camp_Pack`
 
-**Polma** guards the Priestess' chambers in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Polma** guards the Priestess' chambers in the [Goblin Camp](../locations/goblin-camp.md) during [Act One](../quests/acts/act-one.md).
 
 > “ You broke free? You die! „
 
@@ -259,11 +259,11 @@ Female
 
 ### Act One
 
-Polma guards [Priestess Gut's](https://bg3.wiki/wiki/Gut) chambers in the [Defiled Temple](https://bg3.wiki/wiki/Defiled_Temple). Convincing Polma to allow the party safe passage through the room requires a DC 22 [Ability Check](https://bg3.wiki/wiki/Ability_Check) of [Persuasion](https://bg3.wiki/wiki/Persuasion), [Intimidation](https://bg3.wiki/wiki/Intimidation), or [Deception](https://bg3.wiki/wiki/Deception).
+Polma guards [Priestess Gut's](gut.md) chambers in the [Defiled Temple](../locations/defiled-temple.md). Convincing Polma to allow the party safe passage through the room requires a DC 22 [Ability Check](../core-rules/abilities.md) of [Persuasion](../core-rules/skills/persuasion.md), [Intimidation](../core-rules/skills/intimidation.md), or [Deception](../core-rules/skills/deception.md).
 
-It is possible for the party to avoid combat by sneaking behind Polma during her patrols or using the rocky crevice shortcut in the storeroom, guarded by [Erna](https://bg3.wiki/wiki/Erna) and [Yerle](https://bg3.wiki/wiki/Yerle).
+It is possible for the party to avoid combat by sneaking behind Polma during her patrols or using the rocky crevice shortcut in the storeroom, guarded by [Erna](erna.md) and [Yerle](yerle.md).
 
-If the player character is captured by Gut, forced to [sleep](https://bg3.wiki/wiki/Sleeping), and fails to break free once captured, [Korrilla](https://bg3.wiki/wiki/Korrilla_Hearthflame) rescues the party and kills both Gut and Polma.
+If the player character is captured by Gut, forced to [sleep](../conditions/sleeping.md), and fails to break free once captured, [Korrilla](korrilla-hearthflame.md) rescues the party and kills both Gut and Polma.
 
 Even if the whole Goblin Camp turns hostile, Polma remains non-hostile so long as the above ability check is passed.
 
@@ -271,33 +271,33 @@ Even if the whole Goblin Camp turns hostile, Polma remains non-hostile so long a
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Gnarled Tree Branch](https://bg3.wiki/wiki/Gnarled_Tree_Branch)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Gnarled Tree Branch](../equipment/weapons/gnarled-tree-branch.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Slam](https://bg3.wiki/wiki/Slam_(Ogre)) (Action)
+[Slam](../features/actions/slam-ogre.md) (Action)
 
-Hit a target and possibly knock it [Prone](https://bg3.wiki/wiki/Prone).
+Hit a target and possibly knock it [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 - Pushes: 2 m (7 ft)
 
-[Throw Stone](https://bg3.wiki/wiki/Throw_Stone_(Ogre)) (Action)
+[Throw Stone](../features/actions/throw-stone-ogre.md) (Action)
 
 Throws a sharp stone at a foe.
 
 - Range: 18 m (60 ft)
 - Pushes: 1 m (3 ft)
 
-[Polma's Wrath](https://bg3.wiki/wiki/Polma%27s_Wrath)
+[Polma's Wrath](../features/actions/polmas-wrath.md)
 
-Increase [Strength](https://bg3.wiki/wiki/Strength) by 4, while [Armour Class](https://bg3.wiki/wiki/Armour_Class) is reduced by 2.
+Increase [Strength](../core-rules/abilities/strength.md) by 4, while [Armour Class](../core-rules/armour-class.md) is reduced by 2.
 
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
 ### Loot
 
-- [Supply Pack](https://bg3.wiki/wiki/Supply_Pack)
+- [Supply Pack](../items/consumables/supply-pack.md)

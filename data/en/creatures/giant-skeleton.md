@@ -31,15 +31,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -85,10 +85,10 @@ wiki_categories:
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -130,10 +130,10 @@ wiki_categories:
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -175,22 +175,22 @@ wiki_categories:
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
-**Giant Skeleton** is an [undead](https://bg3.wiki/wiki/Undead) creature in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). Two of them can be summoned with [Retinue of the Vampire Lord](https://bg3.wiki/wiki/Retinue_of_the_Vampire_Lord) at [High Hall](https://bg3.wiki/wiki/High_Hall).
+**Giant Skeleton** is an [undead](../races/undead.md) creature in [Baldur's Gate 3](../meta/baldurs-gate-3.md). Two of them can be summoned with [Retinue of the Vampire Lord](../features/actions/retinue-of-the-vampire-lord.md) at [High Hall](../locations/high-hall.md).
 
 ## About Giant Skeletons
 
-Giant Skeletons can only be encountered if the party let [Astarion](https://bg3.wiki/wiki/Astarion) ascend and use [Retinue of the Vampire Lord](https://bg3.wiki/wiki/Retinue_of_the_Vampire_Lord) when reaching [High Hall](https://bg3.wiki/wiki/High_Hall). They are weak melee fighters but can be useful at tanking some damage and attacks thanks to their high [Armour Class](https://bg3.wiki/wiki/Armour_Class) and hitpoints.
+Giant Skeletons can only be encountered if the party let [Astarion](astarion.md) ascend and use [Retinue of the Vampire Lord](../features/actions/retinue-of-the-vampire-lord.md) when reaching [High Hall](../locations/high-hall.md). They are weak melee fighters but can be useful at tanking some damage and attacks thanks to their high [Armour Class](../core-rules/armour-class.md) and hitpoints.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greatclub](https://bg3.wiki/wiki/Greatclub)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatclub](../equipment/weapons/greatclub.md)
 
 Make a melee attack with your equipped weapon.
 

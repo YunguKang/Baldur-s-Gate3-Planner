@@ -20,50 +20,50 @@ wiki_categories:
 
 ### Family
 
-[Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) (husband)<br>[Isobel Thorm](https://bg3.wiki/wiki/Isobel) (daughter)
+[Ketheric Thorm](ketheric-thorm.md) (husband)<br>[Isobel Thorm](isobel.md) (daughter)
 
 ### Hometown
 
-[Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers)<br>[Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town) (former)
+[Moonrise Towers](../locations/moonrise-towers.md)<br>[Reithwin Town](../locations/reithwin-town.md) (former)
 
 ## Stats
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf) (possibly)
+[Half-elf](../races/half-elf.md) (possibly)
 
-**Melodia Thorm** was a member of the Thorm family, the wife of [General Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) and the mother of [Isobel Thorm](https://bg3.wiki/wiki/Isobel). She was a devoted follower of [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne).
+**Melodia Thorm** was a member of the Thorm family, the wife of [General Ketheric Thorm](ketheric-thorm.md) and the mother of [Isobel Thorm](isobel.md). She was a devoted follower of [Selûne](selune.md).
 
 ## Involvement
 
 Melodia was a beloved wife and mother, genuinely revered by her family, until she untimely died of unknown illness. However, she was aware of her approaching death, and did not keep this fact from her closest relatives.
 
-Not long before passing, she wrote a [Letter to Ketheric](https://bg3.wiki/wiki/Letter_to_Ketheric), bequeathing him to bring up their only daughter, [Isobel](https://bg3.wiki/wiki/Isobel), in the path of their goddess patron, [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne).
+Not long before passing, she wrote a [Letter to Ketheric](../items/books/letter-to-ketheric.md), bequeathing him to bring up their only daughter, [Isobel](isobel.md), in the path of their goddess patron, [Selûne](selune.md).
 
-Another [Stained Letter](https://bg3.wiki/wiki/Stained_Letter), addressed this time from mother to daughter, can be found at the [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers#First_floor), in the room clearly designated for Isobel. In the letter, Melodia mentions again that her death will come soon and is not unexpected, and promises to protect her child forever even after passing.[1]
+Another [Stained Letter](../items/books/stained-letter.md), addressed this time from mother to daughter, can be found at the [Moonrise Towers](../locations/moonrise-towers.md), in the room clearly designated for Isobel. In the letter, Melodia mentions again that her death will come soon and is not unexpected, and promises to protect her child forever even after passing.[1]
 
-However, her death seems to be an inflection point for [Ketheric](https://bg3.wiki/wiki/Ketheric_Thorm) turning to his [dark-woven](https://bg3.wiki/wiki/Ketheric_Thorm#History) fate.
+However, her death seems to be an inflection point for [Ketheric](ketheric-thorm.md) turning to his [dark-woven](ketheric-thorm.md) fate.
 
-After death, Melodia was buried in a richly adorned sarcophagus in the [Thorm Mausoleum](https://bg3.wiki/wiki/Thorm_Mausoleum). From the way it looks, her grave seems to be the only one slid round by the attention of General Thorm's necromancer, [Balthazar](https://bg3.wiki/wiki/Balthazar), in his attempts to get access to the depths of the [Shar Temple](https://bg3.wiki/wiki/Gauntlet_of_Shar) beneath the Mausoleum.
+After death, Melodia was buried in a richly adorned sarcophagus in the [Thorm Mausoleum](https://bg3.wiki/wiki/Thorm_Mausoleum). From the way it looks, her grave seems to be the only one slid round by the attention of General Thorm's necromancer, [Balthazar](balthazar.md), in his attempts to get access to the depths of the [Shar Temple](../locations/gauntlet-of-shar.md) beneath the Mausoleum.
 
 The plaque beside Melodia's grave says: *"Here lies Melodia Thorm, beloved wife and mother. Ai armiel telere maenen hir."* The last phrase may be translated from Elven dialect as *"You hold my heart forever"*.
 
 ## Related literature
 
-- [Diary of Ketheric Thorm, Vol 1](https://bg3.wiki/wiki/Diary_of_Ketheric_Thorm,_Vol_1)
-- [Diary of Ketheric Thorm, Vol 3](https://bg3.wiki/wiki/Diary_of_Ketheric_Thorm,_Vol_3)
-- [Letter to Ketheric](https://bg3.wiki/wiki/Letter_to_Ketheric)
-- [Mason's Log](https://bg3.wiki/wiki/Mason%27s_Log)
-- [Stained Letter](https://bg3.wiki/wiki/Stained_Letter)
+- [Diary of Ketheric Thorm, Vol 1](../items/books/diary-of-ketheric-thorm-vol-1.md)
+- [Diary of Ketheric Thorm, Vol 3](../items/books/diary-of-ketheric-thorm-vol-3.md)
+- [Letter to Ketheric](../items/books/letter-to-ketheric.md)
+- [Mason's Log](../items/books/masons-log.md)
+- [Stained Letter](../items/books/stained-letter.md)
 
 ## Related quests
 
-- [Find Ketheric Thorm's Relic](https://bg3.wiki/wiki/Find_Ketheric_Thorm%27s_Relic)
+- [Find Ketheric Thorm's Relic](../quests/find-ketheric-thorms-relic.md)
 
 ## Notes and references
 
-1. ↑ If Isobel is saved by the party and reunited with [Aylin](https://bg3.wiki/wiki/Aylin), her mother's promise of eternal protection ultimately proves true, though not without significant trials and suffering along the way.
+1. ↑ If Isobel is saved by the party and reunited with [Aylin](aylin.md), her mother's promise of eternal protection ultimately proves true, though not without significant trials and suffering along the way.

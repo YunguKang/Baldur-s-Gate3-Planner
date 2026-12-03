@@ -33,15 +33,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
@@ -99,13 +99,13 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -155,13 +155,13 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -211,13 +211,13 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -241,18 +241,18 @@ Male
 
 `WYR_Refugee_Belongings`
 
-**Melkor** is a deceased [tiefling](https://bg3.wiki/wiki/Tiefling) refugee who was being hidden by [Father Lorgan](https://bg3.wiki/wiki/Lorgan) underneath the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple).
+**Melkor** is a deceased [tiefling](../races/tiefling.md) refugee who was being hidden by [Father Lorgan](lorgan.md) underneath the [Open Hand Temple](../locations/open-hand-temple.md).
 
 > “ Looks like [Father Lorgan's](https://bg3.wiki/wiki/Father_Lorgan) help wasn't enough to save them. „
 
-— [Shadowheart](https://bg3.wiki/wiki/Shadowheart) on finding the group of dead tieflings
+— [Shadowheart](shadowheart.md) on finding the group of dead tieflings
 
 ## Involvement
 
-Melkor's corpse is in the [Under Temple Cave Area](https://bg3.wiki/wiki/Under_Temple_Cave_Area) together with those of [Brekka](https://bg3.wiki/wiki/Brekka) and [Reddil](https://bg3.wiki/wiki/Reddil) at around X: 92 Y: -1046.
+Melkor's corpse is in the [Under Temple Cave Area](../locations/open-hand-temple-underground-area.md) together with those of [Brekka](brekka.md) and [Reddil](reddil.md) at around X: 92 Y: -1046.
 
-He was part of a group of refugees Father Lorgan tried to hide from the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He was presumably killed, either by [Dolor](https://bg3.wiki/wiki/Dolor) or the group of doppelgangers in the cave.
+He was part of a group of refugees Father Lorgan tried to hide from the [Flaming Fist](../lore/flaming-fist.md). He was presumably killed, either by [Dolor](dolor.md) or the group of doppelgangers in the cave.
 
 ## Loot
 
-- [Request for Alms](https://bg3.wiki/wiki/Request_for_Alms)
+- [Request for Alms](../items/books/request-for-alms.md)

@@ -38,19 +38,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -100,7 +100,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -146,7 +146,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -192,7 +192,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -216,7 +216,7 @@ Male
 
 `BG_Commoner_Poor`
 
-**Nets Blandorf** is a sailor sorting a haul of fish in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Nets Blandorf** is a sailor sorting a haul of fish in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ How do fish even get dirty? They live in water... „
 
@@ -226,7 +226,7 @@ Male
 
 ### Act Three
 
-Nets Blandorf is at the pier of the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) together with [Klorrvank](https://bg3.wiki/wiki/Klorrvank). He and Klorrvank notice the fish they caught appear to have a different smell to them, and recommend the fish be thoroughly cleaned.
+Nets Blandorf is at the pier of the [Grey Harbour Docks](../locations/grey-harbour-docks.md) together with [Klorrvank](klorrvank.md). He and Klorrvank notice the fish they caught appear to have a different smell to them, and recommend the fish be thoroughly cleaned.
 
 ## Idle banter
 

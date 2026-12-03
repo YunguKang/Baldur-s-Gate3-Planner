@@ -38,29 +38,29 @@ Male
 
 ### Faction
 
-[The Counting House](https://bg3.wiki/wiki/The_Counting_House)
+[The Counting House](../locations/the-counting-house.md)
 
 ### Occupation
 
-Head Banker of [The Counting House](https://bg3.wiki/wiki/The_Counting_House)
+Head Banker of [The Counting House](../locations/the-counting-house.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold dwarf](https://bg3.wiki/wiki/Gold_dwarf)
+[Gold dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -114,9 +114,9 @@ Head Banker of [The Counting House](https://bg3.wiki/wiki/The_Counting_House)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -166,9 +166,9 @@ Head Banker of [The Counting House](https://bg3.wiki/wiki/The_Counting_House)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -218,9 +218,9 @@ Head Banker of [The Counting House](https://bg3.wiki/wiki/The_Counting_House)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -244,9 +244,9 @@ Head Banker of [The Counting House](https://bg3.wiki/wiki/The_Counting_House)
 
 `LOW_CountingHouse_Clerk`
 
-**Rakath Glitterbeard** is the dwarven head banker of the [Counting House](https://bg3.wiki/wiki/Counting_House), in the Lower City in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Rakath Glitterbeard** is the dwarven head banker of the [Counting House](../locations/the-counting-house.md), in the Lower City in [Act Three](../quests/acts/act-three.md).
 
-> “ Yes sir, [Stone Lord](https://bg3.wiki/wiki/Minsc), sir. Shall we open the account in your name, or the Absolute's? Just step this way to your special deposit box - don't mind the teeth. „
+> “ Yes sir, [Stone Lord](minsc.md), sir. Shall we open the account in your name, or the Absolute's? Just step this way to your special deposit box - don't mind the teeth. „
 
 — Rakath Glitterbeard, exhibiting exemplary customer service
 
@@ -254,67 +254,67 @@ Head Banker of [The Counting House](https://bg3.wiki/wiki/The_Counting_House)
 
 ### Act Three
 
-> Main article: [Return Rakath's Gold](https://bg3.wiki/wiki/Return_Rakath%27s_Gold)
+> Main article: [Return Rakath's Gold](../quests/return-rakaths-gold.md)
 
-When the party first enters the lower area of The Counting House vaults, a cinematic conversation triggers, which leads to a combat encounter. If Glitterbeard survives, he reveals that he works for the [Guild](https://bg3.wiki/wiki/Guild) and that [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene) instructed him to lure the [Stone Lord](https://bg3.wiki/wiki/Minsc) into the vaults and kill him with a [mimic](https://bg3.wiki/wiki/Mimic). However, the plan has failed, and he asks the party to retrieve the 10,000 stolen gold. The party can pass a dialogue check to convince Rakath that the Guild should pay for half of it.
+When the party first enters the lower area of The Counting House vaults, a cinematic conversation triggers, which leads to a combat encounter. If Glitterbeard survives, he reveals that he works for the [Guild](../lore/the-guild.md) and that [Nine-Fingers Keene](nine-fingers-keene.md) instructed him to lure the [Stone Lord](minsc.md) into the vaults and kill him with a [mimic](mimic.md). However, the plan has failed, and he asks the party to retrieve the 10,000 stolen gold. The party can pass a dialogue check to convince Rakath that the Guild should pay for half of it.
 
 If the party lockpicks the high security vaults around the room, Rakath may occasionally rebuke the party, but he never becomes hostile.[1]
 
-If a party member returns Rakath's gold, he rewards them with the [High Security Vault nº9 Key](https://bg3.wiki/wiki/High_Security_Vault_n%C2%BA9_Key), which unlocks a vault containing [Elegant Studded Leather](https://bg3.wiki/wiki/Elegant_Studded_Leather). Alternatively, a party member can pickpocket the key from him or lockpick the vault itself.
+If a party member returns Rakath's gold, he rewards them with the [High Security Vault nº9 Key](../items/other/high-security-vault-no9-key.md), which unlocks a vault containing [Elegant Studded Leather](../equipment/armour/elegant-studded-leather.md). Alternatively, a party member can pickpocket the key from him or lockpick the vault itself.
 
 ## Combat
 
 ### Attacks and actions
 
-[Blur](https://bg3.wiki/wiki/Blur) (Action + Level 2 Spell Slot)
+[Blur](../spells/level-2/blur.md) (Action + Level 2 Spell Slot)
 
-Attackers have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against you.
+Attackers have [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against you.
 
 Doesn't affect creatures that don't rely on sight or that can see through illusions.
 
 - Range: Self
 
-[Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt) (Action + Level 3 Spell Slot)
+[Lightning Bolt](../spells/level-3/lightning-bolt.md) (Action + Level 3 Spell Slot)
 
 Call forth a blast of lightning that hits all creatures in the line of the eruption.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 30 m (100 ft) Line
 
-[Magic Missile](https://bg3.wiki/wiki/Magic_Missile) (Action + Level 1 Spell Slot)
+[Magic Missile](../spells/level-1/magic-missile.md) (Action + Level 1 Spell Slot)
 
-Shoot 3 magical darts, each dealing 1d4 + 1 [Force](https://bg3.wiki/wiki/Force) damage. They always hit their target.
-
-- Range: 18 m (60 ft)
-
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
-
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Shoot 3 magical darts, each dealing 1d4 + 1 [Force](../core-rules/damage-types/force.md) damage. They always hit their target.
 
 - Range: 18 m (60 ft)
 
-[Shield](https://bg3.wiki/wiki/Shield_(spell)) (Reaction + Level 1 Spell Slot)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-When you are about to be hit by an enemy, use your [Reaction](https://bg3.wiki/wiki/Reaction) to increase your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 5. You also take no damage from [Magic Missile](https://bg3.wiki/wiki/Magic_Missile). These effects last until the start of your next turn.
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
+
+- Range: 18 m (60 ft)
+
+[Shield](../spells/level-1/shield-spell.md) (Reaction + Level 1 Spell Slot)
+
+When you are about to be hit by an enemy, use your [Reaction](../core-rules/resources.md) to increase your [Armour Class](../core-rules/armour-class.md) by 5. You also take no damage from [Magic Missile](../spells/level-1/magic-missile.md). These effects last until the start of your next turn.
 
 - Range: Self
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [High Security Vault nº9 Key](https://bg3.wiki/wiki/High_Security_Vault_n%C2%BA9_Key)
-- [Potion of Greater Healing](https://bg3.wiki/wiki/Potion_of_Greater_Healing)
+- [Dagger](../equipment/weapons/dagger.md)
+- [High Security Vault nº9 Key](../items/other/high-security-vault-no9-key.md)
+- [Potion of Greater Healing](../items/consumables/potion-of-greater-healing.md)
 
 ### Allies
 
-- [Edvidge](https://bg3.wiki/wiki/Edvidge)
-- [Loretta](https://bg3.wiki/wiki/Loretta)
-- [Morra](https://bg3.wiki/wiki/Morra)
+- [Edvidge](edvidge.md)
+- [Loretta](loretta.md)
+- [Morra](morra.md)
 
 ## Speak with Dead
 
-Glitterbeard's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Glitterbeard's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [2]
 
@@ -344,18 +344,18 @@ Glitterbeard's corpse can be communed with using [Speak with Dead](https://bg3.w
 
 ## Related quests
 
-- [Return Rakath's Gold](https://bg3.wiki/wiki/Return_Rakath%27s_Gold)
-- [The High Harper](https://bg3.wiki/wiki/The_High_Harper)
+- [Return Rakath's Gold](../quests/return-rakaths-gold.md)
+- [The High Harper](../quests/the-high-harper.md)
 
 ## Related literature
 
-- [Clerk's Letter](https://bg3.wiki/wiki/Clerk%27s_Letter)
-- [Counting House Accounts - Number 47](https://bg3.wiki/wiki/Counting_House_Accounts_-_Number_47)
-- [Dead or Alive](https://bg3.wiki/wiki/Dead_or_Alive)
-- [From the Desk of Rakath Glitterbeard, Head Banker](https://bg3.wiki/wiki/From_the_Desk_of_Rakath_Glitterbeard,_Head_Banker)
-- [Instructions for Receipt of Chest](https://bg3.wiki/wiki/Instructions_for_Receipt_of_Chest)
-- [Letter from Lady Jannath](https://bg3.wiki/wiki/Letter_from_Lady_Jannath)
-- [To Orkan Toadbreath](https://bg3.wiki/wiki/To_Orkan_Toadbreath)
+- [Clerk's Letter](../items/books/clerks-letter.md)
+- [Counting House Accounts - Number 47](../items/books/counting-house-accounts-number-47.md)
+- [Dead or Alive](../items/books/dead-or-alive.md)
+- [From the Desk of Rakath Glitterbeard, Head Banker](../items/books/from-the-desk-of-rakath-glitterbeard-head-banker.md)
+- [Instructions for Receipt of Chest](../items/books/instructions-for-receipt-of-chest.md)
+- [Letter from Lady Jannath](../items/books/letter-from-lady-jannath.md)
+- [To Orkan Toadbreath](../items/books/to-orkan-toadbreath.md)
 
 ## Notes and references
 

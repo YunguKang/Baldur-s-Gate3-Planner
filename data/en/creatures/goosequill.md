@@ -38,19 +38,19 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Dwarf#Gold_dwarves)
+[Gold Dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -96,9 +96,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,9 +140,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -184,9 +184,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Female
 
 `BG_Commoner`
 
-**Scribe Goosequill** is in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Scribe Goosequill** is in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ What did she even do? I bet nobody knows. I didn't see her do anything wrong. „
 
@@ -220,14 +220,14 @@ Female
 
 ### Act Three
 
-Scribe Goosequill and [Baz Hopbank](https://bg3.wiki/wiki/Baz_Hopbank) is near the entrance of [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle) at X: 113 Y: -47, vouching for [Gulster Boyes](https://bg3.wiki/wiki/Gulster_Boyes), who was knocked unconscious by a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher). [Gummidge](https://bg3.wiki/wiki/Gummidge) claims that Gulster is a thief and her name was on a list, but both Baz and Gulster insist that she is innocent.[1]
+Scribe Goosequill and [Baz Hopbank](baz-hopbank.md) is near the entrance of [Stormshore Tabernacle](../locations/stormshore-tabernacle.md) at X: 113 Y: -47, vouching for [Gulster Boyes](gulster-boyes.md), who was knocked unconscious by a [Steel Watcher](../races/steel-watcher.md). [Gummidge](gummidge.md) claims that Gulster is a thief and her name was on a list, but both Baz and Gulster insist that she is innocent.[1]
 
 ## Idle banter
 
 [2]
 
 -
-  - **Baz Hopbank**: Whoa, that metal monster don't look so big now. *(If the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) is destroyed)*
+  - **Baz Hopbank**: Whoa, that metal monster don't look so big now. *(If the [Steel Watch Foundry](../locations/steel-watch-foundry.md) is destroyed)*
 -
   - **Scribe Goosequill**: The Watchers are history! Think for yourself and show some mercy.
 -
@@ -258,7 +258,7 @@ Scribe Goosequill and [Baz Hopbank](https://bg3.wiki/wiki/Baz_Hopbank) is near t
 -
   - **Scribe Goosequill**: That's my friend's niece! Let her go!
 -
-  - **Fist Gummidge**: Back off. She goes into the clink unless Lord [Gortash](https://bg3.wiki/wiki/Enver_Gortash) tells us otherwise.
+  - **Fist Gummidge**: Back off. She goes into the clink unless Lord [Gortash](enver-gortash.md) tells us otherwise.
 
 ## Notes and references
 

@@ -28,25 +28,25 @@ Male
 
 ### Family
 
-[Fevrokis](https://bg3.wiki/wiki/Fevrokis) (son)<br>[Skulla](https://bg3.wiki/wiki/Skulla) (wife, deceased)
+[Fevrokis](fevrokis.md) (son)<br>[Skulla](skulla.md) (wife, deceased)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -100,13 +100,13 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -156,13 +156,13 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -212,13 +212,13 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -242,10 +242,10 @@ Male
 
 `None`
 
-**Vezrol** is a deceased [tiefling](https://bg3.wiki/wiki/Tiefling) located beneath an arch near [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) in [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Vezrol** is a deceased [tiefling](../races/tiefling.md) located beneath an arch near [Felogyr's Fireworks](../locations/felogyrs-fireworks.md) in [Lower City](../locations/lower-city.md).
 
 ## Involvement
 
 ### Act Three
 
-How Vezrol died is unknown. The corpses of Vezrol and his wife [Skulla](https://bg3.wiki/wiki/Skulla) can be found beneath an arch near [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) with two local thugs, [Phelgro Dorph](https://bg3.wiki/wiki/Phelgro_Dorph) and [Hari Nodles](https://bg3.wiki/wiki/Hari_Nodles) and his grieving son [Fevrokis](https://bg3.wiki/wiki/Fevrokis). The pair of thugs are trying to console Fevrokis, who is standing next to his parents' corpses. Hari wants to assume responsibility and help Fevrokis while Phelgro is afraid of the repercussions.
+How Vezrol died is unknown. The corpses of Vezrol and his wife [Skulla](skulla.md) can be found beneath an arch near [Felogyr's Fireworks](../locations/felogyrs-fireworks.md) with two local thugs, [Phelgro Dorph](phelgro-dorph.md) and [Hari Nodles](hari-nodles.md) and his grieving son [Fevrokis](fevrokis.md). The pair of thugs are trying to console Fevrokis, who is standing next to his parents' corpses. Hari wants to assume responsibility and help Fevrokis while Phelgro is afraid of the repercussions.

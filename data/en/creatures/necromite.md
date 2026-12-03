@@ -40,15 +40,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Tactician
@@ -93,9 +93,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
 
 ## Tactician Difficulty Stats
 
@@ -137,39 +137,39 @@ wiki_categories:
 
 ## Conditions
 
-- [**Armour of Agathys**](https://bg3.wiki/wiki/Armour_of_Agathys_(condition))• Gained 5 × spell level [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points). If hit with a melee attack, the attacker takes 5 × spell level [Cold](https://bg3.wiki/wiki/Cold) damage. This effect ends when the temporary hit points are lost.
+- [**Armour of Agathys**](../conditions/armour-of-agathys-condition.md)• Gained 5 × spell level [temporary hit points](../core-rules/hit-points.md). If hit with a melee attack, the attacker takes 5 × spell level [Cold](../core-rules/damage-types/cold.md) damage. This effect ends when the temporary hit points are lost.
 
 ## Features
 
-- [**Armour of Agathys**](https://bg3.wiki/wiki/Armour_of_Agathys_(passive_feature))A spectral frost covers you and your gear. When a creature hits you with a melee attack, it takes 5 x spell level [Cold](https://bg3.wiki/wiki/Cold).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Silent**](https://bg3.wiki/wiki/Silent)This creature can't speak or cast spells that have a verbal component
+- [**Armour of Agathys**](../features/passive/armour-of-agathys-passive-feature.md)A spectral frost covers you and your gear. When a creature hits you with a melee attack, it takes 5 x spell level [Cold](../core-rules/damage-types/cold.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Silent**](../features/passive/silent.md)This creature can't speak or cast spells that have a verbal component
 
-**Necromites** are a type of [undead](https://bg3.wiki/wiki/Undead) creature in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. They are in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Necromites** are a type of [undead](../races/undead.md) creature in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They are in [Moonrise Towers](../locations/moonrise-towers.md) and the [Mind Flayer Colony](../locations/mind-flayer-colony.md) in [Act Two](../quests/acts/act-two.md).
 
 ## About
 
-Necromites are skeletal servants and creatures of [Myrkul](https://bg3.wiki/wiki/Myrkul). They can be birthed from a skeletal involucre (see info table to the lower right), created by the spell [Incubate Death](https://bg3.wiki/wiki/Incubate_Death). After an involucre incubates for one turn, it explodes and deals 3d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage, birthing a necromite. Destroying involucres does not count as a kill for purposes like [Elixir of Bloodlust](https://bg3.wiki/wiki/Elixir_of_Bloodlust) or break [Sanctuary](https://bg3.wiki/wiki/Sanctuary_(condition)).[*verify*]
+Necromites are skeletal servants and creatures of [Myrkul](myrkul.md). They can be birthed from a skeletal involucre (see info table to the lower right), created by the spell [Incubate Death](../features/actions/incubate-death.md). After an involucre incubates for one turn, it explodes and deals 3d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage, birthing a necromite. Destroying involucres does not count as a kill for purposes like [Elixir of Bloodlust](../items/consumables/elixir-of-bloodlust.md) or break [Sanctuary](../conditions/sanctuary-condition.md).[*verify*]
 
-As skeletons, necromites are vulnerable to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage but resistant to [Necrotic](https://bg3.wiki/wiki/Necrotic) and immune to [Poison](https://bg3.wiki/wiki/Poison).
+As skeletons, necromites are vulnerable to [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage but resistant to [Necrotic](../core-rules/damage-types/necrotic.md) and immune to [Poison](../core-rules/damage-types/poison.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Reach from Beyond](https://bg3.wiki/wiki/Reach_from_Beyond) (Action)
+[Reach from Beyond](../spells/level-0/reach-from-beyond.md) (Action)
 
 Defile a target with Myrkul's decaying magic.
 
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-In the [Apostle of Myrkul](https://bg3.wiki/wiki/Apostle_of_Myrkul) fight only:
+In the [Apostle of Myrkul](apostle-of-myrkul.md) fight only:
 
-[For the Lord of Bones!](https://bg3.wiki/wiki/For_the_Lord_of_Bones!) (Action)
+[For the Lord of Bones!](../features/actions/for-the-lord-of-bones.md) (Action)
 
-Grants the Apostle [Reaper's Reward](https://bg3.wiki/wiki/Reaper%27s_Rewards).
+Grants the Apostle [Reaper's Reward](../conditions/reapers-rewards.md).
 
 - Range: 3 m (10 ft)
 

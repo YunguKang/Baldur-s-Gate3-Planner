@@ -31,25 +31,25 @@ Female
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold dwarf](https://bg3.wiki/wiki/Gold_dwarf)
+[Gold dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -103,7 +103,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -153,7 +153,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -203,7 +203,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -227,25 +227,25 @@ Female
 
 `BG_Guard`
 
-**Flaming Fist Wexford** is a [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) who is killed by a [githyanki](https://bg3.wiki/wiki/Githyanki) patrol along the [Risen Road](https://bg3.wiki/wiki/Risen_Road) at X: -145 Y: 570.
+**Flaming Fist Wexford** is a [Flaming Fist](../lore/flaming-fist.md) who is killed by a [githyanki](../races/githyanki.md) patrol along the [Risen Road](../locations/the-risen-road.md) at X: -145 Y: 570.
 
 > “ Stop wasting time, Baretha. You're not here to play with the locals. „
 
-— [Voss](https://bg3.wiki/wiki/Voss), commenting on her being taunted before her incineration
+— [Voss](voss.md), commenting on her being taunted before her incineration
 
 ## Involvement
 
 ### Act One
 
-Wexford is briefly seen as part of a squad of Flaming Fists opposing a githyanki patrol along the Risen Road, on a bridge nearby the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) entrance.
+Wexford is briefly seen as part of a squad of Flaming Fists opposing a githyanki patrol along the Risen Road, on a bridge nearby the [Mountain Pass](../locations/mountain-pass.md) entrance.
 
-Faced with the githyanki, [Gauntlet Dion](https://bg3.wiki/wiki/Dion) demands they drop their weapons, but is swiftly rebuked by their leader [Sarth Baretha](https://bg3.wiki/wiki/Baretha). Before the Fists can respond, [Qudenos](https://bg3.wiki/wiki/Qudenos) swoops in from overhead and incinerates both the Fists and the nearby bridge.
+Faced with the githyanki, [Gauntlet Dion](dion.md) demands they drop their weapons, but is swiftly rebuked by their leader [Sarth Baretha](baretha.md). Before the Fists can respond, [Qudenos](qudenos.md) swoops in from overhead and incinerates both the Fists and the nearby bridge.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Longsword](../equipment/weapons/longsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -253,9 +253,9 @@ Make a melee attack with your equipped weapon.
 
 ### Allies
 
-- [Flaming Fist Bryanne](https://bg3.wiki/wiki/Bryanne)
-- [Flaming Fist Rowan](https://bg3.wiki/wiki/Rowan_(Mountain_Pass))
-- [Gauntlet Dion](https://bg3.wiki/wiki/Dion)
+- [Flaming Fist Bryanne](bryanne.md)
+- [Flaming Fist Rowan](rowan-mountain-pass.md)
+- [Gauntlet Dion](dion.md)
 
 ## Notes
 

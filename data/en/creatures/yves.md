@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Male
 
 `BG_Commoner_Poor`
 
-**Yves** is a porter working in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Yves** is a porter working in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ What you looking at? We're allowed breaks. Contract says so! „
 
@@ -220,7 +220,7 @@ Male
 
 ### Act Three
 
-Yves and [Birta Grougg](https://bg3.wiki/wiki/Birta_Grougg) are two porters north of [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks). They are both upset about [Lord Gortash's](https://bg3.wiki/wiki/Enver_Gortash) new work quotas.
+Yves and [Birta Grougg](birta-grougg.md) are two porters north of [Grey Harbour Docks](../locations/grey-harbour-docks.md). They are both upset about [Lord Gortash's](enver-gortash.md) new work quotas.
 
 If Gortash is defeated, Yves and Birta leave and are not seen again.
 
@@ -247,7 +247,7 @@ If Gortash is defeated, Yves and Birta leave and are not seen again.
 [1]
 
 -
-  - **Yves**: Two reds for [Flaerith](https://bg3.wiki/wiki/Flaerith), one red for us.
+  - **Yves**: Two reds for [Flaerith](flaerith.md), one red for us.
 -
   - **Birta Grougg**: Why do we only get one when he gets two?
 -

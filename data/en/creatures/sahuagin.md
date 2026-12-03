@@ -86,7 +86,7 @@ wiki_categories:
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Scenting Blood**](https://bg3.wiki/wiki/Scenting_Blood)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
+- [**Scenting Blood**](../features/passive/scenting-blood.md)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
 
 ## Explorer Difficulty Stats
 
@@ -133,7 +133,7 @@ wiki_categories:
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Scenting Blood**](https://bg3.wiki/wiki/Scenting_Blood)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
+- [**Scenting Blood**](../features/passive/scenting-blood.md)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
 
 ## Tactician Difficulty Stats
 
@@ -180,7 +180,7 @@ wiki_categories:
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Scenting Blood**](https://bg3.wiki/wiki/Scenting_Blood)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
+- [**Scenting Blood**](../features/passive/scenting-blood.md)Becomes [Blood Frenzied](https://bg3.wiki/wiki/Blood-scent_Frenzy_(condition)) upon seeing a wounded creature.
 
 ## Technical
 
@@ -208,22 +208,22 @@ wiki_categories:
 
 ## Involvement
 
-They are found near the docks that are east of [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion), in the [Iron Throne](../locations/iron-throne.md) and in the [Water Queen's Cellar](https://bg3.wiki/wiki/Water_Queen's_Cellar).
+They are found near the docks that are east of [Philgrave's Mansion](../locations/philgraves-mansion.md), in the [Iron Throne](../locations/iron-throne.md) and in the [Water Queen's Cellar](https://bg3.wiki/wiki/Water_Queen's_Cellar).
 
 ## Combat
 
 ### Attacks and actions
 
-[Blood Frenzy](https://bg3.wiki/wiki/Blood_Frenzy) (Bonus Action)
+[Blood Frenzy](../features/actions/blood-frenzy.md) (Bonus Action)
 
-The scent of blood sends the sahuagin into a [Blood-Scent Frenzy](https://bg3.wiki/wiki/Blood-Scent_Frenzy)!
+The scent of blood sends the sahuagin into a [Blood-Scent Frenzy](../conditions/blood-scent-frenzy.md)!
 
-[Blood-Scent Frenzy](https://bg3.wiki/wiki/Blood-Scent_Frenzy) grants the sahuagin [Advantage](../core-rules/advantage.md) on melee [Attack Rolls](../core-rules/attacks.md) against any target that doesn't have all of its [hit points](../core-rules/hit-points.md), provided it's not a construct, an ooze, a plant or an elemental.
+[Blood-Scent Frenzy](../conditions/blood-scent-frenzy.md) grants the sahuagin [Advantage](../core-rules/advantage.md) on melee [Attack Rolls](../core-rules/attacks.md) against any target that doesn't have all of its [hit points](../core-rules/hit-points.md), provided it's not a construct, an ooze, a plant or an elemental.
 
 - Range: 12 m (40 ft)
 - Recharge: Per turn
 
-[Claws](https://bg3.wiki/wiki/Claws_(action)) (Action)
+[Claws](../features/actions/claws-action.md) (Action)
 
 Lash out with deadly claws.
 
@@ -237,15 +237,15 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Pearl](https://bg3.wiki/wiki/Pearl)
+- [Pearl](../items/other/pearl.md)
 - [Sahuagin Spear](../equipment/weapons/sahuagin-spear.md)
 
 ## Sahuagin enemy variants
 
-- [Champion of Mahkloompah](https://bg3.wiki/wiki/Champion_of_Mahkloompah)
-- [Devotee of Mahkloompah](https://bg3.wiki/wiki/Devotee_of_Mahkloompah)
-- [Sahuagin Champion](https://bg3.wiki/wiki/Sahuagin_Champion)
-- [Sahuagin Hunter](https://bg3.wiki/wiki/Sahuagin_Hunter)
+- [Champion of Mahkloompah](champion-of-mahkloompah.md)
+- [Devotee of Mahkloompah](devotee-of-mahkloompah.md)
+- [Sahuagin Champion](sahuagin-champion.md)
+- [Sahuagin Hunter](sahuagin-hunter.md)
 
 ## Notes
 

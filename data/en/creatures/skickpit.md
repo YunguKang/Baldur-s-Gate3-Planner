@@ -37,25 +37,25 @@ Male
 
 ### Faction
 
-[Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand)
+[Clan Ironhand](../lore/clan-ironhand.md)
 
 ### Hometown
 
-[Underdark](https://bg3.wiki/wiki/Underdark)
+[Underdark](../locations/underdark.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -111,11 +111,11 @@ Male
 
 ## Features
 
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -135,7 +135,7 @@ Male
 
 `UND_Duergar_GnomeSlave`
 
-**Skickpit** is an enslaved [Ironhand](https://bg3.wiki/wiki/Clan_Ironhand) deep gnome who was captured by [duergar](https://bg3.wiki/wiki/Duergar) [cultists](https://bg3.wiki/wiki/Cult_of_the_Absolute). Skickpit toils in [Grymforge](https://bg3.wiki/wiki/Grymforge) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Skickpit** is an enslaved [Ironhand](../lore/clan-ironhand.md) deep gnome who was captured by [duergar](../races/dwarf.md) [cultists](../unsorted/absolute.md). Skickpit toils in [Grymforge](../locations/grymforge.md) during [Act One](../quests/acts/act-one.md).
 
 > “ It's 'Skickpit', you pisspot. „
 
@@ -145,13 +145,13 @@ Male
 
 ### Act One
 
-Skickpit is outside the elevator which leads to the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands), being harassed by [Magmar](https://bg3.wiki/wiki/Magmar) and [Pistle](https://bg3.wiki/wiki/Pistle). The party can join in with harassing Skickpit, or try to assure him that they are trying to help. This requires a [Persuasion](https://bg3.wiki/wiki/Persuasion) check. If [Wyll](https://bg3.wiki/wiki/Wyll) is chosen as [Origin](https://bg3.wiki/wiki/Origin), Skickpit believes the party automatically. [Paladins](https://bg3.wiki/wiki/Paladin) or [Clerics](https://bg3.wiki/wiki/Cleric) under a good deity also do not need to pass a skill check.
+Skickpit is outside the elevator which leads to the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md), being harassed by [Magmar](magmar.md) and [Pistle](pistle.md). The party can join in with harassing Skickpit, or try to assure him that they are trying to help. This requires a [Persuasion](../core-rules/skills/persuasion.md) check. If [Wyll](wyll.md) is chosen as [Origin](../character-creation/origins.md), Skickpit believes the party automatically. [Paladins](../classes/paladin.md) or [Clerics](../classes/cleric.md) under a good deity also do not need to pass a skill check.
 
-Skickpit can be saved without combat by poisoning the [Stained Cask](https://bg3.wiki/wiki/Stained_Cask) near the stairs before climbing.
+Skickpit can be saved without combat by poisoning the [Stained Cask](../world/stained-cask.md) near the stairs before climbing.
 
 If the camp is cleared of duergar, Skickpit can be told to join the other deep gnomes.
 
-If the party interact with the elevator, Skickpit warns them about travelling to the Shadow-Cursed Lands without a [Moonlantern](https://bg3.wiki/wiki/Moonlantern).
+If the party interact with the elevator, Skickpit warns them about travelling to the Shadow-Cursed Lands without a [Moonlantern](../equipment/weapons/moonlantern.md).
 
 After Nere and / or Magmar and Pistle are dealt with, the party can convince Skickpit to take the elevator, which eventually kills him:
 
@@ -166,13 +166,13 @@ After Nere and / or Magmar and Pistle are dealt with, the party can convince Ski
 
 ## Related literature
 
-- [Slaver's Inventory](https://bg3.wiki/wiki/Slaver%27s_Inventory)
+- [Slaver's Inventory](../items/books/slavers-inventory.md)
 
 ## Related quests
 
-- [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere%27s_Head)
-- [Free True Soul Nere](https://bg3.wiki/wiki/Free_True_Soul_Nere)
-- [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes)
+- [Deliver Nere's Head](../quests/deliver-neres-head.md)
+- [Free True Soul Nere](../quests/free-true-soul-nere.md)
+- [Save the Grymforge Gnomes](../quests/save-the-grymforge-gnomes.md)
 
 ## Notes and references
 

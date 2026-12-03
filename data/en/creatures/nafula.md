@@ -34,21 +34,21 @@ Female
 
 ### Family
 
-[Madalitso](https://bg3.wiki/wiki/Madalitso) (father)
+[Madalitso](madalitso.md) (father)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -102,7 +102,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -152,7 +152,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -202,7 +202,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -226,7 +226,7 @@ Female
 
 `BG_Commoner`
 
-Nafula is a human in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+Nafula is a human in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Would you marry a stranger so your family can make buckets of gold? „
 
@@ -236,7 +236,7 @@ Nafula is a human in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) duri
 
 ### Act Three
 
-Nafula is in the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid) in the [Lower City](https://bg3.wiki/wiki/Lower_City). Her father, [Madalitso](https://bg3.wiki/wiki/Madalitso), is trying to convince her to meet with the Nielsens' son for marriage because creditors are clawing at their door. Nafula insists that she is already happy with Sasha, the peddler's daughter.
+Nafula is in the [Blushing Mermaid](../locations/the-blushing-mermaid.md) in the [Lower City](../locations/lower-city.md). Her father, [Madalitso](madalitso.md), is trying to convince her to meet with the Nielsens' son for marriage because creditors are clawing at their door. Nafula insists that she is already happy with Sasha, the peddler's daughter.
 
 ## Idle banter
 

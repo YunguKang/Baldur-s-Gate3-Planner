@@ -26,15 +26,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnoll](https://bg3.wiki/wiki/Gnoll)
+[Gnoll](../races/gnoll.md)
 
 - Balanced
 - Explorer
@@ -84,8 +84,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -131,8 +131,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -178,8 +178,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -203,26 +203,26 @@ wiki_categories:
 
 `Monster_Gnoll`
 
-**Gnoll Flesh Gnawer** is a generic gnoll enemy found along [the Risen Road](https://bg3.wiki/wiki/The_Risen_Road) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Gnoll Flesh Gnawer** is a generic gnoll enemy found along [the Risen Road](../locations/the-risen-road.md) in [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
 ### Act One
 
-Gnoll Flesh Gnawers are feral hyena-like humanoids that slaughter indiscriminately in an attempt to quell the insatiable hunger of their demonic creator, [Yeenoghu](https://bg3.wiki/wiki/Yeenoghu). As one of the most feral among gnolls, they are driven by their bloodlust, lashing out with fang and claw in a near suicidal drive.
+Gnoll Flesh Gnawers are feral hyena-like humanoids that slaughter indiscriminately in an attempt to quell the insatiable hunger of their demonic creator, [Yeenoghu](yeenoghu.md). As one of the most feral among gnolls, they are driven by their bloodlust, lashing out with fang and claw in a near suicidal drive.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bloodfest](https://bg3.wiki/wiki/Bloodfest) (Bonus Action)
+[Bloodfest](../features/actions/bloodfest.md) (Bonus Action)
 
 Gorge on a corpse of the fallen to regain hit points.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Claws](https://bg3.wiki/wiki/Claws_(action)) (Action)
+[Claws](../features/actions/claws-action.md) (Action)
 
 Lash out with deadly claws.
 
@@ -230,4 +230,4 @@ Lash out with deadly claws.
 
 ### Notable loot
 
-- [Hyena Ear](https://bg3.wiki/wiki/Hyena_Ear)
+- [Hyena Ear](../items/other/hyena-ear.md)

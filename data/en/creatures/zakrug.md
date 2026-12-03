@@ -36,25 +36,25 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Boss](https://bg3.wiki/wiki/Goblin_Boss)
+[Goblin Boss](goblin-boss.md)
 
 - Balanced
 - Explorer
@@ -109,10 +109,10 @@ Male
 
 ## Features
 
-- [**Absolute's Bane**](https://bg3.wiki/wiki/Absolute%27s_Bane)On a hit with a weapon attack, possibly inflict a **-1d4** penalty to the target's [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Absolute's Bane**](../features/passive/absolutes-bane.md)On a hit with a weapon attack, possibly inflict a **-1d4** penalty to the target's [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md).
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -162,9 +162,9 @@ Male
 
 ## Features
 
-- [**Absolute's Bane**](https://bg3.wiki/wiki/Absolute%27s_Bane)On a hit with a weapon attack, possibly inflict a **-1d4** penalty to the target's [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Absolute's Bane**](../features/passive/absolutes-bane.md)On a hit with a weapon attack, possibly inflict a **-1d4** penalty to the target's [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md).
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
 ## Tactician Difficulty Stats
 
@@ -214,10 +214,10 @@ Male
 
 ## Features
 
-- [**Absolute's Bane**](https://bg3.wiki/wiki/Absolute%27s_Bane)On a hit with a weapon attack, possibly inflict a **-1d4** penalty to the target's [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Absolute's Bane**](../features/passive/absolutes-bane.md)On a hit with a weapon attack, possibly inflict a **-1d4** penalty to the target's [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md).
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -267,10 +267,10 @@ Male
 
 ## Features
 
-- [**Absolute's Bane**](https://bg3.wiki/wiki/Absolute%27s_Bane)On a hit with a weapon attack, possibly inflict a **-1d4** penalty to the target's [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
-- [**Crude Frenzy**](https://bg3.wiki/wiki/Crude_Frenzy)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Absolute's Bane**](../features/passive/absolutes-bane.md)On a hit with a weapon attack, possibly inflict a **-1d4** penalty to the target's [Attack Rolls](../core-rules/attacks.md) and [Saving Throws](../core-rules/saving-throws.md).
+- [**Crude Frenzy**](../features/passive/crude-frenzy.md)This goblin can make an additional free attack after making a Main Hand Attack, but the second attack has [Disadvantage](../core-rules/advantage.md) on its [Attack Roll](../core-rules/attacks.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -294,7 +294,7 @@ Male
 
 `DEN_GoblinRaider_Captain`
 
-**Za'krug** is the goblin boss leading an attack on the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) at the start of [Act One](https://bg3.wiki/wiki/Act_One).
+**Za'krug** is the goblin boss leading an attack on the [Emerald Grove](../locations/emerald-grove.md) at the start of [Act One](../quests/acts/act-one.md).
 
 > “ Scouts - get to the high ground. Raiders - charge the bastards! For the Absolute! „
 
@@ -304,32 +304,32 @@ Male
 
 ### Act One
 
-When the party first arrive at the Emerald Grove, [Aradin](https://bg3.wiki/wiki/Aradin_Beno), [Barth](https://bg3.wiki/wiki/Barth), and [Remira](https://bg3.wiki/wiki/Remira) are attempting to enter the sanctuary. An arrow strikes the gatekeeper, [Kanon](https://bg3.wiki/wiki/Kanon), trapping the adventurers outside as a group of [goblins](https://bg3.wiki/wiki/Goblin) attack. Za'krug is the goblin boss who advances the ambush along with other goblins, a [bugbear](https://bg3.wiki/wiki/Bugbear), and [worg](https://bg3.wiki/wiki/Worg). The group is immediately hostile to the party.
+When the party first arrive at the Emerald Grove, [Aradin](aradin-beno.md), [Barth](barth.md), and [Remira](remira.md) are attempting to enter the sanctuary. An arrow strikes the gatekeeper, [Kanon](kanon.md), trapping the adventurers outside as a group of [goblins](../races/goblin.md) attack. Za'krug is the goblin boss who advances the ambush along with other goblins, a [bugbear](../races/bugbear.md), and [worg](worg.md). The group is immediately hostile to the party.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Reckless Warcry](https://bg3.wiki/wiki/Reckless_Warcry) (Bonus Action)
+[Reckless Warcry](../features/actions/reckless-warcry.md) (Bonus Action)
 
-Increase your [Strength](https://bg3.wiki/wiki/Strength) by 3, at the cost of decreasing your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 1.
+Increase your [Strength](../core-rules/abilities/strength.md) by 3, at the cost of decreasing your [Armour Class](../core-rules/armour-class.md) by 1.
 
 - Range: Self
 - AoE: 15 m (50 ft) Radius
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Loot
 
-- [Gloves of Power](https://bg3.wiki/wiki/Gloves_of_Power)
-- [Goblin Scimitar](https://bg3.wiki/wiki/Goblin_Scimitar)
-- [Spiked Shield](https://bg3.wiki/wiki/Spiked_Shield)
+- [Gloves of Power](../equipment/handwear/gloves-of-power.md)
+- [Goblin Scimitar](../equipment/weapons/goblin-scimitar.md)
+- [Spiked Shield](../equipment/shields/spiked-shield.md)
 
 ## Notes
 
-- Similar to the [weakened Intellect Devourers on the nearby beach](https://bg3.wiki/wiki/Intellect_Devourer_(Weakened)), Za'krug and his cohort are different creatures from the general [Goblin Tracker](https://bg3.wiki/wiki/Goblin_Tracker), [Bugbear](https://bg3.wiki/wiki/Bugbear), etc. found throughout Act One. This is revealed on [Tactician](https://bg3.wiki/wiki/Tactician), where they lack the racial bonuses found on otherwise identical enemies. In Za'krug's case, he lacks the passive [Fury of the Small](https://bg3.wiki/wiki/Fury_of_the_Small).
+- Similar to the [weakened Intellect Devourers on the nearby beach](intellect-devourer-weakened.md), Za'krug and his cohort are different creatures from the general [Goblin Tracker](goblin-tracker.md), [Bugbear](../races/bugbear.md), etc. found throughout Act One. This is revealed on [Tactician](../core-rules/difficulty.md), where they lack the racial bonuses found on otherwise identical enemies. In Za'krug's case, he lacks the passive [Fury of the Small](../features/passive/fury-of-the-small.md).

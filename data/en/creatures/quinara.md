@@ -39,19 +39,19 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -93,9 +93,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -133,9 +133,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -173,9 +173,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -191,7 +191,7 @@ Female
 
 `Tiefling_Commoner`
 
-**Quinara** is a [tiefling](https://bg3.wiki/wiki/Tiefling) adventurer. She is meeting up with her group in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Quinara** is a [tiefling](../races/tiefling.md) adventurer. She is meeting up with her group in [Rivington](../locations/rivington.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Off with you - I've bags to pack and blades to sharpen. „
 
@@ -201,7 +201,7 @@ Female
 
 ### Act Three
 
-Quinara is between the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) and the [Rivington General](https://bg3.wiki/wiki/Rivington_General) listening to her adventuring group [Sarafin](https://bg3.wiki/wiki/Sarafin), [Yonks](https://bg3.wiki/wiki/Yonks), and [Zog](https://bg3.wiki/wiki/Zog) about whether about whether to stay or go. Sarafin wants to stay the night for the comfortable beds, but Zog warns that the [Absolute](https://bg3.wiki/wiki/Absolute) is on its way to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+Quinara is between the [Circus of the Last Days](../locations/circus-of-the-last-days.md) and the [Rivington General](../locations/rivington-general.md) listening to her adventuring group [Sarafin](sarafin.md), [Yonks](yonks.md), and [Zog](zog.md) about whether about whether to stay or go. Sarafin wants to stay the night for the comfortable beds, but Zog warns that the [Absolute](../unsorted/absolute.md) is on its way to [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Idle banter
 

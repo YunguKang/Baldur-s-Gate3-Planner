@@ -87,7 +87,7 @@ Large
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre's_Mark)Damage is increased by 1d6.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -131,7 +131,7 @@ Large
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre's_Mark)Damage is increased by 1d6.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
@@ -175,7 +175,7 @@ Large
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Ogre's Mark**](https://bg3.wiki/wiki/Ogre's_Mark)Damage is increased by 1d6.
+- [**Ogre's Mark**](../features/passive/ogres-mark.md)Damage is increased by 1d6.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 **Ogres** are a type of [Giant](../lists/list-of-creature-types.md) in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. Ogres are known for their strength and short tempers.

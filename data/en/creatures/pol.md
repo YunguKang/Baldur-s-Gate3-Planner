@@ -40,11 +40,11 @@ Medium
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Ghost](https://bg3.wiki/wiki/Ghost)
+[Ghost](../races/ghost.md)
 
 - Balanced
 - Explorer
@@ -98,15 +98,15 @@ Medium
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Crossbow Expert: Wounding**](https://bg3.wiki/wiki/Crossbow_Expert:_Wounding)Your [Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Man's Best Friend**](https://bg3.wiki/wiki/Man%27s_Best_Friend)This hunting dog's [Armour Class](https://bg3.wiki/wiki/Armour_Class) and damage increase by an amount equal to the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) of its houndmaster.
-- [**Multiattack Defence**](https://bg3.wiki/wiki/Multiattack_Defence)When an enemy attacks you, they have a -4 penalty to additional [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against you until the start of their next turn.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Crossbow Expert: Wounding**](../features/passive/crossbow-expert-wounding.md)Your [Piercing Shot](../features/actions/piercing-shot.md) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Man's Best Friend**](../features/passive/mans-best-friend.md)This hunting dog's [Armour Class](../core-rules/armour-class.md) and damage increase by an amount equal to the [Proficiency Bonus](../core-rules/proficiency.md) of its houndmaster.
+- [**Multiattack Defence**](../features/passive/multiattack-defence.md)When an enemy attacks you, they have a -4 penalty to additional [Attack Rolls](../core-rules/attacks.md) against you until the start of their next turn.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -156,15 +156,15 @@ Medium
 
 ## Features
 
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Crossbow Expert: Wounding**](https://bg3.wiki/wiki/Crossbow_Expert:_Wounding)Your [Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Man's Best Friend**](https://bg3.wiki/wiki/Man%27s_Best_Friend)This hunting dog's [Armour Class](https://bg3.wiki/wiki/Armour_Class) and damage increase by an amount equal to the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) of its houndmaster.
-- [**Multiattack Defence**](https://bg3.wiki/wiki/Multiattack_Defence)When an enemy attacks you, they have a -4 penalty to additional [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against you until the start of their next turn.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Crossbow Expert: Wounding**](../features/passive/crossbow-expert-wounding.md)Your [Piercing Shot](../features/actions/piercing-shot.md) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Man's Best Friend**](../features/passive/mans-best-friend.md)This hunting dog's [Armour Class](../core-rules/armour-class.md) and damage increase by an amount equal to the [Proficiency Bonus](../core-rules/proficiency.md) of its houndmaster.
+- [**Multiattack Defence**](../features/passive/multiattack-defence.md)When an enemy attacks you, they have a -4 penalty to additional [Attack Rolls](../core-rules/attacks.md) against you until the start of their next turn.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -214,17 +214,17 @@ Medium
 
 ## Features
 
-- [**Alert**](https://bg3.wiki/wiki/Alert)+5 to [initiative](https://bg3.wiki/wiki/Initiative) and cannot be [surprised](https://bg3.wiki/wiki/Surprised).
-- [**Archery**](https://bg3.wiki/wiki/Archery)You gain a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) you make with ranged [Weapons](https://bg3.wiki/wiki/Weapons).
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Crossbow Expert: Wounding**](https://bg3.wiki/wiki/Crossbow_Expert:_Wounding)Your [Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
-- [**Man's Best Friend**](https://bg3.wiki/wiki/Man%27s_Best_Friend)This hunting dog's [Armour Class](https://bg3.wiki/wiki/Armour_Class) and damage increase by an amount equal to the [Proficiency Bonus](https://bg3.wiki/wiki/Proficiency_Bonus) of its houndmaster.
-- [**Multiattack Defence**](https://bg3.wiki/wiki/Multiattack_Defence)When an enemy attacks you, they have a -4 penalty to additional [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against you until the start of their next turn.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Hunter's Camouflage**](https://bg3.wiki/wiki/Hunter%27s_Camouflage)After receiving damage, the creature immediately uses their [reaction](https://bg3.wiki/wiki/Reaction) to [Blur](https://bg3.wiki/wiki/Blur)
+- [**Alert**](../features/passive/alert.md)+5 to [initiative](../core-rules/initiative.md) and cannot be [surprised](../conditions/surprised.md).
+- [**Archery**](../features/passive/archery.md)You gain a +2 bonus to [Attack Rolls](../core-rules/attacks.md) you make with ranged [Weapons](../equipment/weapons/weapons.md).
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
+- [**Crossbow Expert: Wounding**](../features/passive/crossbow-expert-wounding.md)Your [Piercing Shot](../features/actions/piercing-shot.md) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Man's Best Friend**](../features/passive/mans-best-friend.md)This hunting dog's [Armour Class](../core-rules/armour-class.md) and damage increase by an amount equal to the [Proficiency Bonus](../core-rules/proficiency.md) of its houndmaster.
+- [**Multiattack Defence**](../features/passive/multiattack-defence.md)When an enemy attacks you, they have a -4 penalty to additional [Attack Rolls](../core-rules/attacks.md) against you until the start of their next turn.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Hunter's Camouflage**](../features/passive/hunters-camouflage.md)After receiving damage, the creature immediately uses their [reaction](../core-rules/resources.md) to [Blur](../spells/level-2/blur.md)
 
 ## Technical
 
@@ -248,41 +248,41 @@ Medium
 
 `None`
 
-**Houndmaster Pol** is a [ghost](https://bg3.wiki/wiki/Ghost) who may appear in the [Durinbold Mausoleum](https://bg3.wiki/wiki/Durinbold_Mausoleum) in [Baldur's Gate's](https://bg3.wiki/wiki/Baldur%27s_Gate) [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Houndmaster Pol** is a [ghost](../races/ghost.md) who may appear in the [Durinbold Mausoleum](../locations/durinbold-mausoleum.md) in [Baldur's Gate's](../locations/baldurs-gate.md) [Lower City](../locations/lower-city.md).
 
 ## Involvement
 
 ### Act Three
 
-In life, Pol was the houndmaster of the patriar Durinbold family, of [Durinbold Cheese Wedge](https://bg3.wiki/wiki/Durinbold_Cheese_Wedge) fame.
+In life, Pol was the houndmaster of the patriar Durinbold family, of [Durinbold Cheese Wedge](../items/consumables/durinbold-cheese-wedge.md) fame.
 
-He and his three ghostly dogs ([Gordis](https://bg3.wiki/wiki/Gordis), [Rocky](https://bg3.wiki/wiki/Rocky), and [Zina](https://bg3.wiki/wiki/Zina)) attack the party if their sarcophagi are disturbed with a successful DC 15 [Strength](https://bg3.wiki/wiki/Strength) [Check](https://bg3.wiki/wiki/Ability_check).[1]
+He and his three ghostly dogs ([Gordis](gordis.md), [Rocky](rocky.md), and [Zina](zina.md)) attack the party if their sarcophagi are disturbed with a successful DC 15 [Strength](../core-rules/abilities/strength.md) [Check](../core-rules/abilities.md).[1]
 
 ## Combat
 
 ### Attacks and actions
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Grave Shot](https://bg3.wiki/wiki/Grave_Shot) (Action)
+[Grave Shot](../features/actions/grave-shot.md) (Action)
 
-Loose a bolt of necrotic energy. You can spend [Predator Essence](https://bg3.wiki/wiki/Predator_Essence) to empower the shot.
+Loose a bolt of necrotic energy. You can spend [Predator Essence](../conditions/predator-essence.md) to empower the shot.
 
-Each Predator Essence adds 4d10 [Necrotic](https://bg3.wiki/wiki/Necrotic) and heals you for 4d10 [Hit Points](https://bg3.wiki/wiki/Hit_points).
-
-- Range: 18 m (60 ft)
-
-[Houndmaster's Mark](https://bg3.wiki/wiki/Houndmaster%27s_Mark) (Bonus Action)
-
-Your target becomes [Marked](https://bg3.wiki/wiki/Houndmaster%27s_Prey_(condition)).
+Each Predator Essence adds 4d10 [Necrotic](../core-rules/damage-types/necrotic.md) and heals you for 4d10 [Hit Points](../core-rules/hit-points.md).
 
 - Range: 18 m (60 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow +1](https://bg3.wiki/wiki/Heavy_Crossbow_%2B1)
+[Houndmaster's Mark](../features/actions/houndmasters-mark.md) (Bonus Action)
+
+Your target becomes [Marked](https://bg3.wiki/wiki/Houndmaster's_Prey_(condition)).
+
+- Range: 18 m (60 ft)
+
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow +1](../equipment/weapons/heavy-crossbow-plus-1.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -292,10 +292,10 @@ Make a ranged attack with your equipped weapon.
 
 Though nothing can be found in his ectoplasmic pile when defeated, his sarcophagus can be looted to find:
 
-- [Potion of Animal Speaking](https://bg3.wiki/wiki/Potion_of_Animal_Speaking)
-- [Scroll of Animal Friendship](https://bg3.wiki/wiki/Scroll_of_Animal_Friendship)
+- [Potion of Animal Speaking](../items/consumables/potion-of-animal-speaking.md)
+- [Scroll of Animal Friendship](../items/consumables/scroll-of-animal-friendship.md)
 - Zina, Gordis, and Rocky's dog collars
 
 ## Notes and references
 
-1. ↑ [Gordis](https://bg3.wiki/wiki/Gordis), [Rocky](https://bg3.wiki/wiki/Rocky), and [Zina](https://bg3.wiki/wiki/Zina) use [Have Nice Gift!](https://bg3.wiki/wiki/Have_Nice_Gift!) to empower Houndmaster Pol with [Prey Essence](https://bg3.wiki/wiki/Prey_Essence).
+1. ↑ [Gordis](gordis.md), [Rocky](rocky.md), and [Zina](zina.md) use [Have Nice Gift!](../features/actions/have-nice-gift.md) to empower Houndmaster Pol with [Prey Essence](../conditions/prey-essence.md).

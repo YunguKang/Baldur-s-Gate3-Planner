@@ -31,25 +31,25 @@ wiki_categories:
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ### Hometown
 
-[Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+[Emerald Grove](../locations/emerald-grove.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Boar](https://bg3.wiki/wiki/Boar)
+[Boar](../races/boar.md)
 
 - Balanced
 - Explorer
@@ -99,7 +99,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -145,7 +145,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -191,7 +191,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -207,7 +207,7 @@ wiki_categories:
 
 `Boar`
 
-**Tusk** is a [boar](https://bg3.wiki/wiki/Boar) in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Tusk** is a [boar](../races/boar.md) in the [Emerald Grove](../locations/emerald-grove.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Where's Halsin? He promised me a mate! „
 
@@ -217,19 +217,19 @@ wiki_categories:
 
 ### Act One
 
-Tusk is lusty and frustrated, having been promised a mate by [Halsin](https://bg3.wiki/wiki/Halsin), only for the Archdruid to go missing. Tusk also enjoys basking on sunny days.
+Tusk is lusty and frustrated, having been promised a mate by [Halsin](halsin.md), only for the Archdruid to go missing. Tusk also enjoys basking on sunny days.
 
 ## Combat
 
 ### Attacks and actions
 
-[Rush](https://bg3.wiki/wiki/Rush_(Boar)) (Action)
+[Rush](../features/actions/rush-boar.md) (Action)
 
 Charge forward and attack all enemies and objects in the way.
 
 - Range: 9 m (30 ft)
 
-[Tusk Attack](https://bg3.wiki/wiki/Tusk_Attack_(Boar)) (Action)
+[Tusk Attack](../features/actions/tusk-attack-boar.md) (Action)
 
 Gore a target.
 
@@ -237,5 +237,5 @@ Gore a target.
 
 ### Notable loot
 
-- [Pig's Head](https://bg3.wiki/wiki/Pig%27s_Head)
-- [Pork Shoulder](https://bg3.wiki/wiki/Pork_Shoulder)
+- [Pig's Head](../items/consumables/pigs-head.md)
+- [Pork Shoulder](../items/consumables/pork-shoulder.md)

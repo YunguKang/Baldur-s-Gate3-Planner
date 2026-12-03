@@ -22,7 +22,7 @@ wiki_categories:
 
 # Minthara/Zombie
 
-| [Overview](https://bg3.wiki/wiki/Minthara) | [Approval](https://bg3.wiki/wiki/Minthara/Approval) | [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval) | [Banter](https://bg3.wiki/wiki/Minthara/Banter) | [Location Remarks](https://bg3.wiki/wiki/Minthara/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Minthara/Romance) | [Combat](https://bg3.wiki/wiki/Minthara/Combat) | Zombie |
+| [Overview](minthara.md) | [Approval](../characters/subpages/minthara-approval.md) | [Disapproval](../characters/subpages/minthara-disapproval.md) | [Banter](../characters/banter/minthara-banter.md) | [Location Remarks](../characters/subpages/minthara-location-remarks.md) | [Romance](../characters/subpages/minthara-romance.md) | [Combat](minthara-combat.md) | Zombie |
 |---|---|---|---|---|---|---|---|
 
 ## Zombie Minthara
@@ -38,15 +38,15 @@ Medium
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Zombie](https://bg3.wiki/wiki/Zombie)
+[Zombie](../races/zombie.md)
 
 ### Class
 
-[Paladin](https://bg3.wiki/wiki/Paladin)
+[Paladin](../classes/paladin.md)
 
 - Balanced
 
@@ -94,19 +94,19 @@ Medium
 
 ## Conditions
 
-- [**Reconfigured: Undead**](https://bg3.wiki/wiki/Reconfigured:_Undead)• The foulest stench is in the air...
+- [**Reconfigured: Undead**](../conditions/reconfigured-undead.md)• The foulest stench is in the air...
 
 ## Features
 
-- [**Dual Wielder**](https://bg3.wiki/wiki/Dual_Wielder)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](https://bg3.wiki/wiki/Two-Handed).
-- [**Dual Wielder: Bonus Armour Class**](https://bg3.wiki/wiki/Dual_Wielder:_Bonus_Armour_Class)+1 to [AC](https://bg3.wiki/wiki/AC) while dual-wielding.
-- [**Defence**](https://bg3.wiki/wiki/Defence)+1 to [AC](https://bg3.wiki/wiki/AC) while wearing [armour](https://bg3.wiki/wiki/Armour).
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Drow Weapon Training**](https://bg3.wiki/wiki/Drow_Weapon_Training)Has [proficiency](https://bg3.wiki/wiki/Proficiency) with [rapiers](https://bg3.wiki/wiki/Rapiers), [shortswords](https://bg3.wiki/wiki/Shortswords), and [hand crossbows](https://bg3.wiki/wiki/Hand_crossbows).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Dual Wielder**](../features/passive/dual-wielder.md)Can use Two-Weapon Fighting with any weapons that aren't [Two-Handed](../equipment/weapon-properties/two-handed.md).
+- [**Dual Wielder: Bonus Armour Class**](../features/passive/dual-wielder-bonus-armour-class.md)+1 to [AC](../core-rules/armour-class.md) while dual-wielding.
+- [**Defence**](../features/passive/defence.md)+1 to [AC](../core-rules/armour-class.md) while wearing [armour](../equipment/armour/armour.md).
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Drow Weapon Training**](../features/passive/drow-weapon-training.md)Has [proficiency](../core-rules/proficiency.md) with [rapiers](../equipment/other/rapiers.md), [shortswords](../equipment/other/shortswords.md), and [hand crossbows](https://bg3.wiki/wiki/Hand_crossbows).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -122,15 +122,15 @@ Medium
 
 `Zombie`
 
-**Zombie Minthara** is a Minthara who died during one of the events of the game and is now transformed into a [Zombie](https://bg3.wiki/wiki/Zombie).
+**Zombie Minthara** is a Minthara who died during one of the events of the game and is now transformed into a [Zombie](../races/zombie.md).
 
 ## Involvement
 
-Minthara was resurrected by [Balthazar](https://bg3.wiki/wiki/Balthazar) to serve the [Absolute](https://bg3.wiki/wiki/Absolute) as a mindless Zombie. She is at the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) if she died at some point of the game and the party is captured by Balthazar for his experiments.
+Minthara was resurrected by [Balthazar](balthazar.md) to serve the [Absolute](../unsorted/absolute.md) as a mindless Zombie. She is at the [Mind Flayer Colony](../locations/mind-flayer-colony.md) if she died at some point of the game and the party is captured by Balthazar for his experiments.
 
 ## Attacks and actions
 
-[Slam](https://bg3.wiki/wiki/Slam_(Zombie)) (Action)
+[Slam](../features/actions/slam-zombie.md) (Action)
 
 Hit a target with your bare fists.
 

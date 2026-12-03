@@ -39,11 +39,11 @@ Female
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Family
 
-[Ikaron](https://bg3.wiki/wiki/Ikaron) (son)
+[Ikaron](ikaron.md) (son)
 
 ### Occupation
 
@@ -53,19 +53,19 @@ Cook
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -119,9 +119,9 @@ Cook
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -171,9 +171,9 @@ Cook
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -223,9 +223,9 @@ Cook
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -249,7 +249,7 @@ Cook
 
 `DEN_Trader_Food`
 
-**Okta** is an elder of the tiefling refugees sheltering in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One). She is [Ikaron's](https://bg3.wiki/wiki/Ikaron) mother.
+**Okta** is an elder of the tiefling refugees sheltering in the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md). She is [Ikaron's](ikaron.md) mother.
 
 > “ Best to fill your belly now - while we still can. „
 
@@ -259,7 +259,7 @@ Cook
 
 ### Act One
 
-Okta is usually preparing stew for the refugees at X: 195 Y: 550. When a party member speaks with her for the first time, she offers them a bowl of [Gruel](https://bg3.wiki/wiki/Gruel).
+Okta is usually preparing stew for the refugees at X: 195 Y: 550. When a party member speaks with her for the first time, she offers them a bowl of [Gruel](../items/consumables/gruel.md).
 
 Lae'zel, Astarion, Karlach and Shadowheart can chose to say: *"A bowl of grey goo. Reminds me of home."* When a party member answers Okta's question *"You been on hard times too, huh?"* with *"It's all in the past"*, they are given one extra portion.
 
@@ -267,11 +267,11 @@ Lae'zel, Astarion, Karlach and Shadowheart can chose to say: *"A bowl of grey go
 
 *Corresponds to `DEN_Trader_Food`*
 
-*The [Fancy Trader Table](https://bg3.wiki/wiki/Fancy_Trader_Table) is worth a total of 55.5 + # [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) on average.*
+*The [Fancy Trader Table](../items/tables/fancy-trader-table.md) is worth a total of 55.5 + # [Camp Supplies](../items/consumables/camp-supplies.md) on average.*
 
 #### Food
 
-*Rolls two or three times. Worth 14.8 [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) on average.*
+*Rolls two or three times. Worth 14.8 [Camp Supplies](../items/consumables/camp-supplies.md) on average.*
 
 | Quantity | 2 | 3 |
 |---|---|---|
@@ -279,18 +279,18 @@ Lae'zel, Astarion, Karlach and Shadowheart can chose to say: *"A bowl of grey go
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Food Supply Table 2](https://bg3.wiki/wiki/Food_Supply_Table_2) | [Food Supply Table 2](https://bg3.wiki/wiki/Food_Supply_Table_2) | 1 | 1/22 |
-| [Food Supply Table 3](https://bg3.wiki/wiki/Food_Supply_Table_3) | [Food Supply Table 3](https://bg3.wiki/wiki/Food_Supply_Table_3) | 1 | 2/22 |
-| [Food Supply Table 4](https://bg3.wiki/wiki/Food_Supply_Table_4) | [Food Supply Table 4](https://bg3.wiki/wiki/Food_Supply_Table_4) | 1 | 3/22 |
-| [Food Supply Table 5](https://bg3.wiki/wiki/Food_Supply_Table_5) | [Food Supply Table 5](https://bg3.wiki/wiki/Food_Supply_Table_5) | 1 | 4/22 |
-| [Food Supply Table 6](https://bg3.wiki/wiki/Food_Supply_Table_6) | [Food Supply Table 6](https://bg3.wiki/wiki/Food_Supply_Table_6) | 1 | 4/22 |
-| [Food Supply Table 7](https://bg3.wiki/wiki/Food_Supply_Table_7) | [Food Supply Table 7](https://bg3.wiki/wiki/Food_Supply_Table_7) | 1 | 4/22 |
-| [Food Supply Table 10](https://bg3.wiki/wiki/Food_Supply_Table_10) | [Food Supply Table 10](https://bg3.wiki/wiki/Food_Supply_Table_10) | 1 | 3/22 |
-| [Food Supply Table 12](https://bg3.wiki/wiki/Food_Supply_Table_12) [1] | [Food Supply Table 12](https://bg3.wiki/wiki/Food_Supply_Table_12) [1] | 1 | 1/22 |
+| [Food Supply Table 2](../items/tables/food-supply-table-2.md) | [Food Supply Table 2](../items/tables/food-supply-table-2.md) | 1 | 1/22 |
+| [Food Supply Table 3](../items/tables/food-supply-table-3.md) | [Food Supply Table 3](../items/tables/food-supply-table-3.md) | 1 | 2/22 |
+| [Food Supply Table 4](../items/tables/food-supply-table-4.md) | [Food Supply Table 4](../items/tables/food-supply-table-4.md) | 1 | 3/22 |
+| [Food Supply Table 5](../items/tables/food-supply-table-5.md) | [Food Supply Table 5](../items/tables/food-supply-table-5.md) | 1 | 4/22 |
+| [Food Supply Table 6](../items/tables/food-supply-table-6.md) | [Food Supply Table 6](../items/tables/food-supply-table-6.md) | 1 | 4/22 |
+| [Food Supply Table 7](../items/tables/food-supply-table-7.md) | [Food Supply Table 7](../items/tables/food-supply-table-7.md) | 1 | 4/22 |
+| [Food Supply Table 10](../items/tables/food-supply-table-10.md) | [Food Supply Table 10](../items/tables/food-supply-table-10.md) | 1 | 3/22 |
+| [Food Supply Table 12](../items/tables/food-supply-table-12.md) [1] | [Food Supply Table 12](../items/tables/food-supply-table-12.md) [1] | 1 | 1/22 |
 
 #### Cooked food
 
-*Rolls 1-3 times. Worth # [Camp Supplies](https://bg3.wiki/wiki/Camp_Supplies) on average.*
+*Rolls 1-3 times. Worth # [Camp Supplies](../items/consumables/camp-supplies.md) on average.*
 
 | Quantity | 1 | 2 | 3 |
 |---|---|---|---|
@@ -298,15 +298,15 @@ Lae'zel, Astarion, Karlach and Shadowheart can chose to say: *"A bowl of grey go
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Cooked Food Supply Table 5](https://bg3.wiki/wiki/Cooked_Food_Supply_Table_5) | [Cooked Food Supply Table 5](https://bg3.wiki/wiki/Cooked_Food_Supply_Table_5) | 1 | 5/19 |
-| [Cooked Food Supply Table 8](https://bg3.wiki/wiki/Cooked_Food_Supply_Table_8) | [Cooked Food Supply Table 8](https://bg3.wiki/wiki/Cooked_Food_Supply_Table_8) | 1 | 1/19 |
-| [Cooked Food Supply Table 10](https://bg3.wiki/wiki/Cooked_Food_Supply_Table_10) | [Cooked Food Supply Table 10](https://bg3.wiki/wiki/Cooked_Food_Supply_Table_10) | 1 | 5/19 |
-| [Cooked Food Supply Table 15](https://bg3.wiki/wiki/Cooked_Food_Supply_Table_15) | [Cooked Food Supply Table 15](https://bg3.wiki/wiki/Cooked_Food_Supply_Table_15) | 1 | 5/19 |
-| [Cooked Food Supply Table 20](https://bg3.wiki/wiki/Cooked_Food_Supply_Table_20) | [Cooked Food Supply Table 20](https://bg3.wiki/wiki/Cooked_Food_Supply_Table_20) | 1 | 3/19 |
+| [Cooked Food Supply Table 5](../items/tables/cooked-food-supply-table-5.md) | [Cooked Food Supply Table 5](../items/tables/cooked-food-supply-table-5.md) | 1 | 5/19 |
+| [Cooked Food Supply Table 8](../items/tables/cooked-food-supply-table-8.md) | [Cooked Food Supply Table 8](../items/tables/cooked-food-supply-table-8.md) | 1 | 1/19 |
+| [Cooked Food Supply Table 10](../items/tables/cooked-food-supply-table-10.md) | [Cooked Food Supply Table 10](../items/tables/cooked-food-supply-table-10.md) | 1 | 5/19 |
+| [Cooked Food Supply Table 15](../items/tables/cooked-food-supply-table-15.md) | [Cooked Food Supply Table 15](../items/tables/cooked-food-supply-table-15.md) | 1 | 5/19 |
+| [Cooked Food Supply Table 20](../items/tables/cooked-food-supply-table-20.md) | [Cooked Food Supply Table 20](../items/tables/cooked-food-supply-table-20.md) | 1 | 3/19 |
 
 #### Drinks
 
-*Rolls 0-2 times on the [Drink Supply Table](https://bg3.wiki/wiki/Drink_Supply_Table). Worth 0.7 Camp Supplies on average.*
+*Rolls 0-2 times on the [Drink Supply Table](../items/tables/drink-supply-table.md). Worth 0.7 Camp Supplies on average.*
 
 | Quantity | 0 | 1 | 2 |
 |---|---|---|---|
@@ -314,7 +314,7 @@ Lae'zel, Astarion, Karlach and Shadowheart can chose to say: *"A bowl of grey go
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Drink Supply Table](https://bg3.wiki/wiki/Drink_Supply_Table) | [Drink Supply Table](https://bg3.wiki/wiki/Drink_Supply_Table) | 1 | Always |
+| [Drink Supply Table](../items/tables/drink-supply-table.md) | [Drink Supply Table](../items/tables/drink-supply-table.md) | 1 | Always |
 
 #### Supply pack
 
@@ -322,16 +322,16 @@ Lae'zel, Astarion, Karlach and Shadowheart can chose to say: *"A bowl of grey go
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Supply Pack](https://bg3.wiki/wiki/Supply_Pack) | [Supply Pack](https://bg3.wiki/wiki/Supply_Pack) | 1 | Always |
+| [Supply Pack](../items/consumables/supply-pack.md) | [Supply Pack](../items/consumables/supply-pack.md) | 1 | Always |
 
 ## Related quests
 
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Idle banter
 
-Okta occasionally talks to [Ikaron](https://bg3.wiki/wiki/Ikaron):
+Okta occasionally talks to [Ikaron](ikaron.md):
 
 [2]
 
@@ -394,7 +394,7 @@ If the Emerald Grove is assaulted, Okta huddles with Bex, Danis, and Ikaron:
 -
   - **Danis**: Right. Silence it is.
 
-If the tieflings prepare to leave for Baldur's Gate, Okta continues talking to [Ikaron](https://bg3.wiki/wiki/Ikaron):
+If the tieflings prepare to leave for Baldur's Gate, Okta continues talking to [Ikaron](ikaron.md):
 
 [4]
 
@@ -443,7 +443,7 @@ If the tieflings prepare to leave for Baldur's Gate, Okta continues talking to [
 
 ## Notes and references
 
-1. ↑ [Food Supply Table 12](https://bg3.wiki/wiki/Food_Supply_Table_12) consists entirely of a single [Pumpkin](https://bg3.wiki/wiki/Pumpkin).
+1. ↑ [Food Supply Table 12](../items/tables/food-supply-table-12.md) consists entirely of a single [Pumpkin](../items/consumables/pumpkin.md).
 2. ↑ 2.0 2.1 Dialogue file: [Act1/DEN/DEN_AttackOnDen_AD_ChefAndSon](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_AttackOnDen_AD_ChefAndSon.html)
 3. ↑ 3.0 3.1 3.2 Dialogue file: [Act1/DEN/DEN_AttackOnDen_AD_Refugees](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_AttackOnDen_AD_Refugees.html)
 4. ↑ 4.0 4.1 4.2 Dialogue file: [Act1/DEN/DEN_AttackOnDen_AD_ChefAndSonPacking](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_AttackOnDen_AD_ChefAndSonPacking.html)

@@ -58,7 +58,7 @@ Male
 
 ### Hometown
 
-[Elturel](https://bg3.wiki/wiki/Elturel)
+[Elturel](../lore/elturel.md)
 
 ## Stats
 
@@ -297,7 +297,7 @@ Male
 
 ## Background
 
-Zevlor was a Commander of the [Hellriders](https://bg3.wiki/wiki/Hellriders) of [Elturel](https://bg3.wiki/wiki/Elturel). After the Fall of Elturel, many people started viewing tieflings with distrust thinking their race was to blame for it. Due to this, Zevlor was forced to leave his position and abandon the city, taking a group of tieflings with him in the hopes for a better life at [Baldur's Gate](../locations/baldurs-gate.md).
+Zevlor was a Commander of the [Hellriders](../lore/hellriders.md) of [Elturel](../lore/elturel.md). After the Fall of Elturel, many people started viewing tieflings with distrust thinking their race was to blame for it. Due to this, Zevlor was forced to leave his position and abandon the city, taking a group of tieflings with him in the hopes for a better life at [Baldur's Gate](../locations/baldurs-gate.md).
 
 ## Involvement
 
@@ -305,25 +305,25 @@ Zevlor was a Commander of the [Hellriders](https://bg3.wiki/wiki/Hellriders) of 
 
 Zevlor is present during the initial [Goblin](../races/goblin.md) assault at the [Emerald Grove](../locations/emerald-grove.md). He defends the Grove against the attack together with some tieflings as well as [Aradin](aradin-beno.md), and [Wyll](wyll.md).
 
-If the player character speaks with Zevlor after the skirmish, he requests their aid in dealing with [Kagha](kagha.md) and the Goblin leaders. If they agree to help him and are successful in stopping her, he rewards the party with his enchanted gloves, [Hellrider's Pride](https://bg3.wiki/wiki/Hellrider's_Pride).
+If the player character speaks with Zevlor after the skirmish, he requests their aid in dealing with [Kagha](kagha.md) and the Goblin leaders. If they agree to help him and are successful in stopping her, he rewards the party with his enchanted gloves, [Hellrider's Pride](../equipment/handwear/hellriders-pride.md).
 
-If the party sides with the tieflings against [Minthara](minthara.md) and the forces of the [Absolute](../unsorted/absolute.md) and Zevlor survives, he is extremely grateful, and prepares a surprise [celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration) at the [Campsite](../locations/campsite.md) with the rest of the refugees, before leading them to the city. After this, he bids them farewell with hopes of encountering the party again.
+If the party sides with the tieflings against [Minthara](minthara.md) and the forces of the [Absolute](../unsorted/absolute.md) and Zevlor survives, he is extremely grateful, and prepares a surprise [celebration](../locations/tiefling-refugee-celebration.md) at the [Campsite](../locations/campsite.md) with the rest of the refugees, before leading them to the city. After this, he bids them farewell with hopes of encountering the party again.
 
 If the player character sides with Minthara and the rest of the goblins instead, he furiously calls them a traitor, and takes up arms to defend his people.
 
-If Zevlor dies while siding with the tiefling refugees, [Asharak](https://bg3.wiki/wiki/Asharak) replaces him as the refugees' leader. If Asharak is also dead or otherwise unavailable, [Cerys](https://bg3.wiki/wiki/Cerys) replaces Zevlor. In this scenario, Cerys only appears after the Goblin Leaders are defeated.
+If Zevlor dies while siding with the tiefling refugees, [Asharak](asharak.md) replaces him as the refugees' leader. If Asharak is also dead or otherwise unavailable, [Cerys](cerys.md) replaces Zevlor. In this scenario, Cerys only appears after the Goblin Leaders are defeated.
 
-Travelling to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) before resolving Kagha's [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)), results in the expulsion of all the tiefling refugees from the Emerald Grove; Zevlor's corpse is then among the bodies of all the other refugees near the bridge to the [Blighted Village](../meta/blighted-village.md).
+Travelling to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) before resolving Kagha's [Rite of Thorns](../lore/rite-of-thorns-ritual.md), results in the expulsion of all the tiefling refugees from the Emerald Grove; Zevlor's corpse is then among the bodies of all the other refugees near the bridge to the [Blighted Village](../meta/blighted-village.md).
 
 If the player character persists in telling Zevlor to vacate the grove per Kagha's request, he initiates a fight against the party. If Zevlor is killed, then the party cannot participate in the goblin raid of the grove; Minthara tells the party to infiltrate and attack at first light, but the grove spawns in a post-raided state the following morning.
 
 ### Act Two
 
-> Main article: [Find Zevlor](https://bg3.wiki/wiki/Find_Zevlor)
+> Main article: [Find Zevlor](../quests/find-zevlor.md)
 
 If Zevlor survives Act One, he and the other refugees make their way through the Shadow-Cursed Lands.
 
-By speaking with the surviving tieflings at the [Last Light Inn](../locations/last-light-inn.md), the party can find out that the refugees were attacked and Zevlor tried to surrender. He was then captured along with several other tieflings. This initiates the quest [Find Zevlor](https://bg3.wiki/wiki/Find_Zevlor).
+By speaking with the surviving tieflings at the [Last Light Inn](../locations/last-light-inn.md), the party can find out that the refugees were attacked and Zevlor tried to surrender. He was then captured along with several other tieflings. This initiates the quest [Find Zevlor](../quests/find-zevlor.md).
 
 ## Mind Flayer Colony differences and additions
 
@@ -358,8 +358,8 @@ By speaking with the surviving tieflings at the [Last Light Inn](../locations/la
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
-- [**Aura of Devotion**](https://bg3.wiki/wiki/Aura_of_Devotion_(aura))The paladin and any nearby allies can't be [Charmed](../conditions/technical/charmed-status-group.md).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Devotion**](../conditions/aura-of-devotion-aura.md)The paladin and any nearby allies can't be [Charmed](../conditions/technical/charmed-status-group.md).
 
 ## Features
 
@@ -393,8 +393,8 @@ By speaking with the surviving tieflings at the [Last Light Inn](../locations/la
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
-- [**Aura of Devotion**](https://bg3.wiki/wiki/Aura_of_Devotion_(aura))The paladin and any nearby allies can't be [Charmed](../conditions/technical/charmed-status-group.md).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Devotion**](../conditions/aura-of-devotion-aura.md)The paladin and any nearby allies can't be [Charmed](../conditions/technical/charmed-status-group.md).
 
 ## Features
 
@@ -434,8 +434,8 @@ By speaking with the surviving tieflings at the [Last Light Inn](../locations/la
 
 ## Conditions
 
-- [**Aura of Courage**](https://bg3.wiki/wiki/Aura_of_Courage_(aura))The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
-- [**Warden of Vitality**](https://bg3.wiki/wiki/Warden_of_Vitality_(aura))• Affected entity can use [Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality) to heal itself or nearby allies.
+- [**Aura of Courage**](../conditions/aura-of-courage-aura.md)The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
+- [**Warden of Vitality**](../conditions/warden-of-vitality-aura.md)• Affected entity can use [Restore Vitality](../spells/level-3/restore-vitality.md) to heal itself or nearby allies.
 
 ## Features
 
@@ -469,8 +469,8 @@ By speaking with the surviving tieflings at the [Last Light Inn](../locations/la
 
 ## Conditions
 
-- [**Aura of Courage**](https://bg3.wiki/wiki/Aura_of_Courage_(aura))The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
-- [**Warden of Vitality**](https://bg3.wiki/wiki/Warden_of_Vitality_(aura))• Affected entity can use [Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality) to heal itself or nearby allies.
+- [**Aura of Courage**](../conditions/aura-of-courage-aura.md)The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
+- [**Warden of Vitality**](../conditions/warden-of-vitality-aura.md)• Affected entity can use [Restore Vitality](../spells/level-3/restore-vitality.md) to heal itself or nearby allies.
 
 ## Features
 
@@ -504,24 +504,24 @@ By speaking with the surviving tieflings at the [Last Light Inn](../locations/la
 
 ## Conditions
 
-- [**Aura of Courage**](https://bg3.wiki/wiki/Aura_of_Courage_(aura))The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
-- [**Warden of Vitality**](https://bg3.wiki/wiki/Warden_of_Vitality_(aura))• Affected entity can use [Restore Vitality](https://bg3.wiki/wiki/Restore_Vitality) to heal itself or nearby allies.
+- [**Aura of Courage**](../conditions/aura-of-courage-aura.md)The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
+- [**Warden of Vitality**](../conditions/warden-of-vitality-aura.md)• Affected entity can use [Restore Vitality](../spells/level-3/restore-vitality.md) to heal itself or nearby allies.
 
 ## Features
 
 - [**Improved Divine Smite**](../features/passive/improved-divine-smite.md)Melee weapon attacks deal +1d8 [Radiant](../core-rules/damage-types/radiant.md).
 
-Zevlor can later be found in a [transformation pod](https://bg3.wiki/wiki/Mind_Flayer_Pod) within the [Mind Flayer Colony](../locations/mind-flayer-colony.md). He can be released by opening all pods, which initiates combat with several [Mind Flayer (creature)s](https://bg3.wiki/wiki/Mind_Flayer_(creature)). If Zevlor survives, he tells the party how the Absolute infiltrated his mind, causing him to call out the surrender during the attack on the refugees. He believes the other tieflings will not welcome him back and cannot be convinced otherwise, ultimately leaving on his own. He can otherwise be purged along with all the mind flayers, killing him.
+Zevlor can later be found in a [transformation pod](../world/mind-flayer-pod.md) within the [Mind Flayer Colony](../locations/mind-flayer-colony.md). He can be released by opening all pods, which initiates combat with several [Mind Flayer (creature)s](mind-flayer-creature.md). If Zevlor survives, he tells the party how the Absolute infiltrated his mind, causing him to call out the surrender during the attack on the refugees. He believes the other tieflings will not welcome him back and cannot be convinced otherwise, ultimately leaving on his own. He can otherwise be purged along with all the mind flayers, killing him.
 
 ### Act Three
 
-If Zevlor is neither killed nor released at the Mind Flayer Colony, [Orin the Red](orin.md) kills him instead and leaves his corpse along with a [Grand Infernal Painting](https://bg3.wiki/wiki/Grand_Infernal_Painting) at the campsite. Communing with his corpse reveals he was used as an offering and that Orin is below the city.
+If Zevlor is neither killed nor released at the Mind Flayer Colony, [Orin the Red](orin.md) kills him instead and leaves his corpse along with a [Grand Infernal Painting](../items/other/grand-infernal-painting.md) at the campsite. Communing with his corpse reveals he was used as an offering and that Orin is below the city.
 
-Otherwise, if he is saved from the pod in the [Mind Flayer Colony](../locations/mind-flayer-colony.md), his [Hellrider Platoon](https://bg3.wiki/wiki/Hellrider_Platoon) can be summoned as allies using the [Call Forth Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) Class Action while ascending towards the [Netherbrain](the-netherbrain.md) at [High Hall](../locations/high-hall.md). However, he along with the [Armored Owlbear](https://bg3.wiki/wiki/Owlbear_Cub), are two major characters who can permanently die during this final fight. If Zevlor dies, he is removed from the [Epilogue](https://bg3.wiki/wiki/Epilogue).
+Otherwise, if he is saved from the pod in the [Mind Flayer Colony](../locations/mind-flayer-colony.md), his [Hellrider Platoon](../features/actions/hellrider-platoon.md) can be summoned as allies using the [Call Forth Allies](../features/actions/gather-your-allies-class-action.md) Class Action while ascending towards the [Netherbrain](the-netherbrain.md) at [High Hall](../locations/high-hall.md). However, he along with the [Armored Owlbear](owlbear-cub.md), are two major characters who can permanently die during this final fight. If Zevlor dies, he is removed from the [Epilogue](../quests/acts/epilogue.md).
 
 ### Epilogue
 
-If Zevlor survives the Netherbrain fight, a thank-you note from him is in the [Chest of Grateful Words](https://bg3.wiki/wiki/Chest_of_Grateful_Words). In his note he reveals the Hellriders now [have no oath](../classes/subclasses/oathbreaker.md) but have nevertheless taken up residence in Baldur's Gate to protect the city from suffering as they did in Elturel.
+If Zevlor survives the Netherbrain fight, a thank-you note from him is in the [Chest of Grateful Words](../items/other/chest-of-grateful-words.md). In his note he reveals the Hellriders now [have no oath](../classes/subclasses/oathbreaker.md) but have nevertheless taken up residence in Baldur's Gate to protect the city from suffering as they did in Elturel.
 
 ## Combat
 
@@ -535,7 +535,7 @@ This reaction won't trigger on a [Critical Hit](../core-rules/critical-hit.md).
 
 - UID `Interrupt_Smite_Divine`
 
-[Infernal Legacy: Hellish Rebuke](https://bg3.wiki/wiki/Infernal_Legacy:_Hellish_Rebuke) (Reaction)
+[Infernal Legacy: Hellish Rebuke](../spells/level-1/infernal-legacy-hellish-rebuke.md) (Reaction)
 
 React to your next attacker with flames that deal 3d10 [Fire](../core-rules/damage-types/fire.md) damage.
 
@@ -631,7 +631,7 @@ If killed during raid on grove:
   -
     - **Zevlor**: Plenty... to have... none... to tell...
 
-If killed in the [Tadpoling Centre](https://bg3.wiki/wiki/Tadpoling_Centre):
+If killed in the [Tadpoling Centre](../locations/tadpoling-centre.md):
 
 [6]
 
@@ -668,17 +668,17 @@ If killed in the [Tadpoling Centre](https://bg3.wiki/wiki/Tadpoling_Centre):
 
 ## Related quests
 
-- [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins)
-- [Find Zevlor](https://bg3.wiki/wiki/Find_Zevlor)
+- [Defeat the Goblins](../quests/defeat-the-goblins.md)
+- [Find Zevlor](../quests/find-zevlor.md)
 - [Gather Your Allies](../quests/gather-your-allies-quest.md)
 - [Raid the Emerald Grove](../quests/raid-the-emerald-grove.md)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
-  - [Kill Kagha](https://bg3.wiki/wiki/Kill_Kagha)
+- [Save the Refugees](../quests/save-the-refugees.md)
+  - [Kill Kagha](../quests/kill-kagha.md)
 
 ## Related literature
 
-- [Grove Annals](https://bg3.wiki/wiki/Grove_Annals)
-- [Letter from Zevlor](https://bg3.wiki/wiki/Letter_from_Zevlor)
+- [Grove Annals](../items/other/grove-annals.md)
+- [Letter from Zevlor](../items/books/letter-from-zevlor.md)
 
 ## Notes and references
 

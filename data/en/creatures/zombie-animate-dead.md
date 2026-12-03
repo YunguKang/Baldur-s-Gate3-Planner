@@ -27,15 +27,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Zombie](https://bg3.wiki/wiki/Zombie)
+[Zombie](../races/zombie.md)
 
 - Balanced
 - Explorer
@@ -80,8 +80,8 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Undead Fortitude**](../features/passive/undead-fortitude.md)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Explorer Difficulty Stats
 
@@ -123,8 +123,8 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Undead Fortitude**](../features/passive/undead-fortitude.md)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Technical
 
@@ -140,21 +140,21 @@ wiki_categories:
 
 `AnimateDead_Zombie`
 
-**Zombies** can be summoned via [Animate Dead](https://bg3.wiki/wiki/Animate_Dead) and similar actions. The summoned creature is a special [zombie](https://bg3.wiki/wiki/Zombie) variant.
+**Zombies** can be summoned via [Animate Dead](../spells/level-3/animate-dead.md) and similar actions. The summoned creature is a special [zombie](../races/zombie.md) variant.
 
 ## About
 
-[Animate Dead](https://bg3.wiki/wiki/Animate_Dead) is a level 3 necromancy spell available to level 5 [Clerics](https://bg3.wiki/wiki/Cleric), [Wizards](https://bg3.wiki/wiki/Wizard), and [Circle of the Spores](https://bg3.wiki/wiki/Circle_of_the_Spores) [Druids](https://bg3.wiki/wiki/Druid), as well as level 9 [Oathbreaker](https://bg3.wiki/wiki/Oathbreaker) [Paladins](https://bg3.wiki/wiki/Paladin). It can also be cast with a [Scroll of Animate Dead](https://bg3.wiki/wiki/Scroll_of_Animate_Dead). Normally, it requires a corpse to be targeted; in some places, such as the [Lower City Graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)), this limitation does not apply.
+[Animate Dead](../spells/level-3/animate-dead.md) is a level 3 necromancy spell available to level 5 [Clerics](../classes/cleric.md), [Wizards](../classes/wizard.md), and [Circle of the Spores](../classes/subclasses/circle-of-the-spores.md) [Druids](../classes/druid.md), as well as level 9 [Oathbreaker](../classes/subclasses/oathbreaker.md) [Paladins](../classes/paladin.md). It can also be cast with a [Scroll of Animate Dead](../items/consumables/scroll-of-animate-dead.md). Normally, it requires a corpse to be targeted; in some places, such as the [Lower City Graveyard](../locations/graveyard-lower-city.md), this limitation does not apply.
 
-The raised zombie can apply [Crawling Gnaw](https://bg3.wiki/wiki/Crawling_Gnaw) to targets it hits. When a creature dies with the [Crawling Gnaw](https://bg3.wiki/wiki/Crawling_Gnaw) condition active, they raise as a "Newborn Zombie." A Newborn Zombie has 10 HP and takes 1 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage each turn. A Newborn Zombie otherwise has the same stats as a regular Zombie.
+The raised zombie can apply [Crawling Gnaw](../conditions/crawling-gnaw.md) to targets it hits. When a creature dies with the [Crawling Gnaw](../conditions/crawling-gnaw.md) condition active, they raise as a "Newborn Zombie." A Newborn Zombie has 10 HP and takes 1 [Necrotic](../core-rules/damage-types/necrotic.md) damage each turn. A Newborn Zombie otherwise has the same stats as a regular Zombie.
 
 ## Combat
 
 ### Attacks and actions
 
-[Slam](https://bg3.wiki/wiki/Slam_(Animate_Dead_Zombie)) (Action)
+[Slam](../features/actions/slam-animate-dead-zombie.md) (Action)
 
-Hit a target with your bare fists and infect it with the [Crawling Gnaw](https://bg3.wiki/wiki/Crawling_Gnaw).
+Hit a target with your bare fists and infect it with the [Crawling Gnaw](../conditions/crawling-gnaw.md).
 
 Constructs, elementals, oozes, plants, undead, and members of your adventuring party can't be infected.
 
@@ -162,8 +162,8 @@ Constructs, elementals, oozes, plants, undead, and members of your adventuring p
 
 ### Undead Fortitude
 
-Due to their passive [Undead Fortitude](https://bg3.wiki/wiki/Undead_Fortitude), zombies can come back to life at 1 HP when killed, unless the killing blow was a critical hit, or the damage type is [Radiant](https://bg3.wiki/wiki/Radiant). This can make zombies resilient to death, thus requiring more actions to kill.
+Due to their passive [Undead Fortitude](../features/passive/undead-fortitude.md), zombies can come back to life at 1 HP when killed, unless the killing blow was a critical hit, or the damage type is [Radiant](../core-rules/damage-types/radiant.md). This can make zombies resilient to death, thus requiring more actions to kill.
 
 ## See also
 
-- [Fungal Zombie](https://bg3.wiki/wiki/Fungal_Zombie)
+- [Fungal Zombie](fungal-zombie.md)

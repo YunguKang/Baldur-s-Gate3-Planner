@@ -35,15 +35,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -97,7 +97,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -147,7 +147,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -197,7 +197,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -221,7 +221,7 @@ Male
 
 `Exploration_Minor`
 
-**Liam** is a [human](https://bg3.wiki/wiki/Human) trapped in the torture rack of the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Liam** is a [human](../races/human.md) trapped in the torture rack of the [Shattered Sanctum](../locations/shattered-sanctum.md) in [Act One](../quests/acts/act-one.md).
 
 > “ G-get away! Please, no more! „
 
@@ -231,14 +231,14 @@ Male
 
 ### Act One
 
-Liam is one of the adventurers who accompanied [Aradin Beno](https://bg3.wiki/wiki/Aradin_Beno) to the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum) in hopes of [finding the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong). According to [Remira](https://bg3.wiki/wiki/Remira), Liam was the first to charge the goblins, but the other adventurers thought he was reckless and left him to his fate.
+Liam is one of the adventurers who accompanied [Aradin Beno](aradin-beno.md) to the [Shattered Sanctum](../locations/shattered-sanctum.md) in hopes of [finding the Nightsong](../quests/find-the-nightsong.md). According to [Remira](remira.md), Liam was the first to charge the goblins, but the other adventurers thought he was reckless and left him to his fate.
 
-Liam is in the Shattered Sanctum being interrogated by [Torturer Spike](https://bg3.wiki/wiki/Spike) and [Grush](https://bg3.wiki/wiki/Grush). The party can show the goblins how to properly torture their prisoner. If successful, Liam reveals the location of the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) and Torturer Spike reports the information to [Minthara](https://bg3.wiki/wiki/Minthara). Doing so grants the [Grabbing the Poker with Both Hands](https://bg3.wiki/wiki/Haunted_One#Grabbing_the_Poker_with_Both_Hands) to party members with the [Haunted One](https://bg3.wiki/wiki/Haunted_One) background.
+Liam is in the Shattered Sanctum being interrogated by [Torturer Spike](spike.md) and [Grush](grush.md). The party can show the goblins how to properly torture their prisoner. If successful, Liam reveals the location of the [Emerald Grove](../locations/emerald-grove.md) and Torturer Spike reports the information to [Minthara](minthara.md). Doing so grants the [Grabbing the Poker with Both Hands](../backgrounds/haunted-one.md) to party members with the [Haunted One](../backgrounds/haunted-one.md) background.
 
-After the goblins leave, Liam does not believe the party is on his side and claims they could have killed him. The party can attempt to calm him and then ask him about [Halsin](https://bg3.wiki/wiki/Halsin) and his search for the Nightsong.
+After the goblins leave, Liam does not believe the party is on his side and claims they could have killed him. The party can attempt to calm him and then ask him about [Halsin](halsin.md) and his search for the Nightsong.
 
-Alternatively, the party can free Liam by killing the goblins or convincing Torturer Spike to leave. If successfully released, Liam flees through a hidden exit in the same room, and party members with the [Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background gain the [Fate Worse Than Death](https://bg3.wiki/wiki/Folk_Hero#Fate_Worse_Than_Death) inspiration. He then moves to the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) next to his fellow adventures to rest (if Aradin's adventurers remained in the Emerald Grove and are still alive).
+Alternatively, the party can free Liam by killing the goblins or convincing Torturer Spike to leave. If successfully released, Liam flees through a hidden exit in the same room, and party members with the [Folk Hero](../backgrounds/folk-hero.md) background gain the [Fate Worse Than Death](../backgrounds/folk-hero.md) inspiration. He then moves to the [Emerald Grove](../locations/emerald-grove.md) next to his fellow adventures to rest (if Aradin's adventurers remained in the Emerald Grove and are still alive).
 
 ## Related quests
 
-- [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong)
+- [Find the Nightsong](../quests/find-the-nightsong.md)

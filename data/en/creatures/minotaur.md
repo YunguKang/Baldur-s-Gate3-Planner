@@ -89,7 +89,7 @@ wiki_categories:
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Muscular**](https://bg3.wiki/wiki/Muscular)Has advantage on ability checks and saving throws using Athletics.
+- [**Muscular**](../features/passive/muscular.md)Has advantage on ability checks and saving throws using Athletics.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
@@ -141,7 +141,7 @@ wiki_categories:
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Muscular**](https://bg3.wiki/wiki/Muscular)Has advantage on ability checks and saving throws using Athletics.
+- [**Muscular**](../features/passive/muscular.md)Has advantage on ability checks and saving throws using Athletics.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
@@ -194,7 +194,7 @@ wiki_categories:
 
 - [**Brutal Critical**](../features/passive/brutal-critical.md)You've trained to strike swift and true. When you land a [Critical Hit](../core-rules/critical-hit.md), you roll an extra damage die as well as the normal additional critical die.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Muscular**](https://bg3.wiki/wiki/Muscular)Has advantage on ability checks and saving throws using Athletics.
+- [**Muscular**](../features/passive/muscular.md)Has advantage on ability checks and saving throws using Athletics.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
 
@@ -279,7 +279,7 @@ Leap at a target and possibly knock it [Prone](../conditions/prone.md).
 - AoE: 3 m (10 ft) Radius
 - Recharge: Per turn
 
-[Charge](https://bg3.wiki/wiki/Charge_(Minotaur)) (Action + Movement Speed)
+[Charge](../features/actions/charge-minotaur.md) (Action + Movement Speed)
 
 Charge forward, attacking all enemies in the way, pushing them back 2 m (7 ft) and possibly knocking them [Prone](../conditions/prone.md).
 
@@ -288,7 +288,7 @@ Charge forward, attacking all enemies in the way, pushing them back 2 m (7 ft) a
 - Pushes: 2 m (7 ft)
 - Recharge: Per turn
 
-[Gore](https://bg3.wiki/wiki/Gore_(Minotaur)) (Action)
+[Gore](../features/actions/gore-minotaur.md) (Action)
 
 Impale a target and push it back 2 m (7 ft).
 
@@ -296,13 +296,13 @@ Impale a target and push it back 2 m (7 ft).
 - Melee: 1.5 m (5 ft)
 - Pushes: 2 m (7 ft)
 
-[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatclub (Minotaur)](https://bg3.wiki/wiki/Greatclub_(Minotaur))
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatclub (Minotaur)](../equipment/weapons/greatclub-minotaur.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Reckless Roar](https://bg3.wiki/wiki/Reckless_Roar) (Bonus Action)
+[Reckless Roar](../features/actions/reckless-roar.md) (Bonus Action)
 
 Gain [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Attackers also gain [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against you.
 
@@ -314,7 +314,7 @@ Gain [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/att
 
 ### Tactics
 
-A safer way to handle the two patrolling Minotaurs north of the [Selunite Outpost](../locations/selunite-outpost.md) is to keep most of the party hidden and use a party member with high movement speed and good jumping distance to lure them toward X: 120 Y: -175. A [Bulette](https://bg3.wiki/wiki/Bulette_(creature)) is scripted to emerge there for a few turns. Since it is [Territorial](https://bg3.wiki/wiki/Territorial), it attacks the Minotaurs and engages them in combat before [burrowing](https://bg3.wiki/wiki/Burrow_(Bulette)) away. After the Bulette has weakened them, the hidden party members can enter combat from stealth for an advantage and finish off the remaining Minotaurs.
+A safer way to handle the two patrolling Minotaurs north of the [Selunite Outpost](../locations/selunite-outpost.md) is to keep most of the party hidden and use a party member with high movement speed and good jumping distance to lure them toward X: 120 Y: -175. A [Bulette](bulette-creature.md) is scripted to emerge there for a few turns. Since it is [Territorial](../features/passive/territorial.md), it attacks the Minotaurs and engages them in combat before [burrowing](../features/actions/burrow-bulette.md) away. After the Bulette has weakened them, the hidden party members can enter combat from stealth for an advantage and finish off the remaining Minotaurs.
 
 ## Minotaur enemy variants
 

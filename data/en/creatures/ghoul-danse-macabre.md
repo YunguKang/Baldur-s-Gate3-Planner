@@ -24,21 +24,21 @@ wiki_categories:
 
 # Ghoul (Danse Macabre)
 
-> This article is about the creature summoned using Danse Macabre. For other uses, see [Ghoul (disambiguation)](https://bg3.wiki/wiki/Ghoul_(disambiguation)).
+> This article is about the creature summoned using Danse Macabre. For other uses, see [Ghoul (disambiguation)](../disambiguation/ghoul-disambiguation.md).
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Ghoul](https://bg3.wiki/wiki/Ghoul)
+[Ghoul](../races/ghoul.md)
 
 - Balanced
 - Explorer
@@ -83,12 +83,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Gnawing Horde**](https://bg3.wiki/wiki/Gnawing_Horde)• Ravenous Ghouls that fight alongside you.
+- [**Gnawing Horde**](../conditions/gnawing-horde.md)• Ravenous Ghouls that fight alongside you.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
 ## Explorer Difficulty Stats
 
@@ -130,45 +130,45 @@ wiki_categories:
 
 ## Conditions
 
-- [**Gnawing Horde**](https://bg3.wiki/wiki/Gnawing_Horde)• Ravenous Ghouls that fight alongside you.
+- [**Gnawing Horde**](../conditions/gnawing-horde.md)• Ravenous Ghouls that fight alongside you.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 
-**Ghouls** are an [Undead](https://bg3.wiki/wiki/Undead) creature in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Ghouls** are an [Undead](../races/undead.md) creature in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Involvement
 
-This particular [Ghoul](https://bg3.wiki/wiki/Ghoul) type is created through the special spell [Danse Macabre](https://bg3.wiki/wiki/Danse_Macabre).
+This particular [Ghoul](../races/ghoul.md) type is created through the special spell [Danse Macabre](../spells/level-5/danse-macabre.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Danse_Macabre)) (Action)
+[Claws](../features/actions/claws-danse-macabre.md) (Action)
 
-Lash out with deadly claws and possibly [Paralyse](https://bg3.wiki/wiki/Paralysed) the target.
+Lash out with deadly claws and possibly [Paralyse](../conditions/paralysed.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Death Burst](https://bg3.wiki/wiki/Death_Burst_(Ghoul))
+[Death Burst](../features/actions/death-burst-ghoul.md)
 
-Explode and deal 6d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) to all creatures within 3 m (10 ft).
+Explode and deal 6d6 [Necrotic](../core-rules/damage-types/necrotic.md) to all creatures within 3 m (10 ft).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 3 m (10 ft) Radius
 
-[Devour](https://bg3.wiki/wiki/Devour_(Animate_Dead_Ghoul)) (Action)
+[Devour](../features/actions/devour-animate-dead-ghoul.md) (Action)
 
-Bite a knocked down, prone, or sleeping target, and deal 3d10 + Strength Modifier [Slashing](https://bg3.wiki/wiki/Slashing) damage. Heal that many hit points.
+Bite a knocked down, prone, or sleeping target, and deal 3d10 + Strength Modifier [Slashing](../core-rules/damage-types/slashing.md) damage. Heal that many hit points.
 
 - Melee: 1.5 m (5 ft)
 
 ## Notes
 
-- They are immune to [Demonspirit Madness](https://bg3.wiki/wiki/Demonspirit_Madness). This prevents them from being driven [Mad](https://bg3.wiki/wiki/Demonspirit_Madness) due to a failed Wisdom saving throw when the summoner wears [Abyss Beckoners](https://bg3.wiki/wiki/Abyss_Beckoners). Their Claws attack has a fixed save DC of 5 to Paralyse the target, unless the summoner has [Undead Thralls: Better Summons](https://bg3.wiki/wiki/Undead_Thralls:_Better_Summons) in which case the DC increases to 8.
+- They are immune to [Demonspirit Madness](../conditions/demonspirit-madness.md). This prevents them from being driven [Mad](../conditions/demonspirit-madness.md) due to a failed Wisdom saving throw when the summoner wears [Abyss Beckoners](../equipment/handwear/abyss-beckoners.md). Their Claws attack has a fixed save DC of 5 to Paralyse the target, unless the summoner has [Undead Thralls: Better Summons](../features/passive/undead-thralls-better-summons.md) in which case the DC increases to 8.
 
-- These particular Ghouls have the Condition **Gnawing Horde**, which makes them uncontrollable and have a variation of [Death Burst](https://bg3.wiki/wiki/Death_Burst) which deals 6d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) with a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) for half. This affects allies and enemies alike, and can cause a chain reaction with other Ghouls. This does not have a name or icon or appear under Notable Features.
+- These particular Ghouls have the Condition **Gnawing Horde**, which makes them uncontrollable and have a variation of [Death Burst](../features/passive/death-burst.md) which deals 6d6 [Necrotic](../core-rules/damage-types/necrotic.md) with a [DC](../core-rules/dice-rolls.md) 15 [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md) for half. This affects allies and enemies alike, and can cause a chain reaction with other Ghouls. This does not have a name or icon or appear under Notable Features.

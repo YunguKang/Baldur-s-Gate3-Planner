@@ -21,7 +21,7 @@ wiki_categories:
 
 # Maggran
 
-> Not to be confused with [Magron](https://bg3.wiki/wiki/Magron)
+> Not to be confused with [Magron](magron.md)
 
 ## Maggran
 
@@ -38,25 +38,25 @@ Male
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ### Hometown
 
-[Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+[Emerald Grove](../locations/emerald-grove.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -64,7 +64,7 @@ Male
 
 ### Class
 
-[Druid](https://bg3.wiki/wiki/Druid)
+[Druid](../classes/druid.md)
 
 - Balanced
 - Explorer
@@ -122,9 +122,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -178,9 +178,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -234,9 +234,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -260,7 +260,7 @@ Male
 
 `DEN_DruidServant`
 
-**Maggran** is a [high half-elf](https://bg3.wiki/wiki/High_half-elf) in the [Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Maggran** is a [high half-elf](https://bg3.wiki/wiki/High_half-elf) in the [Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md) in [Act One](../quests/acts/act-one.md).
 
 > “ You're lucky I'm not in my bear form. Back off. „
 
@@ -270,9 +270,9 @@ Male
 
 ### Act One
 
-Maggran guards the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)) from a [Tiefling](https://bg3.wiki/wiki/Tiefling) mob.
+Maggran guards the [Rite of Thorns](../lore/rite-of-thorns-ritual.md) from a [Tiefling](../races/tiefling.md) mob.
 
-If [Kagha](https://bg3.wiki/wiki/Kagha) is persuaded to turn against the shadow druids, Maggran remains in bear form just outside the druid circle (in the direction of the [Secluded Cove](https://bg3.wiki/wiki/Secluded_Cove)). Additionally, if [Halsin](https://bg3.wiki/wiki/Halsin) is saved, a druid in Wild Shape can talk to Maggran in his bear form, who then thanks the party.
+If [Kagha](kagha.md) is persuaded to turn against the shadow druids, Maggran remains in bear form just outside the druid circle (in the direction of the [Secluded Cove](../locations/secluded-cove.md)). Additionally, if [Halsin](halsin.md) is saved, a druid in Wild Shape can talk to Maggran in his bear form, who then thanks the party.
 
 > "His leaves to shade you. His branches to point your path. His shelter to protect you. *Thank you*".
 >  "His blessings - our blessings - to thank you."
@@ -283,40 +283,40 @@ If [Kagha](https://bg3.wiki/wiki/Kagha) is persuaded to turn against the shadow 
 
 Maggran is not proficient with his armor or shield, and therefore cannot cast spells. He also has no Wild Shape charges and cannot use this ability in combat.
 
-[Blur](https://bg3.wiki/wiki/Blur) (Action + Level 2 Spell Slot)
+[Blur](../spells/level-2/blur.md) (Action + Level 2 Spell Slot)
 
-Attackers have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) against you.
+Attackers have [Disadvantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against you.
 
 Doesn't affect creatures that don't rely on sight or that can see through illusions.
 
 - Range: Self
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Club](https://bg3.wiki/wiki/Club)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Club](../equipment/weapons/club.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Produce Flame](https://bg3.wiki/wiki/Produce_Flame) (Action)
+[Produce Flame](../spells/level-0/produce-flame.md) (Action)
 
-A flame in your hand sheds a light in a 9 m (30 ft) radius and deals 1d8 [Fire](https://bg3.wiki/wiki/Fire) damage when thrown.
+A flame in your hand sheds a light in a 9 m (30 ft) radius and deals 1d8 [Fire](../core-rules/damage-types/fire.md) damage when thrown.
 
-Throwing the flame immediately after you conjure it does not cost an [Action](https://bg3.wiki/wiki/Resources#Action). Extinguishing or throwing it on subsequent turns costs an action. The throw has a range of 9 m (30 ft).
+Throwing the flame immediately after you conjure it does not cost an [Action](../core-rules/resources.md). Extinguishing or throwing it on subsequent turns costs an action. The throw has a range of 9 m (30 ft).
 
 - Range: Self
 
-[Silence](https://bg3.wiki/wiki/Silence) (Action + Level 2 Spell Slot)
+[Silence](../spells/level-2/silence.md) (Action + Level 2 Spell Slot)
 
-Create a sound-proof sphere. All within are [Silenced](https://bg3.wiki/wiki/Silenced) and [Immune](https://bg3.wiki/wiki/Damage_Types#Immunity) to [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Create a sound-proof sphere. All within are [Silenced](../conditions/silenced.md) and [Immune](../core-rules/damage.md) to [Thunder](../core-rules/damage-types/thunder.md) damage.
 
 - Range: 18 m (60 ft)
 
-[Wild Shape: Bear](https://bg3.wiki/wiki/Wild_Shape:_Bear) (Bonus Action + Wild Shape Charge)
+[Wild Shape: Bear](../features/actions/wild-shape-bear.md) (Bonus Action + Wild Shape Charge)
 
-Assume the shape of a polar bear that can [Goad](https://bg3.wiki/wiki/Goading_Roar) enemies into attacking it. The polar bear has a starting health of 30 [hit points](https://bg3.wiki/wiki/Hit_points) that increases every two druid levels.
+Assume the shape of a polar bear that can [Goad](../features/actions/goading-roar.md) enemies into attacking it. The polar bear has a starting health of 30 [hit points](../core-rules/hit-points.md) that increases every two druid levels.
 
-While in animal shape, you can't talk or cast spells. You take on the attribution of your beast form - excluding your [Intelligence](https://bg3.wiki/wiki/Intelligence), [Wisdom](https://bg3.wiki/wiki/Wisdom), and [Charisma](https://bg3.wiki/wiki/Charisma) scores.
+While in animal shape, you can't talk or cast spells. You take on the attribution of your beast form - excluding your [Intelligence](../core-rules/abilities/intelligence.md), [Wisdom](../core-rules/abilities/wisdom.md), and [Charisma](../core-rules/abilities/charisma.md) scores.
 
-When your beast form drops to 0 [hit points](https://bg3.wiki/wiki/Hit_points), you revert to your normal form.
+When your beast form drops to 0 [hit points](../core-rules/hit-points.md), you revert to your normal form.
 
-Maggran unfortunately does not have a [Wild Shape Charge](https://bg3.wiki/wiki/Wild_Shape_Charge) to actually wild shape into a bear.
+Maggran unfortunately does not have a [Wild Shape Charge](../features/other/wild-shape-charge.md) to actually wild shape into a bear.

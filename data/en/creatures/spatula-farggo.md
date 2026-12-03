@@ -36,25 +36,25 @@ Male
 
 ### Occupation
 
-Kitchen assistant at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
+Kitchen assistant at the [Elfsong Tavern](../locations/elfsong-tavern.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -104,9 +104,9 @@ Kitchen assistant at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -152,9 +152,9 @@ Kitchen assistant at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -200,9 +200,9 @@ Kitchen assistant at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -226,7 +226,7 @@ Kitchen assistant at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 `BG_Supplies_Crate`
 
-**Spatula Farggo** is a dwarven kitchen worker in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) distributing leftovers to hungry [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) citizens during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Spatula Farggo** is a dwarven kitchen worker in the [Elfsong Tavern](../locations/elfsong-tavern.md) distributing leftovers to hungry [Baldur's Gate](../locations/baldurs-gate.md) citizens during [Act Three](../quests/acts/act-three.md).
 
 > “ I've seen hungry folk try and eat copies of the Gazette before - wouldn't recommend it. „
 
@@ -236,9 +236,9 @@ Kitchen assistant at the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ### Act Three
 
-Farggo can be encountered just outside the kitchen of the Elfsong Tavern surrounded by [Harissa Chopeta](https://bg3.wiki/wiki/Harissa_Chopeta), [Pickles](https://bg3.wiki/wiki/Pickles), [Slumgullion](https://bg3.wiki/wiki/Slumgullion), and [Tooralooralayo](https://bg3.wiki/wiki/Tooralooralayo). He is attempting to distribute discarded food without [Chef Roveer](https://bg3.wiki/wiki/Roveer) knowing.
+Farggo can be encountered just outside the kitchen of the Elfsong Tavern surrounded by [Harissa Chopeta](harissa-chopeta.md), [Pickles](pickles.md), [Slumgullion](slumgullion.md), and [Tooralooralayo](tooralooralayo.md). He is attempting to distribute discarded food without [Chef Roveer](roveer.md) knowing.
 
-Farggo's [attitude](https://bg3.wiki/wiki/Attitude) towards the party changes depending on the outcome of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses).
+Farggo's [attitude](../core-rules/attitude.md) towards the party changes depending on the outcome of [Stop the Presses](../quests/stop-the-presses.md).
 
 ## Idle banter
 

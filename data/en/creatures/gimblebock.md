@@ -120,7 +120,7 @@ Bandit leader
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -177,7 +177,7 @@ Bandit leader
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -234,7 +234,7 @@ Bandit leader
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -268,7 +268,7 @@ Bandit leader
 
 ### Act One
 
-Gimblebock is at the [Chapel Entrance](https://bg3.wiki/wiki/Chapel_Entrance) with [Quelenna](https://bg3.wiki/wiki/Quelenna), [Taman](https://bg3.wiki/wiki/Taman), and [Warryn](https://bg3.wiki/wiki/Warryn). Upon approach by a party member, he automatically engages them in conversation and demands that they leave.[2]
+Gimblebock is at the [Chapel Entrance](https://bg3.wiki/wiki/Chapel_Entrance) with [Quelenna](quelenna.md), [Taman](taman.md), and [Warryn](warryn.md). Upon approach by a party member, he automatically engages them in conversation and demands that they leave.[2]
 
 The party can attack the looters or use one of several [Ability Checks](../core-rules/abilities.md) to convince Gimblebock and the others to leave peacefully:
 
@@ -292,7 +292,7 @@ If the party meets Gimblebock after exiting the crypt while using [Detect Though
 [4]
 
 - [DETECT THOUGHTS] [WISDOM] *Read the gnome's mind.*
-  - Leave, before I gut you like I gutted [Mari](https://bg3.wiki/wiki/Mari) and [Barton](https://bg3.wiki/wiki/Barton).
+  - Leave, before I gut you like I gutted [Mari](mari.md) and [Barton](barton.md).
 - [DECEPTION] You have awoken me from my slumber - now I crave your blood! (DC 12)
 - [DECEPTION] You have awoken me from my slumber - now I crave your blood! (DC 5) *(Astarion only)*
 - [INTIMIDATION] It's mine now. Leave, before things get ugly. (DC 10) *(if non-Barbarian)*
@@ -338,22 +338,22 @@ Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit P
 
 ### Allies
 
-- [Quelenna](https://bg3.wiki/wiki/Quelenna)
-- [Taman](https://bg3.wiki/wiki/Taman)
-- [Warryn](https://bg3.wiki/wiki/Warryn)
+- [Quelenna](quelenna.md)
+- [Taman](taman.md)
+- [Warryn](warryn.md)
 
 ### Loot
 
 - [Longsword](../equipment/weapons/longsword.md)
 - [Scale Mail](../equipment/armour/scale-mail.md)
-- [Shovel](https://bg3.wiki/wiki/Shovel_(item))
+- [Shovel](../items/other/shovel-item.md)
 - [Gold](../items/other/gold.md)
 - Random [Gemstone](../items/other/valuables.md)
 - Random [Camp Supply](../items/consumables/camp-supplies.md)
 
 ## Related quests
 
-- [Explore the Ruins](https://bg3.wiki/wiki/Explore_the_Ruins)
+- [Explore the Ruins](../quests/explore-the-ruins.md)
 
 ## Idle banter
 
@@ -421,7 +421,7 @@ Gimblebock's corpse can be communed with using [Speak with Dead](../spells/level
   -
     - **Gimblebock**: Handful... [Andorn](andorn.md) guarding the door. The rest searching...
 
-- Did you know you were breaking into a chapel dedicated to [Jergal](https://bg3.wiki/wiki/Jergal)? *(If the party successfully identify the statue in the [Dank Crypt](../locations/overgrown-ruins.md))*
+- Did you know you were breaking into a chapel dedicated to [Jergal](jergal.md)? *(If the party successfully identify the statue in the [Dank Crypt](../locations/overgrown-ruins.md))*
   -
     - **Gimblebock**: No. Doesn't matter... if his loot's good...
 

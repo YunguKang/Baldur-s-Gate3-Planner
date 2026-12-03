@@ -29,15 +29,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Mind flayer](https://bg3.wiki/wiki/Mind_flayer)
+[Mind flayer](../races/mind-flayer.md)
 
 - Balanced
 - Explorer
@@ -87,12 +87,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Dying**](https://bg3.wiki/wiki/Dying_(condition))• This creature is dying. It will not move, take actions, or respond to damage in any way.<br>• Attacks at melee range are guaranteed to hit and be [critical hits](https://bg3.wiki/wiki/Critical_hit). Ranged attacks have [Advantage](https://bg3.wiki/wiki/Advantage).
+- [**Dying**](../conditions/dying-condition.md)• This creature is dying. It will not move, take actions, or respond to damage in any way.<br>• Attacks at melee range are guaranteed to hit and be [critical hits](../core-rules/critical-hit.md). Ranged attacks have [Advantage](../core-rules/advantage.md).
 
 ## Features
 
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -138,12 +138,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Dying**](https://bg3.wiki/wiki/Dying_(condition))• This creature is dying. It will not move, take actions, or respond to damage in any way.<br>• Attacks at melee range are guaranteed to hit and be [critical hits](https://bg3.wiki/wiki/Critical_hit). Ranged attacks have [Advantage](https://bg3.wiki/wiki/Advantage).
+- [**Dying**](../conditions/dying-condition.md)• This creature is dying. It will not move, take actions, or respond to damage in any way.<br>• Attacks at melee range are guaranteed to hit and be [critical hits](../core-rules/critical-hit.md). Ranged attacks have [Advantage](../core-rules/advantage.md).
 
 ## Features
 
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -189,13 +189,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Dying**](https://bg3.wiki/wiki/Dying_(condition))• This creature is dying. It will not move, take actions, or respond to damage in any way.<br>• Attacks at melee range are guaranteed to hit and be [critical hits](https://bg3.wiki/wiki/Critical_hit). Ranged attacks have [Advantage](https://bg3.wiki/wiki/Advantage).
+- [**Dying**](../conditions/dying-condition.md)• This creature is dying. It will not move, take actions, or respond to damage in any way.<br>• Attacks at melee range are guaranteed to hit and be [critical hits](../core-rules/critical-hit.md). Ranged attacks have [Advantage](../core-rules/advantage.md).
 
 ## Features
 
-- [**Charm**](https://bg3.wiki/wiki/Charm)Can [charm](https://bg3.wiki/wiki/Charmed_(condition)) an attacking enemy, preventing further attacks until their next turn.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Charm**](../features/passive/charm.md)Can [charm](../conditions/charmed.md) an attacking enemy, preventing further attacks until their next turn.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -215,7 +215,7 @@ wiki_categories:
 
 `GOB_DeadMindFlayer`
 
-The **Mind Flayer** is in a weakened, dying state on the [Ravaged Beach](https://bg3.wiki/wiki/Ravaged_Beach) during [Act One](https://bg3.wiki/wiki/Act_One).
+The **Mind Flayer** is in a weakened, dying state on the [Ravaged Beach](../locations/ravaged-beach.md) during [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
@@ -232,7 +232,7 @@ The mind flayer is trapped beneath debris in the [Nautiloid Wreck](https://bg3.w
 
 Failing to resist, or willingly submitting to the mind flayer, causes their immediate death. The mind flayer then recovers hit points, becoming a weakened mind flayer, and is hostile to any remaining party members.
 
-Otherwise, the interacting party member ends the mind flayer's life. A [Dark Urge](https://bg3.wiki/wiki/Dark_Urge) character then gains the the inspiration [To Sleep, Perchance To Dream Tentacled Dreams](https://bg3.wiki/wiki/Haunted_One#To_Sleep,_Perchance_To_Dream_Tentacled_Dreams).
+Otherwise, the interacting party member ends the mind flayer's life. A [Dark Urge](the-dark-urge-origin.md) character then gains the the inspiration [To Sleep, Perchance To Dream Tentacled Dreams](../backgrounds/haunted-one.md).
 
 ## Notes and references
 

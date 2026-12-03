@@ -38,7 +38,7 @@ Female
 
 ### Faction
 
-[Githyanki (faction)](https://bg3.wiki/wiki/Githyanki_(faction))
+[Githyanki (faction)](../lore/githyanki-faction.md)
 
 ## Stats
 
@@ -123,8 +123,8 @@ Oath of Conquest
 
 ## Conditions
 
-- [**Aura of Conquest**](https://bg3.wiki/wiki/Aura_of_Conquest)[Frightened](../conditions/frightened.md) enemies within 3m / 10ft take 5 [Psychic](../core-rules/damage-types/psychic.md) damage per turn.
-- [**Ready to Parry**](https://bg3.wiki/wiki/Ready_to_Parry)Can parry as long as they have a [Reaction](../core-rules/resources.md), and wield a [greatsword](../equipment/weapons/greatsword.md), and they aren't [Blinded](../conditions/blinded.md), [Incapacitated](../conditions/incapacitated-condition.md), or [Restrained](../conditions/restrained.md).
+- [**Aura of Conquest**](../conditions/aura-of-conquest.md)[Frightened](../conditions/frightened.md) enemies within 3m / 10ft take 5 [Psychic](../core-rules/damage-types/psychic.md) damage per turn.
+- [**Ready to Parry**](../conditions/ready-to-parry.md)Can parry as long as they have a [Reaction](../core-rules/resources.md), and wield a [greatsword](../equipment/weapons/greatsword.md), and they aren't [Blinded](../conditions/blinded.md), [Incapacitated](../conditions/incapacitated-condition.md), or [Restrained](../conditions/restrained.md).
 
 ## Features
 
@@ -133,7 +133,7 @@ Oath of Conquest
 - [**Flying Strike**](../features/passive/flying-strike.md)When a [githyanki](../races/githyanki.md) casts [Fly](../disambiguation/fly.md), their next melee weapon attack deals an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage.
 - [**Githborn Psionic Weapon**](../features/passive/githborn-psionic-weapon.md)When wielded by a [githyanki](../races/githyanki.md) this weapon deals an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Supreme Githyanki Parry**](https://bg3.wiki/wiki/Supreme_Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 20.
+- [**Supreme Githyanki Parry**](../features/passive/supreme-githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 20.
 
 ## Explorer Difficulty Stats
 
@@ -191,8 +191,8 @@ Oath of Conquest
 
 ## Conditions
 
-- [**Aura of Conquest**](https://bg3.wiki/wiki/Aura_of_Conquest)[Frightened](../conditions/frightened.md) enemies within 3m / 10ft take 5 [Psychic](../core-rules/damage-types/psychic.md) damage per turn.
-- [**Ready to Parry**](https://bg3.wiki/wiki/Ready_to_Parry)Can parry as long as they have a [Reaction](../core-rules/resources.md), and wield a [greatsword](../equipment/weapons/greatsword.md), and they aren't [Blinded](../conditions/blinded.md), [Incapacitated](../conditions/incapacitated-condition.md), or [Restrained](../conditions/restrained.md).
+- [**Aura of Conquest**](../conditions/aura-of-conquest.md)[Frightened](../conditions/frightened.md) enemies within 3m / 10ft take 5 [Psychic](../core-rules/damage-types/psychic.md) damage per turn.
+- [**Ready to Parry**](../conditions/ready-to-parry.md)Can parry as long as they have a [Reaction](../core-rules/resources.md), and wield a [greatsword](../equipment/weapons/greatsword.md), and they aren't [Blinded](../conditions/blinded.md), [Incapacitated](../conditions/incapacitated-condition.md), or [Restrained](../conditions/restrained.md).
 
 ## Features
 
@@ -201,7 +201,7 @@ Oath of Conquest
 - [**Flying Strike**](../features/passive/flying-strike.md)When a [githyanki](../races/githyanki.md) casts [Fly](../disambiguation/fly.md), their next melee weapon attack deals an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage.
 - [**Githborn Psionic Weapon**](../features/passive/githborn-psionic-weapon.md)When wielded by a [githyanki](../races/githyanki.md) this weapon deals an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Supreme Githyanki Parry**](https://bg3.wiki/wiki/Supreme_Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 20.
+- [**Supreme Githyanki Parry**](../features/passive/supreme-githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 20.
 
 ## Tactician Difficulty Stats
 
@@ -259,9 +259,9 @@ Oath of Conquest
 
 ## Conditions
 
-- [**Aura of Conquest**](https://bg3.wiki/wiki/Aura_of_Conquest)[Frightened](../conditions/frightened.md) enemies within 3m / 10ft take 5 [Psychic](../core-rules/damage-types/psychic.md) damage per turn.
+- [**Aura of Conquest**](../conditions/aura-of-conquest.md)[Frightened](../conditions/frightened.md) enemies within 3m / 10ft take 5 [Psychic](../core-rules/damage-types/psychic.md) damage per turn.
 - [**Legendary Resistance**](../conditions/legendary-resistance.md)+10 to next 3 [saving throws](../core-rules/saving-throws.md)
-- [**Ready to Parry**](https://bg3.wiki/wiki/Ready_to_Parry)Can parry as long as they have a [Reaction](../core-rules/resources.md), and wield a [greatsword](../equipment/weapons/greatsword.md), and they aren't [Blinded](../conditions/blinded.md), [Incapacitated](../conditions/incapacitated-condition.md), or [Restrained](../conditions/restrained.md).
+- [**Ready to Parry**](../conditions/ready-to-parry.md)Can parry as long as they have a [Reaction](../core-rules/resources.md), and wield a [greatsword](../equipment/weapons/greatsword.md), and they aren't [Blinded](../conditions/blinded.md), [Incapacitated](../conditions/incapacitated-condition.md), or [Restrained](../conditions/restrained.md).
 
 ## Features
 
@@ -270,8 +270,8 @@ Oath of Conquest
 - [**Flying Strike**](../features/passive/flying-strike.md)When a [githyanki](../races/githyanki.md) casts [Fly](../disambiguation/fly.md), their next melee weapon attack deals an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage.
 - [**Githborn Psionic Weapon**](../features/passive/githborn-psionic-weapon.md)When wielded by a [githyanki](../races/githyanki.md) this weapon deals an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
-- [**Supreme Githyanki Parry**](https://bg3.wiki/wiki/Supreme_Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 20.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**Supreme Githyanki Parry**](../features/passive/supreme-githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 20.
 
 ## Honour Difficulty Stats
 
@@ -329,10 +329,10 @@ Oath of Conquest
 
 ## Conditions
 
-- [**Aura of Conquest**](https://bg3.wiki/wiki/Aura_of_Conquest)[Frightened](../conditions/frightened.md) enemies within 3m / 10ft take 5 [Psychic](../core-rules/damage-types/psychic.md) damage per turn.
-- [**Legendary Action: Tu'narath's Embrace**](https://bg3.wiki/wiki/Legendary_Action:_Tu'narath's_Embrace_(condition))• Paladin Har'rak can use a Legendary Action to cast [Tu'narath's Embrace](https://bg3.wiki/wiki/Tu'narath's_Embrace) on an ally to prevent an [Incapacitating Condition](../conditions/technical/incapacitated-status-group.md).
+- [**Aura of Conquest**](../conditions/aura-of-conquest.md)[Frightened](../conditions/frightened.md) enemies within 3m / 10ft take 5 [Psychic](../core-rules/damage-types/psychic.md) damage per turn.
+- [**Legendary Action: Tu'narath's Embrace**](../conditions/legendary-action-tunaraths-embrace-condition.md)• Paladin Har'rak can use a Legendary Action to cast [Tu'narath's Embrace](../features/actions/tunaraths-embrace.md) on an ally to prevent an [Incapacitating Condition](../conditions/technical/incapacitated-status-group.md).
 - [**Legendary Resistance**](../conditions/legendary-resistance.md)+10 to next 3 [saving throws](../core-rules/saving-throws.md)
-- [**Ready to Parry**](https://bg3.wiki/wiki/Ready_to_Parry)Can parry as long as they have a [Reaction](../core-rules/resources.md), and wield a [greatsword](../equipment/weapons/greatsword.md), and they aren't [Blinded](../conditions/blinded.md), [Incapacitated](../conditions/incapacitated-condition.md), or [Restrained](../conditions/restrained.md).
+- [**Ready to Parry**](../conditions/ready-to-parry.md)Can parry as long as they have a [Reaction](../core-rules/resources.md), and wield a [greatsword](../equipment/weapons/greatsword.md), and they aren't [Blinded](../conditions/blinded.md), [Incapacitated](../conditions/incapacitated-condition.md), or [Restrained](../conditions/restrained.md).
 
 ## Features
 
@@ -340,10 +340,10 @@ Oath of Conquest
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Flying Strike**](../features/passive/flying-strike.md)When a [githyanki](../races/githyanki.md) casts [Fly](../disambiguation/fly.md), their next melee weapon attack deals an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage.
 - [**Githborn Psionic Weapon**](../features/passive/githborn-psionic-weapon.md)When wielded by a [githyanki](../races/githyanki.md) this weapon deals an additional 1d4 [Psychic](../core-rules/damage-types/psychic.md) damage.
-- [**Legendary Action: Tu'narath's Embrace**](https://bg3.wiki/wiki/Legendary_Action:_Tu'narath's_Embrace)Once per round, Ch'r'ai Har'rak can spend a Legendary Action to cast [Tu'narath's Embrace](https://bg3.wiki/wiki/Tu'narath's_Embrace) on an ally to prevent an [Incapacitating Condition](../conditions/technical/incapacitated-status-group.md).
+- [**Legendary Action: Tu'narath's Embrace**](../features/passive/legendary-action-tunaraths-embrace.md)Once per round, Ch'r'ai Har'rak can spend a Legendary Action to cast [Tu'narath's Embrace](../features/actions/tunaraths-embrace.md) on an ally to prevent an [Incapacitating Condition](../conditions/technical/incapacitated-status-group.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
-- [**Supreme Githyanki Parry**](https://bg3.wiki/wiki/Supreme_Githyanki_Parry)Parry unarmed and weapon attacks to reduce their damage by 20.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**Supreme Githyanki Parry**](../features/passive/supreme-githyanki-parry.md)Parry unarmed and weapon attacks to reduce their damage by 20.
 
 ## Technical
 
@@ -367,7 +367,7 @@ Oath of Conquest
 
 `None`
 
-**Ch'r'ai Har'rak** is a [githyanki](../races/githyanki.md) [paladin](../classes/paladin.md)[1] in [Knights of the Shield Hideout](https://bg3.wiki/wiki/Knights_of_the_Shield_Hideout) in [Act Three](../quests/acts/act-three.md). She has been sent by [Vlaakith](vlaakith.md) to learn more about the mysterious [Emperor](the-emperor.md).
+**Ch'r'ai Har'rak** is a [githyanki](../races/githyanki.md) [paladin](../classes/paladin.md)[1] in [Knights of the Shield Hideout](../locations/knights-of-the-shield-hideout.md) in [Act Three](../quests/acts/act-three.md). She has been sent by [Vlaakith](vlaakith.md) to learn more about the mysterious [Emperor](the-emperor.md).
 
 > “ Your story ends here. We will reclaim the Astral Prism, purge it of the illithid interloper, and restore it to our queen. „
 
@@ -396,13 +396,13 @@ In combat, Har'rak functions as an Oath of Conquest [paladin](../classes/paladin
 
 ### Attacks and actions
 
-[Astral Step](https://bg3.wiki/wiki/Astral_Step) (Bonus Action)
+[Astral Step](../features/actions/astral-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Conquering Presence](https://bg3.wiki/wiki/Conquering_Presence) (Action + Channel Oath Charge)
+[Conquering Presence](../features/actions/conquering-presence.md) (Action + Channel Oath Charge)
 
 Exude a terrifying presence that [Frightens](../conditions/frightened.md) nearby enemies.
 
@@ -444,43 +444,43 @@ Your weapon absorbs your wrath as you strike, possibly [Frightening](../conditio
 
 ### Honour Mode
 
-[Legendary Action: Tu'narath's Embrace](https://bg3.wiki/wiki/Legendary_Action:_Tu'narath's_Embrace)
+[Legendary Action: Tu'narath's Embrace](../features/passive/legendary-action-tunaraths-embrace.md)
 
-Once per round, Ch'r'ai Har'rak can spend a Legendary Action to cast [Tu'narath's Embrace](https://bg3.wiki/wiki/Tu'narath's_Embrace) on an ally to prevent an [Incapacitating Condition](../conditions/technical/incapacitated-status-group.md).
+Once per round, Ch'r'ai Har'rak can spend a Legendary Action to cast [Tu'narath's Embrace](../features/actions/tunaraths-embrace.md) on an ally to prevent an [Incapacitating Condition](../conditions/technical/incapacitated-status-group.md).
 
-[Tu'narath's Embrace](https://bg3.wiki/wiki/Tu'narath's_Embrace)
+[Tu'narath's Embrace](../features/actions/tunaraths-embrace.md)
 
-Protect an ally that is targeted by an incapacitating condition*[[See Notes](https://bg3.wiki/wiki/Tu'narath's_Embrace#Notes)]* with an [Embrace](https://bg3.wiki/wiki/Tu'narath's_Embrace_(condition)) that also grants 50 [temporary hit points](../core-rules/hit-points.md).
+Protect an ally that is targeted by an incapacitating condition*[[See Notes](../features/actions/tunaraths-embrace.md)]* with an [Embrace](../conditions/tunaraths-embrace-condition.md) that also grants 50 [temporary hit points](../core-rules/hit-points.md).
 
 - Recharge: Per turn
 
 ### Allies
 
-- [Gate Master Ri'zel](https://bg3.wiki/wiki/Ri'zel)
-- [Gate Master Zyrlak](https://bg3.wiki/wiki/Zyrlak)
-- [Veteran Gish Ghush'ins](https://bg3.wiki/wiki/Ghush'ins)
-- [Veteran Gish Zhendila](https://bg3.wiki/wiki/Zhendila)
-- [Veteran Raider Ly'iss](https://bg3.wiki/wiki/Ly'iss)
+- [Gate Master Ri'zel](rizel.md)
+- [Gate Master Zyrlak](zyrlak.md)
+- [Veteran Gish Ghush'ins](ghushins.md)
+- [Veteran Gish Zhendila](zhendila.md)
+- [Veteran Raider Ly'iss](lyiss.md)
 
-Additional [Veteran Warriors](https://bg3.wiki/wiki/Veteran_Warrior) and [Veteran Raiders](https://bg3.wiki/wiki/Veteran_Raider) are summoned each turn as long as the Astral Rifts remain open:
+Additional [Veteran Warriors](veteran-warrior.md) and [Veteran Raiders](veteran-raider.md) are summoned each turn as long as the Astral Rifts remain open:
 
-- [Raider Kharyk](https://bg3.wiki/wiki/Kharyk)
-- [Raider Zeddi'in](https://bg3.wiki/wiki/Zeddi'in)
-- [Raider Zerentha](https://bg3.wiki/wiki/Zerentha)
-- [Warrior Dor'il](https://bg3.wiki/wiki/Dor'il)
-- [Warrior Ma'aryk](https://bg3.wiki/wiki/Ma'aryk)
-- [Warrior Ni'ima](https://bg3.wiki/wiki/Ni'ima)
+- [Raider Kharyk](kharyk.md)
+- [Raider Zeddi'in](zeddiin.md)
+- [Raider Zerentha](zerentha.md)
+- [Warrior Dor'il](doril.md)
+- [Warrior Ma'aryk](maaryk.md)
+- [Warrior Ni'ima](niima.md)
 
 ### Encounter details
 
-- [Ri'zel](https://bg3.wiki/wiki/Ri'zel) and [Zyrlak](https://bg3.wiki/wiki/Zyrlak) are [holding open Astral Rifts](https://bg3.wiki/wiki/Astral_Conduit) that allow more Githyanki to enter the fight. Each round, one of the two summons a new [Veteran Warrior](https://bg3.wiki/wiki/Veteran_Warrior) or [Veteran Raider](https://bg3.wiki/wiki/Veteran_Raider). This ability can only be used every other turn but they take turns doing it so that a new Githyanki is summoned each turn. The rifts disappear when they are defeated or lose concentration on the spell.
-- Har'rak will be accompanied by [W'wargaz](https://bg3.wiki/wiki/W'wargaz) and [Tska'an](tskaan.md) if they were not killed in the previous Acts of the game.
+- [Ri'zel](rizel.md) and [Zyrlak](zyrlak.md) are [holding open Astral Rifts](../conditions/astral-conduit.md) that allow more Githyanki to enter the fight. Each round, one of the two summons a new [Veteran Warrior](veteran-warrior.md) or [Veteran Raider](veteran-raider.md). This ability can only be used every other turn but they take turns doing it so that a new Githyanki is summoned each turn. The rifts disappear when they are defeated or lose concentration on the spell.
+- Har'rak will be accompanied by [W'wargaz](wwargaz.md) and [Tska'an](tskaan.md) if they were not killed in the previous Acts of the game.
 
 ### Tactics
 
 - As previously noted, this fight can be skipped by bringing Lae'zel in the party and passing the DC 18 [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md). [Enhance Ability](../spells/level-2/enhance-ability.md) and [Guidance](../spells/level-0/guidance.md) can help the player character beat this check.
 - If the party engages Har'rak in battle then it is important to kill the two Gate Masters as soon as possible. Otherwise they will slowly flood the battlefield with reinforcements and make the fight more difficult.
-- [Calm Emotions](../spells/level-2/calm-emotions.md) can help counter Har'rak's [Conquering Presence](https://bg3.wiki/wiki/Conquering_Presence) ability.
+- [Calm Emotions](../spells/level-2/calm-emotions.md) can help counter Har'rak's [Conquering Presence](../features/actions/conquering-presence.md) ability.
 
 ### Loot
 
@@ -491,7 +491,7 @@ Additional [Veteran Warriors](https://bg3.wiki/wiki/Veteran_Warrior) and [Vetera
 
 ## Related quests
 
-- [Visit the Emperor's Old Hideout](https://bg3.wiki/wiki/Visit_the_Emperor's_Old_Hideout)
+- [Visit the Emperor's Old Hideout](../quests/visit-the-emperors-old-hideout.md)
 
 ## Notes and references
 

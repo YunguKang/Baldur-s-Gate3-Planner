@@ -57,7 +57,7 @@ Guard
 
 ### Archetype
 
-[Zealot of the Absolute](https://bg3.wiki/wiki/Zealot_of_the_Absolute)
+[Zealot of the Absolute](zealot-of-the-absolute.md)
 
 ### Class
 
@@ -124,7 +124,7 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
@@ -190,7 +190,7 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
@@ -256,7 +256,7 @@ Guard
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
 
 ## Features
 
@@ -287,7 +287,7 @@ Guard
 
 `HAV_Survivor`
 
-**Zealot Krizt** is a [Zealot of the Absolute](https://bg3.wiki/wiki/Zealot_of_the_Absolute) stationed outside [Moonrise Towers](../locations/moonrise-towers.md) in [Act Two](../quests/acts/act-two.md). She guards the side entrance near the [Moonrise Towers Docks](../locations/moonrise-towers.md), vetting new arrivals before they can enter.
+**Zealot Krizt** is a [Zealot of the Absolute](zealot-of-the-absolute.md) stationed outside [Moonrise Towers](../locations/moonrise-towers.md) in [Act Two](../quests/acts/act-two.md). She guards the side entrance near the [Moonrise Towers Docks](../locations/moonrise-towers.md), vetting new arrivals before they can enter.
 
 > “ True Soul. A pleasure. What news from the field? „
 
@@ -311,13 +311,13 @@ Your weapon gleams with astral radiance as you strike and possibly mark your tar
 
 - Range: Normal weapon range
 
-[Lay on Hands: Greater Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Greater_Healing) (Action + 2 Lay on Hands Charge)
+[Lay on Hands: Greater Healing](../features/actions/lay-on-hands-greater-healing.md) (Action + 2 Lay on Hands Charge)
 
 Imbue your hands with divine power to heal an ally.
 
 - Melee: 1.5 m (5 ft)
 
-[Lay on Hands: Lesser Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Lesser_Healing) (Action + Lay on Hands Charge)
+[Lay on Hands: Lesser Healing](../features/actions/lay-on-hands-lesser-healing.md) (Action + Lay on Hands Charge)
 
 Imbue your hands with divine power to heal an ally.
 
@@ -346,7 +346,7 @@ Your melee weapon rings with thunder as you strike, pushing your target 3 m (10 
 
 [Abjure Enemy](../features/actions/abjure-enemy.md) (Action + Channel Oath Charge)
 
-[Frighten](https://bg3.wiki/wiki/Abjure_Enemy:_Frightened) an enemy. They have [Disadvantage](../core-rules/advantage.md) on [ability checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), and they cannot move.
+[Frighten](../conditions/abjure-enemy-frightened.md) an enemy. They have [Disadvantage](../core-rules/advantage.md) on [ability checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md), and they cannot move.
 
 Fiends and undead have [Disadvantage](../core-rules/advantage.md) on this [Saving Throw](../core-rules/saving-throws.md).
 
@@ -363,4 +363,4 @@ Fiends and undead have [Disadvantage](../core-rules/advantage.md) on this [Savin
 ## Notes and references
 
 1. ↑ The dialogue options with Krizt are nearly identical to the ones of [Zealot Malik](malik-zealot.md), except for a few shallow differences in wording.
-2. ↑ It is implied by [Zira](https://bg3.wiki/wiki/Zira) and [Soreni](https://bg3.wiki/wiki/Soreni)'s dialogue together that Krizt most likely had an audience with the [Absolute](../unsorted/absolute.md), and was then disposed of.
+2. ↑ It is implied by [Zira](zira.md) and [Soreni](soreni.md)'s dialogue together that Krizt most likely had an audience with the [Absolute](../unsorted/absolute.md), and was then disposed of.

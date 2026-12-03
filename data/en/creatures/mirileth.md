@@ -23,7 +23,7 @@ wiki_categories:
 
 # Mirileth
 
-> Not to be confused with [Mirie](https://bg3.wiki/wiki/Mirie)
+> Not to be confused with [Mirie](mirie.md)
 
 ## Mirileth
 
@@ -40,7 +40,7 @@ Female
 
 ### Family
 
-[Benryn](https://bg3.wiki/wiki/Benryn) (husband)
+[Benryn](benryn.md) (husband)
 
 ### Occupation
 
@@ -50,15 +50,15 @@ Farmer
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -112,13 +112,13 @@ Farmer
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -164,13 +164,13 @@ Farmer
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -216,13 +216,13 @@ Farmer
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -242,25 +242,25 @@ Farmer
 
 `PLA_Tavern_Civillian`
 
-Mirileth's corpse is in [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) in [Act One](https://bg3.wiki/wiki/Act_One).[1]
+Mirileth's corpse is in [Waukeen's Rest](../locations/waukeens-rest.md) in [Act One](../quests/acts/act-one.md).[1]
 
 > “ It's for her sister's wedding. I made a stupid joke about keeping it. We argued about it for hours. Then she took the dowry and left. She said I'd never see her again. She was right. „
 
-— [Benryn](https://bg3.wiki/wiki/Benryn), recounting their final interaction
+— [Benryn](benryn.md), recounting their final interaction
 
 ## Involvement
 
 ### Act One
 
-Mirileth was killed during the [Absolutist](https://bg3.wiki/wiki/Absolute) raid on the inn. Her body is on the upper floor of the inn's west building at X: -85 Y: 600. If a party member uses [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead) before finding [Benryn](https://bg3.wiki/wiki/Benryn), she asks them to rescue him through a nearby door. After successfully retrieving him, Benryn rushes to her body and collapses in grief. If a party member uses Speak with Dead at this time, Benryn asks her about a [Dowry Ring](https://bg3.wiki/wiki/Dowry_Ring). She reveals that the ring is hidden in the barn behind the inn. After finding it, the party can keep it or return it to Benryn, which completes [Rescue the Trapped Man](https://bg3.wiki/wiki/Rescue_the_Trapped_Man). He remains next to her corpse even after the quest is finished.[2][3]
+Mirileth was killed during the [Absolutist](../unsorted/absolute.md) raid on the inn. Her body is on the upper floor of the inn's west building at X: -85 Y: 600. If a party member uses [Speak with Dead](../spells/level-3/speak-with-dead.md) before finding [Benryn](benryn.md), she asks them to rescue him through a nearby door. After successfully retrieving him, Benryn rushes to her body and collapses in grief. If a party member uses Speak with Dead at this time, Benryn asks her about a [Dowry Ring](../equipment/rings/dowry-ring.md). She reveals that the ring is hidden in the barn behind the inn. After finding it, the party can keep it or return it to Benryn, which completes [Rescue the Trapped Man](../quests/rescue-the-trapped-man.md). He remains next to her corpse even after the quest is finished.[2][3]
 
 ## Related quests
 
-- [Rescue the Trapped Man](https://bg3.wiki/wiki/Rescue_the_Trapped_Man)
+- [Rescue the Trapped Man](../quests/rescue-the-trapped-man.md)
 
 ## Speak with Dead
 
-Mirileth's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Mirileth's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [4]
 
@@ -291,7 +291,7 @@ Mirileth's corpse can be communed with using [Speak with Dead](https://bg3.wiki/
 
 ## Notes and references
 
-1. ↑ The Dowry Ring's inscription and the [Quest](https://bg3.wiki/wiki/Quest) Log refer to Mirileth as "Miri".
-2. ↑ After Benryn's rescue, looting her body in front of him becomes a [crime](https://bg3.wiki/wiki/Crime).
+1. ↑ The Dowry Ring's inscription and the [Quest](../quests/quests.md) Log refer to Mirileth as "Miri".
+2. ↑ After Benryn's rescue, looting her body in front of him becomes a [crime](../core-rules/crime.md).
 3. ↑ Looting her body yields a small amount of gold (10-15) and a bottle of wine.
 4. ↑ Dialogue file: [Act1/Plains/PLA_Tavern_DeadCiv1_Dead](https://dialog.moxifer.com/dialog/Act1/Plains/PLA_Tavern_DeadCiv1_Dead.html)

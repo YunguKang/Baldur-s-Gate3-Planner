@@ -33,23 +33,23 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Drow](https://bg3.wiki/wiki/Drow)
+[Drow](../races/drow.md)
 
 ### Subrace
 
-[Lolth-sworn drow](https://bg3.wiki/wiki/Lolth-sworn_drow)
+[Lolth-sworn drow](../races/drow.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -103,10 +103,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -156,10 +156,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -209,10 +209,10 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -236,7 +236,7 @@ Male
 
 `UND_PetrifiedDrow_Drow_Generic`
 
-**Artimezt** is a [petrified](https://bg3.wiki/wiki/Petrified_(condition)) drow ranger in the [Underdark](https://bg3.wiki/wiki/Underdark) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Artimezt** is a [petrified](https://bg3.wiki/wiki/Petrified_(condition)) drow ranger in the [Underdark](../locations/underdark.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Came with the wizard - Dhourn. He was looking for treasure and promised a cut. Or so he said. „
 
@@ -246,13 +246,13 @@ Male
 
 ### Act One
 
-Artimezt and several other drow are petrified on a battlefield west of the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost). The [Spectator](https://bg3.wiki/wiki/Spectator) can unpetrify them during combat, which causes the drow to become immediately hostile to the party. If the drow are unpetrified after the spectator is killed, the party can interact with them peacefully.
+Artimezt and several other drow are petrified on a battlefield west of the [Selûnite Outpost](../locations/selunite-outpost.md). The [Spectator](spectator.md) can unpetrify them during combat, which causes the drow to become immediately hostile to the party. If the drow are unpetrified after the spectator is killed, the party can interact with them peacefully.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -260,23 +260,23 @@ Make a ranged attack with your equipped weapon.
 
 ### Allies
 
-- [Arcagh](https://bg3.wiki/wiki/Arcagh)
-- [Dhourn](https://bg3.wiki/wiki/Dhourn)
-- [Izwae](https://bg3.wiki/wiki/Izwae)
-- [Moy](https://bg3.wiki/wiki/Moy)
-- [Tecothy](https://bg3.wiki/wiki/Tecothy)
+- [Arcagh](arcagh.md)
+- [Dhourn](dhourn.md)
+- [Izwae](izwae.md)
+- [Moy](moy.md)
+- [Tecothy](tecothy.md)
 
 ### Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Leather Helmet](https://bg3.wiki/wiki/Leather_Helmet)
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Leather Helmet](../equipment/headwear/leather-helmet.md)
+- [Shortbow](../equipment/weapons/shortbow.md)
 
 ### Possible extra loot
 
-- [Gold](https://bg3.wiki/wiki/Gold) (various amounts)
-- [Ruby Ring](https://bg3.wiki/wiki/Ruby_Ring)
+- [Gold](../items/other/gold.md) (various amounts)
+- [Ruby Ring](../equipment/rings/ruby-ring.md)
 
 ## Related quests
 
-- [The Adamantine Forge](https://bg3.wiki/wiki/Adamantine_Forge_(quest))
+- [The Adamantine Forge](../quests/adamantine-forge-quest.md)

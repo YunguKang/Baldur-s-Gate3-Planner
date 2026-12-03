@@ -34,15 +34,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Aberration](https://bg3.wiki/wiki/Aberration)
+[Aberration](../races/aberration.md)
 
 ### Race
 
-[Mind flayer](https://bg3.wiki/wiki/Mind_flayer)
+[Mind flayer](../races/mind-flayer.md)
 
 - Balanced
 - Explorer
@@ -92,14 +92,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fire Shield: Chill**](https://bg3.wiki/wiki/Fire_Shield:_Chill_(condition))Sheds light and has Resistance to Fire damage. Deals 2d8 [Cold](https://bg3.wiki/wiki/Cold) damage to anyone who hits with a melee attack.
-- [**Fire Shield: Warm**](https://bg3.wiki/wiki/Fire_Shield:_Warm_(condition))Take only half Cold damage. Melee attackers take 2d8 Fire damage.
+- [**Fire Shield: Chill**](../conditions/fire-shield-chill-condition.md)Sheds light and has Resistance to Fire damage. Deals 2d8 [Cold](../core-rules/damage-types/cold.md) damage to anyone who hits with a melee attack.
+- [**Fire Shield: Warm**](../conditions/fire-shield-warm-condition.md)Take only half Cold damage. Melee attackers take 2d8 Fire damage.
 
 ## Features
 
-- [**Empowered Evocation**](https://bg3.wiki/wiki/Empowered_Evocation)Adds Intelligence modifier to damage rolls with Evocation spells.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Empowered Evocation**](../features/passive/empowered-evocation.md)Adds Intelligence modifier to damage rolls with Evocation spells.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -145,14 +145,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fire Shield: Chill**](https://bg3.wiki/wiki/Fire_Shield:_Chill_(condition))Sheds light and has Resistance to Fire damage. Deals 2d8 [Cold](https://bg3.wiki/wiki/Cold) damage to anyone who hits with a melee attack.
-- [**Fire Shield: Warm**](https://bg3.wiki/wiki/Fire_Shield:_Warm_(condition))Take only half Cold damage. Melee attackers take 2d8 Fire damage.
+- [**Fire Shield: Chill**](../conditions/fire-shield-chill-condition.md)Sheds light and has Resistance to Fire damage. Deals 2d8 [Cold](../core-rules/damage-types/cold.md) damage to anyone who hits with a melee attack.
+- [**Fire Shield: Warm**](../conditions/fire-shield-warm-condition.md)Take only half Cold damage. Melee attackers take 2d8 Fire damage.
 
 ## Features
 
-- [**Empowered Evocation**](https://bg3.wiki/wiki/Empowered_Evocation)Adds Intelligence modifier to damage rolls with Evocation spells.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Empowered Evocation**](../features/passive/empowered-evocation.md)Adds Intelligence modifier to damage rolls with Evocation spells.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -198,14 +198,14 @@ wiki_categories:
 
 ## Conditions
 
-- [**Fire Shield: Chill**](https://bg3.wiki/wiki/Fire_Shield:_Chill_(condition))Sheds light and has Resistance to Fire damage. Deals 2d8 [Cold](https://bg3.wiki/wiki/Cold) damage to anyone who hits with a melee attack.
-- [**Fire Shield: Warm**](https://bg3.wiki/wiki/Fire_Shield:_Warm_(condition))Take only half Cold damage. Melee attackers take 2d8 Fire damage.
+- [**Fire Shield: Chill**](../conditions/fire-shield-chill-condition.md)Sheds light and has Resistance to Fire damage. Deals 2d8 [Cold](../core-rules/damage-types/cold.md) damage to anyone who hits with a melee attack.
+- [**Fire Shield: Warm**](../conditions/fire-shield-warm-condition.md)Take only half Cold damage. Melee attackers take 2d8 Fire damage.
 
 ## Features
 
-- [**Empowered Evocation**](https://bg3.wiki/wiki/Empowered_Evocation)Adds Intelligence modifier to damage rolls with Evocation spells.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Empowered Evocation**](../features/passive/empowered-evocation.md)Adds Intelligence modifier to damage rolls with Evocation spells.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -221,76 +221,76 @@ wiki_categories:
 
 `MindFlayer_Caster`
 
-**Illithid Arcanist** is a type of hostile [mind flayer](https://bg3.wiki/wiki/Mind_flayer) character encountered during [Act Three](https://bg3.wiki/wiki/Act_Three) of *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).*
+**Illithid Arcanist** is a type of hostile [mind flayer](../races/mind-flayer.md) character encountered during [Act Three](../quests/acts/act-three.md) of *[Baldur's Gate 3](../meta/baldurs-gate-3.md).*
 
 ## Involvement
 
-Many Illthid Arcanists will appear during several combat encounters at the [High Hall](https://bg3.wiki/wiki/High_Hall) and [Atop the Netherbrain](https://bg3.wiki/wiki/Confront_the_Elder_Brain#Atop_the_Netherbrain). Illithid Arcanists have 2 variants: one with [Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield:_Chill) and Fire resistance, and another with [Fire Shield: Warm](https://bg3.wiki/wiki/Fire_Shield:_Warm) and Cold resistance. Their version of [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) deals more damage, fires more missiles, and has a significantly longer range. This makes them dangerous if not dealt with quickly. If pushed or thrown off the top of the [Netherbrain](https://bg3.wiki/wiki/The_Netherbrain) during the final battle, Illithid Arcanists will simply teleport back to their former position.
+Many Illthid Arcanists will appear during several combat encounters at the [High Hall](../locations/high-hall.md) and [Atop the Netherbrain](../quests/confront-the-elder-brain.md). Illithid Arcanists have 2 variants: one with [Fire Shield: Chill](../spells/level-4/fire-shield-chill.md) and Fire resistance, and another with [Fire Shield: Warm](../spells/level-4/fire-shield-warm.md) and Cold resistance. Their version of [Magic Missile](../spells/level-1/magic-missile.md) deals more damage, fires more missiles, and has a significantly longer range. This makes them dangerous if not dealt with quickly. If pushed or thrown off the top of the [Netherbrain](the-netherbrain.md) during the final battle, Illithid Arcanists will simply teleport back to their former position.
 
 ## Combat
 
 ### Attacks and actions
 
-[Counterspell](https://bg3.wiki/wiki/Counterspell) (Reaction)
+[Counterspell](../spells/level-3/counterspell.md) (Reaction)
 
 Try to stop a spell being cast.
 
-If it is higher level than the spell slot you used to Counterspell, you must make a [check](https://bg3.wiki/wiki/Ability_Check) using your spellcasting ability*[[See: Bugs](https://bg3.wiki/wiki/Counterspell#Bugs)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
+If it is higher level than the spell slot you used to Counterspell, you must make a [check](../core-rules/abilities.md) using your spellcasting ability*[[See: Bugs](../spells/level-3/counterspell.md)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
 - Recharge: Per combat
 
-[Extract Brain](https://bg3.wiki/wiki/Extract_Brain) (Action)
+[Extract Brain](../features/actions/extract-brain.md) (Action)
 
-Try to extract the brain of a [Stunned](https://bg3.wiki/wiki/Stunned_(status_group)) or [Unconscious](https://bg3.wiki/wiki/Unconscious_(status_group)) creature.
+Try to extract the brain of a [Stunned](../conditions/technical/stunned-status-group.md) or [Unconscious](../conditions/technical/unconscious-status-group.md) creature.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Levitate](https://bg3.wiki/wiki/Levitate_(Illithid_Power)) (Movement Speed)
+[Levitate](../features/actions/levitate-illithid-power.md) (Movement Speed)
 
 Float effortlessly to a destination.
 
 - Range: 18 m (60 ft)
 
-[Magic Missile](https://bg3.wiki/wiki/Magic_Missile_(Illithid_Arcanist)) (Action)
+[Magic Missile](../spells/level-1/magic-missile-illithid-arcanist.md) (Action)
 
-Create six darts of magical force, each dealing 1d4 + 5 [Force](https://bg3.wiki/wiki/Force) damage to its target.
+Create six darts of magical force, each dealing 1d4 + 5 [Force](../core-rules/damage-types/force.md) damage to its target.
 
 The darts always hit their target, and can each be targeted individually.
 
 - Range: 30 m (100 ft)
 
-[Mind Blast](https://bg3.wiki/wiki/Mind_Blast) (Action)
+[Mind Blast](../features/illithid-powers/mind-blast.md) (Action)
 
-Spew forth a conical wave of psychic energy and possibly [Stun](https://bg3.wiki/wiki/Stunned) targets within.
+Spew forth a conical wave of psychic energy and possibly [Stun](../conditions/stunned.md) targets within.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - AoE: 14 m (47 ft) Cone
 - Recharge: Per turn
 
-[Mind Flayer Domination](https://bg3.wiki/wiki/Mind_Flayer_Domination) (Action)
+[Mind Flayer Domination](../spells/level-4/mind-flayer-domination.md) (Action)
 
 Dominate a nearby humanoid. Allies are unaffected.
 
-Each time the dominated creature takes damage, it may repeat the [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against your domination.
+Each time the dominated creature takes damage, it may repeat the [Saving Throw](../core-rules/saving-throws.md) against your domination.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Shield](https://bg3.wiki/wiki/Shield_(spell)) (Reaction)
+[Shield](../spells/level-1/shield-spell.md) (Reaction)
 
-When you are about to be hit by an enemy, use your [Reaction](https://bg3.wiki/wiki/Reaction) to increase your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 5. You also take no damage from [Magic Missile](https://bg3.wiki/wiki/Magic_Missile). These effects last until the start of your next turn.
+When you are about to be hit by an enemy, use your [Reaction](../core-rules/resources.md) to increase your [Armour Class](../core-rules/armour-class.md) by 5. You also take no damage from [Magic Missile](../spells/level-1/magic-missile.md). These effects last until the start of your next turn.
 
 - Range: Self
 - Recharge: Per combat
 
-[Tentacle Whip](https://bg3.wiki/wiki/Tentacle_Whip_(Mind_Flayer)) (Action)
+[Tentacle Whip](../features/actions/tentacle-whip-mind-flayer.md) (Action)
 
 Lash out with your tentacles and possibly Stun your target.
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
 ### Loot
@@ -299,4 +299,4 @@ Lash out with your tentacles and possibly Stun your target.
 
 ## Bugs
 
-- Due to an incomplete list of spell checks, [Shield](https://bg3.wiki/wiki/Shield_(spell)) will not reduce the damage of Illithid Arcanist's version of [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) for the rest of the turn *after* Shield is used as a reaction.
+- Due to an incomplete list of spell checks, [Shield](../spells/level-1/shield-spell.md) will not reduce the damage of Illithid Arcanist's version of [Magic Missile](../spells/level-1/magic-missile.md) for the rest of the turn *after* Shield is used as a reaction.

@@ -36,25 +36,25 @@ Male
 
 ### Faction
 
-[Church of Umberlee](https://bg3.wiki/wiki/Umberlee)
+[Church of Umberlee](umberlee.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -108,13 +108,13 @@ Male
 
 ## Conditions
 
-- [**Bless**](https://bg3.wiki/wiki/Bless_(condition))Has +1d4 bonus to [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws)
+- [**Bless**](../conditions/bless-condition.md)Has +1d4 bonus to [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -164,13 +164,13 @@ Male
 
 ## Conditions
 
-- [**Bless**](https://bg3.wiki/wiki/Bless_(condition))Has +1d4 bonus to [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws)
+- [**Bless**](../conditions/bless-condition.md)Has +1d4 bonus to [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -220,13 +220,13 @@ Male
 
 ## Conditions
 
-- [**Bless**](https://bg3.wiki/wiki/Bless_(condition))Has +1d4 bonus to [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws)
+- [**Bless**](../conditions/bless-condition.md)Has +1d4 bonus to [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md)
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -250,7 +250,7 @@ Male
 
 `BG_Commoner`
 
-**Captain Foharell** is a [dwarf](https://bg3.wiki/wiki/Dwarf) follower of [Umberlee](https://bg3.wiki/wiki/Umberlee) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Captain Foharell** is a [dwarf](../races/dwarf.md) follower of [Umberlee](umberlee.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Got a few spare coins to chuck in the fountain? Certainly wouldn't do you any harm. „
 
@@ -260,47 +260,47 @@ Male
 
 ### Act Three
 
-Foharell is chatting with [Captain Goldwake](https://bg3.wiki/wiki/Goldwake) at the front end of the [Water Queen's House](https://bg3.wiki/wiki/Water_Queen%27s_House) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), opposite the donation chest.
+Foharell is chatting with [Captain Goldwake](goldwake.md) at the front end of the [Water Queen's House](../locations/water-queens-house.md) in [Baldur's Gate](../locations/baldurs-gate.md), opposite the donation chest.
 
 ## Combat
 
-Oddly, Foharell is listed as a gold dwarf but appears to be a [duergar](https://bg3.wiki/wiki/Duergar) and has duergar racial abilities.
+Oddly, Foharell is listed as a gold dwarf but appears to be a [duergar](../races/dwarf.md) and has duergar racial abilities.
 
 ### Attacks and actions
 
-[Enlarge](https://bg3.wiki/wiki/Enlarge_(duergar)) (Action)
+[Enlarge](../spells/level-0/enlarge-duergar.md) (Action)
 
 Grow in size to become stronger.
 
-You gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) using [Strength](https://bg3.wiki/wiki/Strength), and weapon attacks deal an additional 1d4 damage.
+You gain [Advantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md) using [Strength](../core-rules/abilities/strength.md), and weapon attacks deal an additional 1d4 damage.
 
 - Range: Self
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [War Pick](https://bg3.wiki/wiki/War_Pick)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [War Pick](../equipment/weapons/war-pick.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (Action + Superiority Die) – [War Pick](https://bg3.wiki/wiki/War_Pick)
+[Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md) (Action + Superiority Die) – [War Pick](../equipment/weapons/war-pick.md)
 
-Possibly [Frighten](https://bg3.wiki/wiki/Frightened) your target. They'll have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and be unable to move.
+Possibly [Frighten](../conditions/frightened.md) your target. They'll have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md) and be unable to move.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Mind Spike](https://bg3.wiki/wiki/Mind_Spike_(Foharell)) (Action + Level 1 Spell Slot)
+[Mind Spike](../spells/level-1/mind-spike-foharell.md) (Action + Level 1 Spell Slot)
 
 Drive a psychic spike into the brain of a foe.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
 ### Loot
 
-- [War Pick](https://bg3.wiki/wiki/War_Pick)
+- [War Pick](../equipment/weapons/war-pick.md)
 
 ## Idle banter
 

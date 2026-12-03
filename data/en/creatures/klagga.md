@@ -36,25 +36,25 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Tracker](https://bg3.wiki/wiki/Goblin_Tracker)
+[Goblin Tracker](goblin-tracker.md)
 
 - Balanced
 - Explorer
@@ -113,8 +113,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -168,8 +168,8 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -223,9 +223,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -279,9 +279,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -305,7 +305,7 @@ Male
 
 `GOB_Goblin_Generic`
 
-**Tracker Klagga** is a goblin stationed in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Tracker Klagga** is a goblin stationed in the [Goblin Camp](../locations/goblin-camp.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Enjoying the view? Lookin' tasty in these new breeches, ain't I? „
 
@@ -315,9 +315,9 @@ Male
 
 ### Act One
 
-Klagga is roasting the spit in the main outdoor area of the Goblin Camp. He is quite proud of his new [breeches](https://bg3.wiki/wiki/Klagga%27s_Pants), which he looted from [Brian](https://bg3.wiki/wiki/Brian), the dwarf whose corpse is currently being cooked. In addition to new breeches, Klagga also possesses a [Dwarf's Poem](https://bg3.wiki/wiki/Dwarf%27s_Poem) which he also took from Brian. He is willing to trade for the poem or can be convinced to relinquish it. Reading the poem advances [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong) and offers a hint to solve the puzzle in Selûne temple.
+Klagga is roasting the spit in the main outdoor area of the Goblin Camp. He is quite proud of his new [breeches](../items/other/klaggas-pants.md), which he looted from [Brian](../characters/brian.md), the dwarf whose corpse is currently being cooked. In addition to new breeches, Klagga also possesses a [Dwarf's Poem](../items/books/dwarfs-poem.md) which he also took from Brian. He is willing to trade for the poem or can be convinced to relinquish it. Reading the poem advances [Find the Nightsong](../quests/find-the-nightsong.md) and offers a hint to solve the puzzle in Selûne temple.
 
-Using [Detect Thoughts](https://bg3.wiki/wiki/Detect_Thoughts) reveals Klagga's fondness of poetry, although he hides this from his fellow goblins. He is the author of an undelivered [letter](https://bg3.wiki/wiki/Parchment_(Goblin_Camp)) meant to woo [Minthara](https://bg3.wiki/wiki/Minthara). He is probably also the author of an [Unfinished Love Letter](https://bg3.wiki/wiki/Unfinished_Love_Letter) and some [Love Letter Notes](https://bg3.wiki/wiki/Love_Letter_Notes).
+Using [Detect Thoughts](../spells/level-2/detect-thoughts.md) reveals Klagga's fondness of poetry, although he hides this from his fellow goblins. He is the author of an undelivered [letter](../items/books/parchment-goblin-camp.md) meant to woo [Minthara](minthara.md). He is probably also the author of an [Unfinished Love Letter](../items/books/unfinished-love-letter.md) and some [Love Letter Notes](../items/books/love-letter-notes.md).
 
 ## Companion approval
 
@@ -331,11 +331,11 @@ Reading the dwarf's poem in Klagga's possession grants minor approval with Gale 
 
 ### Attacks and actions
 
-[Nimble Escape](https://bg3.wiki/wiki/Nimble_Escape) (Bonus Action)
+[Nimble Escape](../features/actions/nimble-escape.md) (Bonus Action)
 
-Retreat safely: moving won't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+Retreat safely: moving won't provoke [Opportunity Attacks](../features/passive/opportunity-attack.md).
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Goblin Bow](../equipment/weapons/goblin-bow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -343,20 +343,20 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Arrow of Acid](https://bg3.wiki/wiki/Arrow_of_Acid) (if unused)
-- [Dwarf's Poem](https://bg3.wiki/wiki/Dwarf%27s_Poem)
-- [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow)
-- [Klagga's Pants](https://bg3.wiki/wiki/Klagga%27s_Pants)
+- [Arrow of Acid](../items/consumables/arrow-of-acid.md) (if unused)
+- [Dwarf's Poem](../items/books/dwarfs-poem.md)
+- [Goblin Bow](../equipment/weapons/goblin-bow.md)
+- [Klagga's Pants](../items/other/klaggas-pants.md)
 
 ## Related literature
 
-- [Love Letter Notes](https://bg3.wiki/wiki/Love_Letter_Notes)
-- [Parchment (Goblin Camp)](https://bg3.wiki/wiki/Parchment_(Goblin_Camp))
-- [Unfinished Love Letter](https://bg3.wiki/wiki/Unfinished_Love_Letter)
+- [Love Letter Notes](../items/books/love-letter-notes.md)
+- [Parchment (Goblin Camp)](../items/books/parchment-goblin-camp.md)
+- [Unfinished Love Letter](../items/books/unfinished-love-letter.md)
 
 ## Related quests
 
-- [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong)
+- [Find the Nightsong](../quests/find-the-nightsong.md)
 
 ## Idle banter
 

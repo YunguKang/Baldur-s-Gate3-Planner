@@ -32,11 +32,11 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Projected Image**](https://bg3.wiki/wiki/Projected_Image)Cannot be targeted or attacked.
+- [**Projected Image**](../conditions/projected-image.md)Cannot be targeted or attacked.
 
 ## Explorer Difficulty Stats
 
@@ -148,7 +148,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Projected Image**](https://bg3.wiki/wiki/Projected_Image)Cannot be targeted or attacked.
+- [**Projected Image**](../conditions/projected-image.md)Cannot be targeted or attacked.
 
 ## Tactician Difficulty Stats
 
@@ -202,7 +202,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Projected Image**](https://bg3.wiki/wiki/Projected_Image)Cannot be targeted or attacked.
+- [**Projected Image**](../conditions/projected-image.md)Cannot be targeted or attacked.
 
 ## Technical
 
@@ -270,7 +270,7 @@ wiki_categories:
 
 `None`
 
-**Lorroakan's Projection** is a programmed facsimile of [Lorroakan](https://bg3.wiki/wiki/Lorroakan) that manages the front desk at the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries).
+**Lorroakan's Projection** is a programmed facsimile of [Lorroakan](lorroakan.md) that manages the front desk at the [Sorcerous Sundries](../locations/sorcerous-sundries.md).
 
 > “ It has come to my attention that there is a BITTER ADVENTURER located OUTSIDE the shop! Not to worry. We will quickly handle this disturbance for your comfort and safety. „
 
@@ -280,7 +280,7 @@ wiki_categories:
 
 ### Act Three
 
-Lorroakan's Projection serves guests by providing them information about the [Nightsong](https://bg3.wiki/wiki/Aylin), [Lorroakan](https://bg3.wiki/wiki/Lorroakan), trading, and even tax collection. Since it is a projected image, it cannot be targeted or attacked. The projection is only present if either [Rolan](https://bg3.wiki/wiki/Rolan) or [Lorroakan](https://bg3.wiki/wiki/Lorroakan) is dead, or if they are both upstairs being confronted by Aylin. If Rolan is alive, he takes the place of the projection while Lorroakan remains alive. After Lorroakan has been killed, the projection appears, selling scrolls only. Rolan then takes up residence in [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower), but does not act as a merchant - his magical items must be pickpocketed or looted from his body.
+Lorroakan's Projection serves guests by providing them information about the [Nightsong](aylin.md), [Lorroakan](lorroakan.md), trading, and even tax collection. Since it is a projected image, it cannot be targeted or attacked. The projection is only present if either [Rolan](rolan.md) or [Lorroakan](lorroakan.md) is dead, or if they are both upstairs being confronted by Aylin. If Rolan is alive, he takes the place of the projection while Lorroakan remains alive. After Lorroakan has been killed, the projection appears, selling scrolls only. Rolan then takes up residence in [Ramazith's Tower](../locations/ramaziths-tower.md), but does not act as a merchant - his magical items must be pickpocketed or looted from his body.
 
 ## Shop
 
@@ -290,36 +290,36 @@ Some items listed may not be available on every merchant restock.
 
 ### Equipment
 
-- [Armour of Landfall](https://bg3.wiki/wiki/Armour_of_Landfall)
-- [Birthright](https://bg3.wiki/wiki/Birthright)
-- [Harper Sacredstriker](https://bg3.wiki/wiki/Harper_Sacredstriker)
-- [Quickspell Gloves](https://bg3.wiki/wiki/Quickspell_Gloves)
-- [Ring of Regeneration](https://bg3.wiki/wiki/Ring_of_Regeneration)
-- [Vest of Soul Rejuvenation](https://bg3.wiki/wiki/Vest_of_Soul_Rejuvenation)
+- [Armour of Landfall](../equipment/armour/armour-of-landfall.md)
+- [Birthright](../equipment/headwear/birthright.md)
+- [Harper Sacredstriker](../equipment/weapons/harper-sacredstriker.md)
+- [Quickspell Gloves](../equipment/handwear/quickspell-gloves.md)
+- [Ring of Regeneration](../equipment/rings/ring-of-regeneration.md)
+- [Vest of Soul Rejuvenation](../equipment/armour/vest-of-soul-rejuvenation.md)
 
 ### Scrolls
 
-- [Scroll of Chain Lightning](https://bg3.wiki/wiki/Scroll_of_Chain_Lightning)
-- [Scroll of Circle of Death](https://bg3.wiki/wiki/Scroll_of_Circle_of_Death)
-- [Scroll of Cloudkill](https://bg3.wiki/wiki/Scroll_of_Cloudkill)
-- [Scroll of Cone of Cold](https://bg3.wiki/wiki/Scroll_of_Cone_of_Cold)
-- [Scroll of Disintegrate](https://bg3.wiki/wiki/Scroll_of_Disintegrate)
-- [Scroll of Dominate Person](https://bg3.wiki/wiki/Scroll_of_Dominate_Person)
-- [Scroll of Eyebite](https://bg3.wiki/wiki/Scroll_of_Eyebite)
-- [Scroll of Flesh to Stone](https://bg3.wiki/wiki/Scroll_of_Flesh_to_Stone)
-- [Scroll of Globe of Invulnerability](https://bg3.wiki/wiki/Scroll_of_Globe_of_Invulnerability)
-- [Scroll of Hold Monster](https://bg3.wiki/wiki/Scroll_of_Hold_Monster)
-- [Scroll of Otiluke's Freezing Sphere](https://bg3.wiki/wiki/Scroll_of_Otiluke%27s_Freezing_Sphere)
-- [Scroll of Otto's Irresistible Dance](https://bg3.wiki/wiki/Scroll_of_Otto%27s_Irresistible_Dance)
-- [Scroll of Planar Binding](https://bg3.wiki/wiki/Scroll_of_Planar_Binding)
-- [Scroll of Seeming](https://bg3.wiki/wiki/Scroll_of_Seeming)
-- [Scroll of Sunbeam](https://bg3.wiki/wiki/Scroll_of_Sunbeam)
-- [Scroll of Telekinesis](https://bg3.wiki/wiki/Scroll_of_Telekinesis)
+- [Scroll of Chain Lightning](../items/consumables/scroll-of-chain-lightning.md)
+- [Scroll of Circle of Death](../items/consumables/scroll-of-circle-of-death.md)
+- [Scroll of Cloudkill](../items/consumables/scroll-of-cloudkill.md)
+- [Scroll of Cone of Cold](../items/consumables/scroll-of-cone-of-cold.md)
+- [Scroll of Disintegrate](../items/consumables/scroll-of-disintegrate.md)
+- [Scroll of Dominate Person](../items/consumables/scroll-of-dominate-person.md)
+- [Scroll of Eyebite](../items/consumables/scroll-of-eyebite.md)
+- [Scroll of Flesh to Stone](../items/consumables/scroll-of-flesh-to-stone.md)
+- [Scroll of Globe of Invulnerability](../items/consumables/scroll-of-globe-of-invulnerability.md)
+- [Scroll of Hold Monster](../items/consumables/scroll-of-hold-monster.md)
+- [Scroll of Otiluke's Freezing Sphere](../items/consumables/scroll-of-otilukes-freezing-sphere.md)
+- [Scroll of Otto's Irresistible Dance](../items/consumables/scroll-of-ottos-irresistible-dance.md)
+- [Scroll of Planar Binding](../items/consumables/scroll-of-planar-binding.md)
+- [Scroll of Seeming](../items/consumables/scroll-of-seeming.md)
+- [Scroll of Sunbeam](../items/consumables/scroll-of-sunbeam.md)
+- [Scroll of Telekinesis](../items/consumables/scroll-of-telekinesis.md)
 
 ## Notes
 
 - It is possible to collect taxes from the projection by passing one of several skill checks.
 - Being a projection, it will not react to failed pickpocketing, allowing unlimited attempts and providing a good source to stockpile gold and powerful spells.
   - There are two ways to make pickpocketing the hologram easier:
-    - Killing all other characters on the [Sorcerous Sundries](https://bg3.wiki/wiki/Sorcerous_Sundries) main floor to remove characters' sightlines makes hiding trivial, though this obviously locks the party out off trading with [Tolna Tome-Monger](https://bg3.wiki/wiki/Tolna_Tome-Monger) permanently. Lorroakan's Projection does not react to this whatsoever, and there are no story repercussions if [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong) has already been completed. The wandering [Minor Illusion](https://bg3.wiki/wiki/Minor_Illusion) unfortunately appears to be impossible to remove and may still occasionally break stealth, as it automatically respawns.
-    - Hitting Lorroakan's Projection repeatedly using a [Wisdom](https://bg3.wiki/wiki/Wisdom)-based spell and [Ability Drain](https://bg3.wiki/wiki/Ability_Drain) to reduce its Wisdom to 1 will dramatically reduce the rolls required for successful pickpockets permanently.
+    - Killing all other characters on the [Sorcerous Sundries](../locations/sorcerous-sundries.md) main floor to remove characters' sightlines makes hiding trivial, though this obviously locks the party out off trading with [Tolna Tome-Monger](tolna-tome-monger.md) permanently. Lorroakan's Projection does not react to this whatsoever, and there are no story repercussions if [Find the Nightsong](../quests/find-the-nightsong.md) has already been completed. The wandering [Minor Illusion](../spells/level-0/minor-illusion.md) unfortunately appears to be impossible to remove and may still occasionally break stealth, as it automatically respawns.
+    - Hitting Lorroakan's Projection repeatedly using a [Wisdom](../core-rules/abilities/wisdom.md)-based spell and [Ability Drain](../features/illithid-powers/ability-drain.md) to reduce its Wisdom to 1 will dramatically reduce the rolls required for successful pickpockets permanently.

@@ -34,21 +34,21 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -144,7 +144,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -190,7 +190,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -214,7 +214,7 @@ Male
 
 `None`
 
-**Hari Nodles** is a [human](https://bg3.wiki/wiki/Human) civilian. He is attempting to comfort [Fevrokis](https://bg3.wiki/wiki/Fevrokis) after he found the bodies of his dead parents in the Brampton district of the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Hari Nodles** is a [human](../races/human.md) civilian. He is attempting to comfort [Fevrokis](fevrokis.md) after he found the bodies of his dead parents in the Brampton district of the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Some people truly have the blackest hearts. Poor mite. „
 
@@ -224,13 +224,13 @@ Male
 
 ### Act Three
 
-Hari Nodles can be encountered beneath an arch near [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) with Fevrokis and [Phelgro Dorph](https://bg3.wiki/wiki/Phelgro_Dorph). They are trying to console the tiefling child, who is standing next to his parents' corpses. Hari wants to assume responsibility and help Fevrokis while Phelgro is afraid of the repercussions.
+Hari Nodles can be encountered beneath an arch near [Felogyr's Fireworks](../locations/felogyrs-fireworks.md) with Fevrokis and [Phelgro Dorph](phelgro-dorph.md). They are trying to console the tiefling child, who is standing next to his parents' corpses. Hari wants to assume responsibility and help Fevrokis while Phelgro is afraid of the repercussions.
 
-Hari considers temporarily adopting Fevrokis until they can find permanent accommodation. Phelgro suggests bringing him to the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist), but Hari believes that the Fists will hold them responsible for the death of Fevrokis' parents. Instead, Hari suggests bringing the child to the [Guild](https://bg3.wiki/wiki/Guild), but Phelgro believes the Guild is too busy with city matters to help them.
+Hari considers temporarily adopting Fevrokis until they can find permanent accommodation. Phelgro suggests bringing him to the [Flaming Fist](../lore/flaming-fist.md), but Hari believes that the Fists will hold them responsible for the death of Fevrokis' parents. Instead, Hari suggests bringing the child to the [Guild](../lore/the-guild.md), but Phelgro believes the Guild is too busy with city matters to help them.
 
 With no other options, Hari attempts to soothe Fevrokis by offering to find someone to "help" his parents and then get him something to eat.
 
-The [attitude](https://bg3.wiki/wiki/Attitude) of Hari Nodles towards the party changes depending on the outcome of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses).
+The [attitude](../core-rules/attitude.md) of Hari Nodles towards the party changes depending on the outcome of [Stop the Presses](../quests/stop-the-presses.md).
 
 ## Idle banter
 

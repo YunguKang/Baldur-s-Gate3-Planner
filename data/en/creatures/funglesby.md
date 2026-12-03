@@ -37,27 +37,27 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold dwarf](https://bg3.wiki/wiki/Gold_dwarf)
+[Gold dwarf](../races/dwarf.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 ### Subclass
 
-[Beast Master](https://bg3.wiki/wiki/Beast_Master)
+[Beast Master](../classes/subclasses/beast-master.md)
 
 - Balanced
 - Explorer
@@ -115,15 +115,15 @@ Female
 
 ## Features
 
-- [**Companion's Bond**](https://bg3.wiki/wiki/Companion%27s_Bond)Receive a bonus to AC and damage equal to its proficiency bonus.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Exceptional Training**](https://bg3.wiki/wiki/Exceptional_Training)Can [Dash](https://bg3.wiki/wiki/Dash_(bonus_action)), [Disengage](https://bg3.wiki/wiki/Disengage:_Bonus_Action), and [Help](https://bg3.wiki/wiki/Help_(bonus_action)) with bonus actions.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Mage Breaker**](https://bg3.wiki/wiki/Mage_Breaker)You have a history of battling spellcasters. You gain [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Arcana](https://bg3.wiki/wiki/Arcana) and can cast [True Strike](https://bg3.wiki/wiki/True_Strike).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Wasteland Wanderer: Poison**](https://bg3.wiki/wiki/Wasteland_Wanderer:_Poison)You have spent endless days surviving fetid swamps. Gain [resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison), taking only half damage from it.
+- [**Companion's Bond**](../features/passive/companions-bond.md)Receive a bonus to AC and damage equal to its proficiency bonus.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Exceptional Training**](../features/passive/exceptional-training.md)Can [Dash](../features/actions/dash-bonus-action.md), [Disengage](../features/actions/disengage-bonus-action.md), and [Help](../features/actions/help-bonus-action.md) with bonus actions.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Mage Breaker**](../features/passive/mage-breaker.md)You have a history of battling spellcasters. You gain [Proficiency](../core-rules/proficiency.md) in [Arcana](../core-rules/skills/arcana.md) and can cast [True Strike](../spells/level-0/true-strike.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Wasteland Wanderer: Poison**](../features/passive/wasteland-wanderer-poison.md)You have spent endless days surviving fetid swamps. Gain [resistance](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md), taking only half damage from it.
 
 ## Explorer Difficulty Stats
 
@@ -177,15 +177,15 @@ Female
 
 ## Features
 
-- [**Companion's Bond**](https://bg3.wiki/wiki/Companion%27s_Bond)Receive a bonus to AC and damage equal to its proficiency bonus.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Exceptional Training**](https://bg3.wiki/wiki/Exceptional_Training)Can [Dash](https://bg3.wiki/wiki/Dash_(bonus_action)), [Disengage](https://bg3.wiki/wiki/Disengage:_Bonus_Action), and [Help](https://bg3.wiki/wiki/Help_(bonus_action)) with bonus actions.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Mage Breaker**](https://bg3.wiki/wiki/Mage_Breaker)You have a history of battling spellcasters. You gain [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Arcana](https://bg3.wiki/wiki/Arcana) and can cast [True Strike](https://bg3.wiki/wiki/True_Strike).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Wasteland Wanderer: Poison**](https://bg3.wiki/wiki/Wasteland_Wanderer:_Poison)You have spent endless days surviving fetid swamps. Gain [resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison), taking only half damage from it.
+- [**Companion's Bond**](../features/passive/companions-bond.md)Receive a bonus to AC and damage equal to its proficiency bonus.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Exceptional Training**](../features/passive/exceptional-training.md)Can [Dash](../features/actions/dash-bonus-action.md), [Disengage](../features/actions/disengage-bonus-action.md), and [Help](../features/actions/help-bonus-action.md) with bonus actions.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Mage Breaker**](../features/passive/mage-breaker.md)You have a history of battling spellcasters. You gain [Proficiency](../core-rules/proficiency.md) in [Arcana](../core-rules/skills/arcana.md) and can cast [True Strike](../spells/level-0/true-strike.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Wasteland Wanderer: Poison**](../features/passive/wasteland-wanderer-poison.md)You have spent endless days surviving fetid swamps. Gain [resistance](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md), taking only half damage from it.
 
 ## Tactician Difficulty Stats
 
@@ -239,15 +239,15 @@ Female
 
 ## Features
 
-- [**Companion's Bond**](https://bg3.wiki/wiki/Companion%27s_Bond)Receive a bonus to AC and damage equal to its proficiency bonus.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Exceptional Training**](https://bg3.wiki/wiki/Exceptional_Training)Can [Dash](https://bg3.wiki/wiki/Dash_(bonus_action)), [Disengage](https://bg3.wiki/wiki/Disengage:_Bonus_Action), and [Help](https://bg3.wiki/wiki/Help_(bonus_action)) with bonus actions.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Mage Breaker**](https://bg3.wiki/wiki/Mage_Breaker)You have a history of battling spellcasters. You gain [Proficiency](https://bg3.wiki/wiki/Proficiency) in [Arcana](https://bg3.wiki/wiki/Arcana) and can cast [True Strike](https://bg3.wiki/wiki/True_Strike).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Wasteland Wanderer: Poison**](https://bg3.wiki/wiki/Wasteland_Wanderer:_Poison)You have spent endless days surviving fetid swamps. Gain [resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison), taking only half damage from it.
+- [**Companion's Bond**](../features/passive/companions-bond.md)Receive a bonus to AC and damage equal to its proficiency bonus.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Exceptional Training**](../features/passive/exceptional-training.md)Can [Dash](../features/actions/dash-bonus-action.md), [Disengage](../features/actions/disengage-bonus-action.md), and [Help](../features/actions/help-bonus-action.md) with bonus actions.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Mage Breaker**](../features/passive/mage-breaker.md)You have a history of battling spellcasters. You gain [Proficiency](../core-rules/proficiency.md) in [Arcana](../core-rules/skills/arcana.md) and can cast [True Strike](../spells/level-0/true-strike.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Wasteland Wanderer: Poison**](../features/passive/wasteland-wanderer-poison.md)You have spent endless days surviving fetid swamps. Gain [resistance](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md), taking only half damage from it.
 
 ## Technical
 
@@ -275,65 +275,65 @@ Female
 
 ## Involvement
 
-Funglesby is in the middle of an argument with the [Guild](https://bg3.wiki/wiki/Guild) on the [Western Beach](https://bg3.wiki/wiki/Western_Beach) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+Funglesby is in the middle of an argument with the [Guild](../lore/the-guild.md) on the [Western Beach](../locations/western-beach.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Hail of Thorns](https://bg3.wiki/wiki/Hail_of_Thorns) (Action + Bonus Action + Level 1 Spell Slot)
+[Hail of Thorns](../spells/level-1/hail-of-thorns.md) (Action + Bonus Action + Level 1 Spell Slot)
 
-Shoot a volley of thorns. The thorns deal weapon damage to the target and then explode. The explosion deals an additional 1d10 [Piercing](https://bg3.wiki/wiki/Piercing) damage to the target and surrounding creatures. On miss, the thorns still explode. On save, targets still take half damage from the explosion.
+Shoot a volley of thorns. The thorns deal weapon damage to the target and then explode. The explosion deals an additional 1d10 [Piercing](../core-rules/damage-types/piercing.md) damage to the target and surrounding creatures. On miss, the thorns still explode. On save, targets still take half damage from the explosion.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark) (Bonus Action + Level 1 Spell Slot)
+[Hunter's Mark](../spells/level-1/hunters-mark.md) (Bonus Action + Level 1 Spell Slot)
 
-Mark a creature as your quarry to deal an additional 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) damage whenever you hit it with a weapon attack.
+Mark a creature as your quarry to deal an additional 1d6 [Weapon](../equipment/weapons/weapons.md) damage whenever you hit it with a weapon attack.
 
-If the target dies before the spell ends, you can use [Reapply Hunter's Mark](https://bg3.wiki/wiki/Reapply_Hunter%27s_Mark) to mark a new creature.
+If the target dies before the spell ends, you can use [Reapply Hunter's Mark](../spells/level-1/reapply-hunters-mark.md) to mark a new creature.
 
 - Range: 18 m (60 ft)
 
-[Poison Spray](https://bg3.wiki/wiki/Poison_Spray) (Action)
+[Poison Spray](../spells/level-0/poison-spray.md) (Action)
 
-Project a puff of noxious gas, dealing 1d12 [Poison](https://bg3.wiki/wiki/Poison) to a target.
+Project a puff of noxious gas, dealing 1d12 [Poison](../core-rules/damage-types/poison.md) to a target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 3 m (10 ft)
 
-[Protection from Poison](https://bg3.wiki/wiki/Protection_from_Poison) (Action + Level 2 Spell Slot)
+[Protection from Poison](../spells/level-2/protection-from-poison.md) (Action + Level 2 Spell Slot)
 
 Touch a creature to neutralise all poisons affecting it, and grant it protection against poisonous influences.
 
-Grants [Advantage](https://bg3.wiki/wiki/Advantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throw) against being [Poisoned](https://bg3.wiki/wiki/Poisoned), and [Resistance](https://bg3.wiki/wiki/Resistance) to [Poison](https://bg3.wiki/wiki/Poison) damage.
+Grants [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against being [Poisoned](../conditions/poisoned.md), and [Resistance](../core-rules/resistances.md) to [Poison](../core-rules/damage-types/poison.md) damage.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Wolf Companion](https://bg3.wiki/wiki/Wolf_Companion) (Action)
+[Wolf Companion](../features/actions/wolf-companion.md) (Action)
 
-Summon a wolf that can inflict devastating wounds and knock down enemies with its [Lunging Bite](https://bg3.wiki/wiki/Lunging_Bite).
+Summon a wolf that can inflict devastating wounds and knock down enemies with its [Lunging Bite](../features/actions/lunging-bite.md).
 
 - Range: 18 m (60 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
 ### Allies
 
-- [Caïros](https://bg3.wiki/wiki/Ca%C3%AFros)
-- [Blunt Skuncher](https://bg3.wiki/wiki/Blunt_Skuncher)
-- [Old Flake-Eyes](https://bg3.wiki/wiki/Old_Flake-Eyes)
-- [Shiv Dahlia](https://bg3.wiki/wiki/Shiv_Dahlia)
+- [Caïros](cairos.md)
+- [Blunt Skuncher](blunt-skuncher.md)
+- [Old Flake-Eyes](old-flake-eyes.md)
+- [Shiv Dahlia](shiv-dahlia.md)

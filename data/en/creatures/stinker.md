@@ -31,21 +31,21 @@ wiki_categories:
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -95,7 +95,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -141,7 +141,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -187,7 +187,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -211,7 +211,7 @@ wiki_categories:
 
 `BG_Child`
 
-**Stinker** is a [human](https://bg3.wiki/wiki/Human) child in the Heapside district of the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Stinker** is a [human](../races/human.md) child in the Heapside district of the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ I'm not going in there - to hell! It was Runt's idea. „
 
@@ -221,11 +221,11 @@ wiki_categories:
 
 ### Act Three
 
-Stinker, together with her friends [Spool](https://bg3.wiki/wiki/Spool) and [Runt](https://bg3.wiki/wiki/Runt), can be encountered in the alley in front of [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) shop. They are egging each other to test their courage and enter the spooky house.
+Stinker, together with her friends [Spool](spool.md) and [Runt](runt.md), can be encountered in the alley in front of [Devil's Fee](../locations/devils-fee.md) shop. They are egging each other to test their courage and enter the spooky house.
 
 Runt and Stinker dare one another to visit the "devil's house", but none of them wants to go first, mocking and accusing each other of cowardice. Their third friend, Spool, thinks it all boring and offers to change the game.
 
-Runt, Spool and Stinker's reactions to the party vary depending on the resolution of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses) quest: they either look at them as heroes who will without a doubt enter the place, or deem them as devils who just emerged from the hellish house to swallow them up.
+Runt, Spool and Stinker's reactions to the party vary depending on the resolution of [Stop the Presses](../quests/stop-the-presses.md) quest: they either look at them as heroes who will without a doubt enter the place, or deem them as devils who just emerged from the hellish house to swallow them up.
 
 ## Idle banter
 

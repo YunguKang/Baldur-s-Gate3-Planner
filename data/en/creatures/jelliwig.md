@@ -35,7 +35,7 @@ wiki_categories:
 
 ### Hometown
 
-[Baldur's Mouth Basement](https://bg3.wiki/wiki/Baldur%27s_Mouth_Basement), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Mouth Basement](https://bg3.wiki/wiki/Baldur's_Mouth_Basement), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
@@ -45,9 +45,9 @@ Printing press
 
 ### Race
 
-[Pixie](https://bg3.wiki/wiki/Pixie)
+[Pixie](pixie.md)
 
-**Jelliwig** is a [pixie](https://bg3.wiki/wiki/Pixie) who runs the printing press for the *Baldur's Mouth Gazette*.
+**Jelliwig** is a [pixie](pixie.md) who runs the printing press for the *Baldur's Mouth Gazette*.
 
 > “ I am no chattering contraption, I am a person. An *artist*. Name's Jelliwig. „
 
@@ -57,14 +57,14 @@ Printing press
 
 ### Act Three
 
-> Main article: [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses)
+> Main article: [Stop the Presses](../quests/stop-the-presses.md)
 
-Jelliwig can be found in the [Baldur's Mouth Basement](https://bg3.wiki/wiki/Baldur%27s_Mouth_Basement) in the [Lower City](https://bg3.wiki/wiki/Lower_City), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). To finish [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses), the Jelliwig must be convinced to change the negative article which is going to be printed about the party.
+Jelliwig can be found in the [Baldur's Mouth Basement](https://bg3.wiki/wiki/Baldur's_Mouth_Basement) in the [Lower City](../locations/lower-city.md), [Baldur's Gate](../locations/baldurs-gate.md). To finish [Stop the Presses](../quests/stop-the-presses.md), the Jelliwig must be convinced to change the negative article which is going to be printed about the party.
 
 While trying to switch out the article block in the printing press, the press begins to speak with the party. If asked about their art or if they are a talking printer, they introduce themselves as Jelliwig.
 
-If the party freed [Dolly Dolly Dolly](https://bg3.wiki/wiki/Dolly_Dolly_Dolly) during [Act Two](https://bg3.wiki/wiki/Act_Two), Jelliwig immediately wishes to help them. Otherwise, they must be persuaded. If successful, Jelliwig tells the party to look for a neutral or favorable article to swap out for the negative one that is going to be printed about them tomorrow.
+If the party freed [Dolly Dolly Dolly](dolly-dolly-dolly.md) during [Act Two](../quests/acts/act-two.md), Jelliwig immediately wishes to help them. Otherwise, they must be persuaded. If successful, Jelliwig tells the party to look for a neutral or favorable article to swap out for the negative one that is going to be printed about them tomorrow.
 
 ## Related quests
 
-- [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses)
+- [Stop the Presses](../quests/stop-the-presses.md)

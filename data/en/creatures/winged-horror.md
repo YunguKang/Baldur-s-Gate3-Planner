@@ -37,15 +37,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Flying ghoul](https://bg3.wiki/wiki/Flying_ghoul)
+[Flying ghoul](../races/flying-ghoul.md)
 
 - Balanced
 - Explorer
@@ -99,8 +99,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -150,8 +150,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -201,8 +201,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -218,7 +218,7 @@ wiki_categories:
 
 `Ghoul_Flying`
 
-**Winged Horror** are [flying ghoul](https://bg3.wiki/wiki/Flying_ghoul) creatures that can be encountered at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) and in [High Hall](https://bg3.wiki/wiki/High_Hall).
+**Winged Horror** are [flying ghoul](../races/flying-ghoul.md) creatures that can be encountered at the [Last Light Inn](../locations/last-light-inn.md), [Mind Flayer Colony](../locations/mind-flayer-colony.md) and in [High Hall](../locations/high-hall.md).
 
 ## Involvement
 
@@ -226,11 +226,11 @@ wiki_categories:
 
 #### Last Light Inn
 
-When [Marcus Falgor](https://bg3.wiki/wiki/Marcus_Falgor) tries to kidnap [Isobel](https://bg3.wiki/wiki/Isobel) in [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) he is accompanied by six Winged Horrors. The party has to deal with them to progress [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction). They can either help Isobel and fight Marcus and his allies or side with him and the Winged Horrors to abduct Isobel.
+When [Marcus Falgor](marcus-falgor.md) tries to kidnap [Isobel](isobel.md) in [Last Light Inn](../locations/last-light-inn.md) he is accompanied by six Winged Horrors. The party has to deal with them to progress [Resolve the Abduction](../quests/resolve-the-abduction.md). They can either help Isobel and fight Marcus and his allies or side with him and the Winged Horrors to abduct Isobel.
 
 #### Moonrise Towers
 
-Though most are naturally hostile, a group of three neutral winged horrors can be encountered along the upper ramparts of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -173 Y: -205. These particular flying ghouls lament their hunger, remarking that dead bodies have been poured into the [tunnels below the tower](https://bg3.wiki/wiki/Mind_Flayer_Colony) rather than being fed to them, as they were promised.
+Though most are naturally hostile, a group of three neutral winged horrors can be encountered along the upper ramparts of [Moonrise Towers](../locations/moonrise-towers.md) at X: -173 Y: -205. These particular flying ghouls lament their hunger, remarking that dead bodies have been poured into the [tunnels below the tower](../locations/mind-flayer-colony.md) rather than being fed to them, as they were promised.
 
 [1]
 
@@ -239,26 +239,26 @@ Though most are naturally hostile, a group of three neutral winged horrors can b
 - [ILLITHID] [WISDOM] Your friends seem faithful enough. So they may start by feeding on *your* flesh. (DC 2)
 - *Attack.*
 
-The player character can pacify them with a DC 18 [Persuasion](https://bg3.wiki/wiki/Persuasion) or [Intimidation](https://bg3.wiki/wiki/Intimidation) [Check](https://bg3.wiki/wiki/Ability_check), use [Illithid Persuasion](https://bg3.wiki/wiki/Illithid_Persuasion) to convince the ghouls to eat one another, or attack them outright.
+The player character can pacify them with a DC 18 [Persuasion](../core-rules/skills/persuasion.md) or [Intimidation](../core-rules/skills/intimidation.md) [Check](../core-rules/abilities.md), use [Illithid Persuasion](../features/illithid-powers/illithid-persuasion.md) to convince the ghouls to eat one another, or attack them outright.
 
 ## Combat
 
 ### Attacks and actions
 
-[Calling for Help](https://bg3.wiki/wiki/Calling_for_Help) (Action)
+[Calling for Help](../features/actions/calling-for-help.md) (Action)
 
 The creature calls out in alarm to alert its allies.
 
 - Recharge: Per combat
 
-[Claws](https://bg3.wiki/wiki/Claws_(Flying_Ghoul)) (Action)
+[Claws](../features/actions/claws-flying-ghoul.md) (Action)
 
-An affected creature can lash out with deadly claws and possibly [Paralyse](https://bg3.wiki/wiki/Paralysed) the target.
+An affected creature can lash out with deadly claws and possibly [Paralyse](../conditions/paralysed.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 

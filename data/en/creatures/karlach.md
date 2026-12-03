@@ -27,7 +27,7 @@ wiki_categories:
 
 # Karlach
 
-| Overview | [Approval](https://bg3.wiki/wiki/Karlach/Approval) | [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval) | [Banter](../characters/banter/karlach-banter.md) | [Location Remarks](https://bg3.wiki/wiki/Karlach/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Karlach/Romance) | [Cinematics](https://bg3.wiki/wiki/Karlach/Cinematics) |
+| Overview | [Approval](../characters/subpages/karlach-approval.md) | [Disapproval](../characters/subpages/karlach-disapproval.md) | [Banter](../characters/banter/karlach-banter.md) | [Location Remarks](../characters/subpages/karlach-location-remarks.md) | [Romance](../characters/subpages/karlach-romance.md) | [Cinematics](../characters/subpages/karlach-cinematics.md) |
 |---|---|---|---|---|---|---|
 
 ## Karlach
@@ -64,7 +64,7 @@ Pluck Cliffgate (father, deceased)<br>Caerlack Cliffgate (mother, deceased)
 
 ### Hometown
 
-[Baldur's Gate](../locations/baldurs-gate.md)<br>[Avernus](https://bg3.wiki/wiki/Avernus), Nine Hells
+[Baldur's Gate](../locations/baldurs-gate.md)<br>[Avernus](../locations/avernus.md), Nine Hells
 
 ## Stats
 
@@ -192,7 +192,7 @@ Pluck Cliffgate (father, deceased)<br>Caerlack Cliffgate (mother, deceased)
 
 **Karlach Cliffgate** is an [Origin Character](../character-creation/origins.md) and a recruitable [Companion](../characters/companions.md)[1] who can be [romanced](../world/romance.md) by characters of any gender. She is a [Zariel Tiefling](../races/tiefling.md)[2] and a [Barbarian](../classes/barbarian.md) with the [Outlander](../backgrounds/outlander.md) background. Karlach is on the [Risen Road](../locations/the-risen-road.md) during Act One.
 
-Once a soldier in [Zariel's](zariel.md) army, Karlach has been given a new chance at life after the recent events. Now, freed from [Avernus](https://bg3.wiki/wiki/Avernus), she will make the most out of it, and no one will get in her way.
+Once a soldier in [Zariel's](zariel.md) army, Karlach has been given a new chance at life after the recent events. Now, freed from [Avernus](../locations/avernus.md), she will make the most out of it, and no one will get in her way.
 
 In multiplayer sessions, if Karlach is chosen as an origin by a player, [Wyll](wyll.md) is locked out as an option to other players.
 
@@ -216,26 +216,26 @@ Before she is recruited, Karlach is a level 3 Barbarian with the following [Abil
 
 - Karlach can use [Soul Coins](../items/other/soul-coin.md) to power up her mechanical heart, giving her the passive [Infernal Fury](../conditions/infernal-fury.md), granting her additional 1d4 [Fire](../core-rules/damage-types/fire.md) damage on her attacks when [raging](../features/actions/rage.md) or her [Hit Points](../core-rules/hit-points.md) drop below 25%
 - Karlach's mechanical heart can be upgraded twice while progressing the story:
-  - The first upgrade grants [Heart of Iron](https://bg3.wiki/wiki/Heart_of_Iron), giving her [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against [Charming](../conditions/technical/charmed-status-group.md) effects
-  - The second upgrade grants [Heart Ablaze](https://bg3.wiki/wiki/Heart_Ablaze), giving her immunity against Charming effects
+  - The first upgrade grants [Heart of Iron](../features/passive/heart-of-iron.md), giving her [Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against [Charming](../conditions/technical/charmed-status-group.md) effects
+  - The second upgrade grants [Heart Ablaze](../features/passive/heart-ablaze.md), giving her immunity against Charming effects
 
 ### Personal quest
 
-Karlach's personal quest as a companion is [Our Fiery Friend](https://bg3.wiki/wiki/Our_Fiery_Friend). As an origin her personal quest is [Servant of None](https://bg3.wiki/wiki/Servant_of_None). Her personal quest spans all acts of the game. Throughout it, Karlach's past menaces ever closer, threatening her freedom just as she is beginning to enjoy it.
+Karlach's personal quest as a companion is [Our Fiery Friend](../quests/our-fiery-friend.md). As an origin her personal quest is [Servant of None](../quests/servant-of-none.md). Her personal quest spans all acts of the game. Throughout it, Karlach's past menaces ever closer, threatening her freedom just as she is beginning to enjoy it.
 
 Three sub-quests tie into Karlach's personal quest:
 
-1. In [The Hellion's Heart](https://bg3.wiki/wiki/The_Hellion's_Heart), Karlach and the party must deal with her mechanical heart and the problems it is causing her.
-2. [Hunt the Devil](https://bg3.wiki/wiki/Hunt_the_Devil) has her hunted by Zariel's agents.
-3. [Wyll's](wyll.md) companion quest, [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers), also features Karlach as an important character.
+1. In [The Hellion's Heart](../quests/the-hellions-heart.md), Karlach and the party must deal with her mechanical heart and the problems it is causing her.
+2. [Hunt the Devil](../quests/hunt-the-devil.md) has her hunted by Zariel's agents.
+3. [Wyll's](wyll.md) companion quest, [The Blade of Frontiers](../quests/the-blade-of-frontiers.md), also features Karlach as an important character.
 
-An origin Karlach replaces *Our Fiery Friend* and *The Hellion's Heart* with [Servant of None](https://bg3.wiki/wiki/Servant_of_None) and [Forging a Heart](https://bg3.wiki/wiki/Forging_a_Heart), respectively.
+An origin Karlach replaces *Our Fiery Friend* and *The Hellion's Heart* with [Servant of None](../quests/servant-of-none.md) and [Forging a Heart](../quests/forging-a-heart.md), respectively.
 
 ### Recruitment
 
 Karlach is on [The Risen Road](../locations/the-risen-road.md), near the [Toll House](../locations/the-risen-road.md), at X: 111 Y: 503. Cornered by Zariel's bloodhounds, she is nursing her wounds after the recent encounter. The party can talk to and recruit her, provided they agree to help do away with her pursuers. Proceeding or returning to [Anders](anders.md) and his team once Karlach has been recruited ultimately results in battle.
 
-However, Karlach refuses to join the party if, before meeting her, they side with the [Goblins](../races/goblin.md) and [lay waste](../quests/raid-the-emerald-grove.md) to the [Emerald Grove](../locations/emerald-grove.md), provoke a fight between the inhabitants of the grove, or they allow the [Rite of Thorns](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual)) to be completed.
+However, Karlach refuses to join the party if, before meeting her, they side with the [Goblins](../races/goblin.md) and [lay waste](../quests/raid-the-emerald-grove.md) to the [Emerald Grove](../locations/emerald-grove.md), provoke a fight between the inhabitants of the grove, or they allow the [Rite of Thorns](../lore/rite-of-thorns-ritual.md) to be completed.
 
 If Wyll is brought along for the first meeting with Karlach, the two confront each other. Wyll reveals that Karlach is the quarry he has been hunting for his patron, while Karlach claims to be a victim, not an agent of Zariel. Either of the two can be sided with, though siding with Wyll results in battle with Karlach. The situation can also be defused by convincing Wyll that Karlach's words are true, as backed by the vision everyone shares during the dialogue thanks to their tadpoles.
 
@@ -245,7 +245,7 @@ If the party decides to side with the goblins before the raid on the grove, Karl
 
 ### Approval
 
-> Main article: [Karlach/Approval](https://bg3.wiki/wiki/Karlach/Approval)
+> Main article: [Karlach/Approval](../characters/subpages/karlach-approval.md)
 
 Karlach has a very strong, well developed and intuitive sense of right and wrong, not unlike that of a paladin. She enjoys helping innocents with their troubles, not expecting anything in return – something she finds in common with Wyll after their rocky first meeting. She approves of kind interactions with those in need, standing up for what is right, and being decisive with enemies. Setting her up for some fun, such as carousing or making some mayhem, also earns her approval. Being a compassionate friend to her, or a kind partner, is the easiest way of earning her trust and love.
 
@@ -253,7 +253,7 @@ Karlach disapproves of indiscriminate violence and insensitivity to the plights 
 
 ### Romance
 
-> Main article: [Karlach/Romance](https://bg3.wiki/wiki/Karlach/Romance)
+> Main article: [Karlach/Romance](../characters/subpages/karlach-romance.md)
 
 Karlach can be romanced by characters of any gender. If romanced, Karlach's inability to touch her partner, and the pain of being physically isolated from everyone for so long, are issues that must be explored and overcome together.
 
@@ -285,7 +285,7 @@ At some point, Karlach was hired by [Enver Gortash](enver-gortash.md) to act as 
 
 ### Avernus and the Blood War
 
-Betrayed and sold to the devil, Karlach was taken to [Avernus](https://bg3.wiki/wiki/Avernus) and quickly worked on. Happening faster than she could process it, Zariel ordered her heart to be replaced by an infernal machine, designed to test the limits of machine and soldier. The archdevil quickly put her and her new, infernal, mechanical heart to work, conscripting Karlach into her army to fight in the [Blood War](https://forgottenrealms.fandom.com/wiki/Blood_War). Trapped and with no other choices at hand, Karlach would fight for ten years in the war, surviving day by day fueled by both vengeance and a desire to live free. She would prove to be an exceptional soldier, slaying great demons and becoming one of Zariel's prized fighters.[16] Both prisoner and champion of the archdevil, throughout it all she was alone, surrounded by devils and demons who offered no comfort, away from home and everybody she held dear.
+Betrayed and sold to the devil, Karlach was taken to [Avernus](../locations/avernus.md) and quickly worked on. Happening faster than she could process it, Zariel ordered her heart to be replaced by an infernal machine, designed to test the limits of machine and soldier. The archdevil quickly put her and her new, infernal, mechanical heart to work, conscripting Karlach into her army to fight in the [Blood War](https://forgottenrealms.fandom.com/wiki/Blood_War). Trapped and with no other choices at hand, Karlach would fight for ten years in the war, surviving day by day fueled by both vengeance and a desire to live free. She would prove to be an exceptional soldier, slaying great demons and becoming one of Zariel's prized fighters.[16] Both prisoner and champion of the archdevil, throughout it all she was alone, surrounded by devils and demons who offered no comfort, away from home and everybody she held dear.
 
 ### Escape aboard the nautiloid
 
@@ -293,19 +293,19 @@ After a decade in the Hells, the sudden appearance of a [Nautiloid](../locations
 
 ## Involvement
 
-Karlach's personal quest is [Our Fiery Friend](https://bg3.wiki/wiki/Our_Fiery_Friend). It is added to the journal upon recruiting her and spans all three acts of the game.
+Karlach's personal quest is [Our Fiery Friend](../quests/our-fiery-friend.md). It is added to the journal upon recruiting her and spans all three acts of the game.
 
 ### Act One
 
-After the crash of the nautiloid, Karlach moves to the [The Risen Road](../locations/the-risen-road.md), near the Toll House occupied by [paladins](../classes/paladin.md) of [Tyr](tyr.md). If [Wyll](wyll.md) is recruited to the party, his quest, [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers), adds a map marker that pinpoints Karlach's location. Otherwise the party will have a vague idea of where to find her. [Anders](anders.md), leader of the paladins, proclaims they are hunting a dangerous devil who has been hurting refugees, and that they must bring it to justice.
+After the crash of the nautiloid, Karlach moves to the [The Risen Road](../locations/the-risen-road.md), near the Toll House occupied by [paladins](../classes/paladin.md) of [Tyr](tyr.md). If [Wyll](wyll.md) is recruited to the party, his quest, [The Blade of Frontiers](../quests/the-blade-of-frontiers.md), adds a map marker that pinpoints Karlach's location. Otherwise the party will have a vague idea of where to find her. [Anders](anders.md), leader of the paladins, proclaims they are hunting a dangerous devil who has been hurting refugees, and that they must bring it to justice.
 
-When found, Karlach explains that she too was on the nautiloid and was infected with a tadpole, but she is not the monster she seems, and her current priority is to get rid of the paladins hounding her and spreading lies. At odds with what the paladins (or Wyll) told the party about her, the group can press her further. Karlach explains she escaped [Avernus](https://bg3.wiki/wiki/Avernus) and the archdevil [Zariel](zariel.md), and that the (false) paladins in the toll-house are nothing more than pacted bloodhounds sent to bring her back to the [Hells](../locations/nine-hells.md). If brought along, Wyll confirms she is indeed his target and attempts to convince the party to aid him in slaying her. Karlach forcefully pleads she is no agent of Zariel but rather her victim, and that she took the first opportunity she had to escape Avernus and return home. The tadpoles infecting the group react to her heightened emotional state, prompting Karlach to share her memories of recents events, seemingly confirming her story. Regardless, the party can decide to side with Wyll (and indirectly with the paladins) and kill Karlach, claiming her head, or take her at her word and agree to spare her. Though initially intent on killing her, Wyll can be convinced to spare her after the visions are shared. If successful, he directs his anger at his patron for deceiving him.
+When found, Karlach explains that she too was on the nautiloid and was infected with a tadpole, but she is not the monster she seems, and her current priority is to get rid of the paladins hounding her and spreading lies. At odds with what the paladins (or Wyll) told the party about her, the group can press her further. Karlach explains she escaped [Avernus](../locations/avernus.md) and the archdevil [Zariel](zariel.md), and that the (false) paladins in the toll-house are nothing more than pacted bloodhounds sent to bring her back to the [Hells](../locations/nine-hells.md). If brought along, Wyll confirms she is indeed his target and attempts to convince the party to aid him in slaying her. Karlach forcefully pleads she is no agent of Zariel but rather her victim, and that she took the first opportunity she had to escape Avernus and return home. The tadpoles infecting the group react to her heightened emotional state, prompting Karlach to share her memories of recents events, seemingly confirming her story. Regardless, the party can decide to side with Wyll (and indirectly with the paladins) and kill Karlach, claiming her head, or take her at her word and agree to spare her. Though initially intent on killing her, Wyll can be convinced to spare her after the visions are shared. If successful, he directs his anger at his patron for deceiving him.
 
-If Karlach is recruited before Wyll, he arrives at camp during a [Long Rest](../core-rules/resting.md) to kill his quarry. In this scenario, the party can still side with Wyll and kill Karlach, or convince him to stand down and join the party. Alternatively, they can instead decide to challenge Wyll to a fight. Karlach will try to stop this, as she does not want Wyll dead. The party can still recruit Wyll as normal, or choose to go against Karlach’s wishes and attack Wyll anyway, much to her [disapproval](https://bg3.wiki/wiki/Karlach/Approval#Disapproval). If Wyll dies in this instance, Karlach mentions someone likely misguided him.[18]
+If Karlach is recruited before Wyll, he arrives at camp during a [Long Rest](../core-rules/resting.md) to kill his quarry. In this scenario, the party can still side with Wyll and kill Karlach, or convince him to stand down and join the party. Alternatively, they can instead decide to challenge Wyll to a fight. Karlach will try to stop this, as she does not want Wyll dead. The party can still recruit Wyll as normal, or choose to go against Karlach’s wishes and attack Wyll anyway, much to her [disapproval](../characters/subpages/karlach-approval.md). If Wyll dies in this instance, Karlach mentions someone likely misguided him.[18]
 
-Bringing Karlach to the paladins leads to a confrontation. Anders eventually drops his act and confirms her words as true: the paladins are servants of Zariel, and the archdevil wants her favorite attack dog back.[19]After slaying them, a frenzied Karlach rages around the toll-house, setting it ablaze. If she is spoken with after she cools off, she confesses she has an infernal engine for a heart that allows her to burn as hot as the Hells, though it has been running overdrive since she left Avernus. She wants to find someone who has experience with infernal machines, and overheard one of the paladins let slip that one is in the area. This begins [The Hellion's Heart](https://bg3.wiki/wiki/The_Hellion's_Heart). Also, if she is spoken with after her fiery rampage, the player character can tell her she looks 'Hot' +1.
+Bringing Karlach to the paladins leads to a confrontation. Anders eventually drops his act and confirms her words as true: the paladins are servants of Zariel, and the archdevil wants her favorite attack dog back.[19]After slaying them, a frenzied Karlach rages around the toll-house, setting it ablaze. If she is spoken with after she cools off, she confesses she has an infernal engine for a heart that allows her to burn as hot as the Hells, though it has been running overdrive since she left Avernus. She wants to find someone who has experience with infernal machines, and overheard one of the paladins let slip that one is in the area. This begins [The Hellion's Heart](../quests/the-hellions-heart.md). Also, if she is spoken with after her fiery rampage, the player character can tell her she looks 'Hot' +1.
 
-The infernal mechanic turns out to be [Dammon](dammon.md), a tiefling from [Elturel](https://bg3.wiki/wiki/Elturel) who learned his trade when the city was taken to Avernus by Zariel and was forced to work on infernal engines for her army. Dammon explains that in order to stabilise her heart, the party need to find some [Infernal Iron](../items/other/infernal-iron.md) for him as it is the only material able to withstand the heat of her mechanical heart. When delivered, Dammon upgrades Karlach's heart, stabilising it while still providing a boost to her abilities. He warns, however, that the solution is not perfect, and he needs more time to research and prepare a more permanent repair. Should they cross paths again, he promises to have a solution by then.
+The infernal mechanic turns out to be [Dammon](dammon.md), a tiefling from [Elturel](../lore/elturel.md) who learned his trade when the city was taken to Avernus by Zariel and was forced to work on infernal engines for her army. Dammon explains that in order to stabilise her heart, the party need to find some [Infernal Iron](../items/other/infernal-iron.md) for him as it is the only material able to withstand the heat of her mechanical heart. When delivered, Dammon upgrades Karlach's heart, stabilising it while still providing a boost to her abilities. He warns, however, that the solution is not perfect, and he needs more time to research and prepare a more permanent repair. Should they cross paths again, he promises to have a solution by then.
 
 ### Act Two
 
@@ -341,7 +341,7 @@ Later, when the party finally confronts [Ketheric Thorm](ketheric-thorm.md), the
 
 ### Act Three
 
-After reaching the [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md) outside Baldur's Gate, the party is notified that Gortash's grand ascension as Archduke of the city is taking place soon. When approached, Gortash briefly interrupts the ceremony to parlay with them and greets her nonchalantly. If present, Karlach immediately wants revenge and, if not stopped, is seized by [Steel Watchers](../races/steel-watcher.md) and thrown into the [dungeon](https://bg3.wiki/wiki/Wyrm's_Rock_Prison). If she is convinced against attacking Gortash, the party can listen to his proposition to an alliance. Karlach is against it, but can be persuaded to manage her temper for the good of the city.
+After reaching the [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md) outside Baldur's Gate, the party is notified that Gortash's grand ascension as Archduke of the city is taking place soon. When approached, Gortash briefly interrupts the ceremony to parlay with them and greets her nonchalantly. If present, Karlach immediately wants revenge and, if not stopped, is seized by [Steel Watchers](../races/steel-watcher.md) and thrown into the [dungeon](../locations/wyrms-rock-prison.md). If she is convinced against attacking Gortash, the party can listen to his proposition to an alliance. Karlach is against it, but can be persuaded to manage her temper for the good of the city.
 
 If Karlach is convinced to keep her hatred in check, the party can leave peacefully after Gortash's installation as Archduke. If the party then speaks with any of the [Steel Watchers](../races/steel-watcher.md), there is a unique dialogue as the Steel Watchers mistake Karlach as one of their own due to her infernal engine, but also detect hers badly overheating. The Watchers consider her a defective unit, and instruct the party take Karlach to the [Steel Watch Foundry](../locations/steel-watch-foundry.md) to have her "dismantled"; when asked if the engine can be repaired the Watcher mentions Karlach's engine is "very obsolete" and nearly impossible to repair, making Karlach wonder if she is a prototype for the Steel Watchers.
 
@@ -359,7 +359,7 @@ After the initial confrontation with the Elder Brain, it is made clear that the 
 
 #### A Blazing End
 
-After defeating the Netherbrain, Karlach's infernal engine finally begins to overheat, signaling her end. With the setting sun on the background, Karlach thanks the player character for being there with her, and mourns not being able to join them in their celebrations and further adventures. If her wishes not to return to Avernus are respected and left unchallenged, they can stay with her until her engine finally combusts, leaving nothing but ashes where she once stood. At the [Epilogue](https://bg3.wiki/wiki/Epilogue) party Withers reveals that her soul in the Fugue Plane burns so brightly, it pains gods to look upon it.
+After defeating the Netherbrain, Karlach's infernal engine finally begins to overheat, signaling her end. With the setting sun on the background, Karlach thanks the player character for being there with her, and mourns not being able to join them in their celebrations and further adventures. If her wishes not to return to Avernus are respected and left unchallenged, they can stay with her until her engine finally combusts, leaving nothing but ashes where she once stood. At the [Epilogue](../quests/acts/epilogue.md) party Withers reveals that her soul in the Fugue Plane burns so brightly, it pains gods to look upon it.
 
 #### Return to Avernus
 
@@ -407,19 +407,19 @@ Either as an origin, or in the party as a companion, Karlach has unique interact
 - [Lae'zel](laezel.md)
 - [Mizora](mizora.md)
 - [Nadira](nadira.md)
-- [Raphael](https://bg3.wiki/wiki/Raphael)
+- [Raphael](raphael.md)
 - [Wyll](wyll.md)
 
 #### Act Two
 
-- [Elifer](https://bg3.wiki/wiki/Elifer)
+- [Elifer](elifer.md)
 - [Jaheira](jaheira.md)
-- [Lann Tarv](https://bg3.wiki/wiki/Lann_Tarv)
+- [Lann Tarv](lann-tarv.md)
 
 #### Act Three
 
 - [Enver Gortash](enver-gortash.md)
-- [Fytz the Firecracker](https://bg3.wiki/wiki/Fytz)
+- [Fytz the Firecracker](fytz.md)
 
 ### Speak with Dead
 
@@ -460,15 +460,15 @@ Either as an origin, or in the party as a companion, Karlach has unique interact
 
 ## Related literature
 
-- [Prison Log](https://bg3.wiki/wiki/Prison_Log)
-- [Sulphurous Note](https://bg3.wiki/wiki/Sulphurous_Note)
+- [Prison Log](../items/books/prison-log.md)
+- [Sulphurous Note](../items/books/sulphurous-note.md)
 
 ## Related Quests
 
-- [Hunt the Devil](https://bg3.wiki/wiki/Hunt_the_Devil)
-- [Our Fiery Friend](https://bg3.wiki/wiki/Our_Fiery_Friend)
-- [Servant of None](https://bg3.wiki/wiki/Servant_of_None)
-- [The Hellion's Heart](https://bg3.wiki/wiki/The_Hellion's_Heart)
+- [Hunt the Devil](../quests/hunt-the-devil.md)
+- [Our Fiery Friend](../quests/our-fiery-friend.md)
+- [Servant of None](../quests/servant-of-none.md)
+- [The Hellion's Heart](../quests/the-hellions-heart.md)
 
 ## Loot
 
@@ -477,15 +477,15 @@ If Karlach is killed, then she has the same loot as her starting equipment excep
 ### Starting equipment
 
 - [Alchemy Pouch](../items/other/alchemy-pouch.md)
-- [Camp Supply Sack](https://bg3.wiki/wiki/Camp_Supply_Sack)
+- [Camp Supply Sack](../items/other/camp-supply-sack.md)
 - [Greataxe](../equipment/weapons/greataxe.md)
 - [Karlach's Barbarian Clothes](../equipment/armour/barbarian-clothes.md)
 - [Karlach's Boots](../equipment/footwear/karlachs-boots.md)
-- [Karlach's Infernal Trousers](https://bg3.wiki/wiki/Karlach's_Infernal_Trousers)
-- [Karlach's Leather Gloves](https://bg3.wiki/wiki/Leather_Gloves)
-- [Karlach's Tasteful Boots](https://bg3.wiki/wiki/Tasteful_Boots)
-- [Karlach's Underwear](https://bg3.wiki/wiki/Karlach's_Underwear)
-- [Keychain](https://bg3.wiki/wiki/Keychain)
+- [Karlach's Infernal Trousers](../items/other/karlachs-infernal-trousers.md)
+- [Karlach's Leather Gloves](../equipment/handwear/leather-gloves.md)
+- [Karlach's Tasteful Boots](../items/other/tasteful-boots.md)
+- [Karlach's Underwear](../items/other/karlachs-underwear.md)
+- [Keychain](../items/other/keychain.md)
 - [Light Crossbow](../equipment/weapons/light-crossbow.md)
 - [Potion of Healing](../items/consumables/potion-of-healing.md) x2
 - [Scroll of Revivify](../items/consumables/scroll-of-revivify.md)
@@ -506,7 +506,7 @@ If Karlach is killed, then she has the same loot as her starting equipment excep
 6. ↑ Throughout development Karlach had multiple design changes. In Early Access she only had a placeholder model created with the same assets as a custom character, with two horns and no scars and was a Fighter (with a datamined tag of a Paladin). Concept art shows different proposals for her face, initially planning to give her more scars and more aggressive features. She also had a few different starter armour designs with one repurposed to become [Unwanted Masterwork Scalemail](../equipment/armour/unwanted-masterwork-scalemail.md). Her other concept armour is on her [Magic: The Gathering Card](https://x.com/bill_creative/status/1527605509922365440).
 7. ↑ If romanced by the player character at the tiefling night celebration and spending the night by the campfire after the others have gone to sleep, the player character can comment on her directness.
 8. ↑ Interactions with those who knew her prior to the events of the game's story imply that she has always been this exuberant, even as a poor child growing up in Baldur's Gate.
-9. ↑ [Graveyard, Lower City](https://bg3.wiki/wiki/Graveyard_(Lower_City)), lines spoken by the narrator when inspecting her parents' graves.<br>*"Here lies Pluck Cliffgate - beloved husband and father."*<br>*"Here lies Caerlack Cliffgate - beloved wife and mother."*
+9. ↑ [Graveyard, Lower City](../locations/graveyard-lower-city.md), lines spoken by the narrator when inspecting her parents' graves.<br>*"Here lies Pluck Cliffgate - beloved husband and father."*<br>*"Here lies Caerlack Cliffgate - beloved wife and mother."*
 10. ↑ [Campsite](../locations/campsite.md), line spoken by Karlach when recently recruited and asked about her past.<br>*"The year? Ten ere. The place? A sleepy little town called Baldur's Gate. Our hero? Karlach, a knock-kneed delinquent from the Outer City with everything to give and nothing to lose."*
 11. ↑ Campsite, lines spoken by Karlach when talking to her after she's disclosed her relationship with Gortash.<br>*"One of my mates got wind of a bit of work guarding some indoorsy type with lots of enemies. Seemed like easy money, so I went in for it. (...) I kept him safe, and he paid me well. Well enough to move my folks to a better neighborhood and put something away for the future.*My*future."*
 12. ↑ Campsite, lines spoken by Karlach when talking to her after she's disclosed her relationship with Gortash.<br>*"I respected him. Trusted him. And he returned that trust, that respect. His life was in my hands, and I took that seriously."*
@@ -517,10 +517,10 @@ If Karlach is killed, then she has the same loot as her starting equipment excep
 17. ↑ It is never made clear when exactly Wyll arrives to Avernus or who really sent him. Though shortly before the events of the Prologue, Wyll could not have been hunting Karlach for long, as the time the nautiloid spent there before teleporting away was brief, and Karlach's escape was an opportunistic decision. It is possible Zariel sent Wyll after Karlach via Mizora, but as Karlach herself says, Mizora is largely inconsequential in Zariel's grand design. On the other hand, it is possible Mizora took the opportunity to remove Karlach as they both were in Zariel's inner circle and Mizora likely saw her as a rival.
 18. ↑ It is possible to recruit both Karlach and Wyll while still preventing his fiendish transformation. In addition, evading Mizora's punishment while also having Karlach in the party has no known deleterious impact on Wyll's storyline or other aspects of gameplay. To accomplish this, Wyll must be [dead](../conditions/dead.md) immediately prior to every long rest after Wyll and Karlach's confrontation at camp; he may be [revived](../spells/level-3/revivify.md) every morning after, if desired. While Wyll is dead, Mizora does not confront him for his disobedience. This arguably tedious routine is no longer needed once the party progress to [Act Two](../quests/acts/act-two.md). Upon first arriving in Act Two, Mizora is kidnapped and cannot transform Wyll, even if the party return to [Act One](../quests/acts/act-one.md) and take a Long Rest there. After being rescued from the [Mind Flayer Colony](../locations/mind-flayer-colony.md), Mizora no longer moves to punish Wyll. If one wants Wyll dead before long resting, it is advisable to have him die from falling damage by, for example, jumping from a great height (more than once if needed). If he is killed by damage from another party member, intended or not, approval is lost.
 19. ↑ If Karlach has been recruited and is in the active party, but is not nearby during the initial dialogue with [Anders](anders.md), he states that his scouts informed him the party members are her allies and initiates combat.
-20. ↑ In the end, despite having access to Dammon, a surplus of infernal metal, Gortash's schematics and even the help of both the [Gondians](gond.md) and the [Ironhand](https://bg3.wiki/wiki/Clan_Ironhand) gnomes, there is no way to permanently fix Karlach's mechanical heart, save playing her as Origin, romancing [Gale](https://bg3.wiki/wiki/Gale) and ascending to godhood with him
-21. ↑ [Epilogue](https://bg3.wiki/wiki/Epilogue), line spoken by Karlach if player went to Avernus with her. *"Rest up, soldier. My tin can'll be all right for the night. And you and me will get to sleep with both eyes shut for the first time in...six months? "*
-22. ↑ [Epilogue](https://bg3.wiki/wiki/Epilogue), lines spoken by Karlach during Withers' gathering if only she and Wyll ended up in Avernus by the end of the game.<br>*"War is a dirty business, soldier, it's been exactly how you think. But having Wyll around is being incredible. Fucker's even better at killing devils than yours truly. We don't have much time to chat, but just knowing he's there makes all the difference."*
+20. ↑ In the end, despite having access to Dammon, a surplus of infernal metal, Gortash's schematics and even the help of both the [Gondians](gond.md) and the [Ironhand](../lore/clan-ironhand.md) gnomes, there is no way to permanently fix Karlach's mechanical heart, save playing her as Origin, romancing [Gale](gale.md) and ascending to godhood with him
+21. ↑ [Epilogue](../quests/acts/epilogue.md), line spoken by Karlach if player went to Avernus with her. *"Rest up, soldier. My tin can'll be all right for the night. And you and me will get to sleep with both eyes shut for the first time in...six months? "*
+22. ↑ [Epilogue](../quests/acts/epilogue.md), lines spoken by Karlach during Withers' gathering if only she and Wyll ended up in Avernus by the end of the game.<br>*"War is a dirty business, soldier, it's been exactly how you think. But having Wyll around is being incredible. Fucker's even better at killing devils than yours truly. We don't have much time to chat, but just knowing he's there makes all the difference."*
 23. ↑ [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md), lines spoken by Karlach after she expressed her overwhelmed emotion. *"You can come and find me later if you want to. Thanks for listening, for existing...love you."*
 24. ↑ It is possible to trigger these lines without romancing Karlach, and she uses familiar words in several other non-romancing occasions; this alone does not demonstrate a romance relationship with her.
 25. ↑ Dialogue file: [Act1/Plains/PLA_KarlachRecruitment_Dead_Karlach](https://dialog.moxifer.com/dialog/Act1/Plains/PLA_KarlachRecruitment_Dead_Karlach.html)
-26. ↑ Karlach is the subject of BG3 themed [Magic The Gathering](https://bg3.wiki/wiki/Magic_The_Gathering) cards
+26. ↑ Karlach is the subject of BG3 themed [Magic The Gathering](../unsorted/magic-the-gathering.md) cards

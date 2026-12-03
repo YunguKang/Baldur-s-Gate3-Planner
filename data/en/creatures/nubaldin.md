@@ -34,7 +34,7 @@ Male
 
 ### Hometown
 
-[House of Hope](https://bg3.wiki/wiki/House_of_Hope), [Nine Hells](https://bg3.wiki/wiki/Nine_Hells)
+[House of Hope](../locations/house-of-hope.md), [Nine Hells](../locations/nine-hells.md)
 
 ### Occupation
 
@@ -44,15 +44,15 @@ Overseer
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -108,11 +108,11 @@ Overseer
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -136,7 +136,7 @@ Overseer
 
 `None`
 
-**Nubaldin** is a [rock gnome](https://bg3.wiki/wiki/Rock_Gnome) under the employ of [Raphael](https://bg3.wiki/wiki/Raphael) as the keeper of the Chamber of Egress within the [House of Hope](https://bg3.wiki/wiki/House_of_Hope). He is self-important and easily angered, wistful about the days he was in charge of the House's prison, before he made a mistake and was reassigned.
+**Nubaldin** is a [rock gnome](../races/gnome.md) under the employ of [Raphael](raphael.md) as the keeper of the Chamber of Egress within the [House of Hope](../locations/house-of-hope.md). He is self-important and easily angered, wistful about the days he was in charge of the House's prison, before he made a mistake and was reassigned.
 
 > “ I used to work in the prison, ensuring no desirable people left the House of Hope. Now, I guard the portals to ensure that no **undesirable** people enter. „
 
@@ -144,13 +144,13 @@ Overseer
 
 ## History
 
-Nubaldin was previously in charge of Raphael's prison, with one of his charges a young [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash), who was sold to Raphael by his parents to pay off a debt. Nubaldin ordered Gortash around during his time in the House,[1] disliking him greatly and beating him for his own enjoyment.
+Nubaldin was previously in charge of Raphael's prison, with one of his charges a young [Enver Gortash](enver-gortash.md), who was sold to Raphael by his parents to pay off a debt. Nubaldin ordered Gortash around during his time in the House,[1] disliking him greatly and beating him for his own enjoyment.
 
 Gortash eventually escaped and, as the one responsible for him, Nubaldin was punished by Raphael for this oversight. Nubaldin was moved to the Chamber of Egress, until such a time that Raphael could find someone to replace him.[2]
 
 ## Involvement
 
-Nubaldin is found in the Chamber of Egress; the eastern room in the House of Hope filled with portals to different locations. The party can ask Nubaldin for help finding [Hope](https://bg3.wiki/wiki/Hope), and he informs them that her corporeal form is locked in unbreakable chains in Raphael's dungeon.
+Nubaldin is found in the Chamber of Egress; the eastern room in the House of Hope filled with portals to different locations. The party can ask Nubaldin for help finding [Hope](hope.md), and he informs them that her corporeal form is locked in unbreakable chains in Raphael's dungeon.
 
 If Gortash is alive, the party can ask to see the prison, but must pass a Persuasion or Intimidation check, or read his mind, to discover that the entrance is left of the chamber's exit, and down a hatch that leads below the House.
 
@@ -158,20 +158,20 @@ If Gortash is killed, Nubaldin is delighted to hear of it, and tells the party a
 
 ## Related quests
 
-- [Deal with the Devil](https://bg3.wiki/wiki/Deal_with_the_Devil)
-- [Save Hope](https://bg3.wiki/wiki/Save_Hope)
+- [Deal with the Devil](../quests/deal-with-the-devil.md)
+- [Save Hope](../quests/save-hope.md)
 
 ## Related characters
 
-- [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash)
-- [Hope](https://bg3.wiki/wiki/Hope)
-- [Raphael](https://bg3.wiki/wiki/Raphael)
+- [Enver Gortash](enver-gortash.md)
+- [Hope](hope.md)
+- [Raphael](raphael.md)
 
 ## Related literature
 
-- [A List of Essential Personnel](https://bg3.wiki/wiki/A_List_of_Essential_Personnel)
+- [A List of Essential Personnel](../items/books/a-list-of-essential-personnel.md)
 
 ## Notes and references
 
 1. ↑ Nubaldin's dialogue synopsis.
-2. ↑ [A List of Essential Personnel](https://bg3.wiki/wiki/A_List_of_Essential_Personnel) by [Raphael](https://bg3.wiki/wiki/Raphael)
+2. ↑ [A List of Essential Personnel](../items/books/a-list-of-essential-personnel.md) by [Raphael](raphael.md)

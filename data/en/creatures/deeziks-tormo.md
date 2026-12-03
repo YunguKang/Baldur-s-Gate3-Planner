@@ -31,15 +31,15 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -89,7 +89,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -135,7 +135,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -181,7 +181,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -205,10 +205,10 @@ Female
 
 `None`
 
-**Deeziks Tormo** appears towards the end of [Act Three](https://bg3.wiki/wiki/Act_Three) in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Deeziks Tormo** appears towards the end of [Act Three](../quests/acts/act-three.md) in the [Lower City](../locations/lower-city.md).
 
 ## Involvement
 
 ### Act Three
 
-Deeziks Tormo shows up just south of the [Basilisk Gate](https://bg3.wiki/wiki/Lower_City#Waypoints) in the [Lower City](https://bg3.wiki/wiki/Lower_City) once all three [Netherstones](https://bg3.wiki/wiki/Netherstone) have been collected by the party. Once the party approaches, she is forcefully transformed into a [Mind Flayer](https://bg3.wiki/wiki/Mind_Flayer_(creature)) by [Ceremorphosis](https://bg3.wiki/wiki/Ceremorphosis) together with [Muttonchops Dexon](https://bg3.wiki/wiki/Muttonchops_Dexon) and [Saer Eleganza](https://bg3.wiki/wiki/Eleganza).
+Deeziks Tormo shows up just south of the [Basilisk Gate](../locations/lower-city.md) in the [Lower City](../locations/lower-city.md) once all three [Netherstones](https://bg3.wiki/wiki/Netherstone) have been collected by the party. Once the party approaches, she is forcefully transformed into a [Mind Flayer](mind-flayer-creature.md) by [Ceremorphosis](../features/actions/ceremorphosis.md) together with [Muttonchops Dexon](muttonchops-dexon.md) and [Saer Eleganza](eleganza.md).

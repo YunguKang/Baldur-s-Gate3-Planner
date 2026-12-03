@@ -32,19 +32,19 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Counting House Artillerist](https://bg3.wiki/wiki/Counting_House_Artillerist)
+[Counting House Artillerist](counting-house-artillerist.md)
 
 - Balanced
 - Explorer
@@ -102,12 +102,12 @@ wiki_categories:
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Mobile: Evade Difficult Terrain**](https://bg3.wiki/wiki/Mobile:_Evade_Difficult_Terrain)When you [Dash](https://bg3.wiki/wiki/Dash), [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)) doesn't slow you down.
-- [**Mobile: Evade Opportunity Attack**](https://bg3.wiki/wiki/Mobile:_Evade_Opportunity_Attack)If you move after making a melee attack, you don't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack) from your target.
-- [**Mobile**](https://bg3.wiki/wiki/Mobile)Your [movement speed](https://bg3.wiki/wiki/Movement_speed) increases by 3 m (10 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Mobile: Evade Difficult Terrain**](../features/passive/mobile-evade-difficult-terrain.md)When you [Dash](../features/actions/dash.md), [Difficult Terrain](../conditions/difficult-terrain.md) doesn't slow you down.
+- [**Mobile: Evade Opportunity Attack**](../features/passive/mobile-evade-opportunity-attack.md)If you move after making a melee attack, you don't provoke [Opportunity Attacks](../features/passive/opportunity-attack.md) from your target.
+- [**Mobile**](../features/passive/mobile.md)Your [movement speed](../core-rules/resources.md) increases by 3 m (10 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -161,12 +161,12 @@ wiki_categories:
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Mobile: Evade Difficult Terrain**](https://bg3.wiki/wiki/Mobile:_Evade_Difficult_Terrain)When you [Dash](https://bg3.wiki/wiki/Dash), [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)) doesn't slow you down.
-- [**Mobile: Evade Opportunity Attack**](https://bg3.wiki/wiki/Mobile:_Evade_Opportunity_Attack)If you move after making a melee attack, you don't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack) from your target.
-- [**Mobile**](https://bg3.wiki/wiki/Mobile)Your [movement speed](https://bg3.wiki/wiki/Movement_speed) increases by 3 m (10 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Mobile: Evade Difficult Terrain**](../features/passive/mobile-evade-difficult-terrain.md)When you [Dash](../features/actions/dash.md), [Difficult Terrain](../conditions/difficult-terrain.md) doesn't slow you down.
+- [**Mobile: Evade Opportunity Attack**](../features/passive/mobile-evade-opportunity-attack.md)If you move after making a melee attack, you don't provoke [Opportunity Attacks](../features/passive/opportunity-attack.md) from your target.
+- [**Mobile**](../features/passive/mobile.md)Your [movement speed](../core-rules/resources.md) increases by 3 m (10 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -220,12 +220,12 @@ wiki_categories:
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Land's Stride: Difficult Terrain**](https://bg3.wiki/wiki/Land%27s_Stride:_Difficult_Terrain)Ignores the effect of [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain).
-- [**Mobile: Evade Difficult Terrain**](https://bg3.wiki/wiki/Mobile:_Evade_Difficult_Terrain)When you [Dash](https://bg3.wiki/wiki/Dash), [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain_(condition)) doesn't slow you down.
-- [**Mobile: Evade Opportunity Attack**](https://bg3.wiki/wiki/Mobile:_Evade_Opportunity_Attack)If you move after making a melee attack, you don't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack) from your target.
-- [**Mobile**](https://bg3.wiki/wiki/Mobile)Your [movement speed](https://bg3.wiki/wiki/Movement_speed) increases by 3 m (10 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Land's Stride: Difficult Terrain**](../features/passive/lands-stride-difficult-terrain.md)Ignores the effect of [Difficult Terrain](../conditions/difficult-terrain.md).
+- [**Mobile: Evade Difficult Terrain**](../features/passive/mobile-evade-difficult-terrain.md)When you [Dash](../features/actions/dash.md), [Difficult Terrain](../conditions/difficult-terrain.md) doesn't slow you down.
+- [**Mobile: Evade Opportunity Attack**](../features/passive/mobile-evade-opportunity-attack.md)If you move after making a melee attack, you don't provoke [Opportunity Attacks](../features/passive/opportunity-attack.md) from your target.
+- [**Mobile**](../features/passive/mobile.md)Your [movement speed](../core-rules/resources.md) increases by 3 m (10 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -249,7 +249,7 @@ wiki_categories:
 
 `LOW_CountingHouse_Guard`
 
-**Cashguard Gurira** is a member of the Cashguard for the [Counting House](https://bg3.wiki/wiki/Counting_House) in the [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Cashguard Gurira** is a member of the Cashguard for the [Counting House](../locations/the-counting-house.md) in the [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Suppose I'll have to add 'babysitting drunks' to my employment experience. 'Go work for a bank' they said, 'It'll be prestigious' they said... „
 
@@ -259,19 +259,19 @@ wiki_categories:
 
 ### Act Three
 
-Gurira is outside the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid) in the [Lower City](https://bg3.wiki/wiki/Lower_City) next to [Cashguard Taslim](https://bg3.wiki/wiki/Taslim). Gurira is frustrated with Taslim's drinking during their lunch break and is worried they will both lose their jobs.
+Gurira is outside the [Blushing Mermaid](../locations/the-blushing-mermaid.md) in the [Lower City](../locations/lower-city.md) next to [Cashguard Taslim](taslim.md). Gurira is frustrated with Taslim's drinking during their lunch break and is worried they will both lose their jobs.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Rapier](https://bg3.wiki/wiki/Rapier)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Rapier](../equipment/weapons/rapier.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -279,11 +279,11 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Half Plate Armour](https://bg3.wiki/wiki/Half_Plate_Armour)
-- [Heavy Crossbow](https://bg3.wiki/wiki/Heavy_Crossbow)
-- [Helmet](https://bg3.wiki/wiki/Helmet)
-- [Rapier](https://bg3.wiki/wiki/Rapier)
-- [Shield](https://bg3.wiki/wiki/Shield_(item))
+- [Half Plate Armour](../equipment/armour/half-plate-armour.md)
+- [Heavy Crossbow](../equipment/weapons/heavy-crossbow.md)
+- [Helmet](../equipment/headwear/helmet.md)
+- [Rapier](../equipment/weapons/rapier.md)
+- [Shield](../equipment/shields/shield-item.md)
 
 ## Idle banter
 
@@ -318,7 +318,7 @@ Gurira occasionally chats with Taslim:
 -
   - **Cashguard Taslim**: Ah, sure, a bitta drink never killed anyone.
 -
-  - **Cashguard Gurira**: Tell that to [Glitterbeard](https://bg3.wiki/wiki/Rakath_Glitterbeard)! He'll have our heads.
+  - **Cashguard Gurira**: Tell that to [Glitterbeard](rakath-glitterbeard.md)! He'll have our heads.
 
 ## Notes and references
 

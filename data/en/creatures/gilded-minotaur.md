@@ -83,8 +83,8 @@ wiki_categories:
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
-- [**Muscular**](https://bg3.wiki/wiki/Muscular)Has advantage on ability checks and saving throws using Athletics.
+- [**Gold Plating**](../features/passive/gold-plating.md)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
+- [**Muscular**](../features/passive/muscular.md)Has advantage on ability checks and saving throws using Athletics.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
@@ -133,8 +133,8 @@ wiki_categories:
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
-- [**Muscular**](https://bg3.wiki/wiki/Muscular)Has advantage on ability checks and saving throws using Athletics.
+- [**Gold Plating**](../features/passive/gold-plating.md)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
+- [**Muscular**](../features/passive/muscular.md)Has advantage on ability checks and saving throws using Athletics.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
@@ -184,8 +184,8 @@ wiki_categories:
 
 - [**Brutal Critical**](../features/passive/brutal-critical.md)You've trained to strike swift and true. When you land a [Critical Hit](../core-rules/critical-hit.md), you roll an extra damage die as well as the normal additional critical die.
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Gold Plating**](https://bg3.wiki/wiki/Gold_Plating)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
-- [**Muscular**](https://bg3.wiki/wiki/Muscular)Has advantage on ability checks and saving throws using Athletics.
+- [**Gold Plating**](../features/passive/gold-plating.md)[Constitution](../core-rules/abilities/constitution.md) increased to 20, base [AC](../core-rules/armour-class.md) to 15, and has +66 [HP](https://bg3.wiki/wiki/HP).
+- [**Muscular**](../features/passive/muscular.md)Has advantage on ability checks and saving throws using Athletics.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
@@ -244,7 +244,7 @@ Unlike normal Minotaurs, this variant has a body with the appearance of gold and
 
 ### Act Three
 
-Gilded Minotaurs are summoned by [Helsik](helsik.md) in the [Devil's Fee](https://bg3.wiki/wiki/Devil's_Fee) if she is attacked by the party. In the presence of Helsik they have the [Infectious Greed](https://bg3.wiki/wiki/Infectious_Greed_(condition)) condition, which can be removed by killing Helsik.
+Gilded Minotaurs are summoned by [Helsik](helsik.md) in the [Devil's Fee](../locations/devils-fee.md) if she is attacked by the party. In the presence of Helsik they have the [Infectious Greed](../conditions/infectious-greed-condition.md) condition, which can be removed by killing Helsik.
 
 ## Combat
 
@@ -259,7 +259,7 @@ Leap at a target and possibly knock it [Prone](../conditions/prone.md).
 - AoE: 3 m (10 ft) Radius
 - Recharge: Per turn
 
-[Charge](https://bg3.wiki/wiki/Charge_(Minotaur)) (Action + Movement Speed)
+[Charge](../features/actions/charge-minotaur.md) (Action + Movement Speed)
 
 Charge forward, attacking all enemies in the way, pushing them back 2 m (7 ft) and possibly knocking them [Prone](../conditions/prone.md).
 
@@ -268,7 +268,7 @@ Charge forward, attacking all enemies in the way, pushing them back 2 m (7 ft) a
 - Pushes: 2 m (7 ft)
 - Recharge: Per turn
 
-[Gore](https://bg3.wiki/wiki/Gore_(Minotaur)) (Action)
+[Gore](../features/actions/gore-minotaur.md) (Action)
 
 Impale a target and push it back 2 m (7 ft).
 
@@ -276,13 +276,13 @@ Impale a target and push it back 2 m (7 ft).
 - Melee: 1.5 m (5 ft)
 - Pushes: 2 m (7 ft)
 
-[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatclub (Minotaur)](https://bg3.wiki/wiki/Greatclub_(Minotaur))
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatclub (Minotaur)](../equipment/weapons/greatclub-minotaur.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Reckless Roar](https://bg3.wiki/wiki/Reckless_Roar) (Bonus Action)
+[Reckless Roar](../features/actions/reckless-roar.md) (Bonus Action)
 
 Gain [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md). Attackers also gain [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against you.
 

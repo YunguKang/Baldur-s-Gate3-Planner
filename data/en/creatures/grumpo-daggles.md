@@ -38,15 +38,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -96,7 +96,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -142,7 +142,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -188,7 +188,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -204,7 +204,7 @@ Male
 
 `Human_Commoner`
 
-'**Grumpo' Daggles** is in the [Lower City](https://bg3.wiki/wiki/Lower_City) waiting to enter the [Upper City](https://bg3.wiki/wiki/Upper_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+'**Grumpo' Daggles** is in the [Lower City](../locations/lower-city.md) waiting to enter the [Upper City](../locations/upper-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ It's supposed to be safe past the gate - if they ever let anyone in. Bastards. „
 
@@ -214,7 +214,7 @@ Male
 
 ### Act Three
 
-'Grumpo' Daggles is standing with [Phrennog](https://bg3.wiki/wiki/Phrennog) near the entrance of [Facemaker's Boutique](https://bg3.wiki/wiki/Facemaker%27s_Boutique). They were waiting in the queue to head toward the Upper City but left due to feeling unsettled.
+'Grumpo' Daggles is standing with [Phrennog](phrennog.md) near the entrance of [Facemaker's Boutique](../locations/facemakers-boutique.md). They were waiting in the queue to head toward the Upper City but left due to feeling unsettled.
 
 ## Idle banter
 

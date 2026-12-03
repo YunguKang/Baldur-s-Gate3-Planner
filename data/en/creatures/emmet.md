@@ -35,21 +35,21 @@ Male
 
 ### Family
 
-[Gable](https://bg3.wiki/wiki/Gable) *(son)*
+[Gable](gable.md) *(son)*
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -91,7 +91,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -129,7 +129,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -167,7 +167,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -187,7 +187,7 @@ Male
 
 `BG_Commoner_Poor`
 
-**Emmet** is a [human](https://bg3.wiki/wiki/Human) civilian visiting the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Emmet** is a [human](../races/human.md) civilian visiting the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ The monster thing is scary. Will you go first? Thanks. „
 
@@ -197,7 +197,7 @@ Male
 
 ### Act Three
 
-Emmet is just outside the entrance to the circus. His son [Gable](https://bg3.wiki/wiki/Gable) wishes to see [Dribbles](https://bg3.wiki/wiki/Dribbles), but is afraid of [Benji](https://bg3.wiki/wiki/Benji). Emmet tries to encourage him to enter, claiming that Benji is just a man in a costume, but Gable is not convinced.
+Emmet is just outside the entrance to the circus. His son [Gable](gable.md) wishes to see [Dribbles](dribbles.md), but is afraid of [Benji](benji.md). Emmet tries to encourage him to enter, claiming that Benji is just a man in a costume, but Gable is not convinced.
 
 ## Idle banter
 

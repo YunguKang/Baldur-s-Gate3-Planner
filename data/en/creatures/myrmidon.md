@@ -19,9 +19,9 @@ wiki_categories:
 
 ## About myrmidons
 
-Myrmidons are elementals bound in armour. They have immunity to poison, and resistance to slashing, piercing and bludgeoning damage. Myrmidons are [Permanently Armed](https://bg3.wiki/wiki/Permanently_Armed), and as such cannot be disarmed. Air, fire and water myrmidons are also [Ethereal](https://bg3.wiki/wiki/Ethereal) so they cannot be [shoved](../features/actions/shove.md), [thrown](../features/actions/throw.md) or used as an [Improvised Melee Weapon](../features/actions/improvised-melee-weapon.md).
+Myrmidons are elementals bound in armour. They have immunity to poison, and resistance to slashing, piercing and bludgeoning damage. Myrmidons are [Permanently Armed](../features/passive/permanently-armed.md), and as such cannot be disarmed. Air, fire and water myrmidons are also [Ethereal](../features/passive/ethereal.md) so they cannot be [shoved](../features/actions/shove.md), [thrown](../features/actions/throw.md) or used as an [Improvised Melee Weapon](../features/actions/improvised-melee-weapon.md).
 
-Myrmidons can be transformed into by druids, or summoned by wizards, bards and druids. They can be found in [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway), and during combat with [Lorroakan](lorroakan.md) or [Ansur](ansur.md).
+Myrmidons can be transformed into by druids, or summoned by wizards, bards and druids. They can be found in [The Wyrmway](../locations/the-wyrmway.md), and during combat with [Lorroakan](lorroakan.md) or [Ansur](ansur.md).
 
 ## Myrmidon enemy variants
 
@@ -39,10 +39,10 @@ Myrmidons can be transformed into by druids, or summoned by wizards, bards and d
 
 ### Conjure Elemental action pages
 
-- [Conjure Elemental: Air Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Air_Myrmidon)
-- [Conjure Elemental: Earth Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Earth_Myrmidon)
-- [Conjure Elemental: Fire Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Fire_Myrmidon)
-- [Conjure Elemental: Water Myrmidon](https://bg3.wiki/wiki/Conjure_Elemental:_Water_Myrmidon)
+- [Conjure Elemental: Air Myrmidon](../spells/level-6/conjure-elemental-air-myrmidon.md)
+- [Conjure Elemental: Earth Myrmidon](../spells/level-6/conjure-elemental-earth-myrmidon.md)
+- [Conjure Elemental: Fire Myrmidon](../spells/level-6/conjure-elemental-fire-myrmidon.md)
+- [Conjure Elemental: Water Myrmidon](../spells/level-6/conjure-elemental-water-myrmidon.md)
 
 ## Notes
 

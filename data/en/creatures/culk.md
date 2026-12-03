@@ -35,25 +35,25 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Booyahg](https://bg3.wiki/wiki/Goblin_Booyahg)
+[Goblin Booyahg](goblin-booyahg.md)
 
 - Balanced
 - Explorer
@@ -112,13 +112,13 @@ Male
 
 ## Conditions
 
-- [**Drunk**](https://bg3.wiki/wiki/Drunk)Has Disadvantage on Dexterity and Charisma checks.
-- [**Sleeping**](https://bg3.wiki/wiki/Sleeping)Cannot move or act and automatically fails [Strength](https://bg3.wiki/wiki/Strength)/[Dexterity](https://bg3.wiki/wiki/Dexterity) saving throws. Attacks against it have [Advantage](https://bg3.wiki/wiki/Advantage) and automatically critical hits within melee distance.
+- [**Drunk**](../conditions/drunk.md)Has Disadvantage on Dexterity and Charisma checks.
+- [**Sleeping**](../conditions/sleeping.md)Cannot move or act and automatically fails [Strength](../core-rules/abilities/strength.md)/[Dexterity](../core-rules/abilities/dexterity.md) saving throws. Attacks against it have [Advantage](../core-rules/advantage.md) and automatically critical hits within melee distance.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -172,13 +172,13 @@ Male
 
 ## Conditions
 
-- [**Drunk**](https://bg3.wiki/wiki/Drunk)Has Disadvantage on Dexterity and Charisma checks.
-- [**Sleeping**](https://bg3.wiki/wiki/Sleeping)Cannot move or act and automatically fails [Strength](https://bg3.wiki/wiki/Strength)/[Dexterity](https://bg3.wiki/wiki/Dexterity) saving throws. Attacks against it have [Advantage](https://bg3.wiki/wiki/Advantage) and automatically critical hits within melee distance.
+- [**Drunk**](../conditions/drunk.md)Has Disadvantage on Dexterity and Charisma checks.
+- [**Sleeping**](../conditions/sleeping.md)Cannot move or act and automatically fails [Strength](../core-rules/abilities/strength.md)/[Dexterity](../core-rules/abilities/dexterity.md) saving throws. Attacks against it have [Advantage](../core-rules/advantage.md) and automatically critical hits within melee distance.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -232,14 +232,14 @@ Male
 
 ## Conditions
 
-- [**Drunk**](https://bg3.wiki/wiki/Drunk)Has Disadvantage on Dexterity and Charisma checks.
-- [**Sleeping**](https://bg3.wiki/wiki/Sleeping)Cannot move or act and automatically fails [Strength](https://bg3.wiki/wiki/Strength)/[Dexterity](https://bg3.wiki/wiki/Dexterity) saving throws. Attacks against it have [Advantage](https://bg3.wiki/wiki/Advantage) and automatically critical hits within melee distance.
+- [**Drunk**](../conditions/drunk.md)Has Disadvantage on Dexterity and Charisma checks.
+- [**Sleeping**](../conditions/sleeping.md)Cannot move or act and automatically fails [Strength](../core-rules/abilities/strength.md)/[Dexterity](../core-rules/abilities/dexterity.md) saving throws. Attacks against it have [Advantage](../core-rules/advantage.md) and automatically critical hits within melee distance.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -293,14 +293,14 @@ Male
 
 ## Conditions
 
-- [**Drunk**](https://bg3.wiki/wiki/Drunk)Has Disadvantage on Dexterity and Charisma checks.
-- [**Sleeping**](https://bg3.wiki/wiki/Sleeping)Cannot move or act and automatically fails [Strength](https://bg3.wiki/wiki/Strength)/[Dexterity](https://bg3.wiki/wiki/Dexterity) saving throws. Attacks against it have [Advantage](https://bg3.wiki/wiki/Advantage) and automatically critical hits within melee distance.
+- [**Drunk**](../conditions/drunk.md)Has Disadvantage on Dexterity and Charisma checks.
+- [**Sleeping**](../conditions/sleeping.md)Cannot move or act and automatically fails [Strength](../core-rules/abilities/strength.md)/[Dexterity](../core-rules/abilities/dexterity.md) saving throws. Attacks against it have [Advantage](../core-rules/advantage.md) and automatically critical hits within melee distance.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -324,9 +324,9 @@ Male
 
 `GOB_Goblin_Generic`
 
-**Booyahg Culk** is a [goblin](https://bg3.wiki/wiki/Goblin) stationed in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Booyahg Culk** is a [goblin](../races/goblin.md) stationed in the [Goblin Camp](../locations/goblin-camp.md) in [Act One](../quests/acts/act-one.md).
 
-> “ Can't you go be a [True Soul](https://bg3.wiki/wiki/True_Soul) somewhere else? „
+> “ Can't you go be a [True Soul](../unsorted/absolute.md) somewhere else? „
 
 — Culk, awakened from a drunken sleep
 
@@ -334,7 +334,7 @@ Male
 
 ### Act One
 
-Booyahg Culk is on the secluded northern edge of the Goblin Camp with several other goblins and [bugbears](https://bg3.wiki/wiki/Bugbear_(Race)) who have fallen into a drunk slumber. If the party attack the cracked wall to gain entry into the [Shattered Sanctum](https://bg3.wiki/wiki/Shattered_Sanctum), it causes all nearby enemies to wake up and initiate combat. The party can also startle Culk awake by landing nearby with a [Jump](https://bg3.wiki/wiki/Jump). It is possible to avoid combat by passing a skill check.
+Booyahg Culk is on the secluded northern edge of the Goblin Camp with several other goblins and [bugbears](https://bg3.wiki/wiki/Bugbear_(Race)) who have fallen into a drunk slumber. If the party attack the cracked wall to gain entry into the [Shattered Sanctum](../locations/shattered-sanctum.md), it causes all nearby enemies to wake up and initiate combat. The party can also startle Culk awake by landing nearby with a [Jump](../features/actions/jump.md). It is possible to avoid combat by passing a skill check.
 
 [1]
 
@@ -346,44 +346,44 @@ Booyahg Culk is on the secluded northern edge of the Goblin Camp with several ot
 
 ### Attacks and actions
 
-[Acid Splash](https://bg3.wiki/wiki/Acid_Splash) (Action)
+[Acid Splash](../spells/level-0/acid-splash.md) (Action)
 
 Throw a bubble of acid that damages each creature it hits.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Grease](https://bg3.wiki/wiki/Grease) (Action + Level 1 Spell Slot) – [Scroll of Grease](https://bg3.wiki/wiki/Scroll_of_Grease)
+[Grease](../spells/level-1/grease.md) (Action + Level 1 Spell Slot) – [Scroll of Grease](../items/consumables/scroll-of-grease.md)
 
-Cover the ground in flammable grease. It becomes [Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain) and creatures within can fall [Prone](https://bg3.wiki/wiki/Prone).
+Cover the ground in flammable grease. It becomes [Difficult Terrain](../conditions/difficult-terrain.md) and creatures within can fall [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Ritual Staff](https://bg3.wiki/wiki/Ritual_Staff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Ritual Staff](../equipment/weapons/ritual-staff.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) (Action + Level 1 Spell Slot)
+[Ray of Sickness](../spells/level-1/ray-of-sickness.md) (Action + Level 1 Spell Slot)
 
-Possibly [Poisons](https://bg3.wiki/wiki/Poisoned) the target.
+Possibly [Poisons](../conditions/poisoned.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Sleep](https://bg3.wiki/wiki/Sleep) (Action + Level 1 Spell Slot)
+[Sleep](../spells/level-1/sleep.md) (Action + Level 1 Spell Slot)
 
-Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](https://bg3.wiki/wiki/Hit_Points).
+Put creatures into a magical slumber. Select targets up to a combined 24 [Hit Points](../core-rules/hit-points.md).
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Ritual Staff](https://bg3.wiki/wiki/Ritual_Staff)
-- [Scroll of Grease](https://bg3.wiki/wiki/Scroll_of_Grease) (if unused)
+- [Ritual Staff](../equipment/weapons/ritual-staff.md)
+- [Scroll of Grease](../items/consumables/scroll-of-grease.md) (if unused)
 
 ## Notes and references
 

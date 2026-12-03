@@ -106,33 +106,33 @@ Plant
 
 ### Act Two
 
-Shadow Creepers appear at the Harper's base at the [Last Light Inn](../locations/last-light-inn.md) after Isobel dies or is kidnapped. They are immediately hostile to the party and are accompanied by the [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)) forms of all allies who were present at the time, as well as by [Giant Shadow Creepers](https://bg3.wiki/wiki/Giant_Shadow_Creeper) which have more dangerous abilities.
+Shadow Creepers appear at the Harper's base at the [Last Light Inn](../locations/last-light-inn.md) after Isobel dies or is kidnapped. They are immediately hostile to the party and are accompanied by the [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md) forms of all allies who were present at the time, as well as by [Giant Shadow Creepers](giant-shadow-creeper.md) which have more dangerous abilities.
 
-Shadow Creepers also appear once [Halsin](halsin.md) opens a portal to the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) during [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse). The party must defend the portal while various shadow creatures, including Shadow Creepers, attempt to destroy it.
+Shadow Creepers also appear once [Halsin](halsin.md) opens a portal to the [Shadowfell](../locations/shadowfell.md) during [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md). The party must defend the portal while various shadow creatures, including Shadow Creepers, attempt to destroy it.
 
 ## Combat
 
 ### Attacks and actions
 
-[Barbed Vine](https://bg3.wiki/wiki/Barbed_Vine) (Action)
+[Barbed Vine](../features/actions/barbed-vine.md) (Action)
 
 Whip a target.
 
 - Range: 6 m (20 ft)
 
-[Burrow](https://bg3.wiki/wiki/Burrow_(Shadow_Creeper)) (Bonus Action)
+[Burrow](../features/actions/burrow-shadow-creeper.md) (Bonus Action)
 
 Burrow into the ground and re-emerge at a different location.
 
 - Range: 18 m (60 ft)
 
-[Cursed Thorns](https://bg3.wiki/wiki/Cursed_Thorns) (Action)
+[Cursed Thorns](../features/actions/cursed-thorns.md) (Action)
 
 Whip a target.
 
 - Range: 6 m (20 ft)
 
-[Shadow Pull](https://bg3.wiki/wiki/Shadow_Pull) (Action)
+[Shadow Pull](../features/actions/shadow-pull.md) (Action)
 
 Whip a target with one of your vines and pull it 3 m (10 ft) towards you.
 
@@ -145,8 +145,8 @@ Whip a target with one of your vines and pull it 3 m (10 ft) towards you.
 
 ## Shadow Creeper enemy variants
 
-- [Giant Shadow Creeper](https://bg3.wiki/wiki/Giant_Shadow_Creeper)
+- [Giant Shadow Creeper](giant-shadow-creeper.md)
 
 ## Shadow Creeper summons
 
-- [Grasping Vine (creature)](https://bg3.wiki/wiki/Grasping_Vine_(creature))
+- [Grasping Vine (creature)](grasping-vine-creature.md)

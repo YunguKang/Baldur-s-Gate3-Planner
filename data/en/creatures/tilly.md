@@ -40,19 +40,19 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -106,9 +106,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -158,9 +158,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -210,9 +210,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -228,15 +228,15 @@ Female
 
 `Dwarf_Commoner`
 
-**Tilly** is a civilian. She is behind a locked door in the courtyard of [High Hall](https://bg3.wiki/wiki/High_Hall) during the final sequence of [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Tilly** is a civilian. She is behind a locked door in the courtyard of [High Hall](../locations/high-hall.md) during the final sequence of [Act Three](../quests/acts/act-three.md).
 
-> “ There's [an ogre](https://bg3.wiki/wiki/Ogre) out there, [Robyn](https://bg3.wiki/wiki/Robyn). I heard it. We'll never make it... „
+> “ There's [an ogre](../races/ogre.md) out there, [Robyn](robyn.md). I heard it. We'll never make it... „
 
 — Tilly
 
 ## Involvement
 
-Upon approaching the locked door in the northern end of the courtyard, a cutscene plays out which reveals Tilly, [Robyn](https://bg3.wiki/wiki/Robyn), and a female elf named [Civilian](https://bg3.wiki/wiki/Civilian_(High_Hall)) holed up in fear. Robyn admonishes the party to leave, believing that they are safe as long as they remain holed up. A party member can persuade, intimidate, or deceive them to open up the door; each option can only be attempted once:
+Upon approaching the locked door in the northern end of the courtyard, a cutscene plays out which reveals Tilly, [Robyn](robyn.md), and a female elf named [Civilian](civilian-high-hall.md) holed up in fear. Robyn admonishes the party to leave, believing that they are safe as long as they remain holed up. A party member can persuade, intimidate, or deceive them to open up the door; each option can only be attempted once:
 
 [1]
 
@@ -252,21 +252,21 @@ After attempting to lockpick the door, the options change:
 - [INTIMIDATION] Open the door. *Now.* (DC 20)
 - [BARBARIAN] [INTIMIDATION] ROAR! (DC 20)
 
-Convincing Tilly to open the door causes her to breathe a sigh of relief when she sees the party. Robyn tells her to get going and the party can then ask if they would like to die (thus beginning combat) or to get out of there, after which Tilly grants each party member the [Death Ward](https://bg3.wiki/wiki/Death_Ward_(condition)) condition.
+Convincing Tilly to open the door causes her to breathe a sigh of relief when she sees the party. Robyn tells her to get going and the party can then ask if they would like to die (thus beginning combat) or to get out of there, after which Tilly grants each party member the [Death Ward](../conditions/death-ward-condition.md) condition.
 
-However, if the interacting party member has undergone [ceremorphosis](https://bg3.wiki/wiki/Ceremorphosis) and has become a [mind flayer](https://bg3.wiki/wiki/Mind_Flayer_(creature)), Tilly, Robyn and Civilian flee in terror and do not grant the Death Ward condition.
+However, if the interacting party member has undergone [ceremorphosis](../features/actions/ceremorphosis.md) and has become a [mind flayer](mind-flayer-creature.md), Tilly, Robyn and Civilian flee in terror and do not grant the Death Ward condition.
 
 ## Combat
 
-[Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike) (Action)
+[Unarmed Strike](../features/actions/unarmed-strike.md) (Action)
 
 Hit a target with your bare fists.
 
 - Melee: 1.5 m (5 ft)
 
-[Dash](https://bg3.wiki/wiki/Dash) (Action)
+[Dash](../features/actions/dash.md) (Action)
 
-Cover more distance this turn: double your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed).
+Cover more distance this turn: double your [Movement Speed](../core-rules/resources.md).
 
 - Range: Self
 

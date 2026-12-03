@@ -126,7 +126,7 @@ Male
 - [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 - [**Indomitable**](../features/passive/indomitable.md)Whenever you fail a Saving Throw, you can roll again, using the new result instead.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
+- [**Parry**](../features/passive/parry.md)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
 - [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
@@ -187,7 +187,7 @@ Male
 - [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 - [**Indomitable**](../features/passive/indomitable.md)Whenever you fail a Saving Throw, you can roll again, using the new result instead.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
+- [**Parry**](../features/passive/parry.md)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
 - [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
@@ -248,7 +248,7 @@ Male
 - [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
 - [**Indomitable**](../features/passive/indomitable.md)Whenever you fail a Saving Throw, you can roll again, using the new result instead.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
+- [**Parry**](../features/passive/parry.md)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
 - [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
 - [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
@@ -282,7 +282,7 @@ Male
 
 ## Involvement
 
-Caïros is at the [Western Beach](../locations/western-beach.md) west of the South Span Checkpoint in [Wyrm's Crossing](../locations/wyrms-crossing.md) during [Act Three](../quests/acts/act-three.md) at X: -212 Y: Y:87. He and a group of members of the [Stone Lord's](minsc.md) thugs are arguing with some members of the [Guild](../lore/the-guild.md) near a docked ship from [Moonrise Towers](../locations/moonrise-towers.md), accessible by taking the western path between the [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) and [Open Hand Temple](../locations/open-hand-temple.md).
+Caïros is at the [Western Beach](../locations/western-beach.md) west of the South Span Checkpoint in [Wyrm's Crossing](../locations/wyrms-crossing.md) during [Act Three](../quests/acts/act-three.md) at X: -212 Y: Y:87. He and a group of members of the [Stone Lord's](minsc.md) thugs are arguing with some members of the [Guild](../lore/the-guild.md) near a docked ship from [Moonrise Towers](../locations/moonrise-towers.md), accessible by taking the western path between the [South Span Checkpoint](../locations/south-span-checkpoint.md) and [Open Hand Temple](../locations/open-hand-temple.md).
 
 Upon approaching the two groups, Farlin asks for help fighting the Stone Lord's men, promising that the Guild will pay. The party can choose either of two sides, or confront both. If they agree to help Farlin, the Guilders join them in the fight against the Stone Lord's men. If the party declines to assist, appeals to Caïros, or prevents either side from fighting, both groups turn hostile. The party can also wait nearby for the fight to begin, join in, or wait for it to end.
 
@@ -306,7 +306,7 @@ Immediately gain an extra [Action](../core-rules/resources.md) to use this turn.
 - Range: Self
 - Recharge: [Short rest](../core-rules/resting.md)
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die)
+[Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md) (Action + Superiority Die)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
@@ -338,20 +338,20 @@ Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit P
 ### Loot
 
 - [Corpsegrinder](../equipment/weapons/corpsegrinder.md)
-- [Do Not Fail](https://bg3.wiki/wiki/Do_Not_Fail)
+- [Do Not Fail](../items/books/do-not-fail.md)
 - [Half Plate Armour](../equipment/armour/half-plate-armour.md)
-- [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb)
+- [Smokepowder Bomb](../items/consumables/smokepowder-bomb.md)
 
 ### Allies
 
-- [Blunt Skuncher](https://bg3.wiki/wiki/Blunt_Skuncher)
-- [Funglesby](https://bg3.wiki/wiki/Funglesby)
-- [Old Flake-Eyes](https://bg3.wiki/wiki/Old_Flake-Eyes)
-- [Shiv Dahlia](https://bg3.wiki/wiki/Shiv_Dahlia)
+- [Blunt Skuncher](blunt-skuncher.md)
+- [Funglesby](funglesby.md)
+- [Old Flake-Eyes](old-flake-eyes.md)
+- [Shiv Dahlia](shiv-dahlia.md)
 
 ## Related quests
 
-- [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke)
+- [Aid the Underduke](../quests/aid-the-underduke.md)
 
 ## Notes and References
 

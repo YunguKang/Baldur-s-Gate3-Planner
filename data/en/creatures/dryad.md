@@ -88,8 +88,8 @@ wiki_categories:
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
-- [**Grasp of the Forest**](https://bg3.wiki/wiki/Grasp_of_the_Forest)Weapon attacks can [Entangle](../conditions/entangled.md) the target.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Grasp of the Forest**](../features/passive/grasp-of-the-forest.md)Weapon attacks can [Entangle](../conditions/entangled.md) the target.
 
 ## Explorer Difficulty Stats
 
@@ -136,8 +136,8 @@ wiki_categories:
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
-- [**Grasp of the Forest**](https://bg3.wiki/wiki/Grasp_of_the_Forest)Weapon attacks can [Entangle](../conditions/entangled.md) the target.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Grasp of the Forest**](../features/passive/grasp-of-the-forest.md)Weapon attacks can [Entangle](../conditions/entangled.md) the target.
 
 ## Tactician Difficulty Stats
 
@@ -184,8 +184,8 @@ wiki_categories:
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
-- [**Grasp of the Forest**](https://bg3.wiki/wiki/Grasp_of_the_Forest)Weapon attacks can [Entangle](../conditions/entangled.md) the target.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Grasp of the Forest**](../features/passive/grasp-of-the-forest.md)Weapon attacks can [Entangle](../conditions/entangled.md) the target.
 
 ## Technical
 
@@ -225,7 +225,7 @@ Dryads channel powerful [druidic powers](../classes/druid.md), allowing them to 
 
 ### Attacks and actions
 
-[Entangle](https://bg3.wiki/wiki/Entangle_(Dryad)) (Action)
+[Entangle](../spells/level-0/entangle-dryad.md) (Action)
 
 Create a vine surface, slowing down creatures, possibly [Entangling](../conditions/entangled.md) them.
 
@@ -233,7 +233,7 @@ Create a vine surface, slowing down creatures, possibly [Entangling](../conditio
 - Range: 18 m (60 ft)
 - AoE: 3 m (10 ft) Radius
 
-[Fallen Lover](https://bg3.wiki/wiki/Fallen_Lover) (Action)
+[Fallen Lover](../features/actions/fallen-lover.md) (Action)
 
 Summon a [Wood Woad](wood-woad.md) bound to your tree to fight alongside you.
 
@@ -248,7 +248,7 @@ The spikes are [Difficult Terrain](../conditions/difficult-terrain.md), halving 
 
 - Range: 18 m (60 ft)
 
-[Strengthened Shillelagh](https://bg3.wiki/wiki/Strengthened_Shillelagh) (Bonus Action)
+[Strengthened Shillelagh](../spells/level-0/strengthened-shillelagh.md) (Bonus Action)
 
 Your [staff](../equipment/weapons/quarterstaff.md) or [club](../equipment/weapons/club.md) becomes magical: it deals 4d8 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage, and uses your [Spellcasting Ability](../core-rules/abilities.md) for [Attack Rolls](../core-rules/attacks.md).
 
@@ -256,14 +256,14 @@ Your [staff](../equipment/weapons/quarterstaff.md) or [club](../equipment/weapon
 
 ## Dryad characters
 
-- [Zethino](https://bg3.wiki/wiki/Zethino)
+- [Zethino](zethino.md)
 
 ## Dryad summons
 
-- [Dryad (Conjure Woodland Being)](https://bg3.wiki/wiki/Dryad_(Conjure_Woodland_Being))
+- [Dryad (Conjure Woodland Being)](dryad-conjure-woodland-being.md)
 
 ## Notes
 
 - A dryad's default attack deals 3d6+1 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) damage.
-- In addition to [Grasp of the Forest](https://bg3.wiki/wiki/Grasp_of_the_Forest), both the default attack and [Strengthened Shillelagh](https://bg3.wiki/wiki/Strengthened_Shillelagh) have also another passive which can [Entangle](../conditions/entangled.md) the target. It does not have a specific name, and the save in battle log is shown as *against Main Hand Attack*. It uses a [DC](../core-rules/dice-rolls.md) 13 [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md).
-- If spilt, dryad blood turns into [Twisting Vines](https://bg3.wiki/wiki/Twisting_Vines) on the ground.
+- In addition to [Grasp of the Forest](../features/passive/grasp-of-the-forest.md), both the default attack and [Strengthened Shillelagh](../spells/level-0/strengthened-shillelagh.md) have also another passive which can [Entangle](../conditions/entangled.md) the target. It does not have a specific name, and the save in battle log is shown as *against Main Hand Attack*. It uses a [DC](../core-rules/dice-rolls.md) 13 [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md).
+- If spilt, dryad blood turns into [Twisting Vines](../core-rules/surfaces/twisting-vines.md) on the ground.

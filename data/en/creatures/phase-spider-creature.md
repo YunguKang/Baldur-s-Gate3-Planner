@@ -22,7 +22,7 @@ wiki_categories:
 
 # Phase Spider (creature)
 
-> See also: [Phase Spider Matriarch](https://bg3.wiki/wiki/Phase_Spider_Matriarch)
+> See also: [Phase Spider Matriarch](phase-spider-matriarch.md)
 
 ## Phase Spider
 
@@ -34,15 +34,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Phase spider](https://bg3.wiki/wiki/Phase_spider)
+[Phase spider](../races/phase-spider.md)
 
 - Balanced
 - Tactician
@@ -92,9 +92,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Tactician Difficulty Stats
 
@@ -140,9 +140,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Honour Difficulty Stats
 
@@ -188,15 +188,15 @@ wiki_categories:
 
 ## Conditions
 
-- [**See Invisibility**](https://bg3.wiki/wiki/See_Invisibility_(condition))Can see Invisible creatures within 9m (30ft).
+- [**See Invisibility**](../conditions/see-invisibility-condition.md)Can see Invisible creatures within 9m (30ft).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by web surfaces.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
-**Phase Spiders** are a type of [Monstrosity](https://bg3.wiki/wiki/List_of_Creature_Types#Monstrosity) and non-playable race in *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*. They can phase teleport to travel short distances instantly.
+**Phase Spiders** are a type of [Monstrosity](../lists/list-of-creature-types.md) and non-playable race in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They can phase teleport to travel short distances instantly.
 
 > “ Giant spiders that can phase in and out of the Ethereal Plane, making it seem like they can teleport. „
 
@@ -204,67 +204,67 @@ wiki_categories:
 
 ## About
 
-Phase spiders are arachnid-kin who dwell in the ethereal plane. Four of them can be found in the [Whispering Depths](https://bg3.wiki/wiki/Whispering_Depths), where they created [Web](https://bg3.wiki/wiki/Web_(surface)) surfaces that warn them of intruders.
+Phase spiders are arachnid-kin who dwell in the ethereal plane. Four of them can be found in the [Whispering Depths](../locations/whispering-depths.md), where they created [Web](../core-rules/surfaces/web-surface.md) surfaces that warn them of intruders.
 
 ### Racial features
 
 - **Base Racial Speed**: 9m / 30ft
 - **Size**: Medium
 
-- **[Darkvision](https://bg3.wiki/wiki/Darkvision)**: Can see in the dark up to 12 m (40 ft).
+- **[Darkvision](../features/passive/darkvision.md)**: Can see in the dark up to 12 m (40 ft).
 
-- **[Web Walker](https://bg3.wiki/wiki/Web_Walker)**: Isn't slowed down by [Web](https://bg3.wiki/wiki/Web_(surface)) surfaces, and can't be [Enwebbed](https://bg3.wiki/wiki/Enwebbed_(condition)) by them.
+- **[Web Walker](../features/passive/web-walker.md)**: Isn't slowed down by [Web](../core-rules/surfaces/web-surface.md) surfaces, and can't be [Enwebbed](../conditions/enwebbed.md) by them.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ethereal Jaunt](https://bg3.wiki/wiki/Ethereal_Jaunt) (Bonus Action)
+[Ethereal Jaunt](../features/actions/ethereal-jaunt.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 22 m (73 ft)
 - Recharge: Per turn
 
-[Venomous Bite](https://bg3.wiki/wiki/Venomous_Bite_(Phase_Spider)) (Action)
+[Venomous Bite](../features/actions/venomous-bite-phase-spider.md) (Action)
 
-Bite a target and possibly [Poison](https://bg3.wiki/wiki/Poisoned) it.
+Bite a target and possibly [Poison](../conditions/poisoned.md) it.
 
-Deals 1d4+2 [Piercing](https://bg3.wiki/wiki/Piercing) damage and 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage, and possibly injects a venom that deals 1d4 [Poison](https://bg3.wiki/wiki/Poison) damage.
+Deals 1d4+2 [Piercing](../core-rules/damage-types/piercing.md) damage and 1d4 [Poison](../core-rules/damage-types/poison.md) damage, and possibly injects a venom that deals 1d4 [Poison](../core-rules/damage-types/poison.md) damage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Venomous Discharge](https://bg3.wiki/wiki/Venomous_Discharge_(Phase_Spider)) (Action)
+[Venomous Discharge](../features/actions/venomous-discharge-phase-spider.md) (Action)
 
-Spit out a venomous substance and possibly [Poison](https://bg3.wiki/wiki/Poisoned) those it hits.
+Spit out a venomous substance and possibly [Poison](../conditions/poisoned.md) those it hits.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 12 m (40 ft)
 
-[Web](https://bg3.wiki/wiki/Web_(Spider)) (Action)
+[Web](../features/actions/web-spider.md) (Action)
 
-Expel a thick, flammable webbing that slows creatures within and possibly [Enwebs](https://bg3.wiki/wiki/Enwebbed) them.
+Expel a thick, flammable webbing that slows creatures within and possibly [Enwebs](../conditions/enwebbed.md) them.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 3 m (10 ft) Radius
 
 ### Loot
 
-- [Silk Gland](https://bg3.wiki/wiki/Silk_Gland)
+- [Silk Gland](../items/other/silk-gland.md)
 
 ### Tactics
 
-Phase spiders are slippery opponents, capable of striking at great distances and bypassing control and area-denial effects like [Spike Growth](https://bg3.wiki/wiki/Spike_Growth) using their [Ethereal Jaunt](https://bg3.wiki/wiki/Ethereal_Jaunt) ability. Unprepared parties will struggle to close gaps if they cannot cross [Web](https://bg3.wiki/wiki/Web_(surface)) surfaces in the spiders' lair. Items like [Disintegrating Night Walkers](https://bg3.wiki/wiki/Disintegrating_Night_Walkers) and [Spiderstep Boots](https://bg3.wiki/wiki/Spiderstep_Boots) help melee attackers overcome these obstacles.
+Phase spiders are slippery opponents, capable of striking at great distances and bypassing control and area-denial effects like [Spike Growth](../spells/level-2/spike-growth.md) using their [Ethereal Jaunt](../features/actions/ethereal-jaunt.md) ability. Unprepared parties will struggle to close gaps if they cannot cross [Web](../core-rules/surfaces/web-surface.md) surfaces in the spiders' lair. Items like [Disintegrating Night Walkers](../equipment/footwear/disintegrating-night-walkers.md) and [Spiderstep Boots](../equipment/footwear/spiderstep-boots.md) help melee attackers overcome these obstacles.
 
-[Poison Resistance](https://bg3.wiki/wiki/Poison_Resistance) goes a long way to boosting survivability, as all their attacks rely heavily on poison damage.
+[Poison Resistance](../conditions/poison-resistance.md) goes a long way to boosting survivability, as all their attacks rely heavily on poison damage.
 
 ## Phase spider enemy variants
 
-- [Phase Spider Matriarch](https://bg3.wiki/wiki/Phase_Spider_Matriarch)
-- [Phase Spiderling](https://bg3.wiki/wiki/Phase_Spiderling)
+- [Phase Spider Matriarch](phase-spider-matriarch.md)
+- [Phase Spiderling](phase-spiderling.md)
 
 ## Notes
 
-- Phase spiders have +1 bonuses to [Strength](https://bg3.wiki/wiki/Strength) and [Dexterity](https://bg3.wiki/wiki/Dexterity) on [Tactician](https://bg3.wiki/wiki/Tactician) with resultant bonuses to [Initiative](https://bg3.wiki/wiki/Initiative), [Armour Class](https://bg3.wiki/wiki/Armour_Class), [Attack rolls](https://bg3.wiki/wiki/Attack_roll), and [Saving throws](https://bg3.wiki/wiki/Saving_throw), making an already fierce early game enemy even deadlier.
+- Phase spiders have +1 bonuses to [Strength](../core-rules/abilities/strength.md) and [Dexterity](../core-rules/abilities/dexterity.md) on [Tactician](../core-rules/difficulty.md) with resultant bonuses to [Initiative](../core-rules/initiative.md), [Armour Class](../core-rules/armour-class.md), [Attack rolls](../core-rules/attacks.md), and [Saving throws](../core-rules/saving-throws.md), making an already fierce early game enemy even deadlier.

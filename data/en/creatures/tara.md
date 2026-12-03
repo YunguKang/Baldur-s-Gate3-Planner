@@ -31,15 +31,15 @@ wiki_categories:
 
 ### Role
 
-[Camp follower](https://bg3.wiki/wiki/Camp_follower)
+[Camp follower](../characters/camp-followers.md)
 
 ### Family
 
-[Gale](https://bg3.wiki/wiki/Gale)
+[Gale](gale.md)
 
 ### Hometown
 
-[Waterdeep](https://bg3.wiki/wiki/Waterdeep)
+[Waterdeep](../locations/waterdeep.md)
 
 ## Stats
 
@@ -49,7 +49,7 @@ wiki_categories:
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
@@ -103,9 +103,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -151,9 +151,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -199,9 +199,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Feline Fall**](https://bg3.wiki/wiki/Feline_Fall)Due to their natural feline grace, cats are [Resistant](https://bg3.wiki/wiki/Resistant) to Falling damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Feline Fall**](../features/passive/feline-fall.md)Due to their natural feline grace, cats are [Resistant](../core-rules/resistances.md) to Falling damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -225,11 +225,11 @@ wiki_categories:
 
 `WYR_Tara_Tressym_Treasure`
 
-**Tara** is a [Tressym](https://forgottenrealms.fandom.com/wiki/Tressym), a cat-like [Monstrosity](https://bg3.wiki/wiki/Monstrosity). She is [Gale's](https://bg3.wiki/wiki/Gale) fluffy companion and assistant.[1]
+**Tara** is a [Tressym](https://forgottenrealms.fandom.com/wiki/Tressym), a cat-like [Monstrosity](monstrosity.md). She is [Gale's](gale.md) fluffy companion and assistant.[1]
 
 > “ We have a great deal of catching up to do. Eat that, wash your hands, and for the love of all that's dear, a shave. Then you can fill me in on what I've missed. „
 
-— Tara, speaking to [Gale](https://bg3.wiki/wiki/Gale)
+— Tara, speaking to [Gale](gale.md)
 
 ## Overview
 
@@ -241,45 +241,45 @@ Gale conjured Tara when he was ten years old, after his parents refused to give 
 
 ### Act One
 
-Tara first appears upon the first [Long Rest](https://bg3.wiki/wiki/Long_Rest) of the game if Gale is chosen as [origin](https://bg3.wiki/wiki/Origin). She notes Gale's somewhat ill appearance, and expresses concern. She also provides Gale with a magic item, the [Ring of Evasion](https://bg3.wiki/wiki/Ring_of_Evasion), that he can consume when he awakes, to prevent the Netherese Orb from detonating. She remains within the [Campsite](https://bg3.wiki/wiki/Campsite).
+Tara first appears upon the first [Long Rest](../core-rules/resting.md) of the game if Gale is chosen as [origin](../character-creation/origins.md). She notes Gale's somewhat ill appearance, and expresses concern. She also provides Gale with a magic item, the [Ring of Evasion](../equipment/rings/ring-of-evasion.md), that he can consume when he awakes, to prevent the Netherese Orb from detonating. She remains within the [Campsite](../locations/campsite.md).
 
 ### Act Three
 
-Tara appears - regardless of the player character - on the roof of the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple) in [Rivington](https://bg3.wiki/wiki/Rivington). She is involved in the quest [Find the Missing Letters](https://bg3.wiki/wiki/Find_the_Missing_Letters), and has unique dialogue when Gale is in the party. It is also possible to get the [Ring of Blink](https://bg3.wiki/wiki/Ring_of_Blink) here, whether Gale is present or not.
+Tara appears - regardless of the player character - on the roof of the [Open Hand Temple](../locations/open-hand-temple.md) in [Rivington](../locations/rivington.md). She is involved in the quest [Find the Missing Letters](../quests/find-the-missing-letters.md), and has unique dialogue when Gale is in the party. It is also possible to get the [Ring of Blink](../equipment/rings/ring-of-blink.md) here, whether Gale is present or not.
 
-After this encounter Tara can be found on the roof of the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) in the [Lower City](https://bg3.wiki/wiki/Lower_City), where she used to sell the [Hat of the Sharp Caster](https://bg3.wiki/wiki/Hat_of_the_Sharp_Caster). In order to progress Tara to her third location now, the party must acquire the Hat of the Sharp Caster from atop the entrance awning of Sorcerous Sundries (via [Telekinesis](https://bg3.wiki/wiki/Telekinesis) or an [Arrow of Roaring Thunder](https://bg3.wiki/wiki/Arrow_of_Roaring_Thunder)), reverse pickpocket it onto her, buy it back from her, and then take a long rest.
+After this encounter Tara can be found on the roof of the [Devil's Fee](../locations/devils-fee.md) in the [Lower City](../locations/lower-city.md), where she used to sell the [Hat of the Sharp Caster](../equipment/headwear/hat-of-the-sharp-caster.md). In order to progress Tara to her third location now, the party must acquire the Hat of the Sharp Caster from atop the entrance awning of Sorcerous Sundries (via [Telekinesis](../spells/level-5/telekinesis.md) or an [Arrow of Roaring Thunder](../items/consumables/arrow-of-roaring-thunder.md)), reverse pickpocket it onto her, buy it back from her, and then take a long rest.
 
-The third encounter takes place on the roof of [Highberry's Home](https://bg3.wiki/wiki/Highberry%27s_Home), where Tara sells the [Slinging Shoes](https://bg3.wiki/wiki/Slinging_Shoes).
+The third encounter takes place on the roof of [Highberry's Home](../locations/highberrys-home.md), where Tara sells the [Slinging Shoes](../equipment/footwear/slinging-shoes.md).
 
 ### Epilogue
 
-Tara appears during the [Epilogue](https://bg3.wiki/wiki/Epilogue), accompanying Gale to the celebration in most endings.
+Tara appears during the [Epilogue](../quests/acts/epilogue.md), accompanying Gale to the celebration in most endings.
 
-If Gale reforged the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus) and gave it to Mystra, then talking to Tara causes her to invite the player character to her and Gale's tower, remembering the player character as *"the one who saved Faerûn alongside Mr Dekarios."*[4]
+If Gale reforged the [Crown of Karsus](../items/other/crown-of-karsus.md) and gave it to Mystra, then talking to Tara causes her to invite the player character to her and Gale's tower, remembering the player character as *"the one who saved Faerûn alongside Mr Dekarios."*[4]
 
 If Gale reforged the Crown of Karsus and ascended to godhood, she expresses disappointment in her friend's transformation and failure to learn from his past mistakes.
 
-If Gale sacrificed himself to destroy the [Netherbrain](https://bg3.wiki/wiki/The_Netherbrain) with his Netherese Orb, Tara mentions how much she misses him and invites the player character to visit Gale's mother in the future.
+If Gale sacrificed himself to destroy the [Netherbrain](the-netherbrain.md) with his Netherese Orb, Tara mentions how much she misses him and invites the player character to visit Gale's mother in the future.
 
 If the player character transformed into an [illithid](https://bg3.wiki/wiki/Mind_flayers) to fight the Netherbrain, then Tara remarks they must have sacrificed quite a bit to save Faerûn.
 
 ## Items sold
 
-If spoken to with Gale present during the quest [Find the Missing Letters](https://bg3.wiki/wiki/Find_the_Missing_Letters), Tara appears on various rooftops in [Lower City](https://bg3.wiki/wiki/Lower_City), selling one magical item each time. After buying an item and taking a Long Rest, Tara moves to another rooftop, selling a new item.[5]
+If spoken to with Gale present during the quest [Find the Missing Letters](../quests/find-the-missing-letters.md), Tara appears on various rooftops in [Lower City](../locations/lower-city.md), selling one magical item each time. After buying an item and taking a Long Rest, Tara moves to another rooftop, selling a new item.[5]
 
-Tara accepts most magical items and any type of [Fish](https://bg3.wiki/wiki/Fish) in exchange for her items. The fish are exchanged for their gold value and must be outside of a [Camp Supply Sack](https://bg3.wiki/wiki/Camp_Supply_Sack) to appear in the bartering menu. Tara can also be pickpocketed for the item at each location. However it should be noted that pickpocketing the item stops her from moving to the next location; the item must be purchased on the roof of the Devil's Fee for Tara to appear again on Highberry Home's roof.
+Tara accepts most magical items and any type of [Fish](../items/consumables/fish.md) in exchange for her items. The fish are exchanged for their gold value and must be outside of a [Camp Supply Sack](../items/other/camp-supply-sack.md) to appear in the bartering menu. Tara can also be pickpocketed for the item at each location. However it should be noted that pickpocketing the item stops her from moving to the next location; the item must be purchased on the roof of the Devil's Fee for Tara to appear again on Highberry Home's roof.
 
-- [Hat of the Sharp Caster](https://bg3.wiki/wiki/Hat_of_the_Sharp_Caster) – on the roof of the [Devil's Fee](https://bg3.wiki/wiki/Devil%27s_Fee) at X: -29 Y: 6
-- [Slinging Shoes](https://bg3.wiki/wiki/Slinging_Shoes) – on the roof of [Highberry's Home](https://bg3.wiki/wiki/Highberry%27s_Home) at X: 1 Y: -36
+- [Hat of the Sharp Caster](../equipment/headwear/hat-of-the-sharp-caster.md) – on the roof of the [Devil's Fee](../locations/devils-fee.md) at X: -29 Y: 6
+- [Slinging Shoes](../equipment/footwear/slinging-shoes.md) – on the roof of [Highberry's Home](../locations/highberrys-home.md) at X: 1 Y: -36
 
 ## Loot
 
-- [Tressym Collar](https://bg3.wiki/wiki/Tressym_Collar)
+- [Tressym Collar](../equipment/amulets/tressym-collar.md)
 
 ## Related quests
 
-- [Find the Missing Letters](https://bg3.wiki/wiki/Find_the_Missing_Letters)
-- [The Wizard of Waterdeep](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep)
+- [Find the Missing Letters](../quests/find-the-missing-letters.md)
+- [The Wizard of Waterdeep](../quests/the-wizard-of-waterdeep.md)
 
 ## Notes and references
 

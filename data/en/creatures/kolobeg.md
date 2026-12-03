@@ -37,15 +37,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -95,7 +95,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -141,7 +141,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -187,7 +187,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -207,7 +207,7 @@ Male
 
 `None`
 
-**Kolobeg** is attempting to make deliveries in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Kolobeg** is attempting to make deliveries in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ I swear, this Fist is just trying to provoke me, but I'm not going to fall for it. „
 
@@ -217,7 +217,7 @@ Male
 
 ### Act Three
 
-Kolobeg, [Earno Diggums](https://bg3.wiki/wiki/Earno_Diggums), and [Felgi Diggums](https://bg3.wiki/wiki/Felgi_Diggums) are dockworkers near [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks). They are trying to deliver their crates, but are prevented from accessing the area by [Fist Gneiss](https://bg3.wiki/wiki/Gneiss) and [Fist Pantella](https://bg3.wiki/wiki/Pantella).
+Kolobeg, [Earno Diggums](earno-diggums.md), and [Felgi Diggums](felgi-diggums.md) are dockworkers near [Grey Harbour Docks](../locations/grey-harbour-docks.md). They are trying to deliver their crates, but are prevented from accessing the area by [Fist Gneiss](gneiss.md) and [Fist Pantella](pantella.md).
 
 ## Idle banter
 
@@ -239,7 +239,7 @@ Kolobeg, [Earno Diggums](https://bg3.wiki/wiki/Earno_Diggums), and [Felgi Diggum
 -
   - **Kolobeg**: We've got a job to do. These goods need to get delivered.
 -
-  - **Fist Pantella**: And I have a duty to the city and to [Lord Gortash](https://bg3.wiki/wiki/Enver_Gortash). So halt right there.
+  - **Fist Pantella**: And I have a duty to the city and to [Lord Gortash](enver-gortash.md). So halt right there.
 -
   - **Felgi Diggums**: Why this sudden restriction on visiting the docks, though?
 -
@@ -254,14 +254,14 @@ Kolobeg, [Earno Diggums](https://bg3.wiki/wiki/Earno_Diggums), and [Felgi Diggum
 -
   - **Felgi Diggums**: Talk straight. Are you really just looking for a bribe?
 -
-  - **Fist Gneiss**: Are you looking to get stomped flat by a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher)?
+  - **Fist Gneiss**: Are you looking to get stomped flat by a [Steel Watcher](../races/steel-watcher.md)?
 
 ### If the Steel Watch Foundry is destroyed
 
 [2]
 
 -
-  - **Kolobeg**: The [foundry's](https://bg3.wiki/wiki/Steel_Watch_Foundry) a wreck! There's nothing left to guard! Can we deliver our goods to the docks now?
+  - **Kolobeg**: The [foundry's](../locations/steel-watch-foundry.md) a wreck! There's nothing left to guard! Can we deliver our goods to the docks now?
 -
   - **Fist Pantella**: Not just yet, citizen. The whole place is a crime scene.
 -
@@ -302,7 +302,7 @@ Kolobeg, [Earno Diggums](https://bg3.wiki/wiki/Earno_Diggums), and [Felgi Diggum
 -
   - **Fist Gneiss**: Urgent, is it? Why, you could be trying to sneak Gortash's assassins out in your cargo. I'd better search your goods.
 -
-  - **Kolobeg**: You're joking, right? You couldn't fit a [kobold](https://bg3.wiki/wiki/Kobold) in our cargo!
+  - **Kolobeg**: You're joking, right? You couldn't fit a [kobold](../races/kobold.md) in our cargo!
 
 ## Notes and references
 

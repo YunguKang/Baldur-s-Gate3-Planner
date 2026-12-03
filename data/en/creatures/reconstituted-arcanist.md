@@ -29,15 +29,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -91,7 +91,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -141,7 +141,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -191,7 +191,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -237,37 +237,37 @@ wiki_categories:
 
 `Monster_Skeleton`
 
-The **Reconstituted Arcanist** is a [skeleton](https://bg3.wiki/wiki/Skeleton) creature in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3).
+The **Reconstituted Arcanist** is a [skeleton](../races/skeleton.md) creature in [Baldur's Gate 3](../meta/baldurs-gate-3.md).
 
 ## Involvement
 
-A Reconstituted Arcanist is in the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony) in [Act Two](https://bg3.wiki/wiki/Act_Two). It is accompanied by a [Death Shepherd](https://bg3.wiki/wiki/Death_Shepherd) and potentially [Balthazar](https://bg3.wiki/wiki/Balthazar).
+A Reconstituted Arcanist is in the [Mind Flayer Colony](../locations/mind-flayer-colony.md) in [Act Two](../quests/acts/act-two.md). It is accompanied by a [Death Shepherd](death-shepherd.md) and potentially [Balthazar](balthazar.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Rusty Dagger](https://bg3.wiki/wiki/Rusty_Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Rusty Dagger](../equipment/weapons/rusty-dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Withering Gift](https://bg3.wiki/wiki/Withering_Gift) (Action)
+[Withering Gift](../spells/level-4/withering-gift.md) (Action)
 
-Give your [Withering Life Force](https://bg3.wiki/wiki/Withering_Life_Force) to another creature.
+Give your [Withering Life Force](../conditions/withering-life-force.md) to another creature.
 
 - Range: 18 m (60 ft)
 
-[Withering Theft](https://bg3.wiki/wiki/Withering_Theft) (Action)
+[Withering Theft](../spells/level-4/withering-theft.md) (Action)
 
-Rob a creature of its life force and gain 20 [temporary hit points](https://bg3.wiki/wiki/Temporary_Hit_Points).
+Rob a creature of its life force and gain 20 [temporary hit points](../core-rules/hit-points.md).
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Rusty Dagger](https://bg3.wiki/wiki/Rusty_Dagger)
+- [Rusty Dagger](../equipment/weapons/rusty-dagger.md)
 
 ## Notes
 
@@ -275,5 +275,5 @@ Rob a creature of its life force and gain 20 [temporary hit points](https://bg3.
 
 ## See also
 
-- [Reconstituted Duellist](https://bg3.wiki/wiki/Reconstituted_Duellist)
-- [Reconstituted Marksman](https://bg3.wiki/wiki/Reconstituted_Marksman)
+- [Reconstituted Duellist](reconstituted-duellist.md)
+- [Reconstituted Marksman](reconstituted-marksman.md)

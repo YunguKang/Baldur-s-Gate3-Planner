@@ -40,7 +40,7 @@ Male
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ## Stats
 
@@ -116,7 +116,7 @@ Male
 
 ## Conditions
 
-- [**Unconscious**](https://bg3.wiki/wiki/Unconscious_(condition))Character is unconscious.
+- [**Unconscious**](../conditions/unconscious-condition.md)Character is unconscious.
 
 ## Features
 
@@ -172,7 +172,7 @@ Male
 
 ## Conditions
 
-- [**Difficulty: Explorer**](https://bg3.wiki/wiki/Difficulty:_Explorer_(allied_NPC))+50% hp, cannot be moved by any external force.
+- [**Difficulty: Explorer**](../conditions/difficulty-explorer-allied-npc.md)+50% hp, cannot be moved by any external force.
 
 ## Features
 
@@ -228,7 +228,7 @@ Male
 
 ## Conditions
 
-- [**Unconscious**](https://bg3.wiki/wiki/Unconscious_(condition))Character is unconscious.
+- [**Unconscious**](../conditions/unconscious-condition.md)Character is unconscious.
 
 ## Features
 
@@ -260,9 +260,9 @@ Male
 
 ### Act One
 
-Findal is unconscious in the Underground Passage surrounded by [Gresh](https://bg3.wiki/wiki/Gresh), [Gurza](https://bg3.wiki/wiki/Gurza), [Torrack](https://bg3.wiki/wiki/Torrack), and [Worm](https://bg3.wiki/wiki/Worm). The party can ignore him or enter the fray to defeat the [goblins](../races/goblin.md). If Findal's health is restored during combat, he joins the fight as an ally. He explains that he had been gathering herbs nearby when the goblins captured him to interrogate him about a weapon, of which he knows nothing about. If Findal survives the goblin encounter and all the goblins are killed, speaking to him grants 10 [XP](../core-rules/experience.md). He then warns the party that the Underground Passage is trapped before departing for the Grove. Saving him grants [A Timely Rescue](../backgrounds/folk-hero.md) for party members with the [Folk Hero](../backgrounds/folk-hero.md) background.[1]
+Findal is unconscious in the Underground Passage surrounded by [Gresh](gresh.md), [Gurza](gurza.md), [Torrack](torrack.md), and [Worm](worm.md). The party can ignore him or enter the fray to defeat the [goblins](../races/goblin.md). If Findal's health is restored during combat, he joins the fight as an ally. He explains that he had been gathering herbs nearby when the goblins captured him to interrogate him about a weapon, of which he knows nothing about. If Findal survives the goblin encounter and all the goblins are killed, speaking to him grants 10 [XP](../core-rules/experience.md). He then warns the party that the Underground Passage is trapped before departing for the Grove. Saving him grants [A Timely Rescue](../backgrounds/folk-hero.md) for party members with the [Folk Hero](../backgrounds/folk-hero.md) background.[1]
 
-If Findal is rescued before confronting [Kagha](kagha.md) in [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha), he will join the party in defeating the [Shadow Druids](https://bg3.wiki/wiki/Shadow_Druids).
+If Findal is rescued before confronting [Kagha](kagha.md) in [Investigate Kagha](../quests/investigate-kagha.md), he will join the party in defeating the [Shadow Druids](../lore/shadow-druids.md).
 
 If the Goblin Camp is dismantled before the party explore the Underground Passage, Findal's corpse is found along the path, and the [Key of the Ancients](../equipment/headwear/key-of-the-ancients.md) can be looted from him. If Findal was not healed before fighting the goblins, and did not die as a collateral damage, this item can be pickpocketed from him while he is still unconscious.
 
@@ -340,5 +340,5 @@ Release a wave of thunderous force that pushes away all creatures and objects in
 
 ## Notes and references
 
-1. ↑ It is possible to earn this inspiration if Findal is saved along with escorting [Sazza](https://bg3.wiki/wiki/Sazza) out of the grove. To do this, first defend Sazza from the goblins in the tunnel, then heal Findal, and pass an ability check to convince him about Sazza. After that, he can be spoken with again to earn the inspiration.
+1. ↑ It is possible to earn this inspiration if Findal is saved along with escorting [Sazza](sazza.md) out of the grove. To do this, first defend Sazza from the goblins in the tunnel, then heal Findal, and pass an ability check to convince him about Sazza. After that, he can be spoken with again to earn the inspiration.
 2. ↑ Dialogue file: [Act1/DEN/DEN_SpeakWithDead/DEN_ScoutCaptive_Dead](https://dialog.moxifer.com/dialog/Act1/DEN/DEN_SpeakWithDead/DEN_ScoutCaptive_Dead.html)

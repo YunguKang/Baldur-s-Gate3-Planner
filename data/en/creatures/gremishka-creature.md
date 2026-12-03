@@ -36,11 +36,11 @@ wiki_categories:
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Gremishka](https://bg3.wiki/wiki/Gremishka)
+[Gremishka](../races/gremishka.md)
 
 - Balanced
 - Explorer
@@ -90,13 +90,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Magic Allergy**](https://bg3.wiki/wiki/Magic_Allergy_(condition))• Allergic to magic. If a spell or cantrip is cast close to the Gremishka, it might react to the magic and trigger a random effect.
+- [**Magic Allergy**](../conditions/magic-allergy-condition.md)• Allergic to magic. If a spell or cantrip is cast close to the Gremishka, it might react to the magic and trigger a random effect.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -142,13 +142,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Magic Allergy**](https://bg3.wiki/wiki/Magic_Allergy_(condition))• Allergic to magic. If a spell or cantrip is cast close to the Gremishka, it might react to the magic and trigger a random effect.
+- [**Magic Allergy**](../conditions/magic-allergy-condition.md)• Allergic to magic. If a spell or cantrip is cast close to the Gremishka, it might react to the magic and trigger a random effect.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -194,13 +194,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Magic Allergy**](https://bg3.wiki/wiki/Magic_Allergy_(condition))• Allergic to magic. If a spell or cantrip is cast close to the Gremishka, it might react to the magic and trigger a random effect.
+- [**Magic Allergy**](../conditions/magic-allergy-condition.md)• Allergic to magic. If a spell or cantrip is cast close to the Gremishka, it might react to the magic and trigger a random effect.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -216,19 +216,19 @@ wiki_categories:
 
 `Gremishka`
 
-**Gremishka** are a type of [monstrosity](https://bg3.wiki/wiki/Monstrosity) creature that can be encountered during [Act One](https://bg3.wiki/wiki/Act_One) of *[Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3)*.
+**Gremishka** are a type of [monstrosity](monstrosity.md) creature that can be encountered during [Act One](../quests/acts/act-one.md) of *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
 ## Involvement
 
 ### Act One
 
-9 Gremishka can be found in [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) during [Act One](https://bg3.wiki/wiki/Act_One). A tenth Gremishka can be found locked in a trunk inside [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek), being tossed around with a mage hand by [Zel'i](https://bg3.wiki/wiki/Zel%27i) and [Ra'jak](https://bg3.wiki/wiki/Ra%27jak).
+9 Gremishka can be found in [Rosymorn Monastery](../locations/rosymorn-monastery.md) during [Act One](../quests/acts/act-one.md). A tenth Gremishka can be found locked in a trunk inside [Crèche Y'llek](../locations/creche-yllek.md), being tossed around with a mage hand by [Zel'i](zeli.md) and [Ra'jak](rajak.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Gremishka)) (Action)
+[Bite](../features/actions/bite-gremishka.md) (Action)
 
 Bite a target.
 
@@ -236,22 +236,22 @@ Bite a target.
 
 ### Unique traits
 
-Gremishkas have the [Magic Allergy](https://bg3.wiki/wiki/Magic_Allergy_(condition)) condition at all times: whenever a spell or [cantrip](https://bg3.wiki/wiki/Cantrip) is cast close to them, they gain the [Unstable](https://bg3.wiki/wiki/Unstable) condition. At the start of its next turn, it triggers a random effect, similar to [Wild Magic](https://bg3.wiki/wiki/Wild_Magic), through a list of possible effects unique to gremishkas.
+Gremishkas have the [Magic Allergy](../conditions/magic-allergy-condition.md) condition at all times: whenever a spell or [cantrip](../spells/lists/list-of-cantrips.md) is cast close to them, they gain the [Unstable](../conditions/unstable.md) condition. At the start of its next turn, it triggers a random effect, similar to [Wild Magic](../disambiguation/wild-magic.md), through a list of possible effects unique to gremishkas.
 
 | Effect | Weight | Duration | Description |
 |---|---|---|---|
-| [Chaotic Offence](https://bg3.wiki/wiki/Magic_Allergy:_Chaotic_Offence) | 3/20 | 3 | Gain 3 [Mirror Images](https://bg3.wiki/wiki/Mirror_Image_(condition)), become [Enlarged](https://bg3.wiki/wiki/Enlarged), and become [Hastened](https://bg3.wiki/wiki/Hastened_(condition)) all at once. |
-| [Force explosion](https://bg3.wiki/wiki/Magic_Allergy:_Force_explosion) | 8/20 | 2 | Create an explosion that deals 3d6 [Force](https://bg3.wiki/wiki/Force) and [Dazes](https://bg3.wiki/wiki/Dazed) nearby creatures. |
-| [Gremishka Spawn](https://bg3.wiki/wiki/Magic_Allergy:_Gremishka_Spawn) | 3/20 | Permanent | Burst into pieces. Two new gremishkas are born from your remains. |
-| [Ice Bloom](https://bg3.wiki/wiki/Magic_Allergy:_Ice_Bloom) | 3/20 | 3 | Create a 3 m (10 ft) radius ice surface and gain [Armour of Agathys](https://bg3.wiki/wiki/Armour_of_Agathys_(condition)). |
-| [Panther Polymorph](https://bg3.wiki/wiki/Magic_Allergy:_Panther_Polymorph) | 3/20 | Permanent | Turn into a [Panther](https://bg3.wiki/wiki/Panther). |
+| [Chaotic Offence](../features/actions/magic-allergy-chaotic-offence.md) | 3/20 | 3 | Gain 3 [Mirror Images](../conditions/mirror-image-condition.md), become [Enlarged](../conditions/enlarged.md), and become [Hastened](../conditions/hastened-condition.md) all at once. |
+| [Force explosion](../features/actions/magic-allergy-force-explosion.md) | 8/20 | 2 | Create an explosion that deals 3d6 [Force](../core-rules/damage-types/force.md) and [Dazes](../conditions/dazed.md) nearby creatures. |
+| [Gremishka Spawn](../features/actions/magic-allergy-gremishka-spawn.md) | 3/20 | Permanent | Burst into pieces. Two new gremishkas are born from your remains. |
+| [Ice Bloom](../features/actions/magic-allergy-ice-bloom.md) | 3/20 | 3 | Create a 3 m (10 ft) radius ice surface and gain [Armour of Agathys](../conditions/armour-of-agathys-condition.md). |
+| [Panther Polymorph](../features/actions/magic-allergy-panther-polymorph.md) | 3/20 | Permanent | Turn into a [Panther](panther.md). |
 
 ### Tactics
 
-Gremishkas are not particularly imposing [Monstrosities](https://bg3.wiki/wiki/Monstrosity), yet they make up for this through numbers and their chaotic reactions to magic. Using something as simple as [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) can cause a chain reaction through Wild Magic effects, which trigger other gremishka's Allergy condition. Their [Evasion](https://bg3.wiki/wiki/Evasion) passive also makes it challenging to kill them with AoE spells like [Fireball](https://bg3.wiki/wiki/Fireball).
+Gremishkas are not particularly imposing [Monstrosities](monstrosity.md), yet they make up for this through numbers and their chaotic reactions to magic. Using something as simple as [Fire Bolt](../spells/level-0/fire-bolt.md) can cause a chain reaction through Wild Magic effects, which trigger other gremishka's Allergy condition. Their [Evasion](../features/passive/evasion.md) passive also makes it challenging to kill them with AoE spells like [Fireball](../spells/level-3/fireball.md).
 
 The simplest approach is to rely on physical attacks and avoid using magic. If no spells are cast, a fight against these cat-like creatures is typically quite easy.
 
 ### Loot
 
-- [Gremishka Tail](https://bg3.wiki/wiki/Gremishka_Tail)
+- [Gremishka Tail](../items/other/gremishka-tail.md)

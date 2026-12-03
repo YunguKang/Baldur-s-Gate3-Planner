@@ -23,7 +23,7 @@ wiki_categories:
 
 # Thisobald Thorm
 
-| Overview | [Combat](https://bg3.wiki/wiki/Thisobald_Thorm/Combat) |
+| Overview | [Combat](thisobald-thorm-combat.md) |
 |---|---|
 
 ## Thisobald Thorm
@@ -44,7 +44,7 @@ Male
 
 ### Hometown
 
-[Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town)
+[Reithwin Town](../locations/reithwin-town.md)
 
 ## Stats
 
@@ -98,7 +98,7 @@ Male
 
 There are three phases to each round of drinking: the drinking phase, the story phase, and the questions phase. During each drinking phase, the player character can choose to either drink the brew and make a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) (with certain classes gaining [Advantage](../core-rules/advantage.md)) or pretend to drink and make a [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) (with [Rogues](../classes/rogue.md) having a lowered DC).
 
-If the player character fails one constitution saving throw, they become [Drunk](../conditions/drunk.md) until long rest and have [Disadvantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) and [Charisma](../core-rules/abilities/charisma.md) checks, making any Sleight of Hand ability checks and each ensuing story phase much harder. After failing two constitution saving throws, the player character becomes [Poisoned](../conditions/poisoned.md) until long rest (can also be removed with an [Antidote](../items/consumables/antidote.md)). After failing all three constitution saving throws, the player character falls [Unconscious](https://bg3.wiki/wiki/Unconscious_(condition)) for 10 turns, and Thisobald immediately begins combat.
+If the player character fails one constitution saving throw, they become [Drunk](../conditions/drunk.md) until long rest and have [Disadvantage](../core-rules/advantage.md) on [Dexterity](../core-rules/abilities/dexterity.md) and [Charisma](../core-rules/abilities/charisma.md) checks, making any Sleight of Hand ability checks and each ensuing story phase much harder. After failing two constitution saving throws, the player character becomes [Poisoned](../conditions/poisoned.md) until long rest (can also be removed with an [Antidote](../items/consumables/antidote.md)). After failing all three constitution saving throws, the player character falls [Unconscious](../conditions/unconscious-condition.md) for 10 turns, and Thisobald immediately begins combat.
 
 If the player character fails a [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md), Thisobald notices the fraud and becomes hostile.
 
@@ -245,29 +245,29 @@ Finally, revealing Thisobald's story and defeating him is a necessary component 
 - [Familicide](../backgrounds/soldier.md) ([Soldier](../backgrounds/soldier.md) background) - for killing all prominent members of the Thorm family, except Ketheric
 - [Power Corrupts... Absolutely](../backgrounds/folk-hero.md) ([Folk Hero](../backgrounds/folk-hero.md) background) - *same as above*
 - [Thorm Family Secrets](../backgrounds/sage.md) ([Sage](../backgrounds/sage.md) background) - for discovering the fate of each of said members
-- [Town of Shadows](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background) - for discovering the fate of each of said members plus [Morfred](https://bg3.wiki/wiki/Infernal_Mason), the head of Mason's Guild
+- [Town of Shadows](../backgrounds/entertainer.md) ([Entertainer](../backgrounds/entertainer.md) background) - for discovering the fate of each of said members plus [Morfred](infernal-mason.md), the head of Mason's Guild
 
 ## Combat
 
-> Main article: [Thisobald Thorm/Combat](https://bg3.wiki/wiki/Thisobald_Thorm/Combat)
+> Main article: [Thisobald Thorm/Combat](thisobald-thorm-combat.md)
 
 ### Loot
 
 Thisobald drops several bottles of alcohol and some alchemical ingredients.
 
-- [Worn Key (Waning Moon)](https://bg3.wiki/wiki/Worn_Key_(Waning_Moon))
+- [Worn Key (Waning Moon)](../items/other/worn-key-waning-moon.md)
 
 ## Related literature
 
-- [Record of Shipment](https://bg3.wiki/wiki/Record_of_Shipment)
-- [Research Notes (Waning Moon)](https://bg3.wiki/wiki/Research_Notes_(Waning_Moon))
-- [The Waning Moon: Consignments](https://bg3.wiki/wiki/The_Waning_Moon:_Consignments)
+- [Record of Shipment](../items/books/record-of-shipment.md)
+- [Research Notes (Waning Moon)](../items/books/research-notes-waning-moon.md)
+- [The Waning Moon: Consignments](../items/books/the-waning-moon-consignments.md)
 
 ## Notes and references
 
 [7]
 
-1. ↑ Thisobald's kinship with [Ketheric Thorm](ketheric-thorm.md) is unclear. Although Thisobald refers to Ketheric as *"Father"* and introduces himself as *"Son of Thorm,"* neither Ketheric nor Isobel ever acknowledges him in dialogue or otherwise. In [The Waning Moon: Consignments](https://bg3.wiki/wiki/The_Waning_Moon:_Consignments), Thisobald calls him *"Father Ketheric,"* which may be meant as a principal figure of Shar rather than a literal parent, similar to how [Shadowheart](shadowheart.md) refers to [Viconia DeVir](viconia-devir.md) as *"Mother."*
+1. ↑ Thisobald's kinship with [Ketheric Thorm](ketheric-thorm.md) is unclear. Although Thisobald refers to Ketheric as *"Father"* and introduces himself as *"Son of Thorm,"* neither Ketheric nor Isobel ever acknowledges him in dialogue or otherwise. In [The Waning Moon: Consignments](../items/books/the-waning-moon-consignments.md), Thisobald calls him *"Father Ketheric,"* which may be meant as a principal figure of Shar rather than a literal parent, similar to how [Shadowheart](shadowheart.md) refers to [Viconia DeVir](viconia-devir.md) as *"Mother."*
 2. ↑ Prior to patch 6, it was the closest party member who sat down at the bar.
 3. ↑ While he mostly has the general shape of a humanoid – albeit extremely bloated – Thisobald Thorm has four legs and a tail, akin to a centaur. It is unknown whether this was a change caused by his transformation into an undead.
 4. ↑ 4.0 4.1 4.2 4.3 4.4 4.5 4.6 4.7 4.8 Dialogue file: [Act2/Town/TWN_Distillery_Brewer](https://dialog.moxifer.com/dialog/Act2/Town/TWN_Distillery_Brewer.html)

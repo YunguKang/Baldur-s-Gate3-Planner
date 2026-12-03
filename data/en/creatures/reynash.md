@@ -36,7 +36,7 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
@@ -58,7 +58,7 @@ Male
 
 ### Archetype
 
-[Flaming Fist Wizard](https://bg3.wiki/wiki/Flaming_Fist_Wizard)
+[Flaming Fist Wizard](flaming-fist-wizard.md)
 
 ### Class
 
@@ -119,7 +119,7 @@ Male
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Explorer Difficulty Stats
 
@@ -172,7 +172,7 @@ Male
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Tactician Difficulty Stats
 
@@ -225,7 +225,7 @@ Male
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -249,7 +249,7 @@ Male
 
 `BG_Guard`
 
-**Fist Reynash** is a [gnome](../races/gnome.md) [wizard](../classes/wizard.md) and a member of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). He can be found in the [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md) in [Act Three](../quests/acts/act-three.md).[1]
+**Fist Reynash** is a [gnome](../races/gnome.md) [wizard](../classes/wizard.md) and a member of the [Flaming Fist](../lore/flaming-fist.md). He can be found in the [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md) in [Act Three](../quests/acts/act-three.md).[1]
 
 > “ I'm no thief! I - I was going to pay it back. Eventually. „
 
@@ -259,7 +259,7 @@ Male
 
 ### Act Three
 
-Upon first time entering the barracks, the party finds Reynash trying to pick the lock on [Manip Bakshi's](https://bg3.wiki/wiki/Bakshi) chest of belongings. Bakshi himself, as well as the other Flaming Fist, [Fist Debin](https://bg3.wiki/wiki/Debin) and [Fist Oriona](https://bg3.wiki/wiki/Oriona), are sleeping soundly in their beds. Reynash tries to shoo the party away, and further dialogue with him varies depending on whether the player character has succeeded a passive DC 10 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) to notice a lockpick in his hands.
+Upon first time entering the barracks, the party finds Reynash trying to pick the lock on [Manip Bakshi's](bakshi.md) chest of belongings. Bakshi himself, as well as the other Flaming Fist, [Fist Debin](debin.md) and [Fist Oriona](oriona.md), are sleeping soundly in their beds. Reynash tries to shoo the party away, and further dialogue with him varies depending on whether the player character has succeeded a passive DC 10 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) to notice a lockpick in his hands.
 
 ### Possible outcomes and companion approval
 
@@ -280,7 +280,7 @@ In further dialogue, the player character may expose Reynash to other guards sle
     - Go ahead. I'll tell them you're funding a ferry ticket with their stolen belongings.
   - [OATHBREAKER] [PERSUASION] I can't go yet, I'm waiting on your explanation. Why were you stealing? (DC 10) *(If lockpick noticed)*
 
-If the party prefer to find out first the reason of Reynash’s thievery, they can try to [Persuade](../core-rules/skills/persuasion.md) him or [read his mind](../spells/level-2/detect-thoughts.md). Both options lead him to explain that he needs gold to desert the order ranks and take a ferry to return home, since he does not feel fit to be a soldier. Given that he is still present after a Long Rest and turns hostile if the [Steel Watch](https://bg3.wiki/wiki/Steel_Watcher_(creature)) is destroyed, however, the veracity of this statement is dubious.
+If the party prefer to find out first the reason of Reynash’s thievery, they can try to [Persuade](../core-rules/skills/persuasion.md) him or [read his mind](../spells/level-2/detect-thoughts.md). Both options lead him to explain that he needs gold to desert the order ranks and take a ferry to return home, since he does not feel fit to be a soldier. Given that he is still present after a Long Rest and turns hostile if the [Steel Watch](steel-watcher-creature.md) is destroyed, however, the veracity of this statement is dubious.
 
 Afterwards, the player character might choose to reason with Reynash, blackmail him or simply give him the needed sum of money.[3]
 
@@ -308,9 +308,9 @@ The hidden stash whose location Reynash may reveal can also be found without his
 
 - [Carnelian Ring](../equipment/rings/carnelian-ring.md)
 - [Dagger +1](../equipment/weapons/dagger-plus-1.md)
-- [Music Box](https://bg3.wiki/wiki/Music_Box)
-- [Scroll of Tasha's Hideous Laughter](https://bg3.wiki/wiki/Scroll_of_Tasha's_Hideous_Laughter)
-- [Stashed Note](https://bg3.wiki/wiki/Stashed_Note)
+- [Music Box](../items/other/music-box.md)
+- [Scroll of Tasha's Hideous Laughter](../items/consumables/scroll-of-tashas-hideous-laughter.md)
+- [Stashed Note](../items/books/stashed-note.md)
 
 ### Inspiration
 
@@ -394,6 +394,6 @@ Alter time around up to 6 enemies to Slow them. They won't get far, they can't d
 
 ## Notes and references
 
-1. ↑ Reynash is one of the few gnome members of the Flaming Fist that might be encountered in the game, along with [Edenosa](edenosa.md) in [Lower City](../locations/lower-city.md), and [Helena](https://bg3.wiki/wiki/Helena) and [Gretta](https://bg3.wiki/wiki/Gretta) in [Act Two](../quests/acts/act-two.md).
+1. ↑ Reynash is one of the few gnome members of the Flaming Fist that might be encountered in the game, along with [Edenosa](edenosa.md) in [Lower City](../locations/lower-city.md), and [Helena](helena.md) and [Gretta](gretta.md) in [Act Two](../quests/acts/act-two.md).
 2. ↑ 2.0 2.1 Dialogue file: [Act3/Wyrm/WYR_WyrmRock_BarracksGuard_003](https://dialog.moxifer.com/dialog/Act3/Wyrm/WYR_WyrmRock_BarracksGuard_003.html)
 3. ↑ If given gold to escape the city, Reynash tells the party afterwards that they are always welcome in [Cloakwood](https://forgottenrealms.fandom.com/wiki/Cloakwood). Hence, this possibly might be his homeland.

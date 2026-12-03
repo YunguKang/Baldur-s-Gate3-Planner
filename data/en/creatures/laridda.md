@@ -39,29 +39,29 @@ Female
 
 ### Faction
 
-[Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand)
+[Clan Ironhand](../lore/clan-ironhand.md)
 
 ### Family
 
-[Philomeen](https://bg3.wiki/wiki/Philomeen) (ex-partner)
+[Philomeen](philomeen.md) (ex-partner)
 
 ### Hometown
 
-[Underdark](https://bg3.wiki/wiki/Underdark)
+[Underdark](../locations/underdark.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -119,11 +119,11 @@ Female
 
 ## Features
 
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Explorer Difficulty Stats
 
@@ -173,11 +173,11 @@ Female
 
 ## Features
 
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Tactician Difficulty Stats
 
@@ -227,11 +227,11 @@ Female
 
 ## Features
 
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -251,7 +251,7 @@ Female
 
 `UND_Duergar_GnomeSlave`
 
-**Apprentice Laridda** is an enslaved [deep gnome](https://bg3.wiki/wiki/Deep_gnome) who is forced to dig out [Nere](https://bg3.wiki/wiki/Nere) from the collapsed rubble in the [Grymforge](https://bg3.wiki/wiki/Grymforge).
+**Apprentice Laridda** is an enslaved [deep gnome](https://bg3.wiki/wiki/Deep_gnome) who is forced to dig out [Nere](nere.md) from the collapsed rubble in the [Grymforge](../locations/grymforge.md).
 
 > “ I'd tell you to stay safe out there, but I don't think that's an option. „
 
@@ -261,9 +261,9 @@ Female
 
 ### Act One
 
-Laridda converses with [Lunkbug](https://bg3.wiki/wiki/Lunkbug) as they toil away, clearing the debris. If the party pass a check, from several options, they can eavesdrop and learn about [Philomeen](https://bg3.wiki/wiki/Philomeen) and [Runepowder](https://bg3.wiki/wiki/Runepowder).
+Laridda converses with [Lunkbug](lunkbug.md) as they toil away, clearing the debris. If the party pass a check, from several options, they can eavesdrop and learn about [Philomeen](philomeen.md) and [Runepowder](../items/consumables/runepowder.md).
 
-If Laridda survives Grymforge, she travels alongside [Lunkbug](https://bg3.wiki/wiki/Lunkbug), [Beldron](https://bg3.wiki/wiki/Beldron), and [Thulla](https://bg3.wiki/wiki/Thulla) to [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) at X: 87 Y: -95.
+If Laridda survives Grymforge, she travels alongside [Lunkbug](lunkbug.md), [Beldron](beldron.md), and [Thulla](thulla.md) to [Ebonlake Grotto](../locations/ebonlake-grotto.md) at X: 87 Y: -95.
 
 ## Laridda (Act Three)
 
@@ -293,16 +293,16 @@ If Laridda survives Grymforge, she travels alongside [Lunkbug](https://bg3.wiki/
 
 `WYR_Ironhand_Worker`
 
-If the Ironhand Gnomes are freed from [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), Laridda joins them in [Angleiron's Cellar](https://bg3.wiki/wiki/Angleiron%27s_Cellar). She and [Nimble](https://bg3.wiki/wiki/Nimble) sabotage the [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher) and [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) checkpoint with a [Flashblinder](https://bg3.wiki/wiki/Flashblinder), should the party pick a fight with the soldiers. She can be asked about her relationship with Philomeen, to which she seems disheartened by the rejection, but also ready to turn the page.
+If the Ironhand Gnomes are freed from [Moonrise Towers](../locations/moonrise-towers.md), Laridda joins them in [Angleiron's Cellar](../locations/rivington-general.md). She and [Nimble](nimble.md) sabotage the [Steel Watcher](../races/steel-watcher.md) and [Flaming Fist](../lore/flaming-fist.md) checkpoint with a [Flashblinder](../items/consumables/flashblinder.md), should the party pick a fight with the soldiers. She can be asked about her relationship with Philomeen, to which she seems disheartened by the rejection, but also ready to turn the page.
 
 ## Related literature
 
-- [Slaver's Inventory](https://bg3.wiki/wiki/Slaver%27s_Inventory)
+- [Slaver's Inventory](../items/books/slavers-inventory.md)
 
 ## Related quests
 
-- [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands)
-- [Deal with the Gnomes](https://bg3.wiki/wiki/Deal_with_the_Gnomes)
-- [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere%27s_Head)
-- [Free True Soul Nere](https://bg3.wiki/wiki/Free_True_Soul_Nere)
-- [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes)
+- [Avenge the Ironhands](../quests/avenge-the-ironhands.md)
+- [Deal with the Gnomes](../quests/deal-with-the-gnomes.md)
+- [Deliver Nere's Head](../quests/deliver-neres-head.md)
+- [Free True Soul Nere](../quests/free-true-soul-nere.md)
+- [Save the Grymforge Gnomes](../quests/save-the-grymforge-gnomes.md)

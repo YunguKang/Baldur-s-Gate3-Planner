@@ -38,25 +38,25 @@ Female
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -114,8 +114,8 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -169,8 +169,8 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -224,8 +224,8 @@ Female
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -249,7 +249,7 @@ Female
 
 `HAV_Survivor`
 
-**Harper Lassandra** leads a small group of [Harpers](https://bg3.wiki/wiki/Harpers) on patrol to the hill east of [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) during [Act Two](https://bg3.wiki/wiki/Act_Two).[1][2]
+**Harper Lassandra** leads a small group of [Harpers](../lore/harpers.md) on patrol to the hill east of [Last Light Inn](../locations/last-light-inn.md) during [Act Two](../quests/acts/act-two.md).[1][2]
 
 > “ 'Last Light', indeed. Savour it while you can. „
 
@@ -259,23 +259,23 @@ Female
 
 ### Act Two
 
-Lassandra can be encountered near the entrance to the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) from the [Grymforge](https://bg3.wiki/wiki/Grymforge) lift as part of a Harper expedition, which consists of herself, [Karrow](https://bg3.wiki/wiki/Karrow), [Meygan](https://bg3.wiki/wiki/Meygan), and [Yonas](https://bg3.wiki/wiki/Yonas). Lassandra orders Yonas to move in, but is quickly ambushed and corrupted by a [Shadow](https://bg3.wiki/wiki/Shadow). If intervening and saving her, Lassandra thanks the party and marks a safe location on their map, known as [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). Saving all the harpers (except Yonas) grants the [Not Another Soul](https://bg3.wiki/wiki/Folk_Hero#Not_Another_Soul) inspiration to party members with the [Folk Hero](https://bg3.wiki/wiki/Folk_Hero) background.
+Lassandra can be encountered near the entrance to the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) from the [Grymforge](../locations/grymforge.md) lift as part of a Harper expedition, which consists of herself, [Karrow](karrow.md), [Meygan](meygan.md), and [Yonas](yonas.md). Lassandra orders Yonas to move in, but is quickly ambushed and corrupted by a [Shadow](../races/shadow.md). If intervening and saving her, Lassandra thanks the party and marks a safe location on their map, known as [Last Light Inn](../locations/last-light-inn.md). Saving all the harpers (except Yonas) grants the [Not Another Soul](../backgrounds/folk-hero.md) inspiration to party members with the [Folk Hero](../backgrounds/folk-hero.md) background.
 
 #### Last Light Inn
 
-At Last Light Inn, [Elifer](https://bg3.wiki/wiki/Elifer) remains distrustful of the party despite Lassandra's attempts to vouch for them. She then remains idle near the entrance to the inn, watching over the bridge from the barricades.
+At Last Light Inn, [Elifer](elifer.md) remains distrustful of the party despite Lassandra's attempts to vouch for them. She then remains idle near the entrance to the inn, watching over the bridge from the barricades.
 
-After speaking with [Jaheira](https://bg3.wiki/wiki/Jaheira) inside the inn, Lassandra moves to the bridge in front of the Last Light Inn with [Branthos](https://bg3.wiki/wiki/Branthos), [Elindale](https://bg3.wiki/wiki/Elindale), [Manus](https://bg3.wiki/wiki/Manus), and [Skywin](https://bg3.wiki/wiki/Skywin). They wait for the party so they can intercept and [ambush](https://bg3.wiki/wiki/Follow_the_Convoy) a nearby absolutist convoy and acquire their [source of protection](https://bg3.wiki/wiki/Seek_Protection_from_the_Shadow_Curse) against the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse). Accepting the mission causes Lassandra and her squad of Harpers casting [Light](https://bg3.wiki/wiki/Light) on their weapons and head toward the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield), where they lay in wait for the [Absolutist](https://bg3.wiki/wiki/Absolute) convoy. The party can go with the group immediately or catch up with them later, as the ambush site is marked on their map.
+After speaking with [Jaheira](jaheira.md) inside the inn, Lassandra moves to the bridge in front of the Last Light Inn with [Branthos](branthos.md), [Elindale](elindale.md), [Manus](manus.md), and [Skywin](skywin.md). They wait for the party so they can intercept and [ambush](../quests/follow-the-convoy.md) a nearby absolutist convoy and acquire their [source of protection](../quests/seek-protection-from-the-shadow-curse.md) against the [Shadow Curse](../lore/shadow-curse.md). Accepting the mission causes Lassandra and her squad of Harpers casting [Light](../spells/level-0/light.md) on their weapons and head toward the [Ruined Battlefield](../locations/ruined-battlefield.md), where they lay in wait for the [Absolutist](../unsorted/absolute.md) convoy. The party can go with the group immediately or catch up with them later, as the ambush site is marked on their map.
 
-If the party speak with [Isobel](https://bg3.wiki/wiki/Isobel) and triggering the fight with [Marcus](https://bg3.wiki/wiki/Marcus_Falgor), Lassandra will have already moved to the bridge, out of reach of the battle. If Isobel is not saved, Lassandra turns into a [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)) and is found at a rocky ledge near the docks.
+If the party speak with [Isobel](isobel.md) and triggering the fight with [Marcus](marcus-falgor.md), Lassandra will have already moved to the bridge, out of reach of the battle. If Isobel is not saved, Lassandra turns into a [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md) and is found at a rocky ledge near the docks.
 
 #### Ambush
 
-Lassandra, along with Harpers Skywin, Elindale, Branthos, and Manus wait in a run-down shack at the Ruined Battlefield.[3] Approaching the ambush site starts the cut-scene, with Lassandra telling the party to hide and to be ready to send the signal, before spawning the encounter. Once [Kar'niss'](https://bg3.wiki/wiki/Kar%27niss) convoy arrives, the party can attack immediately or hang back. If they choose to stay hidden and keep watching, Kar'niss kills [Vez](https://bg3.wiki/wiki/Vez). From there, the party can either signal the Harpers or wait as they start the encounter themselves. After the fight, a [Moonlantern](https://bg3.wiki/wiki/Moonlantern) can be found on the drider's corpse.
+Lassandra, along with Harpers Skywin, Elindale, Branthos, and Manus wait in a run-down shack at the Ruined Battlefield.[3] Approaching the ambush site starts the cut-scene, with Lassandra telling the party to hide and to be ready to send the signal, before spawning the encounter. Once [Kar'niss'](karniss.md) convoy arrives, the party can attack immediately or hang back. If they choose to stay hidden and keep watching, Kar'niss kills [Vez](vez.md). From there, the party can either signal the Harpers or wait as they start the encounter themselves. After the fight, a [Moonlantern](../equipment/weapons/moonlantern.md) can be found on the drider's corpse.
 
-Alternatively, the party can convince Kar'niss to relinquish the Moonlantern and consign the convoy members to their fate as [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)). Either way, Elindale and his squad then depart amiably and return to Last Light Inn.
+Alternatively, the party can convince Kar'niss to relinquish the Moonlantern and consign the convoy members to their fate as [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md). Either way, Elindale and his squad then depart amiably and return to Last Light Inn.
 
-Reaching the Shadow-Cursed Lands through the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) starts [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy) instead. The party can turn on the convoy and help the Harpers, or protect the convoy to [continue their cover](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers) as a True Soul. Lassandra is absent from this ambush, as she has yet to be rescued from her expedition.
+Reaching the Shadow-Cursed Lands through the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) starts [Follow the Convoy](../quests/follow-the-convoy.md) instead. The party can turn on the convoy and help the Harpers, or protect the convoy to [continue their cover](../quests/infiltrate-moonrise-towers.md) as a True Soul. Lassandra is absent from this ambush, as she has yet to be rescued from her expedition.
 
 No matter the resolution, if the party continue to Last Light Inn, they can observe Lassandra returning to the sanctuary with Karrow and Meygan.
 
@@ -285,19 +285,19 @@ Once the ambush is over, Lassandra and her first group move to a rocky ledge nea
 
 #### Assault Moonrise Towers
 
-Lassandra, along with Meygan, [Mijah](https://bg3.wiki/wiki/Mijah), and Karrow do not join the assault against [Absolute](https://bg3.wiki/wiki/Absolute) forces. She remains at the Last Light Inn to patrol its outskirts, before completely disappearing once [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) is defeated.
+Lassandra, along with Meygan, [Mijah](mijah.md), and Karrow do not join the assault against [Absolute](../unsorted/absolute.md) forces. She remains at the Last Light Inn to patrol its outskirts, before completely disappearing once [Ketheric Thorm](ketheric-thorm.md) is defeated.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Handaxe +1](https://bg3.wiki/wiki/Handaxe_%2B1)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Handaxe +1](../equipment/weapons/handaxe-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Off-Hand Attack (Melee)](https://bg3.wiki/wiki/Off-Hand_Attack_(Melee)) (Bonus Action) – [Torch](https://bg3.wiki/wiki/Torch)
+[Off-Hand Attack (Melee)](../features/actions/off-hand-attack-melee.md) (Bonus Action) – [Torch](../equipment/weapons/torch.md)
 
 Make a melee attack with your off-hand weapon.
 
@@ -307,36 +307,36 @@ Make a melee attack with your off-hand weapon.
 
 #### Shadow Ambush
 
-- [Harper Karrow](https://bg3.wiki/wiki/Karrow)
-- [Harper Meygan](https://bg3.wiki/wiki/Meygan)
+- [Harper Karrow](karrow.md)
+- [Harper Meygan](meygan.md)
 
 #### Ambush the Convoy
 
-- [Harper Branthos](https://bg3.wiki/wiki/Branthos)
-- [Harper Elindale](https://bg3.wiki/wiki/Elindale)
-- [Harper Manus](https://bg3.wiki/wiki/Manus)
-- [Harper Skywin](https://bg3.wiki/wiki/Skywin)
+- [Harper Branthos](branthos.md)
+- [Harper Elindale](elindale.md)
+- [Harper Manus](manus.md)
+- [Harper Skywin](skywin.md)
 
 [4]
 
 ### Loot
 
-- [Cloak](https://bg3.wiki/wiki/Cloak)[5]
-- [Handaxe +1](https://bg3.wiki/wiki/Handaxe_%2B1)
-- [Parchment (Last Light Inn)](https://bg3.wiki/wiki/Parchment_(Last_Light_Inn))
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)[6]
-- [Torch](https://bg3.wiki/wiki/Torch)
+- [Cloak](../equipment/cloaks/cloak.md)[5]
+- [Handaxe +1](../equipment/weapons/handaxe-plus-1.md)
+- [Parchment (Last Light Inn)](../items/books/parchment-last-light-inn.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)[6]
+- [Torch](../equipment/weapons/torch.md)
 
 ## Related quests
 
-- [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy)
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
-- [Seek Protection from the Shadow Curse](https://bg3.wiki/wiki/Seek_Protection_from_the_Shadow_Curse)
+- [Follow the Convoy](../quests/follow-the-convoy.md)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
+- [Seek Protection from the Shadow Curse](../quests/seek-protection-from-the-shadow-curse.md)
 
 ## Speak with Dead
 
-Lassandra's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Lassandra's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [7]
 
@@ -361,10 +361,10 @@ Lassandra's corpse can be communed with using [Speak with Dead](https://bg3.wiki
 
 ## Notes and references
 
-1. ↑ Lassandra, much like Karrow, Meygan, and Yonas, are the only level 5 Harpers in [Act Two](https://bg3.wiki/wiki/Act_Two). All the other Harpers in the Last Light Inn are level 6, except for Jaheira, who is level 8. It is possible to have Lassandra, Karrow and Meygan "level up" to level 6 by using fast travel to a waypoint in the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail), for example Rosymorn Monastery.
-2. ↑ Harper [Leysin](https://bg3.wiki/wiki/Leysin) is an almost-exact physical copy of Lassandra, with the same appearance and outfit, save for having blond hair and different a different stat block.
-3. ↑ If [Branthos](https://bg3.wiki/wiki/Branthos) is killed during the convoy's ambush, Lassandra - if present - can take the lead in talking to the player character instead and conclude the quest.
-4. ↑ As of [Patch 8](https://bg3.wiki/wiki/Patch_8), despite having [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), Lassandra is not able to attack twice during her turns.
-5. ↑ Lassandra wears a unique cosmetic cape that is likewise inaccessible to a player character. The [Cloak](https://bg3.wiki/wiki/Cloak) that she drops has different visuals from the one she uses. She also wears a metal circlet on her head that is visually distinct from other usable [headwear](https://bg3.wiki/wiki/Headwear), and is inaccessible to the party.
-6. ↑ Lassandra wears a set of armor identical to the [Scale Mail +2](https://bg3.wiki/wiki/Scale_Mail_%2B2) or [Yuan-Ti Scale Mail](https://bg3.wiki/wiki/Yuan-Ti_Scale_Mail) armor set, but with a combination of colors inaccessible to a player character. She has a [Harp-Shaped Pin](https://bg3.wiki/wiki/Harp-Shaped_Pin) pinned on her chest.
+1. ↑ Lassandra, much like Karrow, Meygan, and Yonas, are the only level 5 Harpers in [Act Two](../quests/acts/act-two.md). All the other Harpers in the Last Light Inn are level 6, except for Jaheira, who is level 8. It is possible to have Lassandra, Karrow and Meygan "level up" to level 6 by using fast travel to a waypoint in the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md), for example Rosymorn Monastery.
+2. ↑ Harper [Leysin](leysin.md) is an almost-exact physical copy of Lassandra, with the same appearance and outfit, save for having blond hair and different a different stat block.
+3. ↑ If [Branthos](branthos.md) is killed during the convoy's ambush, Lassandra - if present - can take the lead in talking to the player character instead and conclude the quest.
+4. ↑ As of [Patch 8](../meta/patch-notes-patch-8.md), despite having [Extra Attack](../features/passive/extra-attack.md), Lassandra is not able to attack twice during her turns.
+5. ↑ Lassandra wears a unique cosmetic cape that is likewise inaccessible to a player character. The [Cloak](../equipment/cloaks/cloak.md) that she drops has different visuals from the one she uses. She also wears a metal circlet on her head that is visually distinct from other usable [headwear](../equipment/other/headwear.md), and is inaccessible to the party.
+6. ↑ Lassandra wears a set of armor identical to the [Scale Mail +2](../equipment/armour/scale-mail-plus-2.md) or [Yuan-Ti Scale Mail](../equipment/armour/yuan-ti-scale-mail.md) armor set, but with a combination of colors inaccessible to a player character. She has a [Harp-Shaped Pin](../items/other/harp-shaped-pin.md) pinned on her chest.
 7. ↑ Dialogue file: [Act2/Shadowland/SCL_HarperScouts_Dead_HarperScout_000](https://dialog.moxifer.com/dialog/Act2/Shadowland/SCL_HarperScouts_Dead_HarperScout_000.html)

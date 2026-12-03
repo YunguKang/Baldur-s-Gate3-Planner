@@ -25,21 +25,21 @@ wiki_categories:
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Monstrosity](https://bg3.wiki/wiki/Monstrosity)
+[Monstrosity](monstrosity.md)
 
 ### Race
 
-[Doppelganger](https://bg3.wiki/wiki/Doppelganger)
+[Doppelganger](../races/doppelganger.md)
 
 - Balanced
 - Explorer
@@ -97,9 +97,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -153,9 +153,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -209,10 +209,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Mindreader**](https://bg3.wiki/wiki/Mindreader)Ranged attacks have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against this creature.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Mindreader**](../features/passive/mindreader.md)Ranged attacks have [Disadvantage](../core-rules/advantage.md) against this creature.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -258,7 +258,7 @@ wiki_categories:
 
 `BGO_Supplies_Poor`
 
-**Ryland** is a [doppelganger](https://bg3.wiki/wiki/Doppelganger) assuming a human appearance found in [Act Three](https://bg3.wiki/wiki/Act_Three). Ryland and [Keren](https://bg3.wiki/wiki/Keren) are ostensibly animal tamers for the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days), but secretly serve [Orin](https://bg3.wiki/wiki/Orin) and the [Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute).
+**Ryland** is a [doppelganger](../races/doppelganger.md) assuming a human appearance found in [Act Three](../quests/acts/act-three.md). Ryland and [Keren](keren.md) are ostensibly animal tamers for the [Circus of the Last Days](../locations/circus-of-the-last-days.md), but secretly serve [Orin](orin.md) and the [Cult of the Absolute](../unsorted/absolute.md).
 
 > “ Don't get too close - beasties are hungry, and you look like food. „
 
@@ -266,23 +266,23 @@ wiki_categories:
 
 ## Interactions
 
-Ryland is standing beside [Crimson's](https://bg3.wiki/wiki/Crimson) cage in the Circus of the Last Days, at X: -52 Y: -32. When the [Dribbles](https://bg3.wiki/wiki/Dribbles) impersonator signals the ambush to start (or combat with it otherwise begins), Ryland and Keren attempt to unlock the cages holding Crimson and [Shadow-Whiskers](https://bg3.wiki/wiki/Shadow-Whiskers), unless they were were previously freed or pacified. After the cages are open, they use [Morphic Ambush](https://bg3.wiki/wiki/Morphic_Ambush) and revert to their native doppelganger forms.
+Ryland is standing beside [Crimson's](crimson.md) cage in the Circus of the Last Days, at X: -52 Y: -32. When the [Dribbles](dribbles.md) impersonator signals the ambush to start (or combat with it otherwise begins), Ryland and Keren attempt to unlock the cages holding Crimson and [Shadow-Whiskers](shadow-whiskers.md), unless they were were previously freed or pacified. After the cages are open, they use [Morphic Ambush](../features/actions/morphic-ambush.md) and revert to their native doppelganger forms.
 
-Tampering with the cages, including unlocking and opening them, turns Keren, Dribbles and Ryland [Temporarily Hostile](https://bg3.wiki/wiki/Temporarily_Hostile) if detected.
+Tampering with the cages, including unlocking and opening them, turns Keren, Dribbles and Ryland [Temporarily Hostile](../conditions/temporarily-hostile.md) if detected.
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [War Pick](https://bg3.wiki/wiki/War_Pick)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [War Pick](../equipment/weapons/war-pick.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Morphic Ambush](https://bg3.wiki/wiki/Morphic_Ambush) (Bonus Action)
+[Morphic Ambush](../features/actions/morphic-ambush.md) (Bonus Action)
 
-Undergo a shocking transformation to startle your foes. Successfully [Ambushed](https://bg3.wiki/wiki/Ambushed) entities are more susceptible to your attacks.
+Undergo a shocking transformation to startle your foes. Successfully [Ambushed](../conditions/ambushed.md) entities are more susceptible to your attacks.
 
 - Range: Self
 - AoE: 4 m (13 ft) Radius
@@ -290,19 +290,19 @@ Undergo a shocking transformation to startle your foes. Successfully [Ambushed](
 
 After transforming, they will then use:
 
-[Slam](https://bg3.wiki/wiki/Slam_(Doppelganger)) (Action)
+[Slam](../features/actions/slam-doppelganger.md) (Action)
 
 Hit a target with your bare fists.
 
 - Melee: 1.5 m (5 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) (Action)
+[Multiattack](../features/actions/multiattack-doppelganger.md) (Action)
 
-Descend on an [Ambushed](https://bg3.wiki/wiki/Ambushed) creature to eviscerate it with your doppleganger claws.
+Descend on an [Ambushed](../conditions/ambushed.md) creature to eviscerate it with your doppleganger claws.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
 ### Notable loot
 
-- [Beast Cage Key](https://bg3.wiki/wiki/Beast_Cage_Key)
+- [Beast Cage Key](../items/other/beast-cage-key.md)

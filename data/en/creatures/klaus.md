@@ -267,7 +267,7 @@ Assistant Sniffer
 
 `WYR_Circus_GenericPerformer`
 
-**Klaus** is a [wood elf](../races/elf.md) at the [Circus of the Last Days](../locations/circus-of-the-last-days.md). Along with [Benji](https://bg3.wiki/wiki/Benji), he is tasked with sniffing people out. If Benji smells blood, they do not allow entrance to the circus.
+**Klaus** is a [wood elf](../races/elf.md) at the [Circus of the Last Days](../locations/circus-of-the-last-days.md). Along with [Benji](benji.md), he is tasked with sniffing people out. If Benji smells blood, they do not allow entrance to the circus.
 
 > “ Welcome to the Circus of the Last Days - have fun, and be sure to catch the star of the show, Dribbles the Clown! „
 
@@ -277,7 +277,7 @@ Assistant Sniffer
 
 ### Act Three
 
-Klaus is with his tamed ghoul, [Benji](https://bg3.wiki/wiki/Benji), at the entrance to the Circus of the Last Days at X: 22 Y: -75.
+Klaus is with his tamed ghoul, [Benji](benji.md), at the entrance to the Circus of the Last Days at X: 22 Y: -75.
 
 One of the following dialogue options grants access to the circus.[1]
 

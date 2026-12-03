@@ -36,25 +36,25 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ### Family
 
-[Buthir](https://bg3.wiki/wiki/Buthir) (partner)
+[Buthir](buthir.md) (partner)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Bugbear](https://bg3.wiki/wiki/Bugbear)
+[Bugbear](../races/bugbear.md)
 
 - Balanced
 - Explorer
@@ -112,10 +112,10 @@ Male
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -169,10 +169,10 @@ Male
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -226,11 +226,11 @@ Male
 
 ## Features
 
-- [**Brute**](https://bg3.wiki/wiki/Brute)Deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) when attacking with a melee weapon.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Savage Attacker**](https://bg3.wiki/wiki/Savage_Attacker)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Brute**](../features/passive/brute.md)Deals an extra 1d8 [Physical](../core-rules/damage.md) when attacking with a melee weapon.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Savage Attacker**](../features/passive/savage-attacker.md)When making melee weapon attacks, you roll your damage dice twice and use the highest result.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -254,7 +254,7 @@ Male
 
 `GOB_Goblin_Generic`
 
-**Grukkoh** is a bugbear in [Act One](https://bg3.wiki/wiki/Act_One). He can be found in the [Forest](https://bg3.wiki/wiki/Forest), north of the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village) with his companion [Buthir](https://bg3.wiki/wiki/Buthir).
+**Grukkoh** is a bugbear in [Act One](../quests/acts/act-one.md). He can be found in the [Forest](../locations/forest.md), north of the [Blighted Village](../meta/blighted-village.md) with his companion [Buthir](buthir.md).
 
 > “ Puny?! I am strong! I am virile! I am - „
 
@@ -274,44 +274,44 @@ Grukkoh is in a barn next to the Blighted Village, where he and Buthir enjoy a p
   - You were making a lot of noise - I wanted to join the fun.
   - *Back away slowly.*
   - [BARBARIAN] [INTIMIDATION] **I'M LAUGHING AT YOUR PUNY RUTTING.** (DC 15)
-  - [BARD] [PERSUASION] Do carry on. There's bookshops in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) that'd pay well for this kind of smut. (DC 15)
+  - [BARD] [PERSUASION] Do carry on. There's bookshops in [Baldur's Gate](../locations/baldurs-gate.md) that'd pay well for this kind of smut. (DC 15)
   - *Attack the couple.*
 
-All options start combat unless the party passes an [Intimidation](https://bg3.wiki/wiki/Intimidation) check as a [Barbarian](https://bg3.wiki/wiki/Barbarian) or a [Persuasion](https://bg3.wiki/wiki/Persuasion) check as a [Bard](https://bg3.wiki/wiki/Bard).[2]
+All options start combat unless the party passes an [Intimidation](../core-rules/skills/intimidation.md) check as a [Barbarian](../classes/barbarian.md) or a [Persuasion](../core-rules/skills/persuasion.md) check as a [Bard](../classes/bard.md).[2]
 
 ## Companion approval
 
 - The player character opens the door after a party member warns them not to. +1 -1 -1 -1
-- The player character fulfills [Astarion's](https://bg3.wiki/wiki/Astarion) request to open the door instead. +5 -1 -1
+- The player character fulfills [Astarion's](astarion.md) request to open the door instead. +5 -1 -1
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Morningstar](https://bg3.wiki/wiki/Morningstar)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Morningstar](../equipment/weapons/morningstar.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Throw](https://bg3.wiki/wiki/Throw) (Action) – [Javelin](https://bg3.wiki/wiki/Javelin)
+[Throw](../features/actions/throw.md) (Action) – [Javelin](../equipment/weapons/javelin.md)
 
 Throw a character or item from the world or your inventory.
 
-Your [Strength](https://bg3.wiki/wiki/Strength) affects how much weight you can throw. Heavier items deal more damage.
+Your [Strength](../core-rules/abilities/strength.md) affects how much weight you can throw. Heavier items deal more damage.
 
-The damage of weapons with the [thrown](https://bg3.wiki/wiki/Thrown) property is the same as the weapon's melee damage.
+The damage of weapons with the [thrown](../equipment/weapon-properties/thrown.md) property is the same as the weapon's melee damage.
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Javelin](https://bg3.wiki/wiki/Javelin) - 2x (if unused)
-- [Morningstar](https://bg3.wiki/wiki/Morningstar)
+- [Javelin](../equipment/weapons/javelin.md) - 2x (if unused)
+- [Morningstar](../equipment/weapons/morningstar.md)
 
 ## Speak with Dead
 
-Grukkoh can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Grukkoh can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [3]
 
@@ -333,7 +333,7 @@ Grukkoh can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak
 
 - Where did you come from?
   -
-    - **Grukkoh**: Hills... then... [Moonrise](https://bg3.wiki/wiki/Moonrise_Towers)...
+    - **Grukkoh**: Hills... then... [Moonrise](../locations/moonrise-towers.md)...
 
 - What were you doing in the village?
   -

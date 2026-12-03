@@ -121,8 +121,8 @@ Male
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
-- [**Domain Spells**](https://bg3.wiki/wiki/Domain_Spells)You gain spells from your domain. They are Always Prepared.
-- [**Elven Weapon Training**](https://bg3.wiki/wiki/Elven_Weapon_Training)You have [Proficiency](../core-rules/proficiency.md) with [Longswords](../equipment/other/longswords.md), [Shortswords](../equipment/other/shortswords.md), [Longbows](../equipment/other/longbows.md), and [Shortbows](../equipment/other/shortbows.md).
+- [**Domain Spells**](../features/passive/domain-spells.md)You gain spells from your domain. They are Always Prepared.
+- [**Elven Weapon Training**](../features/passive/elven-weapon-training.md)You have [Proficiency](../core-rules/proficiency.md) with [Longswords](../equipment/other/longswords.md), [Shortswords](../equipment/other/shortswords.md), [Longbows](../equipment/other/longbows.md), and [Shortbows](../equipment/other/shortbows.md).
 - [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 - [**Warding Flare**](../features/passive/warding-flare.md)Shield yourself with divine light. Use your [Reaction](../core-rules/resources.md) to impose [Disadvantage](../core-rules/advantage.md) on an attacker, possibly causing their attack to miss.

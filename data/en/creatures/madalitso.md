@@ -34,21 +34,21 @@ Male
 
 ### Family
 
-[Nafula](https://bg3.wiki/wiki/Nafula) (daughter)
+[Nafula](nafula.md) (daughter)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -102,7 +102,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -152,7 +152,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -202,7 +202,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -226,7 +226,7 @@ Male
 
 `BG_Commonedr_Poor`
 
-**Madalitso** is a human patron of the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Madalitso** is a human patron of the [Blushing Mermaid](../locations/the-blushing-mermaid.md) in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ The Nielsen boy is a lovely chap - good family stock too. This marriage is for the best, you'll see. „
 
@@ -236,7 +236,7 @@ Male
 
 ### Act Three
 
-Madalitso can be found convincing his daughter, [Nafula](https://bg3.wiki/wiki/Nafula), to meet with the Nielsens' son for marriage because creditors are clawing at their door. Nafula insists that she is already happy with Sasha, the peddler's daughter.
+Madalitso can be found convincing his daughter, [Nafula](nafula.md), to meet with the Nielsens' son for marriage because creditors are clawing at their door. Nafula insists that she is already happy with Sasha, the peddler's daughter.
 
 ## Idle banter
 

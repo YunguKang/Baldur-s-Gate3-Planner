@@ -40,25 +40,25 @@ Female
 
 ### Faction
 
-[Clan Ironhand](https://bg3.wiki/wiki/Clan_Ironhand)
+[Clan Ironhand](../lore/clan-ironhand.md)
 
 ### Family
 
-[Laridda](https://bg3.wiki/wiki/Laridda) (ex-partner)
+[Laridda](laridda.md) (ex-partner)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -114,11 +114,11 @@ Female
 
 ## Features
 
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
-- [**Stone Camouflage**](https://bg3.wiki/wiki/Stone_Camouflage)You have [Advantage](https://bg3.wiki/wiki/Advantage) on [Stealth](https://bg3.wiki/wiki/Stealth) checks.
-- [**Superior Darkvision**](https://bg3.wiki/wiki/Superior_Darkvision)Can see in the dark up to 24 m (80 ft).
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
+- [**Stone Camouflage**](../features/passive/stone-camouflage.md)You have [Advantage](../core-rules/advantage.md) on [Stealth](../core-rules/skills/stealth.md) checks.
+- [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 
 ## Technical
 
@@ -134,7 +134,7 @@ Female
 
 `GLO_HiddenGnome`
 
-**Philomeen** is a [Deep Gnome](https://bg3.wiki/wiki/Deep_Gnome) in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). She can give the party a [Runepowder Vial](https://bg3.wiki/wiki/Runepowder_Vial).
+**Philomeen** is a [Deep Gnome](../races/gnome.md) in [Baldur's Gate 3](../meta/baldurs-gate-3.md). She can give the party a [Runepowder Vial](../items/consumables/runepowder-vial.md).
 
 > “ Hold it. I swear to Ironhand, one more step and I blow us to chunks! „
 
@@ -144,9 +144,9 @@ Female
 
 ### Act One
 
-[Brithvar](https://bg3.wiki/wiki/Brithvar) mentions that a deep gnome fled with some smokepowder. This gnome is Philomeen, who was fed up with the Duergar's cruelty towards her and her people. She managed to escape taking a [Runepowder Barrel](https://bg3.wiki/wiki/Runepowder_Barrel) with her, and hid.
+[Brithvar](brithvar.md) mentions that a deep gnome fled with some smokepowder. This gnome is Philomeen, who was fed up with the Duergar's cruelty towards her and her people. She managed to escape taking a [Runepowder Barrel](../items/consumables/runepowder-barrel.md) with her, and hid.
 
-Philomeen wants to bring the Runepowder - an explosive of immense power handed down to them by their war-god, Gaerdal Ironhand - back to [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). She wants to have her clan with her, but she knows that the mission must come first. She considers her fellow clan members to be freedom fighters and believes they need this powder to "prove a point".
+Philomeen wants to bring the Runepowder - an explosive of immense power handed down to them by their war-god, Gaerdal Ironhand - back to [Baldur's Gate](../locations/baldurs-gate.md). She wants to have her clan with her, but she knows that the mission must come first. She considers her fellow clan members to be freedom fighters and believes they need this powder to "prove a point".
 
 It is advisable for the party to calm her down using one of the following options:[1]
 
@@ -160,11 +160,11 @@ It is advisable for the party to calm her down using one of the following option
 - [DETECT THOUGHTS] [INTELLIGENCE] *Cast Detect Thoughts.* (DC 12)
   - You will not serve Ironhand in death. But you might still serve him in life.
 
-If calmed, she refuses to give up the barrel but agrees to give the party a [Runepowder Vial](https://bg3.wiki/wiki/Runepowder_Vial).
+If calmed, she refuses to give up the barrel but agrees to give the party a [Runepowder Vial](../items/consumables/runepowder-vial.md).
 
-If she is not calmed down, she ignites the barrel causing a [Runepowder Barrel Explosion](https://bg3.wiki/wiki/Runepowder_Barrel_Explosion). In addition to losing the barrel as a useful item later on, the resulting explosion delivers enormous area of effect damage, killing Philomeen and (likely) any party members nearby.
+If she is not calmed down, she ignites the barrel causing a [Runepowder Barrel Explosion](../features/actions/runepowder-barrel-explosion.md). In addition to losing the barrel as a useful item later on, the resulting explosion delivers enormous area of effect damage, killing Philomeen and (likely) any party members nearby.
 
-If the Nere situation is resolved before reaching her, she escapes Grymforge, and can be encountered in [Act Three](https://bg3.wiki/wiki/Act_Three).
+If the Nere situation is resolved before reaching her, she escapes Grymforge, and can be encountered in [Act Three](../quests/acts/act-three.md).
 
 ## Philomeen (Act Three)
 
@@ -208,15 +208,15 @@ for good.
 
 ### Attacks and Abilities (Act 3)
 
-[Burning Hands](https://bg3.wiki/wiki/Burning_Hands) (Action + Level 1 Spell Slot)
+[Burning Hands](../spells/level-1/burning-hands.md) (Action + Level 1 Spell Slot)
 
-Each flammable target is hit with 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Each flammable target is hit with 3d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 5 m (17 ft) Cone
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
@@ -224,25 +224,25 @@ Hurl a mote of fire.
 
 ### Loot
 
-- [Runepowder Barrel](https://bg3.wiki/wiki/Runepowder_Barrel) - pickpocketed, looted or bartered during dialogue options in [Angleiron's Cellar](https://bg3.wiki/wiki/Angleiron%27s_Cellar) after discussing the fate of the [Gondians](https://bg3.wiki/wiki/Gondians) with [Wulbren Bongle](https://bg3.wiki/wiki/Wulbren_Bongle). (After completing the dialogue with Philomeen the party is locked out of trade with her.[*verify*])
-- [Runepowder Vial](https://bg3.wiki/wiki/Runepowder_Vial) - obtained via dialogue options in [Grymforge](https://bg3.wiki/wiki/Grymforge)
+- [Runepowder Barrel](../items/consumables/runepowder-barrel.md) - pickpocketed, looted or bartered during dialogue options in [Angleiron's Cellar](../locations/rivington-general.md) after discussing the fate of the [Gondians](https://bg3.wiki/wiki/Gondians) with [Wulbren Bongle](wulbren-bongle.md). (After completing the dialogue with Philomeen the party is locked out of trade with her.[*verify*])
+- [Runepowder Vial](../items/consumables/runepowder-vial.md) - obtained via dialogue options in [Grymforge](../locations/grymforge.md)
 
 ## Related quests
 
-- [Avenge the Ironhands](https://bg3.wiki/wiki/Avenge_the_Ironhands)
-- [Deal with the Gnomes](https://bg3.wiki/wiki/Deal_with_the_Gnomes)
-- [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere%27s_Head)
-- [Free True Soul Nere](https://bg3.wiki/wiki/Free_True_Soul_Nere)
-- [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes)
+- [Avenge the Ironhands](../quests/avenge-the-ironhands.md)
+- [Deal with the Gnomes](../quests/deal-with-the-gnomes.md)
+- [Deliver Nere's Head](../quests/deliver-neres-head.md)
+- [Free True Soul Nere](../quests/free-true-soul-nere.md)
+- [Save the Grymforge Gnomes](../quests/save-the-grymforge-gnomes.md)
 
 ## Related literature
 
-- [Hand-Drawn Map](https://bg3.wiki/wiki/Hand-Drawn_Map)
-- [Slaver's Inventory](https://bg3.wiki/wiki/Slaver%27s_Inventory)
+- [Hand-Drawn Map](../items/books/hand-drawn-map.md)
+- [Slaver's Inventory](../items/books/slavers-inventory.md)
 
 ## Bugs
 
-- Philomeen asserts that the player character must be a [True Soul](https://bg3.wiki/wiki/True_Soul) because she witnessed them "sail in" and be greeted by the Duergar, even if the party initially entered Grymforge through the elevator from the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands).
+- Philomeen asserts that the player character must be a [True Soul](../unsorted/absolute.md) because she witnessed them "sail in" and be greeted by the Duergar, even if the party initially entered Grymforge through the elevator from the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
 
 ## See also
 

@@ -24,7 +24,7 @@ wiki_categories:
 
 # Nere
 
-| Overview | [Zombie](https://bg3.wiki/wiki/Nere/Zombie) |
+| Overview | [Zombie](nere-zombie.md) |
 |---|---|
 
 ## Nere
@@ -121,9 +121,9 @@ Male
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
-- [**Muscular**](https://bg3.wiki/wiki/Muscular)Has advantage on ability checks and saving throws using Athletics.
+- [**Muscular**](../features/passive/muscular.md)Has advantage on ability checks and saving throws using Athletics.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Explorer Difficulty Stats
 
@@ -180,9 +180,9 @@ Male
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
-- [**Muscular**](https://bg3.wiki/wiki/Muscular)Has advantage on ability checks and saving throws using Athletics.
+- [**Muscular**](../features/passive/muscular.md)Has advantage on ability checks and saving throws using Athletics.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Tactician Difficulty Stats
 
@@ -239,9 +239,9 @@ Male
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
-- [**Muscular**](https://bg3.wiki/wiki/Muscular)Has advantage on ability checks and saving throws using Athletics.
+- [**Muscular**](../features/passive/muscular.md)Has advantage on ability checks and saving throws using Athletics.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Honour Difficulty Stats
 
@@ -295,17 +295,17 @@ Male
 
 ## Conditions
 
-- [**Legendary Action: Psionic Visage**](https://bg3.wiki/wiki/Legendary_Action:_Psionic_Visage_(condition))Nere can cast [Psionic Visage](https://bg3.wiki/wiki/Psionic_Visage) to protect himself when struck.
+- [**Legendary Action: Psionic Visage**](../conditions/legendary-action-psionic-visage-condition.md)Nere can cast [Psionic Visage](../features/actions/psionic-visage.md) to protect himself when struck.
 
 ## Features
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
 - [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
-- [**Legendary Action: Psionic Visage**](https://bg3.wiki/wiki/Legendary_Action:_Psionic_Visage)After being hit, Nere can cast Psionic Visage to protect himself.
-- [**Muscular**](https://bg3.wiki/wiki/Muscular)Has advantage on ability checks and saving throws using Athletics.
+- [**Legendary Action: Psionic Visage**](../features/passive/legendary-action-psionic-visage.md)After being hit, Nere can cast Psionic Visage to protect himself.
+- [**Muscular**](../features/passive/muscular.md)Has advantage on ability checks and saving throws using Athletics.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 
 ## Technical
 
@@ -357,7 +357,7 @@ Male
 
 `SHA_Ghoul_Medic`
 
-**Nere**, also known as **True Soul Nere**, is a [True Soul](../unsorted/absolute.md) of the [Absolute](../unsorted/absolute.md), and potential boss in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. He is a pivotal character for the quests [Free True Soul Nere](../quests/free-true-soul-nere.md), [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes) and [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere's_Head).
+**Nere**, also known as **True Soul Nere**, is a [True Soul](../unsorted/absolute.md) of the [Absolute](../unsorted/absolute.md), and potential boss in *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. He is a pivotal character for the quests [Free True Soul Nere](../quests/free-true-soul-nere.md), [Save the Grymforge Gnomes](../quests/save-the-grymforge-gnomes.md) and [Deliver Nere's Head](../quests/deliver-neres-head.md).
 
 > “ Heretics. Let Nere be your end. „
 
@@ -367,27 +367,27 @@ Male
 
 ### Act One
 
-Nere is trapped behind a cave-in near the main room in [Grymforge](../locations/grymforge.md). Several enslaved [deep gnomes](https://bg3.wiki/wiki/Deep_gnome) are forced to work on freeing him by a group of [duergar](../races/dwarf.md) slavers who are members of the [Cult of the Absolute](../unsorted/absolute.md). To save him, the gnomes tell the party to find [Philomeen](https://bg3.wiki/wiki/Philomeen), a runaway gnome in possession of an explosive capable of destroying the rubble.
+Nere is trapped behind a cave-in near the main room in [Grymforge](../locations/grymforge.md). Several enslaved [deep gnomes](https://bg3.wiki/wiki/Deep_gnome) are forced to work on freeing him by a group of [duergar](../races/dwarf.md) slavers who are members of the [Cult of the Absolute](../unsorted/absolute.md). To save him, the gnomes tell the party to find [Philomeen](philomeen.md), a runaway gnome in possession of an explosive capable of destroying the rubble.
 
 *Caution*: After a party member speaks with Nere by interacting with the rubble, Nere will die if the party [long rests](../core-rules/resting.md) twice, leaves the Grymforge region (either via boat or [fast travel](https://bg3.wiki/wiki/Waypoint)) twice, or both long rests and leaves the Grymforge region.
 
-After freeing him, the party can fight Nere and his mercenaries to save the gnome slaves. The party can also complete the quest [Blind the Absolute](https://bg3.wiki/wiki/Blind_the_Absolute) - convincing [Elder Brithvar](brithvar.md) to side against Nere.
+After freeing him, the party can fight Nere and his mercenaries to save the gnome slaves. The party can also complete the quest [Blind the Absolute](../quests/blind-the-absolute.md) - convincing [Elder Brithvar](brithvar.md) to side against Nere.
 
 Alternatively, it is possible to betray Brithvar and convince Nere and the Absolute Cultists to turn on the mercenaries.
 
-It is also possible to lock the party out of either of these options through dialogue choices prior to rescuing Nere, leading him to kill both the gnome slaves and [Sergeant Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn) immediately after he is freed from the rubble. He then demands that the party help him to kill the rest of the cultists and duergar mercenaries; this turns all characters except Nere hostile and starts combat.
+It is also possible to lock the party out of either of these options through dialogue choices prior to rescuing Nere, leading him to kill both the gnome slaves and [Sergeant Thrinn](elenna-thrinn.md) immediately after he is freed from the rubble. He then demands that the party help him to kill the rest of the cultists and duergar mercenaries; this turns all characters except Nere hostile and starts combat.
 
 If the party defies Nere when he kills the gnome slaves (or when he demands to kill the other cultists, and not having a deal with Elder Brithvar), a fight starts against him and all the duergar at the same time. However, if the party has a deal with Elder Brithvar, it is possible to interrupt Nere from killing the gnome slaves and still side with him once Elder Brithvar attacks Nere, leading to an option of saving the gnomes while Nere is still alive.
 
 Deciding to fight Nere's mercenaries before freeing him unlocks a dialogue option to convince him that the [Absolute](../unsorted/absolute.md) is little more than a group of cultists. This results in Nere abandoning the Cult of the Absolute and leaving Grymforge for good.
 
-If Nere is defeated (or dies off-screen from a revolt or poisoning), it is then possible to remove his head (earning the [Head of the Snake](../backgrounds/haunted-one.md) inspiration for party members with the [Haunted One](../backgrounds/haunted-one.md) background) and deliver it to [Spaw](https://bg3.wiki/wiki/Spaw) or [Glut](https://bg3.wiki/wiki/Glut), completing the quest [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere's_Head).
+If Nere is defeated (or dies off-screen from a revolt or poisoning), it is then possible to remove his head (earning the [Head of the Snake](../backgrounds/haunted-one.md) inspiration for party members with the [Haunted One](../backgrounds/haunted-one.md) background) and deliver it to [Spaw](spaw.md) or [Glut](glut.md), completing the quest [Deliver Nere's Head](../quests/deliver-neres-head.md).
 
-Regardless of his status, the party receives a [Broken Moonlantern](https://bg3.wiki/wiki/Broken_Moonlantern), a precursor to a crucial item needed to travel through the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) to reach [Moonrise Towers](../locations/moonrise-towers.md). There is no way to fix this lantern, but there are several options to find a working one later.
+Regardless of his status, the party receives a [Broken Moonlantern](../items/other/broken-moonlantern.md), a precursor to a crucial item needed to travel through the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) to reach [Moonrise Towers](../locations/moonrise-towers.md). There is no way to fix this lantern, but there are several options to find a working one later.
 
 ### Act Two
 
-> Main article: [Nere/Zombie](https://bg3.wiki/wiki/Nere/Zombie)
+> Main article: [Nere/Zombie](nere-zombie.md)
 
 If Nere survives in Grymforge and remains loyal to the Absolute, he appears briefly in Act Two in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md) as a zombie servant to [Balthazar](balthazar.md).
 
@@ -416,7 +416,7 @@ Your [Armour Class](../core-rules/armour-class.md) increases by 3, and anyone wh
 
 - Range: 18 m (60 ft)
 
-[Wicked Coercion](https://bg3.wiki/wiki/Wicked_Coercion) (Action + Level 2 Spell Slot)
+[Wicked Coercion](../spells/level-2/wicked-coercion.md) (Action + Level 2 Spell Slot)
 
 Invade an enemy's mind and force them to join your side. They also take 2d4 [Psychic](../core-rules/damage-types/psychic.md) immediately, and 1d6 [Psychic](../core-rules/damage-types/psychic.md) per turn.
 
@@ -425,17 +425,17 @@ Invade an enemy's mind and force them to join your side. They also take 2d4 [Psy
 
 #### Honour mode
 
-[Psionic Visage](https://bg3.wiki/wiki/Psionic_Visage)
+[Psionic Visage](../features/actions/psionic-visage.md)
 
 Summon 3 psychic copies of yourself to protect you. As long as one of those copies remain, you are [Immune](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Piercing](../core-rules/damage-types/piercing.md), and [Slashing](../core-rules/damage-types/slashing.md) damage.
 
-When the caster is struck, a Psionic Visage will [Detonate](https://bg3.wiki/wiki/Shatter_Visage).
+When the caster is struck, a Psionic Visage will [Detonate](../features/actions/shatter-visage.md).
 
 - Range: Self
 - AoE: 6 m (20 ft) Radius
 - Recharge: Per turn
 
-[Shatter Visage](https://bg3.wiki/wiki/Shatter_Visage)
+[Shatter Visage](../features/actions/shatter-visage.md)
 
 Detonate a psionic visage, striking the attacker with a psychic wave that pushes it back 3 m (10 ft).
 
@@ -443,45 +443,45 @@ Detonate a psionic visage, striking the attacker with a psychic wave that pushes
 
 ### Allies
 
-- [Dalthar](https://bg3.wiki/wiki/Dalthar)
-- [Drar](https://bg3.wiki/wiki/Drar)
-- [Dunnol](https://bg3.wiki/wiki/Dunnol)
-- [Fonmara](https://bg3.wiki/wiki/Fonmara)
-- [Greymon](https://bg3.wiki/wiki/Greymon)
-- [Lur Fu](https://bg3.wiki/wiki/Lur_Fu)* (conditional)
-- [Lur Jox](https://bg3.wiki/wiki/Lur_Jox)* (conditional)
-- [Lur Otan](https://bg3.wiki/wiki/Lur_Otan)* (conditional)
-- [Lur Xanta](https://bg3.wiki/wiki/Lur_Xanta)* (conditional)
-- [Murmath](https://bg3.wiki/wiki/Murmath)*
-- [Thrinn](https://bg3.wiki/wiki/Elenna_Thrinn)
+- [Dalthar](dalthar.md)
+- [Drar](drar.md)
+- [Dunnol](dunnol.md)
+- [Fonmara](fonmara.md)
+- [Greymon](greymon.md)
+- [Lur Fu](lur-fu.md)* (conditional)
+- [Lur Jox](lur-jox.md)* (conditional)
+- [Lur Otan](lur-otan.md)* (conditional)
+- [Lur Xanta](lur-xanta.md)* (conditional)
+- [Murmath](murmath.md)*
+- [Thrinn](elenna-thrinn.md)
 
-If the party does not complete [Blind the Absolute](https://bg3.wiki/wiki/Blind_the_Absolute), then additional creatures (most of whom are potential allies of the party) side with Nere:
+If the party does not complete [Blind the Absolute](../quests/blind-the-absolute.md), then additional creatures (most of whom are potential allies of the party) side with Nere:
 
 - [Brithvar](brithvar.md)
-- [Danna](https://bg3.wiki/wiki/Danna)*
-- [Gergerann](https://bg3.wiki/wiki/Gergerann)*
-- [Grundril](https://bg3.wiki/wiki/Grundril)*
-- [Kith](https://bg3.wiki/wiki/Kith)*
-- [Kur](https://bg3.wiki/wiki/Kur)*
-- [Magmar](https://bg3.wiki/wiki/Magmar)*
-- [Mirthis](https://bg3.wiki/wiki/Mirthis)*
+- [Danna](danna.md)*
+- [Gergerann](gergerann.md)*
+- [Grundril](grundril.md)*
+- [Kith](kith.md)*
+- [Kur](kur.md)*
+- [Magmar](magmar.md)*
+- [Mirthis](mirthis.md)*
 - [Morghal](morghal.md)*
 - [Morgya](morgya.md)*
-- [Pistle](https://bg3.wiki/wiki/Pistle)*
-- [Orgarth](https://bg3.wiki/wiki/Orgarth)*
+- [Pistle](pistle.md)*
+- [Orgarth](orgarth.md)*
 - [Thudd](thudd.md)
-- [Scrying Eye (creature)](https://bg3.wiki/wiki/Scrying_Eye_(creature))
-- [Skarjall](https://bg3.wiki/wiki/Skarjall)*
+- [Scrying Eye (creature)](scrying-eye-creature.md)
+- [Skarjall](skarjall.md)*
 
-******* = These creatures do not join the fight until it gets close to them. If this does not happen before the fight ends (either by winning or escaping), then these characters disappear. [Philomeen](https://bg3.wiki/wiki/Philomeen) also disappears, but [Skickpit](https://bg3.wiki/wiki/Skickpit) and the Deep Rothé stay.
+******* = These creatures do not join the fight until it gets close to them. If this does not happen before the fight ends (either by winning or escaping), then these characters disappear. [Philomeen](philomeen.md) also disappears, but [Skickpit](skickpit.md) and the Deep Rothé stay.
 
 ### Encounter details
 
-If the party completes [Blind the Absolute](https://bg3.wiki/wiki/Blind_the_Absolute) then many duergar will choose to ally with them against Nere, significantly reducing the difficulty of the fight.
+If the party completes [Blind the Absolute](../quests/blind-the-absolute.md) then many duergar will choose to ally with them against Nere, significantly reducing the difficulty of the fight.
 
-Several enemies have spells which can control the minds of party members. Nere uses [Wicked Coercion](https://bg3.wiki/wiki/Wicked_Coercion), and both [Mind Master Dunnol](https://bg3.wiki/wiki/Dunnol) and [Mind Master Fonmara](https://bg3.wiki/wiki/Fonmara) use [Mind Mastery](https://bg3.wiki/wiki/Mind_Mastery), forcing the party to waste actions fighting each other.
+Several enemies have spells which can control the minds of party members. Nere uses [Wicked Coercion](../spells/level-2/wicked-coercion.md), and both [Mind Master Dunnol](dunnol.md) and [Mind Master Fonmara](fonmara.md) use [Mind Mastery](../spells/level-3/mind-mastery.md), forcing the party to waste actions fighting each other.
 
-This battle also occurs next to [Lava](https://bg3.wiki/wiki/Lava) which will quickly [melt](https://bg3.wiki/wiki/Melting) anyone who falls into it. Many enemies have ways of pushing party members backwards into the lava, such as [Shove](../features/actions/shove.md), Thrinn's [Thunderwave](../spells/level-1/thunderwave.md), or Nere's [Shatter Visage](https://bg3.wiki/wiki/Shatter_Visage) on Honour mode. Nere has an abnormally high [Athletics](../core-rules/skills/athletics.md) bonus of +9 and the [Muscular](https://bg3.wiki/wiki/Muscular) passive, making it very difficult to shove him (DC 24), though he does not actually possess the Shove ability himself.
+This battle also occurs next to [Lava](../core-rules/surfaces/lava.md) which will quickly [melt](../conditions/melting.md) anyone who falls into it. Many enemies have ways of pushing party members backwards into the lava, such as [Shove](../features/actions/shove.md), Thrinn's [Thunderwave](../spells/level-1/thunderwave.md), or Nere's [Shatter Visage](../features/actions/shatter-visage.md) on Honour mode. Nere has an abnormally high [Athletics](../core-rules/skills/athletics.md) bonus of +9 and the [Muscular](../features/passive/muscular.md) passive, making it very difficult to shove him (DC 24), though he does not actually possess the Shove ability himself.
 
 Caution: the gnomes may move into area of effect spells like [Hunger of Hadar](../spells/level-3/hunger-of-hadar.md) and, as they are not in combat, take damage in real time, potentially preventing the caster from ending [Concentration](../core-rules/concentration.md) before they die.
 
@@ -489,43 +489,43 @@ Caution: the gnomes may move into area of effect spells like [Hunger of Hadar](.
 
 It is most important to take out enemies who can mind control party members first.
 
-It is advisable to keep away from the lava as well, as it will almost certainly kill anyone who falls inside. However, this can be used to the party's advantage by knocking enemies in, using actions such as [Shove](../features/actions/shove.md), [Pushing Attack (Melee)](https://bg3.wiki/wiki/Pushing_Attack_(Melee)), [Flurry of Blows: Push](../features/actions/flurry-of-blows-push.md), [Thunderwave](../spells/level-1/thunderwave.md), or [Arrow of Roaring Thunder](https://bg3.wiki/wiki/Arrow_of_Roaring_Thunder).
+It is advisable to keep away from the lava as well, as it will almost certainly kill anyone who falls inside. However, this can be used to the party's advantage by knocking enemies in, using actions such as [Shove](../features/actions/shove.md), [Pushing Attack (Melee)](../features/actions/pushing-attack-melee.md), [Flurry of Blows: Push](../features/actions/flurry-of-blows-push.md), [Thunderwave](../spells/level-1/thunderwave.md), or [Arrow of Roaring Thunder](../items/consumables/arrow-of-roaring-thunder.md).
 
-Proximity to a [Sussur Bloom](https://bg3.wiki/wiki/Sussur_Bloom) greatly reduces the amount of magic used, thanks to its [Sussur Flower Antimagic Field](https://bg3.wiki/wiki/Sussur_Flower_Antimagic_Field_(condition)). This is particularly effective against Nere since his spells are far more dangerous than his physical attacks. Failing that, he can be attacked with a Sussur [Greatsword](../equipment/weapons/sussur-greatsword.md), [Sickle](../equipment/weapons/sussur-sickle.md), or [Dagger](../equipment/weapons/sussur-dagger.md) to [Silence](../conditions/silenced.md) him.
+Proximity to a [Sussur Bloom](../items/other/sussur-bloom.md) greatly reduces the amount of magic used, thanks to its [Sussur Flower Antimagic Field](https://bg3.wiki/wiki/Sussur_Flower_Antimagic_Field_(condition)). This is particularly effective against Nere since his spells are far more dangerous than his physical attacks. Failing that, he can be attacked with a Sussur [Greatsword](../equipment/weapons/sussur-greatsword.md), [Sickle](../equipment/weapons/sussur-sickle.md), or [Dagger](../equipment/weapons/sussur-dagger.md) to [Silence](../conditions/silenced.md) him.
 
 In Honour mode, Nere's legendary action, whilst stating it triggers when attacked, instead triggers on many offensive actions which do not require an attack roll. Even spells which do no damage and require no save, such as [Create Water](../spells/level-1/create-water.md), will trigger it. [Silencing](../conditions/silenced.md) him does not impact his ability to trigger this action; [Incapacitating](../conditions/incapacitated-condition.md) him prevents him from using it.
 
-Also, while [Psionic Visages](https://bg3.wiki/wiki/Psionic_Visage) are active, the [Detonations](https://bg3.wiki/wiki/Shatter_Visage) triggered by attacking Nere are centered on the character who triggered the [Detonation](https://bg3.wiki/wiki/Shatter_Visage), rather than Nere.
+Also, while [Psionic Visages](../features/actions/psionic-visage.md) are active, the [Detonations](../features/actions/shatter-visage.md) triggered by attacking Nere are centered on the character who triggered the [Detonation](../features/actions/shatter-visage.md), rather than Nere.
 
-However, Nere's [Psionic Visages](https://bg3.wiki/wiki/Psionic_Visage) need not unduly hamper the party, as they can be quickly (albeit somewhat painfully) dispensed with using [Magic Missiles](../spells/level-1/magic-missile.md) from a wizard classed character or a [scroll](https://bg3.wiki/wiki/Scroll_of_Magic_Missile). It may be advisable to keep potent healing potions handy.
+However, Nere's [Psionic Visages](../features/actions/psionic-visage.md) need not unduly hamper the party, as they can be quickly (albeit somewhat painfully) dispensed with using [Magic Missiles](../spells/level-1/magic-missile.md) from a wizard classed character or a [scroll](../items/consumables/scroll-of-magic-missile.md). It may be advisable to keep potent healing potions handy.
 
 ## Loot
 
 - [1000 Gold](../items/other/gold.md)
 - [Amethyst Ring](../equipment/rings/amethyst-ring.md)
-- [Broken Moonlantern](https://bg3.wiki/wiki/Broken_Moonlantern)
+- [Broken Moonlantern](../items/other/broken-moonlantern.md)
 - [Dagger +1](../equipment/weapons/dagger-plus-1.md)
 - [Disintegrating Night Walkers](../equipment/footwear/disintegrating-night-walkers.md)[1]
 - [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
-- [Nere's Head](https://bg3.wiki/wiki/Nere's_Head) (conditional, see item page)
+- [Nere's Head](../items/other/neres-head.md) (conditional, see item page)
 - [Potion of Healing](../items/consumables/potion-of-healing.md)
 - [Silver necklace](https://bg3.wiki/wiki/Silver_necklace)
 - [Simple Robe](../equipment/armour/simple-robe.md)
-- [Spider's Lyre](https://bg3.wiki/wiki/Spider's_Lyre)
+- [Spider's Lyre](../items/other/spiders-lyre.md)
 - [Sword of Screams](../equipment/weapons/sword-of-screams.md)
 
 It is possible to get both [Gift from the Absolute](../items/consumables/gift-from-the-absolute.md) and [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md) by first completing [Free True Soul Nere](../quests/free-true-soul-nere.md) then killing Nere later.
 
 ## Related literature
 
-- [Elder's Journal](https://bg3.wiki/wiki/Elder's_Journal)
+- [Elder's Journal](../items/books/elders-journal.md)
 
 ## Related quests
 
-- [Deliver Nere's Head](https://bg3.wiki/wiki/Deliver_Nere's_Head)
+- [Deliver Nere's Head](../quests/deliver-neres-head.md)
 - [Find the Explosives](https://bg3.wiki/wiki/Find_the_Explosives)
 - [Free True Soul Nere](../quests/free-true-soul-nere.md)
-- [Save the Grymforge Gnomes](https://bg3.wiki/wiki/Save_the_Grymforge_Gnomes)
+- [Save the Grymforge Gnomes](../quests/save-the-grymforge-gnomes.md)
 
 ## Speak with Dead
 

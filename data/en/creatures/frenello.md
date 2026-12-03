@@ -33,15 +33,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-elf](https://bg3.wiki/wiki/Half-elf)
+[Half-elf](../races/half-elf.md)
 
 ### Subrace
 
@@ -99,9 +99,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -151,9 +151,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -203,9 +203,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -229,7 +229,7 @@ Male
 
 `BG_Commoner_Wealthy`
 
-**Saer Frenello** is a patron of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Saer Frenello** is a patron of the [Elfsong Tavern](../locations/elfsong-tavern.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ You haven't heard of any open positions for an event planner, have you? No, of course not - just look at you. Why do I even bother? „
 
@@ -239,7 +239,7 @@ Male
 
 ### Act Three
 
-Saer Frenello recently lost his position as an event planner in the [Upper City](https://bg3.wiki/wiki/Upper_City). He can be encountered drinking at one of the outdoor tables at the Elfsong Tavern, occasionally chatting with [Rowan Elkfriend](https://bg3.wiki/wiki/Rowan_Elkfriend).
+Saer Frenello recently lost his position as an event planner in the [Upper City](../locations/upper-city.md). He can be encountered drinking at one of the outdoor tables at the Elfsong Tavern, occasionally chatting with [Rowan Elkfriend](rowan-elkfriend.md).
 
 ## Idle banter
 
@@ -274,13 +274,13 @@ Saer Frenello recently lost his position as an event planner in the [Upper City]
 [1]
 
 -
-  - **Rowan Elkfriend**: Did you hear that? Lord Gortash has been killed! Who would do such a thing? *(If [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) is killed)*
+  - **Rowan Elkfriend**: Did you hear that? Lord Gortash has been killed! Who would do such a thing? *(If [Enver Gortash](enver-gortash.md) is killed)*
 -
   - **Saer Frenello**: Whoever it was, they did me a big favour! The council is going to need to plan a state funeral.
 -
   - **Rowan Elkfriend**: Of course. And here you are, an event planner just looking for work.
 -
-  - **Saer Frenello**: Exactly! As soon as I gather my wits, I'm off to [Wyrm's Rock](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) to offer my expert services.
+  - **Saer Frenello**: Exactly! As soon as I gather my wits, I'm off to [Wyrm's Rock](../locations/wyrms-rock-fortress.md) to offer my expert services.
 
 ## Notes and references
 

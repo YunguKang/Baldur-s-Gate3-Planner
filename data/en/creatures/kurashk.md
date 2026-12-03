@@ -33,25 +33,25 @@ Male
 
 ### Faction
 
-[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+[Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Archetype
 
-[Ardent](https://bg3.wiki/wiki/Ardent)
+[Ardent](ardent.md)
 
 - Balanced
 - Explorer
@@ -113,8 +113,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -172,8 +172,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -231,10 +231,10 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Potent Cantrip**](https://bg3.wiki/wiki/Potent_Cantrip)Enemies succeeding a [saving throw](https://bg3.wiki/wiki/Saving_throw) against a cantrip still take half the damage.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Potent Cantrip**](../features/passive/potent-cantrip.md)Enemies succeeding a [saving throw](../core-rules/saving-throws.md) against a cantrip still take half the damage.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
 
 ## Technical
 
@@ -258,9 +258,9 @@ Male
 
 `CRE_Supplies_Gith_NPC`
 
-**Ardent Kur'ashk** is a githyanki ardent in [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Ardent Kur'ashk** is a githyanki ardent in [Crèche Y'llek](../locations/creche-yllek.md) during [Act One](../quests/acts/act-one.md).
 
-> “ [Kith'rak Therezzyn](https://bg3.wiki/wiki/Therezzyn) must be on her last chance by now. The [Ch'r'ai](https://bg3.wiki/wiki/W%27wargaz) is not normally so lenient. „
+> “ [Kith'rak Therezzyn](therezzyn.md) must be on her last chance by now. The [Ch'r'ai](wwargaz.md) is not normally so lenient. „
 
 — Kur'ashk
 
@@ -268,39 +268,39 @@ Male
 
 ### Act One
 
-Ardent Kur'ashk is initially found in the [Crèche Infirmary](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Infirmary), lying in a bunk bed. He viciously derides any outsiders if the party speak to him as a non-gith. However, he reveals slightly more nuance to his kin, expressing disappointment at how relaxed the crèche is acting in the presence of an inquisitor.
+Ardent Kur'ashk is initially found in the [Crèche Infirmary](../locations/creche-yllek.md), lying in a bunk bed. He viciously derides any outsiders if the party speak to him as a non-gith. However, he reveals slightly more nuance to his kin, expressing disappointment at how relaxed the crèche is acting in the presence of an inquisitor.
 
 He becomes hostile after either of these circumstances:
 
-- If [Ghustil Stornugoss](https://bg3.wiki/wiki/Stornugoss) leaves her chamber after the encounter with the [Zaith'isk](https://bg3.wiki/wiki/Zaith%27isk), locking the party inside
-- When the entire crèche becomes hostile after the completion of [Discover the Artefact's Secrets](https://bg3.wiki/wiki/Discover_the_Artefact%27s_Secrets)
+- If [Ghustil Stornugoss](stornugoss.md) leaves her chamber after the encounter with the [Zaith'isk](../world/zaithisk.md), locking the party inside
+- When the entire crèche becomes hostile after the completion of [Discover the Artefact's Secrets](../quests/discover-the-artefacts-secrets.md)
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Githyanki Shortsword](https://bg3.wiki/wiki/Githyanki_Shortsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Githyanki Shortsword](../equipment/weapons/githyanki-shortsword.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
-- Recharge: [Long rest](https://bg3.wiki/wiki/Long_rest)
+- Recharge: [Long rest](../core-rules/resting.md)
 
-[Psychic Rend](https://bg3.wiki/wiki/Psychic_Rend) (Action)
+[Psychic Rend](../spells/level-0/psychic-rend.md) (Action)
 
-Reach into an enemy's mind. Tear it to pieces and inflict [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Intelligence](https://bg3.wiki/wiki/Intelligence) and [Wisdom](https://bg3.wiki/wiki/Wisdom) [Checks](https://bg3.wiki/wiki/Checks) and [Saving Throws](https://bg3.wiki/wiki/Saving_Throw).
+Reach into an enemy's mind. Tear it to pieces and inflict [Disadvantage](../core-rules/advantage.md) on [Intelligence](../core-rules/abilities/intelligence.md) and [Wisdom](../core-rules/abilities/wisdom.md) [Checks](../core-rules/abilities.md) and [Saving Throws](../core-rules/saving-throws.md).
 
-- [INT](https://bg3.wiki/wiki/Intelligence) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
 ### Loot
 
-- [Githyanki Shortsword](https://bg3.wiki/wiki/Githyanki_Shortsword)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
+- [Githyanki Shortsword](../equipment/weapons/githyanki-shortsword.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)

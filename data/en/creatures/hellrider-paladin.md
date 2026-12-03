@@ -40,33 +40,33 @@ Male
 
 ### Faction
 
-[Hellriders](https://bg3.wiki/wiki/Hellriders)
+[Hellriders](../lore/hellriders.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 ### Class
 
-[Paladin](https://bg3.wiki/wiki/Paladin)
+[Paladin](../classes/paladin.md)
 
 ### Subclass
 
-[Oath of Vengeance](https://bg3.wiki/wiki/Oath_of_Vengeance)
+[Oath of Vengeance](../classes/subclasses/oath-of-vengeance.md)
 
 - Balanced
 - Explorer
@@ -129,19 +129,19 @@ Male
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
-- [**Aura of Courage**](https://bg3.wiki/wiki/Aura_of_Courage_(aura))The paladin and any nearby allies can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group))
-- [**Aura of Devotion**](https://bg3.wiki/wiki/Aura_of_Devotion_(aura))The paladin and any nearby allies can't be [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Courage**](../conditions/aura-of-courage-aura.md)The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
+- [**Aura of Devotion**](../conditions/aura-of-devotion-aura.md)The paladin and any nearby allies can't be [Charmed](../conditions/technical/charmed-status-group.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Plate**](https://bg3.wiki/wiki/Superior_Plate_(-1))You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Plate**](../features/passive/superior-plate-1.md)You take 1 less [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -200,19 +200,19 @@ Male
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
-- [**Aura of Courage**](https://bg3.wiki/wiki/Aura_of_Courage_(aura))The paladin and any nearby allies can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group))
-- [**Aura of Devotion**](https://bg3.wiki/wiki/Aura_of_Devotion_(aura))The paladin and any nearby allies can't be [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Courage**](../conditions/aura-of-courage-aura.md)The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
+- [**Aura of Devotion**](../conditions/aura-of-devotion-aura.md)The paladin and any nearby allies can't be [Charmed](../conditions/technical/charmed-status-group.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Plate**](https://bg3.wiki/wiki/Superior_Plate_(-1))You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Plate**](../features/passive/superior-plate-1.md)You take 1 less [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -271,19 +271,19 @@ Male
 
 ## Conditions
 
-- [**Aura of Protection**](https://bg3.wiki/wiki/Aura_of_Protection_(aura))The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](https://bg3.wiki/wiki/Charisma) as a bonus to their [saving throws](https://bg3.wiki/wiki/Saving_throw).
-- [**Aura of Courage**](https://bg3.wiki/wiki/Aura_of_Courage_(aura))The paladin and any nearby allies can't be [Frightened](https://bg3.wiki/wiki/Frightened_(status_group))
-- [**Aura of Devotion**](https://bg3.wiki/wiki/Aura_of_Devotion_(aura))The paladin and any nearby allies can't be [Charmed](https://bg3.wiki/wiki/Charmed_(status_group)).
+- [**Aura of Protection**](../conditions/aura-of-protection-aura.md)The creature and its allies within 3 m (10 ft) gain the creature's [charisma modifier](../core-rules/abilities/charisma.md) as a bonus to their [saving throws](../core-rules/saving-throws.md).
+- [**Aura of Courage**](../conditions/aura-of-courage-aura.md)The paladin and any nearby allies can't be [Frightened](../conditions/technical/frightened-status-group.md)
+- [**Aura of Devotion**](../conditions/aura-of-devotion-aura.md)The paladin and any nearby allies can't be [Charmed](../conditions/technical/charmed-status-group.md).
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Divine Health**](https://bg3.wiki/wiki/Divine_Health)Immune to [disease](https://bg3.wiki/wiki/Disease) effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Superior Plate**](https://bg3.wiki/wiki/Superior_Plate_(-1))You take 1 less [Piercing](https://bg3.wiki/wiki/Piercing) damage.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Divine Health**](../features/passive/divine-health.md)Immune to [disease](../conditions/technical/diseased-status-group.md) effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Superior Plate**](../features/passive/superior-plate-1.md)You take 1 less [Piercing](../core-rules/damage-types/piercing.md) damage.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -299,61 +299,61 @@ Male
 
 `END_Hellrider_Paladin`
 
-The **Hellrider Paladin** is a summonable ally during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain), if [Zevlor](https://bg3.wiki/wiki/Zevlor) survives [Act One](https://bg3.wiki/wiki/Act_One) and [Act Two](https://bg3.wiki/wiki/Act_Two).
+The **Hellrider Paladin** is a summonable ally during [Confront the Elder Brain](../quests/confront-the-elder-brain.md), if [Zevlor](zevlor.md) survives [Act One](../quests/acts/act-one.md) and [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
-The Hellrider Paladin is possibly an exile from [Elturel](https://forgottenrealms.fandom.com/wiki/Elturel) who was discarded by the city following their descent into [Avernus](https://bg3.wiki/wiki/Avernus), due to his [tiefling](https://bg3.wiki/wiki/Tiefling) heritage, and despite his service as a Hellrider.[1]
+The Hellrider Paladin is possibly an exile from [Elturel](https://forgottenrealms.fandom.com/wiki/Elturel) who was discarded by the city following their descent into [Avernus](../locations/avernus.md), due to his [tiefling](../races/tiefling.md) heritage, and despite his service as a Hellrider.[1]
 
-The Hellrider Paladin can be summoned with the [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies_(class_action)) variant [Hellrider Platoon](https://bg3.wiki/wiki/Hellrider_Platoon) if [Zevlor](https://bg3.wiki/wiki/Zevlor) has been rescued throughout both [Act One](https://bg3.wiki/wiki/Act_One) and [Act Two](https://bg3.wiki/wiki/Act_Two), and joins the party as an ally in [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies).
+The Hellrider Paladin can be summoned with the [Gather Your Allies](../features/actions/gather-your-allies-class-action.md) variant [Hellrider Platoon](../features/actions/hellrider-platoon.md) if [Zevlor](zevlor.md) has been rescued throughout both [Act One](../quests/acts/act-one.md) and [Act Two](../quests/acts/act-two.md), and joins the party as an ally in [Gather Your Allies](../quests/gather-your-allies-quest.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Divine Smite](https://bg3.wiki/wiki/Divine_Smite) (Action + Level 1 Spell Slot) – [Maul +1](https://bg3.wiki/wiki/Maul_%2B1)
+[Divine Smite](../features/actions/divine-smite.md) (Action + Level 1 Spell Slot) – [Maul +1](../equipment/weapons/maul-plus-1.md)
 
-Your weapon deals an additional 2d8 [Radiant](https://bg3.wiki/wiki/Radiant)[DRS](https://bg3.wiki/wiki/Damage_rider_as_source) damage, increased by 1d8 [Radiant](https://bg3.wiki/wiki/Radiant) damage when attacking [Fiends](https://bg3.wiki/wiki/Fiends) or [Undead](https://bg3.wiki/wiki/Undead).
+Your weapon deals an additional 2d8 [Radiant](../core-rules/damage-types/radiant.md)[DRS](../core-rules/damage-mechanics.md) damage, increased by 1d8 [Radiant](../core-rules/damage-types/radiant.md) damage when attacking [Fiends](../races/fiend.md) or [Undead](../races/undead.md).
 
 - Range: Normal weapon range
 
-[Lay on Hands: Greater Healing](https://bg3.wiki/wiki/Lay_on_Hands:_Greater_Healing) (Action + 2 Lay on Hands Charge)
+[Lay on Hands: Greater Healing](../features/actions/lay-on-hands-greater-healing.md) (Action + 2 Lay on Hands Charge)
 
 Imbue your hands with divine power to heal an ally.
 
 - Melee: 1.5 m (5 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Maul +1](https://bg3.wiki/wiki/Maul_%2B1)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Maul +1](../equipment/weapons/maul-plus-1.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Thunderous Smite](https://bg3.wiki/wiki/Thunderous_Smite) (Action + Bonus Action + Level 1 Spell Slot) – [Maul +1](https://bg3.wiki/wiki/Maul_%2B1)
+[Thunderous Smite](../spells/level-1/thunderous-smite.md) (Action + Bonus Action + Level 1 Spell Slot) – [Maul +1](../equipment/weapons/maul-plus-1.md)
 
-Your melee weapon rings with thunder as you strike, pushing your target 3 m (10 ft) away and possibly knocking them [Prone](https://bg3.wiki/wiki/Prone).
+Your melee weapon rings with thunder as you strike, pushing your target 3 m (10 ft) away and possibly knocking them [Prone](../conditions/prone.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Vow of Enmity](https://bg3.wiki/wiki/Vow_of_Enmity) (Bonus Action + Channel Oath Charge)
+[Vow of Enmity](../features/actions/vow-of-enmity.md) (Bonus Action + Channel Oath Charge)
 
-Gain [Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) against an enemy.
+Gain [Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) against an enemy.
 
 - Range: 3 m (10 ft)
 
 ### Loot
 
-- [Maul +1](https://bg3.wiki/wiki/Maul_%2B1)
-- [Plate Armour +1](https://bg3.wiki/wiki/Plate_Armour_%2B1)
-- [Helmet](https://bg3.wiki/wiki/Helmet)
+- [Maul +1](../equipment/weapons/maul-plus-1.md)
+- [Plate Armour +1](../equipment/armour/plate-armour-plus-1.md)
+- [Helmet](../equipment/headwear/helmet.md)
 
 ## References
 
-1. ↑ [Letter from Zevlor](https://bg3.wiki/wiki/Letter_from_Zevlor)
+1. ↑ [Letter from Zevlor](../items/books/letter-from-zevlor.md)

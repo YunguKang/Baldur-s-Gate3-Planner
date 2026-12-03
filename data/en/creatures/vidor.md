@@ -35,25 +35,25 @@ Male
 
 ### Faction
 
-[Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist)
+[Flaming Fist](../lore/flaming-fist.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 - Balanced
 - Explorer
@@ -107,8 +107,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -158,8 +158,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -209,8 +209,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -234,7 +234,7 @@ Male
 
 `HAV_Survivor`
 
-**Manip Vidor** is a senior Manip of the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist). Appearing alongside [Counsellor Florrick](https://bg3.wiki/wiki/Florrick) in [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), he is her second-in-command during their attempted rescue of [Duke Ravengard](https://bg3.wiki/wiki/Ulder_Ravengard).
+**Manip Vidor** is a senior Manip of the [Flaming Fist](../lore/flaming-fist.md). Appearing alongside [Counsellor Florrick](florrick.md) in [Last Light Inn](../locations/last-light-inn.md), he is her second-in-command during their attempted rescue of [Duke Ravengard](ulder-ravengard.md).
 
 > “ I'd rather lend you my blade, but you'll have to make do with my luck. „
 
@@ -246,17 +246,17 @@ Male
 
 #### Last Light Inn
 
-Initially the commanding officer of a mission led by Florrick to rescue Duke Ravengard, Vidor and the rest of the Fists were waylaid by the dangers of the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) and found refuge with the [Harpers](https://bg3.wiki/wiki/Harpers) of [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn). Vidor is at the inn, discussing with Florrick the possibility that [Art Cullagh](https://bg3.wiki/wiki/Art_Cullagh) is their solution for rescuing Duke Ravengard. Vidor is unhappy with waiting and would rather lead a frontal assault on [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) with reinforcements from the city, but lacks authority to contradict Florrick.[1][2]
+Initially the commanding officer of a mission led by Florrick to rescue Duke Ravengard, Vidor and the rest of the Fists were waylaid by the dangers of the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) and found refuge with the [Harpers](../lore/harpers.md) of [Last Light Inn](../locations/last-light-inn.md). Vidor is at the inn, discussing with Florrick the possibility that [Art Cullagh](art-cullagh.md) is their solution for rescuing Duke Ravengard. Vidor is unhappy with waiting and would rather lead a frontal assault on [Moonrise Towers](../locations/moonrise-towers.md) with reinforcements from the city, but lacks authority to contradict Florrick.[1][2]
 
-If Florrick is not rescued from [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) in [Act One](https://bg3.wiki/wiki/Act_One), Vidor does not appear in the game.
+If Florrick is not rescued from [Waukeen's Rest](../locations/waukeens-rest.md) in [Act One](../quests/acts/act-one.md), Vidor does not appear in the game.
 
 #### Resolve the Abduction
 
-When [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) attacks the inn and attempts to kidnap [Isobel](https://bg3.wiki/wiki/Isobel) during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), Vidor is not affected by the [Impaled](https://bg3.wiki/wiki/Impaled) condition and is instead [Surprised](https://bg3.wiki/wiki/Surprised). He may join the battle on his own without being affected by any conditions if the door to the room he is in is opened after the encounter starts. If Isobel is not saved, he and everyone in Last Light Inn, save Jaheira, turn into [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)).
+When [Marcus](marcus-falgor.md) attacks the inn and attempts to kidnap [Isobel](isobel.md) during [Resolve the Abduction](../quests/resolve-the-abduction.md), Vidor is not affected by the [Impaled](../conditions/impaled.md) condition and is instead [Surprised](../conditions/surprised.md). He may join the battle on his own without being affected by any conditions if the door to the room he is in is opened after the encounter starts. If Isobel is not saved, he and everyone in Last Light Inn, save Jaheira, turn into [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md).
 
 #### Leaving for Baldur's Gate
 
-After a [Long Rest](https://bg3.wiki/wiki/Long_Rest), Vidor, [Fist Cyril](https://bg3.wiki/wiki/Cyril) and [Fist Thadwick](https://bg3.wiki/wiki/Thadwick) journey toward [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) with Florrick to seek reinforcements unaffected by the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse): the [Steel Watch](https://bg3.wiki/wiki/Steel_Watcher_(creature)).
+After a [Long Rest](../core-rules/resting.md), Vidor, [Fist Cyril](cyril.md) and [Fist Thadwick](thadwick.md) journey toward [Baldur's Gate](../locations/baldurs-gate.md) with Florrick to seek reinforcements unaffected by the [Shadow Curse](../lore/shadow-curse.md): the [Steel Watch](steel-watcher-creature.md).
 
 Manip Vidor is not seen again after his depature.
 
@@ -264,7 +264,7 @@ Manip Vidor is not seen again after his depature.
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Longsword](https://bg3.wiki/wiki/Longsword)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Longsword](../equipment/weapons/longsword.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -272,16 +272,16 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Longsword](https://bg3.wiki/wiki/Longsword)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
+- [Longsword](../equipment/weapons/longsword.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
 
 ## Related quests
 
-- [Rescue the Grand Duke](https://bg3.wiki/wiki/Rescue_the_Grand_Duke)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
-- [Wake up Art Cullagh](https://bg3.wiki/wiki/Wake_up_Art_Cullagh)
+- [Rescue the Grand Duke](../quests/rescue-the-grand-duke.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
+- [Wake up Art Cullagh](../quests/wake-art-cullagh.md)
 
 ## Notes and references
 
 1. ↑ *"With a single word, Florrick could charge the Coast's most powerful force with taking back the Grand Duke. We ought to be doing just that. Not babysitting this stump. And yet - orders are orders."*
-2. ↑ According to devnotes on his character, Vidor believes [Florrick](https://bg3.wiki/wiki/Florrick) to be a terrible leader.<br>Devnotes: *The Flaming Fist Manip, Vidor, has conflict with Florrick prior to any of these dialogues. He is the sergeant of the FF troops, and believes Florrick is a terrible leader. Player can respond to his idea that he should attack Moonrise.*
+2. ↑ According to devnotes on his character, Vidor believes [Florrick](florrick.md) to be a terrible leader.<br>Devnotes: *The Flaming Fist Manip, Vidor, has conflict with Florrick prior to any of these dialogues. He is the sergeant of the FF troops, and believes Florrick is a terrible leader. Player can respond to his idea that he should attack Moonrise.*

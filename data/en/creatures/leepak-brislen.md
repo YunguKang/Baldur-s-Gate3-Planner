@@ -34,21 +34,21 @@ Female
 
 ### Family
 
-[Dharin Brislen](https://bg3.wiki/wiki/Dharin_Brislen) (husband)<br>[Bunny](https://bg3.wiki/wiki/Bunny) (daughter)<br>[Blossom](https://bg3.wiki/wiki/Blossom) (daughter)
+[Dharin Brislen](dharin-brislen.md) (husband)<br>[Bunny](bunny.md) (daughter)<br>[Blossom](blossom.md) (daughter)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -144,7 +144,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -190,7 +190,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -214,7 +214,7 @@ Female
 
 `BG_Commoner_Poor`
 
-**Leepak Brislen** is a human civilian trying to smuggle her family out of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Leepak Brislen** is a human civilian trying to smuggle her family out of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ I hate this! That lousy smuggler won't take all of us because we can't afford four berths. Greedy bastard! „
 
@@ -224,9 +224,9 @@ Female
 
 ### Act Three
 
-Leepak is on the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) alongside her family, with her husband [Dharin Brislen](https://bg3.wiki/wiki/Dharin_Brislen) arguing with [Captain Sleam](https://bg3.wiki/wiki/Sleam) over smuggling his family of four out of the city. Unfortunately, the family is short of money, being able to pay only for three places aboard.
+Leepak is on the [Grey Harbour Docks](../locations/grey-harbour-docks.md) alongside her family, with her husband [Dharin Brislen](dharin-brislen.md) arguing with [Captain Sleam](sleam.md) over smuggling his family of four out of the city. Unfortunately, the family is short of money, being able to pay only for three places aboard.
 
-The party can help the family by convincing Captain Sleam to take them all or by paying her the sum the Brislens are lacking. Helping the family by any means gains approval from [Gale](https://bg3.wiki/wiki/Gale), [Halsin](https://bg3.wiki/wiki/Halsin), [Karlach](https://bg3.wiki/wiki/Karlach), [Shadowheart](https://bg3.wiki/wiki/Shadowheart), and [Wyll](https://bg3.wiki/wiki/Wyll).
+The party can help the family by convincing Captain Sleam to take them all or by paying her the sum the Brislens are lacking. Helping the family by any means gains approval from [Gale](gale.md), [Halsin](halsin.md), [Karlach](karlach.md), [Shadowheart](shadowheart.md), and [Wyll](wyll.md).
 
 ## Idle banter
 

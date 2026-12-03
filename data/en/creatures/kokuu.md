@@ -38,29 +38,29 @@ Male
 
 ### Faction
 
-[Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek)
+[Crèche Y'llek](../locations/creche-yllek.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Githyanki](https://bg3.wiki/wiki/Githyanki)
+[Githyanki](../races/githyanki.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Eldritch Knight](https://bg3.wiki/wiki/Eldritch_Knight)
+[Eldritch Knight](../classes/subclasses/eldritch-knight.md)
 
 - Balanced
 - Explorer
@@ -118,9 +118,9 @@ Male
 
 ## Features
 
-- [**Caretaker's Care**](https://bg3.wiki/wiki/Caretaker%27s_Care)[Acidic](https://bg3.wiki/wiki/Acid) surfaces don't affect you, and you are [Resistant](https://bg3.wiki/wiki/Resistant) to Acid damage.
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](https://bg3.wiki/wiki/Spells), can make a [bonus](https://bg3.wiki/wiki/Bonus_action) weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Caretaker's Care**](../features/passive/caretakers-care.md)[Acidic](../core-rules/damage-types/acid.md) surfaces don't affect you, and you are [Resistant](../core-rules/resistances.md) to Acid damage.
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -174,9 +174,9 @@ Male
 
 ## Features
 
-- [**Caretaker's Care**](https://bg3.wiki/wiki/Caretaker%27s_Care)[Acidic](https://bg3.wiki/wiki/Acid) surfaces don't affect you, and you are [Resistant](https://bg3.wiki/wiki/Resistant) to Acid damage.
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](https://bg3.wiki/wiki/Spells), can make a [bonus](https://bg3.wiki/wiki/Bonus_action) weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Caretaker's Care**](../features/passive/caretakers-care.md)[Acidic](../core-rules/damage-types/acid.md) surfaces don't affect you, and you are [Resistant](../core-rules/resistances.md) to Acid damage.
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -230,16 +230,16 @@ Male
 
 ## Conditions
 
-- [**Mage Armour**](https://bg3.wiki/wiki/Mage_Armour_(condition))Base [Armour Class](https://bg3.wiki/wiki/Armour_Class) is 13
+- [**Mage Armour**](../conditions/mage-armour-condition.md)Base [Armour Class](../core-rules/armour-class.md) is 13
 
 ## Features
 
-- [**Caretaker's Care**](https://bg3.wiki/wiki/Caretaker%27s_Care)[Acidic](https://bg3.wiki/wiki/Acid) surfaces don't affect you, and you are [Resistant](https://bg3.wiki/wiki/Resistant) to Acid damage.
-- [**Crossbow Expert: Wounding**](https://bg3.wiki/wiki/Crossbow_Expert:_Wounding)Your [Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
-- [**Githyanki War Magic**](https://bg3.wiki/wiki/Githyanki_War_Magic)After casing a [spell or cantrip](https://bg3.wiki/wiki/Spells), can make a [bonus](https://bg3.wiki/wiki/Bonus_action) weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Psionic Empowerment**](https://bg3.wiki/wiki/Psionic_Empowerment)Your attacks deal an extra 1d6 [Psychic](https://bg3.wiki/wiki/Psychic) damage - the scars of illithid enslavement run deep.
-- [**Crossbow Expert: Point-Blank**](https://bg3.wiki/wiki/Crossbow_Expert:_Point-Blank)Crossbow attacks from melee range don't receive [Disadvantage](https://bg3.wiki/wiki/Disadvantage).
+- [**Caretaker's Care**](../features/passive/caretakers-care.md)[Acidic](../core-rules/damage-types/acid.md) surfaces don't affect you, and you are [Resistant](../core-rules/resistances.md) to Acid damage.
+- [**Crossbow Expert: Wounding**](../features/passive/crossbow-expert-wounding.md)Your [Piercing Shot](../features/actions/piercing-shot.md) inflicts [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds_(condition)) for twice as long.
+- [**Githyanki War Magic**](../features/passive/githyanki-war-magic.md)After casing a [spell or cantrip](../spells/spells.md), can make a [bonus](../core-rules/resources.md) weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Psionic Empowerment**](../features/passive/psionic-empowerment.md)Your attacks deal an extra 1d6 [Psychic](../core-rules/damage-types/psychic.md) damage - the scars of illithid enslavement run deep.
+- [**Crossbow Expert: Point-Blank**](../features/passive/crossbow-expert-point-blank.md)Crossbow attacks from melee range don't receive [Disadvantage](../core-rules/advantage.md).
 
 ## Technical
 
@@ -263,7 +263,7 @@ Male
 
 `CRE_Supplies_Gith_NPC`
 
-**Varsh Ko'kuu** is a githyanki charged with the [Hatchery](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Hatchery) of [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Varsh Ko'kuu** is a githyanki charged with the [Hatchery](../locations/creche-yllek.md) of [Crèche Y'llek](../locations/creche-yllek.md) in [Act One](../quests/acts/act-one.md).
 
 > “ You? What do you know about githyanki child-rearing? „
 
@@ -273,11 +273,11 @@ Male
 
 ### Act One
 
-> Main article: [Steal a Githyanki Egg](https://bg3.wiki/wiki/Steal_a_Githyanki_Egg)
+> Main article: [Steal a Githyanki Egg](../quests/steal-a-githyanki-egg.md)
 
-If a party member speaks with Varsh Ko'kuu, they can pass a passive DC 10 [Insight](https://bg3.wiki/wiki/Insight) [Check](https://bg3.wiki/wiki/Ability_check) to deduce that Ko'kuu has been waiting a long time for the last egg in the hatchery to hatch. If they pass the Insight check, they can attempt a DC 10 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check) to ask Ko'kuu why he *really* cares about this egg. If they fail the passive Insight roll, they can still ask Ko'kuu why he cares about one egg via a DC 14 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check).
+If a party member speaks with Varsh Ko'kuu, they can pass a passive DC 10 [Insight](../core-rules/skills/insight.md) [Check](../core-rules/abilities.md) to deduce that Ko'kuu has been waiting a long time for the last egg in the hatchery to hatch. If they pass the Insight check, they can attempt a DC 10 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md) to ask Ko'kuu why he *really* cares about this egg. If they fail the passive Insight roll, they can still ask Ko'kuu why he cares about one egg via a DC 14 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md).
 
-On success, Ko'kuu reveals that he himself created the hatchery, despite being the last in his clutch to hatch. He believes there could be greatness in the unhatched egg. However, he grows weary and impatient because [Kith'rak Therezzyn](https://bg3.wiki/wiki/Therezzyn) might inspect the hatchery soon and command him to destroy the egg. Upon learning this, the interacting party member can attempt to convince Ko'kuu to give them the last egg. Passing one of the following options results in Ko'kuu providing it:
+On success, Ko'kuu reveals that he himself created the hatchery, despite being the last in his clutch to hatch. He believes there could be greatness in the unhatched egg. However, he grows weary and impatient because [Kith'rak Therezzyn](therezzyn.md) might inspect the hatchery soon and command him to destroy the egg. Upon learning this, the interacting party member can attempt to convince Ko'kuu to give them the last egg. Passing one of the following options results in Ko'kuu providing it:
 
 [1]
 
@@ -295,11 +295,11 @@ If the interacting party member convinces Ko'kuu to relent the egg through a Per
 - I'll make the best omelette you've ever tasted. (begins combat)
 - Depends, how much do you think these things sell for? (begins combat)
 
-The last two options begin combat immediately, while the other three convince Ko'kuu to grant the party [Varsh Ko'kuu's Boots](https://bg3.wiki/wiki/Varsh_Ko%27kuu%27s_Boots), which prevents the wearer from taking damage in the hatchery pool.
+The last two options begin combat immediately, while the other three convince Ko'kuu to grant the party [Varsh Ko'kuu's Boots](../equipment/footwear/varsh-kokuus-boots.md), which prevents the wearer from taking damage in the hatchery pool.
 
 ## Companion approval
 
-After convincing Ko'kuu to relent the egg via a DC 18 [Persuasion](https://bg3.wiki/wiki/Persuasion) [Check](https://bg3.wiki/wiki/Ability_check), he asks what the party will do with the egg. The following responses result in companion approval:
+After convincing Ko'kuu to relent the egg via a DC 18 [Persuasion](../core-rules/skills/persuasion.md) [Check](../core-rules/abilities.md), he asks what the party will do with the egg. The following responses result in companion approval:
 
 - Offering to raise the child or find another crèche:
 
@@ -313,77 +313,77 @@ After convincing Ko'kuu to relent the egg via a DC 18 [Persuasion](https://bg3.w
 
 ### Attacks and actions
 
-[Astral Step](https://bg3.wiki/wiki/Astral_Step) (Bonus Action)
+[Astral Step](../features/actions/astral-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Counterspell](https://bg3.wiki/wiki/Counterspell) (Reaction + Level 3 Spell Slot)
+[Counterspell](../spells/level-3/counterspell.md) (Reaction + Level 3 Spell Slot)
 
 Try to stop a spell being cast.
 
-If it is higher level than the spell slot you used to Counterspell, you must make a [check](https://bg3.wiki/wiki/Ability_Check) using your spellcasting ability*[[See: Bugs](https://bg3.wiki/wiki/Counterspell#Bugs)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
+If it is higher level than the spell slot you used to Counterspell, you must make a [check](../core-rules/abilities.md) using your spellcasting ability*[[See: Bugs](../spells/level-3/counterspell.md)]* to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter.
 
-This spell can be cast while you are [Silenced](https://bg3.wiki/wiki/Silenced).
+This spell can be cast while you are [Silenced](../conditions/silenced.md).
 
-[Misty Step](https://bg3.wiki/wiki/Misty_Step) (Bonus Action + Level 2 Spell Slot)
+[Misty Step](../spells/level-2/misty-step.md) (Bonus Action + Level 2 Spell Slot)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Githyanki Crossbow](https://bg3.wiki/wiki/Githyanki_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Githyanki Crossbow](../equipment/weapons/githyanki-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Ray of Frost](https://bg3.wiki/wiki/Ray_of_Frost) (Action)
+[Ray of Frost](../spells/level-0/ray-of-frost.md) (Action)
 
-Reduces the target's [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) by 3 m (10 ft).
+Reduces the target's [Movement Speed](../core-rules/resources.md) by 3 m (10 ft).
 
 - Range: 18 m (60 ft)
 
-[Shatter](https://bg3.wiki/wiki/Shatter) (Action + Level 2 Spell Slot)
+[Shatter](../spells/level-2/shatter.md) (Action + Level 2 Spell Slot)
 
 Damages all nearby creatures and objects.
 
-Creatures made of inorganic material such as stone have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on their [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Creatures made of inorganic material such as stone have [Disadvantage](../core-rules/advantage.md) on their [Saving Throw](../core-rules/saving-throws.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 3 m (10 ft) Radius
 
-[Shocking Grasp](https://bg3.wiki/wiki/Shocking_Grasp) (Action)
+[Shocking Grasp](../spells/level-0/shocking-grasp.md) (Action)
 
-The target cannot use [Reactions](https://bg3.wiki/wiki/Reaction). This spell has [Advantage](https://bg3.wiki/wiki/Advantage) on creatures with metal [Armour](https://bg3.wiki/wiki/Armour).
+The target cannot use [Reactions](../core-rules/resources.md). This spell has [Advantage](../core-rules/advantage.md) on creatures with metal [Armour](../equipment/armour/armour.md).
 
 - Melee: 1.5 m (5 ft)
 
-[Thunderwave](https://bg3.wiki/wiki/Thunderwave) (Action + Level 1 Spell Slot)
+[Thunderwave](../spells/level-1/thunderwave.md) (Action + Level 1 Spell Slot)
 
-Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](https://bg3.wiki/wiki/Thunder) damage.
+Release a wave of thunderous force that pushes away all creatures and objects in an area, while also dealing [Thunder](../core-rules/damage-types/thunder.md) damage.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - AoE: 5 m (17 ft) Cube
 - Pushes: 8 m (27 ft)
 
 ### Loot
 
-- [Githyanki Crossbow](https://bg3.wiki/wiki/Githyanki_Crossbow)
-- [Githyanki Egg](https://bg3.wiki/wiki/Githyanki_Egg)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)
-- [Varsh Ko'kuu's Boots](https://bg3.wiki/wiki/Varsh_Ko%27kuu%27s_Boots)[2]
+- [Githyanki Crossbow](../equipment/weapons/githyanki-crossbow.md)
+- [Githyanki Egg](../items/other/githyanki-egg.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)
+- [Varsh Ko'kuu's Boots](../equipment/footwear/varsh-kokuus-boots.md)[2]
 
 ## Related literature
 
-- [Notice to Varsh Ko'kuu](https://bg3.wiki/wiki/Notice_to_Varsh_Ko%27kuu)
+- [Notice to Varsh Ko'kuu](../items/books/notice-to-varsh-kokuu.md)
 
 ## Related quests
 
-- [Steal a Githyanki Egg](https://bg3.wiki/wiki/Steal_a_Githyanki_Egg)
+- [Steal a Githyanki Egg](../quests/steal-a-githyanki-egg.md)
 
 ## Notes and references
 

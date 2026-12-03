@@ -21,7 +21,7 @@ wiki_categories:
 
 # Elda (Night Blade)
 
-> Not to be confused with [Elda (Flaming Fist)](https://bg3.wiki/wiki/Elda_(Flaming_Fist))
+> Not to be confused with [Elda (Flaming Fist)](elda-flaming-fist.md)
 
 ## Night Blade Elda
 
@@ -44,19 +44,19 @@ Female
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Archetype
 
-[Night Blade](https://bg3.wiki/wiki/Night_Blade)
+[Night Blade](night-blade.md)
 
 - Balanced
 - Explorer
@@ -114,12 +114,12 @@ Female
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -173,12 +173,12 @@ Female
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -232,12 +232,12 @@ Female
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -253,7 +253,7 @@ Female
 
 `Human_Cultist_Bhaal_NightBlade`
 
-**Night Blade Elda** is a human [Night Blade](https://bg3.wiki/wiki/Night_Blade) who can be found at the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) in the [Undercity](https://bg3.wiki/wiki/Undercity) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate).
+**Night Blade Elda** is a human [Night Blade](night-blade.md) who can be found at the [Bhaal Temple](../locations/bhaal-temple.md) in the [Undercity](../locations/undercity.md) of [Baldur's Gate](../locations/baldurs-gate.md).
 
 > “ Shhh. Silence is good. No screaming. No crying. No pleading. No air escapes. „
 
@@ -263,9 +263,9 @@ Female
 
 ### Act Three
 
-Elda is in the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple) in the [Undercity](https://bg3.wiki/wiki/Undercity) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). She patrols the upper balcony of the temple, near the entrance, and never descends to the central altar ground. When spoken with, Elda talks about how silence is good, and that when she "squeezes", she "makes sure they're quiet".
+Elda is in the [Bhaal Temple](../locations/bhaal-temple.md) in the [Undercity](../locations/undercity.md) of [Baldur's Gate](../locations/baldurs-gate.md). She patrols the upper balcony of the temple, near the entrance, and never descends to the central altar ground. When spoken with, Elda talks about how silence is good, and that when she "squeezes", she "makes sure they're quiet".
 
-Elda remains neutral to the party unless attacked, regardless of whether or not the player character is the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) or Orin is killed.
+Elda remains neutral to the party unless attacked, regardless of whether or not the player character is the [Dark Urge](the-dark-urge-origin.md) or Orin is killed.
 
 Of all things, Elda likes silence most, and relishes in "making them all quiet". Thus, she prefers to strangle her victims. If the player character is the Dark Urge, she complains to them of Orin's endless prattle about them. After the fight, she is indifferent to whether the Dark Urge embraces or rejects their Bhaalspawn legacy – the only thing she cares for is Orin's newfound silence.
 
@@ -273,7 +273,7 @@ Of all things, Elda likes silence most, and relishes in "making them all quiet".
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -281,4 +281,4 @@ Make a melee attack with your equipped weapon.
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger) - 3x
+- [Dagger](../equipment/weapons/dagger.md) - 3x

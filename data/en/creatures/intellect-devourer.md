@@ -17,7 +17,7 @@ wiki_categories:
 
 # Intellect Devourer
 
-> To see the adjusted stats of the weakened version of this creature at the [Ravaged Beach](../locations/ravaged-beach.md), see [Intellect Devourer (Weakened)](https://bg3.wiki/wiki/Intellect_Devourer_(Weakened))
+> To see the adjusted stats of the weakened version of this creature at the [Ravaged Beach](../locations/ravaged-beach.md), see [Intellect Devourer (Weakened)](intellect-devourer-weakened.md)
 
 ## Intellect Devourer
 
@@ -202,13 +202,13 @@ wiki_categories:
 
 Intellect devourers resemble glistening brains with four short clawed legs. They are drawn to, and feed on, [Intelligence](../core-rules/abilities/intelligence.md). Illithids breed intellect devourers by transforming the brain of a thrall. The subjected brain grows legs and becomes independent of its original body.
 
-Intellect devourers on the [Ravaged Beach](../locations/ravaged-beach.md) have the passive [Weakened](https://bg3.wiki/wiki/Weakened), lowering [Armour Class](../core-rules/armour-class.md) by 5, [Hit Points](../core-rules/hit-points.md) by 6, and removing Darkvision. However, they can still be dangerous if they group up on a single character.
+Intellect devourers on the [Ravaged Beach](../locations/ravaged-beach.md) have the passive [Weakened](../features/passive/weakened.md), lowering [Armour Class](../core-rules/armour-class.md) by 5, [Hit Points](../core-rules/hit-points.md) by 6, and removing Darkvision. However, they can still be dangerous if they group up on a single character.
 
 ## Combat
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Intellect_Devourer)) (Action)
+[Claws](../features/actions/claws-intellect-devourer.md) (Action)
 
 Lash out with deadly claws.
 
@@ -221,7 +221,7 @@ Consume a creature's mind. If its [Intelligence](../core-rules/abilities/intelli
 - [INT](../core-rules/abilities/intelligence.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Synaptic Discharge](https://bg3.wiki/wiki/Synaptic_Discharge) (Action)
+[Synaptic Discharge](../features/actions/synaptic-discharge.md) (Action)
 
 Expel a wave of telepathic energy.
 
@@ -240,5 +240,5 @@ Chance to drop:
 
 ## Intellect devourer enemy variants
 
-- [Intellect Devourer (Weakened)](https://bg3.wiki/wiki/Intellect_Devourer_(Weakened))
-- [Intellect Glutton](https://bg3.wiki/wiki/Intellect_Glutton)
+- [Intellect Devourer (Weakened)](intellect-devourer-weakened.md)
+- [Intellect Glutton](intellect-glutton.md)

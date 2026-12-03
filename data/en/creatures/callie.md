@@ -38,29 +38,29 @@ Female
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
@@ -122,11 +122,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Explorer Difficulty Stats
 
@@ -180,11 +180,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Tactician Difficulty Stats
 
@@ -238,11 +238,11 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Tenacity**](https://bg3.wiki/wiki/Tenacity)Upon missing a melee attack, still deals [bludgeoning](https://bg3.wiki/wiki/Bludgeoning) damage equal to [STR](https://bg3.wiki/wiki/STR) modifier or a minimum of 1.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Tenacity**](../features/passive/tenacity.md)Upon missing a melee attack, still deals [bludgeoning](../core-rules/damage-types/bludgeoning.md) damage equal to [STR](../core-rules/abilities/strength.md) modifier or a minimum of 1.
 
 ## Technical
 
@@ -266,7 +266,7 @@ Female
 
 `Gold_Pocket_Random`
 
-**Harper Callie** is a cheerful but vicious[1] [Harper](https://bg3.wiki/wiki/Harper) at [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) during [Act Two](https://bg3.wiki/wiki/Act_Two). She reports directly to [Jaheira](https://bg3.wiki/wiki/Jaheira), relaying information from [Quartermaster Talli](https://bg3.wiki/wiki/Talli) to her.
+**Harper Callie** is a cheerful but vicious[1] [Harper](https://bg3.wiki/wiki/Harper) at [Last Light Inn](../locations/last-light-inn.md) during [Act Two](../quests/acts/act-two.md). She reports directly to [Jaheira](jaheira.md), relaying information from [Quartermaster Talli](talli.md) to her.
 
 > “ Pretty as you are, this is no time for a natter. Head on in to Last Light. „
 
@@ -278,58 +278,58 @@ Female
 
 #### Last Light Inn
 
-Callie is at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), where she guards the entrance to the inn proper and watches over the main plaza from behind a barricade, next to the main door. Occasionally, she steps away from her post to talk to [Jaheira](https://bg3.wiki/wiki/Jaheira)[2] about [absolutist](https://bg3.wiki/wiki/Absolute) patrols, or talks with [Quartermaster Talli](https://bg3.wiki/wiki/Talli) about supplies.[3]
+Callie is at the [Last Light Inn](../locations/last-light-inn.md), where she guards the entrance to the inn proper and watches over the main plaza from behind a barricade, next to the main door. Occasionally, she steps away from her post to talk to [Jaheira](jaheira.md)[2] about [absolutist](../unsorted/absolute.md) patrols, or talks with [Quartermaster Talli](talli.md) about supplies.[3]
 
-If the party is vouched for by [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) but then exposes him as a [True Soul](https://bg3.wiki/wiki/True_Soul), Callie joins the fight against his summoned [Crawling Claws](https://bg3.wiki/wiki/Crawling_Claw_(creature)) if she is close enough. Depending on proximity, she may be [Stunned](https://bg3.wiki/wiki/Stunned) or [Surprised](https://bg3.wiki/wiki/Surprised).
+If the party is vouched for by [Marcus](marcus-falgor.md) but then exposes him as a [True Soul](../unsorted/absolute.md), Callie joins the fight against his summoned [Crawling Claws](crawling-claw-creature.md) if she is close enough. Depending on proximity, she may be [Stunned](../conditions/stunned.md) or [Surprised](../conditions/surprised.md).
 
 #### Resolve the Abduction
 
-When Marcus attacks the inn and attempts to kidnap [Isobel](https://bg3.wiki/wiki/Isobel) during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), Callie more often than not fails her saving throw and is [Impaled](https://bg3.wiki/wiki/Impaled) for the remainder of the battle. If Isobel is not saved, Callie and everyone in Last Light Inn turn into a [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)), save for Jaheira.
+When Marcus attacks the inn and attempts to kidnap [Isobel](isobel.md) during [Resolve the Abduction](../quests/resolve-the-abduction.md), Callie more often than not fails her saving throw and is [Impaled](../conditions/impaled.md) for the remainder of the battle. If Isobel is not saved, Callie and everyone in Last Light Inn turn into a [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md), save for Jaheira.
 
 #### Assault Moonrise Towers
 
-If Isobel is saved at the Last Light Inn, and the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for Moonrise, Callie follows Jaheira to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). However, Callie is killed during the fight against [Absolute](https://bg3.wiki/wiki/Absolute) forces before the party can arrive. Her corpse is on the bridge leading to Moonrise Towers, implying she was amongst the first to fall in battle.
+If Isobel is saved at the Last Light Inn, and the [Nightsong](aylin.md) is freed from her cage and heads for Moonrise, Callie follows Jaheira to [Moonrise Towers](../locations/moonrise-towers.md). However, Callie is killed during the fight against [Absolute](../unsorted/absolute.md) forces before the party can arrive. Her corpse is on the bridge leading to Moonrise Towers, implying she was amongst the first to fall in battle.
 
 ## Combat
 
 ### Attacks and actions
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die) – [Greatclub](https://bg3.wiki/wiki/Greatclub)
+[Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md) (Action + Superiority Die) – [Greatclub](../equipment/weapons/greatclub.md)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greatclub](https://bg3.wiki/wiki/Greatclub)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greatclub](../equipment/weapons/greatclub.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) (Action + Superiority Die) – [Greatclub](https://bg3.wiki/wiki/Greatclub)
+[Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md) (Action + Superiority Die) – [Greatclub](../equipment/weapons/greatclub.md)
 
-Possibly [Frighten](https://bg3.wiki/wiki/Frightened) your target. They'll have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Ability Checks](https://bg3.wiki/wiki/Ability_Check) and [Attack Rolls](https://bg3.wiki/wiki/Attack_Roll) and be unable to move.
+Possibly [Frighten](../conditions/frightened.md) your target. They'll have [Disadvantage](../core-rules/advantage.md) on [Ability Checks](../core-rules/abilities.md) and [Attack Rolls](../core-rules/attacks.md) and be unable to move.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
 [4][5]
 
 ### Loot
 
-- [Greatclub](https://bg3.wiki/wiki/Greatclub)
-- [Ring Mail Armour](https://bg3.wiki/wiki/Ring_Mail_Armour)
+- [Greatclub](../equipment/weapons/greatclub.md)
+- [Ring Mail Armour](../equipment/armour/ring-mail-armour.md)
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
 
 ## Notes and references
 
 1. ↑ Devnotes:<br>*Callie is a Harper and a dwarf. Small but vicious, she is a cheerful person who doesn't hesitate to get her hands dirty. She believes ketheric should die for his crimes.*
-2. ↑ "Dialogue with [Jaheira](https://bg3.wiki/wiki/Jaheira):<br>*"Patrols report more activity among the cultists, ma'am."* - Callie <br>*"Preparing to march, I wager."* - Jaheira <br>*"Seems that way."*
-3. ↑ "Dialogue with [Talli](https://bg3.wiki/wiki/Talli):<br>*"Jaheira wants to know about supplies. Will we make it home?"* - Callie <br>*"Burning through our oil, but it should just about do."* - Talli <br>*"Just about?"*<br> *"Just about."*
-4. ↑ As of [Patch 6](https://bg3.wiki/wiki/Patch_Notes) and after, despite having [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), Callie is not able to attack twice during her turns.
-5. ↑ Unlike [Branthos](https://bg3.wiki/wiki/Branthos), Callie can use both her [Menacing Attack (Melee)](https://bg3.wiki/wiki/Menacing_Attack_(Melee)) and [Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) actions. This is due to Branthos being given a player version of Disarming Attack that require [Superiority Die](https://bg3.wiki/wiki/Superiority_Die), while Callie's NPC versions don't require any.
+2. ↑ "Dialogue with [Jaheira](jaheira.md):<br>*"Patrols report more activity among the cultists, ma'am."* - Callie <br>*"Preparing to march, I wager."* - Jaheira <br>*"Seems that way."*
+3. ↑ "Dialogue with [Talli](talli.md):<br>*"Jaheira wants to know about supplies. Will we make it home?"* - Callie <br>*"Burning through our oil, but it should just about do."* - Talli <br>*"Just about?"*<br> *"Just about."*
+4. ↑ As of [Patch 6](../meta/patch-notes.md) and after, despite having [Extra Attack](../features/passive/extra-attack.md), Callie is not able to attack twice during her turns.
+5. ↑ Unlike [Branthos](branthos.md), Callie can use both her [Menacing Attack (Melee)](../features/actions/menacing-attack-melee.md) and [Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md) actions. This is due to Branthos being given a player version of Disarming Attack that require [Superiority Die](../features/other/superiority-die.md), while Callie's NPC versions don't require any.

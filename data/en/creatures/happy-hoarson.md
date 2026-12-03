@@ -34,21 +34,21 @@ Male
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 - Balanced
 
@@ -100,8 +100,8 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
 
 ## Technical
 
@@ -117,7 +117,7 @@ Male
 
 `Halfling_Melee`
 
-**Happy Hoarson** is an NPC in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). He's found at the party site during the [Epilogue](https://bg3.wiki/wiki/Epilogue)
+**Happy Hoarson** is an NPC in [Baldur's Gate 3](../meta/baldurs-gate-3.md). He's found at the party site during the [Epilogue](../quests/acts/epilogue.md)
 
 > “ He's going to kill me, isn't he? „
 
@@ -127,8 +127,8 @@ Male
 
 ### Epilogue
 
-Happy was caught stealing from the battlesite of the Battle for Baldur's Gate by [Minsc](https://bg3.wiki/wiki/Minsc). Minsc held him over the edge of [High Hall](https://bg3.wiki/wiki/High_Hall) for over two hours, until they both were transported to Withers' party.
+Happy was caught stealing from the battlesite of the Battle for Baldur's Gate by [Minsc](minsc.md). Minsc held him over the edge of [High Hall](../locations/high-hall.md) for over two hours, until they both were transported to Withers' party.
 
-When initially speaking to Happy, conversation begins with Minsc instead. Minsc berates Happy for being a scoundrel who does not deserve to be in the presence of so many heroes. Still, the Rashemaan believes Happy could make better of himself, but ultimately it is up to [Boo](https://bg3.wiki/wiki/Boo) whether he lives or dies.
+When initially speaking to Happy, conversation begins with Minsc instead. Minsc berates Happy for being a scoundrel who does not deserve to be in the presence of so many heroes. Still, the Rashemaan believes Happy could make better of himself, but ultimately it is up to [Boo](boo.md) whether he lives or dies.
 
 When spoken to again, Happy quivers in fear of Boo.

@@ -125,7 +125,7 @@ Male
 - [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 - [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
@@ -185,7 +185,7 @@ Male
 - [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 - [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
@@ -245,7 +245,7 @@ Male
 - [**Duergar Resilience**](../features/passive/duergar-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [illusions](../lists/illusion.md) and being [charmed](../conditions/technical/charmed-status-group.md) or [paralysed](../conditions/paralysed.md).
 - [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Sunlight Sensitivity**](https://bg3.wiki/wiki/Sunlight_Sensitivity)Has disadvantage on attack rolls and Perception checks while in sunlight.
+- [**Sunlight Sensitivity**](../features/passive/sunlight-sensitivity.md)Has disadvantage on attack rolls and Perception checks while in sunlight.
 - [**Superior Darkvision**](../features/passive/superior-darkvision.md)Can see in the dark up to 24 m (80 ft).
 - [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
 
@@ -281,7 +281,7 @@ Male
 
 ### Act One
 
-Garmor guards the boats in the [Decrepit Village](https://bg3.wiki/wiki/Decrepit_Village). He is a duergar of few words, and directs the party to seek out Gekh instead.
+Garmor guards the boats in the [Decrepit Village](../locations/decrepit-village.md). He is a duergar of few words, and directs the party to seek out Gekh instead.
 
 ## Combat
 
@@ -304,7 +304,7 @@ Make a melee attack with your equipped weapon.
 
 [Rage: Bear Heart](../features/actions/rage-bear-heart.md) (Bonus Action + Rage Charge)
 
-Enter a [Rage](https://bg3.wiki/wiki/Rage:_Bear_Heart_(condition)) that makes you tough enough to stand up to any punishment.
+Enter a [Rage](../conditions/rage-bear-heart-condition.md) that makes you tough enough to stand up to any punishment.
 
 You can use [Unrelenting Ferocity](../features/actions/unrelenting-ferocity.md), and have [Resistance](../core-rules/resistances.md) to all damage types except [Psychic](../core-rules/damage-types/psychic.md) damage.
 
@@ -337,9 +337,9 @@ Can only be used once per Rage.
 ### Allies
 
 - [Gekh Coal](gekh-coal.md)
-- [Holvik](https://bg3.wiki/wiki/Holvik)
-- [Lurgan](https://bg3.wiki/wiki/Lurgan)
-- [Reanimated Corpse](https://bg3.wiki/wiki/Reanimated_Corpse) - 7x, if reanimated by Gekh
+- [Holvik](holvik.md)
+- [Lurgan](lurgan.md)
+- [Reanimated Corpse](reanimated-corpse.md) - 7x, if reanimated by Gekh
 
 ### Loot
 
@@ -348,7 +348,7 @@ Can only be used once per Rage.
 
 ## Related quests
 
-- [Avenge Glut's Circle](https://bg3.wiki/wiki/Avenge_Glut's_Circle)
-- [Cure the Poisoned Gnome](https://bg3.wiki/wiki/Cure_the_Poisoned_Gnome)
-- [Defeat the Duergar Intruders](https://bg3.wiki/wiki/Defeat_the_Duergar_Intruders)
-- [Find the Missing Boots](https://bg3.wiki/wiki/Find_the_Missing_Boots)
+- [Avenge Glut's Circle](../quests/avenge-gluts-circle.md)
+- [Cure the Poisoned Gnome](../quests/cure-the-poisoned-gnome.md)
+- [Defeat the Duergar Intruders](../quests/defeat-the-duergar-intruders.md)
+- [Find the Missing Boots](../quests/find-the-missing-boots.md)

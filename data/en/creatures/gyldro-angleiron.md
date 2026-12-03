@@ -32,33 +32,33 @@ wiki_categories:
 
 ### Hometown
 
-[Rivington](https://bg3.wiki/wiki/Rivington), [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Rivington](../locations/rivington.md), [Baldur's Gate](../locations/baldurs-gate.md)
 
 ### Occupation
 
-Blacksmith<br>Owner of the [Rivington General](https://bg3.wiki/wiki/Rivington_General)
+Blacksmith<br>Owner of the [Rivington General](../locations/rivington-general.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Fighter](https://bg3.wiki/wiki/Fighter)
+[Fighter](../classes/fighter.md)
 
 ### Subclass
 
-[Battle Master](https://bg3.wiki/wiki/Battle_Master)
+[Battle Master](../classes/subclasses/battle-master.md)
 
 - Balanced
 
@@ -114,8 +114,8 @@ Blacksmith<br>Owner of the [Rivington General](https://bg3.wiki/wiki/Rivington_G
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -139,7 +139,7 @@ Blacksmith<br>Owner of the [Rivington General](https://bg3.wiki/wiki/Rivington_G
 
 `Gold_Pocket_Wealthy`
 
-**Gyldro Angleiron** is a [human](https://bg3.wiki/wiki/Human) blacksmith who owns the [Rivington General](https://bg3.wiki/wiki/Rivington_General) in [Rivington](https://bg3.wiki/wiki/Rivington).
+**Gyldro Angleiron** is a [human](../races/human.md) blacksmith who owns the [Rivington General](../locations/rivington-general.md) in [Rivington](../locations/rivington.md).
 
 > “ If you're a customer, go down to the shop. Otherwise - clear off. „
 
@@ -147,11 +147,11 @@ Blacksmith<br>Owner of the [Rivington General](https://bg3.wiki/wiki/Rivington_G
 
 ## Involvement
 
-Gyldro is busy forging weapons and, if spoken with, directs the party downstairs to [Exxvikyap](https://bg3.wiki/wiki/Exxvikyap), if they wish to trade.
+Gyldro is busy forging weapons and, if spoken with, directs the party downstairs to [Exxvikyap](exxvikyap.md), if they wish to trade.
 
-Gyldro Angleiron is one of the potential disguises of [Orin the Red](https://bg3.wiki/wiki/Orin). If the party meets Orin as Gyldro, she asks the interacting party member a number of questions about weapons and methods of killing they enjoy. Describing their perfect weapon to false Gyldro grants the inspiration [Dream Big](https://bg3.wiki/wiki/Guild_Artisan#Dream_Big) to party members with the [Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background.[1]
+Gyldro Angleiron is one of the potential disguises of [Orin the Red](orin.md). If the party meets Orin as Gyldro, she asks the interacting party member a number of questions about weapons and methods of killing they enjoy. Describing their perfect weapon to false Gyldro grants the inspiration [Dream Big](../backgrounds/guild-artisan.md) to party members with the [Guild Artisan](../backgrounds/guild-artisan.md) background.[1]
 
-If Gyldro is the first Orin's impersonation encountered in the current playthrough, this also grants the [Personal Relations](https://bg3.wiki/wiki/Haunted_One#Personal_Relations) inspiration to characters with the [Haunted One](https://bg3.wiki/wiki/Haunted_One) background.
+If Gyldro is the first Orin's impersonation encountered in the current playthrough, this also grants the [Personal Relations](../backgrounds/haunted-one.md) inspiration to characters with the [Haunted One](../backgrounds/haunted-one.md) background.
 
 After Orin has left, the real Gyldro runs out of a nearby room and accuses the party of attacking him:
 
@@ -180,52 +180,52 @@ Gyldro complains the party is lying and the player character can respond:
 
 Failing to pass an ability check or otherwise explain that it was not the party turns him hostile.
 
-On returning to him later, he is dead, with a letter from Orin saying how disappointed she is that the party did not kill the blacksmith. His corpse is later moved to the [Temple of Bhaal](https://bg3.wiki/wiki/Temple_of_Bhaal).
+On returning to him later, he is dead, with a letter from Orin saying how disappointed she is that the party did not kill the blacksmith. His corpse is later moved to the [Temple of Bhaal](../locations/bhaal-temple.md).
 
-Although presenting as a gruff and melancholy blacksmith, the party can read the diary and notes in his home, across from his smithy, to learn he is an introspective soul, an aspiring artist and is aware something is amiss in the city. If spoken to after meeting with [Wulbren Bongle](https://bg3.wiki/wiki/Wulbren) in [Angleiron's Cellar](https://bg3.wiki/wiki/Angleiron%27s_Cellar), a conversation option presents to learn more about why he agreed to shelter Wulbren and the rest of the [Ironhand Gnomes](https://bg3.wiki/wiki/Clan_Ironhand) there.
+Although presenting as a gruff and melancholy blacksmith, the party can read the diary and notes in his home, across from his smithy, to learn he is an introspective soul, an aspiring artist and is aware something is amiss in the city. If spoken to after meeting with [Wulbren Bongle](wulbren-bongle.md) in [Angleiron's Cellar](../locations/rivington-general.md), a conversation option presents to learn more about why he agreed to shelter Wulbren and the rest of the [Ironhand Gnomes](../lore/clan-ironhand.md) there.
 
 ## Combat
 
 ### Attacks and actions
 
-[Action Surge](https://bg3.wiki/wiki/Action_Surge)
+[Action Surge](../features/actions/action-surge.md)
 
-Immediately gain an extra [Action](https://bg3.wiki/wiki/Resources#Action) to use this turn.
+Immediately gain an extra [Action](../core-rules/resources.md) to use this turn.
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Disarming Attack (Melee)](https://bg3.wiki/wiki/Disarming_Attack_(Melee)) (Action + Superiority Die)
+[Disarming Attack (Melee)](../features/actions/disarming-attack-melee.md) (Action + Superiority Die)
 
 Focus your attack on your foe's hands and possibly force them to drop the weapons they are holding.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Light Hammer](https://bg3.wiki/wiki/Light_Hammer)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Light Hammer](../equipment/weapons/light-hammer.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Second Wind](https://bg3.wiki/wiki/Second_Wind) (Bonus Action)
+[Second Wind](../features/actions/second-wind.md) (Bonus Action)
 
-Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](https://bg3.wiki/wiki/Hit_points).
+Draw on your stamina to protect yourself. You regain 1d10 + Fighter Level [Hit Points](../core-rules/hit-points.md).
 
 - Range: Self
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
 ### Loot
 
-- [Light Hammer](https://bg3.wiki/wiki/Light_Hammer)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Light Hammer](../equipment/weapons/light-hammer.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Related literature
 
-- [Gyldro's Meister Certificate](https://bg3.wiki/wiki/Gyldro%27s_Meister_Certificate)
-- [Into the Feywild](https://bg3.wiki/wiki/Into_the_Feywild)
-- [Journal of Gyldro Angleiron](https://bg3.wiki/wiki/Journal_of_Gyldro_Angleiron)
-- [Letter from 'The Fulfilled Heart'](https://bg3.wiki/wiki/Letter_from_%27The_Fulfilled_Heart%27)
+- [Gyldro's Meister Certificate](../items/books/gyldros-meister-certificate.md)
+- [Into the Feywild](../items/books/into-the-feywild.md)
+- [Journal of Gyldro Angleiron](../items/books/journal-of-gyldro-angleiron.md)
+- [Letter from 'The Fulfilled Heart'](../items/books/letter-from-the-fulfilled-heart.md)
 
 ## Notes and references
 

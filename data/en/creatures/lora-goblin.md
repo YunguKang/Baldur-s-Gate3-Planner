@@ -22,7 +22,7 @@ wiki_categories:
 
 # Lora (goblin)
 
-> Not to be confused with [Lora Bergauz](https://bg3.wiki/wiki/Lora_Bergauz)
+> Not to be confused with [Lora Bergauz](lora-bergauz.md)
 
 ## Sharp-Eye Lora
 
@@ -39,29 +39,29 @@ Female
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Archetype
 
-[Goblin Sharp-Eye](https://bg3.wiki/wiki/Goblin_Sharp-Eye)
+[Goblin Sharp-Eye](goblin-sharp-eye.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -120,8 +120,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -175,8 +175,8 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -230,9 +230,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -286,9 +286,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -312,7 +312,7 @@ Female
 
 `GOB_Goblin_Generic`
 
-**Sharp-Eye Lora** is a goblin in the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Sharp-Eye Lora** is a goblin in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) in [Act Two](../quests/acts/act-two.md).
 
 > “ I miss the camp. It's too quiet out here. „
 
@@ -322,30 +322,30 @@ Female
 
 ### Act Two
 
-Lora greets the nearest party member immediately upon entering the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) from [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail), treating them as [True Souls](https://bg3.wiki/wiki/True_Soul). If they play along, a party member can talk to [Kar'niss](https://bg3.wiki/wiki/Kar%27niss) and arrange safe travel to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), where she and her fellow goblins accompany them. If she survives the [Harper](https://bg3.wiki/wiki/Harper) ambush or the party does not encounter her, she journeys to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and is with [Brawler Vez](https://bg3.wiki/wiki/Vez) and [Warrior Gronag](https://bg3.wiki/wiki/Gronag) west of the throne room.
+Lora greets the nearest party member immediately upon entering the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) from [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md), treating them as [True Souls](../unsorted/absolute.md). If they play along, a party member can talk to [Kar'niss](karniss.md) and arrange safe travel to [Moonrise Towers](../locations/moonrise-towers.md), where she and her fellow goblins accompany them. If she survives the [Harper](https://bg3.wiki/wiki/Harper) ambush or the party does not encounter her, she journeys to [Moonrise Towers](../locations/moonrise-towers.md) and is with [Brawler Vez](vez.md) and [Warrior Gronag](gronag.md) west of the throne room.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) (Action + Bonus Action + Level 1 Spell Slot) – [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow)
+[Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md) (Action + Bonus Action + Level 1 Spell Slot) – [Goblin Bow](../equipment/weapons/goblin-bow.md)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Nimble Escape](https://bg3.wiki/wiki/Nimble_Escape) (Bonus Action)
+[Nimble Escape](../features/actions/nimble-escape.md) (Bonus Action)
 
-Retreat safely: moving won't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+Retreat safely: moving won't provoke [Opportunity Attacks](../features/passive/opportunity-attack.md).
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Goblin Bow](../equipment/weapons/goblin-bow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Worg Companion](https://bg3.wiki/wiki/Worg_Companion) (Action)
+[Worg Companion](../features/actions/worg-companion.md) (Action)
 
 Gain a beast companion that accompanies you on your adventures and fights alongside you.
 
@@ -354,27 +354,27 @@ Gain a beast companion that accompanies you on your adventures and fights alongs
 
 ### Allies
 
-- [Bedi](https://bg3.wiki/wiki/Bedi)
-- [Brawler Vez](https://bg3.wiki/wiki/Vez)
-- [Kansif](https://bg3.wiki/wiki/Kansif)
-- [Kar'niss](https://bg3.wiki/wiki/Kar%27niss)
-- [Warrior Gronag](https://bg3.wiki/wiki/Gronag)
+- [Bedi](bedi.md)
+- [Brawler Vez](vez.md)
+- [Kansif](kansif.md)
+- [Kar'niss](karniss.md)
+- [Warrior Gronag](gronag.md)
 
 ### Loot
 
-- [Arrow of Lightning](https://bg3.wiki/wiki/Arrow_of_Lightning) (if unused)
-- [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow)
-- [Smokepowder Arrow](https://bg3.wiki/wiki/Smokepowder_Arrow) (if unused)
+- [Arrow of Lightning](../items/consumables/arrow-of-lightning.md) (if unused)
+- [Goblin Bow](../equipment/weapons/goblin-bow.md)
+- [Smokepowder Arrow](../items/consumables/smokepowder-arrow.md) (if unused)
 
 ## Related quests
 
-- [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy)
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Seek Protection from the Shadow Curse](https://bg3.wiki/wiki/Seek_Protection_from_the_Shadow_Curse)
+- [Follow the Convoy](../quests/follow-the-convoy.md)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Seek Protection from the Shadow Curse](../quests/seek-protection-from-the-shadow-curse.md)
 
 ## Speak with Dead
 
-Lora's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki/Speak_with_Dead).
+Lora's corpse can be communed with using [Speak with Dead](../spells/level-3/speak-with-dead.md).
 
 [1]
 
@@ -384,17 +384,17 @@ Lora's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki
 
 - Where are you from?
   -
-    - **Sharp-Eye Lora**: [Ragzlin's](https://bg3.wiki/wiki/Dror_Ragzlin)... settlement...
+    - **Sharp-Eye Lora**: [Ragzlin's](dror-ragzlin.md)... settlement...
 
 - What were you doing here?
   -
-    - **Sharp-Eye Lora**: Wait for [drider](https://bg3.wiki/wiki/Drider)... take prisoners...
+    - **Sharp-Eye Lora**: Wait for [drider](../races/drider.md)... take prisoners...
     - Where were you taking prisoners?
       -
         - **Sharp-Eye Lora**: Moonrise Towers...
     - What prisoners have you taken?
       -
-        - **Sharp-Eye Lora**: [Tieflings](https://bg3.wiki/wiki/Tiefling)... [gnomes](https://bg3.wiki/wiki/Gnome)... [duke](https://bg3.wiki/wiki/Ulder_Ravengard)... more...
+        - **Sharp-Eye Lora**: [Tieflings](../races/tiefling.md)... [gnomes](../races/gnome.md)... [duke](ulder-ravengard.md)... more...
 
 - Who were you working for?
   -
@@ -408,7 +408,7 @@ Lora's corpse can be communed with using [Speak with Dead](https://bg3.wiki/wiki
 
 ## Idle banter
 
-While waiting for [Kar'niss](https://bg3.wiki/wiki/Kar%27niss), Lora banters with [Brawler Vez](https://bg3.wiki/wiki/Vez).
+While waiting for [Kar'niss](karniss.md), Lora banters with [Brawler Vez](vez.md).
 
 [2]
 

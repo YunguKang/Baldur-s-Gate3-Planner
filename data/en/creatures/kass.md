@@ -40,21 +40,21 @@ Female
 
 ### Faction
 
-[Gur](https://bg3.wiki/wiki/Gur)
+[Gur](../lore/gur.md)
 
 ### Family
 
-[Gandrel](https://bg3.wiki/wiki/Gandrel) *(father)*<br>[Chessa](https://bg3.wiki/wiki/Chessa) *(sister)*
+[Gandrel](gandrel.md) *(father)*<br>[Chessa](chessa.md) *(sister)*
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
@@ -116,13 +116,13 @@ Female
 
 ## Conditions
 
-- [**Eternally Bound**](https://bg3.wiki/wiki/Eternally_Bound)Immune to all damage
+- [**Eternally Bound**](../conditions/eternally-bound.md)Immune to all damage
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Explorer Difficulty Stats
 
@@ -176,13 +176,13 @@ Female
 
 ## Conditions
 
-- [**Eternally Bound**](https://bg3.wiki/wiki/Eternally_Bound)Immune to all damage
+- [**Eternally Bound**](../conditions/eternally-bound.md)Immune to all damage
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Tactician Difficulty Stats
 
@@ -236,13 +236,13 @@ Female
 
 ## Conditions
 
-- [**Eternally Bound**](https://bg3.wiki/wiki/Eternally_Bound)Immune to all damage
+- [**Eternally Bound**](../conditions/eternally-bound.md)Immune to all damage
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Hypersensitivity**](https://bg3.wiki/wiki/Sunlight_Hypersensitivity)In sunlight, takes [radiant](https://bg3.wiki/wiki/Radiant) damage and has [disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attacks](https://bg3.wiki/wiki/Attack_roll) and [ability checks](https://bg3.wiki/wiki/Ability_check).
-- [**Vampire Regeneration**](https://bg3.wiki/wiki/Vampire_Regeneration)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](https://bg3.wiki/wiki/Radiant) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Hypersensitivity**](../features/passive/sunlight-hypersensitivity.md)In sunlight, takes [radiant](../core-rules/damage-types/radiant.md) damage and has [disadvantage](../core-rules/advantage.md) on [attacks](../core-rules/attacks.md) and [ability checks](../core-rules/abilities.md).
+- [**Vampire Regeneration**](../features/passive/vampire-regeneration.md)Heals 10 [HP](https://bg3.wiki/wiki/HP) per turn, unless under sunlight or recently taken [radiant](../core-rules/damage-types/radiant.md) damage.
 
 ## Technical
 
@@ -266,7 +266,7 @@ Female
 
 `None`
 
-**Kass** is an Undead Vampire Spawn who is imprisoned in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon). She is one of the children recently kidnapped from the [Gur](https://bg3.wiki/wiki/Gur) by [Astarion](https://bg3.wiki/wiki/Astarion) and forcibly turned into a vampire spawn.[1]
+**Kass** is an Undead Vampire Spawn who is imprisoned in [Cazador's Dungeon](../locations/cazadors-dungeon.md). She is one of the children recently kidnapped from the [Gur](../lore/gur.md) by [Astarion](astarion.md) and forcibly turned into a vampire spawn.[1]
 
 > “ I'm hungry, father. I'm so hungry. „
 
@@ -276,39 +276,39 @@ Female
 
 ### Act Three
 
-Kass can be encountered in a prison containing Vampire spawn children in [Cazador's Dungeon](https://bg3.wiki/wiki/Cazador%27s_Dungeon). Like [Chessa](https://bg3.wiki/wiki/Chessa), Kass can either be consumed or set free depending on the choices made after slaying Cazador.
+Kass can be encountered in a prison containing Vampire spawn children in [Cazador's Dungeon](../locations/cazadors-dungeon.md). Like [Chessa](chessa.md), Kass can either be consumed or set free depending on the choices made after slaying Cazador.
 
-If [Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr) is defeated, the party can then choose to consume the souls of all Vampire spawn or free them, the former resulting in her immediate death. If Kass is freed, she can later be seen in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers) with her father [Gandrel](https://bg3.wiki/wiki/Gandrel).
+If [Cazador Szarr](cazador-szarr.md) is defeated, the party can then choose to consume the souls of all Vampire spawn or free them, the former resulting in her immediate death. If Kass is freed, she can later be seen in the [Lower City Sewers](../locations/lower-city-sewers.md) with her father [Gandrel](gandrel.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Bite](https://bg3.wiki/wiki/Bite_(Vampire_Spawn)) (Action)
+[Bite](../features/actions/bite-vampire-spawn.md) (Action)
 
-Sink your fangs into a target and [Sap](https://bg3.wiki/wiki/Blood-Sapped) its blood.
+Sink your fangs into a target and [Sap](../conditions/blood-sapped.md) its blood.
 
 Subsequent attacks that sap blood will further reduce the target's maximum hit points.
 
 - Melee: 1.5 m (5 ft)
 
-[Claws](https://bg3.wiki/wiki/Claws_(action)) (Action)
+[Claws](../features/actions/claws-action.md) (Action)
 
 Lash out with deadly claws.
 
 - Melee: 1.5 m (5 ft)
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Vampire_Spawn)) (Action)
+[Multiattack](../features/actions/multiattack-vampire-spawn.md) (Action)
 
-Aim multiple attacks at a target. Each attack deals 2d4 [Slashing](https://bg3.wiki/wiki/Slashing) damage.
+Aim multiple attacks at a target. Each attack deals 2d4 [Slashing](../core-rules/damage-types/slashing.md) damage.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
 ## Related quests
 
-- [Call of the Blood](https://bg3.wiki/wiki/Call_of_the_Blood)
-- [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+- [Call of the Blood](../quests/call-of-the-blood.md)
+- [The Pale Elf](../quests/the-pale-elf.md)
 
 ## Idle banter
 

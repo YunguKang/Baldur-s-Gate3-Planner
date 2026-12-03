@@ -36,21 +36,21 @@ Female
 
 ### Faction
 
-[Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+[Circus of the Last Days](../locations/circus-of-the-last-days.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Gnome](https://bg3.wiki/wiki/Gnome)
+[Gnome](../races/gnome.md)
 
 ### Subrace
 
@@ -106,10 +106,10 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Gnome Cunning**](https://bg3.wiki/wiki/Gnome_Cunning)You have [Advantage](https://bg3.wiki/wiki/Advantage) on Intelligence, Wisdom, and Charisma [Saving Throws](https://bg3.wiki/wiki/Saving_Throws).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Shortened Stride**](https://bg3.wiki/wiki/Shortened_Stride)Your movement speed is 7.5 m (25 ft).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Gnome Cunning**](../features/passive/gnome-cunning.md)You have [Advantage](../core-rules/advantage.md) on Intelligence, Wisdom, and Charisma [Saving Throws](../core-rules/saving-throws.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Shortened Stride**](../features/passive/shortened-stride.md)Your movement speed is 7.5 m (25 ft).
 
 ## Technical
 
@@ -129,7 +129,7 @@ Female
 
 `WYR_Circus_GenericPerformer`
 
-**Elyna** is a [Rock Gnome](https://bg3.wiki/wiki/Rock_Gnome) in the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Rivington](https://bg3.wiki/wiki/Rivington). She is working in the off-limits dressing room area.
+**Elyna** is a [Rock Gnome](../races/gnome.md) in the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Rivington](../locations/rivington.md). She is working in the off-limits dressing room area.
 
 > “ Quiet - it's the middle of Dribbles' show! „
 
@@ -137,4 +137,4 @@ Female
 
 ## Involvement
 
-If she is spoken to during [Dribbles'](https://bg3.wiki/wiki/Dribbles) performance, she scolds the interacting party member. After combat, she laments on what happened to Dribbles and complains about how they had to rely on outsiders (the party) for help.
+If she is spoken to during [Dribbles'](dribbles.md) performance, she scolds the interacting party member. After combat, she laments on what happened to Dribbles and complains about how they had to rely on outsiders (the party) for help.

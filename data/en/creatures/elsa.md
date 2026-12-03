@@ -37,15 +37,15 @@ Female
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -95,7 +95,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -141,7 +141,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -187,7 +187,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -207,7 +207,7 @@ Female
 
 `BG_Child`
 
-**Elsa** is a [human](https://bg3.wiki/wiki/Human) child in the [Rivington](https://bg3.wiki/wiki/Rivington) refugee camp in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Elsa** is a [human](../races/human.md) child in the [Rivington](../locations/rivington.md) refugee camp in [Act Three](../quests/acts/act-three.md).
 
 > “ Too slow, slowpoke! Hah! „
 
@@ -217,4 +217,4 @@ Female
 
 ### Act Three
 
-Elsa is in Rivington playing tag with several other children - [Bobby](https://bg3.wiki/wiki/Bobby), [Billy](https://bg3.wiki/wiki/Billy) and [Steffy](https://bg3.wiki/wiki/Steffy). She is usually running around near the [Requisitioned Barn](https://bg3.wiki/wiki/Requisitioned_Barn) with her friends and ignores the party if they try to interact with her.
+Elsa is in Rivington playing tag with several other children - [Bobby](bobby.md), [Billy](billy.md) and [Steffy](steffy.md). She is usually running around near the [Requisitioned Barn](../locations/requisitioned-barn.md) with her friends and ignores the party if they try to interact with her.

@@ -32,11 +32,11 @@ wiki_categories:
 
 ### Type
 
-[Elemental](https://bg3.wiki/wiki/Elemental)
+[Elemental](../races/elemental.md)
 
 ### Race
 
-[Mephit](https://bg3.wiki/wiki/Mephit)
+[Mephit](../races/mephit.md)
 
 - Balanced
 - Explorer
@@ -82,9 +82,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](https://bg3.wiki/wiki/Force) damage to all creatures within 2 m (7 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Death Burst: Force**](../features/passive/death-burst-force.md)Explodes upon death, dealing 2d6 [force](../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -126,9 +126,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](https://bg3.wiki/wiki/Force) damage to all creatures within 2 m (7 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Death Burst: Force**](../features/passive/death-burst-force.md)Explodes upon death, dealing 2d6 [force](../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -170,9 +170,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Death Burst: Force**](https://bg3.wiki/wiki/Death_Burst:_Force)Explodes upon death, dealing 2d6 [force](https://bg3.wiki/wiki/Force) damage to all creatures within 2 m (7 ft).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Death Burst: Force**](../features/passive/death-burst-force.md)Explodes upon death, dealing 2d6 [force](../core-rules/damage-types/force.md) damage to all creatures within 2 m (7 ft).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -188,11 +188,11 @@ wiki_categories:
 
 `Mephit_Mud_Summon`
 
-**Young Mud Mephits** are a type of [Elemental](https://bg3.wiki/wiki/List_of_Creature_Types#Elemental) creature.
+**Young Mud Mephits** are a type of [Elemental](../lists/list-of-creature-types.md) creature.
 
 ## Involvement
 
-Young Mud Mephits are created by [Ancient Mud Mephits](https://bg3.wiki/wiki/Ancient_Mud_Mephit) during [Act One](https://bg3.wiki/wiki/Act_One) in the secluded [Decrepit Sanctuary](https://bg3.wiki/wiki/Decrepit_Sanctuary). As with most summoned creatures, they give no experience or drops.
+Young Mud Mephits are created by [Ancient Mud Mephits](ancient-mud-mephit.md) during [Act One](../quests/acts/act-one.md) in the secluded [Decrepit Sanctuary](https://bg3.wiki/wiki/Decrepit_Sanctuary). As with most summoned creatures, they give no experience or drops.
 
 Far weaker than their mature counterparts, they serve only to hinder whoever they attack through numbers and the muddy patches they leave behind on death.
 
@@ -200,29 +200,29 @@ Far weaker than their mature counterparts, they serve only to hinder whoever the
 
 ### Attacks and actions
 
-[Death Burst](https://bg3.wiki/wiki/Death_Burst_(Mud)) (Action)
+[Death Burst](../features/actions/death-burst-mud.md) (Action)
 
-Explode in a burst of sticky mud. It dries instantly on any nearby creatures not made of mud, [Restraining](https://bg3.wiki/wiki/Muddy) and hurting them.
+Explode in a burst of sticky mud. It dries instantly on any nearby creatures not made of mud, [Restraining](../conditions/muddy.md) and hurting them.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: Self
 - AoE: 3 m (10 ft) Radius
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
 - Range: 18 m (60 ft)
 
-[Mud Breath](https://bg3.wiki/wiki/Mud_Breath) (Action)
+[Mud Breath](../features/actions/mud-breath.md) (Action)
 
-Belch viscid mud at a foe to [Restrain](https://bg3.wiki/wiki/Muddy) it.
+Belch viscid mud at a foe to [Restrain](../conditions/muddy.md) it.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Cone
 - Recharge: Per turn
 
-[Mud Fling](https://bg3.wiki/wiki/Mud_Fling) (Action)
+[Mud Fling](../features/actions/mud-fling.md) (Action)
 
 Throw a hunk of mud.
 

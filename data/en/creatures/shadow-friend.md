@@ -33,15 +33,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Shadow](https://bg3.wiki/wiki/Shadow)
+[Shadow](../races/shadow.md)
 
 - Balanced
 
@@ -81,10 +81,10 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Sunlight Weakness**](https://bg3.wiki/wiki/Sunlight_Weakness)[Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [attack rolls](https://bg3.wiki/wiki/Attack_rolls) and [saving throws](https://bg3.wiki/wiki/Saving_throws) while in sunlight.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Sunlight Weakness**](../features/passive/sunlight-weakness.md)[Disadvantage](../core-rules/advantage.md) on [attack rolls](../core-rules/attacks.md) and [saving throws](../core-rules/saving-throws.md) while in sunlight.
 
 ## Technical
 
@@ -108,19 +108,19 @@ wiki_categories:
 
 `None`
 
-**Shadow Friend** is a [summoned](https://bg3.wiki/wiki/Summon) [Shadow](https://bg3.wiki/wiki/Shadow) creature.
+**Shadow Friend** is a [summoned](../disambiguation/summon.md) [Shadow](../races/shadow.md) creature.
 
 ## Involvement
 
 ### Act Two
 
-[Oliver](https://bg3.wiki/wiki/Oliver) summmones five these "friends" with the action [Friends Until The End](https://bg3.wiki/wiki/Friends_Until_The_End). Defeating each of these summoned spectres drains 10 hit points from Olivier's protective [Nightdome](https://bg3.wiki/wiki/Nightdome).
+[Oliver](oliver.md) summmones five these "friends" with the action [Friends Until The End](../features/actions/friends-until-the-end.md). Defeating each of these summoned spectres drains 10 hit points from Olivier's protective [Nightdome](../world/nightdome.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Necrotic Claws](https://bg3.wiki/wiki/Necrotic_Claws_(Shadow)) (Action)
+[Necrotic Claws](../features/actions/necrotic-claws-shadow.md) (Action)
 
 Lash out with cursed claws.
 
@@ -128,4 +128,4 @@ Lash out with cursed claws.
 
 ## Related quests
 
-- [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse)
+- [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md)

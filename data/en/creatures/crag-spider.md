@@ -85,7 +85,7 @@ Tiny
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Explorer Difficulty Stats
 
@@ -129,7 +129,7 @@ Tiny
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
 ## Tactician Difficulty Stats
 
@@ -173,9 +173,9 @@ Tiny
 
 - [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Web Walker**](https://bg3.wiki/wiki/Web_Walker)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
+- [**Web Walker**](../features/passive/web-walker.md)Not slowed or [enwebbed](../conditions/enwebbed.md) by web surfaces.
 
-**Crag Spider** is a unique type of spider summoned through the use of the [Spider Egg Sac](https://bg3.wiki/wiki/Spider_Egg_Sac). When [Thrown](../equipment/weapon-properties/thrown.md) it breaks open and spawns five of these spiders which follow whoever used the egg sac. They disappear after a [long rest](../core-rules/resting.md).
+**Crag Spider** is a unique type of spider summoned through the use of the [Spider Egg Sac](../items/consumables/spider-egg-sac.md). When [Thrown](../equipment/weapon-properties/thrown.md) it breaks open and spawns five of these spiders which follow whoever used the egg sac. They disappear after a [long rest](../core-rules/resting.md).
 
 While very lacking in damage or abilities, the spiders are useful as a distraction thanks to their numbers. Their [Web Walker](https://bg3.wiki/wiki/Web_Walker_(Passive_Feature)) passive also makes them quite useful for spider infested areas such as the [Whispering Depths](../locations/whispering-depths.md) in [Act One](../quests/acts/act-one.md).
 
@@ -183,14 +183,14 @@ While very lacking in damage or abilities, the spiders are useful as a distracti
 
 ### Attacks and actions
 
-[Arachnid Jump](https://bg3.wiki/wiki/Arachnid_Jump) (Bonus Action)
+[Arachnid Jump](../features/actions/arachnid-jump.md) (Bonus Action)
 
 Jump up, down, and across. Your [Strength](../core-rules/abilities/strength.md) affects how far you can jump.
 
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Bite](https://bg3.wiki/wiki/Bite_(Tiny_Spider)) (Action)
+[Bite](../features/actions/bite-tiny-spider.md) (Action)
 
 Bite a target.
 

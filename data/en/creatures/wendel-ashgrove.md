@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Male
 
 `None`
 
-**Wendel Ashgrove** is on an outing with his partner at [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Wendel Ashgrove** is on an outing with his partner at [Bloomridge Park](../locations/bloomridge-park.md) in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Right here, just one month ago, my Eugenie agreed to our courtship. It's a good place for romance, take it from me! Though I must admit - all the clankery from the Flaming Fists dampens the mood somewhat. „
 
@@ -220,7 +220,7 @@ Male
 
 ### Act Three
 
-Wendel and [Eugenie Kenridge](https://bg3.wiki/wiki/Eugenie_Kenridge) are conversing at the centre of Bloomridge Park. Although the pair have dated for only one month, Wendel seems to have very strong feelings for her. When Eugenie attempts to tactfully break up with him, he misunderstands and agrees that both of them should get to know more people around them.
+Wendel and [Eugenie Kenridge](eugenie-kenridge.md) are conversing at the centre of Bloomridge Park. Although the pair have dated for only one month, Wendel seems to have very strong feelings for her. When Eugenie attempts to tactfully break up with him, he misunderstands and agrees that both of them should get to know more people around them.
 
 ## Idle banter
 

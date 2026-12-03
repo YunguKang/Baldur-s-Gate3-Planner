@@ -35,25 +35,25 @@ Female
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
@@ -107,9 +107,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -155,9 +155,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -203,9 +203,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -229,7 +229,7 @@ Female
 
 `LOW_Graveyard_FlowerGirl`
 
-**Maude** is a flower vendor in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Maude** is a flower vendor in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ A friendly face at a graveyard is always a treat. How about a flower or two to brighten your day? „
 
@@ -239,7 +239,7 @@ Female
 
 ### Act Three
 
-Maude's shop is set up along the westernmost edge of the [Graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)) in the [Lower City](https://bg3.wiki/wiki/Lower_City). Maude only sells flowers.
+Maude's shop is set up along the westernmost edge of the [Graveyard](../locations/graveyard-lower-city.md) in the [Lower City](../locations/lower-city.md). Maude only sells flowers.
 
 ## Store
 
@@ -249,12 +249,12 @@ Maude's shop is set up along the westernmost edge of the [Graveyard](https://bg3
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Balsam](https://bg3.wiki/wiki/Balsam) | [Balsam](https://bg3.wiki/wiki/Balsam) | 1 | 1/2 |
-| [Autumncrocus](https://bg3.wiki/wiki/Autumncrocus) | [Autumncrocus](https://bg3.wiki/wiki/Autumncrocus) | 1 | 1/2 |
+| [Balsam](../items/other/balsam.md) | [Balsam](../items/other/balsam.md) | 1 | 1/2 |
+| [Autumncrocus](../items/other/autumncrocus.md) | [Autumncrocus](../items/other/autumncrocus.md) | 1 | 1/2 |
 
 *Maude always sells the following flowers:*
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Belladonna](https://bg3.wiki/wiki/Belladonna) | [Belladonna](https://bg3.wiki/wiki/Belladonna) | 1 | Always |
-| [Black Oleander](https://bg3.wiki/wiki/Black_Oleander) | [Black Oleander](https://bg3.wiki/wiki/Black_Oleander) | 1 | Always |
+| [Belladonna](../items/other/belladonna.md) | [Belladonna](../items/other/belladonna.md) | 1 | Always |
+| [Black Oleander](../items/other/black-oleander.md) | [Black Oleander](../items/other/black-oleander.md) | 1 | Always |

@@ -40,29 +40,29 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Drow](https://bg3.wiki/wiki/Drow)
+[Drow](../races/drow.md)
 
 ### Subrace
 
-[Lolth-sworn drow](https://bg3.wiki/wiki/Lolth-sworn_drow)
+[Lolth-sworn drow](../races/drow.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 
@@ -114,9 +114,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -140,7 +140,7 @@ Male
 
 `Gold_Pocket_Random`
 
-**Tomboldt the Pallid** is a [Lolth-Sworn Drow](https://bg3.wiki/wiki/Lolth-Sworn_Drow). He is on the second floor of [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr%27s_Fireworks) workshop in the [Lower City](https://bg3.wiki/wiki/Lower_City) of the [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), in [Act Three](https://bg3.wiki/wiki/Act_Three) of the game, and can be encountered while following the quest [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys).
+**Tomboldt the Pallid** is a [Lolth-Sworn Drow](../races/drow.md). He is on the second floor of [Felogyr's Fireworks](../locations/felogyrs-fireworks.md) workshop in the [Lower City](../locations/lower-city.md) of the [Baldur's Gate](../locations/baldurs-gate.md), in [Act Three](../quests/acts/act-three.md) of the game, and can be encountered while following the quest [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md).
 
 > “ Steady, steady... Any spillage, and they'll be picking my teeth out of the roof beams „
 
@@ -150,11 +150,11 @@ Male
 
 ### Act Three
 
-Tomboldt is the head of the secret explosives' production that hides behind the veneer of the pyrotechnics shop. He conducts his part of operations in a small room separated from the main laboratory by an open doorway, and is guarded by [Black Gauntlet Uva](https://bg3.wiki/wiki/Uva) and several other cultists.
+Tomboldt is the head of the secret explosives' production that hides behind the veneer of the pyrotechnics shop. He conducts his part of operations in a small room separated from the main laboratory by an open doorway, and is guarded by [Black Gauntlet Uva](uva.md) and several other cultists.
 
-There are several documents on Tomboldt's desk: [Ledger of Production: Explosives](https://bg3.wiki/wiki/Ledger_of_Production:_Explosives) and [Ledger of Production: Motivators](https://bg3.wiki/wiki/Ledger_of_Production:_Motivators). Also, in Tomboldt's pockets is a note titled [Installation Report](https://bg3.wiki/wiki/Installation_Report). Collectively, these documents contain references to [Motivators](https://bg3.wiki/wiki/Motivator) and the [Iron Throne](https://bg3.wiki/wiki/Iron_Throne), directing the party toward the [Save the Gondians](https://bg3.wiki/wiki/Save_the_Gondians) quest.
+There are several documents on Tomboldt's desk: [Ledger of Production: Explosives](../items/books/ledger-of-production-explosives.md) and [Ledger of Production: Motivators](../items/books/ledger-of-production-motivators.md). Also, in Tomboldt's pockets is a note titled [Installation Report](../items/books/installation-report.md). Collectively, these documents contain references to [Motivators](../items/other/motivator.md) and the [Iron Throne](../locations/iron-throne.md), directing the party toward the [Save the Gondians](../quests/save-the-gondians.md) quest.
 
-As the [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys) quest cannot be ultimately resolved in a peaceful way, Tomboldt the Pallid joins the fight as soon as he notices any commotion, siding with other followers of [Bane](https://bg3.wiki/wiki/Bane_(deity)) and attacking the party along with other Felogyr's Fireworks employees.
+As the [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md) quest cannot be ultimately resolved in a peaceful way, Tomboldt the Pallid joins the fight as soon as he notices any commotion, siding with other followers of [Bane](bane-deity.md) and attacking the party along with other Felogyr's Fireworks employees.
 
 ## Quotes
 
@@ -166,47 +166,47 @@ As the [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_S
 
 ### Attacks and actions
 
-[Acid Splash](https://bg3.wiki/wiki/Acid_Splash) (Action)
+[Acid Splash](../spells/level-0/acid-splash.md) (Action)
 
 Throw a bubble of acid that damages each creature it hits.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 2 m (7 ft) Radius
 
-[Cloudkill](https://bg3.wiki/wiki/Cloudkill) (Action + Level 5 Spell Slot)
+[Cloudkill](../spells/level-5/cloudkill.md) (Action + Level 5 Spell Slot)
 
-Craft a large cloud that inflicts 5d8 [Poison](https://bg3.wiki/wiki/Poison) damage per turn. You can reposition the cloud every turn.
+Craft a large cloud that inflicts 5d8 [Poison](../core-rules/damage-types/poison.md) damage per turn. You can reposition the cloud every turn.
 
 The cloud Heavily Obscures everything within it.
 
 - Range: 18 m (60 ft)
 
-[Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow) (Action + Level 2 Spell Slot)
+[Melf's Acid Arrow](../spells/level-2/melfs-acid-arrow.md) (Action + Level 2 Spell Slot)
 
-Shoot a green arrow that bursts in a spray of acid. Deals 4d4 [Acid](https://bg3.wiki/wiki/Acid) damage immediately and 2d4 [Acid](https://bg3.wiki/wiki/Acid) damage at the end of the target's next turn.
+Shoot a green arrow that bursts in a spray of acid. Deals 4d4 [Acid](../core-rules/damage-types/acid.md) damage immediately and 2d4 [Acid](../core-rules/damage-types/acid.md) damage at the end of the target's next turn.
 
 If the spell misses, the target still takes half the initial damage, but no damage at the end of its next turn.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ray of Sickness](https://bg3.wiki/wiki/Ray_of_Sickness) (Action + Level 1 Spell Slot)
+[Ray of Sickness](../spells/level-1/ray-of-sickness.md) (Action + Level 1 Spell Slot)
 
-Possibly [Poisons](https://bg3.wiki/wiki/Poisoned) the target.
+Possibly [Poisons](../conditions/poisoned.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Installation Report](https://bg3.wiki/wiki/Installation_Report)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Installation Report](../items/books/installation-report.md)
 
 ## Idle banter
 
@@ -232,13 +232,13 @@ Tombold will mutter to himself while working:
 
 ## Related quests
 
-- [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys)
+- [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md)
 
 ## Related literature
 
-- [Installation Report](https://bg3.wiki/wiki/Installation_Report)
-- [Ledger of Production: Explosives](https://bg3.wiki/wiki/Ledger_of_Production:_Explosives)
-- [Ledger of Production: Motivators](https://bg3.wiki/wiki/Ledger_of_Production:_Motivators)
+- [Installation Report](../items/books/installation-report.md)
+- [Ledger of Production: Explosives](../items/books/ledger-of-production-explosives.md)
+- [Ledger of Production: Motivators](../items/books/ledger-of-production-motivators.md)
 
 ## Notes and references
 

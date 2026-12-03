@@ -34,21 +34,21 @@ Male
 
 ### Faction
 
-[Anti-Hag Support Group](https://bg3.wiki/wiki/Anti-Hag_Support_Group)
+[Anti-Hag Support Group](../lore/anti-hag-support-group.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Fey](https://bg3.wiki/wiki/Fey)
+[Fey](fey.md)
 
 ### Race
 
-[Redcap](https://bg3.wiki/wiki/Redcap)
+[Redcap](../races/redcap.md)
 
 - Balanced
 - Explorer
@@ -102,16 +102,16 @@ Male
 
 ## Conditions
 
-- [**Bloodlust**](https://bg3.wiki/wiki/Bloodlust_(condition))Can attack three times, healing 3d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) if it lands a killing blow.
+- [**Bloodlust**](../conditions/bloodlust-condition.md)Can attack three times, healing 3d8 [Hit Points](../core-rules/hit-points.md) if it lands a killing blow.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethel's Twisted Blessing**](https://bg3.wiki/wiki/Ethel%27s_Twisted_Blessing)As one of Ethel's loyal servants, this redcap has an additional 40 [hit points](https://bg3.wiki/wiki/Hit_points), their [Strength](https://bg3.wiki/wiki/Strength) and [Constitution](https://bg3.wiki/wiki/Constitution) scores are increased +2, and their attacks deal an additional 1~12 [Slashing](https://bg3.wiki/wiki/Slashing) damage.
-- [**Merry Revelry**](https://bg3.wiki/wiki/Merry_Revelry)This Redcap's Bloodlust is subdued when there are traces of alcohol in a target's blood, which means they will primarily target creatures who are sober.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Multiattack: Bloodlust**](https://bg3.wiki/wiki/Multiattack:_Bloodlust)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) while under the effects of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)).
-- [**Steeped in Slaughter**](https://bg3.wiki/wiki/Steeped_in_Slaughter)[Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) made against [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)) foes.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethel's Twisted Blessing**](../features/passive/ethels-twisted-blessing.md)As one of Ethel's loyal servants, this redcap has an additional 40 [hit points](../core-rules/hit-points.md), their [Strength](../core-rules/abilities/strength.md) and [Constitution](../core-rules/abilities/constitution.md) scores are increased +2, and their attacks deal an additional 1~12 [Slashing](../core-rules/damage-types/slashing.md) damage.
+- [**Merry Revelry**](../features/passive/merry-revelry.md)This Redcap's Bloodlust is subdued when there are traces of alcohol in a target's blood, which means they will primarily target creatures who are sober.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Multiattack: Bloodlust**](../features/passive/multiattack-bloodlust.md)Can [Multiattack](../features/actions/multiattack-redcap.md) while under the effects of [Bloodlust](../conditions/bloodlust-condition.md).
+- [**Steeped in Slaughter**](../features/passive/steeped-in-slaughter.md)[Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) made against [Bleeding](../conditions/bleeding.md) foes.
 
 ## Explorer Difficulty Stats
 
@@ -161,16 +161,16 @@ Male
 
 ## Conditions
 
-- [**Bloodlust**](https://bg3.wiki/wiki/Bloodlust_(condition))Can attack three times, healing 3d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) if it lands a killing blow.
+- [**Bloodlust**](../conditions/bloodlust-condition.md)Can attack three times, healing 3d8 [Hit Points](../core-rules/hit-points.md) if it lands a killing blow.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethel's Twisted Blessing**](https://bg3.wiki/wiki/Ethel%27s_Twisted_Blessing)As one of Ethel's loyal servants, this redcap has an additional 40 [hit points](https://bg3.wiki/wiki/Hit_points), their [Strength](https://bg3.wiki/wiki/Strength) and [Constitution](https://bg3.wiki/wiki/Constitution) scores are increased +2, and their attacks deal an additional 1~12 [Slashing](https://bg3.wiki/wiki/Slashing) damage.
-- [**Merry Revelry**](https://bg3.wiki/wiki/Merry_Revelry)This Redcap's Bloodlust is subdued when there are traces of alcohol in a target's blood, which means they will primarily target creatures who are sober.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Multiattack: Bloodlust**](https://bg3.wiki/wiki/Multiattack:_Bloodlust)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) while under the effects of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)).
-- [**Steeped in Slaughter**](https://bg3.wiki/wiki/Steeped_in_Slaughter)[Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) made against [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)) foes.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethel's Twisted Blessing**](../features/passive/ethels-twisted-blessing.md)As one of Ethel's loyal servants, this redcap has an additional 40 [hit points](../core-rules/hit-points.md), their [Strength](../core-rules/abilities/strength.md) and [Constitution](../core-rules/abilities/constitution.md) scores are increased +2, and their attacks deal an additional 1~12 [Slashing](../core-rules/damage-types/slashing.md) damage.
+- [**Merry Revelry**](../features/passive/merry-revelry.md)This Redcap's Bloodlust is subdued when there are traces of alcohol in a target's blood, which means they will primarily target creatures who are sober.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Multiattack: Bloodlust**](../features/passive/multiattack-bloodlust.md)Can [Multiattack](../features/actions/multiattack-redcap.md) while under the effects of [Bloodlust](../conditions/bloodlust-condition.md).
+- [**Steeped in Slaughter**](../features/passive/steeped-in-slaughter.md)[Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) made against [Bleeding](../conditions/bleeding.md) foes.
 
 ## Tactician Difficulty Stats
 
@@ -220,16 +220,16 @@ Male
 
 ## Conditions
 
-- [**Bloodlust**](https://bg3.wiki/wiki/Bloodlust_(condition))Can attack three times, healing 3d8 [Hit Points](https://bg3.wiki/wiki/Hit_points) if it lands a killing blow.
+- [**Bloodlust**](../conditions/bloodlust-condition.md)Can attack three times, healing 3d8 [Hit Points](../core-rules/hit-points.md) if it lands a killing blow.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Ethel's Twisted Blessing**](https://bg3.wiki/wiki/Ethel%27s_Twisted_Blessing)As one of Ethel's loyal servants, this redcap has an additional 40 [hit points](https://bg3.wiki/wiki/Hit_points), their [Strength](https://bg3.wiki/wiki/Strength) and [Constitution](https://bg3.wiki/wiki/Constitution) scores are increased +2, and their attacks deal an additional 1~12 [Slashing](https://bg3.wiki/wiki/Slashing) damage.
-- [**Merry Revelry**](https://bg3.wiki/wiki/Merry_Revelry)This Redcap's Bloodlust is subdued when there are traces of alcohol in a target's blood, which means they will primarily target creatures who are sober.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Multiattack: Bloodlust**](https://bg3.wiki/wiki/Multiattack:_Bloodlust)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Redcap)) while under the effects of [Bloodlust](https://bg3.wiki/wiki/Bloodlust_(condition)).
-- [**Steeped in Slaughter**](https://bg3.wiki/wiki/Steeped_in_Slaughter)[Advantage](https://bg3.wiki/wiki/Advantage) on [Attack Rolls](https://bg3.wiki/wiki/Attack_Rolls) made against [Bleeding](https://bg3.wiki/wiki/Bleeding_(condition)) foes.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Ethel's Twisted Blessing**](../features/passive/ethels-twisted-blessing.md)As one of Ethel's loyal servants, this redcap has an additional 40 [hit points](../core-rules/hit-points.md), their [Strength](../core-rules/abilities/strength.md) and [Constitution](../core-rules/abilities/constitution.md) scores are increased +2, and their attacks deal an additional 1~12 [Slashing](../core-rules/damage-types/slashing.md) damage.
+- [**Merry Revelry**](../features/passive/merry-revelry.md)This Redcap's Bloodlust is subdued when there are traces of alcohol in a target's blood, which means they will primarily target creatures who are sober.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Multiattack: Bloodlust**](../features/passive/multiattack-bloodlust.md)Can [Multiattack](../features/actions/multiattack-redcap.md) while under the effects of [Bloodlust](../conditions/bloodlust-condition.md).
+- [**Steeped in Slaughter**](../features/passive/steeped-in-slaughter.md)[Advantage](../core-rules/advantage.md) on [Attack Rolls](../core-rules/attacks.md) made against [Bleeding](../conditions/bleeding.md) foes.
 
 ## Technical
 
@@ -263,11 +263,11 @@ Male
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dragonborn](https://bg3.wiki/wiki/Dragonborn)
+[Dragonborn](../races/dragonborn.md)
 
 - Balanced
 
@@ -307,7 +307,7 @@ Male
 
 `None`
 
-**Jatlo** is a [redcap](https://bg3.wiki/wiki/Redcap) disguised as a dragonborn, who resides in [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place) in the [Lower City](https://bg3.wiki/wiki/Lower_City). He is a member of the [Anti-Hag Support Group](https://bg3.wiki/wiki/Anti-Hag_Support_Group).
+**Jatlo** is a [redcap](../races/redcap.md) disguised as a dragonborn, who resides in [Old Garlow's Place](../locations/old-garlows-place.md) in the [Lower City](../locations/lower-city.md). He is a member of the [Anti-Hag Support Group](../lore/anti-hag-support-group.md).
 
 > “ Well aren't you a clever one, scale-pest. Faster than these idiots, at least. They mean to hurt Auntie - the best and most beautiful hag in the Realms. „
 
@@ -317,43 +317,43 @@ Male
 
 ### Act Three
 
-Jatlo is in Old Garlow's Place, where he is working with a group of hag survivors. Their leader, [Mayrina](https://bg3.wiki/wiki/Mayrina) has been polymorphed into a sheep.
+Jatlo is in Old Garlow's Place, where he is working with a group of hag survivors. Their leader, [Mayrina](mayrina.md) has been polymorphed into a sheep.
 
-After Mayrina's curse is lifted, she exclaims that Jatlo was the one who cursed her. If Jatlo is confronted, he drops his ruse and reveals himself as a servant of the [hag](https://bg3.wiki/wiki/Hag) and a [Redcap](https://bg3.wiki/wiki/Redcap). He also reverts back to his Redcap form if he is simply attacked.
+After Mayrina's curse is lifted, she exclaims that Jatlo was the one who cursed her. If Jatlo is confronted, he drops his ruse and reveals himself as a servant of the [hag](../races/hag.md) and a [Redcap](../races/redcap.md). He also reverts back to his Redcap form if he is simply attacked.
 
 If the party gets into a fight with the hag survivors before discovering Jatlo's identity, or if they fail to persuade the group, hitting Jatlo causes him to revert to his Redcap form. The other hag survivors become hostile towards him and ally with the party.
 
-If [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) is killed before meeting any of the hag survivors, Jatlo will already be dead, having killed himself when Ethel died.
+If [Auntie Ethel](auntie-ethel.md) is killed before meeting any of the hag survivors, Jatlo will already be dead, having killed himself when Ethel died.
 
 ## Combat
 
 ### Attacks and actions
 
-[Call of the Crustacean](https://bg3.wiki/wiki/Call_of_the_Crustacean) (Bonus Action + Level 3 Spell Slot)
+[Call of the Crustacean](../spells/level-3/call-of-the-crustacean.md) (Bonus Action + Level 3 Spell Slot)
 
-Conjure an [Armoured Crab](https://bg3.wiki/wiki/Armoured_Crab) to fight alongside you. The crab can use [Razor Claw](https://bg3.wiki/wiki/Razor_Claw).
+Conjure an [Armoured Crab](armoured-crab.md) to fight alongside you. The crab can use [Razor Claw](../features/actions/razor-claw.md).
 
 - Range: 18 m (60 ft)
 
-[Ironbound Pursuit](https://bg3.wiki/wiki/Ironbound_Pursuit) (Action)
+[Ironbound Pursuit](../features/actions/ironbound-pursuit.md) (Action)
 
-Launch a flying kick that pushes the target back 2 m (7 ft) and knocks it [Prone](https://bg3.wiki/wiki/Prone).
+Launch a flying kick that pushes the target back 2 m (7 ft) and knocks it [Prone](../conditions/prone.md).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - Pushes: 2 m (7 ft)
 
 ### Loot
 
-- [Ethel's Lair Key](https://bg3.wiki/wiki/Ethel%27s_Lair_Key)
-- [Hag Spy's Note](https://bg3.wiki/wiki/Hag_Spy%27s_Note)
-- [Scimitar +1](https://bg3.wiki/wiki/Scimitar_%2B1)[*verify*]
+- [Ethel's Lair Key](../items/other/ethels-lair-key.md)
+- [Hag Spy's Note](../items/books/hag-spys-note.md)
+- [Scimitar +1](../equipment/weapons/scimitar-plus-1.md)[*verify*]
 
 ## Related literature
 
-- [Report on Old Garlow's](https://bg3.wiki/wiki/Report_on_Old_Garlow%27s)
-- [Request to Join the Hag Survivors](https://bg3.wiki/wiki/Request_to_Join_the_Hag_Survivors)
+- [Report on Old Garlow's](../items/books/report-on-old-garlows.md)
+- [Request to Join the Hag Survivors](../items/books/request-to-join-the-hag-survivors.md)
 
 ## Related quests
 
-- [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors)
+- [Help the Hag Survivors](../quests/help-the-hag-survivors.md)

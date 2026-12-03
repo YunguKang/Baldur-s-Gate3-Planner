@@ -41,15 +41,15 @@ Newspapers street seller
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -99,7 +99,7 @@ Newspapers street seller
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -145,7 +145,7 @@ Newspapers street seller
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -191,7 +191,7 @@ Newspapers street seller
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -215,7 +215,7 @@ Newspapers street seller
 
 `None`
 
-**News Hawker Chalara** is a human child who sells [newspapers](https://bg3.wiki/wiki/Baldur%27s_Mouth_Gazette) in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**News Hawker Chalara** is a human child who sells [newspapers](../items/other/baldurs-mouth-gazette.md) in [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Good day, guv'nor, I gots a copy of the Bladder's Mouth Gazette fresh off the presses for you - good price, too! „
 
@@ -225,4 +225,4 @@ Newspapers street seller
 
 ### Act Three
 
-Chalara is near the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid) tavern in the [Lower City](https://bg3.wiki/wiki/Lower_City) at X: -154 Y: -121. If a party member asks about the *"Bladder's Mouth Gazette"*, Chalara begs them not to tell [Ettvard Needle](https://bg3.wiki/wiki/Ettvard_Needle) because *"he'd be ever so cross"*.
+Chalara is near the [Blushing Mermaid](../locations/the-blushing-mermaid.md) tavern in the [Lower City](../locations/lower-city.md) at X: -154 Y: -121. If a party member asks about the *"Bladder's Mouth Gazette"*, Chalara begs them not to tell [Ettvard Needle](ettvard-needle.md) because *"he'd be ever so cross"*.

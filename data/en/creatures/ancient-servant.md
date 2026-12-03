@@ -48,11 +48,11 @@ Medium
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Mummy](https://bg3.wiki/wiki/Mummy)
+[Mummy](../races/mummy.md)
 
 - Balanced
 - Explorer
@@ -110,9 +110,9 @@ Medium
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Frightened**](https://bg3.wiki/wiki/Multiattack:_Frightened)The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Frightened**](../features/passive/multiattack-frightened.md)The Mummy can [Multiattack](../features/actions/multiattack-mummy.md) if the target is [Frightened](../conditions/frightened.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -166,9 +166,9 @@ Medium
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Frightened**](https://bg3.wiki/wiki/Multiattack:_Frightened)The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Frightened**](../features/passive/multiattack-frightened.md)The Mummy can [Multiattack](../features/actions/multiattack-mummy.md) if the target is [Frightened](../conditions/frightened.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -222,45 +222,45 @@ Medium
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Frightened**](https://bg3.wiki/wiki/Multiattack:_Frightened)The Mummy can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) if the target is [Frightened](https://bg3.wiki/wiki/Frightened_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Frightened**](../features/passive/multiattack-frightened.md)The Mummy can [Multiattack](../features/actions/multiattack-mummy.md) if the target is [Frightened](../conditions/frightened.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
-**Ancient Servants** are a type of [undead](https://bg3.wiki/wiki/Undead) [mummy](https://bg3.wiki/wiki/Mummy_(Race)) found in the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair) and [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave%27s_Mansion) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Ancient Servants** are a type of [undead](../races/undead.md) [mummy](https://bg3.wiki/wiki/Mummy_(Race)) found in the [Ancient Lair](../locations/ancient-lair.md) and [Philgrave's Mansion](../locations/philgraves-mansion.md) during [Act Three](../quests/acts/act-three.md).
 
 ## About ancient servants
 
-Ancient servants are mummified creatures, in service to the Mummy Lord [Mystic Carrion](https://bg3.wiki/wiki/Mystic_Carrion). If exposed, the seven Ancient Servants in Philgrave's Mansion can be spoken to if Mystic Carrion is not hostile. Completing [Defeat Mystic Carrion](https://bg3.wiki/wiki/Defeat_Mystic_Carrion) and ending the fight without killing the Ancient Servants ends their hostilities; they may then thank the player character for freeing them from the Mystic Carrion.
+Ancient servants are mummified creatures, in service to the Mummy Lord [Mystic Carrion](mystic-carrion.md). If exposed, the seven Ancient Servants in Philgrave's Mansion can be spoken to if Mystic Carrion is not hostile. Completing [Defeat Mystic Carrion](https://bg3.wiki/wiki/Defeat_Mystic_Carrion) and ending the fight without killing the Ancient Servants ends their hostilities; they may then thank the player character for freeing them from the Mystic Carrion.
 
-Mummies deal necrotic, bludgeoning and slashing damage, and will use their multiattack on party members who have been [Frightened](https://bg3.wiki/wiki/Frightened).
+Mummies deal necrotic, bludgeoning and slashing damage, and will use their multiattack on party members who have been [Frightened](../conditions/frightened.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Dreadful Glare](https://bg3.wiki/wiki/Dreadful_Glare) (Action)
+[Dreadful Glare](../features/actions/dreadful-glare.md) (Action)
 
-Affix a target with your baleful gaze to [Frighten](https://bg3.wiki/wiki/Frightened) it.
+Affix a target with your baleful gaze to [Frighten](../conditions/frightened.md) it.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - Recharge: Per turn
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Mummy)) (Action)
+[Multiattack](../features/actions/multiattack-mummy.md) (Action)
 
-Aim multiple attacks at a target that is [Frightened](https://bg3.wiki/wiki/Frightened). Each one deals 2d6 [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) and 3d6 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
+Aim multiple attacks at a target that is [Frightened](../conditions/frightened.md). Each one deals 2d6 [Bludgeoning](../core-rules/damage-types/bludgeoning.md) and 3d6 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Rotting Fist](https://bg3.wiki/wiki/Rotting_Fist) (Action)
+[Rotting Fist](../features/actions/rotting-fist.md) (Action)
 
-Drive your fist into a foe and possibly afflict them with [Mummy Rot](https://bg3.wiki/wiki/Mummy_Rot).
+Drive your fist into a foe and possibly afflict them with [Mummy Rot](../conditions/mummy-rot.md).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
 ## Tactics
 
 - Undead servants main tactic is to Frighten creatures with Dreadful Glare, which allows them to use their multiattack.
-- They are weak to fire damage, so spells such as [Fireball](https://bg3.wiki/wiki/Fireball) can be useful. However if encountered in the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair) using spells will deal damage to the caster; it may be better to use items such as [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire) or [Arrow of Fire](https://bg3.wiki/wiki/Arrow_of_Fire), or [cantrips](https://bg3.wiki/wiki/Cantrips) such as [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt).
+- They are weak to fire damage, so spells such as [Fireball](../spells/level-3/fireball.md) can be useful. However if encountered in the [Ancient Lair](../locations/ancient-lair.md) using spells will deal damage to the caster; it may be better to use items such as [Alchemist's Fire](../items/consumables/alchemists-fire.md) or [Arrow of Fire](../items/consumables/arrow-of-fire.md), or [cantrips](../spells/lists/list-of-cantrips.md) such as [Fire Bolt](../spells/level-0/fire-bolt.md).

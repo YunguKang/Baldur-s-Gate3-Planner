@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -100,9 +100,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -126,7 +126,7 @@ Male
 
 `BG_Commoner`
 
-**Furbleston** is a [halfling](https://bg3.wiki/wiki/Halfling) servant to [Lady Jannath](https://bg3.wiki/wiki/Fireliia_Jannath) who can be encountered in [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Furbleston** is a [halfling](../races/halfling.md) servant to [Lady Jannath](fireliia-jannath.md) who can be encountered in [Lady Jannath's Estate](../locations/lady-jannaths-estate.md) in the [Lower City](../locations/lower-city.md).
 
 > “ Refreshments, saer? „
 
@@ -136,15 +136,15 @@ Male
 
 ### Act Three
 
-Furbleston can only be encountered running around the ground floor and first floor of Lady Jannath's Estate if [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras) was never rescued from Brem in Act One. He is running between the kitchen and the guests repeatedly serving hors d’oeuvres.
+Furbleston can only be encountered running around the ground floor and first floor of Lady Jannath's Estate if [Oskar Fevras](oskar-fevras.md) was never rescued from Brem in Act One. He is running between the kitchen and the guests repeatedly serving hors d’oeuvres.
 
-If Oskar Fevras was rescued, the manor is haunted and Furbleston is sent away on a temporary leave of absence at the request of [Chamberlain Mercer](https://bg3.wiki/wiki/Mercer).
+If Oskar Fevras was rescued, the manor is haunted and Furbleston is sent away on a temporary leave of absence at the request of [Chamberlain Mercer](mercer.md).
 
 ## Related literature
 
-- [Dismissal of Staff](https://bg3.wiki/wiki/Dismissal_of_Staff)
-- [Orders for Staff](https://bg3.wiki/wiki/Orders_for_Staff)
+- [Dismissal of Staff](../items/books/dismissal-of-staff.md)
+- [Orders for Staff](../items/books/orders-for-staff.md)
 
 ## Related quests
 
-- [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist)
+- [Free the Artist](../quests/free-the-artist.md)

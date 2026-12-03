@@ -35,15 +35,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Ghoul](https://bg3.wiki/wiki/Ghoul)
+[Ghoul](../races/ghoul.md)
 
 - Balanced
 - Explorer
@@ -93,8 +93,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,8 +140,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -187,8 +187,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -244,26 +244,26 @@ wiki_categories:
 
 `ST_Alchemy_Mushroom_Rare`
 
-**Ghoul Medic** is a [ghoul](https://bg3.wiki/wiki/Ghoul) creature found in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Ghoul Medic** is a [ghoul](../races/ghoul.md) creature found in [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
 ### Act Two
 
-Ghoul Medics are [undead](https://bg3.wiki/wiki/Undead) servants of [Balthazar](https://bg3.wiki/wiki/Balthazar).
+Ghoul Medics are [undead](../races/undead.md) servants of [Balthazar](balthazar.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Ghoul)) (Action)
+[Claws](../features/actions/claws-ghoul.md) (Action)
 
-Lash out with deadly claws and possibly [Paralyse](https://bg3.wiki/wiki/Paralysed) the target.
+Lash out with deadly claws and possibly [Paralyse](../conditions/paralysed.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Expert Stitching](https://bg3.wiki/wiki/Expert_Stitching) (Action)
+[Expert Stitching](../features/actions/expert-stitching.md) (Action)
 
 Stitch up a flesh golem to heal it.
 

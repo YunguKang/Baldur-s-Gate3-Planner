@@ -61,7 +61,7 @@ Guard
 
 ### Archetype
 
-[Adept of the Absolute](https://bg3.wiki/wiki/Adept_of_the_Absolute)
+[Adept of the Absolute](adept-of-the-absolute.md)
 
 ### Class
 
@@ -131,7 +131,7 @@ Guard
 
 ## Conditions
 
-- [**Death Ward**](https://bg3.wiki/wiki/Death_Ward_(condition))If this character is Downed, immediately revive with 1 HP.
+- [**Death Ward**](../conditions/death-ward-condition.md)If this character is Downed, immediately revive with 1 HP.
 
 ## Features
 
@@ -194,7 +194,7 @@ Guard
 
 ## Conditions
 
-- [**Death Ward**](https://bg3.wiki/wiki/Death_Ward_(condition))If this character is Downed, immediately revive with 1 HP.
+- [**Death Ward**](../conditions/death-ward-condition.md)If this character is Downed, immediately revive with 1 HP.
 
 ## Features
 
@@ -257,7 +257,7 @@ Guard
 
 ## Conditions
 
-- [**Death Ward**](https://bg3.wiki/wiki/Death_Ward_(condition))If this character is Downed, immediately revive with 1 HP.
+- [**Death Ward**](../conditions/death-ward-condition.md)If this character is Downed, immediately revive with 1 HP.
 
 ## Features
 
@@ -302,19 +302,19 @@ If party members are observed approaching the main entrance to [Moonrise Towers]
 
 ##### Minthara's escape
 
-> Main article: [Decide Minthara's Fate](https://bg3.wiki/wiki/Decide_Minthara's_Fate)
+> Main article: [Decide Minthara's Fate](../quests/decide-mintharas-fate.md)
 
-If [Minthara](minthara.md) is freed from the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), the party can lead her out of Moonrise Towers through the main entrance. Passing by Merim and Malik results in their blocking the party's path, demanding an explanation as to why Minthara is not in her cell. If Merim is convinced the party has the authority to escort her out (or that she has been fully subjugated), they are satisfied and the party can leave peacefully;[1] otherwise Merim and Malik become hostile.
+If [Minthara](minthara.md) is freed from the [Moonrise Towers Prison](../locations/moonrise-towers-prison.md), the party can lead her out of Moonrise Towers through the main entrance. Passing by Merim and Malik results in their blocking the party's path, demanding an explanation as to why Minthara is not in her cell. If Merim is convinced the party has the authority to escort her out (or that she has been fully subjugated), they are satisfied and the party can leave peacefully;[1] otherwise Merim and Malik become hostile.
 
 ##### Defending Moonrise Towers
 
-If the [Nightsong](aylin.md) is freed and the [Harpers](https://bg3.wiki/wiki/Harpers) launch their assault on Moonrise Towers, Merim is killed during the subsequent battle. Her corpse is at the bottom of the stairs of the main door entering Moonrise, at X: -153 Y: -130.
+If the [Nightsong](aylin.md) is freed and the [Harpers](../lore/harpers.md) launch their assault on Moonrise Towers, Merim is killed during the subsequent battle. Her corpse is at the bottom of the stairs of the main door entering Moonrise, at X: -153 Y: -130.
 
 ## Combat
 
 ### Attacks and actions
 
-[Command: Flee](https://bg3.wiki/wiki/Command:_Flee) (Action + Level 1 Spell Slot)
+[Command: Flee](../spells/level-1/command-flee.md) (Action + Level 1 Spell Slot)
 
 Command a creature to flee from you on its turn and do nothing else.
 
@@ -364,7 +364,7 @@ Engulf a target in a flame-like radiance.
 ### Loot
 
 - [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
-- [Moonrise Guard's Key](https://bg3.wiki/wiki/Moonrise_Guard's_Key)
+- [Moonrise Guard's Key](../items/other/moonrise-guards-key.md)
 - [Quarterstaff](../equipment/weapons/quarterstaff.md)
 - [Scale Mail](../equipment/armour/scale-mail.md)
 

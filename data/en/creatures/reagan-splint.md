@@ -33,15 +33,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-orc](https://bg3.wiki/wiki/Half-orc)
+[Half-orc](../races/half-orc.md)
 
 - Balanced
 - Explorer
@@ -91,7 +91,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -137,7 +137,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -183,7 +183,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -199,7 +199,7 @@ wiki_categories:
 
 `HalfOrc_Commoner`
 
-**Reagan Splint** is staying at a hostel in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Reagan Splint** is staying at a hostel in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Still can't fathom that they hang folk in this city - those gallows get more use than some temples. „
 
@@ -209,10 +209,10 @@ wiki_categories:
 
 ### Act Three
 
-Reagan Splint is one of the residents at [Nortale's Hostel](https://bg3.wiki/wiki/Nortale%27s_Hostel). If interacting, Reagan encourages the party to write letters to [Baldur's Mouth](https://bg3.wiki/wiki/Baldur%27s_Mouth) to raise awareness about the city gallows.
+Reagan Splint is one of the residents at [Nortale's Hostel](../locations/nortales-hostel.md). If interacting, Reagan encourages the party to write letters to [Baldur's Mouth](../locations/baldurs-mouth.md) to raise awareness about the city gallows.
 
-According to the [Hostel Registry](https://bg3.wiki/wiki/Hostel_Registry), Reagan is leaving the hostel within the next tenday due to "that incident".
+According to the [Hostel Registry](../items/books/hostel-registry.md), Reagan is leaving the hostel within the next tenday due to "that incident".
 
 ## Related literature
 
-- [Hostel Registry](https://bg3.wiki/wiki/Hostel_Registry)
+- [Hostel Registry](../items/books/hostel-registry.md)

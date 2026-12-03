@@ -36,21 +36,21 @@ Male
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
@@ -58,7 +58,7 @@ Male
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -112,9 +112,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -164,9 +164,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -216,9 +216,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -242,7 +242,7 @@ Male
 
 `Gold_Pocket_Random`
 
-**Harper Tumeril** is a young[1] [Harper](https://bg3.wiki/wiki/Harper) who guards the entrance to [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Harper Tumeril** is a young[1] [Harper](https://bg3.wiki/wiki/Harper) who guards the entrance to [Last Light Inn](../locations/last-light-inn.md) during [Act Two](../quests/acts/act-two.md).
 
 > “ It's not the shadows or its curse that scare me - it's seeing Lady Jaheira so worried. „
 
@@ -254,59 +254,59 @@ Male
 
 #### Last Light Inn
 
-Tumeril is at the [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn), where he guards the entrance to the inn proper and watches over the main plaza from behind a barricade, next to the main door.
+Tumeril is at the [Last Light Inn](../locations/last-light-inn.md), where he guards the entrance to the inn proper and watches over the main plaza from behind a barricade, next to the main door.
 
-If the party did not not save [Florrick](https://bg3.wiki/wiki/Florrick) from the fire in [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest), then he is instead guarding the entrance to the room where [Art Cullagh](https://bg3.wiki/wiki/Art_Cullagh) is lying unconscious. Tumeril explains how Art was found by the Harpers, which can lead to the party starting the quest to [Wake up Art Cullagh](https://bg3.wiki/wiki/Wake_up_Art_Cullagh).
+If the party did not not save [Florrick](florrick.md) from the fire in [Waukeen's Rest](../locations/waukeens-rest.md), then he is instead guarding the entrance to the room where [Art Cullagh](art-cullagh.md) is lying unconscious. Tumeril explains how Art was found by the Harpers, which can lead to the party starting the quest to [Wake up Art Cullagh](../quests/wake-art-cullagh.md).
 
 #### Resolve the Abduction
 
-When [Marcus](https://bg3.wiki/wiki/Marcus_Falgor) attacks the inn and attempts to kidnap [Isobel](https://bg3.wiki/wiki/Isobel) during [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction), Tumeril more often than not fails his save and is [Impaled](https://bg3.wiki/wiki/Impaled) for the remainder of the battle. If Isobel is not saved, he and everyone in the Last Light Inn turn into [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)), save for [Jaheira](https://bg3.wiki/wiki/Jaheira).
+When [Marcus](marcus-falgor.md) attacks the inn and attempts to kidnap [Isobel](isobel.md) during [Resolve the Abduction](../quests/resolve-the-abduction.md), Tumeril more often than not fails his save and is [Impaled](../conditions/impaled.md) for the remainder of the battle. If Isobel is not saved, he and everyone in the Last Light Inn turn into [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md), save for [Jaheira](jaheira.md).
 
 #### Assault Moonrise Towers
 
-If the party preventing Marcus from capturing Isobel at the Last Light Inn, and [The Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for Moonrise, Tumeril follows Jaheira to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). However, Tumeril is killed during the fight against [Absolute](https://bg3.wiki/wiki/Absolute) forces before the party members arrive. His corpse is a few steps past the Moonrise Towers main entrance, before the steps leading down to the main battle.
+If the party preventing Marcus from capturing Isobel at the Last Light Inn, and [The Nightsong](aylin.md) is freed from her cage and heads for Moonrise, Tumeril follows Jaheira to [Moonrise Towers](../locations/moonrise-towers.md). However, Tumeril is killed during the fight against [Absolute](../unsorted/absolute.md) forces before the party members arrive. His corpse is a few steps past the Moonrise Towers main entrance, before the steps leading down to the main battle.
 
 ## Combat
 
 ### Attacks and actions
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Mirror Image](https://bg3.wiki/wiki/Mirror_Image) (Action + Level 2 Spell Slot)
+[Mirror Image](../spells/level-2/mirror-image.md) (Action + Level 2 Spell Slot)
 
-Create 3 illusory duplicates of yourself to distract attackers. Each duplicate increases your [Armour Class](https://bg3.wiki/wiki/Armour_Class) by 3.
+Create 3 illusory duplicates of yourself to distract attackers. Each duplicate increases your [Armour Class](../core-rules/armour-class.md) by 3.
 
 Whenever you successfully evade an attack, one of the duplicates disappears.
 
 - Range: Self
 
-[Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray) (Action + Level 2 Spell Slot)
+[Scorching Ray](../spells/level-2/scorching-ray.md) (Action + Level 2 Spell Slot)
 
-Hurl **3** rays of fire. Each ray deals 2d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Hurl **3** rays of fire. Each ray deals 2d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
 - Range: 18 m (60 ft)
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Simple Robe](https://bg3.wiki/wiki/Simple_Robe)[2]
+- [Dagger](../equipment/weapons/dagger.md)
+- [Simple Robe](../equipment/armour/simple-robe.md)[2]
 
 ## Related quests
 
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
 
 ## Notes and references
 
 1. ↑ Devnotes:<br>*Tumeril is young for a High Elf but passionate about the Harper cause. He is formal, but sincere in his concern for the player, and the fight to free this land from the Darkness. An experienced practioner of magic, he is prepared to lay down his life for the cause if needs be.*
-2. ↑ Tumeril's portrait has him wearing a [collar](https://bg3.wiki/wiki/Amulet) identical in aesthetic to the [Dog Collar](https://bg3.wiki/wiki/Dog_Collar), although it is not physically present in any way in-game.
+2. ↑ Tumeril's portrait has him wearing a [collar](https://bg3.wiki/wiki/Amulet) identical in aesthetic to the [Dog Collar](../equipment/amulets/dog-collar.md), although it is not physically present in any way in-game.

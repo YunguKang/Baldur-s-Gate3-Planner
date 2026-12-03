@@ -47,17 +47,17 @@ The Lady of Mysteries<br>The Mother of Magic
 
 > “ Mystra, goddess of all mages. She proves and tends the weave. Revered by many through the ages; All magic we from her receive. „
 
-— [A is for Azuth, and other Gods IX](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_IX)
+— [A is for Azuth, and other Gods IX](../items/books/a-is-for-azuth-and-other-gods-ix.md)
 
 ## Overview
 
 Mystra oversees the Weave and spreads arcane knowledge to mortal spellcasters. Her clerics preserve ancient lore and protect bastions of magical energy.
 
-Mystra plays a predominantly indirect, but major, role in [Gale's](https://bg3.wiki/wiki/Gale) story, whether he is chosen as an [origin](../character-creation/origins.md) or a [companion](../characters/companions.md). It is possible for Gale to be granted an audience with Mystra during Act 3. If this audience requested and attended, a non-origin Gale is allowed to view the event; only an origin Gale may control some of the dialogue.
+Mystra plays a predominantly indirect, but major, role in [Gale's](gale.md) story, whether he is chosen as an [origin](../character-creation/origins.md) or a [companion](../characters/companions.md). It is possible for Gale to be granted an audience with Mystra during Act 3. If this audience requested and attended, a non-origin Gale is allowed to view the event; only an origin Gale may control some of the dialogue.
 
 [Elminster Aumar](elminster.md) is Mystra's current champion during the events of *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*.
 
-A character named [Lenore De Hurst](https://bg3.wiki/wiki/Lenore_De_Hurst) is referred to as a 'cleric of Mystra' by multiple item descriptions.
+A character named [Lenore De Hurst](../characters/lenore-de-hurst.md) is referred to as a 'cleric of Mystra' by multiple item descriptions.
 
 ## Related locations
 
@@ -66,23 +66,23 @@ A character named [Lenore De Hurst](https://bg3.wiki/wiki/Lenore_De_Hurst) is re
 ## Related characters
 
 - [Elminster](elminster.md)
-- [Gale](https://bg3.wiki/wiki/Gale)
-- [Lenore De Hurst](https://bg3.wiki/wiki/Lenore_De_Hurst)
+- [Gale](gale.md)
+- [Lenore De Hurst](../characters/lenore-de-hurst.md)
 
 ## Related items
 
-- [Arrow of Arcane Interference](https://bg3.wiki/wiki/Arrow_of_Arcane_Interference)
+- [Arrow of Arcane Interference](../items/consumables/arrow-of-arcane-interference.md)
 - [Mystra's Grace](../equipment/footwear/mystras-grace.md)
 - [Robe of the Weave](../equipment/armour/robe-of-the-weave.md)
-- [Servitor of the Black Hand Gloves](https://bg3.wiki/wiki/Servitor_of_the_Black_Hand_Gloves)
+- [Servitor of the Black Hand Gloves](../equipment/handwear/servitor-of-the-black-hand-gloves.md)
 - [Staff of Arcane Blessing](../equipment/weapons/staff-of-arcane-blessing.md)
 - [Uncovered Mysteries](../equipment/amulets/uncovered-mysteries.md)
 
 ## Related literature
 
-- [A is for Azuth, and other Gods IX](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_IX)
-- [Magic of the Weave - An Introduction](https://bg3.wiki/wiki/Magic_of_the_Weave_-_An_Introduction)
-- [Magical Histories, Volume 1: The Origins of Mystra](https://bg3.wiki/wiki/Magical_Histories,_Volume_1:_The_Origins_of_Mystra)
-- [Magical Histories, Volume 2: The Spellplague](https://bg3.wiki/wiki/Magical_Histories,_Volume_2:_The_Spellplague)
-- [Magical Histories, Volume 3: The Second Sundering](https://bg3.wiki/wiki/Magical_Histories,_Volume_3:_The_Second_Sundering)
-- [Magical Histories, Volume 4: The Chosen of Mystra](https://bg3.wiki/wiki/Magical_Histories,_Volume_4:_The_Chosen_of_Mystra)
+- [A is for Azuth, and other Gods IX](../items/books/a-is-for-azuth-and-other-gods-ix.md)
+- [Magic of the Weave - An Introduction](../items/books/magic-of-the-weave-an-introduction.md)
+- [Magical Histories, Volume 1: The Origins of Mystra](../items/books/magical-histories-volume-1-the-origins-of-mystra.md)
+- [Magical Histories, Volume 2: The Spellplague](../items/books/magical-histories-volume-2-the-spellplague.md)
+- [Magical Histories, Volume 3: The Second Sundering](../items/books/magical-histories-volume-3-the-second-sundering.md)
+- [Magical Histories, Volume 4: The Chosen of Mystra](../items/books/magical-histories-volume-4-the-chosen-of-mystra.md)

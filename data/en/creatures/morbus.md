@@ -35,21 +35,21 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Zombie](https://bg3.wiki/wiki/Zombie)
+[Zombie](../races/zombie.md)
 
 - Balanced
 
@@ -105,13 +105,13 @@ Male
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
-- [**Stench of Death**](https://bg3.wiki/wiki/Stench_of_Death)• Affected entity reeks of decaying matter, a sour greenish smell like a waft of unkept tombs.
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Stench of Death**](../conditions/stench-of-death.md)• Affected entity reeks of decaying matter, a sour greenish smell like a waft of unkept tombs.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Undead Fortitude**](../features/passive/undead-fortitude.md)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Technical
 
@@ -135,7 +135,7 @@ Male
 
 `Gold_Meager`
 
-**Strange Beggar Morbus** is one of [Mystic Carrion's](https://bg3.wiki/wiki/Mystic_Carrion) [zombies](https://bg3.wiki/wiki/Zombie), wandering in the [Lower City](https://bg3.wiki/wiki/Lower_City) [graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)) during [Act 3](https://bg3.wiki/wiki/Act_3).[1]
+**Strange Beggar Morbus** is one of [Mystic Carrion's](mystic-carrion.md) [zombies](../races/zombie.md), wandering in the [Lower City](../locations/lower-city.md) [graveyard](../locations/graveyard-lower-city.md) during [Act 3](https://bg3.wiki/wiki/Act_3).[1]
 
 > “ Sister was always good at hiding. But I'll find her this time. „
 
@@ -145,13 +145,13 @@ Male
 
 ### Act Three
 
-Morbus is in the graveyard playing hide and seek with [Pookums](https://bg3.wiki/wiki/Pookums). If a party member speaks with him, Morbus explains he is looking for his buried sister so they can be together again.
+Morbus is in the graveyard playing hide and seek with [Pookums](pookums.md). If a party member speaks with him, Morbus explains he is looking for his buried sister so they can be together again.
 
-He can also be spoken with regarding the quest [Find Mystic Carrion's Servant](https://bg3.wiki/wiki/Find_Mystic_Carrion%27s_Servant). Morbus then remembers that [Thrumbo](https://bg3.wiki/wiki/Thrumbo) said "down the stairs, across the sand".
+He can also be spoken with regarding the quest [Find Mystic Carrion's Servant](../quests/find-mystic-carrions-servant.md). Morbus then remembers that [Thrumbo](thrumbo.md) said "down the stairs, across the sand".
 
 ## Idle banter
 
-[Pookums](https://bg3.wiki/wiki/Pookums) admonishes Morbus for playing hide and seek in a graveyard.
+[Pookums](pookums.md) admonishes Morbus for playing hide and seek in a graveyard.
 
 [2]
 
@@ -168,7 +168,7 @@ He can also be spoken with regarding the quest [Find Mystic Carrion's Servant](h
 
 ## Related quests
 
-- [Find Mystic Carrion's Servant](https://bg3.wiki/wiki/Find_Mystic_Carrion%27s_Servant)
+- [Find Mystic Carrion's Servant](../quests/find-mystic-carrions-servant.md)
 
 ## Notes and references
 
@@ -177,5 +177,5 @@ He can also be spoken with regarding the quest [Find Mystic Carrion's Servant](h
 
 ## See also
 
-- [Strange Beggar Lumbar](https://bg3.wiki/wiki/Lumbar)
-- [Strange Beggar Sacrum](https://bg3.wiki/wiki/Sacrum)
+- [Strange Beggar Lumbar](lumbar.md)
+- [Strange Beggar Sacrum](sacrum.md)

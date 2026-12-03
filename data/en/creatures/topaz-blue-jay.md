@@ -34,11 +34,11 @@ Male
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ### Hometown
 
-[Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+[Emerald Grove](../locations/emerald-grove.md)
 
 ## Stats
 
@@ -48,11 +48,11 @@ Male
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Bird](https://bg3.wiki/wiki/Bird)
+[Bird](../races/bird.md)
 
 - Balanced
 - Explorer
@@ -218,7 +218,7 @@ Male
 
 `Empty`
 
-**Topaz** is a bird in the [Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Topaz** is a bird in the [Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Shh, I'm concentrating. Does this look good? Is the coin in the middle? „
 
@@ -228,11 +228,11 @@ Male
 
 ### Act One
 
-Topaz is building a nest in the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool) near X: 228 Y: 493.
+Topaz is building a nest in the [Sacred Pool](../locations/sacred-pool.md) near X: 228 Y: 493.
 
 ## Companion approval
 
-The party can advise Topaz on how to decorate the nest via [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals):
+The party can advise Topaz on how to decorate the nest via [Speak with Animals](../spells/level-1/speak-with-animals.md):
 
 [1]
 
@@ -251,11 +251,11 @@ If a party member convinces Topaz to move one of the items or frighten Topaz awa
 
 Topaz's nest contains:
 
-- [1 Gold](https://bg3.wiki/wiki/Gold)
-- [Magnifying Glass](https://bg3.wiki/wiki/Magnifying_Glass)
-- [Quill](https://bg3.wiki/wiki/Quill)
-- [Shiny Key](https://bg3.wiki/wiki/Shiny_Key)
-- [Wheat](https://bg3.wiki/wiki/Wheat)
+- [1 Gold](../items/other/gold.md)
+- [Magnifying Glass](../items/other/magnifying-glass.md)
+- [Quill](../items/other/quill.md)
+- [Shiny Key](../items/other/shiny-key.md)
+- [Wheat](../items/other/wheat.md)
 
 ## Bugs
 

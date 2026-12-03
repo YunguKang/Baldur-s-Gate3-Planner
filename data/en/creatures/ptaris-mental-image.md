@@ -96,10 +96,10 @@ Construct
 
 ## Features
 
-- [**Culling Strikes**](https://bg3.wiki/wiki/Culling_Strikes)The Mental Image creates a new Mental Image each time it hits a character with an attack.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
-- [**Psionic Skin**](https://bg3.wiki/wiki/Psionic_Skin)Removes all conditions at the start of its turns.
+- [**Culling Strikes**](../features/passive/culling-strikes.md)The Mental Image creates a new Mental Image each time it hits a character with an attack.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Psionic Skin**](../features/passive/psionic-skin.md)Removes all conditions at the start of its turns.
 
 ## Explorer Difficulty Stats
 
@@ -145,10 +145,10 @@ Construct
 
 ## Features
 
-- [**Culling Strikes**](https://bg3.wiki/wiki/Culling_Strikes)The Mental Image creates a new Mental Image each time it hits a character with an attack.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
-- [**Psionic Skin**](https://bg3.wiki/wiki/Psionic_Skin)Removes all conditions at the start of its turns.
+- [**Culling Strikes**](../features/passive/culling-strikes.md)The Mental Image creates a new Mental Image each time it hits a character with an attack.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Psionic Skin**](../features/passive/psionic-skin.md)Removes all conditions at the start of its turns.
 
 ## Tactician Difficulty Stats
 
@@ -194,10 +194,10 @@ Construct
 
 ## Features
 
-- [**Culling Strikes**](https://bg3.wiki/wiki/Culling_Strikes)The Mental Image creates a new Mental Image each time it hits a character with an attack.
-- [**Ethereal**](https://bg3.wiki/wiki/Ethereal)Can't be shoved, thrown, or used as an improvised melee weapon.
-- [**Incorporeal Movement**](https://bg3.wiki/wiki/Incorporeal_Movement)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
-- [**Psionic Skin**](https://bg3.wiki/wiki/Psionic_Skin)Removes all conditions at the start of its turns.
+- [**Culling Strikes**](../features/passive/culling-strikes.md)The Mental Image creates a new Mental Image each time it hits a character with an attack.
+- [**Ethereal**](../features/passive/ethereal.md)Can't be shoved, thrown, or used as an improvised melee weapon.
+- [**Incorporeal Movement**](../features/passive/incorporeal-movement.md)Opportunity attacks against you have [Disadvantage](../core-rules/advantage.md).
+- [**Psionic Skin**](../features/passive/psionic-skin.md)Removes all conditions at the start of its turns.
 
 ## Technical
 
@@ -213,19 +213,19 @@ Construct
 
 `LOW_Githyanki_Prodigy_MentalImage`
 
-**Ptaris' Mental Images** are [Constructs](construct.md) created by [Ptaris](https://bg3.wiki/wiki/Ptaris) in the [Society of Brilliance Lodge](https://bg3.wiki/wiki/Society_of_Brilliance_Lodge) in the Lower City during [Act Three](../quests/acts/act-three.md). If you enter combat with him, he starts with 2 mental images.
+**Ptaris' Mental Images** are [Constructs](construct.md) created by [Ptaris](ptaris.md) in the [Society of Brilliance Lodge](https://bg3.wiki/wiki/Society_of_Brilliance_Lodge) in the Lower City during [Act Three](../quests/acts/act-three.md). If you enter combat with him, he starts with 2 mental images.
 
 ## Combat
 
 ### Attacks and actions
 
-[Astral Step](https://bg3.wiki/wiki/Astral_Step) (Bonus Action)
+[Astral Step](../features/actions/astral-step.md) (Bonus Action)
 
 Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 - Range: 18 m (60 ft)
 
-[Sapping Strike](https://bg3.wiki/wiki/Sapping_Strike) (Action)
+[Sapping Strike](../features/actions/sapping-strike.md) (Action)
 
 Strike a foe and create a magical effigy that steal 2 points of [Charisma](../core-rules/abilities/charisma.md), [Intelligence](../core-rules/abilities/intelligence.md), and [Wisdom](../core-rules/abilities/wisdom.md) from the target.
 

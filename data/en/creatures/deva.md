@@ -90,7 +90,7 @@ wiki_categories:
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
 ## Explorer Difficulty Stats
 
@@ -137,7 +137,7 @@ wiki_categories:
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
 ## Technical
 
@@ -157,7 +157,7 @@ wiki_categories:
 
 ## Involvement
 
-Devas can be summoned to a spellcaster's aid with [Planar Ally](../spells/level-6/planar-ally.md) or [Sights of the Seelie: Summon Deva](../spells/level-6/sights-of-the-seelie-summon-deva.md) from the [Scroll of Bestial Communion](https://bg3.wiki/wiki/Scroll_of_Bestial_Communion).
+Devas can be summoned to a spellcaster's aid with [Planar Ally](../spells/level-6/planar-ally.md) or [Sights of the Seelie: Summon Deva](../spells/level-6/sights-of-the-seelie-summon-deva.md) from the [Scroll of Bestial Communion](../items/consumables/scroll-of-bestial-communion.md).
 
 ## Combat
 
@@ -207,4 +207,4 @@ Your weapon absorbs your wrath as you strike, possibly [Frightening](../conditio
 ## Notes
 
 - A hostile Deva spawns if a character affected by [Castigated By Divinity](../conditions/castigated-by-divinity.md) falls unconscious, is healed, rests, or has [Remove Curse](../spells/level-3/remove-curse.md) cast on them. Natively hostile Devas have [Extra Attack](../features/passive/extra-attack.md) and 162 HP.
-- [Black Gauntlet Tamia Holzt](https://bg3.wiki/wiki/Tamia_Holzt) can use [Planar Ally: Deva (Banite)](https://bg3.wiki/wiki/Planar_Ally:_Deva_(Banite)) to summon a unique Deva with red robes and black wings.
+- [Black Gauntlet Tamia Holzt](tamia-holzt.md) can use [Planar Ally: Deva (Banite)](../spells/level-6/planar-ally-deva-banite.md) to summon a unique Deva with red robes and black wings.

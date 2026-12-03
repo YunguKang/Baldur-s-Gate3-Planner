@@ -35,7 +35,7 @@ Male
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ### Hometown
 
@@ -264,11 +264,11 @@ Male
 
 ### Act One
 
-Rath is in the [Inner Sanctum](../locations/inner-sanctum.md) arguing with [Kagha](kagha.md), who is considering [Arabella's](arabella.md) punishment after her failed attempt to steal the [Idol of Silvanus](https://bg3.wiki/wiki/Idol_of_Silvanus). Rath is one of few who strongly disagrees with Kagha's leadership. He urges the party to find [Halsin](halsin.md), reassuring them that he will keep an eye on Kagha in the meantime.
+Rath is in the [Inner Sanctum](../locations/inner-sanctum.md) arguing with [Kagha](kagha.md), who is considering [Arabella's](arabella.md) punishment after her failed attempt to steal the [Idol of Silvanus](../items/other/idol-of-silvanus.md). Rath is one of few who strongly disagrees with Kagha's leadership. He urges the party to find [Halsin](halsin.md), reassuring them that he will keep an eye on Kagha in the meantime.
 
-The party can speak to him during [Investigate Kagha](https://bg3.wiki/wiki/Investigate_Kagha), which reveals that [Shadow Druids](https://bg3.wiki/wiki/Shadow_Druids) have infiltrated the Grove. He fights alongside the party to drive them out.
+The party can speak to him during [Investigate Kagha](../quests/investigate-kagha.md), which reveals that [Shadow Druids](../lore/shadow-druids.md) have infiltrated the Grove. He fights alongside the party to drive them out.
 
-If the party complete [Rescue the Druid Halsin](https://bg3.wiki/wiki/Rescue_the_Druid_Halsin), Rath provides them with [Rune of the Wolf](https://bg3.wiki/wiki/Rune_of_the_Wolf), which can open a [Hidden Vault](https://bg3.wiki/wiki/Hidden_Vault).
+If the party complete [Rescue the Druid Halsin](../quests/rescue-the-druid-halsin.md), Rath provides them with [Rune of the Wolf](../items/other/rune-of-the-wolf.md), which can open a [Hidden Vault](https://bg3.wiki/wiki/Hidden_Vault).
 
 ## Combat
 
@@ -303,7 +303,7 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 [Wild Shape: Dire Raven](../features/actions/wild-shape-dire-raven.md) (Bonus Action + Wild Shape Charge)
 
-Take the shape of a [Dire Raven](dire-raven.md) that can avoid attention and [Blind](https://bg3.wiki/wiki/Rend_Vision_(Dire_Raven)) enemies. It has 13 [hit points](../core-rules/hit-points.md).
+Take the shape of a [Dire Raven](dire-raven.md) that can avoid attention and [Blind](../features/actions/rend-vision-dire-raven.md) enemies. It has 13 [hit points](../core-rules/hit-points.md).
 
 While in animal shape, you can't talk or cast spells. You take on the attributes of your beast form - excluding your [Intelligence](../core-rules/abilities/intelligence.md), [Wisdom](../core-rules/abilities/wisdom.md), and [Charisma](../core-rules/abilities/charisma.md) scores.
 
@@ -311,8 +311,8 @@ When your beast form drops to 0 [hit points](../core-rules/hit-points.md), you r
 
 ### Loot
 
-- [Rune of the Wolf](https://bg3.wiki/wiki/Rune_of_the_Wolf)
+- [Rune of the Wolf](../items/other/rune-of-the-wolf.md)
 
 ## Related literature
 
-- [Hastily Written Note](https://bg3.wiki/wiki/Hastily_Written_Note_(Druids_Grove))
+- [Hastily Written Note](../items/books/hastily-written-note-druids-grove.md)

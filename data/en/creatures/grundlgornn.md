@@ -39,19 +39,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -101,9 +101,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -149,9 +149,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -197,9 +197,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -215,7 +215,7 @@ Male
 
 `Dwarf_Commoner`
 
-**Grundlgornn** is a [dwarven](https://bg3.wiki/wiki/Dwarven) civilian who is listening to [Umbrenne](https://bg3.wiki/wiki/Umbrenne), a prophet of [Talona](https://forgottenrealms.fandom.com/wiki/Talona) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Grundlgornn** is a [dwarven](https://bg3.wiki/wiki/Dwarven) civilian who is listening to [Umbrenne](umbrenne.md), a prophet of [Talona](https://forgottenrealms.fandom.com/wiki/Talona) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ We've got no choice - we have to do what he says! „
 
@@ -225,9 +225,9 @@ Male
 
 ### Act Three
 
-Grundlgornn is behind the [Stormshore Tabernacle](https://bg3.wiki/wiki/Stormshore_Tabernacle), listening closely to Umbrenne, who is trying to convince him and [Leary Dowse](https://bg3.wiki/wiki/Leary_Dowse) that everyone will die soon thanks to [Talona](https://forgottenrealms.fandom.com/wiki/Talona), otherwise known as the *Mistress of Disease*. Grundlgornn fully believes him, and proclaims that he does not want to die.
+Grundlgornn is behind the [Stormshore Tabernacle](../locations/stormshore-tabernacle.md), listening closely to Umbrenne, who is trying to convince him and [Leary Dowse](leary-dowse.md) that everyone will die soon thanks to [Talona](https://forgottenrealms.fandom.com/wiki/Talona), otherwise known as the *Mistress of Disease*. Grundlgornn fully believes him, and proclaims that he does not want to die.
 
-Grundlgornn's [attitude](https://bg3.wiki/wiki/Attitude) towards the party changes depending on the outcome of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses).
+Grundlgornn's [attitude](../core-rules/attitude.md) towards the party changes depending on the outcome of [Stop the Presses](../quests/stop-the-presses.md).
 
 ## Idle banter
 
@@ -259,7 +259,7 @@ Grundlgornn's [attitude](https://bg3.wiki/wiki/Attitude) towards the party chang
 -
   - **Leary Dowse**: Oh calm down, would you? It's all in your head.
 -
-  - **Leary Dowse**: I've a good mind to get the [Flaming Fist](https://bg3.wiki/wiki/Flaming_Fist) before people start chucking themselves into the [Chionthar](https://bg3.wiki/wiki/Chionthar).
+  - **Leary Dowse**: I've a good mind to get the [Flaming Fist](../lore/flaming-fist.md) before people start chucking themselves into the [Chionthar](https://bg3.wiki/wiki/Chionthar).
 
 [1]
 

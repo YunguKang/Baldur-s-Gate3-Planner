@@ -26,7 +26,7 @@ wiki_categories:
 
 # Cambion (Planar Ally)
 
-> This article is about The Planar Ally summon. For the creature and race, see [Cambion](https://bg3.wiki/wiki/Cambion).
+> This article is about The Planar Ally summon. For the creature and race, see [Cambion](../races/cambion.md).
 
 ## Cambion
 
@@ -45,7 +45,7 @@ Fiend
 
 ### Race
 
-[Fiend](https://bg3.wiki/wiki/Fiend)
+[Fiend](../races/fiend.md)
 
 - Balanced
 - Explorer
@@ -91,10 +91,10 @@ Fiend
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fiendish Blessing**](https://bg3.wiki/wiki/Fiendish_Blessing)+2 to [AC](https://bg3.wiki/wiki/AC).
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fiendish Blessing**](../features/passive/fiendish-blessing.md)+2 to [AC](../core-rules/armour-class.md).
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
 ## Explorer Difficulty Stats
 
@@ -136,10 +136,10 @@ Fiend
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fiendish Blessing**](https://bg3.wiki/wiki/Fiendish_Blessing)+2 to [AC](https://bg3.wiki/wiki/AC).
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fiendish Blessing**](../features/passive/fiendish-blessing.md)+2 to [AC](../core-rules/armour-class.md).
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
 ## Tactician Difficulty Stats
 
@@ -181,54 +181,54 @@ Fiend
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fiendish Blessing**](https://bg3.wiki/wiki/Fiendish_Blessing)+2 to [AC](https://bg3.wiki/wiki/AC).
-- [**Permanently Armed**](https://bg3.wiki/wiki/Permanently_Armed)Cannot be disarmed.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fiendish Blessing**](../features/passive/fiendish-blessing.md)+2 to [AC](../core-rules/armour-class.md).
+- [**Permanently Armed**](../features/passive/permanently-armed.md)Cannot be disarmed.
 
-**Cambions** are a type of [Fiend](https://bg3.wiki/wiki/Fiend) that can be summoned with the level six [cleric](https://bg3.wiki/wiki/Cleric) spell, [Planar Ally: Cambion](https://bg3.wiki/wiki/Planar_Ally:_Cambion). Typically found in the Hells, cambions are half-fiend, half-mortal, and are resistant to many types of damage.
+**Cambions** are a type of [Fiend](../races/fiend.md) that can be summoned with the level six [cleric](../classes/cleric.md) spell, [Planar Ally: Cambion](../spells/level-6/planar-ally-cambion.md). Typically found in the Hells, cambions are half-fiend, half-mortal, and are resistant to many types of damage.
 
 ## Spells and abilities
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Glaive](https://bg3.wiki/wiki/Glaive)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Glaive](../equipment/weapons/glaive.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Rush Attack](https://bg3.wiki/wiki/Rush_Attack) (Action)
+[Rush Attack](../features/actions/rush-attack.md) (Action)
 
-Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](https://bg3.wiki/wiki/Off_Balance).
+Charge forward and attack the first enemy in your way, possibly pushing them [Off Balance](../conditions/off-balance.md).
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Fiendish Charm](https://bg3.wiki/wiki/Fiendish_Charm) (Action)
+[Fiendish Charm](../spells/level-1/fiendish-charm.md) (Action)
 
-[Charm](https://bg3.wiki/wiki/Charmed) a humanoid to prevent it from attacking you. You gain [Advantage](https://bg3.wiki/wiki/Advantage) on Charisma [Ability Checks](https://bg3.wiki/wiki/Ability_Check) in dialogue.
+[Charm](../conditions/charmed.md) a humanoid to prevent it from attacking you. You gain [Advantage](../core-rules/advantage.md) on Charisma [Ability Checks](../core-rules/abilities.md) in dialogue.
 
 You can only Charm a humanoid once per day with this action.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Rays of Fire](https://bg3.wiki/wiki/Rays_of_Fire) (Action)
+[Rays of Fire](../spells/level-2/rays-of-fire.md) (Action)
 
-Hurl 3 rays of fire. Each ray deals 3d6 [Fire](https://bg3.wiki/wiki/Fire) damage.
+Hurl 3 rays of fire. Each ray deals 3d6 [Fire](../core-rules/damage-types/fire.md) damage.
 
 - Range: 18 m (60 ft)
 
-[Draining Kiss](https://bg3.wiki/wiki/Draining_Kiss) (Action)
+[Draining Kiss](../features/actions/draining-kiss.md) (Action)
 
-Lay a deadly kiss upon a foe [Charmed](https://bg3.wiki/wiki/Charmed) by your [Fiendish Charm](https://bg3.wiki/wiki/Fiendish_Charm).
+Lay a deadly kiss upon a foe [Charmed](../conditions/charmed.md) by your [Fiendish Charm](../spells/level-1/fiendish-charm.md).
 
 The Charmed condition will end if the target takes damage from your tainted lips.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Fly](https://bg3.wiki/wiki/Fly_(class_action)) (Movement Speed (Half cost))
+[Fly](../features/actions/fly-class-action.md) (Movement Speed (Half cost))
 
 Fly to a target position
 
@@ -236,5 +236,5 @@ Fly to a target position
 
 ## See also
 
-- [Vengeful Cambion](https://bg3.wiki/wiki/Vengeful_Cambion)
-- [Cambion](https://bg3.wiki/wiki/Cambion_(creature))
+- [Vengeful Cambion](vengeful-cambion.md)
+- [Cambion](cambion-creature.md)

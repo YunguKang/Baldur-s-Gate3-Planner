@@ -37,21 +37,21 @@ Female
 
 ### Faction
 
-[Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+[Circus of the Last Days](../locations/circus-of-the-last-days.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Fey](https://bg3.wiki/wiki/Fey)
+[Fey](fey.md)
 
 ### Race
 
-[Dryad](https://bg3.wiki/wiki/Dryad)
+[Dryad](dryad.md)
 
 - Balanced
 - Explorer
@@ -101,9 +101,9 @@ Female
 
 ## Features
 
-- [**Grasp of the Forest**](https://bg3.wiki/wiki/Grasp_of_the_Forest)Weapon attacks can [Entangle](https://bg3.wiki/wiki/Entangled) the target.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Grasp of the Forest**](../features/passive/grasp-of-the-forest.md)Weapon attacks can [Entangle](../conditions/entangled.md) the target.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -149,9 +149,9 @@ Female
 
 ## Features
 
-- [**Grasp of the Forest**](https://bg3.wiki/wiki/Grasp_of_the_Forest)Weapon attacks can [Entangle](https://bg3.wiki/wiki/Entangled) the target.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Grasp of the Forest**](../features/passive/grasp-of-the-forest.md)Weapon attacks can [Entangle](../conditions/entangled.md) the target.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -197,9 +197,9 @@ Female
 
 ## Features
 
-- [**Grasp of the Forest**](https://bg3.wiki/wiki/Grasp_of_the_Forest)Weapon attacks can [Entangle](https://bg3.wiki/wiki/Entangled) the target.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Grasp of the Forest**](../features/passive/grasp-of-the-forest.md)Weapon attacks can [Entangle](../conditions/entangled.md) the target.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -223,7 +223,7 @@ Female
 
 `WYR_Circus_LoveDryad`
 
-**Zethino** is a [dryad](https://bg3.wiki/wiki/Dryad) who works at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days).
+**Zethino** is a [dryad](dryad.md) who works at the [Circus of the Last Days](../locations/circus-of-the-last-days.md).
 
 > “ The city of stone and steel is an endless scream in nature's womb. I have felt no peace here. Until now. „
 
@@ -233,11 +233,11 @@ Female
 
 ### Act Three
 
-For a fee, Zethino offers a test to determine if the love between the player character and a [companion](https://bg3.wiki/wiki/Companion)[1] can *"stand the test of time"*.[2] The test does not influence romance progression, only approval. The companion need not be one who is being [romanced](https://bg3.wiki/wiki/Romance), but they must be romanceable. [Jaheira](https://bg3.wiki/wiki/Jaheira) and [Minsc](https://bg3.wiki/wiki/Minsc) always refuse the test, although the tone of Jaheira's reply changes above an approval of 50 (see [thresholds](https://bg3.wiki/wiki/Approval#Thresholds)).
+For a fee, Zethino offers a test to determine if the love between the player character and a [companion](../characters/companions.md)[1] can *"stand the test of time"*.[2] The test does not influence romance progression, only approval. The companion need not be one who is being [romanced](../world/romance.md), but they must be romanceable. [Jaheira](jaheira.md) and [Minsc](minsc.md) always refuse the test, although the tone of Jaheira's reply changes above an approval of 50 (see [thresholds](../core-rules/approval.md)).
 
 Zethino serves also as a vendor of alchemical ingredients, but *only the first time when she is spoken to by a party member*.
 
-She also is one of [Orin's](https://bg3.wiki/wiki/Orin) possible disguises. The real Zethino can only be encountered if Orin has already revealed herself twice. False Zethino still conducts the love test (see below), but reveals herself in the end to spoil the impression. If Zethino is the first Orin's impersonation encountered in the current playthrough, this also grants the [Personal Relations](https://bg3.wiki/wiki/Haunted_One#Personal_Relations) inspiration to characters with the [Haunted One](https://bg3.wiki/wiki/Haunted_One) background.
+She also is one of [Orin's](orin.md) possible disguises. The real Zethino can only be encountered if Orin has already revealed herself twice. False Zethino still conducts the love test (see below), but reveals herself in the end to spoil the impression. If Zethino is the first Orin's impersonation encountered in the current playthrough, this also grants the [Personal Relations](../backgrounds/haunted-one.md) inspiration to characters with the [Haunted One](../backgrounds/haunted-one.md) background.
 
 #### Zethino's test of love
 
@@ -245,10 +245,10 @@ Picking two or more 'incorrect' answers results in a more negative comment from 
 
 Completing Zethino's relationship test earns the following inspirations:
 
-- [A Test of Faithfulness](https://bg3.wiki/wiki/Acolyte#A_Test_of_Faithfulness) ([Acolyte](https://bg3.wiki/wiki/Acolyte) background) - for initiating the test
-- [Knowledge of the Heart](https://bg3.wiki/wiki/Sage#Knowledge_of_the_Heart) ([Sage](https://bg3.wiki/wiki/Sage) background) - for scoring the best possible result in the test
+- [A Test of Faithfulness](../backgrounds/acolyte.md) ([Acolyte](../backgrounds/acolyte.md) background) - for initiating the test
+- [Knowledge of the Heart](../backgrounds/sage.md) ([Sage](../backgrounds/sage.md) background) - for scoring the best possible result in the test
 
-Below are the recorded answers for each applicable [companion](https://bg3.wiki/wiki/Companion). Some companions disapprove of certain correct answers. ★ denotes an answer that is considered correct.
+Below are the recorded answers for each applicable [companion](../characters/companions.md). Some companions disapprove of certain correct answers. ★ denotes an answer that is considered correct.
 
 AstarionGaleHalsinKarlachLae'zelMintharaShadowheartWyll
 
@@ -331,7 +331,7 @@ AstarionGaleHalsinKarlachLae'zelMintharaShadowheartWyll
   - Settled down in a quiet village with a nice partner and a few kids.★ +2
   - Worshipping Selûne. -1
 
-*Correct' answers for [Lae'zel](https://bg3.wiki/wiki/Lae%27zel) vary depending on whether Lae'zel has rejected [Vlaakith](https://bg3.wiki/wiki/Vlaakith) or not.*
+*Correct' answers for [Lae'zel](laezel.md) vary depending on whether Lae'zel has rejected [Vlaakith](vlaakith.md) or not.*
 
 -
   - **Zethino**: Listen. Think. What does she most desire?
@@ -428,8 +428,8 @@ AstarionGaleHalsinKarlachLae'zelMintharaShadowheartWyll
 
 ## Notes and references
 
-1. ↑ [Disguised](https://bg3.wiki/wiki/Disguise_Self) companions cannot speak and therefore cannot participate in Zethino's love test with the player character.
-2. ↑ If the party defeats the doppleganger disguised as [Dribbles](https://bg3.wiki/wiki/Dribbles) prior to meeting Zethino, her greeting lines are different as she comments indirectly on the battle.
-3. ↑ In the game files is the [Love Protects](https://bg3.wiki/wiki/Love_Protects) condition which should be applied to the player character and the party member whom the love test is done with as a reward for providing three correct answers in the Dryad's Dryad's test of love. However, due to a scripting error, the condition cannot be applied to any character.
-4. ↑ Zethino refers to Shadowheart as "the dark-haired maiden" even if she has adopted white hair as part of her personal overhaul following her abandonment of [Shar](https://bg3.wiki/wiki/Shar), due to black being Shadowheart's natural hair color.
+1. ↑ [Disguised](../spells/level-1/disguise-self.md) companions cannot speak and therefore cannot participate in Zethino's love test with the player character.
+2. ↑ If the party defeats the doppleganger disguised as [Dribbles](dribbles.md) prior to meeting Zethino, her greeting lines are different as she comments indirectly on the battle.
+3. ↑ In the game files is the [Love Protects](../conditions/love-protects.md) condition which should be applied to the player character and the party member whom the love test is done with as a reward for providing three correct answers in the Dryad's Dryad's test of love. However, due to a scripting error, the condition cannot be applied to any character.
+4. ↑ Zethino refers to Shadowheart as "the dark-haired maiden" even if she has adopted white hair as part of her personal overhaul following her abandonment of [Shar](shar.md), due to black being Shadowheart's natural hair color.
 5. ↑ This is potentially bugged. It does not prompt a reaction from Shadowheart when selected.

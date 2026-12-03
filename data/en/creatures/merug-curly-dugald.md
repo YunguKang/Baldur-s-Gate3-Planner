@@ -35,15 +35,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Half-orc](https://bg3.wiki/wiki/Half-orc)
+[Half-orc](../races/half-orc.md)
 
 - Balanced
 - Explorer
@@ -93,11 +93,11 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -143,11 +143,11 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -193,11 +193,11 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -209,14 +209,14 @@ Male
 
 `5e068101-ad45-48a4-86a7-b181defea871`
 
-**Merug 'Curly' Dugald** is a dead half-orc whose corpse is underneath some rubble in the [Upper City Sewers](https://bg3.wiki/wiki/Upper_City_Sewers) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Merug 'Curly' Dugald** is a dead half-orc whose corpse is underneath some rubble in the [Upper City Sewers](https://bg3.wiki/wiki/Upper_City_Sewers) during [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-Merug 'Curly' Dugald's corpse lies underneath some rubble in the [Upper City Sewers](https://bg3.wiki/wiki/Upper_City_Sewers). It is on the northern side of the main room in which the party fight [Stalker Svignee](https://bg3.wiki/wiki/Stalker_Svignee).
+Merug 'Curly' Dugald's corpse lies underneath some rubble in the [Upper City Sewers](https://bg3.wiki/wiki/Upper_City_Sewers). It is on the northern side of the main room in which the party fight [Stalker Svignee](stalker-svignee.md).
 
 ## Loot
 
-- [High Hall Key](https://bg3.wiki/wiki/High_Hall_Key)
+- [High Hall Key](../items/other/high-hall-key.md)

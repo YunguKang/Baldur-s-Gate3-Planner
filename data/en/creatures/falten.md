@@ -34,21 +34,21 @@ Male
 
 ### Occupation
 
-Waiter in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
+Waiter in the [Elfsong Tavern](../locations/elfsong-tavern.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -102,7 +102,7 @@ Waiter in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -152,7 +152,7 @@ Waiter in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -202,7 +202,7 @@ Waiter in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -226,7 +226,7 @@ Waiter in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 `LOW_Elfsong_Waiter`
 
-**Waiter Falten** is an employee of [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern) in [Act Three](https://bg3.wiki/wiki/Act_Three).[1]
+**Waiter Falten** is an employee of [Elfsong Tavern](../locations/elfsong-tavern.md) in [Act Three](../quests/acts/act-three.md).[1]
 
 > “ Yes, friend, the *sixth* one today. You want to be my friend? Do not regurgitate on my floor. „
 
@@ -236,7 +236,7 @@ Waiter in the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern)
 
 ### Act Three
 
-Falten can be encountered in the Elfsong Tavern in the [Lower City](https://bg3.wiki/wiki/Lower_City), looking for his mop. If the party attempts to converse with him he tells them to speak to [Alan Alyth](https://bg3.wiki/wiki/Alan_Alyth) instead.
+Falten can be encountered in the Elfsong Tavern in the [Lower City](../locations/lower-city.md), looking for his mop. If the party attempts to converse with him he tells them to speak to [Alan Alyth](alan-alyth.md) instead.
 
 ## Idle banter
 

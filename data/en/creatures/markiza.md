@@ -37,15 +37,15 @@ Female
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -95,7 +95,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -141,7 +141,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -187,7 +187,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -211,7 +211,7 @@ Female
 
 `None`
 
-**Markiza** is a [Baldurian](https://bg3.wiki/wiki/Baldur%27s_Gate) child in the [Lower City](https://bg3.wiki/wiki/Lower_City) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Markiza** is a [Baldurian](../locations/baldurs-gate.md) child in the [Lower City](../locations/lower-city.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ I don't like it, Doober. It's too big and too clanky, and it smells like rotten eggs. „
 
@@ -221,14 +221,14 @@ Female
 
 ### Act Three
 
-Markiza and [Doober](https://bg3.wiki/wiki/Doober) spend time at the entrance to [Flymm's Cobblers](https://bg3.wiki/wiki/Flymm%27s_Cobblers), where a [Steel Watcher](https://bg3.wiki/wiki/Steel_Watcher) is stationed. Although initially wary of the Watchers, Markiza's opinion of them seem to change when the constructs are no longer functioning.
+Markiza and [Doober](doober.md) spend time at the entrance to [Flymm's Cobblers](../locations/flymms-cobblers.md), where a [Steel Watcher](../races/steel-watcher.md) is stationed. Although initially wary of the Watchers, Markiza's opinion of them seem to change when the constructs are no longer functioning.
 
 ## Idle banter
 
 [1]
 
 -
-  - **Doober**: The Watcher is super scary but still kind of cool. I bet I couldn't even lift that big sword. *(If the [Steel Watch Foundry](https://bg3.wiki/wiki/Steel_Watch_Foundry) continues to operate)*
+  - **Doober**: The Watcher is super scary but still kind of cool. I bet I couldn't even lift that big sword. *(If the [Steel Watch Foundry](../locations/steel-watch-foundry.md) continues to operate)*
 -
   - **Markiza**: I don't like it, Doober. It's too big, and too clanky, and it smells like rotten eggs.
 

@@ -36,15 +36,15 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,7 +94,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -186,7 +186,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -210,7 +210,7 @@ Male
 
 `BG_Commoner_Poor`
 
-**Gratz** is a [human](https://bg3.wiki/wiki/Human) dockworker outside [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo) in the [Lower City](https://bg3.wiki/wiki/Lower_City) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Gratz** is a [human](../races/human.md) dockworker outside [Flymm Cargo](../locations/flymm-cargo.md) in the [Lower City](../locations/lower-city.md) of [Baldur's Gate](../locations/baldurs-gate.md) during [Act Three](../quests/acts/act-three.md).
 
 > “ Everyone's working doubles at the moment. Lord Gortash says it's the only way we'll beat the Absolute. „
 
@@ -220,7 +220,7 @@ Male
 
 ### Act Three
 
-Gratz is talking to fellow co-worker [Darvis](https://bg3.wiki/wiki/Darvis) about the cold Daris has had for at least ten days, if not more. Gratz wants Darvis to rest, because [Gortash](https://bg3.wiki/wiki/Enver_Gortash) is working him hard, but Darvis declines as he knows a war is coming.
+Gratz is talking to fellow co-worker [Darvis](darvis.md) about the cold Daris has had for at least ten days, if not more. Gratz wants Darvis to rest, because [Gortash](enver-gortash.md) is working him hard, but Darvis declines as he knows a war is coming.
 
 ## Idle banter
 

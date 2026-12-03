@@ -27,15 +27,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Zombie](https://bg3.wiki/wiki/Zombie)
+[Zombie](../races/zombie.md)
 
 - Balanced
 - Explorer
@@ -85,8 +85,8 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Undead Fortitude**](../features/passive/undead-fortitude.md)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Explorer Difficulty Stats
 
@@ -132,8 +132,8 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Undead Fortitude**](../features/passive/undead-fortitude.md)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Tactician Difficulty Stats
 
@@ -179,8 +179,8 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Undead Fortitude**](../features/passive/undead-fortitude.md)If the killing blow wasn't a critical hit and wasn't radiant damage, this undead comes back to life with 1 hit point.
 
 ## Technical
 
@@ -204,13 +204,13 @@ wiki_categories:
 
 `None`
 
-The common **Zombie** is an [undead](https://bg3.wiki/wiki/Undead) creature encountered in the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue) in [Act Two](https://bg3.wiki/wiki/Act_Two), and in the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+The common **Zombie** is an [undead](../races/undead.md) creature encountered in the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue) in [Act Two](../quests/acts/act-two.md), and in the [Ancient Lair](../locations/ancient-lair.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Slam](https://bg3.wiki/wiki/Slam_(Zombie)) (Action)
+[Slam](../features/actions/slam-zombie.md) (Action)
 
 Hit a target with your bare fists.
 
@@ -218,4 +218,4 @@ Hit a target with your bare fists.
 
 ### Undead Fortitude
 
-Due to passive [Undead Fortitude](https://bg3.wiki/wiki/Undead_Fortitude), zombies will come back to life at 1 HP when killed, unless the killing blow was applied with [Radiant](https://bg3.wiki/wiki/Radiant) damage or a [critical hit](https://bg3.wiki/wiki/Critical_hit). This often make zombies resilient to death, requiring more actions to kill.
+Due to passive [Undead Fortitude](../features/passive/undead-fortitude.md), zombies will come back to life at 1 HP when killed, unless the killing blow was applied with [Radiant](../core-rules/damage-types/radiant.md) damage or a [critical hit](../core-rules/critical-hit.md). This often make zombies resilient to death, requiring more actions to kill.

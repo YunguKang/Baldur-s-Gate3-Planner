@@ -42,11 +42,11 @@ Medium
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Death knight](https://bg3.wiki/wiki/Death_knight)
+[Death knight](../races/death-knight.md)
 
 - Balanced
 - Explorer
@@ -109,22 +109,22 @@ Medium
 
 ## Conditions
 
-- [**Marshal Undead**](https://bg3.wiki/wiki/Marshal_Undead)• An undying magnitude grants the Death Knight and nearby undead [Advantage](https://bg3.wiki/wiki/Advantage) against being [Turned](https://bg3.wiki/wiki/Turned).
-- [**Soul Oath**](https://bg3.wiki/wiki/Soul_Oath)• This creature has sworn a Soul Oath to protect its dark master. Should that master die, this creature will also succumb to death.
+- [**Marshal Undead**](../conditions/marshal-undead.md)• An undying magnitude grants the Death Knight and nearby undead [Advantage](../core-rules/advantage.md) against being [Turned](../conditions/turned.md).
+- [**Soul Oath**](../conditions/soul-oath.md)• This creature has sworn a Soul Oath to protect its dark master. Should that master die, this creature will also succumb to death.
 
 ## Features
 
-- [**Additional Spell Slot**](https://bg3.wiki/wiki/Additional_Spell_Slot)You gain 1 [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dazing Smite**](https://bg3.wiki/wiki/Dazing_Smite)On a hit infused with one of your [Smites](https://bg3.wiki/wiki/Divine_Smite), the target must succeed a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Dazed](https://bg3.wiki/wiki/Dazed).
-- [**Dreadful Hewer**](https://bg3.wiki/wiki/Dreadful_Hewer)Your foes have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) to resist your spells or actions that inflict [Fear](https://bg3.wiki/wiki/Frightened).
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](https://bg3.wiki/wiki/Dexterity) Modifier.
-- [**Revenant's Ire**](https://bg3.wiki/wiki/Revenant%27s_Ire)This profane entity's weapon attacks deal an additional 4d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
-- [**Shield Bash**](https://bg3.wiki/wiki/Shield_Bash)When hit with a melee attack, can use a [reaction](https://bg3.wiki/wiki/Reaction) to knock the attacker [Prone](https://bg3.wiki/wiki/Prone_(condition)) unless they pass a [DEX](https://bg3.wiki/wiki/DEX) [saving throw](https://bg3.wiki/wiki/Saving_throw).
+- [**Additional Spell Slot**](../features/passive/additional-spell-slot.md)You gain 1 [Level 1 Spell Slot](../spells/spells.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dazing Smite**](../features/passive/dazing-smite.md)On a hit infused with one of your [Smites](../features/actions/divine-smite.md), the target must succeed a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) or become [Dazed](../conditions/dazed.md).
+- [**Dreadful Hewer**](../features/passive/dreadful-hewer.md)Your foes have [Disadvantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) to resist your spells or actions that inflict [Fear](../conditions/frightened.md).
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Parry**](../features/passive/parry.md)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
+- [**Revenant's Ire**](../features/passive/revenants-ire.md)This profane entity's weapon attacks deal an additional 4d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
+- [**Shield Bash**](../features/passive/shield-bash.md)When hit with a melee attack, can use a [reaction](../core-rules/resources.md) to knock the attacker [Prone](../conditions/prone.md) unless they pass a [DEX](../core-rules/abilities/dexterity.md) [saving throw](../core-rules/saving-throws.md).
 
 ## Explorer Difficulty Stats
 
@@ -183,22 +183,22 @@ Medium
 
 ## Conditions
 
-- [**Marshal Undead**](https://bg3.wiki/wiki/Marshal_Undead)• An undying magnitude grants the Death Knight and nearby undead [Advantage](https://bg3.wiki/wiki/Advantage) against being [Turned](https://bg3.wiki/wiki/Turned).
-- [**Soul Oath**](https://bg3.wiki/wiki/Soul_Oath)• This creature has sworn a Soul Oath to protect its dark master. Should that master die, this creature will also succumb to death.
+- [**Marshal Undead**](../conditions/marshal-undead.md)• An undying magnitude grants the Death Knight and nearby undead [Advantage](../core-rules/advantage.md) against being [Turned](../conditions/turned.md).
+- [**Soul Oath**](../conditions/soul-oath.md)• This creature has sworn a Soul Oath to protect its dark master. Should that master die, this creature will also succumb to death.
 
 ## Features
 
-- [**Additional Spell Slot**](https://bg3.wiki/wiki/Additional_Spell_Slot)You gain 1 [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dazing Smite**](https://bg3.wiki/wiki/Dazing_Smite)On a hit infused with one of your [Smites](https://bg3.wiki/wiki/Divine_Smite), the target must succeed a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Dazed](https://bg3.wiki/wiki/Dazed).
-- [**Dreadful Hewer**](https://bg3.wiki/wiki/Dreadful_Hewer)Your foes have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) to resist your spells or actions that inflict [Fear](https://bg3.wiki/wiki/Frightened).
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](https://bg3.wiki/wiki/Dexterity) Modifier.
-- [**Revenant's Ire**](https://bg3.wiki/wiki/Revenant%27s_Ire)This profane entity's weapon attacks deal an additional 4d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
-- [**Shield Bash**](https://bg3.wiki/wiki/Shield_Bash)When hit with a melee attack, can use a [reaction](https://bg3.wiki/wiki/Reaction) to knock the attacker [Prone](https://bg3.wiki/wiki/Prone_(condition)) unless they pass a [DEX](https://bg3.wiki/wiki/DEX) [saving throw](https://bg3.wiki/wiki/Saving_throw).
+- [**Additional Spell Slot**](../features/passive/additional-spell-slot.md)You gain 1 [Level 1 Spell Slot](../spells/spells.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dazing Smite**](../features/passive/dazing-smite.md)On a hit infused with one of your [Smites](../features/actions/divine-smite.md), the target must succeed a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) or become [Dazed](../conditions/dazed.md).
+- [**Dreadful Hewer**](../features/passive/dreadful-hewer.md)Your foes have [Disadvantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) to resist your spells or actions that inflict [Fear](../conditions/frightened.md).
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Parry**](../features/passive/parry.md)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
+- [**Revenant's Ire**](../features/passive/revenants-ire.md)This profane entity's weapon attacks deal an additional 4d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
+- [**Shield Bash**](../features/passive/shield-bash.md)When hit with a melee attack, can use a [reaction](../core-rules/resources.md) to knock the attacker [Prone](../conditions/prone.md) unless they pass a [DEX](../core-rules/abilities/dexterity.md) [saving throw](../core-rules/saving-throws.md).
 
 ## Tactician Difficulty Stats
 
@@ -257,22 +257,22 @@ Medium
 
 ## Conditions
 
-- [**Marshal Undead**](https://bg3.wiki/wiki/Marshal_Undead)• An undying magnitude grants the Death Knight and nearby undead [Advantage](https://bg3.wiki/wiki/Advantage) against being [Turned](https://bg3.wiki/wiki/Turned).
-- [**Soul Oath**](https://bg3.wiki/wiki/Soul_Oath)• This creature has sworn a Soul Oath to protect its dark master. Should that master die, this creature will also succumb to death.
+- [**Marshal Undead**](../conditions/marshal-undead.md)• An undying magnitude grants the Death Knight and nearby undead [Advantage](../core-rules/advantage.md) against being [Turned](../conditions/turned.md).
+- [**Soul Oath**](../conditions/soul-oath.md)• This creature has sworn a Soul Oath to protect its dark master. Should that master die, this creature will also succumb to death.
 
 ## Features
 
-- [**Additional Spell Slot**](https://bg3.wiki/wiki/Additional_Spell_Slot)You gain 1 [Level 1 Spell Slot](https://bg3.wiki/wiki/Spells#Spell_slots).
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dazing Smite**](https://bg3.wiki/wiki/Dazing_Smite)On a hit infused with one of your [Smites](https://bg3.wiki/wiki/Divine_Smite), the target must succeed a [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or become [Dazed](https://bg3.wiki/wiki/Dazed).
-- [**Dreadful Hewer**](https://bg3.wiki/wiki/Dreadful_Hewer)Your foes have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on [Saving Throws](https://bg3.wiki/wiki/Saving_Throws) to resist your spells or actions that inflict [Fear](https://bg3.wiki/wiki/Frightened).
-- [**Improved Extra Attack**](https://bg3.wiki/wiki/Improved_Extra_Attack)Can make two more attacks after a main-hand weapon attack.
-- [**Magic Resistance**](https://bg3.wiki/wiki/Magic_Resistance)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against spells and other magical effects.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Parry**](https://bg3.wiki/wiki/Parry)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](https://bg3.wiki/wiki/Dexterity) Modifier.
-- [**Revenant's Ire**](https://bg3.wiki/wiki/Revenant%27s_Ire)This profane entity's weapon attacks deal an additional 4d8 [Necrotic](https://bg3.wiki/wiki/Necrotic) damage.
-- [**Riposte**](https://bg3.wiki/wiki/Riposte_(passive_feature))Upon being missed with a melee attack, can expend a [Superiority Die](https://bg3.wiki/wiki/Superiority_Die) to retaliate.
-- [**Shield Bash**](https://bg3.wiki/wiki/Shield_Bash)When hit with a melee attack, can use a [reaction](https://bg3.wiki/wiki/Reaction) to knock the attacker [Prone](https://bg3.wiki/wiki/Prone_(condition)) unless they pass a [DEX](https://bg3.wiki/wiki/DEX) [saving throw](https://bg3.wiki/wiki/Saving_throw).
+- [**Additional Spell Slot**](../features/passive/additional-spell-slot.md)You gain 1 [Level 1 Spell Slot](../spells/spells.md).
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dazing Smite**](../features/passive/dazing-smite.md)On a hit infused with one of your [Smites](../features/actions/divine-smite.md), the target must succeed a [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) or become [Dazed](../conditions/dazed.md).
+- [**Dreadful Hewer**](../features/passive/dreadful-hewer.md)Your foes have [Disadvantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) to resist your spells or actions that inflict [Fear](../conditions/frightened.md).
+- [**Improved Extra Attack**](../features/passive/improved-extra-attack.md)Can make two more attacks after a main-hand weapon attack.
+- [**Magic Resistance**](../features/passive/magic-resistance.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against spells and other magical effects.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Parry**](../features/passive/parry.md)Parry the next melee attack that hits you to reduce the damage by 1d8 + [Dexterity](../core-rules/abilities/dexterity.md) Modifier.
+- [**Revenant's Ire**](../features/passive/revenants-ire.md)This profane entity's weapon attacks deal an additional 4d8 [Necrotic](../core-rules/damage-types/necrotic.md) damage.
+- [**Riposte**](../features/passive/riposte-passive-feature.md)Upon being missed with a melee attack, can expend a [Superiority Die](../features/other/superiority-die.md) to retaliate.
+- [**Shield Bash**](../features/passive/shield-bash.md)When hit with a melee attack, can use a [reaction](../core-rules/resources.md) to knock the attacker [Prone](../conditions/prone.md) unless they pass a [DEX](../core-rules/abilities/dexterity.md) [saving throw](../core-rules/saving-throws.md).
 
 ## Technical
 
@@ -288,16 +288,16 @@ Medium
 
 `LOW_DeathKnight`
 
-**That Which Guards** is a [death knight](https://bg3.wiki/wiki/Death_knight) guarding the entrance to the Hall of The [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal), located in [Bhaalist Crypt](https://bg3.wiki/wiki/Bhaalist_Crypt).
+**That Which Guards** is a [death knight](../races/death-knight.md) guarding the entrance to the Hall of The [Murder Tribunal](../locations/murder-tribunal.md), located in [Bhaalist Crypt](https://bg3.wiki/wiki/Bhaalist_Crypt).
 
 > “ Present me well from gifts thine own,
 > Or I shall rend thy flesh from bone. „
 
-— That Which Guards, prompting the party to present its [Bhaalist trophies](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal#Murder_Tribunal)
+— That Which Guards, prompting the party to present its [Bhaalist trophies](../quests/impress-the-murder-tribunal.md)
 
 ## Involvement
 
-Together with [That Which Lurks](https://bg3.wiki/wiki/That_Which_Lurks) and [That Which Watches](https://bg3.wiki/wiki/That_Which_Watches), That Which Guards stands before the entrance to the main hall of the Murder Tribunal. He must be presented a [Bhaalist trophy](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal#Murder_Tribunal), the [Hand Bag](https://bg3.wiki/wiki/Hand_Bag) from [Dolor](https://bg3.wiki/wiki/Dolor)[1] in order to gain access.
+Together with [That Which Lurks](that-which-lurks.md) and [That Which Watches](that-which-watches.md), That Which Guards stands before the entrance to the main hall of the Murder Tribunal. He must be presented a [Bhaalist trophy](../quests/impress-the-murder-tribunal.md), the [Hand Bag](../items/other/hand-bag.md) from [Dolor](dolor.md)[1] in order to gain access.
 
 Only the first dialogue option grants access, all other options lead to a fight with the guards:
 
@@ -321,7 +321,7 @@ If no trophy has been obtained yet, there is also the possibility to back out of
 - [BARD] [PERFORMANCE] Grant unto me a touch more time / To ponder on your cunning rhyme. (DC 18)
 - [DARK URGE] [PERFORMANCE] I am preparing a triumphant offering, grant me more time to make it glorious. (DC 18)
 
-There is also a rare scenario possible in which [Dolor](https://bg3.wiki/wiki/Dolor) shows up at the door. *The conditions to achieve this are listed on the [quest description page](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal#Dolor_rare_encounter).*
+There is also a rare scenario possible in which [Dolor](dolor.md) shows up at the door. *The conditions to achieve this are listed on the [quest description page](../quests/impress-the-murder-tribunal.md).*
 
 That Which Guards demands a duel between the two contenders and Dolor happily obliges. The party can choose to fight Dolor to the death, or either tell him to go ahead to the Murder Tribunal or persuade him to destroy it altogether. Only in the case of a duel with Dolor does That Which Guards stay neutral, otherwise a fight starts.
 
@@ -329,47 +329,47 @@ That Which Guards demands a duel between the two contenders and Dolor happily ob
 
 ### Attacks and actions
 
-[Compelled Duel](https://bg3.wiki/wiki/Compelled_Duel) (Bonus Action + Level 1 Spell Slot)
+[Compelled Duel](../spells/level-1/compelled-duel.md) (Bonus Action + Level 1 Spell Slot)
 
-Force an enemy to attack only you, giving it [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against other targets.
+Force an enemy to attack only you, giving it [Disadvantage](../core-rules/advantage.md) against other targets.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
-[Hellfire Orb](https://bg3.wiki/wiki/Hellfire_Orb) (Action)
+[Hellfire Orb](../spells/level-6/hellfire-orb.md) (Action)
 
 Hurl an exploding ball of hellfire that damages all nearby creatures and objects.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 4 m (13 ft) Radius
 - Recharge: Per combat
 
-[Searing Smite](https://bg3.wiki/wiki/Searing_Smite) (Action + Bonus Action + Level 1 Spell Slot) – [Blackguard's Sword](https://bg3.wiki/wiki/Blackguard%27s_Sword)
+[Searing Smite](../spells/level-1/searing-smite.md) (Action + Bonus Action + Level 1 Spell Slot) – [Blackguard's Sword](../equipment/weapons/blackguards-sword.md)
 
-Your weapon flares with white-hot intensity. It deals, on top of weapon damage, an extra 1d6 [Fire](https://bg3.wiki/wiki/Fire) damage and marks the target with [Searing Smite](https://bg3.wiki/wiki/Searing_Smite_(condition)).
+Your weapon flares with white-hot intensity. It deals, on top of weapon damage, an extra 1d6 [Fire](../core-rules/damage-types/fire.md) damage and marks the target with [Searing Smite](../conditions/searing-smite-condition.md).
 
 - Range: Normal weapon range
 
-[Staggering Smite](https://bg3.wiki/wiki/Staggering_Smite) (Action + Bonus Action + Level 4 Spell Slot) – [Blackguard's Sword](https://bg3.wiki/wiki/Blackguard%27s_Sword)
+[Staggering Smite](../spells/level-4/staggering-smite.md) (Action + Bonus Action + Level 4 Spell Slot) – [Blackguard's Sword](../equipment/weapons/blackguards-sword.md)
 
-Possibly [Stagger](https://bg3.wiki/wiki/Staggering_Smite_(condition)) your target. It can't take reactions and is more likely to miss.
+Possibly [Stagger](../conditions/staggering-smite-condition.md) your target. It can't take reactions and is more likely to miss.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
 
 ### Notable loot
 
-- [Blackguard's Plate](https://bg3.wiki/wiki/Blackguard%27s_Plate)
-- [Blackguard's Sword](https://bg3.wiki/wiki/Blackguard%27s_Sword)
-- [Key to the Murder Tribunal](https://bg3.wiki/wiki/Key_to_the_Murder_Tribunal)
-- [Shield of the Undevout](https://bg3.wiki/wiki/Shield_of_the_Undevout)
+- [Blackguard's Plate](../equipment/armour/blackguards-plate.md)
+- [Blackguard's Sword](../equipment/weapons/blackguards-sword.md)
+- [Key to the Murder Tribunal](../items/other/key-to-the-murder-tribunal.md)
+- [Shield of the Undevout](../equipment/shields/shield-of-the-undevout.md)
 
 ## Related quests
 
-- [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal)
+- [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md)
 
 ## Notes and references
 
-1. ↑ If the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) has obtained [Gale's Severed Hand](https://bg3.wiki/wiki/Gale%27s_Severed_Hand) it can also be used as a trophy.
+1. ↑ If the [Dark Urge](the-dark-urge-origin.md) has obtained [Gale's Severed Hand](../items/other/gales-severed-hand.md) it can also be used as a trophy.
 2. ↑ 2.0 2.1 Dialogue file: [Act3/LowerCity/LOW_MurderTribunal_Dolor](https://dialog.moxifer.com/dialog/Act3/LowerCity/LOW_MurderTribunal_Dolor.html)

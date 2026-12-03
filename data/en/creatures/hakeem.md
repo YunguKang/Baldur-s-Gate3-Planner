@@ -38,19 +38,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -104,9 +104,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -156,9 +156,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -208,9 +208,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -234,7 +234,7 @@ Male
 
 `None`
 
-**Hakeem** is in [Wyrm's Crossing](https://bg3.wiki/wiki/Wyrm%27s_Crossing) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Hakeem** is in [Wyrm's Crossing](../locations/wyrms-crossing.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ I can't believe I'm outside a brothel. What if my mother finds out? Gods above. „
 
@@ -244,7 +244,7 @@ Male
 
 ### Act Three
 
-Hakeem and his friends [Laila](https://bg3.wiki/wiki/Laila) and [Embry](https://bg3.wiki/wiki/Embry) argue near the entrance of [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress). Hakeem is having his birthday, and Embry and Laila, wishing to make him a surprise, arranged for him a visit to the pleasure house.
+Hakeem and his friends [Laila](laila.md) and [Embry](embry.md) argue near the entrance of [Sharess' Caress](../locations/sharess-caress.md). Hakeem is having his birthday, and Embry and Laila, wishing to make him a surprise, arranged for him a visit to the pleasure house.
 
 However, Hakeem is not pleased with their idea, worries that his family learn of this disgrace, and tries all means to avoid visiting Sharess' Caress.
 
@@ -266,7 +266,7 @@ However, Hakeem is not pleased with their idea, worries that his family learn of
 [1]
 
 -
-  - **Laila**: Look, [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) isn't *just* about wetting your whistle. There's dancing, dinner, drinks...
+  - **Laila**: Look, [Sharess' Caress](../locations/sharess-caress.md) isn't *just* about wetting your whistle. There's dancing, dinner, drinks...
 -
   - **Embry**: Exactly! 'Pleasure' isn't just physical - it's a state of mind.
 -
@@ -274,14 +274,14 @@ However, Hakeem is not pleased with their idea, worries that his family learn of
 -
   - **Embry**: It will when you've met the drow - they're *twins*.
 -
-  - **Hakeem**: [All-Father](https://bg3.wiki/wiki/Moradin) give me strength...
+  - **Hakeem**: [All-Father](../lore/deities.md) give me strength...
 
 [1]
 
 -
   - **Embry**: Mate, it's your birthday - you deserve to cut loose!
 -
-  - **Laila**: [The Librarian](https://bg3.wiki/wiki/Ffion_Goldgrind) does this thing with her whip where you're on all fours, and -
+  - **Laila**: [The Librarian](ffion-goldgrind.md) does this thing with her whip where you're on all fours, and -
 -
   - **Hakeem**: Lalalalalala! I can't hear you!
 -

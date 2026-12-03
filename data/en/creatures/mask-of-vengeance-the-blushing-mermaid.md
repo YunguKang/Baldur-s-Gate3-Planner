@@ -19,7 +19,7 @@ wiki_categories:
 
 # Mask of Vengeance (The Blushing Mermaid)
 
-> Not to be confused with [Mask of Vengeance (Overgrown Tunnel)](https://bg3.wiki/wiki/Mask_of_Vengeance_(Overgrown_Tunnel))
+> Not to be confused with [Mask of Vengeance (Overgrown Tunnel)](mask-of-vengeance-overgrown-tunnel.md)
 
 ## Mask of Vengeance
 
@@ -35,19 +35,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Barbarian](https://bg3.wiki/wiki/Barbarian)
+[Barbarian](../classes/barbarian.md)
 
 - Balanced
 - Explorer
@@ -105,18 +105,18 @@ Male
 
 ## Conditions
 
-- [**Ephemeral Whispers**](https://bg3.wiki/wiki/Ephemeral_Whispers)• Tempted by Ethel's whispers.<br>• This creature must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the start of their turn or be inflicted with [Hag's Pawn](https://bg3.wiki/wiki/Hag%27s_Pawn).
+- [**Ephemeral Whispers**](../conditions/ephemeral-whispers.md)• Tempted by Ethel's whispers.<br>• This creature must succeed a [DC](../core-rules/dice-rolls.md) 13 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) at the start of their turn or be inflicted with [Hag's Pawn](../conditions/hags-pawn.md).
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Feral Instinct**](https://bg3.wiki/wiki/Feral_Instinct)You gain a +3 to Initiative and can't be Surprised.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Part of the Flock**](https://bg3.wiki/wiki/Part_of_the_Flock)Auntie Ethel welcomes you, dearie.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
-- [**Vengeful**](https://bg3.wiki/wiki/Vengeful)Creature gains an extra reaction. When attacked, the creature can use a reaction to counterattack with [Vengeful Strike](https://bg3.wiki/wiki/Vengeful_Strike), dealing weapon damage and 2d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Part of the Flock**](../features/passive/part-of-the-flock.md)Auntie Ethel welcomes you, dearie.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
+- [**Vengeful**](../features/passive/vengeful.md)Creature gains an extra reaction. When attacked, the creature can use a reaction to counterattack with [Vengeful Strike](../features/actions/vengeful-strike.md), dealing weapon damage and 2d4 [Psychic](../core-rules/damage-types/psychic.md) damage.
 
 ## Explorer Difficulty Stats
 
@@ -170,18 +170,18 @@ Male
 
 ## Conditions
 
-- [**Ephemeral Whispers**](https://bg3.wiki/wiki/Ephemeral_Whispers)• Tempted by Ethel's whispers.<br>• This creature must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the start of their turn or be inflicted with [Hag's Pawn](https://bg3.wiki/wiki/Hag%27s_Pawn).
+- [**Ephemeral Whispers**](../conditions/ephemeral-whispers.md)• Tempted by Ethel's whispers.<br>• This creature must succeed a [DC](../core-rules/dice-rolls.md) 13 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) at the start of their turn or be inflicted with [Hag's Pawn](../conditions/hags-pawn.md).
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Feral Instinct**](https://bg3.wiki/wiki/Feral_Instinct)You gain a +3 to Initiative and can't be Surprised.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Part of the Flock**](https://bg3.wiki/wiki/Part_of_the_Flock)Auntie Ethel welcomes you, dearie.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
-- [**Vengeful**](https://bg3.wiki/wiki/Vengeful)Creature gains an extra reaction. When attacked, the creature can use a reaction to counterattack with [Vengeful Strike](https://bg3.wiki/wiki/Vengeful_Strike), dealing weapon damage and 2d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Part of the Flock**](../features/passive/part-of-the-flock.md)Auntie Ethel welcomes you, dearie.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
+- [**Vengeful**](../features/passive/vengeful.md)Creature gains an extra reaction. When attacked, the creature can use a reaction to counterattack with [Vengeful Strike](../features/actions/vengeful-strike.md), dealing weapon damage and 2d4 [Psychic](../core-rules/damage-types/psychic.md) damage.
 
 ## Tactician Difficulty Stats
 
@@ -235,18 +235,18 @@ Male
 
 ## Conditions
 
-- [**Ephemeral Whispers**](https://bg3.wiki/wiki/Ephemeral_Whispers)• Tempted by Ethel's whispers.<br>• This creature must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) at the start of their turn or be inflicted with [Hag's Pawn](https://bg3.wiki/wiki/Hag%27s_Pawn).
+- [**Ephemeral Whispers**](../conditions/ephemeral-whispers.md)• Tempted by Ethel's whispers.<br>• This creature must succeed a [DC](../core-rules/dice-rolls.md) 13 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md) at the start of their turn or be inflicted with [Hag's Pawn](../conditions/hags-pawn.md).
 
 ## Features
 
-- [**Danger Sense**](https://bg3.wiki/wiki/Danger_Sense)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Fast Movement**](https://bg3.wiki/wiki/Fast_Movement)Your [Movement Speed](https://bg3.wiki/wiki/Movement_Speed) increases by 3 m (10 ft) while not wearing [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Feral Instinct**](https://bg3.wiki/wiki/Feral_Instinct)You gain a +3 to Initiative and can't be Surprised.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Part of the Flock**](https://bg3.wiki/wiki/Part_of_the_Flock)Auntie Ethel welcomes you, dearie.
-- [**Unarmoured Defence**](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian))While unarmoured, adds [constitution](https://bg3.wiki/wiki/Constitution) modifier to [AC](https://bg3.wiki/wiki/AC).
-- [**Vengeful**](https://bg3.wiki/wiki/Vengeful)Creature gains an extra reaction. When attacked, the creature can use a reaction to counterattack with [Vengeful Strike](https://bg3.wiki/wiki/Vengeful_Strike), dealing weapon damage and 2d4 [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+- [**Danger Sense**](../features/passive/danger-sense.md)Advantage on DEX saves against traps, spells, surfaces. Cannot be Blind or Incapacitated.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Fast Movement**](../features/passive/fast-movement.md)Your [Movement Speed](../core-rules/resources.md) increases by 3 m (10 ft) while not wearing [Heavy Armour](../equipment/armour/armour.md).
+- [**Feral Instinct**](../features/passive/feral-instinct.md)You gain a +3 to Initiative and can't be Surprised.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Part of the Flock**](../features/passive/part-of-the-flock.md)Auntie Ethel welcomes you, dearie.
+- [**Unarmoured Defence**](../features/passive/unarmoured-defence-barbarian.md)While unarmoured, adds [constitution](../core-rules/abilities/constitution.md) modifier to [AC](../core-rules/armour-class.md).
+- [**Vengeful**](../features/passive/vengeful.md)Creature gains an extra reaction. When attacked, the creature can use a reaction to counterattack with [Vengeful Strike](../features/actions/vengeful-strike.md), dealing weapon damage and 2d4 [Psychic](../core-rules/damage-types/psychic.md) damage.
 
 ## Technical
 
@@ -270,7 +270,7 @@ Male
 
 `None`
 
-**Mask of Vengeance** is a [Human](https://bg3.wiki/wiki/Human) member of [Auntie Ethel's](https://bg3.wiki/wiki/Auntie_Ethel) flock. He is in the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid) alongside [Mask of Servitude](https://bg3.wiki/wiki/Mask_of_Servitude_(The_Blushing_Mermaid)), [Mask of Terror](https://bg3.wiki/wiki/Mask_of_Terror_(The_Blushing_Mermaid)), and the real [Captain Grisly](https://bg3.wiki/wiki/Quenora_Grisly).
+**Mask of Vengeance** is a [Human](../races/human.md) member of [Auntie Ethel's](auntie-ethel.md) flock. He is in the [Blushing Mermaid](../locations/the-blushing-mermaid.md) alongside [Mask of Servitude](mask-of-servitude-the-blushing-mermaid.md), [Mask of Terror](mask-of-terror-the-blushing-mermaid.md), and the real [Captain Grisly](quenora-grisly.md).
 
 > “ Make Auntie give him back! Make her give me back *my baby*. „
 
@@ -280,9 +280,9 @@ Male
 
 ### Act Three
 
-Like Auntie Ethel's other victims wearing masks, the Mask of Vengeance wanders around the basement area. If the party did not discover Ethel was impersonating Grisly, or antagonised Ethel upstairs, then they all are hostile. However, if the party agreed to Ethel's deal as part of [Gather Your Allies](https://bg3.wiki/wiki/Gather_Your_Allies) then they are not hostile and can even be spoken to. Mask of Vengeance mentions that he hears a baby crying but then dismisses it because "Auntie got it".
+Like Auntie Ethel's other victims wearing masks, the Mask of Vengeance wanders around the basement area. If the party did not discover Ethel was impersonating Grisly, or antagonised Ethel upstairs, then they all are hostile. However, if the party agreed to Ethel's deal as part of [Gather Your Allies](../quests/gather-your-allies-quest.md) then they are not hostile and can even be spoken to. Mask of Vengeance mentions that he hears a baby crying but then dismisses it because "Auntie got it".
 
-If confronting Auntie Ethel in the basement's next-door room, then she and other the other members of the flock are teleported into the battle as long as they were not previously killed or knocked out. They are hostile by virtue of the [Whispering Mask](https://bg3.wiki/wiki/Whispering_Mask), placing them under the [Charming](https://bg3.wiki/wiki/Charmed) effect of [Part of the Flock](https://bg3.wiki/wiki/Part_of_the_Flock).
+If confronting Auntie Ethel in the basement's next-door room, then she and other the other members of the flock are teleported into the battle as long as they were not previously killed or knocked out. They are hostile by virtue of the [Whispering Mask](../equipment/headwear/whispering-mask.md), placing them under the [Charming](../conditions/charmed.md) effect of [Part of the Flock](../features/passive/part-of-the-flock.md).
 
 If the party encounters the Mask of Vengeance after Ethel is dead, he is no longer hostile but is utterly distraught as he asks what Ethel has done with his baby boy.
 
@@ -290,27 +290,27 @@ If the party encounters the Mask of Vengeance after Ethel is dead, he is no long
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Greataxe](https://bg3.wiki/wiki/Greataxe)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Greataxe](../equipment/weapons/greataxe.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Rage: Bear Heart](https://bg3.wiki/wiki/Rage:_Bear_Heart) (Bonus Action + Rage Charge)
+[Rage: Bear Heart](../features/actions/rage-bear-heart.md) (Bonus Action + Rage Charge)
 
-Enter a [Rage](https://bg3.wiki/wiki/Rage:_Bear_Heart_(condition)) that makes you tough enough to stand up to any punishment.
+Enter a [Rage](../conditions/rage-bear-heart-condition.md) that makes you tough enough to stand up to any punishment.
 
-You can use [Unrelenting Ferocity](https://bg3.wiki/wiki/Unrelenting_Ferocity), and have [Resistance](https://bg3.wiki/wiki/Resistance) to all damage types except [Psychic](https://bg3.wiki/wiki/Psychic) damage.
+You can use [Unrelenting Ferocity](../features/actions/unrelenting-ferocity.md), and have [Resistance](../core-rules/resistances.md) to all damage types except [Psychic](../core-rules/damage-types/psychic.md) damage.
 
 - Range: Self
 
 ### Loot
 
-- [Greataxe](https://bg3.wiki/wiki/Greataxe)
-- [I Can Save Your Child](https://bg3.wiki/wiki/I_Can_Save_Your_Child)
+- [Greataxe](../equipment/weapons/greataxe.md)
+- [I Can Save Your Child](../items/books/i-can-save-your-child.md)
 
 ## Related quests
 
-- [Avenge the Hag Survivors](https://bg3.wiki/wiki/Avenge_the_Hag_Survivors)
-- [Help the Hag Survivors](https://bg3.wiki/wiki/Help_the_Hag_Survivors)
-- [Save Vanra](https://bg3.wiki/wiki/Save_Vanra)
+- [Avenge the Hag Survivors](../quests/avenge-the-hag-survivors.md)
+- [Help the Hag Survivors](../quests/help-the-hag-survivors.md)
+- [Save Vanra](../quests/save-vanra.md)

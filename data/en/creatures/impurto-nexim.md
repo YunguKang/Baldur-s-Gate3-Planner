@@ -37,15 +37,15 @@ Male
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -101,9 +101,9 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -127,7 +127,7 @@ Male
 
 `ST_GEN_Valuables_Jewelry_Copper`
 
-**Impurto Nexim** is a [halfling](https://bg3.wiki/wiki/Halfling) noble that can potentially be found in the kitchen of [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate) in the [Lower City](https://bg3.wiki/wiki/Lower_City).
+**Impurto Nexim** is a [halfling](../races/halfling.md) noble that can potentially be found in the kitchen of [Lady Jannath's Estate](../locations/lady-jannaths-estate.md) in the [Lower City](../locations/lower-city.md).
 
 > “ If you see Lady Jannath, do tell her that we've run out of lobster, won't you? „
 
@@ -137,7 +137,7 @@ Male
 
 ### Act Three
 
-Impurto Nexim can only be encountered if [Oskar Fevras](https://bg3.wiki/wiki/Oskar_Fevras) was never rescued from [Brem](https://bg3.wiki/wiki/Brem) in [Act One](https://bg3.wiki/wiki/Act_One). He is gossiping with fellow noble [Saer Dokksill](https://bg3.wiki/wiki/Dokksill) on the first floor.
+Impurto Nexim can only be encountered if [Oskar Fevras](oskar-fevras.md) was never rescued from [Brem](brem.md) in [Act One](../quests/acts/act-one.md). He is gossiping with fellow noble [Saer Dokksill](dokksill.md) on the first floor.
 
 If Oskar Fevras was rescued, the manor is haunted and the art exhibition does not happen.
 
@@ -187,7 +187,7 @@ Impurto Nexim occasionally chats with Saer Dokksill:
 
 ## Related quests
 
-- [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist)
+- [Free the Artist](../quests/free-the-artist.md)
 
 ## Notes and references
 

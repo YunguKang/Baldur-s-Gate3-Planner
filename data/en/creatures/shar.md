@@ -67,30 +67,30 @@ Devotees of Shar are also enemies of [Lathander](lathander.md) and his followers
 
 - [Mother Superior of Shar](viconia-devir.md)
 - [Dark Justiciar](../races/dark-justiciar.md)
-- [Justiciar Crusader](https://bg3.wiki/wiki/Justiciar_Crusader_(archetype))
-- [Sharran Fidelian](https://bg3.wiki/wiki/Sharran_Fidelian)
-- [Sharran Sentry](https://bg3.wiki/wiki/Sharran_Sentry)
-- [Sharran Novice](https://bg3.wiki/wiki/Sharran_Novice)
+- [Justiciar Crusader](justiciar-crusader-archetype.md)
+- [Sharran Fidelian](sharran-fidelian.md)
+- [Sharran Sentry](sharran-sentry.md)
+- [Sharran Novice](sharran-novice.md)
 
 ### Dark Justiciars
 
-**Dark Justiciars** are an honorary order within the priesthood of Shar, who are granted supernatural abilities and carry out her will throughout [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn). They are considered Shar's most elite warriors, known to be formidable in battle - though [Viconia DeVir](viconia-devir.md) mentions that they are *better deployed as daggers in the shadows, not massed upon a battlefield*.
+**Dark Justiciars** are an honorary order within the priesthood of Shar, who are granted supernatural abilities and carry out her will throughout [Faerûn](../locations/faerun.md). They are considered Shar's most elite warriors, known to be formidable in battle - though [Viconia DeVir](viconia-devir.md) mentions that they are *better deployed as daggers in the shadows, not massed upon a battlefield*.
 
 In order to ascend to the rank of a Dark Justiciar, initiates must pass the [Gauntlet of Shar](../locations/gauntlet-of-shar.md); a series of trials that prove a variety of skills valued by the Dark Lady. If the trials are survived, the initiate must kill a cleric of Selûne (for a hundred years, this was the ever-regenerating [Dame Aylin](aylin.md).)
 
 Dark Justiciar equipment is quality gear. A Sharran crossbow is described as powerful, nicer than [duergar](../races/dwarf.md) craft, graceful but hardy, and “exquisitely designed”. Their uniforms are clad with the symbol of Shar. They incorporate various fabrics, including velvet tunics and dark cloaks. Sharran armours are described as fine, “unusually robust”, and handsome.[10]
 
-All Dark Justiciars encountered in *Baldur's Gate 3* are dead or [undead](../races/undead.md), with the exception of [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor) in [Grymforge](../locations/grymforge.md) and possibly [Shadowheart](shadowheart.md) herself, who is anointed as one if she makes a certain choice in her personal quest [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness).
+All Dark Justiciars encountered in *Baldur's Gate 3* are dead or [undead](../races/undead.md), with the exception of [Lyrthindor](lyrthindor.md) in [Grymforge](../locations/grymforge.md) and possibly [Shadowheart](shadowheart.md) herself, who is anointed as one if she makes a certain choice in her personal quest [Daughter of Darkness](../quests/daughter-of-darkness.md).
 
 #### Variants
 
-- [Charismatic Sentinel](https://bg3.wiki/wiki/Charismatic_Sentinel)
-- [Intelligent Sentinel](https://bg3.wiki/wiki/Intelligent_Sentinel)
-- [Justiciar Avenger](https://bg3.wiki/wiki/Justiciar_Avenger)
-- [Justiciar Crusader](https://bg3.wiki/wiki/Justiciar_Crusader)
-- [Justiciar Nightweaver](https://bg3.wiki/wiki/Justiciar_Nightweaver)
-- [Justiciar Soulhunter](https://bg3.wiki/wiki/Justiciar_Soulhunter)
-- [Wise Sentinel](https://bg3.wiki/wiki/Wise_Sentinel)
+- [Charismatic Sentinel](charismatic-sentinel.md)
+- [Intelligent Sentinel](intelligent-sentinel.md)
+- [Justiciar Avenger](justiciar-avenger.md)
+- [Justiciar Crusader](justiciar-crusader.md)
+- [Justiciar Nightweaver](justiciar-nightweaver.md)
+- [Justiciar Soulhunter](justiciar-soulhunter.md)
+- [Wise Sentinel](wise-sentinel.md)
 
 ### Ceremonies and rituals
 
@@ -104,55 +104,55 @@ On a Moonless night, the faithful of Shar can show their devotion by committing 
 - [Gauntlet of Shar](../locations/gauntlet-of-shar.md)
 - [Grymforge](../locations/grymforge.md)
 - [Mirror of Loss](../meta/mirror-of-loss.md)
-- [Sharran Sanctuary](https://bg3.wiki/wiki/Sharran_Sanctuary)
+- [Sharran Sanctuary](../locations/sharran-sanctuary.md)
 
 ## Related characters
 
-- [Ferg Drogher](https://bg3.wiki/wiki/Ferg_Drogher)
-- [Lyrthindor](https://bg3.wiki/wiki/Lyrthindor)
+- [Ferg Drogher](ferg-drogher.md)
+- [Lyrthindor](lyrthindor.md)
 - [Malus Thorm](malus-thorm.md)
-- [Morann](https://bg3.wiki/wiki/Morann)
-- [Nightmist](https://bg3.wiki/wiki/Nightmist)
-- [Nocturne](https://bg3.wiki/wiki/Nocturne)
-- [Owltalon](https://bg3.wiki/wiki/Owltalon)
+- [Morann](morann.md)
+- [Nightmist](nightmist.md)
+- [Nocturne](nocturne.md)
+- [Owltalon](owltalon.md)
 - [Shadowheart](shadowheart.md)
 - [Viconia DeVir](viconia-devir.md)
 
 ### Sharran Fidelians
 
-- [Gloommask](https://bg3.wiki/wiki/Gloommask)
-- [Gydd](https://bg3.wiki/wiki/Gydd)
-- [Hyrald](https://bg3.wiki/wiki/Hyrald)
-- [Lamona](https://bg3.wiki/wiki/Lamona)
-- [Mirie](https://bg3.wiki/wiki/Mirie)
-- [Uttermask](https://bg3.wiki/wiki/Uttermask)
+- [Gloommask](gloommask.md)
+- [Gydd](gydd.md)
+- [Hyrald](hyrald.md)
+- [Lamona](lamona.md)
+- [Mirie](mirie.md)
+- [Uttermask](uttermask.md)
 
 ### Sharran Sentries
 
-- [Baxta](https://bg3.wiki/wiki/Baxta)
-- [Hendly](https://bg3.wiki/wiki/Hendly)
-- [Imwise](https://bg3.wiki/wiki/Imwise)
+- [Baxta](baxta.md)
+- [Hendly](hendly.md)
+- [Imwise](imwise.md)
 
 ### Sharran Novices
 
-- [Afara](https://bg3.wiki/wiki/Afara)
-- [Bluenail](https://bg3.wiki/wiki/Bluenail)
-- [Dohna](https://bg3.wiki/wiki/Dohna)
-- [Dollay](https://bg3.wiki/wiki/Dollay)
-- [Fredrichk](https://bg3.wiki/wiki/Fredrichk)
-- [Garrigan](https://bg3.wiki/wiki/Garrigan)
-- [Greymask](https://bg3.wiki/wiki/Greymask)
-- [Humboldt](https://bg3.wiki/wiki/Humboldt)
-- [Monteith](https://bg3.wiki/wiki/Monteith)
-- [Tylda](https://bg3.wiki/wiki/Tylda)
-- [Wilbur](https://bg3.wiki/wiki/Wilbur)
+- [Afara](afara.md)
+- [Bluenail](bluenail.md)
+- [Dohna](dohna.md)
+- [Dollay](dollay.md)
+- [Fredrichk](fredrichk.md)
+- [Garrigan](garrigan.md)
+- [Greymask](greymask.md)
+- [Humboldt](humboldt.md)
+- [Monteith](monteith.md)
+- [Tylda](tylda.md)
+- [Wilbur](wilbur.md)
 
 ## Related items
 
 - [Dagger of Shar](../equipment/weapons/dagger-of-shar.md)
 - [Dark Justiciar Set](../equipment/sets/dark-justiciar-set.md)
 - [Disintegrating Night Walkers](../equipment/footwear/disintegrating-night-walkers.md)
-- [Idol of Shar](https://bg3.wiki/wiki/Idol_of_Shar)
+- [Idol of Shar](../items/other/idol-of-shar.md)
 - [Ritual Dagger of Shar](../equipment/weapons/ritual-dagger-of-shar.md)
 - [Sharran Crossbow](../equipment/weapons/sharran-crossbow.md)
 - [Shar's Spear of Evening](../equipment/weapons/shars-spear-of-evening.md)
@@ -161,78 +161,78 @@ On a Moonless night, the faithful of Shar can show their devotion by committing 
 
 ## Related literature
 
-- [A is for Azuth, and other Gods XI](https://bg3.wiki/wiki/A_is_for_Azuth,_and_other_Gods_XI)
-- [Abandoned Journal](https://bg3.wiki/wiki/Abandoned_Journal_(Gauntlet_of_Shar))
-- [Absolving the Wayward Heart](https://bg3.wiki/wiki/Absolving_the_Wayward_Heart)
-- [An Open Heresy](https://bg3.wiki/wiki/An_Open_Heresy)
-- [Artefact Mission: Agent Roster](https://bg3.wiki/wiki/Artefact_Mission:_Agent_Roster)
-- [Artefact Mission: Challenges](https://bg3.wiki/wiki/Artefact_Mission:_Challenges)
-- [Become Our Friend](https://bg3.wiki/wiki/Become_Our_Friend)
-- [Bonded By Love - Husband's Diary](https://bg3.wiki/wiki/Bonded_By_Love_-_Husband's_Diary)
-- [Bonded By Love - Wife's Diary](https://bg3.wiki/wiki/Bonded_By_Love_-_Wife's_Diary)
-- [Canticles of the Dark Mistress](https://bg3.wiki/wiki/Canticles_of_the_Dark_Mistress)
-- [Captives of Shar](https://bg3.wiki/wiki/Captives_of_Shar)
-- [Client List](https://bg3.wiki/wiki/Client_List)
-- [Cloister Budget](https://bg3.wiki/wiki/Cloister_Budget)
-- [Closed Library Section](https://bg3.wiki/wiki/Closed_Library_Section)
-- [Confronting the False Heart](https://bg3.wiki/wiki/Confronting_the_False_Heart)
-- [Consolation of the Dark](https://bg3.wiki/wiki/Consolation_of_the_Dark)
-- [Damaged Journal](https://bg3.wiki/wiki/Damaged_Journal)
-- [Dark Justiciar's Journal](https://bg3.wiki/wiki/Dark_Justiciar's_Journal)
-- [Dark Justiciar's Plea](https://bg3.wiki/wiki/Dark_Justiciar's_Plea)
-- [Denying the Prying Heart](https://bg3.wiki/wiki/Denying_the_Prying_Heart)
-- [Dusty Book](https://bg3.wiki/wiki/Dusty_Book)
-- [Emboldening the Craven Heart](https://bg3.wiki/wiki/Emboldening_the_Craven_Heart)
-- [Forging Success](https://bg3.wiki/wiki/Forging_Success)
-- [Grymforge: A History](https://bg3.wiki/wiki/Grymforge:_A_History)
-- [In Search of the Nightsong](https://bg3.wiki/wiki/In_Search_of_the_Nightsong)
-- [Innkeeper's Journal](https://bg3.wiki/wiki/Innkeeper's_Journal)
-- [Interrogation in Three Levels](https://bg3.wiki/wiki/Interrogation_in_Three_Levels)
-- [Investigation Notes](https://bg3.wiki/wiki/Investigation_Notes)
-- [Lunar Dark Lies](https://bg3.wiki/wiki/Lunar_Dark_Lies)
-- [Magical Histories, Volume 1: The Origins of Mystra](https://bg3.wiki/wiki/Magical_Histories,_Volume_1:_The_Origins_of_Mystra)
-- [Magical Histories, Volume 2: The Spellplague](https://bg3.wiki/wiki/Magical_Histories,_Volume_2:_The_Spellplague)
-- [Martial Catechism](https://bg3.wiki/wiki/Martial_Catechism)
-- [Mistress of the Night and Friends](https://bg3.wiki/wiki/Mistress_of_the_Night_and_Friends)
-- [No Price Too High](https://bg3.wiki/wiki/No_Price_Too_High)
-- [Reconciling the Jealous Heart](https://bg3.wiki/wiki/Reconciling_the_Jealous_Heart)
-- [Reflections Upon the Mirror of Loss](https://bg3.wiki/wiki/Reflections_Upon_the_Mirror_of_Loss)
-- [Report on Activities of Enver Gortash](https://bg3.wiki/wiki/Report_on_Activities_of_Enver_Gortash)
-- [Scuffed Manifest](https://bg3.wiki/wiki/Scuffed_Manifest)
-- [Security Guidelines](https://bg3.wiki/wiki/Security_Guidelines)
-- [Scribbled Note (Grymforge)](https://bg3.wiki/wiki/Scribbled_Note_(Grymforge))
-- [Sharran Initiate's Notes](https://bg3.wiki/wiki/Sharran_Initiate's_Notes)
-- [Sharran Registry](https://bg3.wiki/wiki/Sharran_Registry)
-- [Sharran's Journal](https://bg3.wiki/wiki/Sharran's_Journal)
-- [Sharran's Psalm](https://bg3.wiki/wiki/Sharran's_Psalm)
-- [Soothing the Violent Heart](https://bg3.wiki/wiki/Soothing_the_Violent_Heart)
-- [Subject Mapping Results: Githyanki No. 7](https://bg3.wiki/wiki/Subject_Mapping_Results:_Githyanki_No._7)
-- [Surgery and Physiology: A Sharran's Primer](https://bg3.wiki/wiki/Surgery_and_Physiology:_A_Sharran's_Primer)
-- [Teachings of Loss: Dark Justiciar](https://bg3.wiki/wiki/Teachings_of_Loss:_Dark_Justiciar)
-- [Teachings of Loss: Endless Dark](https://bg3.wiki/wiki/Teachings_of_Loss:_Endless_Dark)
-- [Teachings of Loss: Forgetting and Loss](https://bg3.wiki/wiki/Teachings_of_Loss:_Forgetting_and_Loss)
-- [Teachings of Loss: Light's Love](https://bg3.wiki/wiki/Teachings_of_Loss:_Light's_Love)
-- [Teachings of Loss: Oblivion](https://bg3.wiki/wiki/Teachings_of_Loss:_Oblivion)
-- [Teachings of Loss: Own Secret](https://bg3.wiki/wiki/Teachings_of_Loss:_Own_Secret)
-- [Teachings of Loss: The Nightsinger](https://bg3.wiki/wiki/Teachings_of_Loss:_The_Nightsinger)
-- [The Final Sacrifice of the Moon Daughter](https://bg3.wiki/wiki/The_Final_Sacrifice_of_the_Moon_Daughter)
-- [The Gauntlet of Shar](https://bg3.wiki/wiki/The_Gauntlet_of_Shar)
-- [The Genesis of Selûne and Shar](https://bg3.wiki/wiki/The_Genesis_of_Sel%C3%BBne_and_Shar)
-- [The Glories of the Nightsinger](https://bg3.wiki/wiki/The_Glories_of_the_Nightsinger)
-- [The Rumour of Reithwin](https://bg3.wiki/wiki/The_Rumour_of_Reithwin)
-- [The Unburdening](https://bg3.wiki/wiki/The_Unburdening)
-- [The Unclaimed](https://bg3.wiki/wiki/The_Unclaimed)
-- [The War between Selûne and Shar](https://bg3.wiki/wiki/The_War_between_Sel%C3%BBne_and_Shar)
-- [The Ways of the Heart: An Introduction](https://bg3.wiki/wiki/The_Ways_of_the_Heart:_An_Introduction)
-- [Tome of the Faith-Leap Trial](https://bg3.wiki/wiki/Tome_of_the_Faith-leap_Trial)
-- [Tome of the Self-Same Trial](https://bg3.wiki/wiki/Tome_of_the_Self-Same_Trial)
-- [Tome of the Soft-Step Trial](https://bg3.wiki/wiki/Tome_of_the_Soft-Step_Trial)
-- [Warming the Melancholy Heart](https://bg3.wiki/wiki/Warming_the_Melancholy_Heart)
+- [A is for Azuth, and other Gods XI](../items/books/a-is-for-azuth-and-other-gods-xi.md)
+- [Abandoned Journal](../items/books/abandoned-journal-gauntlet-of-shar.md)
+- [Absolving the Wayward Heart](../items/books/absolving-the-wayward-heart.md)
+- [An Open Heresy](../items/books/an-open-heresy.md)
+- [Artefact Mission: Agent Roster](../items/books/artefact-mission-agent-roster.md)
+- [Artefact Mission: Challenges](../items/books/artefact-mission-challenges.md)
+- [Become Our Friend](../items/books/become-our-friend.md)
+- [Bonded By Love - Husband's Diary](../items/books/bonded-by-love-husbands-diary.md)
+- [Bonded By Love - Wife's Diary](../items/books/bonded-by-love-wifes-diary.md)
+- [Canticles of the Dark Mistress](../items/books/canticles-of-the-dark-mistress.md)
+- [Captives of Shar](../items/books/captives-of-shar.md)
+- [Client List](../items/books/client-list.md)
+- [Cloister Budget](../items/books/cloister-budget.md)
+- [Closed Library Section](../items/books/closed-library-section.md)
+- [Confronting the False Heart](../items/books/confronting-the-false-heart.md)
+- [Consolation of the Dark](../items/books/consolation-of-the-dark.md)
+- [Damaged Journal](../items/books/damaged-journal.md)
+- [Dark Justiciar's Journal](../items/books/dark-justiciars-journal.md)
+- [Dark Justiciar's Plea](../items/books/dark-justiciars-plea.md)
+- [Denying the Prying Heart](../items/books/denying-the-prying-heart.md)
+- [Dusty Book](../items/books/dusty-book.md)
+- [Emboldening the Craven Heart](../items/books/emboldening-the-craven-heart.md)
+- [Forging Success](../items/books/forging-success.md)
+- [Grymforge: A History](../items/books/grymforge-a-history.md)
+- [In Search of the Nightsong](../items/books/in-search-of-the-nightsong.md)
+- [Innkeeper's Journal](../items/books/innkeepers-journal.md)
+- [Interrogation in Three Levels](../items/books/interrogation-in-three-levels.md)
+- [Investigation Notes](../items/books/investigation-notes.md)
+- [Lunar Dark Lies](../items/books/lunar-dark-lies.md)
+- [Magical Histories, Volume 1: The Origins of Mystra](../items/books/magical-histories-volume-1-the-origins-of-mystra.md)
+- [Magical Histories, Volume 2: The Spellplague](../items/books/magical-histories-volume-2-the-spellplague.md)
+- [Martial Catechism](../items/books/martial-catechism.md)
+- [Mistress of the Night and Friends](../items/books/mistress-of-the-night-and-friends.md)
+- [No Price Too High](../items/books/no-price-too-high.md)
+- [Reconciling the Jealous Heart](../items/books/reconciling-the-jealous-heart.md)
+- [Reflections Upon the Mirror of Loss](../items/books/reflections-upon-the-mirror-of-loss.md)
+- [Report on Activities of Enver Gortash](../items/books/report-on-activities-of-enver-gortash.md)
+- [Scuffed Manifest](../items/books/scuffed-manifest.md)
+- [Security Guidelines](../items/books/security-guidelines.md)
+- [Scribbled Note (Grymforge)](../items/books/scribbled-note-grymforge.md)
+- [Sharran Initiate's Notes](../items/books/sharran-initiates-notes.md)
+- [Sharran Registry](../items/books/sharran-registry.md)
+- [Sharran's Journal](../items/books/sharrans-journal.md)
+- [Sharran's Psalm](../items/books/sharrans-psalm.md)
+- [Soothing the Violent Heart](../items/books/soothing-the-violent-heart.md)
+- [Subject Mapping Results: Githyanki No. 7](../items/books/subject-mapping-results-githyanki-no-7.md)
+- [Surgery and Physiology: A Sharran's Primer](../items/books/surgery-and-physiology-a-sharrans-primer.md)
+- [Teachings of Loss: Dark Justiciar](../items/books/teachings-of-loss-dark-justiciar.md)
+- [Teachings of Loss: Endless Dark](../items/books/teachings-of-loss-endless-dark.md)
+- [Teachings of Loss: Forgetting and Loss](../items/books/teachings-of-loss-forgetting-and-loss.md)
+- [Teachings of Loss: Light's Love](../items/books/teachings-of-loss-lights-love.md)
+- [Teachings of Loss: Oblivion](../items/books/teachings-of-loss-oblivion.md)
+- [Teachings of Loss: Own Secret](../items/books/teachings-of-loss-own-secret.md)
+- [Teachings of Loss: The Nightsinger](../items/books/teachings-of-loss-the-nightsinger.md)
+- [The Final Sacrifice of the Moon Daughter](../items/books/the-final-sacrifice-of-the-moon-daughter.md)
+- [The Gauntlet of Shar](../items/books/the-gauntlet-of-shar.md)
+- [The Genesis of Selûne and Shar](../items/books/the-genesis-of-selune-and-shar.md)
+- [The Glories of the Nightsinger](../items/books/the-glories-of-the-nightsinger.md)
+- [The Rumour of Reithwin](../items/books/the-rumour-of-reithwin.md)
+- [The Unburdening](../items/books/the-unburdening.md)
+- [The Unclaimed](../items/books/the-unclaimed.md)
+- [The War between Selûne and Shar](../items/books/the-war-between-selune-and-shar.md)
+- [The Ways of the Heart: An Introduction](../items/books/the-ways-of-the-heart-an-introduction.md)
+- [Tome of the Faith-Leap Trial](../items/books/tome-of-the-faith-leap-trial.md)
+- [Tome of the Self-Same Trial](../items/books/tome-of-the-self-same-trial.md)
+- [Tome of the Soft-Step Trial](../items/books/tome-of-the-soft-step-trial.md)
+- [Warming the Melancholy Heart](../items/books/warming-the-melancholy-heart.md)
 
 ## Related quests
 
-- [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness)
-- [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar)
+- [Daughter of Darkness](../quests/daughter-of-darkness.md)
+- [The Chosen of Shar](../quests/the-chosen-of-shar.md)
 
 ## Quotes
 
@@ -246,11 +246,11 @@ On a Moonless night, the faithful of Shar can show their devotion by committing 
 
 > “ Lady Shar's will shall be done. As sure as night will fall. „
 
-— [Shadowheart](shadowheart.md), as she traverses the [Shadowfell](https://bg3.wiki/wiki/Shadowfell)
+— [Shadowheart](shadowheart.md), as she traverses the [Shadowfell](../locations/shadowfell.md)
 
 ## Notes and references
 
-1. ↑ [Madeline's Ledger](https://bg3.wiki/wiki/Madeline's_Ledger): *"Our Lady of Loss would be proud of you, Madeline."* Dark Justiciar Netasha to [Madeline](https://bg3.wiki/wiki/Madeline).
+1. ↑ [Madeline's Ledger](../items/books/madelines-ledger.md): *"Our Lady of Loss would be proud of you, Madeline."* Dark Justiciar Netasha to [Madeline](madeline.md).
 2. ↑ Only [Shadowheart](shadowheart.md) can have Shar as a deity. Shar was available as a deity for non-Shadowheart player character [clerics](../classes/cleric.md) in [Early Access](../meta/early-access.md), but the option was [cut](../meta/cut-and-unimplemented-content.md) in the full release of the game.
 3. ↑ Companion and player character dialogue when interacting with the Sharran artifact that grants temporary Darkvision.
 4. ↑ Faiths & Pantheons (3e, 2002) – 'Shar', p. 94, *"Shar is cold and unforgiving, rewarding success with silence and punishing failure with oblivion. Clergy who are captured or deceived are considered weak and expendable."*
@@ -258,6 +258,6 @@ On a Moonless night, the faithful of Shar can show their devotion by committing 
 6. ↑ If Shadowheart rejects Shar and is present when [Viconia DeVir](viconia-devir.md) is defeated, Viconia may reveal in cutscene conversation:<br> *"I had an enclave in Waterdeep, you know. Much grander than this. Shar ordered me to raze it, kill all who followed me - claim they betrayed me, when in fact I slew those who showed me nothing but loyalty.<br>Shar had me do that, and I did. To cover my tracks. To usher in you."*
 7. ↑ Champions of Ruin (3.5e, 2005) – 'Church of Shar,' p. 154, *"The creed of Loss demands ruthless efficiency; a single misstep brands a Sharran as unfit, to be ‘returned to the night’ by her own comrades."*
 8. ↑ Faiths & Avatars (2e, 1996) – 'Shar,' p. 138, *"Those who blunder, are taken by foes, or reveal secrets are deemed unworthy of Shar’s grace and are cast out or slain by their peers."*
-9. ↑ As evidenced in the text [Dark Justiciar's Plea](https://bg3.wiki/wiki/Dark_Justiciar's_Plea).
+9. ↑ As evidenced in the text [Dark Justiciar's Plea](../items/books/dark-justiciars-plea.md).
 10. ↑ Companion and player character dialogue while interacting with items in Grymforge.
 11. ↑ Companion dialogue after finding the banquet table in Grymforge, and dialogue from [Shadowheart's](shadowheart.md) 3rd romance scene, on the Shar path.

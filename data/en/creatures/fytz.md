@@ -37,7 +37,7 @@ Female
 
 ### Role
 
-[Trader](https://bg3.wiki/wiki/Trader)
+[Trader](../core-rules/traders.md)
 
 ### Occupation
 
@@ -47,19 +47,19 @@ Weapons Trader
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 - Balanced
 - Explorer
@@ -113,9 +113,9 @@ Weapons Trader
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -165,9 +165,9 @@ Weapons Trader
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -217,9 +217,9 @@ Weapons Trader
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -239,7 +239,7 @@ Weapons Trader
 
 `LOW_SteepsTrader_Weapons`
 
-**Fytz the Firecracker** is a weapons trader in the [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three). She is also an old friend of [Karlach](https://bg3.wiki/wiki/Karlach).
+**Fytz the Firecracker** is a weapons trader in the [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md). She is also an old friend of [Karlach](karlach.md).
 
 > “ My weapons won't be beat. Tell your friends - hells, tell your enemies if you like. „
 
@@ -249,13 +249,13 @@ Weapons Trader
 
 ### Act Three
 
-Fytz is a small-time weapons retailer located in the [Stormshore Armoury](https://bg3.wiki/wiki/Stormshore_Armoury) of [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) at X: -38 Y: -83. Talking with her as Karlach, or with Karlach in the party, yields special dialogue. She reveals she once worked for [Gortash](https://bg3.wiki/wiki/Enver_Gortash) alongside Karlach, but left once she became concerned with his increasingly cruel methods. Fytz went on to get married with Gregor and is expecting a baby, whom she invites Karlach and the party to come meet in the future.
+Fytz is a small-time weapons retailer located in the [Stormshore Armoury](../locations/stormshore-armoury.md) of [Baldur's Gate](../locations/baldurs-gate.md) at X: -38 Y: -83. Talking with her as Karlach, or with Karlach in the party, yields special dialogue. She reveals she once worked for [Gortash](enver-gortash.md) alongside Karlach, but left once she became concerned with his increasingly cruel methods. Fytz went on to get married with Gregor and is expecting a baby, whom she invites Karlach and the party to come meet in the future.
 
-Fytz's [attitude](https://bg3.wiki/wiki/Attitude) towards the party often changes depending on the outcome of [Stop the Presses](https://bg3.wiki/wiki/Stop_the_Presses).
+Fytz's [attitude](../core-rules/attitude.md) towards the party often changes depending on the outcome of [Stop the Presses](../quests/stop-the-presses.md).
 
 ## Loot
 
-- [Blacksmith's Chest Key](https://bg3.wiki/wiki/Blacksmith%27s_Chest_Key)
+- [Blacksmith's Chest Key](../items/other/blacksmiths-chest-key.md)
 
 ## Store
 
@@ -265,22 +265,22 @@ Some of the listed items may not be available after every restock.
 
 ### Weapons
 
-- [Flail of Ages](https://bg3.wiki/wiki/Flail_of_Ages)
-- [The Dead Shot](https://bg3.wiki/wiki/The_Dead_Shot)
+- [Flail of Ages](../equipment/weapons/flail-of-ages.md)
+- [The Dead Shot](../equipment/weapons/the-dead-shot.md)
 
 ### Potions
 
-- [Malice](https://bg3.wiki/wiki/Malice)
-- [Oil of Bane](https://bg3.wiki/wiki/Oil_of_Bane)
-- [Purple Worm Toxin](https://bg3.wiki/wiki/Purple_Worm_Toxin)
+- [Malice](../items/consumables/malice.md)
+- [Oil of Bane](../items/consumables/oil-of-bane.md)
+- [Purple Worm Toxin](../items/consumables/purple-worm-toxin.md)
 
 ### Arrows
 
-- [Arrow of Aberration Slaying](https://bg3.wiki/wiki/Arrow_of_Aberration_Slaying)
-- [Arrow of Arcane Interference](https://bg3.wiki/wiki/Arrow_of_Arcane_Interference)
-- [Arrow of Dragon Slaying](https://bg3.wiki/wiki/Arrow_of_Dragon_Slaying)
-- [Arrow of Humanoid Slaying](https://bg3.wiki/wiki/Arrow_of_Humanoid_Slaying)
-- [Arrow of Many Targets](https://bg3.wiki/wiki/Arrow_of_Many_Targets)
-- [Arrow of Salving](https://bg3.wiki/wiki/Arrow_of_Salving)
-- [Arrow of Transposition](https://bg3.wiki/wiki/Arrow_of_Transposition)
-- [Smokepowder Arrow](https://bg3.wiki/wiki/Smokepowder_Arrow)
+- [Arrow of Aberration Slaying](../items/consumables/arrow-of-aberration-slaying.md)
+- [Arrow of Arcane Interference](../items/consumables/arrow-of-arcane-interference.md)
+- [Arrow of Dragon Slaying](../items/consumables/arrow-of-dragon-slaying.md)
+- [Arrow of Humanoid Slaying](../items/consumables/arrow-of-humanoid-slaying.md)
+- [Arrow of Many Targets](../items/consumables/arrow-of-many-targets.md)
+- [Arrow of Salving](../items/consumables/arrow-of-salving.md)
+- [Arrow of Transposition](../items/consumables/arrow-of-transposition.md)
+- [Smokepowder Arrow](../items/consumables/smokepowder-arrow.md)

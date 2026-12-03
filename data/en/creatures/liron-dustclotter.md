@@ -30,21 +30,21 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -94,11 +94,11 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -144,11 +144,11 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -194,11 +194,11 @@ Male
 
 ## Conditions
 
-- [**Dead**](https://bg3.wiki/wiki/Dead)This creature is dead.
+- [**Dead**](../conditions/dead.md)This creature is dead.
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -222,23 +222,23 @@ Male
 
 `None`
 
-**Liron Dustclotter** is a dead [human](https://bg3.wiki/wiki/Human) whose corpse is in [Rivington](https://bg3.wiki/wiki/Rivington) in Act Three.[1]
+**Liron Dustclotter** is a dead [human](../races/human.md) whose corpse is in [Rivington](../locations/rivington.md) in Act Three.[1]
 
 > “ Hells, they're displaying murder victims openly now... „
 
-— [Shadowheart](https://bg3.wiki/wiki/Shadowheart), upon exploring the scene
+— [Shadowheart](shadowheart.md), upon exploring the scene
 
 ## Involvement
 
-Liron's corpse is in the [cave](https://bg3.wiki/wiki/Open_Hand_Temple_Underground_Area#Cave_area) underneath the [Open Hand Temple](https://bg3.wiki/wiki/Open_Hand_Temple).
+Liron's corpse is in the [cave](../locations/open-hand-temple-underground-area.md) underneath the [Open Hand Temple](../locations/open-hand-temple.md).
 
-Liron was killed by [Orin the Red](https://bg3.wiki/wiki/Orin) and his body (along with bodies of [Benferlaen Plum](https://bg3.wiki/wiki/Benferlaen_Plum), [Blue Connor Balkosc](https://bg3.wiki/wiki/Blue_Connor_Balkosc), [Enris Kellem](https://bg3.wiki/wiki/Enris_Kellem) and [Penela Lumpensicks](https://bg3.wiki/wiki/Penela_Lumpensicks)) used as a component of Orin's "art" as an effigy to [Illasera](https://bg3.wiki/wiki/List_of_references_to_previous_Baldur%27s_Gate_games#Characters_from_Baldur's_Gate_1_and_2_appearing_as_NPCs), a Bhaalspawn defeated more than a century ago.
+Liron was killed by [Orin the Red](orin.md) and his body (along with bodies of [Benferlaen Plum](benferlaen-plum.md), [Blue Connor Balkosc](blue-connor-balkosc.md), [Enris Kellem](enris-kellem.md) and [Penela Lumpensicks](penela-lumpensicks.md)) used as a component of Orin's "art" as an effigy to [Illasera](../lists/list-of-references-to-previous-baldurs-gate-games.md), a Bhaalspawn defeated more than a century ago.
 
 ## Related quests
 
-- [Find Dribbles the Clown](https://bg3.wiki/wiki/Find_Dribbles_the_Clown)
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
-- [Solve the Open Hand Temple Murders](https://bg3.wiki/wiki/Solve_the_Open_Hand_Temple_Murders)
+- [Find Dribbles the Clown](../quests/find-dribbles-the-clown.md)
+- [Investigate the Murders](../quests/investigate-the-murders.md)
+- [Solve the Open Hand Temple Murders](../quests/solve-the-open-hand-temple-murders.md)
 
 ## Notes and references
 

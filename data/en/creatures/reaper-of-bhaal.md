@@ -32,7 +32,7 @@ wiki_categories:
 
 ### Faction
 
-[Cult of Bhaal](https://bg3.wiki/wiki/Bhaal)
+[Cult of Bhaal](bhaal.md)
 
 ## Stats
 
@@ -46,7 +46,7 @@ Humanoid
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -92,15 +92,15 @@ Humanoid
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Sanctuary**](https://bg3.wiki/wiki/Sanctuary_(condition))Can't be targeted by attacks or spells, ends when attacking another creature.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Sanctuary**](../conditions/sanctuary-condition.md)Can't be targeted by attacks or spells, ends when attacking another creature.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Prey Upon the Weak**](https://bg3.wiki/wiki/Prey_Upon_the_Weak)Targets at or below half their HP receive +1d4 piercing damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
 
 ## Explorer Difficulty Stats
 
@@ -142,15 +142,15 @@ Humanoid
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Sanctuary**](https://bg3.wiki/wiki/Sanctuary_(condition))Can't be targeted by attacks or spells, ends when attacking another creature.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Sanctuary**](../conditions/sanctuary-condition.md)Can't be targeted by attacks or spells, ends when attacking another creature.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Prey Upon the Weak**](https://bg3.wiki/wiki/Prey_Upon_the_Weak)Targets at or below half their HP receive +1d4 piercing damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
 
 ## Tactician Difficulty Stats
 
@@ -192,16 +192,16 @@ Humanoid
 
 ## Conditions
 
-- [**Aura of Murder**](https://bg3.wiki/wiki/Aura_of_Murder_(NPC))Enemies within 2 m (7 ft) are [Vulnerable](https://bg3.wiki/wiki/Vulnerable) to Piercing damage.
-- [**Sanctuary**](https://bg3.wiki/wiki/Sanctuary_(condition))Can't be targeted by attacks or spells, ends when attacking another creature.
+- [**Aura of Murder**](../conditions/aura-of-murder-npc.md)Enemies within 2 m (7 ft) are [Vulnerable](../core-rules/resistances.md) to Piercing damage.
+- [**Sanctuary**](../conditions/sanctuary-condition.md)Can't be targeted by attacks or spells, ends when attacking another creature.
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Evasion**](https://bg3.wiki/wiki/Evasion)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Prey Upon the Weak**](https://bg3.wiki/wiki/Prey_Upon_the_Weak)Targets at or below half their HP receive +1d4 piercing damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Evasion**](../features/passive/evasion.md)Successful DEX saves nullify damage; failed DEX saves reduce it by half.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Prey Upon the Weak**](../features/passive/prey-upon-the-weak.md)Targets at or below half their HP receive +1d4 piercing damage.
 
 ## Technical
 
@@ -221,60 +221,60 @@ Humanoid
 
 `Tiefling_Cultist_Bhaal_Reaper`
 
-**Reaper of Bhaal** are an archetype of NPC who are members of the [Cult of Bhaal](https://bg3.wiki/wiki/Bhaal).
+**Reaper of Bhaal** are an archetype of NPC who are members of the [Cult of Bhaal](bhaal.md).
 
 ## Involvement
 
-Reapers of Bhaal are found in numerous locations throughout [Act Three](https://bg3.wiki/wiki/Act_Three).
+Reapers of Bhaal are found in numerous locations throughout [Act Three](../quests/acts/act-three.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Murderous Cut](https://bg3.wiki/wiki/Murderous_Cut)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Murderous Cut](../equipment/weapons/murderous-cut.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Shroud Self](https://bg3.wiki/wiki/Shroud_Self) (Bonus Action)
+[Shroud Self](../features/actions/shroud-self.md) (Bonus Action)
 
-Wrap yourself in shadows to become [Invisible](https://bg3.wiki/wiki/Invisible)
+Wrap yourself in shadows to become [Invisible](../conditions/invisible.md)
 
 - Range: Self
 
 ## Known reapers of Bhaal
 
-### [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple)
+### [Bhaal Temple](../locations/bhaal-temple.md)
 
-- [Reaper of Bhaal Dhoria](https://bg3.wiki/wiki/Dhoria)
-- [Reaper of Bhaal Eglantine](https://bg3.wiki/wiki/Eglantine)
-- [Reaper of Bhaal Hiila](https://bg3.wiki/wiki/Hiila)
-- [Reaper of Bhaal Liya](https://bg3.wiki/wiki/Liya)
-- [Reaper of Bhaal Ogga](https://bg3.wiki/wiki/Ogga)
-- [Reaper of Bhaal Snirr](https://bg3.wiki/wiki/Snirr)
-- [Reaper of Bhaal Velki](https://bg3.wiki/wiki/Velki)
-- [Reaper of Bhaal Zerillis](https://bg3.wiki/wiki/Zerillis)
+- [Reaper of Bhaal Dhoria](dhoria.md)
+- [Reaper of Bhaal Eglantine](eglantine.md)
+- [Reaper of Bhaal Hiila](hiila.md)
+- [Reaper of Bhaal Liya](liya.md)
+- [Reaper of Bhaal Ogga](ogga.md)
+- [Reaper of Bhaal Snirr](snirr.md)
+- [Reaper of Bhaal Velki](velki.md)
+- [Reaper of Bhaal Zerillis](zerillis.md)
 
-### [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park)
+### [Bloomridge Park](../locations/bloomridge-park.md)
 
-- [Reaper of Bhaal Clotilde](https://bg3.wiki/wiki/Clotilde)
+- [Reaper of Bhaal Clotilde](clotilde.md)
 
-### [Counting House](https://bg3.wiki/wiki/Counting_House)
+### [Counting House](../locations/the-counting-house.md)
 
-- [Reaper of Bhaal Deera](https://bg3.wiki/wiki/Deera)
-- [Reaper of Bhaal Onilla](https://bg3.wiki/wiki/Onilla)
-- [Reaper of Bhaal Skoan](https://bg3.wiki/wiki/Skoan)
-- [Reaper of Bhaal Shrev](https://bg3.wiki/wiki/Shrev)
-- [Reaper of Bhaal Vagga](https://bg3.wiki/wiki/Vagga)
+- [Reaper of Bhaal Deera](deera.md)
+- [Reaper of Bhaal Onilla](onilla.md)
+- [Reaper of Bhaal Skoan](skoan.md)
+- [Reaper of Bhaal Shrev](shrev.md)
+- [Reaper of Bhaal Vagga](vagga.md)
 
-### [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers)
+### [Lower City Sewers](../locations/lower-city-sewers.md)
 
-- [Barnz](https://bg3.wiki/wiki/Barnz)
+- [Barnz](barnz.md)
 
-### [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins)
+### [Undercity Ruins](../locations/undercity-ruins.md)
 
-- [Justen](https://bg3.wiki/wiki/Justen) (deceased)
-- [Reaper of Bhaal Flo-Flo](https://bg3.wiki/wiki/Flo-Flo)
-- [Reaper of Bhaal Gruntman](https://bg3.wiki/wiki/Gruntman)
-- [Reaper of Bhaal Varneela](https://bg3.wiki/wiki/Varneela)
+- [Justen](justen.md) (deceased)
+- [Reaper of Bhaal Flo-Flo](flo-flo.md)
+- [Reaper of Bhaal Gruntman](gruntman.md)
+- [Reaper of Bhaal Varneela](varneela.md)

@@ -244,7 +244,7 @@ Male
 
 `LOW_FireworksHouse_Trader`
 
-**Avery Sonshal** is a shopkeeper of the [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks) workshop in the [Lower City](../locations/lower-city.md) [Baldur's Gate](../locations/baldurs-gate.md), during [Act Three](../quests/acts/act-three.md). He can be located and spoken with while following through the quest [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys).[1]
+**Avery Sonshal** is a shopkeeper of the [Felogyr's Fireworks](../locations/felogyrs-fireworks.md) workshop in the [Lower City](../locations/lower-city.md) [Baldur's Gate](../locations/baldurs-gate.md), during [Act Three](../quests/acts/act-three.md). He can be located and spoken with while following through the quest [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md).[1]
 
 > “ Remember, Felogyr's Fireworks accepts no liability for singed nails, toasted eyelashes, loss of limbs, scalded torsos or blown-off heads „
 
@@ -254,11 +254,11 @@ Male
 
 ### Act Three
 
-Avery Sonshal is in charge of [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks), a workshop that sells various crackers and pyrotechnics to Baldurian citizens, including children. When approaching him, a cutscene triggers, during which he checks one of his underage clients', [Willow](https://bg3.wiki/wiki/Willow), knowledge of the rules concerning safe usage of fireworks.
+Avery Sonshal is in charge of [Felogyr's Fireworks](../locations/felogyrs-fireworks.md), a workshop that sells various crackers and pyrotechnics to Baldurian citizens, including children. When approaching him, a cutscene triggers, during which he checks one of his underage clients', [Willow](willow.md), knowledge of the rules concerning safe usage of fireworks.
 
 As the cutscene continues, Avery addresses the next question to the party. He is tadpoled and aware of the cult, so he immediately recognizes fellow [True Souls](../unsorted/absolute.md), calling them telepathically friends of [Enver Gortash](enver-gortash.md). Half of the conversation henceforth is kept up in the same manner.
 
-The party may ask Avery to give them a free sample of the workshop's production. He then gives them 1-3 [Smokepowder Arrows](https://bg3.wiki/wiki/Smokepowder_Arrow).
+The party may ask Avery to give them a free sample of the workshop's production. He then gives them 1-3 [Smokepowder Arrows](../items/consumables/smokepowder-arrow.md).
 
 After that, there are several options within dialogue. The party may choose the line *What else do you do for Gortash?*. Sonshal then speaks aloud some gibberish, while again giving the *real* answer telepathically - he clearly does not want his dealings with Gortash to be exposed:
 
@@ -277,7 +277,7 @@ Avery tries to offer excuses, saying that his establishment keeps the schedule, 
 - [ROGUE] [INTIMIDATION] *Question me again and your body will never be found.* (DC 18)
 - [BARBARIAN] [INTIMIDATION] *ROAR!* (DC 18)
 
-There is also an option to tell Avery the password obtained from [Arfur Gregorio](https://bg3.wiki/wiki/Arfur_Gregorio) in [Wyrm's Crossing](../locations/wyrms-crossing.md) (either blackmailing him, intimidating him, or using [Speak with Dead](../spells/level-3/speak-with-dead.md) on his corpse):
+There is also an option to tell Avery the password obtained from [Arfur Gregorio](arfur-gregorio.md) in [Wyrm's Crossing](../locations/wyrms-crossing.md) (either blackmailing him, intimidating him, or using [Speak with Dead](../spells/level-3/speak-with-dead.md) on his corpse):
 
 [2]
 
@@ -292,9 +292,9 @@ Using the password grants one or both of the following inspirations:
 
 The party can also ask Avery to trade. However, speaking with him again after trading has the 'password' dialogue line still available.
 
-Avery Sonshal can be pickpocketed. Apart from trading goods, the party may also loot from him [Felogyr's Fireworks Cellar Key](https://bg3.wiki/wiki/Felogyr's_Fireworks_Cellar_Key), [Fireworks Workshop Key](https://bg3.wiki/wiki/Fireworks_Workshop_Key), [Counting House Vault nº5 Key](https://bg3.wiki/wiki/Counting_House_Vault_n%C2%BA5_Key), and a [Soot-Stained Letter](https://bg3.wiki/wiki/Soot-Stained_Letter).
+Avery Sonshal can be pickpocketed. Apart from trading goods, the party may also loot from him [Felogyr's Fireworks Cellar Key](../items/other/felogyrs-fireworks-cellar-key.md), [Fireworks Workshop Key](../items/other/fireworks-workshop-key.md), [Counting House Vault nº5 Key](../items/other/counting-house-vault-no5-key.md), and a [Soot-Stained Letter](../items/books/soot-stained-letter.md).
 
-As the quest [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys) cannot be ultimately resolved in a peaceful way, Avery Sonshal joins the fight as soon as he notices any ill commotion, siding with the followers of [Bane](https://bg3.wiki/wiki/Bane_(deity)), who reside on the second floor of the building. He runs upstairs and attacks the party along with the other Felogyr's employees.
+As the quest [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md) cannot be ultimately resolved in a peaceful way, Avery Sonshal joins the fight as soon as he notices any ill commotion, siding with the followers of [Bane](bane-deity.md), who reside on the second floor of the building. He runs upstairs and attacks the party along with the other Felogyr's employees.
 
 ## Combat
 
@@ -336,13 +336,13 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 ### Loot
 
-- [Counting House Vault nº5 Key](https://bg3.wiki/wiki/Counting_House_Vault_n%C2%BA5_Key)
+- [Counting House Vault nº5 Key](../items/other/counting-house-vault-no5-key.md)
 - [Dagger](../equipment/weapons/dagger.md)
-- [Felogyr's Fireworks Cellar Key](https://bg3.wiki/wiki/Felogyr's_Fireworks_Cellar_Key)
-- [Fireworks Workshop Key](https://bg3.wiki/wiki/Fireworks_Workshop_Key)
+- [Felogyr's Fireworks Cellar Key](../items/other/felogyrs-fireworks-cellar-key.md)
+- [Fireworks Workshop Key](../items/other/fireworks-workshop-key.md)
 - [Mind Flayer Parasite Specimen](../items/consumables/mind-flayer-parasite-specimen.md)
-- [Smokepowder Bomb](https://bg3.wiki/wiki/Smokepowder_Bomb) - 2x (if not used before)
-- [Soot-Stained Letter](https://bg3.wiki/wiki/Soot-Stained_Letter)
+- [Smokepowder Bomb](../items/consumables/smokepowder-bomb.md) - 2x (if not used before)
+- [Soot-Stained Letter](../items/books/soot-stained-letter.md)
 
 ## Shop
 
@@ -352,33 +352,33 @@ Surrounded by silver mist, you teleport to an unoccupied space you can see.
 
 #### Dyes
 
-- [Black and Azure Dye](https://bg3.wiki/wiki/Black_and_Azure_Dye)
-- [Black and Furnace Red Dye](https://bg3.wiki/wiki/Black_and_Furnace_Red_Dye)
-- [Harlequin Black and White Dye](https://bg3.wiki/wiki/Harlequin_Black_and_White_Dye)
-- [Pink and Leaf Green Dye](https://bg3.wiki/wiki/Pink_and_Leaf_Green_Dye)
-- [White and Scarlet Dye](https://bg3.wiki/wiki/White_and_Scarlet_Dye)
+- [Black and Azure Dye](../items/dyes/black-and-azure-dye.md)
+- [Black and Furnace Red Dye](../items/dyes/black-and-furnace-red-dye.md)
+- [Harlequin Black and White Dye](../items/dyes/harlequin-black-and-white-dye.md)
+- [Pink and Leaf Green Dye](../items/dyes/pink-and-leaf-green-dye.md)
+- [White and Scarlet Dye](../items/dyes/white-and-scarlet-dye.md)
 
 #### Fireworks & grenades
 
 - [Hearthlight Bomb](../items/consumables/hearthlight-bomb.md) x3
-- [Popdrakes](https://bg3.wiki/wiki/Popdrakes) x8
-- [Squidjins](https://bg3.wiki/wiki/Squidjins) x7
-- [Wogglims](https://bg3.wiki/wiki/Wogglims) x7
+- [Popdrakes](../items/consumables/popdrakes.md) x8
+- [Squidjins](../items/consumables/squidjins.md) x7
+- [Wogglims](../items/consumables/wogglims.md) x7
 
 ## Related quests
 
-- [Investigate the Suspicious Toys](https://bg3.wiki/wiki/Investigate_the_Suspicious_Toys)
+- [Investigate the Suspicious Toys](../quests/investigate-the-suspicious-toys.md)
 
 ## Related literature
 
-- [Boom, Bang, Blast: The joy of fireworks](https://bg3.wiki/wiki/Boom,_Bang,_Blast:_The_joy_of_fireworks)
-- [Ledger of Production: Explosives](https://bg3.wiki/wiki/Ledger_of_Production:_Explosives)
-- [Legal Notes](https://bg3.wiki/wiki/Legal_Notes)
-- [Letter to 'Mister Sonsal'](https://bg3.wiki/wiki/Letter_to_'Mister_Sonsal')
-- [Scribbled Note (Lower City)](https://bg3.wiki/wiki/Scribbled_Note_(Lower_City))
-- [Soot-Stained Letter](https://bg3.wiki/wiki/Soot-Stained_Letter)
-- [Teddybears Ready for Collection](https://bg3.wiki/wiki/Teddybears_Ready_for_Collection)
-- [Threatening Letter](https://bg3.wiki/wiki/Threatening_Letter)
+- [Boom, Bang, Blast: The joy of fireworks](../items/books/boom-bang-blast-the-joy-of-fireworks.md)
+- [Ledger of Production: Explosives](../items/books/ledger-of-production-explosives.md)
+- [Legal Notes](../items/books/legal-notes.md)
+- [Letter to 'Mister Sonsal'](../items/books/letter-to-mister-sonsal.md)
+- [Scribbled Note (Lower City)](../items/books/scribbled-note-lower-city.md)
+- [Soot-Stained Letter](../items/books/soot-stained-letter.md)
+- [Teddybears Ready for Collection](../items/books/teddybears-ready-for-collection.md)
+- [Threatening Letter](../items/books/threatening-letter.md)
 
 ## Notes and references
 

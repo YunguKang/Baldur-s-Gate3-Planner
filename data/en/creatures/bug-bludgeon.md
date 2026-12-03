@@ -38,33 +38,33 @@ Male
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dwarf](https://bg3.wiki/wiki/Dwarf)
+[Dwarf](../races/dwarf.md)
 
 ### Subrace
 
-[Gold Dwarf](https://bg3.wiki/wiki/Gold_Dwarf)
+[Gold Dwarf](../races/dwarf.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 ### Subclass
 
-[Gloom Stalker](https://bg3.wiki/wiki/Gloom_Stalker)
+[Gloom Stalker](../classes/subclasses/gloom-stalker.md)
 
 - Balanced
 - Explorer
@@ -122,13 +122,13 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dread Ambusher**](https://bg3.wiki/wiki/Dread_Ambusher)+3 Initiative. On the first turn of combat, make an extra weapon attack that deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) damage.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Ranger Knight**](https://bg3.wiki/wiki/Ranger_Knight)Gain Proficiency with [History](https://bg3.wiki/wiki/History) and [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Wasteland Wanderer: Cold**](https://bg3.wiki/wiki/Wasteland_Wanderer:_Cold)Gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dread Ambusher**](../features/passive/dread-ambusher.md)+3 Initiative. On the first turn of combat, make an extra weapon attack that deals an extra 1d8 [Physical](../core-rules/damage.md) damage.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Ranger Knight**](../features/passive/ranger-knight.md)Gain Proficiency with [History](../core-rules/skills/history.md) and [Heavy Armour](../equipment/armour/armour.md).
+- [**Wasteland Wanderer: Cold**](../features/passive/wasteland-wanderer-cold.md)Gain [Resistance](../core-rules/resistances.md) to [Cold](../core-rules/damage-types/cold.md) damage.
 
 ## Explorer Difficulty Stats
 
@@ -182,13 +182,13 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dread Ambusher**](https://bg3.wiki/wiki/Dread_Ambusher)+3 Initiative. On the first turn of combat, make an extra weapon attack that deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) damage.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Ranger Knight**](https://bg3.wiki/wiki/Ranger_Knight)Gain Proficiency with [History](https://bg3.wiki/wiki/History) and [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Wasteland Wanderer: Cold**](https://bg3.wiki/wiki/Wasteland_Wanderer:_Cold)Gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dread Ambusher**](../features/passive/dread-ambusher.md)+3 Initiative. On the first turn of combat, make an extra weapon attack that deals an extra 1d8 [Physical](../core-rules/damage.md) damage.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Ranger Knight**](../features/passive/ranger-knight.md)Gain Proficiency with [History](../core-rules/skills/history.md) and [Heavy Armour](../equipment/armour/armour.md).
+- [**Wasteland Wanderer: Cold**](../features/passive/wasteland-wanderer-cold.md)Gain [Resistance](../core-rules/resistances.md) to [Cold](../core-rules/damage-types/cold.md) damage.
 
 ## Tactician Difficulty Stats
 
@@ -242,13 +242,13 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Dread Ambusher**](https://bg3.wiki/wiki/Dread_Ambusher)+3 Initiative. On the first turn of combat, make an extra weapon attack that deals an extra 1d8 [Physical](https://bg3.wiki/wiki/Physical) damage.
-- [**Dwarven Resilience**](https://bg3.wiki/wiki/Dwarven_Resilience)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [poisoned](https://bg3.wiki/wiki/Poisoned_(condition)) and [resistance](https://bg3.wiki/wiki/Resistance) to [poison](https://bg3.wiki/wiki/Poison) damage.
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
-- [**Ranger Knight**](https://bg3.wiki/wiki/Ranger_Knight)Gain Proficiency with [History](https://bg3.wiki/wiki/History) and [Heavy Armour](https://bg3.wiki/wiki/Heavy_Armour).
-- [**Wasteland Wanderer: Cold**](https://bg3.wiki/wiki/Wasteland_Wanderer:_Cold)Gain [Resistance](https://bg3.wiki/wiki/Resistance) to [Cold](https://bg3.wiki/wiki/Cold) damage.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Dread Ambusher**](../features/passive/dread-ambusher.md)+3 Initiative. On the first turn of combat, make an extra weapon attack that deals an extra 1d8 [Physical](../core-rules/damage.md) damage.
+- [**Dwarven Resilience**](../features/passive/dwarven-resilience.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against being [poisoned](../conditions/poisoned.md) and [resistance](../core-rules/resistances.md) to [poison](../core-rules/damage-types/poison.md) damage.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
+- [**Ranger Knight**](../features/passive/ranger-knight.md)Gain Proficiency with [History](../core-rules/skills/history.md) and [Heavy Armour](../equipment/armour/armour.md).
+- [**Wasteland Wanderer: Cold**](../features/passive/wasteland-wanderer-cold.md)Gain [Resistance](../core-rules/resistances.md) to [Cold](../core-rules/damage-types/cold.md) damage.
 
 ## Technical
 
@@ -272,7 +272,7 @@ Male
 
 `BG_Bandit`
 
-**Bug Bludgeon** is a member of [the Guild](https://bg3.wiki/wiki/The_Guild).
+**Bug Bludgeon** is a member of [the Guild](../lore/the-guild.md).
 
 > “ Farlin's dead - run! „
 
@@ -280,7 +280,7 @@ Male
 
 ## Involvement
 
-Bug is with a group from the Guild, arguing with the [Stone Lord's](https://bg3.wiki/wiki/Minsc) thugs on a beach in Rivington. This beach is accessed by following the path west of [South Span Checkpoint](https://bg3.wiki/wiki/South_Span_Checkpoint) to an area with a ship which sailed from [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) at X: -212 Y: 87.
+Bug is with a group from the Guild, arguing with the [Stone Lord's](minsc.md) thugs on a beach in Rivington. This beach is accessed by following the path west of [South Span Checkpoint](../locations/south-span-checkpoint.md) to an area with a ship which sailed from [Moonrise Towers](../locations/moonrise-towers.md) at X: -212 Y: 87.
 
 If the Guild is assisted, Velicia helps them to unload goods from the ship.
 
@@ -288,7 +288,7 @@ If the Guild is assisted, Velicia helps them to unload goods from the ship.
 
 ### Attacks and actions
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -296,11 +296,11 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
-- [Scale Mail](https://bg3.wiki/wiki/Scale_Mail)
+- [Shortbow](../equipment/weapons/shortbow.md)
+- [Scale Mail](../equipment/armour/scale-mail.md)
 
 ### Allies
 
-- [Archer Velicia](https://bg3.wiki/wiki/Archer_Velicia)
-- [Farlin](https://bg3.wiki/wiki/Farlin)
-- [Charming Latham](https://bg3.wiki/wiki/Charming_Latham)
+- [Archer Velicia](archer-velicia.md)
+- [Farlin](farlin.md)
+- [Charming Latham](charming-latham.md)

@@ -39,21 +39,21 @@ Sparky (dog)
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -103,7 +103,7 @@ Sparky (dog)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -149,7 +149,7 @@ Sparky (dog)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -195,7 +195,7 @@ Sparky (dog)
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -219,7 +219,7 @@ Sparky (dog)
 
 `None`
 
-**Albert** is a child with his dog in the Steeps district of [Lower City](https://bg3.wiki/wiki/Lower_City) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Albert** is a child with his dog in the Steeps district of [Lower City](../locations/lower-city.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Mam's going to be steamin' if we don't get home by second lunch. „
 
@@ -229,9 +229,9 @@ Sparky (dog)
 
 ### Act Three
 
-Albert has come to [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park) to walk his dog [Sparky](https://bg3.wiki/wiki/Sparky). However, he is no longer able to catch him, as Sparky is running nonstop through the park. Albert stands at the stone-paved clearing, occasionally calling for Sparky to heel, but he believes that he cannot catch him to return home in time for tea.
+Albert has come to [Bloomridge Park](../locations/bloomridge-park.md) to walk his dog [Sparky](sparky.md). However, he is no longer able to catch him, as Sparky is running nonstop through the park. Albert stands at the stone-paved clearing, occasionally calling for Sparky to heel, but he believes that he cannot catch him to return home in time for tea.
 
-If a party member speaks with him, Albert laments his short legs in preventing him from catching Sparky. He asks them to catch Sparky instead, although he doubts the capacities of short characters like [halflings](https://bg3.wiki/wiki/Halfling) and [gnomes](https://bg3.wiki/wiki/Gnome).
+If a party member speaks with him, Albert laments his short legs in preventing him from catching Sparky. He asks them to catch Sparky instead, although he doubts the capacities of short characters like [halflings](../races/halfling.md) and [gnomes](../races/gnome.md).
 
 If Albert is still present in the park when the party encounters the Bhaal cultists' ambush, he might become one of their victims.
 

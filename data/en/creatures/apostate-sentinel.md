@@ -28,15 +28,15 @@ wiki_categories:
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Skeleton](https://bg3.wiki/wiki/Skeleton)
+[Skeleton](../races/skeleton.md)
 
 - Balanced
 - Explorer
@@ -86,7 +86,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -132,7 +132,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -178,7 +178,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -198,29 +198,29 @@ wiki_categories:
 
 `EQP_Crossbow`
 
-**Apostate Sentinels** are reanimated skeletons that serve [Balthazar](https://bg3.wiki/wiki/Balthazar) in the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Apostate Sentinels** are reanimated skeletons that serve [Balthazar](balthazar.md) in the [Shadowfell](../locations/shadowfell.md) during [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
 ### Act Two
 
-If Balthazar was not defeated earlier, the party encounters him as they enter the Shadowfell via the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar). Once they reach the [Nightsong](https://bg3.wiki/wiki/Aylin), it is revealed that the Nightsong is a person named Aylin. If the player character refuses to let Balthazar take her away, he raises a number of Apostate [Defenders](https://bg3.wiki/wiki/Apostate_Defender), [Destroyers](https://bg3.wiki/wiki/Apostate_Destroyer), [Librarians](https://bg3.wiki/wiki/Apostate_Librarian) and Sentinels from the various piles of bones surrounding the Nightsong and then attacks the party.
+If Balthazar was not defeated earlier, the party encounters him as they enter the Shadowfell via the [Gauntlet of Shar](../locations/gauntlet-of-shar.md). Once they reach the [Nightsong](aylin.md), it is revealed that the Nightsong is a person named Aylin. If the player character refuses to let Balthazar take her away, he raises a number of Apostate [Defenders](apostate-defender.md), [Destroyers](apostate-destroyer.md), [Librarians](apostate-librarian.md) and Sentinels from the various piles of bones surrounding the Nightsong and then attacks the party.
 
 ## Combat
 
 ### Attacks and actions
 
-[Piercing Shot](https://bg3.wiki/wiki/Piercing_Shot) (Action) – [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+[Piercing Shot](../features/actions/piercing-shot.md) (Action) – [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
-Deal regular damage and possibly inflict [Gaping Wounds](https://bg3.wiki/wiki/Gaping_Wounds) which cause extra damage on attacks.
+Deal regular damage and possibly inflict [Gaping Wounds](../conditions/gaping-wounds.md) which cause extra damage on attacks.
 
-[Undead](https://bg3.wiki/wiki/Undead) and [constructs](https://bg3.wiki/wiki/Constructs) can't receive Gaping Wounds.
+[Undead](../races/undead.md) and [constructs](https://bg3.wiki/wiki/Constructs) can't receive Gaping Wounds.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Range: Normal weapon range
-- Recharge: [Short rest](https://bg3.wiki/wiki/Short_rest)
+- Recharge: [Short rest](../core-rules/resting.md)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -228,19 +228,19 @@ Make a ranged attack with your equipped weapon.
 
 ### Loot
 
-- [Light Crossbow](https://bg3.wiki/wiki/Light_Crossbow)
+- [Light Crossbow](../equipment/weapons/light-crossbow.md)
 
-Apostle Sentinels also carry items from the [Generic Skeleton Drop Table](https://bg3.wiki/wiki/Generic_Skeleton_Drop_Table):
+Apostle Sentinels also carry items from the [Generic Skeleton Drop Table](../items/tables/generic-skeleton-drop-table.md):
 
 | Item | Item | Quantity | Chance |
 |---|---|---|---|
-| [Bone](https://bg3.wiki/wiki/Bone) | [Bone](https://bg3.wiki/wiki/Bone) | 1 | 3/8 |
-| [Bottle](https://bg3.wiki/wiki/Bottle) | [Bottle](https://bg3.wiki/wiki/Bottle) | 1 | 1/8 |
-| [Candle](https://bg3.wiki/wiki/Candle) | [Candle](https://bg3.wiki/wiki/Candle) | 1 | 1/8 |
-| [Dagger](https://bg3.wiki/wiki/Dagger) | [Dagger](https://bg3.wiki/wiki/Dagger) | 1 | 1/8 |
-| [Gold](https://bg3.wiki/wiki/Gold) | [Gold](https://bg3.wiki/wiki/Gold) | 1 - 4 | 1/8 |
+| [Bone](../items/other/bone.md) | [Bone](../items/other/bone.md) | 1 | 3/8 |
+| [Bottle](../items/other/bottle.md) | [Bottle](../items/other/bottle.md) | 1 | 1/8 |
+| [Candle](../items/other/candle.md) | [Candle](../items/other/candle.md) | 1 | 1/8 |
+| [Dagger](../equipment/weapons/dagger.md) | [Dagger](../equipment/weapons/dagger.md) | 1 | 1/8 |
+| [Gold](../items/other/gold.md) | [Gold](../items/other/gold.md) | 1 - 4 | 1/8 |
 | (Nothing) | (Nothing) |  | 1/8 |
 
 ## Bugs
 
-- Skeletons are not proficient with crossbows, which means this creature's ranged attacks do not benefit from a [proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus).
+- Skeletons are not proficient with crossbows, which means this creature's ranged attacks do not benefit from a [proficiency bonus](../core-rules/proficiency.md).

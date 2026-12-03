@@ -38,19 +38,19 @@ wiki_categories:
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Goblin](https://bg3.wiki/wiki/Goblin)
+[Goblin](../races/goblin.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -97,8 +97,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,8 +140,8 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -183,9 +183,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Honour Difficulty Stats
 
@@ -227,9 +227,9 @@ wiki_categories:
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fury of the Small**](https://bg3.wiki/wiki/Fury_of_the_Small)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](https://bg3.wiki/wiki/Physical) extra. Limited to once per combat.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fury of the Small**](../features/passive/fury-of-the-small.md)When you damage a creature larger than you, you can choose to deal 1d6 [Physical](../core-rules/damage.md) extra. Limited to once per combat.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -237,32 +237,32 @@ wiki_categories:
 
 `Goblin_Ranger_Strong`
 
-**Goblin Sharp-Eyes** are a generic goblin NPC and enemy found throughout [Act One](https://bg3.wiki/wiki/Act_One) in the [Goblin Camp](https://bg3.wiki/wiki/Goblin_Camp) and [Blighted Village](https://bg3.wiki/wiki/Blighted_Village). The elite archers of goblinkind, they take to the [high ground](https://bg3.wiki/wiki/High_Ground_Rules) and snipe enemies from a distance to make up for their physical weakness in close quarters.
+**Goblin Sharp-Eyes** are a generic goblin NPC and enemy found throughout [Act One](../quests/acts/act-one.md) in the [Goblin Camp](../locations/goblin-camp.md) and [Blighted Village](../meta/blighted-village.md). The elite archers of goblinkind, they take to the [high ground](../core-rules/high-ground-rules.md) and snipe enemies from a distance to make up for their physical weakness in close quarters.
 
-Their ability to [ensnare](https://bg3.wiki/wiki/Ensnared_(condition)) party members and summon [Worgs](https://bg3.wiki/wiki/Worg) make them high priority targets in early combat encounters. They can use specialized [arrows](https://bg3.wiki/wiki/Arrows) such as [Arrows of Fire](https://bg3.wiki/wiki/Arrow_of_Fire), if they possess them in their inventory.
+Their ability to [ensnare](https://bg3.wiki/wiki/Ensnared_(condition)) party members and summon [Worgs](worg.md) make them high priority targets in early combat encounters. They can use specialized [arrows](../items/consumables/arrows.md) such as [Arrows of Fire](../items/consumables/arrow-of-fire.md), if they possess them in their inventory.
 
 ## Combat
 
 ### Attacks and actions
 
-[Ensnaring Strike (Ranged)](https://bg3.wiki/wiki/Ensnaring_Strike_(Ranged)) (Action + Bonus Action + Level 1 Spell Slot) – [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow)
+[Ensnaring Strike (Ranged)](../spells/level-1/ensnaring-strike-ranged.md) (Action + Bonus Action + Level 1 Spell Slot) – [Goblin Bow](../equipment/weapons/goblin-bow.md)
 
-Your attack summons thorny vines that possibly [Ensnare](https://bg3.wiki/wiki/Ensnared_(Ensnaring_Strike)) your target.
+Your attack summons thorny vines that possibly [Ensnare](../conditions/ensnared-ensnaring-strike.md) your target.
 
-- [STR](https://bg3.wiki/wiki/Strength) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [STR](../core-rules/abilities/strength.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Nimble Escape](https://bg3.wiki/wiki/Nimble_Escape) (Bonus Action)
+[Nimble Escape](../features/actions/nimble-escape.md) (Bonus Action)
 
-Retreat safely: moving won't provoke [Opportunity Attacks](https://bg3.wiki/wiki/Opportunity_Attack).
+Retreat safely: moving won't provoke [Opportunity Attacks](../features/passive/opportunity-attack.md).
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Goblin Bow](https://bg3.wiki/wiki/Goblin_Bow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Goblin Bow](../equipment/weapons/goblin-bow.md)
 
 Make a ranged attack with your equipped weapon.
 
 - Range: 18 m (60 ft)
 
-[Worg Companion](https://bg3.wiki/wiki/Worg_Companion) (Action)
+[Worg Companion](../features/actions/worg-companion.md) (Action)
 
 Gain a beast companion that accompanies you on your adventures and fights alongside you.
 
@@ -271,20 +271,20 @@ Gain a beast companion that accompanies you on your adventures and fights alongs
 
 ## Known goblin sharp-eyes
 
-- [Aggy](https://bg3.wiki/wiki/Aggy)
-- [Breg](https://bg3.wiki/wiki/Breg)
-- [Crub](https://bg3.wiki/wiki/Crub)
-- [Eef](https://bg3.wiki/wiki/Eef)
-- [Gruz](https://bg3.wiki/wiki/Gruz)
-- [Gurza](https://bg3.wiki/wiki/Gurza)
-- [Lora](https://bg3.wiki/wiki/Lora_(goblin))
-- [Mirg](https://bg3.wiki/wiki/Mirg)
-- [Nass](https://bg3.wiki/wiki/Nass)
-- [Neem](https://bg3.wiki/wiki/Neem)
-- [Nozk](https://bg3.wiki/wiki/Nozk)
-- [Raagg](https://bg3.wiki/wiki/Raagg)
-- [Roo](https://bg3.wiki/wiki/Roo)
-- [Sluck](https://bg3.wiki/wiki/Sluck)
-- [Sneem](https://bg3.wiki/wiki/Sneem)
-- [Snurd](https://bg3.wiki/wiki/Snurd)
-- [Zami](https://bg3.wiki/wiki/Zami)
+- [Aggy](aggy.md)
+- [Breg](breg.md)
+- [Crub](crub.md)
+- [Eef](eef.md)
+- [Gruz](gruz.md)
+- [Gurza](gurza.md)
+- [Lora](lora-goblin.md)
+- [Mirg](mirg.md)
+- [Nass](nass.md)
+- [Neem](neem.md)
+- [Nozk](nozk.md)
+- [Raagg](raagg.md)
+- [Roo](roo.md)
+- [Sluck](sluck.md)
+- [Sneem](sneem.md)
+- [Snurd](snurd.md)
+- [Zami](zami.md)

@@ -46,7 +46,7 @@ Monstrosity
 
 ### Race
 
-[Doppelganger](https://bg3.wiki/wiki/Doppelganger)
+[Doppelganger](../races/doppelganger.md)
 
 - Balanced
 - Explorer
@@ -100,9 +100,9 @@ Monstrosity
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -152,9 +152,9 @@ Monstrosity
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -204,11 +204,11 @@ Monstrosity
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Mindreader**](https://bg3.wiki/wiki/Mindreader)Ranged attacks have [Disadvantage](https://bg3.wiki/wiki/Disadvantage) against this creature.
-- [**Morphic Evasion**](https://bg3.wiki/wiki/Morphic_Evasion)Whenever you fail a [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) against an attack from a non-hostile creature, you may succeed instead.
-- [**Multiattack: Morphic Ambush**](https://bg3.wiki/wiki/Multiattack:_Morphic_Ambush)Can [Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Mindreader**](../features/passive/mindreader.md)Ranged attacks have [Disadvantage](../core-rules/advantage.md) against this creature.
+- [**Morphic Evasion**](../features/passive/morphic-evasion.md)Whenever you fail a [Saving Throw](../core-rules/saving-throws.md) against an attack from a non-hostile creature, you may succeed instead.
+- [**Multiattack: Morphic Ambush**](../features/passive/multiattack-morphic-ambush.md)Can [Multiattack](../features/actions/multiattack-doppelganger.md) if target is [Ambushed](https://bg3.wiki/wiki/Ambushed_(condition)).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -254,7 +254,7 @@ Monstrosity
 
 `None`
 
-**Gozz**, disguised as '**Jaheira'** in-game, is a [doppelganger](https://bg3.wiki/wiki/Doppelganger_(creature)) pretending to be [Jaheira](https://bg3.wiki/wiki/Jaheira) to fool tadpoled [Minsc](https://bg3.wiki/wiki/Minsc) into obedience.
+**Gozz**, disguised as '**Jaheira'** in-game, is a [doppelganger](doppelganger-creature.md) pretending to be [Jaheira](jaheira.md) to fool tadpoled [Minsc](minsc.md) into obedience.
 
 > “ Enough. You will show the *Stone Lord* proper respect. And you will return to the Guildhall and do as we have paid you to. „
 
@@ -264,28 +264,28 @@ Monstrosity
 
 ### Act Three
 
-During the [The High Harper](https://bg3.wiki/wiki/The_High_Harper) quest, the party can go to the [Counting House](https://bg3.wiki/wiki/Counting_House) in hopes of catching up to Minsc. Inside the vaults, the party witnesses Minsc emerge from a [Mimic](https://bg3.wiki/wiki/Mimic) and defeat it. 'Jaheira' then appears with a handful of Bhaalists and teleports away with Minsc, leaving the cultists to deal with the party. If the real Jaheira is in the party then 'Jaheira' calls her a fake and a shapeshifter.
+During the [The High Harper](../quests/the-high-harper.md) quest, the party can go to the [Counting House](../locations/the-counting-house.md) in hopes of catching up to Minsc. Inside the vaults, the party witnesses Minsc emerge from a [Mimic](mimic.md) and defeat it. 'Jaheira' then appears with a handful of Bhaalists and teleports away with Minsc, leaving the cultists to deal with the party. If the real Jaheira is in the party then 'Jaheira' calls her a fake and a shapeshifter.
 
-After finding Minsc again in the [Abandoned Cistern](https://bg3.wiki/wiki/Abandoned_Cistern), he refuses to see reason since his tadpole is still controlling him and he is confused by 'Jaheira'. Minsc believes the real Jaheira to be fake or an "uglier sister". When 'Jaheira' is killed during the ensuing conflict, Minsc cries out in rage, believing the real Jaheira has died.
+After finding Minsc again in the [Abandoned Cistern](../locations/abandoned-cistern.md), he refuses to see reason since his tadpole is still controlling him and he is confused by 'Jaheira'. Minsc believes the real Jaheira to be fake or an "uglier sister". When 'Jaheira' is killed during the ensuing conflict, Minsc cries out in rage, believing the real Jaheira has died.
 
 ## Combat
 
 ### Skills and Abilities
 
-[Dismiss Shapechanger](https://bg3.wiki/wiki/Dismiss_Shapechanger) (Bonus Action)
+[Dismiss Shapechanger](../features/actions/dismiss-shapechanger.md) (Bonus Action)
 
 Change back to your original form.
 
 - Recharge: Per turn
 
-[Multiattack](https://bg3.wiki/wiki/Multiattack_(Doppelganger)) (Action)
+[Multiattack](../features/actions/multiattack-doppelganger.md) (Action)
 
-Descend on an [Ambushed](https://bg3.wiki/wiki/Ambushed) creature to eviscerate it with your doppleganger claws.
+Descend on an [Ambushed](../conditions/ambushed.md) creature to eviscerate it with your doppleganger claws.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
 
-[Slam](https://bg3.wiki/wiki/Slam_(Doppelganger)) (Action)
+[Slam](../features/actions/slam-doppelganger.md) (Action)
 
 Hit a target with your bare fists.
 
@@ -293,15 +293,15 @@ Hit a target with your bare fists.
 
 ## Loot
 
-- [Letter from Orin](https://bg3.wiki/wiki/Letter_from_Orin)
-- [Scimitar](https://bg3.wiki/wiki/Scimitar) - 2x
+- [Letter from Orin](../items/books/letter-from-orin.md)
+- [Scimitar](../equipment/weapons/scimitar.md) - 2x
 
 ## Related literature
 
-- [Letter from Orin](https://bg3.wiki/wiki/Letter_from_Orin)
-- [Really, Gozz?](https://bg3.wiki/wiki/Really,_Gozz%3F)
+- [Letter from Orin](../items/books/letter-from-orin.md)
+- [Really, Gozz?](../items/books/really-gozz.md)
 
 ## Related quests
 
-- [Aid the Underduke](https://bg3.wiki/wiki/Aid_the_Underduke)
-- [The High Harper](https://bg3.wiki/wiki/The_High_Harper)
+- [Aid the Underduke](../quests/aid-the-underduke.md)
+- [The High Harper](../quests/the-high-harper.md)

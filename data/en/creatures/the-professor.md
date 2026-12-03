@@ -40,19 +40,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Elf](https://bg3.wiki/wiki/Elf)
+[Elf](../races/elf.md)
 
 ### Subrace
 
-[Wood elf](https://bg3.wiki/wiki/Wood_elf)
+[Wood elf](../races/elf.md)
 
 - Balanced
 
@@ -104,9 +104,9 @@ Male
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Fey Ancestry**](https://bg3.wiki/wiki/Fey_Ancestry)Advantage on [saving throws](https://bg3.wiki/wiki/Saving_throw) against being [charmed](https://bg3.wiki/wiki/Charmed_(condition)); can't be put to [sleep](https://bg3.wiki/wiki/Sleeping_(condition)) by magic.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Fey Ancestry**](../features/passive/fey-ancestry.md)Advantage on [saving throws](../core-rules/saving-throws.md) against being [charmed](../conditions/charmed.md); can't be put to [sleep](../conditions/sleeping.md) by magic.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -122,7 +122,7 @@ Male
 
 `Elf_Commoner`
 
-**The Professor** is an [elven](https://bg3.wiki/wiki/Elf) member of [The Guild](https://bg3.wiki/wiki/The_Guild).
+**The Professor** is an [elven](../races/elf.md) member of [The Guild](../lore/the-guild.md).
 
 > “ Right, which crew are you with? Bell-Breakers? The Children of Hoar? „
 
@@ -130,7 +130,7 @@ Male
 
 ## Involvement
 
-The Professor walks around the [Guildhall](https://bg3.wiki/wiki/Guildhall) within the [Undercity](https://bg3.wiki/wiki/Undercity). He comments on the events happening there but, as a visitor, does not participate in any fight.
+The Professor walks around the [Guildhall](../locations/guildhall.md) within the [Undercity](../locations/undercity.md). He comments on the events happening there but, as a visitor, does not participate in any fight.
 
 When first spoken to, he asks if the party belongs to a crew of the Guild. A deception option is available.
 
@@ -138,15 +138,15 @@ When first spoken to, he asks if the party belongs to a crew of the Guild. A dec
 
 - [DECEPTION] Neither. I run a crew called the Wormskulls. (DC 15)
 
-Regardless of success, the Professor warns the party about the Zhentarim, and adds they are only allowed in the Guildhall because they are doing a job. If the party asks where he thinks the [Stone Lord](https://bg3.wiki/wiki/Stone_Lord) might be he directs them to [Tut Thistlebog](https://bg3.wiki/wiki/Tut_Thistlebog) who is known to be close to [Nine-Fingers Keene](https://bg3.wiki/wiki/Nine-Fingers_Keene) and might know the secret.
+Regardless of success, the Professor warns the party about the Zhentarim, and adds they are only allowed in the Guildhall because they are doing a job. If the party asks where he thinks the [Stone Lord](https://bg3.wiki/wiki/Stone_Lord) might be he directs them to [Tut Thistlebog](tut-thistlebog.md) who is known to be close to [Nine-Fingers Keene](nine-fingers-keene.md) and might know the secret.
 
 ## Loot
 
-- [Scouting for Kingpins](https://bg3.wiki/wiki/Scouting_for_Kingpins)
+- [Scouting for Kingpins](../items/books/scouting-for-kingpins.md)
 
 ## Idle banter
 
-The Professor occasionally chats with [Slick Inatra](https://bg3.wiki/wiki/Slick_Inatra):
+The Professor occasionally chats with [Slick Inatra](slick-inatra.md):
 
 [2]
 

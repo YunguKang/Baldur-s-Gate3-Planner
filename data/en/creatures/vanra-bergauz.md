@@ -38,21 +38,21 @@ Female
 
 ### Family
 
-[Lora Bergauz](https://bg3.wiki/wiki/Lora_Bergauz) (Mother)<br>[Tim Twofingers](https://bg3.wiki/wiki/Tim_Twofingers) (Uncle)
+[Lora Bergauz](lora-bergauz.md) (Mother)<br>[Tim Twofingers](../characters/tim-twofingers.md) (Uncle)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -140,7 +140,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -182,7 +182,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -206,7 +206,7 @@ Female
 
 `None`
 
-**Vanra**, or **Vanra Bergauz**, is the subject of the quest [Save Vanra](https://bg3.wiki/wiki/Save_Vanra). Vanra is [Lora's](https://bg3.wiki/wiki/Lora_Bergauz) daughter.
+**Vanra**, or **Vanra Bergauz**, is the subject of the quest [Save Vanra](../quests/save-vanra.md). Vanra is [Lora's](lora-bergauz.md) daughter.
 
 > “ Mmm? Muuuu... „
 
@@ -214,22 +214,22 @@ Female
 
 ## Involvement
 
-> Main article: [Save Vanra](https://bg3.wiki/wiki/Save_Vanra)
+> Main article: [Save Vanra](../quests/save-vanra.md)
 
 ### Act Three
 
-After meeting Lora and progressing her quest to save Vanra, the party can rescue Vanra from [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) in the [Blushing Mermaid](https://bg3.wiki/wiki/Blushing_Mermaid). Ethel has eaten Vanra and is planning to let her stew in her belly until she has absorbed enough power to become a hag herself.
+After meeting Lora and progressing her quest to save Vanra, the party can rescue Vanra from [Auntie Ethel](auntie-ethel.md) in the [Blushing Mermaid](../locations/the-blushing-mermaid.md). Ethel has eaten Vanra and is planning to let her stew in her belly until she has absorbed enough power to become a hag herself.
 
-Killing Ethel also kills Vanra unless steps are taken to prevent it. One way to do so is to craft the [Hag's Bane](https://bg3.wiki/wiki/Hag%27s_Bane) using ingredients and a recipe acquired from a safe in [Old Garlow's Place](https://bg3.wiki/wiki/Old_Garlow%27s_Place). This potion causes Ethel to become [Nauseous](https://bg3.wiki/wiki/Nauseous) and safely throw up Vanra. Alternatively, toggling [Non-Lethal Damage](https://bg3.wiki/wiki/Non-Lethal_Damage) and using unarmed or melee weapon attacks to knock Ethel unconscious allows the party to cut her open and free Vanra.
+Killing Ethel also kills Vanra unless steps are taken to prevent it. One way to do so is to craft the [Hag's Bane](../items/consumables/hags-bane.md) using ingredients and a recipe acquired from a safe in [Old Garlow's Place](../locations/old-garlows-place.md). This potion causes Ethel to become [Nauseous](../conditions/nauseous.md) and safely throw up Vanra. Alternatively, toggling [Non-Lethal Damage](../conditions/non-lethal-damage.md) and using unarmed or melee weapon attacks to knock Ethel unconscious allows the party to cut her open and free Vanra.
 
-Vanra is quite traumatized by this experience, quivering and calling for her 'mummy'. After a brief dialogue with the party she runs off to her mother at [Lora's House](https://bg3.wiki/wiki/Lora%27s_House).
+Vanra is quite traumatized by this experience, quivering and calling for her 'mummy'. After a brief dialogue with the party she runs off to her mother at [Lora's House](../locations/loras-house.md).
 
-All of this only occurs if Ethel was denied access to [Mayrina](https://bg3.wiki/wiki/Mayrina) in [Act One](https://bg3.wiki/wiki/Act_One). Otherwise, Lora and Vanra are at their house in the [Lower City](https://bg3.wiki/wiki/Lower_City) and have little to say other than berating the party for barging into their home.
+All of this only occurs if Ethel was denied access to [Mayrina](mayrina.md) in [Act One](../quests/acts/act-one.md). Otherwise, Lora and Vanra are at their house in the [Lower City](../locations/lower-city.md) and have little to say other than berating the party for barging into their home.
 
 ## Related literature
 
-- [Adventures on the Sea of Fallen Stars](https://bg3.wiki/wiki/Adventures_on_the_Sea_of_Fallen_Stars)
+- [Adventures on the Sea of Fallen Stars](../items/books/adventures-on-the-sea-of-fallen-stars.md)
 
 ## Related quests
 
-- [Save Vanra](https://bg3.wiki/wiki/Save_Vanra)
+- [Save Vanra](../quests/save-vanra.md)

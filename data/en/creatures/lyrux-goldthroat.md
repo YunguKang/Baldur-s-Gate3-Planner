@@ -38,21 +38,21 @@ Female
 
 ### Faction
 
-[The Guild](https://bg3.wiki/wiki/The_Guild)
+[The Guild](../lore/the-guild.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dragonborn](https://bg3.wiki/wiki/Dragonborn)
+[Dragonborn](../races/dragonborn.md)
 
 ### Subrace
 
@@ -60,7 +60,7 @@ Female
 
 ### Class
 
-[Bard](https://bg3.wiki/wiki/Bard)
+[Bard](../classes/bard.md)
 
 - Balanced
 - Tactician
@@ -117,8 +117,8 @@ Female
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -172,8 +172,8 @@ Female
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -189,7 +189,7 @@ Female
 
 `Dragonborn_Bard`
 
-**Lyrux Goldthroat** is a [Bard](https://bg3.wiki/wiki/Bard) who performs in the [Guildhall](https://bg3.wiki/wiki/Guildhall) within the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers).
+**Lyrux Goldthroat** is a [Bard](../classes/bard.md) who performs in the [Guildhall](../locations/guildhall.md) within the [Lower City Sewers](../locations/lower-city-sewers.md).
 
 > “ I'm sorry, sweetie pie - I don't do requests. But toss me a few coppers and I'll shoot you a saucy wink across the bar. „
 
@@ -197,14 +197,14 @@ Female
 
 ## Involvement
 
-As a [Dragonborn](https://bg3.wiki/wiki/Dragonborn), she can be asked if she knows any of [Quil's](https://bg3.wiki/wiki/Quil_Grootslang) songs. This option also appears as the [Dark Urge](https://bg3.wiki/wiki/The_Dark_Urge_(Origin)) if Quil has been encountered by knocking out [Alfira](https://bg3.wiki/wiki/Alfira) prior to her joining the party in camp. She does indeed know Quill, but Baldurian people prefer Baldurian songs and she does not take requests.
+As a [Dragonborn](../races/dragonborn.md), she can be asked if she knows any of [Quil's](quil-grootslang.md) songs. This option also appears as the [Dark Urge](the-dark-urge-origin.md) if Quil has been encountered by knocking out [Alfira](alfira.md) prior to her joining the party in camp. She does indeed know Quill, but Baldurian people prefer Baldurian songs and she does not take requests.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)) (Bonus Action + Bardic Inspiration)
+[Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md) (Bonus Action + Bardic Inspiration)
 
-Inspire an ally to go beyond their capabilities with your performance. They can add a +1d6 bonus to their next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), or [Saving Throw](https://bg3.wiki/wiki/Saving_Throw).
+Inspire an ally to go beyond their capabilities with your performance. They can add a +1d6 bonus to their next [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), or [Saving Throw](../core-rules/saving-throws.md).
 
 - Range: 18 m (60 ft)

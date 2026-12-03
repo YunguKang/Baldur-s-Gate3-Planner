@@ -82,12 +82,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
 
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Explorer Difficulty Stats
 
@@ -129,12 +129,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
 
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Tactician Difficulty Stats
 
@@ -176,12 +176,12 @@ wiki_categories:
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
 
 ## Features
 
 - [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
-- [**Turn Resistance**](https://bg3.wiki/wiki/Turn_Resistance)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
+- [**Turn Resistance**](../features/passive/turn-resistance.md)[Advantage](../core-rules/advantage.md) on [Saving Throws](../core-rules/saving-throws.md) against any effect that turns undead.
 
 ## Technical
 
@@ -209,13 +209,13 @@ wiki_categories:
 
 ## Involvement
 
-Greater Zombies are in Act Two and Act Three of *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They are in the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue), the [Ancient Lair](https://bg3.wiki/wiki/Ancient_Lair), the [Necrotic Laboratory](https://bg3.wiki/wiki/Necrotic_Laboratory), and the [Open Hand Temple Cellar](../locations/open-hand-temple-underground-area.md).
+Greater Zombies are in Act Two and Act Three of *[Baldur's Gate 3](../meta/baldurs-gate-3.md)*. They are in the [House of Healing Morgue](https://bg3.wiki/wiki/House_of_Healing_Morgue), the [Ancient Lair](../locations/ancient-lair.md), the [Necrotic Laboratory](../locations/necrotic-laboratory.md), and the [Open Hand Temple Cellar](../locations/open-hand-temple-underground-area.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Slam](https://bg3.wiki/wiki/Slam_(Greater_Zombie)) (Action)
+[Slam](../features/actions/slam-greater-zombie.md) (Action)
 
 Hit a target with your bare fists.
 
@@ -223,6 +223,6 @@ Hit a target with your bare fists.
 
 ## Greater zombie characters
 
-- [Flinster Sunseeker](https://bg3.wiki/wiki/Flinster_Sunseeker)
-- [Raloric Windbane](https://bg3.wiki/wiki/Raloric_Windbane)
-- [Suttida Attana](https://bg3.wiki/wiki/Suttida_Attana)
+- [Flinster Sunseeker](flinster-sunseeker.md)
+- [Raloric Windbane](raloric-windbane.md)
+- [Suttida Attana](suttida-attana.md)

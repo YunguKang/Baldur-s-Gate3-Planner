@@ -33,21 +33,21 @@ Male
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -97,7 +97,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -143,7 +143,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -189,7 +189,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -213,9 +213,9 @@ Male
 
 `BG_Commoner_Poor`
 
-**Tinker Nayzeem** is a [Human](https://bg3.wiki/wiki/Human) businessman in the [Rivington](https://bg3.wiki/wiki/Rivington) refugee camp in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Tinker Nayzeem** is a [Human](../races/human.md) businessman in the [Rivington](../locations/rivington.md) refugee camp in [Act Three](../quests/acts/act-three.md).
 
-> “ I should be loins-deep in [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) by now, not waddling about in filth. „
+> “ I should be loins-deep in [Sharess' Caress](../locations/sharess-caress.md) by now, not waddling about in filth. „
 
 — Nayzeem
 
@@ -229,12 +229,12 @@ There's a locked chest next to Nayzeem, whose key can be looted or stolen from h
 
 ## Loot
 
-- [Key (Nayzeem)](https://bg3.wiki/wiki/Key_(Nayzeem))
+- [Key (Nayzeem)](../items/other/key-nayzeem.md)
 
 ## Related literature
 
-- [Refugee Arrival Record](https://bg3.wiki/wiki/Refugee_Arrival_Record)
+- [Refugee Arrival Record](../items/books/refugee-arrival-record.md)
 
 ## Bugs
 
-- Although listed as a human in-game, his appearance is that of an [Elf](https://bg3.wiki/wiki/Elf) or [Half-Elf](https://bg3.wiki/wiki/Half-Elf) due to his pointed ears. This is likely an oversight.
+- Although listed as a human in-game, his appearance is that of an [Elf](../races/elf.md) or [Half-Elf](../races/half-elf.md) due to his pointed ears. This is likely an oversight.

@@ -33,23 +33,23 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Dragonborn](https://bg3.wiki/wiki/Dragonborn)
+[Dragonborn](../races/dragonborn.md)
 
 ### Class
 
-[Cleric](https://bg3.wiki/wiki/Cleric)
+[Cleric](../classes/cleric.md)
 
 ### Subclass
 
-[War Domain](https://bg3.wiki/wiki/War_Domain)
+[War Domain](../classes/subclasses/war-domain.md)
 
 - Balanced
 - Explorer
@@ -107,7 +107,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -161,7 +161,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -215,7 +215,7 @@ Male
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -231,54 +231,54 @@ Male
 
 `LOW_AradinThug_Cleric`
 
-**Prayerboy Zoryxx** is a [Dragonborn](https://bg3.wiki/wiki/Dragonborn) who is a part of [Aradin's](https://bg3.wiki/wiki/Aradin_Beno) mercenary crew if he confronts the player's party at camp during [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Prayerboy Zoryxx** is a [Dragonborn](../races/dragonborn.md) who is a part of [Aradin's](aradin-beno.md) mercenary crew if he confronts the player's party at camp during [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
-Zoryxx and the rest of his group are led by Aradin. They are searching for a treasure called the [Nightsong](https://bg3.wiki/wiki/Aylin), and confront the party at camp if Aradin is told that the Nightsong is located there.
+Zoryxx and the rest of his group are led by Aradin. They are searching for a treasure called the [Nightsong](aylin.md), and confront the party at camp if Aradin is told that the Nightsong is located there.
 
 ## Combat
 
 ### Attacks and actions
 
-[Bear's Endurance](https://bg3.wiki/wiki/Bear%27s_Endurance) (Action + Level 2 Spell Slot)
+[Bear's Endurance](../spells/level-2/bears-endurance.md) (Action + Level 2 Spell Slot)
 
-Creature gains [Advantage](https://bg3.wiki/wiki/Advantage) on [Constitution](https://bg3.wiki/wiki/Constitution) [Checks](https://bg3.wiki/wiki/Ability_Check) and gains 7 [Temporary Hit Points](https://bg3.wiki/wiki/Hit_Points#Temporary_Hit_Points).
-
-- Melee: 1.5 m (5 ft)
-
-[Death Ward](https://bg3.wiki/wiki/Death_Ward) (Action + Level 4 Spell Slot)
-
-Protect a creature from death. The next time damage would reduce it to 0 [Hit Points](https://bg3.wiki/wiki/Hit_Points), it remains conscious with 1 Hit Point left.
+Creature gains [Advantage](../core-rules/advantage.md) on [Constitution](../core-rules/abilities/constitution.md) [Checks](../core-rules/abilities.md) and gains 7 [Temporary Hit Points](../core-rules/hit-points.md).
 
 - Melee: 1.5 m (5 ft)
 
-[Flame Strike](https://bg3.wiki/wiki/Flame_Strike) (Action + Level 5 Spell Slot)
+[Death Ward](../spells/level-4/death-ward.md) (Action + Level 4 Spell Slot)
+
+Protect a creature from death. The next time damage would reduce it to 0 [Hit Points](../core-rules/hit-points.md), it remains conscious with 1 Hit Point left.
+
+- Melee: 1.5 m (5 ft)
+
+[Flame Strike](../spells/level-5/flame-strike.md) (Action + Level 5 Spell Slot)
 
 Make a pillar of divine fire roar down from the heavens like the wrath of affronted angels.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 - AoE: 3 m (10 ft) Radius
 
-[Guiding Bolt](https://bg3.wiki/wiki/Guiding_Bolt) (Action + Level 1 Spell Slot)
+[Guiding Bolt](../spells/level-1/guiding-bolt.md) (Action + Level 1 Spell Slot)
 
-The next attack roll against this target has [Advantage](https://bg3.wiki/wiki/Advantage).
+The next attack roll against this target has [Advantage](../core-rules/advantage.md).
 
 - Range: 18 m (60 ft)
 
 ### Allies
 
-- [Aradin](https://bg3.wiki/wiki/Aradin_Beno)
-- [Baff Elkhorn](https://bg3.wiki/wiki/Baff_Elkhorn)
-- [Bearclaw](https://bg3.wiki/wiki/Bearclaw)
-- [Devilish Qora](https://bg3.wiki/wiki/Qora)
-- [Lobo Denysse](https://bg3.wiki/wiki/Lobo_Denysse)
-- [Quivers Antinnia](https://bg3.wiki/wiki/Antinnia)
-- [Thunderstorm Sue](https://bg3.wiki/wiki/Sue)
+- [Aradin](aradin-beno.md)
+- [Baff Elkhorn](baff-elkhorn.md)
+- [Bearclaw](bearclaw.md)
+- [Devilish Qora](qora.md)
+- [Lobo Denysse](lobo-denysse.md)
+- [Quivers Antinnia](antinnia.md)
+- [Thunderstorm Sue](sue.md)
 
 ### Loot
 
-- [Half Plate Armour](https://bg3.wiki/wiki/Half_Plate_Armour)
-- [Longsword](https://bg3.wiki/wiki/Longsword)
-- [Shield](https://bg3.wiki/wiki/Shield_(item))
+- [Half Plate Armour](../equipment/armour/half-plate-armour.md)
+- [Longsword](../equipment/weapons/longsword.md)
+- [Shield](../equipment/shields/shield-item.md)

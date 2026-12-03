@@ -39,19 +39,19 @@ Male
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Hobgoblin](https://bg3.wiki/wiki/Hobgoblin)
+[Hobgoblin](../races/hobgoblin.md)
 
 ### Class
 
-[Wizard](https://bg3.wiki/wiki/Wizard)
+[Wizard](../classes/wizard.md)
 
 - Balanced
 - Explorer
@@ -109,10 +109,10 @@ Male
 
 ## Features
 
-- [**Army Arcana**](https://bg3.wiki/wiki/Army_Arcana)Allies automatically succeed Saving Throws against the user's spells.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](https://bg3.wiki/wiki/Physical) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Army Arcana**](../features/passive/army-arcana.md)Allies automatically succeed Saving Throws against the user's spells.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Martial Advantage**](../features/passive/martial-advantage.md)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -166,10 +166,10 @@ Male
 
 ## Features
 
-- [**Army Arcana**](https://bg3.wiki/wiki/Army_Arcana)Allies automatically succeed Saving Throws against the user's spells.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](https://bg3.wiki/wiki/Physical) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Army Arcana**](../features/passive/army-arcana.md)Allies automatically succeed Saving Throws against the user's spells.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Martial Advantage**](../features/passive/martial-advantage.md)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -223,10 +223,10 @@ Male
 
 ## Features
 
-- [**Army Arcana**](https://bg3.wiki/wiki/Army_Arcana)Allies automatically succeed Saving Throws against the user's spells.
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Martial Advantage**](https://bg3.wiki/wiki/Martial_Advantage)Can add +2d6 [physical](https://bg3.wiki/wiki/Physical) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](https://bg3.wiki/wiki/Incapacitated_(condition)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Army Arcana**](../features/passive/army-arcana.md)Allies automatically succeed Saving Throws against the user's spells.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Martial Advantage**](../features/passive/martial-advantage.md)Can add +2d6 [physical](../core-rules/damage.md) to a weapon attack once per turn if an ally is within 2 m (7 ft) of the target and not [incapacitated](../conditions/incapacitated-condition.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -242,29 +242,29 @@ Male
 
 `Hobgoblin_Devastator`
 
-**Devastator Lizabett** is a [hobgoblin](https://bg3.wiki/wiki/Hobgoblin) member of the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal) in the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins), underneath [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate). He attacks the party if they attempt to cross the Manslaughter Chasm.
+**Devastator Lizabett** is a [hobgoblin](../races/hobgoblin.md) member of the [Cult of Bhaal](https://bg3.wiki/wiki/Cult_of_Bhaal) in the [Undercity Ruins](../locations/undercity-ruins.md), underneath [Baldur's Gate](../locations/baldurs-gate.md). He attacks the party if they attempt to cross the Manslaughter Chasm.
 
 ## Involvement
 
-As part of the 'test' to enter the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple), the [Farslayer of Bhaal Ghislev](https://bg3.wiki/wiki/Ghislev) surprises the party with a combat encounter. He begins casting a ritual spell to kill the entire active party after a certain number of turns, and his minions (including Lizabett) attack the party as they attempt to cross the bridge to stop Ghislev.
+As part of the 'test' to enter the [Bhaal Temple](../locations/bhaal-temple.md), the [Farslayer of Bhaal Ghislev](ghislev.md) surprises the party with a combat encounter. He begins casting a ritual spell to kill the entire active party after a certain number of turns, and his minions (including Lizabett) attack the party as they attempt to cross the bridge to stop Ghislev.
 
 ## Combat
 
 ### Attacks and actions
 
-[Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt) (Action)
+[Fire Bolt](../spells/level-0/fire-bolt.md) (Action)
 
 Hurl a mote of fire.
 
 - Range: 18 m (60 ft)
 
-[Chromatic Orb: Fire](https://bg3.wiki/wiki/Chromatic_Orb:_Fire) (Action + Level 1 Spell Slot)
+[Chromatic Orb: Fire](../spells/level-1/chromatic-orb-fire.md) (Action + Level 1 Spell Slot)
 
-Hurl a sphere of energy that deals 2d8 [Fire](https://bg3.wiki/wiki/Fire) damage and creates a [Fire](https://bg3.wiki/wiki/Fire_(surface)) surface.
+Hurl a sphere of energy that deals 2d8 [Fire](../core-rules/damage-types/fire.md) damage and creates a [Fire](../core-rules/surfaces/fire-surface.md) surface.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 Make a melee attack with your equipped weapon.
 
@@ -272,8 +272,8 @@ Make a melee attack with your equipped weapon.
 
 ### Notable loot
 
-- [Quarterstaff](https://bg3.wiki/wiki/Quarterstaff)
+- [Quarterstaff](../equipment/weapons/quarterstaff.md)
 
 ## Related quests
 
-- [Get Orin's Netherstone](https://bg3.wiki/wiki/Get_Orin%27s_Netherstone)
+- [Get Orin's Netherstone](../quests/get-orins-netherstone.md)

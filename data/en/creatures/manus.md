@@ -35,25 +35,25 @@ Male
 
 ### Faction
 
-[Harpers](https://bg3.wiki/wiki/Harpers)
+[Harpers](../lore/harpers.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Ranger](https://bg3.wiki/wiki/Ranger)
+[Ranger](../classes/ranger.md)
 
 - Balanced
 - Explorer
@@ -111,8 +111,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -166,8 +166,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -221,8 +221,8 @@ Male
 
 ## Features
 
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -246,7 +246,7 @@ Male
 
 `HAV_Survivor`
 
-**Harper Manus** is a polite [Harper](https://bg3.wiki/wiki/Harper) who patrols the docks and stairway of the southern coastline of [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn) during [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Harper Manus** is a polite [Harper](https://bg3.wiki/wiki/Harper) who patrols the docks and stairway of the southern coastline of [Last Light Inn](../locations/last-light-inn.md) during [Act Two](../quests/acts/act-two.md).
 
 > “ No god can protect you. „
 
@@ -258,19 +258,19 @@ Male
 
 #### Last Light Inn
 
-If the party reach the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) through [Grymforge](https://bg3.wiki/wiki/Grymforge), Manus is patrolling the southern docks of Last Light Inn.
+If the party reach the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) through [Grymforge](../locations/grymforge.md), Manus is patrolling the southern docks of Last Light Inn.
 
-After speaking with [Jaheira](https://bg3.wiki/wiki/Jaheira), Manus moves to the bridge in front of the Last Light Inn with [Branthos](https://bg3.wiki/wiki/Branthos), [Elindale](https://bg3.wiki/wiki/Elindale), [Lassandra](https://bg3.wiki/wiki/Lassandra), and [Skywin](https://bg3.wiki/wiki/Skywin). They wait for the party so they can move in to intercept and [ambush](https://bg3.wiki/wiki/Follow_the_Convoy) a nearby absolutist convoy in order to acquire their [source of protection](https://bg3.wiki/wiki/Seek_Protection_from_the_Shadow_Curse) against the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse). Accepting the mission results in Manus and his squad of Harpers casting [Light](https://bg3.wiki/wiki/Light) on their weapons and moving to the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield), where they lay in wait for the [Absolutist](https://bg3.wiki/wiki/Absolute) convoy. The party can go with the group immediately or catch up with them later, as the ambush site is marked on their map.
+After speaking with [Jaheira](jaheira.md), Manus moves to the bridge in front of the Last Light Inn with [Branthos](branthos.md), [Elindale](elindale.md), [Lassandra](lassandra.md), and [Skywin](skywin.md). They wait for the party so they can move in to intercept and [ambush](../quests/follow-the-convoy.md) a nearby absolutist convoy in order to acquire their [source of protection](../quests/seek-protection-from-the-shadow-curse.md) against the [Shadow Curse](../lore/shadow-curse.md). Accepting the mission results in Manus and his squad of Harpers casting [Light](../spells/level-0/light.md) on their weapons and moving to the [Ruined Battlefield](../locations/ruined-battlefield.md), where they lay in wait for the [Absolutist](../unsorted/absolute.md) convoy. The party can go with the group immediately or catch up with them later, as the ambush site is marked on their map.
 
-If the party speak with [Isobel](https://bg3.wiki/wiki/Isobel) and trigger the fight with [Marcus](https://bg3.wiki/wiki/Marcus_Falgor), Manus moves to the bridge, out of reach of the battle. If Isobel is not saved, Manus turns into a [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)).
+If the party speak with [Isobel](isobel.md) and trigger the fight with [Marcus](marcus-falgor.md), Manus moves to the bridge, out of reach of the battle. If Isobel is not saved, Manus turns into a [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md).
 
 #### Ambush
 
-Talking to Branthos[1] at the ambush site starts the cut-scene and spawns the encounter. Once [Kar'niss](https://bg3.wiki/wiki/Kar%27niss) and the convoy arrive, the party can attack immediately or hang back. If they choose to stay hidden and keep watching, Kar'niss kills [Vez](https://bg3.wiki/wiki/Vez), one of the goblins in the convoy. From there, the party can either signal the Harpers or wait as they start the encounter themselves. After the fight, a [Moonlantern](https://bg3.wiki/wiki/Moonlantern) can be found on the drider's corpse.
+Talking to Branthos[1] at the ambush site starts the cut-scene and spawns the encounter. Once [Kar'niss](karniss.md) and the convoy arrive, the party can attack immediately or hang back. If they choose to stay hidden and keep watching, Kar'niss kills [Vez](vez.md), one of the goblins in the convoy. From there, the party can either signal the Harpers or wait as they start the encounter themselves. After the fight, a [Moonlantern](../equipment/weapons/moonlantern.md) can be found on the drider's corpse.
 
-Alternatively, the party can convince Kar'niss to relinquish the Moonlantern and consign the convoy members to their fate as [Shadow-Cursed Undead](https://bg3.wiki/wiki/Shadow-Cursed_Undead_(condition)). Either way, Elindale and his squad then depart amiably and return to Last Light Inn.
+Alternatively, the party can convince Kar'niss to relinquish the Moonlantern and consign the convoy members to their fate as [Shadow-Cursed Undead](../conditions/shadow-cursed-undead-condition.md). Either way, Elindale and his squad then depart amiably and return to Last Light Inn.
 
-If the party enter the Shadow-Cursed Lands through the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail), a goblin greets them and sends them to a rendezvous point to wait for [Kar'niss](https://bg3.wiki/wiki/Kar%27niss) and the [convoy](https://bg3.wiki/wiki/Follow_the_Convoy) to guide them to [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers), where the party can [pass off](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers) as [True Souls](https://bg3.wiki/wiki/True_Soul). This starts [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy).
+If the party enter the Shadow-Cursed Lands through the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md), a goblin greets them and sends them to a rendezvous point to wait for [Kar'niss](karniss.md) and the [convoy](../quests/follow-the-convoy.md) to guide them to [Moonrise Towers](../locations/moonrise-towers.md), where the party can [pass off](../quests/infiltrate-moonrise-towers.md) as [True Souls](../unsorted/absolute.md). This starts [Follow the Convoy](../quests/follow-the-convoy.md).
 
 Kar'niss ferries the party, as well as the rest of the convoy, to Moonrise. During the trek, Manus, along with Branthos, Elindale, and Skywin ambush the convoy. The party can choose to turn on the convoy and help the Harpers, or protect the convoy in order to infiltrate Moonrise Towers.
 
@@ -278,31 +278,31 @@ If the party are meeting the Harpers for the first time, and Branthos dies while
 
 #### After the Ambush
 
-If Manus is sided with and survives, he moves to the southern coastline of Last Light Inn and gazes into the distance, just a few short steps away from where [Meygan](https://bg3.wiki/wiki/Meygan), Lassandra, and [Karrow](https://bg3.wiki/wiki/Karrow) are mourning [Yonas](https://bg3.wiki/wiki/Yonas).
+If Manus is sided with and survives, he moves to the southern coastline of Last Light Inn and gazes into the distance, just a few short steps away from where [Meygan](meygan.md), Lassandra, and [Karrow](karrow.md) are mourning [Yonas](yonas.md).
 
 #### Assault Moonrise Towers
 
-If Isobel is saved at the Last Light Inn, and the [Nightsong](https://bg3.wiki/wiki/Aylin) is freed from her cage and heads for Moonrise, Manus follows Jaheira there. However, Manus is killed during the fight against [Absolute](https://bg3.wiki/wiki/Absolute) forces before the party arrive. His corpse is in the [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), surrounded by a [Death Shepherd](https://bg3.wiki/wiki/Death_Shepherd) and a horde of [Necromites](https://bg3.wiki/wiki/Necromite).
+If Isobel is saved at the Last Light Inn, and the [Nightsong](aylin.md) is freed from her cage and heads for Moonrise, Manus follows Jaheira there. However, Manus is killed during the fight against [Absolute](../unsorted/absolute.md) forces before the party arrive. His corpse is in the [Moonrise Towers Prison](../locations/moonrise-towers-prison.md), surrounded by a [Death Shepherd](death-shepherd.md) and a horde of [Necromites](necromite.md).
 
 ## Combat
 
 ### Attacks and actions
 
-[Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark) (Bonus Action + Level 1 Spell Slot)
+[Hunter's Mark](../spells/level-1/hunters-mark.md) (Bonus Action + Level 1 Spell Slot)
 
-Mark a creature as your quarry to deal an additional 1d6 [Weapon](https://bg3.wiki/wiki/Weapon) damage whenever you hit it with a weapon attack.
+Mark a creature as your quarry to deal an additional 1d6 [Weapon](../equipment/weapons/weapons.md) damage whenever you hit it with a weapon attack.
 
-If the target dies before the spell ends, you can use [Reapply Hunter's Mark](https://bg3.wiki/wiki/Reapply_Hunter%27s_Mark) to mark a new creature.
+If the target dies before the spell ends, you can use [Reapply Hunter's Mark](../spells/level-1/reapply-hunters-mark.md) to mark a new creature.
 
 - Range: 18 m (60 ft)
 
-[Main Hand Attack](https://bg3.wiki/wiki/Main_Hand_Attack) (Action) – [Dagger](https://bg3.wiki/wiki/Dagger)
+[Main Hand Attack](../features/actions/main-hand-attack.md) (Action) – [Dagger](../equipment/weapons/dagger.md)
 
 Make a melee attack with your equipped weapon.
 
 - Melee: 1.5 m (5 ft)
 
-[Ranged Attack](https://bg3.wiki/wiki/Ranged_Attack) (Action) – [Shortbow](https://bg3.wiki/wiki/Shortbow)
+[Ranged Attack](../features/actions/ranged-attack.md) (Action) – [Shortbow](../equipment/weapons/shortbow.md)
 
 Make a ranged attack with your equipped weapon.
 
@@ -312,27 +312,27 @@ Make a ranged attack with your equipped weapon.
 
 ### Allies
 
-- [Harper Branthos](https://bg3.wiki/wiki/Branthos)
-- [Harper Elindale](https://bg3.wiki/wiki/Elindale)
-- [Harper Lassandra](https://bg3.wiki/wiki/Lassandra)
-- [Harper Skywin](https://bg3.wiki/wiki/Skywin)
+- [Harper Branthos](branthos.md)
+- [Harper Elindale](elindale.md)
+- [Harper Lassandra](lassandra.md)
+- [Harper Skywin](skywin.md)
 
 ### Loot
 
-- [Dagger](https://bg3.wiki/wiki/Dagger)
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
-- [Shortbow](https://bg3.wiki/wiki/Shortbow)
-- [Torch](https://bg3.wiki/wiki/Torch)
+- [Dagger](../equipment/weapons/dagger.md)
+- [Leather Armour](../equipment/armour/leather-armour.md)
+- [Shortbow](../equipment/weapons/shortbow.md)
+- [Torch](../equipment/weapons/torch.md)
 
 ## Related quests
 
-- [Follow the Convoy](https://bg3.wiki/wiki/Follow_the_Convoy)
-- [Infiltrate Moonrise Towers](https://bg3.wiki/wiki/Infiltrate_Moonrise_Towers)
-- [Resolve the Abduction](https://bg3.wiki/wiki/Resolve_the_Abduction)
-- [Seek Protection from the Shadow Curse](https://bg3.wiki/wiki/Seek_Protection_from_the_Shadow_Curse)
+- [Follow the Convoy](../quests/follow-the-convoy.md)
+- [Infiltrate Moonrise Towers](../quests/infiltrate-moonrise-towers.md)
+- [Resolve the Abduction](../quests/resolve-the-abduction.md)
+- [Seek Protection from the Shadow Curse](../quests/seek-protection-from-the-shadow-curse.md)
 
 ## Notes
 
-1. ↑ If [Branthos](https://bg3.wiki/wiki/Branthos) is killed during the convoy's ambush, Manus can take the lead in talking to the player character instead and lead (or conclude) the quest.
-2. ↑ Manus is the only [Act Two](https://bg3.wiki/wiki/Act_Two) Harper ranger that can cast [Hunter's Mark](https://bg3.wiki/wiki/Hunter%27s_Mark).
-3. ↑ As of [Patch 6](https://bg3.wiki/wiki/Patch_Notes) and after, despite having [Extra Attack](https://bg3.wiki/wiki/Extra_Attack), Manus is not able to attack twice during his turns.
+1. ↑ If [Branthos](branthos.md) is killed during the convoy's ambush, Manus can take the lead in talking to the player character instead and lead (or conclude) the quest.
+2. ↑ Manus is the only [Act Two](../quests/acts/act-two.md) Harper ranger that can cast [Hunter's Mark](../spells/level-1/hunters-mark.md).
+3. ↑ As of [Patch 6](../meta/patch-notes.md) and after, despite having [Extra Attack](../features/passive/extra-attack.md), Manus is not able to attack twice during his turns.

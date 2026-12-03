@@ -30,21 +30,21 @@ wiki_categories:
 
 ### Family
 
-[Fortuno Dibbs](https://bg3.wiki/wiki/Fortuno_Dibbs) (husband)<br>[Biscotti](https://bg3.wiki/wiki/Biscotti) (dog)
+[Fortuno Dibbs](fortuno-dibbs.md) (husband)<br>[Biscotti](biscotti.md) (dog)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 - Balanced
 - Explorer
@@ -98,7 +98,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -148,7 +148,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -198,7 +198,7 @@ wiki_categories:
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -218,7 +218,7 @@ wiki_categories:
 
 `BG_Commoner_Poor`
 
-**Grisselda Dibbs** is a [Human](https://bg3.wiki/wiki/Human) refugee in [Rivington](https://bg3.wiki/wiki/Rivington) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Grisselda Dibbs** is a [Human](../races/human.md) refugee in [Rivington](../locations/rivington.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ I apologise for my husband and his... obsession with that *bloody* dog. „
 
@@ -228,6 +228,6 @@ wiki_categories:
 
 ### Act Three
 
-Grisselda is next to her husband [Fortuno Dibbs](https://bg3.wiki/wiki/Fortuno_Dibbs) and their dog [Biscotti](https://bg3.wiki/wiki/Biscotti) at X: 65 Y: -79. They became refugees after the cult burned down their farm. She believes that when they reach [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate), they might find work as labourers to shore up the walls.
+Grisselda is next to her husband [Fortuno Dibbs](fortuno-dibbs.md) and their dog [Biscotti](biscotti.md) at X: 65 Y: -79. They became refugees after the cult burned down their farm. She believes that when they reach [Baldur's Gate](../locations/baldurs-gate.md), they might find work as labourers to shore up the walls.
 
 If the party approaches, Fortuno asks them not to pet Biscotti, to which Grisselda insists that it is okay.

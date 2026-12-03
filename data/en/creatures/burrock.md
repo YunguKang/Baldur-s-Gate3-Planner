@@ -39,21 +39,21 @@ Male
 
 ### Faction
 
-[Cult of the Absolute](https://bg3.wiki/wiki/Cult_of_the_Absolute)
+[Cult of the Absolute](../unsorted/absolute.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -106,10 +106,10 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -155,10 +155,10 @@ Male
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Extra Attack**](https://bg3.wiki/wiki/Extra_Attack)Can make an additional attack after an unarmed or weapon attack.
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Extra Attack**](../features/passive/extra-attack.md)Can make an additional attack after an unarmed or weapon attack.
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -182,7 +182,7 @@ Male
 
 `MOO_Cultist`
 
-**Burrock** is one of three halflings captured by [githyanki](https://bg3.wiki/wiki/Githyanki) at the entrance of [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) during [Act One](https://bg3.wiki/wiki/Act_One).
+**Burrock** is one of three halflings captured by [githyanki](../races/githyanki.md) at the entrance of [Crèche Y'llek](../locations/creche-yllek.md) during [Act One](../quests/acts/act-one.md).
 
 > “ Y-you can do whatever you want to us - we will stay strong in Her name! „
 
@@ -192,17 +192,17 @@ Male
 
 ### Act One
 
-Burrock, [Corliss Undertump](https://bg3.wiki/wiki/Corliss_Undertump), and [Mahrin](https://bg3.wiki/wiki/Mahrin) have been captured by two githyanki, [Add'ath](https://bg3.wiki/wiki/Add%27ath) and [Ith'dul](https://bg3.wiki/wiki/Ith%27dul), who are attempting to bring them inside for interrogation.
+Burrock, [Corliss Undertump](corliss-undertump.md), and [Mahrin](mahrin.md) have been captured by two githyanki, [Add'ath](addath.md) and [Ith'dul](ithdul.md), who are attempting to bring them inside for interrogation.
 
-If he is killed, Burrock's corpse is moved to the [Captain's Quarters](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Captain's_Quarters) where it is being consumed by [D'hak](https://bg3.wiki/wiki/D%27hak).
+If he is killed, Burrock's corpse is moved to the [Captain's Quarters](../locations/creche-yllek.md) where it is being consumed by [D'hak](dhak.md).
 
 ## Loot
 
-- [Leather Armour](https://bg3.wiki/wiki/Leather_Armour)
+- [Leather Armour](../equipment/armour/leather-armour.md)
 
 ## Idle banter
 
-At the main gate of [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery) Add'ath and Ith'dul gloat over the three cultists.
+At the main gate of [Rosymorn Monastery](../locations/rosymorn-monastery.md) Add'ath and Ith'dul gloat over the three cultists.
 
 [1]
 

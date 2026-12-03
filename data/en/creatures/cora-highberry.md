@@ -37,25 +37,25 @@ Female
 
 ### Family
 
-[Roger Highberry](https://bg3.wiki/wiki/Roger_Highberry) (husband)<br>Gwynn (child, stillborn)[1]
+[Roger Highberry](roger-highberry.md) (husband)<br>Gwynn (child, stillborn)[1]
 
 ### Hometown
 
-[Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate)
+[Baldur's Gate](../locations/baldurs-gate.md)
 
 ## Stats
 
 ### Size
 
-[Small](https://bg3.wiki/wiki/Small)
+[Small](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Halfling](https://bg3.wiki/wiki/Halfling)
+[Halfling](../races/halfling.md)
 
 ### Subrace
 
@@ -113,9 +113,9 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -165,9 +165,9 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -217,9 +217,9 @@ Female
 
 ## Features
 
-- [**Brave**](https://bg3.wiki/wiki/Brave)[Advantage](https://bg3.wiki/wiki/Advantage) on [saving throws](https://bg3.wiki/wiki/Saving_throws) against [frightened](https://bg3.wiki/wiki/Frightened).
-- [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)When rolling a 1 on an [attack roll](https://bg3.wiki/wiki/Attack_roll), [ability check](https://bg3.wiki/wiki/Ability_check), or [saving throw](https://bg3.wiki/wiki/Saving_throw), rerolls once and uses the new result.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Brave**](../features/passive/brave.md)[Advantage](../core-rules/advantage.md) on [saving throws](../core-rules/saving-throws.md) against [frightened](../conditions/frightened.md).
+- [**Halfling Luck**](../features/passive/halfling-luck.md)When rolling a 1 on an [attack roll](../core-rules/attacks.md), [ability check](../core-rules/abilities.md), or [saving throw](../core-rules/saving-throws.md), rerolls once and uses the new result.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -255,38 +255,38 @@ Act 3
 
 ### Act Three
 
-Cora Highberry hosts a wine festival at [her home](https://bg3.wiki/wiki/Highberry%27s_Home) southwest of the [Elfsong Tavern](https://bg3.wiki/wiki/Elfsong_Tavern). She is accompanied by her husband [Roger Highberry](https://bg3.wiki/wiki/Roger_Highberry), the wine connoisseur [Master Meztli](https://bg3.wiki/wiki/Dolor), and several other guests.
+Cora Highberry hosts a wine festival at [her home](../locations/highberrys-home.md) southwest of the [Elfsong Tavern](../locations/elfsong-tavern.md). She is accompanied by her husband [Roger Highberry](roger-highberry.md), the wine connoisseur [Master Meztli](dolor.md), and several other guests.
 
-If the party meets Cora before finding the [Bloodstained Parchment](https://bg3.wiki/wiki/Bloodstained_Parchment), she is instead inside her home with her husband, discussing how in the next few days she will be hosting a wine tasting to help raise money to care for the children she took in.
+If the party meets Cora before finding the [Bloodstained Parchment](../items/books/bloodstained-parchment.md), she is instead inside her home with her husband, discussing how in the next few days she will be hosting a wine tasting to help raise money to care for the children she took in.
 
-Cora is one of the murder targets during the quest [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders). "Master Meztli" is actually the Bhaalist aspirant [Dolor](https://bg3.wiki/wiki/Dolor), who seeks to kill her and chop off her hand to gain the approval of the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) and become an Assassin of Bhaal. If the party entered the [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal) before, or read the [Bloodstained Parchment](https://bg3.wiki/wiki/Bloodstained_Parchment) and then approaches the proximity of Cora's home, Dolor kills Cora after one long rest (*see [time-sensitive activities](https://bg3.wiki/wiki/Time-sensitive_activities#Act_Three)*).
+Cora is one of the murder targets during the quest [Investigate the Murders](../quests/investigate-the-murders.md). "Master Meztli" is actually the Bhaalist aspirant [Dolor](dolor.md), who seeks to kill her and chop off her hand to gain the approval of the [Murder Tribunal](../locations/murder-tribunal.md) and become an Assassin of Bhaal. If the party entered the [Murder Tribunal](../locations/murder-tribunal.md) before, or read the [Bloodstained Parchment](../items/books/bloodstained-parchment.md) and then approaches the proximity of Cora's home, Dolor kills Cora after one long rest (*see [time-sensitive activities](../quests/time-sensitive-activities.md)*).
 
-Once the party approaches Cora, she tells them she is about to taste some of "Master Meztli's" wine. A successful passive DC 18 [Medicine](https://bg3.wiki/wiki/Medicine) [Check](https://bg3.wiki/wiki/Ability_check) (DC 10 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) if Barbarian) reveals that the wine smells sickly sweet, with an acrid note on the periphery, indicating poison. There are several dialogue options to either drink the wine causing Cora (and optionally the player character) to be poisoned, or the party can outright expose Metzli as a serial killer. Successfully warning Cora Highberry grants the inspiration [Wine Connoisseur](https://bg3.wiki/wiki/Noble#Wine_Connoisseur) ([Noble](https://bg3.wiki/wiki/Noble) background). [3]
+Once the party approaches Cora, she tells them she is about to taste some of "Master Meztli's" wine. A successful passive DC 18 [Medicine](../core-rules/skills/medicine.md) [Check](../core-rules/abilities.md) (DC 10 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) if Barbarian) reveals that the wine smells sickly sweet, with an acrid note on the periphery, indicating poison. There are several dialogue options to either drink the wine causing Cora (and optionally the player character) to be poisoned, or the party can outright expose Metzli as a serial killer. Successfully warning Cora Highberry grants the inspiration [Wine Connoisseur](../backgrounds/noble.md) ([Noble](../backgrounds/noble.md) background). [3]
 
-If he is exposed, "Master Meztli" reveals himself to be the serial killer Dolor and is infuriated that his perfect crime was interrupted. He summons four [Doppelgangers](https://bg3.wiki/wiki/Doppelganger_(creature)) to keep the party occupied and uses a (scripted variation of) [Spaceshunt Boots](https://bg3.wiki/wiki/Spaceshunt_Boots) at level 5 which teleports 100 meters (66~ feet) away. One of the corpses contains a [Tombstone Shop Key](https://bg3.wiki/wiki/Tombstone_Shop_Key) necessary for later on in the quest.
+If he is exposed, "Master Meztli" reveals himself to be the serial killer Dolor and is infuriated that his perfect crime was interrupted. He summons four [Doppelgangers](doppelganger-creature.md) to keep the party occupied and uses a (scripted variation of) [Spaceshunt Boots](../equipment/footwear/spaceshunt-boots.md) at level 5 which teleports 100 meters (66~ feet) away. One of the corpses contains a [Tombstone Shop Key](../items/other/tombstone-shop-key.md) necessary for later on in the quest.
 
-The party can also attempt to kill Cora themselves in order to complete [Impress the Murder Tribunal](https://bg3.wiki/wiki/Impress_the_Murder_Tribunal).
+The party can also attempt to kill Cora themselves in order to complete [Impress the Murder Tribunal](../quests/impress-the-murder-tribunal.md).
 
 After the doppelgangers have been defeated, Cora is inside her home along with her husband and two orphans whom the pair are looking after. She thanks the party profusely for saving her life and rewards them with gold.
 
 ## Loot
 
-- [Cora's Hand](https://bg3.wiki/wiki/Cora%27s_Hand)
+- [Cora's Hand](../items/other/coras-hand.md)
 
 ## Related quests
 
-- [Investigate the Murders](https://bg3.wiki/wiki/Investigate_the_Murders)
+- [Investigate the Murders](../quests/investigate-the-murders.md)
 
 ## Related literature
 
-- [Address Book](https://bg3.wiki/wiki/Address_Book)
-- [My Thanks, Cora](https://bg3.wiki/wiki/My_Thanks,_Cora)
-- [Preperations - prepared!](https://bg3.wiki/wiki/Preperations_-_prepared!)
-- [Sweat-Stained Note](https://bg3.wiki/wiki/Sweat-Stained_Note)
-- [Tear-stained letter](https://bg3.wiki/wiki/Tear-stained_letter)
+- [Address Book](../items/books/address-book.md)
+- [My Thanks, Cora](../items/books/my-thanks-cora.md)
+- [Preperations - prepared!](../items/books/preperations-prepared.md)
+- [Sweat-Stained Note](../items/books/sweat-stained-note.md)
+- [Tear-stained letter](../items/books/tear-stained-letter.md)
 
 ## Notes
 
-1. ↑ Tombstone in the [Lower City Graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)) at X: 6 Y: 14
+1. ↑ Tombstone in the [Lower City Graveyard](../locations/graveyard-lower-city.md) at X: 6 Y: 14
 2. ↑ Quote source: LOW_HighberrysHouse_Dolor
-3. ↑ The very fact of recognizing poison in the wine also awards the inspiration [Soured Taste](https://bg3.wiki/wiki/Guild_Artisan#Soured_Taste) ([Guild Artisan](https://bg3.wiki/wiki/Guild_Artisan) background).
+3. ↑ The very fact of recognizing poison in the wine also awards the inspiration [Soured Taste](../backgrounds/guild-artisan.md) ([Guild Artisan](../backgrounds/guild-artisan.md) background).

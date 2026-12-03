@@ -35,25 +35,25 @@ Female
 
 ### Faction
 
-[Circle of the Emerald Grove](https://bg3.wiki/wiki/Circle_of_the_Emerald_Grove)
+[Circle of the Emerald Grove](../lore/circle-of-the-emerald-grove.md)
 
 ### Hometown
 
-[Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove)
+[Emerald Grove](../locations/emerald-grove.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Beast](https://bg3.wiki/wiki/Beast)
+[Beast](beast.md)
 
 ### Race
 
-[Bear](https://bg3.wiki/wiki/Bear)
+[Bear](../races/bear.md)
 
 - Balanced
 - Explorer
@@ -103,7 +103,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -149,7 +149,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -195,7 +195,7 @@ Female
 
 ## Features
 
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -211,7 +211,7 @@ Female
 
 `Bear_Black`
 
-**Tuffet** is a bear in the Circle of the Emerald Grove in [Act One](https://bg3.wiki/wiki/Act_One).
+**Tuffet** is a bear in the Circle of the Emerald Grove in [Act One](../quests/acts/act-one.md).
 
 > “ Hmmm...? I'm... sleeping... „
 
@@ -221,7 +221,7 @@ Female
 
 ### Act One
 
-Tuffet can be found in the Grove sleeping on the elevator near X: 240 Y: 485. The party can ask her to move via [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals) or offer her a [Fish](https://bg3.wiki/wiki/Fish). If interacting without Speak with Animals, a party member can nudge her away by passing a DC 10 [Animal Handling](https://bg3.wiki/wiki/Animal_Handling) [Check](https://bg3.wiki/wiki/Ability_check). [Rangers](https://bg3.wiki/wiki/Ranger) have the unique option to pass a DC 5 [Performance](https://bg3.wiki/wiki/Performance) [Check](https://bg3.wiki/wiki/Ability_check) to lure her away.
+Tuffet can be found in the Grove sleeping on the elevator near X: 240 Y: 485. The party can ask her to move via [Speak with Animals](../spells/level-1/speak-with-animals.md) or offer her a [Fish](../items/consumables/fish.md). If interacting without Speak with Animals, a party member can nudge her away by passing a DC 10 [Animal Handling](../core-rules/skills/animal-handling.md) [Check](../core-rules/abilities.md). [Rangers](../classes/ranger.md) have the unique option to pass a DC 5 [Performance](../core-rules/skills/performance.md) [Check](../core-rules/abilities.md) to lure her away.
 
 Once Tuffet moves to a different spot, she immediately falls asleep, allowing the party to use the elevator.
 
@@ -229,7 +229,7 @@ Once Tuffet moves to a different spot, she immediately falls asleep, allowing th
 
 ### Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Bear)) (Action)
+[Claws](../features/actions/claws-bear.md) (Action)
 
 Lash out with deadly claws.
 
@@ -237,5 +237,5 @@ Lash out with deadly claws.
 
 ## Related literature
 
-- [Hastily Written Note](https://bg3.wiki/wiki/Hastily_Written_Note_(Druids_Grove))
-- [Scribbled Note (Druid Grove)](https://bg3.wiki/wiki/Scribbled_Note_(Druid_Grove))
+- [Hastily Written Note](../items/books/hastily-written-note-druids-grove.md)
+- [Scribbled Note (Druid Grove)](../items/books/scribbled-note-druid-grove.md)

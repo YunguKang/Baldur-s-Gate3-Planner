@@ -39,29 +39,29 @@ Female
 
 ### Faction
 
-[Tiefling refugees](https://bg3.wiki/wiki/Tiefling_refugees)
+[Tiefling refugees](../lore/tiefling-refugees.md)
 
 ### Family
 
-[Locke](https://bg3.wiki/wiki/Locke) (husband)<br>[Arabella](https://bg3.wiki/wiki/Arabella) (daughter)
+[Locke](locke.md) (husband)<br>[Arabella](arabella.md) (daughter)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Tiefling](https://bg3.wiki/wiki/Tiefling)
+[Tiefling](../races/tiefling.md)
 
 ### Subrace
 
-[Asmodeus tiefling](https://bg3.wiki/wiki/Asmodeus_tiefling)
+[Asmodeus tiefling](../races/tiefling.md)
 
 - Balanced
 - Explorer
@@ -115,9 +115,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -167,9 +167,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -219,9 +219,9 @@ Female
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Hellish Resistance**](https://bg3.wiki/wiki/Hellish_Resistance)[Resistant](https://bg3.wiki/wiki/Resistant) to all [Fire](https://bg3.wiki/wiki/Fire).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Hellish Resistance**](../features/passive/hellish-resistance.md)[Resistant](../core-rules/resistances.md) to all [Fire](../core-rules/damage-types/fire.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -245,7 +245,7 @@ Female
 
 `DEN_Refugee`
 
-**Komira** is one of the tiefling refugees seeking shelter in the [Emerald Grove](https://bg3.wiki/wiki/Emerald_Grove) in [Act One](https://bg3.wiki/wiki/Act_One).
+**Komira** is one of the tiefling refugees seeking shelter in the [Emerald Grove](../locations/emerald-grove.md) in [Act One](../quests/acts/act-one.md).
 
 > “ Argh. Let me through, mragreshem, or I'll rip your damned throat out! „
 
@@ -255,25 +255,25 @@ Female
 
 ### Act One
 
-Komira and her husband [Locke](https://bg3.wiki/wiki/Locke) are near the entrance of the [Sacred Pool](https://bg3.wiki/wiki/Sacred_Pool), attempting to reach their daughter [Arabella](https://bg3.wiki/wiki/Arabella), whom [Kagha](https://bg3.wiki/wiki/Kagha) has taken prisoner after her failed attempt to steal the [Idol of Silvanus](https://bg3.wiki/wiki/Idol_of_Silvanus). If the party interact with Komira and Locke, they can offer to speak with Kagha on their behalf. This initiates [Save Arabella](https://bg3.wiki/wiki/Save_Arabella).
+Komira and her husband [Locke](locke.md) are near the entrance of the [Sacred Pool](../locations/sacred-pool.md), attempting to reach their daughter [Arabella](arabella.md), whom [Kagha](kagha.md) has taken prisoner after her failed attempt to steal the [Idol of Silvanus](../items/other/idol-of-silvanus.md). If the party interact with Komira and Locke, they can offer to speak with Kagha on their behalf. This initiates [Save Arabella](../quests/save-arabella.md).
 
-If the party return Arabella to her parents, Komira and Locke offer [Komira's Locket](https://bg3.wiki/wiki/Komira%27s_Locket) as gratitude.
+If the party return Arabella to her parents, Komira and Locke offer [Komira's Locket](../equipment/amulets/komiras-locket.md) as gratitude.
 
-If Arabella dies but Komira, Locke, and Kagha survive, the two of them move to poison Kagha at the [camp celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration). The party can either allow them to poison her or try to convince them otherwise.
+If Arabella dies but Komira, Locke, and Kagha survive, the two of them move to poison Kagha at the [camp celebration](../locations/tiefling-refugee-celebration.md). The party can either allow them to poison her or try to convince them otherwise.
 
-If the party travel to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or the [Shadow-Cursed Lands](https://bg3.wiki/wiki/Shadow-Cursed_Lands) before resolving the Rite of Thorns, the tieflings are expelled from the Grove and Komira's corpse are among the pile of refugees near the bridge to the [Blighted Village](https://bg3.wiki/wiki/Blighted_Village).
+If the party travel to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) before resolving the Rite of Thorns, the tieflings are expelled from the Grove and Komira's corpse are among the pile of refugees near the bridge to the [Blighted Village](../meta/blighted-village.md).
 
 ### Act Two
 
-If Arabella survives into [Act Two](https://bg3.wiki/wiki/Act_Two), she moves to [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town), where she asks the party to [Find Arabella's Parents](https://bg3.wiki/wiki/Find_Arabella%27s_Parents).
+If Arabella survives into [Act Two](../quests/acts/act-two.md), she moves to [Reithwin Town](../locations/reithwin-town.md), where she asks the party to [Find Arabella's Parents](../quests/find-arabellas-parents.md).
 
-The corpses of Locke and Komira are in the eastern wing of the children's ward at X: -185 Y: 12 within the [House of Healing](https://bg3.wiki/wiki/House_of_Healing). [Sister Lidwin](https://bg3.wiki/wiki/Anna_Lidwin) is tending to their bodies but does not understand they are dead. Passing a [Deception](https://bg3.wiki/wiki/Deception) or [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) check can convince her that her *"patients"* are cured.
+The corpses of Locke and Komira are in the eastern wing of the children's ward at X: -185 Y: 12 within the [House of Healing](../locations/house-of-healing.md). [Sister Lidwin](anna-lidwin.md) is tending to their bodies but does not understand they are dead. Passing a [Deception](../core-rules/skills/deception.md) or [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) check can convince her that her *"patients"* are cured.
 
 ## Combat
 
 ### Attacks and actions
 
-[Unarmed Strike](https://bg3.wiki/wiki/Unarmed_Strike) (Action)
+[Unarmed Strike](../features/actions/unarmed-strike.md) (Action)
 
 Hit a target with your bare fists.
 
@@ -281,15 +281,15 @@ Hit a target with your bare fists.
 
 ### Loot
 
-- [Komira's Locket](https://bg3.wiki/wiki/Komira%27s_Locket)
+- [Komira's Locket](../equipment/amulets/komiras-locket.md)
 
 ## Related quests
 
-- [Find Arabella's Parents](https://bg3.wiki/wiki/Find_Arabella%27s_Parents)
-- [Raid the Grove](https://bg3.wiki/wiki/Raid_the_Grove)
-- [Save Arabella](https://bg3.wiki/wiki/Save_Arabella)
-- [Save the Refugees](https://bg3.wiki/wiki/Save_the_Refugees)
+- [Find Arabella's Parents](../quests/find-arabellas-parents.md)
+- [Raid the Grove](../quests/raid-the-emerald-grove.md)
+- [Save Arabella](../quests/save-arabella.md)
+- [Save the Refugees](../quests/save-the-refugees.md)
 
 ## Notes and references
 
-1. ↑ Komira's name was changed in Early Access Patch 8 from **Marricko** to her current name. However, [Locke](https://bg3.wiki/wiki/Locke) still refers to Komira as Marri in an ambient dialogue with her at the camp celebration, after Kagha is killed.<br>Dialogue with [Locke](https://bg3.wiki/wiki/Locke):<br>*"How're you ending up?"* - Locke<br>*"Fine."* - Komira<br>*"Marri."*<br>*"I'm not fine. Not one bit."*
+1. ↑ Komira's name was changed in Early Access Patch 8 from **Marricko** to her current name. However, [Locke](locke.md) still refers to Komira as Marri in an ambient dialogue with her at the camp celebration, after Kagha is killed.<br>Dialogue with [Locke](locke.md):<br>*"How're you ending up?"* - Locke<br>*"Fine."* - Komira<br>*"Marri."*<br>*"I'm not fine. Not one bit."*

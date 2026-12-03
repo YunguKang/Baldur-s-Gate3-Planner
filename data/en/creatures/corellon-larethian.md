@@ -41,7 +41,7 @@ Creator of the Elves<br>First of the Seldarine
 
 > “ The Seldarine faithful will be welcome in Corellon's halls again. „
 
-— [Eilistraee: Lady Silverhair](https://bg3.wiki/wiki/Eilistraee:_Lady_Silverhair)
+— [Eilistraee: Lady Silverhair](../items/books/eilistraee-lady-silverhair.md)
 
 ## Overview
 
@@ -51,7 +51,7 @@ This deity can be selected by player [Clerics](../classes/cleric.md) except [Lol
 
 ## Blessings
 
-- [Corellon's Guiding Hand](https://bg3.wiki/wiki/Corellon's_Guiding_Hand)
+- [Corellon's Guiding Hand](../features/passive/corellons-guiding-hand.md)
 - [Unhampered Resistance](../features/passive/unhampered-resistance.md)
 
 ## Related locations
@@ -60,15 +60,15 @@ This deity can be selected by player [Clerics](../classes/cleric.md) except [Lol
 
 ## Related items
 
-- [Gloves of Archery](https://bg3.wiki/wiki/Gloves_of_Archery)
+- [Gloves of Archery](../equipment/handwear/gloves-of-archery.md)
 - [Corellon's Grace](../equipment/weapons/corellons-grace.md)
 - [Larethian's Wrath](../equipment/weapons/larethians-wrath.md)
-- [Sinister Painting](https://bg3.wiki/wiki/Sinister_Painting)
-- [The Lay of Larethian](https://bg3.wiki/wiki/The_Lay_of_Larethian)
+- [Sinister Painting](../items/other/sinister-painting.md)
+- [The Lay of Larethian](../items/other/the-lay-of-larethian.md)
 
 ## Related literature
 
-- [Eilistraee: Lady Silverhair](https://bg3.wiki/wiki/Eilistraee:_Lady_Silverhair)
-- [Larethian](https://bg3.wiki/wiki/Larethian)
-- [One-Eye](https://bg3.wiki/wiki/One-Eye)
-- [The Shattered Seldarine](https://bg3.wiki/wiki/The_Shattered_Seldarine)
+- [Eilistraee: Lady Silverhair](../items/books/eilistraee-lady-silverhair.md)
+- [Larethian](../items/books/larethian.md)
+- [One-Eye](../items/books/one-eye.md)
+- [The Shattered Seldarine](../items/books/the-shattered-seldarine.md)

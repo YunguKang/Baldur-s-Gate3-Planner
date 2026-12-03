@@ -215,13 +215,13 @@ Ochre Jellies can be found at the [Grymforge](../locations/grymforge.md) during 
 
 ### Attacks and actions
 
-[Ochre Sputum](https://bg3.wiki/wiki/Ochre_Sputum_(acid)) (Action)
+[Ochre Sputum](../features/actions/ochre-sputum-acid.md) (Action)
 
 Spit out an acidic substance and create an [Acid](../core-rules/surfaces/acid-surface.md) surface on impact.
 
 - Range: 12 m (40 ft)
 
-[Pseudopod](https://bg3.wiki/wiki/Pseudopod) (Action)
+[Pseudopod](../features/actions/pseudopod.md) (Action)
 
 Lash out with a slimy grey tentacle.
 

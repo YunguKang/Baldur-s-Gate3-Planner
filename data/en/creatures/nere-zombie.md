@@ -22,22 +22,22 @@ wiki_categories:
 
 # Nere/Zombie
 
-| [Overview](https://bg3.wiki/wiki/Nere) | Zombie |
+| [Overview](nere.md) | Zombie |
 |---|---|
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Undead](https://bg3.wiki/wiki/Undead)
+[Undead](../races/undead.md)
 
 ### Race
 
-[Zombie](https://bg3.wiki/wiki/Zombie)
+[Zombie](../races/zombie.md)
 
 - Balanced
 
@@ -85,13 +85,13 @@ wiki_categories:
 
 ## Conditions
 
-- [**Undead Fortitude**](https://bg3.wiki/wiki/Undead_Fortitude_(condition))• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
-- [**Reconfigured: Undead**](https://bg3.wiki/wiki/Reconfigured:_Undead)• The foulest stench is in the air...
+- [**Undead Fortitude**](../conditions/undead-fortitude-condition.md)• When reduced to 0 hit points, regain 1 hit point instead (unless the damage was radiant or caused by a critical hit).
+- [**Reconfigured: Undead**](../conditions/reconfigured-undead.md)• The foulest stench is in the air...
 
 ## Features
 
-- [**Darkvision**](https://bg3.wiki/wiki/Darkvision)Can see in the dark up to a certain distance.
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Darkvision**](../features/passive/darkvision.md)Can see in the dark up to a certain distance.
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -107,26 +107,26 @@ wiki_categories:
 
 `SHA_Ghoul_Medic`
 
-**Nere (Zombie)** is a version of Nere who is killed by [Balthazar](https://bg3.wiki/wiki/Balthazar) and resurrected as zombie.
+**Nere (Zombie)** is a version of Nere who is killed by [Balthazar](balthazar.md) and resurrected as zombie.
 
 ## Involvement
 
 ### Act One
 
-If Nere is saved and he remains loyal to the [Absolute](https://bg3.wiki/wiki/Absolute) in [Act One](https://bg3.wiki/wiki/Act_One) he is moved to this state in [Act Two](https://bg3.wiki/wiki/Act_Two). Nere (Zombie) is resurrected by [Balthazar](https://bg3.wiki/wiki/Balthazar) to serve the [Absolute](https://bg3.wiki/wiki/Absolute) as a mindless [Zombie](https://bg3.wiki/wiki/Zombie). He is in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar), and is being used by Balthazar for his experiments.
+If Nere is saved and he remains loyal to the [Absolute](../unsorted/absolute.md) in [Act One](../quests/acts/act-one.md) he is moved to this state in [Act Two](../quests/acts/act-two.md). Nere (Zombie) is resurrected by [Balthazar](balthazar.md) to serve the [Absolute](../unsorted/absolute.md) as a mindless [Zombie](../races/zombie.md). He is in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md), and is being used by Balthazar for his experiments.
 
 ## Attacks and actions
 
-[Claws](https://bg3.wiki/wiki/Claws_(Ghoul)) (Action)
+[Claws](../features/actions/claws-ghoul.md) (Action)
 
-Lash out with deadly claws and possibly [Paralyse](https://bg3.wiki/wiki/Paralysed) the target.
+Lash out with deadly claws and possibly [Paralyse](../conditions/paralysed.md) the target.
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 
-[Devour](https://bg3.wiki/wiki/Devour_(Ghoul)) (Action)
+[Devour](../features/actions/devour-ghoul.md) (Action)
 
-Devour a [Downed](https://bg3.wiki/wiki/Downed) creature, killing it instantly.
+Devour a [Downed](../conditions/downed.md) creature, killing it instantly.
 
 - Melee: 1.5 m (5 ft)
 - Recharge: Per turn
