@@ -24,9 +24,9 @@ properties:
   - 'AoE: 15 m (50 ft) Radius'
 ---
 
-# 태양광: 아이템 강화 (Daylight: Enchant Item)
+# 태양광: 아이템 마법 부여 (Daylight: Enchant Item)
 
-**태양광: 아이템 강화**는 [3레벨 방출술 주문](https://bg3.wiki/wiki/Spells)이다. [태양광](https://bg3.wiki/wiki/Daylight) 주문의 변형이다. 이 변형은 주문시전자가 아이템을 강화해 태양처럼 빛나게 할 수 있게 해 준다.
+**태양광: 아이템 마법 부여**는 [3레벨 방출술 주문](https://bg3.wiki/wiki/Spells)이다. [태양광](https://bg3.wiki/wiki/Daylight) 주문의 변형이다. 이 변형은 주문시전자가 아이템을 강화해 태양처럼 빛나게 할 수 있게 해 준다.
 
 ## 설명
 

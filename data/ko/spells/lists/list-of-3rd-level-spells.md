@@ -58,7 +58,7 @@ wiki_categories:
 | [부식의 시대](https://bg3.wiki/wiki/Corrosive_Age) | 3 |  | 추가 행동 | 긴 휴식 전까지 | 자신 | - | - |
 | [주문 반격](../level-3/counterspell.md) | 3 |  | 반응 + 3레벨 주문 슬롯 | - | - | - | - |
 | [성전사의 망토](../level-3/crusaders-mantle.md) | 3 |  | 행동 + 3레벨 주문 슬롯 | 10턴 | 자신<br> 9 m (30 ft) 반경 | - | 1d4 [광휘](../../core-rules/damage-types/radiant.md) |
-| [태양광: 아이템 강화](https://bg3.wiki/wiki/Daylight:_Enchant_Item) | 3 |  | 행동 + 3레벨 주문 슬롯 | 20턴 | 18 m (60 ft)<br> 15 m (50 ft) 반경 | - | - |
+| [태양광: 아이템 마법 부여](https://bg3.wiki/wiki/Daylight:_Enchant_Item) | 3 |  | 행동 + 3레벨 주문 슬롯 | 20턴 | 18 m (60 ft)<br> 15 m (50 ft) 반경 | - | - |
 | [태양광: 구체](https://bg3.wiki/wiki/Daylight:_Sphere) | 3 |  | 행동 + 3레벨 주문 슬롯 | 긴 휴식 전까지 | 18 m (60 ft)<br> 15 m (50 ft) 반경 | - | - |
 | [용의 원소 무기: 산성](https://bg3.wiki/wiki/Draconic_Elemental_Weapon:_Acid) | 3 |  | 행동 | 긴 휴식 전까지 | 1.5 m (5 ft) | - | - |
 | [용의 원소 무기: 냉기](https://bg3.wiki/wiki/Draconic_Elemental_Weapon:_Cold) | 3 |  | 행동 | 긴 휴식 전까지 | 1.5 m (5 ft) | - | - |

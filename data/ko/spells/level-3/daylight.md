@@ -56,7 +56,7 @@ CannotTargetItems, [HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticCompone
 ## 변형
 
 - [태양광: 구체](https://bg3.wiki/wiki/Daylight:_Sphere)
-- [태양광: 아이템 강화](https://bg3.wiki/wiki/Daylight:_Enchant_Item)
+- [태양광: 아이템 마법 부여](https://bg3.wiki/wiki/Daylight:_Enchant_Item)
 
 ## 상태: 태양광
 

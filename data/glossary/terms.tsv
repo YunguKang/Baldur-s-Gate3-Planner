@@ -259,6 +259,7 @@ Animalistic Vitality	야수의 활력	draft	low	condition
 Animate Dead	망자 조종	draft	medium	spell
 Animate Dead (Balthazar)	망자 조종 (발타자르)	draft	medium	spell
 Animate Dead (disambiguation)	망자 조종 (동음이의)	draft	high	spell
+Animate Dead (Gekh Coal)	망자 조종 (게크 콜)	draft	low	spell
 Animate Dead: Flying Ghoul	망자 조종: 비행 구울	draft	low	spell
 Animate Dead: Flying Ghoul Flock	망자 조종: 비행 구울 떼	draft	low	spell
 Animate Dead: Ghoul	망자 조종: 구울	draft	low	spell
@@ -1496,6 +1497,7 @@ Danton	단톤	draft	low	character
 Danzo Arkwright	단조 아크라이트	draft	low	character
 Darbonna	다르보나	draft	low	character
 Dark Celebration	어둠의 축전	draft	low	spell
+Dark Currents	어둠의 흐름	draft	low	spell
 Dark Displacement Gloves	어둠 전위의 장갑	draft	low	item
 dark elves	다크 엘프	draft	medium	race
 Dark Justiciar	어둠의 심판관	draft	high	feature
@@ -1542,7 +1544,7 @@ Dawnbreaker	새벽을 깨는 자	draft	low	item
 Dawnburst Strike	여명 폭발 타격	draft	low	feature
 Dawnmaster's Crest	여명의 주인의 문장	draft	low	item
 Daylight	태양광	draft	medium	spell
-Daylight: Enchant Item	태양광: 아이템 강화	draft	low	spell
+Daylight: Enchant Item	태양광: 아이템 마법 부여	draft	low	spell
 Daylight: Sphere	태양광: 구체	draft	low	spell
 Daze	멍함	draft	medium	condition
 Dazed	멍해짐	draft	low	condition
@@ -1752,6 +1754,7 @@ Dismiss Wild Shape	야생 변신 해제	draft	medium	feature
 Dispel Disguise	변장 해제	draft	low	spell
 Dispel Evil and Good	선악 퇴치	draft	medium	spell
 Dispel Evil And Good: Break Enchantment	선악 퇴치: 환혹 해제	draft	low	spell
+Dispel Magic	마법 무효화	draft	medium	spell
 Displace	변위	draft	low	feature
 Displacer beast	디스플레이서 비스트	draft	medium	creature
 Displacer Beast (creature)	디스플레이서 비스트 (크리처)	draft	medium	creature
@@ -2047,6 +2050,7 @@ Emerald Grove	에메랄드 숲	draft	medium	location
 Empathy for the Fallen	쓰러진 이를 향한 공감	draft	low	inspiration
 Emperor	황제	draft	medium	character
 Empowered Evocation	강화된 방출술	draft	low	feature
+Enchant Item	아이템 마법 부여	draft	low	spell
 Enchant Weapons	무기 마법 부여	draft	low	feature
 enchanted	마법 부여	draft	low	other
 Enchantment	환혹술	draft	medium	other; 마법 학파
@@ -2115,6 +2119,7 @@ Escape Artist	탈출의 명수	draft	low	feature
 Escape the Horde	무리 탈출	draft	low	feature
 Essence of Beholder Eye	비홀더 눈 정수	draft	low	item
 Estrangement of Ethel	에델과의 절연	draft	low	feature
+Eternal Debtor	영원한 채무자	draft	low	creature
 Eternal Devotion	영원한 헌신	draft	low	feature
 Eternal Rat	영원한 쥐	draft	low	character
 Eternally Bound	영원히 속박됨	draft	low	condition
@@ -2438,6 +2443,7 @@ Fly (bonus action)	비행 (추가 행동)	draft	low	spell
 Fly (disambiguation)	비행 (동음이의)	draft	low	other
 Fly-Swatter	파리채	draft	low	background goal
 Flying ghoul	비행 구울	draft	low	race
+Flying Ghoul (creature)	비행 구울 (크리처)	draft	low	creature
 Flymm Cargo	플림 화물	draft	low	location
 Focused Conjuration	집중된 소환술	draft	low	feature
 Fog	안개	draft	medium	other
@@ -2463,6 +2469,7 @@ ForceOverhead	ForceOverhead	draft	high	other
 Forcing Responsibility	책임 떠넘기기	draft	low	background goal
 Forest	숲	draft	medium	other
 Forest Gnome	포레스트 노움	draft	high	race
+Forever Indebted	영원한 채무	draft	low	feature
 Forge of the Nine	아홉의 대장간	draft	low	location
 Forgotten Realms	포가튼 렐름	draft	high	location
 Forgotten Realms Wiki	포가튼 렐름 위키	draft	medium	rule
@@ -2583,6 +2590,7 @@ Ghast (creature)	가스트 (크리처)	draft	medium	creature
 Gheris Hhune	게리스 훈	draft	low	character
 Ghost	유령	draft	low	creature
 ghoul	구울	draft	high	race
+Ghoul (Animate Dead)	구울 (망자 조종)	draft	low	creature
 Ghoul (Danse Macabre)	구울 (죽음의 무도)	draft	medium	creature
 Ghoul Medic	구울 의무병	draft	low	creature
 Ghoul Scout	구울 척후병	draft	low	creature
@@ -3190,6 +3198,7 @@ Immiscibility of Fluids	유체의 비혼화성	draft	low	item
 Immolating Gaze	불사르는 시선	draft	low	feature
 Immoral Ingenuity	부도덕한 독창성	draft	low	feature
 Immune	면역	draft	high	rule
+Immunities	면역	draft	high	rule
 immunity	면역	draft	high	rule
 Immutable Form	불변의 형상	draft	low	feature
 Imp	임프	draft	medium	creature
@@ -3618,6 +3627,7 @@ Levitate (Illithid Power)	공중 부양 (일리시드 능력)	draft	medium	featu
 Liam	리암	draft	low	character
 Liberator	해방자	draft	low	inspiration
 Librarian Eternal Debtor	사서 영원한 채무자	draft	low	character
+Lich Queen	리치 여왕	draft	medium	character
 Lich-Queen	리치 여왕	draft	medium	character
 Lieges of the Underdark Blessing	언더다크 군주들의 축복	draft	low	condition
 Life	생명	draft	high	rule
@@ -4119,10 +4129,13 @@ Movement Speed (Half cost)	이동 속도 (절반 비용)	draft	low	rule
 Mrs Highberry	하이베리 부인	draft	low	character
 Muck to Metal	진흙을 금속으로	draft	low	feature
 Mud	진흙	draft	medium	rule
+Mud Breath	진흙 숨결	draft	low	spell
 Mud Elemental	진흙 원소	draft	low	creature
+Mud Fling	진흙 던지기	draft	low	spell
 Mud Mephit	진흙 메핏	draft	medium	creature
 Mud-Drenched	진흙에 흠뻑 젖음	draft	low	condition
 Muddy	진흙투성이	draft	low	condition
+Muddy Claws	진흙투성이 발톱	draft	low	spell
 Mugwort	쑥	draft	low	item
 Multiattack	다중 공격	draft	medium	feature
 Multiattack (Cloaker)	다중 공격 (클로커)	draft	low	spell
@@ -4617,6 +4630,7 @@ Planar Ally: Deva (Banite)	이계의 조력자: 데바 (베인 광신도)	draft	
 Planar Ally: Djinni	이계의 조력자: 진니	draft	low	spell
 Planar Binding	이계 속박	draft	medium	spell
 plane	차원	draft	medium	lore
+Plane of Fire	불의 차원	draft	medium	location
 Planeslayer Flail	차원 학살자 도리깨	draft	low	item
 Planetar Feather	플라네타르 깃털	draft	low	item
 Plant	식물	draft	medium	creature
@@ -4744,6 +4758,7 @@ Proficient	숙련	draft	medium	rule
 Project Gustav	프로젝트 구스타프	draft	low	rule
 Projected Image	투영된 분신	draft	low	condition
 Projected Ward	투영된 보호막	draft	low	feature
+projectile	투사체	draft	medium	rule
 projectile action	투사체 행동	draft	low	rule
 Prologue	프롤로그	draft	medium	other
 Promise of Wealth	부의 약속	draft	low	spell
@@ -4890,6 +4905,7 @@ Range	사거리	draft	high	rule
 Range/Area	사거리/범위	draft	low	rule
 Ranged	원거리	draft	high	other
 ranged attack	원거리 공격	draft	high	rule
+Ranged Weapon Attack Roll	원거리 무기 명중 굴림	draft	medium	rule
 RangeIgnoreVerticalThreshold	RangeIgnoreVerticalThreshold	draft	low	other
 Ranger	레인저	draft	high	class
 Ranger Knight	레인저 기사	draft	medium	feature; ranger favoured enemy
@@ -5038,6 +5054,7 @@ Resting	휴식	draft	medium	rule
 Restless Myconid	안식 없는 마이코니드	draft	low	creature
 Restoration Pod	회복 포드	draft	low	item
 Restore Vitality	활력 회복	draft	low	spell
+Restrain	포박	draft	low	condition
 Restrained	포박	draft	low	condition; 속박 표기 가능성
 Restrained (status group)	포박 (상태 그룹)	draft	medium	rule
 Restraining	포박 중	draft	low	condition
@@ -5174,6 +5191,7 @@ Sacred Pool	신성한 웅덩이	draft	low	location
 Sacred Weapon	신성한 무기	draft	medium	feature
 Sacred Weapon (condition)	신성한 무기 (상태)	draft	low	condition
 Sacrifice Soul	영혼 희생	draft	low	feature
+Sacrificed Soul	희생된 영혼	draft	low	condition
 Sacrificial Lamb	희생양	draft	low	condition
 Sacrum	세이크럼	draft	low	character
 Safeguard Shield	수호의 방패	draft	low	item
@@ -5728,6 +5746,7 @@ size category	크기 등급	draft	medium	rule
 Sizzling Cataclysm	지글거리는 대재앙	draft	low	spell
 Skald's Song	스칼드의 노래	draft	low	inspiration
 skeleton	스켈레톤	draft	medium	race
+Skeleton (Animate Dead)	스켈레톤 (망자 조종)	draft	low	creature
 Skickpit	스킥핏	draft	low	character
 skill	기술	draft	high	rule
 skill check	기술 판정	draft	medium	rule
@@ -5846,6 +5865,10 @@ Soulbreaker	영혼파괴자	draft	low	feature
 Soulbreaker Greatsword	영혼파괴자 대검	draft	low	item
 Soulful Lobotomy	영혼 깊은 뇌엽 절제술	draft	low	background goal
 Soulnumbed	영혼 마비	draft	low	condition
+Souls	영혼	draft	medium	rule
+Souls Sacrificed	희생한 영혼	draft	low	family base (align)
+Souls Sacrificed: 1	희생한 영혼: 1	draft	low	condition
+Souls Sacrificed: 2	희생한 영혼: 2	draft	low	condition
 Source	출처	draft	medium	rule
 Soured Taste	시큼해진 맛	draft	low	feature
 South Span Checkpoint	남쪽 교각 검문소	draft	low	location
@@ -6422,6 +6445,7 @@ Third Eye	제3의 눈	draft	low	family base (align)
 Third Eye: Darkvision	제3의 눈: 암시야	draft	low	feature
 Third Eye: See Invisibility	제3의 눈: 투명체 감지	draft	low	feature
 Third Mirror Image	세 번째 거울 분신	draft	medium	condition
+third party tools	서드파티 도구	draft	medium	rule
 Thirsty ward	목마른 결계	draft	low	item
 Thisobald	티소볼드	draft	low	character
 Thisobald Thorm	티소볼드 쏜	draft	low	character
@@ -6491,6 +6515,7 @@ Too Dark	너무 어두움	draft	low	rule
 Too Easy	너무 쉽군	draft	low	background goal
 Tool Proficiency	도구 숙련	draft	medium	feature
 Tools of the Trade	직업 도구	draft	low	feature
+tooltip	툴팁	draft	medium	rule
 Top of the Ladder	사다리의 꼭대기	draft	low	inspiration
 Topaz	토파즈	draft	medium	character
 Topple the Big Folk	큰 놈 쓰러뜨리기	draft	low	feature
@@ -6811,6 +6836,7 @@ Vitality Drain	활력 흡수	draft	low	condition
 Vitiligo pigmentation	백반증 색소	draft	low	rule
 Vivacious Cloak	활기찬 망토	draft	low	item
 Vlaakith	블라키스	draft	high	character
+Vlaakith's Undying Aspect	블라키스의 불멸의 형상	draft	low	condition
 Voice lines	음성 대사	draft	low	ui
 Voice of Command	명령의 목소리	draft	low	feature
 Voice of the Circle	회합의 목소리	draft	low	feature
@@ -7153,6 +7179,7 @@ Zira	지라	draft	low	character
 Zlorb	즐로브	draft	low	character
 Zoll	졸	draft	low	character
 zombie	좀비	draft	high	race
+Zombie (Animate Dead)	좀비 (망자 조종)	draft	low	creature
 Zombie Dror Ragzlin	좀비 드로르 라즐린	draft	low	creature
 Zombie Minthara	좀비 민타라	draft	medium	creature
 Zombie Wulbren	좀비 울브렌	draft	low	creature
