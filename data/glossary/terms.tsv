@@ -2752,6 +2752,7 @@ Greater Toughness	상급 강인함	draft	low	condition
 Greater Zombie	상급 좀비	draft	low	creature
 Greatness Thrust Upon Them	떠안겨진 위대함	draft	low	inspiration
 greatsword	대검	draft	high	item
+Greatsword Slash	대검 베기	draft	low	feature
 Greatswords	대검	draft	medium	item
 Green	그린	draft	low	other
 Green Bed Regeneration	녹색 침대 재생	draft	low	condition
@@ -2823,6 +2824,7 @@ Hail of Thorns	가시 우박	draft	medium	spell
 Hairy Henry	털북숭이 헨리	draft	low	character
 halberd	미늘창	draft	medium	item
 Halberd of Vigilance	경계의 미늘창	draft	low	item
+Halberd Slash	미늘창 베기	draft	low	feature
 Halberds	미늘창	draft	medium	item
 half caster	절반 시전자	draft	low	rule
 Half Plate Armour	반판금 갑옷	draft	low	item; may be 하프 플레이트 in game
@@ -2912,6 +2914,7 @@ Heartform Terror: Ceremorphosis	심장형체 공포: 세레모포시스	draft	lo
 Heartform Terror: Ceremorphosis (condition)	심장형체 공포: 세레모포시스 (상태)	draft	medium	condition
 Heartform Terror: Spider	심장형체 공포: 거미	draft	low	condition
 Heartform Terror: Wolf	심장형체 공포: 늑대	draft	low	condition
+Heartform Terror: Wolf (Viconia)	심장형체 공포: 늑대 (비코니아)	draft	low	condition
 Heartwrench	심장 비틀기	draft	low	feature
 Heat	열기	draft	medium	condition
 Heat Convergence	열기 수렴	draft	low	condition
@@ -3565,6 +3568,7 @@ Legendary Action: The Dead Wastes (condition)	전설적 행동: 죽음의 황무
 Legendary Action: Torrential Undeath (condition)	전설적 행동: 쏟아지는 언데드 (상태)	draft	low	condition
 Legendary Action: Tu''narath''s Embrace (condition)	전설적 행동: 투나라스의 포옹 (상태)	draft	low	condition
 Legendary Action: Tyrannical Branding (condition)	전설적 행동: 폭군의 낙인 (상태)	draft	low	condition
+Legendary Action: Vampiric Swarm	전설적 행동: 흡혈 무리	draft	low	feature
 Legendary Action: Vampiric Swarm (condition)	전설적 행동: 흡혈 무리 (상태)	draft	low	condition
 Legendary Action: Vengeful Playmate (condition)	전설적 행동: 복수심에 찬 놀이 친구 (상태)	draft	low	condition
 legendary actions	전설적 행동	draft	low	rule
@@ -3653,6 +3657,7 @@ List of 4th level spells	4레벨 주문 목록	draft	low	other
 List of 5th level spells	5레벨 주문 목록	draft	low	other
 List of 6th level spells	6레벨 주문 목록	draft	low	other
 List of all spells	전체 주문 목록	draft	low	other
+List of all spells (sortable)	전체 주문 목록 (정렬 가능)	draft	low	rule
 List of Arcane Trickster spells	비전 괴도 주문 목록	draft	low	other
 List of Bard spells	바드 주문 목록	draft	low	other
 List of cantrips	소마법 목록	draft	low	other
@@ -3665,6 +3670,7 @@ List of Paladin spells	팔라딘 주문 목록	draft	medium	rule
 List of Ranger spells	레인저 주문 목록	draft	low	other
 List of Ritual spells	의식 주문 목록	draft	low	other
 List of Sorcerer spells	소서러 주문 목록	draft	low	other
+List of spell saving throws	주문 내성 굴림 목록	draft	medium	rule
 List of summoned familiars	소환 패밀리어 목록	draft	low	rule
 List of Warlock spells	워락 주문 목록	draft	low	other
 List of Wizard spells	위저드 주문 목록	draft	low	other
@@ -3904,6 +3910,7 @@ Mattis	매티스	draft	medium	character
 Mattis'	매티스의	draft	low	character
 Maturity	성숙도	draft	low	rule
 Maul	대형 망치	draft	medium	item
+Maul Blow	대형 망치 강타	draft	low	feature
 max shove weight	최대 밀치기 무게	draft	low	rule
 Mayrina	메이리나	draft	medium	character
 Meat Shield	고기 방패	draft	low	inspiration
@@ -5083,6 +5090,7 @@ Ritual Component	의식 구성요소	draft	low	rule
 Ritual Dagger	의식 단검	draft	low	item
 Ritual Dagger of Shar	샤의 의식 단검	draft	low	item
 Ritual Point	의식 점수	draft	low	rule
+Ritual Sources	의식의 원천	draft	low	condition
 Ritual spells	의식 주문	draft	medium	rule
 Riverside Teahouse	강변 찻집	draft	low	location
 Rivington	리빙턴	draft	medium	location
@@ -5588,10 +5596,12 @@ Sharpshooter: Low Ground	명사수: 저지대	draft	low	feature
 Sharran	샤의 추종자	draft	low	other
 Sharran Cloister	샤의 추종자 수도원	draft	low	location
 Sharran gems	샤 추종자의 보석	draft	low	item
+Sharran Novice	샤의 추종자 수련자	draft	low	character
 Sharran Retribution	샤 신도의 응보	draft	low	condition
 Sharran Sanctuary	샤의 추종자 성소	draft	low	location
 Sharran Spider	샤의 추종자 거미	draft	low	creature
 Sharran Veil	샤의 장막	draft	low	feature
+Sharran Wolf	샤의 추종자 늑대	draft	low	character
 Sharran's Journal	샤 신도의 일지	draft	low	item
 Shatter	분쇄	draft	medium	spell
 Shatter Psionic Visage	사이오닉 환영 분쇄	draft	low	feature
@@ -5691,6 +5701,7 @@ Simultaneous turns	동시 턴	draft	low	rule
 Sina'zith	시나지스	draft	low	character
 Singing	노래	draft	low	feature
 Singing Sword: Shriek	노래하는 검: 비명	draft	low	spell
+Sinister Howl	불길한 울부짖음	draft	low	feature
 Siphoned	흡수됨	draft	low	condition
 Sir Fuzzalump	퍼잘럼프 경	draft	low	character
 Sister Anya	아냐 수녀	draft	low	character
@@ -5842,6 +5853,7 @@ Speak with Small Beasts	작은 야수와 대화	draft	low	feature
 spear	창	draft	high	item
 Spear of Night	밤의 창	draft	medium	item
 Spear of Rampant Night	만연한 밤의 창	draft	low	item
+Spear Thrust	창 찌르기	draft	low	feature
 Spears	창	draft	medium	item
 Special Iced Arsenic... Brew?	특제 얼음 비소... 양조주?	draft	low	feature
 Special properties	특수 속성	draft	medium	rule
@@ -5857,6 +5869,7 @@ spell attack	주문 공격	draft	medium	rule
 spell attack roll	주문 명중 굴림	draft	medium	rule
 spell attack roll (melee)	근접 주문 명중 굴림	draft	medium	rule
 Spell changes	주문 변경점	draft	medium	rule
+spell container	주문 보관함	draft	low	rule
 spell flag	주문 플래그	draft	low	rule
 Spell flags	주문 플래그	draft	low	rule
 Spell levels	주문 레벨	draft	high	rule
@@ -5911,7 +5924,13 @@ Spirit Guardians Aura	영혼 수호자 오라	draft	medium	condition
 Spirit of the Land	대지의 정령	draft	low	feature
 Spiritual Greataxe	영체 대형 도끼	draft	low	spell
 Spiritual Weapon	영체 무기	draft	medium	spell
+Spiritual Weapon (disambiguation)	영체 무기 (동음이의)	draft	medium	spell
 Spiritual Weapon (greataxe)	영체 무기 (대형 도끼)	draft	medium	creature
+Spiritual Weapon (greatsword)	영체 무기 (대검)	draft	medium	item
+Spiritual Weapon (halberd)	영체 무기 (미늘창)	draft	medium	item
+Spiritual Weapon (maul)	영체 무기 (대형 망치)	draft	medium	item
+Spiritual Weapon (spear)	영체 무기 (창)	draft	medium	item
+Spiritual Weapon (trident)	영체 무기 (삼지창)	draft	medium	item
 Spiritual Weapon: Greataxe	영체 무기: 대형 도끼	draft	low	spell
 Spiritual Weapon: Greatsword	영체 무기: 대검	draft	low	spell
 Spiritual Weapon: Halberd	영체 무기: 미늘창	draft	low	spell
@@ -6530,6 +6549,7 @@ Tricks of the Trade	업계의 요령	draft	low	background goal
 trident	삼지창	draft	high	item
 Trident of the Depths	심연의 삼지창	draft	low	item
 Trident of the Waves	파도의 삼지창	draft	low	item
+Trident Thrust	삼지창 찌르기	draft	low	feature
 Tridents	삼지창	draft	medium	item
 Triel	트리엘	draft	medium	location
 Triggered effect	발동 효과	draft	low	rule
