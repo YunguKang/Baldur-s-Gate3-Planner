@@ -72,6 +72,14 @@ properties: { ... }     # 인포박스 속성 (영어 원문 유지)
 3. `python3 tools/termfix.py replace "옛 표기" "새 표기" --apply`로 번역된 모든 문서에 반영한다 (조사 자동 보정, 링크 주소·코드는 건드리지 않음).
 4. `python3 tools/verify.py`로 검사한다.
 
+## 번역 배치 실행
+
+1. `python3 tools/jobs.py plan <섹션> <작업 폴더> --prompts` — 번역이 없거나 원문이 바뀐 문서를 배치(최대 7,000단어·40문서)로 묶고, 배치마다 번역 지시문(`.prompt.md`)을 만든다.
+2. `python3 tools/terms.py subset <배치>.txt <배치>.gl.tsv` — 배치에 나오는 용어만 뽑은 용어집.
+3. 번역 에이전트(Fable)가 지시문대로 `.cache/ko-staging/`에 번역하고 `verify.py`를 통과시킨 뒤, 새 용어를 `<배치>.newterms.tsv`에 적는다.
+4. `python3 tools/finish_batch.py <배치>.txt <배치>.newterms.tsv` — 용어집 병합·정렬, 누적 용어 변경 적용, 링크 텍스트 통일, 검증 통과 문서를 `data/ko/`로 옮김.
+5. 카테고리 단위로 커밋한다.
+
 ## 진행 상황 (2026-12-03 기준)
 
 영어 원문: bg3.wiki 13,329개 문서 수집 완료 (변환 13,326개, 없는 문서 3개). 분류되지 않은 문서는 11개(`unsorted/`).
