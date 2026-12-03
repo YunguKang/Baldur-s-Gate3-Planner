@@ -17,11 +17,11 @@ wiki_categories: []
 
 **Speak with Animals** commonly refers to:
 
-- [Speak with Animals](https://bg3.wiki/wiki/Speak_with_Animals), the spell that allows casters to speak with animals
+- [Speak with Animals](../spells/level-1/speak-with-animals.md), the spell that allows casters to speak with animals
 
 **Speak with Animals** may also refer to:
 
-- [Speak with Animals (cleric)](https://bg3.wiki/wiki/Speak_with_Animals_(cleric)), the channel divinity version used by [Knowledge Domain](https://bg3.wiki/wiki/Knowledge_Domain) clerics
-- [Speak with Animals (condition)](https://bg3.wiki/wiki/Speak_with_Animals_(condition)), the condition granted by the spells
-- [Wild Magic: Speak with Animals](https://bg3.wiki/wiki/Wild_Magic:_Speak_with_Animals), a random Wild Magic effect that temporarily grants the condition
-- [Potion of Animal Speaking](https://bg3.wiki/wiki/Potion_of_Animal_Speaking), a similarly named potion that also provides the condition
+- [Speak with Animals (cleric)](../features/actions/speak-with-animals-cleric.md), the channel divinity version used by [Knowledge Domain](../classes/subclasses/knowledge-domain.md) clerics
+- [Speak with Animals (condition)](../conditions/speak-with-animals-condition.md), the condition granted by the spells
+- [Wild Magic: Speak with Animals](../features/actions/wild-magic-speak-with-animals.md), a random Wild Magic effect that temporarily grants the condition
+- [Potion of Animal Speaking](../items/consumables/potion-of-animal-speaking.md), a similarly named potion that also provides the condition

@@ -17,30 +17,30 @@ wiki_categories: []
 
 **Poison** may refer to:
 
-- [Poison](https://bg3.wiki/wiki/Poison), the damage type
+- [Poison](../core-rules/damage-types/poison.md), the damage type
 
 ## Areas
 
-- [Poison Cloud](https://bg3.wiki/wiki/Poison_Cloud)
+- [Poison Cloud](../core-rules/surfaces/poison-cloud.md)
 
 ## Spells and actions
 
-- [Poison Mist](https://bg3.wiki/wiki/Poison_Mist)
-- [Poison Spray](https://bg3.wiki/wiki/Poison_Spray)
+- [Poison Mist](../features/actions/poison-mist.md)
+- [Poison Spray](../spells/level-0/poison-spray.md)
 
 ## Items
 
-- [Basic Poison](https://bg3.wiki/wiki/Basic_Poison)
-- [Elixir of Poison Resistance](https://bg3.wiki/wiki/Elixir_of_Poison_Resistance)
-- [Poisoner's Gloves](https://bg3.wiki/wiki/Poisoner%27s_Gloves)
-- [Poisoner's Ring](https://bg3.wiki/wiki/Poisoner%27s_Ring)
-- [Poisoner's Robe](https://bg3.wiki/wiki/Poisoner%27s_Robe)
+- [Basic Poison](../items/consumables/basic-poison.md)
+- [Elixir of Poison Resistance](../items/consumables/elixir-of-poison-resistance.md)
+- [Poisoner's Gloves](../equipment/handwear/poisoners-gloves.md)
+- [Poisoner's Ring](../equipment/rings/poisoners-ring.md)
+- [Poisoner's Robe](../equipment/armour/poisoners-robe.md)
 
 ## Conditions
 
-- [Poison Resistance](https://bg3.wiki/wiki/Poison_Resistance)
-- [Poisoned](https://bg3.wiki/wiki/Poisoned)
+- [Poison Resistance](../conditions/poison-resistance.md)
+- [Poisoned](../conditions/poisoned.md)
 
 ## Note
 
-- For the consumable poisons, see [Coatings](https://bg3.wiki/wiki/Coatings).
+- For the consumable poisons, see [Coatings](../items/consumables/coatings.md).

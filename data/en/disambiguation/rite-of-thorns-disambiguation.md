@@ -17,5 +17,5 @@ wiki_categories: []
 
 **Rite of Thorns** may refer to:
 
-- [Rite of Thorns (ritual)](https://bg3.wiki/wiki/Rite_of_Thorns_(ritual))
-- [Rite of Thorns (scroll)](https://bg3.wiki/wiki/Rite_of_Thorns_(scroll))
+- [Rite of Thorns (ritual)](../lore/rite-of-thorns-ritual.md)
+- [Rite of Thorns (scroll)](../items/books/rite-of-thorns-scroll.md)

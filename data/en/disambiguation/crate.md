@@ -15,17 +15,17 @@ wiki_categories: []
 |  | This is a disambiguation page, which links to ambiguously named articles. If you were brought here by a link in an article, consider editing it to direct towards the intended page instead. |
 |---|---|
 
-**Crate** may refer to the following [Container](https://bg3.wiki/wiki/Containers) types:
+**Crate** may refer to the following [Container](../items/other/containers.md) types:
 
-- [Crate](https://bg3.wiki/wiki/Crate_(open))
-- [Open Crate](https://bg3.wiki/wiki/Open_Crate)
-- [Metal Crate](https://bg3.wiki/wiki/Metal_Crate)
-- [Wooden Crate](https://bg3.wiki/wiki/Wooden_Crate_(regular))
-- [Wooden Crate (Emerald Enclave)](https://bg3.wiki/wiki/Wooden_Crate_(Emerald_Enclave))
-- [Wooden Crate (Zhentarim)](https://bg3.wiki/wiki/Wooden_Crate_(Zhentarim))
+- [Crate](../items/other/crate-open.md)
+- [Open Crate](../items/other/open-crate.md)
+- [Metal Crate](../items/other/metal-crate.md)
+- [Wooden Crate](../items/other/wooden-crate-regular.md)
+- [Wooden Crate (Emerald Enclave)](../items/other/wooden-crate-emerald-enclave.md)
+- [Wooden Crate (Zhentarim)](../items/other/wooden-crate-zhentarim.md)
 
 See also:
 
-- [Cormyte Shipment Box](https://bg3.wiki/wiki/Cormyte_Shipment_Box)
-- [Thayan Shipment Box](https://bg3.wiki/wiki/Thayan_Shipment_Box)
-- The trunk [disambiguation](https://bg3.wiki/wiki/Trunk) page
+- [Cormyte Shipment Box](../items/other/cormyte-shipment-box.md)
+- [Thayan Shipment Box](../items/other/thayan-shipment-box.md)
+- The trunk [disambiguation](trunk.md) page

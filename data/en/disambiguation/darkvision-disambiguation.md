@@ -17,12 +17,12 @@ wiki_categories: []
 
 **Darkvision** commonly refers to:
 
-- [Darkvision](https://bg3.wiki/wiki/Darkvision), the passive feature found on many creatures
+- [Darkvision](../features/passive/darkvision.md), the passive feature found on many creatures
 
 **Darkvision** may also refer to:
 
-- [Darkvision (spell)](https://bg3.wiki/wiki/Darkvision_(spell)), the 2nd level spell
-- [Darkvision (condition)](https://bg3.wiki/wiki/Darkvision_(condition)), the condition granted by the spell
-- [Darkvision (Third Eye)](https://bg3.wiki/wiki/Darkvision_(Third_Eye)), the condition granted by the Third Eye: Darkvision class action
-- [Shadow Arts: Darkvision](https://bg3.wiki/wiki/Shadow_Arts:_Darkvision), the [Way of Shadow](https://bg3.wiki/wiki/Way_of_Shadow) monk class action
-- [Third Eye: Darkvision](https://bg3.wiki/wiki/Third_Eye:_Darkvision), the [Divination](https://bg3.wiki/wiki/Divination) wizard class action
+- [Darkvision (spell)](../spells/level-2/darkvision-spell.md), the 2nd level spell
+- [Darkvision (condition)](../conditions/darkvision-condition.md), the condition granted by the spell
+- [Darkvision (Third Eye)](../conditions/darkvision-third-eye.md), the condition granted by the Third Eye: Darkvision class action
+- [Shadow Arts: Darkvision](../features/actions/shadow-arts-darkvision.md), the [Way of Shadow](../classes/subclasses/way-of-shadow.md) monk class action
+- [Third Eye: Darkvision](../features/actions/third-eye-darkvision.md), the [Divination](../lists/divination.md) wizard class action

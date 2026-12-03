@@ -17,16 +17,16 @@ wiki_categories: []
 
 **See Invisibility** commonly refers to:
 
-- [See Invisibility](https://bg3.wiki/wiki/See_Invisibility), the level 2 divination spell
+- [See Invisibility](../spells/level-2/see-invisibility.md), the level 2 divination spell
 
 **See Invisibility** might refer to:
 
-- [See Invisibility](https://bg3.wiki/wiki/See_Invisibility_(class_action)), the level 6 Illusion School Wizard class action
-- [Third Eye: See Invisibility](https://bg3.wiki/wiki/Third_Eye:_See_Invisibility), the level 10 Divination School Wizard class action
-- [See Invisibility (condition)](https://bg3.wiki/wiki/See_Invisibility_(condition)), the condition
-- [See Invisibility (condition, elixir)](https://bg3.wiki/wiki/See_Invisibility_(condition,_elixir)), the condition granted by the elixir
+- [See Invisibility](../features/actions/see-invisibility-class-action.md), the level 6 Illusion School Wizard class action
+- [Third Eye: See Invisibility](../features/actions/third-eye-see-invisibility.md), the level 10 Divination School Wizard class action
+- [See Invisibility (condition)](../conditions/see-invisibility-condition.md), the condition
+- [See Invisibility (condition, elixir)](../conditions/see-invisibility-condition-elixir.md), the condition granted by the elixir
 
 ## See also
 
-- [Revealed](https://bg3.wiki/wiki/Revealed), the condition applied to creatures that are revealed by See Invisibility actions
-- [Seeker Matrix](https://bg3.wiki/wiki/Seeker_Matrix), an action equivalent to See Invisibility used by [Steel Watchers](https://bg3.wiki/wiki/Steel_Watcher)
+- [Revealed](../conditions/revealed.md), the condition applied to creatures that are revealed by See Invisibility actions
+- [Seeker Matrix](../features/actions/seeker-matrix.md), an action equivalent to See Invisibility used by [Steel Watchers](../races/steel-watcher.md)

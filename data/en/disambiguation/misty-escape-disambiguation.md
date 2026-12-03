@@ -17,10 +17,10 @@ wiki_categories: []
 
 **Misty Escape** commonly refers to:
 
-- [Misty Escape](https://bg3.wiki/wiki/Misty_Escape), the reaction used by Archey warlocks to turn invisible after taking damage
+- [Misty Escape](../features/passive/misty-escape.md), the reaction used by Archey warlocks to turn invisible after taking damage
 
 **Misty Escape** may also refer to:
 
-- [Misty Escape](https://bg3.wiki/wiki/Misty_Escape_(Cazador_Szarr)), a bonus action that lets Cazador become temporarily immune to physical damage
-- [Misty Escape](https://bg3.wiki/wiki/Misty_Escape_(Vampire_Ascendant)), a bonus action that lets ascended Astarion become temporarily immune to physical damage
-- [Potent Misty Escape](https://bg3.wiki/wiki/Potent_Misty_Escape), a tactician only upgrade for Cazador that lets him also deal necrotic damage when he transforms
+- [Misty Escape](../features/actions/misty-escape-cazador-szarr.md), a bonus action that lets Cazador become temporarily immune to physical damage
+- [Misty Escape](../features/actions/misty-escape-vampire-ascendant.md), a bonus action that lets ascended Astarion become temporarily immune to physical damage
+- [Potent Misty Escape](../features/actions/potent-misty-escape.md), a tactician only upgrade for Cazador that lets him also deal necrotic damage when he transforms

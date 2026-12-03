@@ -17,11 +17,11 @@ wiki_categories: []
 
 **Insect Plague** commonly refers to:
 
-- [Insect Plague](https://bg3.wiki/wiki/Insect_Plague), the main spell
+- [Insect Plague](../spells/level-5/insect-plague.md), the main spell
 
 **Insect Plague** may also refer to:
 
-- [Ethel's Insect Plague](https://bg3.wiki/wiki/Ethel%27s_Insect_Plague), a unique variant of the spell used by [Ethel](https://bg3.wiki/wiki/Ethel)
-- [Insect Plague (area)](https://bg3.wiki/wiki/Insect_Plague_(area)), the area created by the spell
-- [Insect Plague (aura)](https://bg3.wiki/wiki/Insect_Plague_(aura)), the aura applied inside the area
-- [Insect Plague (condition)](https://bg3.wiki/wiki/Insect_Plague_(condition)), the damaging, debilitating condition applied to creatures inside the area
+- [Ethel's Insect Plague](../spells/level-5/ethels-insect-plague.md), a unique variant of the spell used by [Ethel](https://bg3.wiki/wiki/Ethel)
+- [Insect Plague (area)](../spells/areas/insect-plague-area.md), the area created by the spell
+- [Insect Plague (aura)](../conditions/insect-plague-aura.md), the aura applied inside the area
+- [Insect Plague (condition)](../conditions/insect-plague-condition.md), the damaging, debilitating condition applied to creatures inside the area

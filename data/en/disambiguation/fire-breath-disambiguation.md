@@ -17,7 +17,7 @@ wiki_categories: []
 
 **Fire Breath** may refer to:
 
-- [Fire Breath](https://bg3.wiki/wiki/Fire_Breath_(Dragons)), a class action used by red dragons
-- [Fire Breath](https://bg3.wiki/wiki/Fire_Breath_(Cone)), a racial class action used by Gold and Red Dragonborn
-- [Fire Breath](https://bg3.wiki/wiki/Fire_Breath_(Line)), a racial class action used by Brass Dragonborn
-- [Fire Breath](https://bg3.wiki/wiki/Fire_Breath_(Magma_Mephit)), a class action used by Magma Mephits
+- [Fire Breath](../features/actions/fire-breath-dragons.md), a class action used by red dragons
+- [Fire Breath](../features/actions/fire-breath-cone.md), a racial class action used by Gold and Red Dragonborn
+- [Fire Breath](../features/actions/fire-breath-line.md), a racial class action used by Brass Dragonborn
+- [Fire Breath](../features/actions/fire-breath-magma-mephit.md), a class action used by Magma Mephits

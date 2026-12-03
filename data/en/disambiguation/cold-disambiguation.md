@@ -17,32 +17,32 @@ wiki_categories: []
 
 **Cold** may refer to:
 
-- [Cold](https://bg3.wiki/wiki/Cold), the damage type
+- [Cold](../core-rules/damage-types/cold.md), the damage type
 
 ## Creatures
 
-- [Cold Hallucination](https://bg3.wiki/wiki/Cold_Hallucination_(creature))
+- [Cold Hallucination](../creatures/cold-hallucination-creature.md)
 
 ## Spells and actions
 
-- [Cold Embrace](https://bg3.wiki/wiki/Cold_Embrace)
-- [Cone of Cold](https://bg3.wiki/wiki/Cone_of_Cold)
+- [Cold Embrace](../features/actions/cold-embrace.md)
+- [Cone of Cold](../spells/level-5/cone-of-cold.md)
 
 ## Items
 
-- [Cold Snap](https://bg3.wiki/wiki/Cold_Snap)
-- [Coldbrim Hat](https://bg3.wiki/wiki/Coldbrim_Hat)
-- [Elixir of Cold Resistance](https://bg3.wiki/wiki/Elixir_of_Cold_Resistance)
+- [Cold Snap](../equipment/weapons/cold-snap.md)
+- [Coldbrim Hat](../equipment/headwear/coldbrim-hat.md)
+- [Elixir of Cold Resistance](../items/consumables/elixir-of-cold-resistance.md)
 
 ## Conditions
 
-- [Cold Brew](https://bg3.wiki/wiki/Cold_Brew)
-- [Cold Infusion](https://bg3.wiki/wiki/Cold_Infusion)
-- [Cold Reflux](https://bg3.wiki/wiki/Cold_Reflux)
-- [Cold Resistance](https://bg3.wiki/wiki/Cold_Resistance)
-- [Cold Resistance Aura](https://bg3.wiki/wiki/Cold_Resistance_Aura)
+- [Cold Brew](../conditions/cold-brew.md)
+- [Cold Infusion](../conditions/cold-infusion.md)
+- [Cold Reflux](../conditions/cold-reflux.md)
+- [Cold Resistance](../conditions/cold-resistance.md)
+- [Cold Resistance Aura](../conditions/cold-resistance-aura.md)
 
 ## Passives
 
-- [Coldbrim Chill](https://bg3.wiki/wiki/Coldbrim_Chill)
-- [Dreamlike Aura: Cold](https://bg3.wiki/wiki/Dreamlike_Aura:_Cold)
+- [Coldbrim Chill](../features/passive/coldbrim-chill.md)
+- [Dreamlike Aura: Cold](../features/passive/dreamlike-aura-cold.md)

@@ -15,16 +15,16 @@ wiki_categories: []
 |  | This is a disambiguation page, which links to ambiguously named articles. If you were brought here by a link in an article, consider editing it to direct towards the intended page instead. |
 |---|---|
 
-**Animate Dead** is a family of [necromancy](https://bg3.wiki/wiki/Necromancy) spells.
+**Animate Dead** is a family of [necromancy](../lists/necromancy.md) spells.
 
-- [Animate Dead](https://bg3.wiki/wiki/Animate_Dead) - The container spell which allows the caster to choose a type of undead to reanimate
-  - [Animate Dead: Skeleton](https://bg3.wiki/wiki/Animate_Dead:_Skeleton) - Level 3 variant which reanimates one [Skeleton](https://bg3.wiki/wiki/Skeleton_(Animate_Dead))
-  - [Animate Dead: Zombie](https://bg3.wiki/wiki/Animate_Dead:_Zombie) - Level 3 variant which reanimates one [Zombie](https://bg3.wiki/wiki/Zombie_(Animate_Dead))
-  - [Animate Dead: Skeleton Squad](https://bg3.wiki/wiki/Animate_Dead:_Skeleton_Squad) - Level 4 variant which reanimates three [Skeletons](https://bg3.wiki/wiki/Skeleton_(Animate_Dead))
-  - [Animate Dead: Zombie Battalion](https://bg3.wiki/wiki/Animate_Dead:_Zombie_Battalion)- Level 4 variant which reanimates three [Zombies](https://bg3.wiki/wiki/Zombie_(Animate_Dead))
-  - [Animate Dead: Ghoul](https://bg3.wiki/wiki/Animate_Dead:_Ghoul) - Level 5 variant which reanimates one [Ghoul](https://bg3.wiki/wiki/Ghoul_(Animate_Dead))
-  - [Animate Dead: Flying Ghoul](https://bg3.wiki/wiki/Animate_Dead:_Flying_Ghoul) - Level 5 variant which reanimates one [Flying Ghoul](https://bg3.wiki/wiki/Flying_Ghoul_(creature))
-  - [Animate Dead: Ghoul Pack](https://bg3.wiki/wiki/Animate_Dead:_Ghoul_Pack) - Level 6 variant which reanimates three [Ghouls](https://bg3.wiki/wiki/Ghoul_(Animate_Dead))
-  - [Animate Dead: Flying Ghoul Flock](https://bg3.wiki/wiki/Animate_Dead:_Flying_Ghoul_Flock) - Level 6 variant which reanimates three [Flying Ghouls](https://bg3.wiki/wiki/Flying_Ghoul_(creature))
-- [Animate Dead](https://bg3.wiki/wiki/Animate_Dead_(Balthazar)) - A special variant used by [Balthazar](https://bg3.wiki/wiki/Balthazar)
-- [Animate Dead](https://bg3.wiki/wiki/Animate_Dead_(Gekh_Coal)) - A special variant used by [Gekh Coal](https://bg3.wiki/wiki/Gekh_Coal)
+- [Animate Dead](../spells/level-3/animate-dead.md) - The container spell which allows the caster to choose a type of undead to reanimate
+  - [Animate Dead: Skeleton](../spells/level-3/animate-dead-skeleton.md) - Level 3 variant which reanimates one [Skeleton](../creatures/skeleton-animate-dead.md)
+  - [Animate Dead: Zombie](../spells/level-3/animate-dead-zombie.md) - Level 3 variant which reanimates one [Zombie](../creatures/zombie-animate-dead.md)
+  - [Animate Dead: Skeleton Squad](../spells/level-4/animate-dead-skeleton-squad.md) - Level 4 variant which reanimates three [Skeletons](../creatures/skeleton-animate-dead.md)
+  - [Animate Dead: Zombie Battalion](../spells/level-4/animate-dead-zombie-battalion.md)- Level 4 variant which reanimates three [Zombies](../creatures/zombie-animate-dead.md)
+  - [Animate Dead: Ghoul](../spells/level-5/animate-dead-ghoul.md) - Level 5 variant which reanimates one [Ghoul](../creatures/ghoul-animate-dead.md)
+  - [Animate Dead: Flying Ghoul](../spells/level-5/animate-dead-flying-ghoul.md) - Level 5 variant which reanimates one [Flying Ghoul](../creatures/flying-ghoul-creature.md)
+  - [Animate Dead: Ghoul Pack](../spells/level-6/animate-dead-ghoul-pack.md) - Level 6 variant which reanimates three [Ghouls](../creatures/ghoul-animate-dead.md)
+  - [Animate Dead: Flying Ghoul Flock](../spells/level-6/animate-dead-flying-ghoul-flock.md) - Level 6 variant which reanimates three [Flying Ghouls](../creatures/flying-ghoul-creature.md)
+- [Animate Dead](../spells/level-6/animate-dead-balthazar.md) - A special variant used by [Balthazar](../creatures/balthazar.md)
+- [Animate Dead](../spells/level-4/animate-dead-gekh-coal.md) - A special variant used by [Gekh Coal](../creatures/gekh-coal.md)

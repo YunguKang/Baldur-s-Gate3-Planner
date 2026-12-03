@@ -17,34 +17,34 @@ wiki_categories: []
 
 **Thunder** may refer to:
 
-- [Thunder](https://bg3.wiki/wiki/Thunder), the damage type
+- [Thunder](../core-rules/damage-types/thunder.md), the damage type
 
 ## Characters
 
-- [Thunder (Flaming Fist)](https://bg3.wiki/wiki/Thunder_(Flaming_Fist))
+- [Thunder (Flaming Fist)](../creatures/thunder-flaming-fist.md)
 
 ## Spells and actions
 
-- [Chromatic Orb: Thunder](https://bg3.wiki/wiki/Chromatic_Orb:_Thunder)
-- [Divine Strike: Thunder (Melee)](https://bg3.wiki/wiki/Divine_Strike:_Thunder_(Melee))
-- [Divine Strike: Thunder (Ranged)](https://bg3.wiki/wiki/Divine_Strike:_Thunder_(Ranged))
-- [Fist of Four Thunders](https://bg3.wiki/wiki/Fist_of_Four_Thunders)
-- [Thunderous Smite](https://bg3.wiki/wiki/Thunderous_Smite)
-- [Thunderwave](https://bg3.wiki/wiki/Thunderwave)
+- [Chromatic Orb: Thunder](../spells/level-1/chromatic-orb-thunder.md)
+- [Divine Strike: Thunder (Melee)](../features/actions/divine-strike-thunder-melee.md)
+- [Divine Strike: Thunder (Ranged)](../features/actions/divine-strike-thunder-ranged.md)
+- [Fist of Four Thunders](../features/actions/fist-of-four-thunders.md)
+- [Thunderous Smite](../spells/level-1/thunderous-smite.md)
+- [Thunderwave](../spells/level-1/thunderwave.md)
 
 ## Items
 
-- [Elixir of Thunder Resistance](https://bg3.wiki/wiki/Elixir_of_Thunder_Resistance)
-- [Thunderpalm Strikers](https://bg3.wiki/wiki/Thunderpalm_Strikers)
-- [Thunderskin Cloak](https://bg3.wiki/wiki/Thunderskin_Cloak)
+- [Elixir of Thunder Resistance](../items/consumables/elixir-of-thunder-resistance.md)
+- [Thunderpalm Strikers](../equipment/handwear/thunderpalm-strikers.md)
+- [Thunderskin Cloak](../equipment/cloaks/thunderskin-cloak.md)
 
 ## Conditions
 
-- [Thunder Infusion](https://bg3.wiki/wiki/Thunder_Infusion)
-- [Thunder Resistance](https://bg3.wiki/wiki/Thunder_Resistance)
+- [Thunder Infusion](../conditions/thunder-infusion.md)
+- [Thunder Resistance](../conditions/thunder-resistance.md)
 
 ## Passives
 
-- [Thunderous Conversion](https://bg3.wiki/wiki/Thunderous_Conversion)
-- [Thunderbolt Strike](https://bg3.wiki/wiki/Thunderbolt_Strike)
-- [Wrath of the Storm: Thunder](https://bg3.wiki/wiki/Wrath_of_the_Storm:_Thunder)
+- [Thunderous Conversion](../features/passive/thunderous-conversion.md)
+- [Thunderbolt Strike](../features/passive/thunderbolt-strike.md)
+- [Wrath of the Storm: Thunder](../features/actions/wrath-of-the-storm-thunder.md)

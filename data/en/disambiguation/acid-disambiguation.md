@@ -17,19 +17,19 @@ wiki_categories: []
 
 **Acid** may refer to:
 
-- [Acid](https://bg3.wiki/wiki/Acid), the damage type
-- [Acid](https://bg3.wiki/wiki/Acid_(condition)), the condition
-- [Acid](https://bg3.wiki/wiki/Acid_(surface)), the surface
+- [Acid](../core-rules/damage-types/acid.md), the damage type
+- [Acid](../conditions/acid-condition.md), the condition
+- [Acid](../core-rules/surfaces/acid-surface.md), the surface
 
 ## Spells and actions
 
-- [Acid Breath](https://bg3.wiki/wiki/Acid_Breath), the Black and Copper Dragonborn racial action
-- [Acid Splash](https://bg3.wiki/wiki/Acid_Splash), the Conjuration school cantrip
-- [Acidic Regurgitation](https://bg3.wiki/wiki/Acidic_Regurgitation), the class action used by Thisobald Thorm
-- [Melf's Acid Arrow](https://bg3.wiki/wiki/Melf%27s_Acid_Arrow), the level 2 Evocation spell
+- [Acid Breath](../features/actions/acid-breath.md), the Black and Copper Dragonborn racial action
+- [Acid Splash](../spells/level-0/acid-splash.md), the Conjuration school cantrip
+- [Acidic Regurgitation](../features/actions/acidic-regurgitation.md), the class action used by Thisobald Thorm
+- [Melf's Acid Arrow](../spells/level-2/melfs-acid-arrow.md), the level 2 Evocation spell
 
 ## Items
 
-- [Acid Barrel](https://bg3.wiki/wiki/Acid_Barrel)
-- [Acid Vial](https://bg3.wiki/wiki/Acid_Vial)
-- [Arrow of Acid](https://bg3.wiki/wiki/Arrow_of_Acid)
+- [Acid Barrel](../items/consumables/acid-barrel.md)
+- [Acid Vial](../items/consumables/acid-vial.md)
+- [Arrow of Acid](../items/consumables/arrow-of-acid.md)

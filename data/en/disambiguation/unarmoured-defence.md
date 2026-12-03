@@ -17,5 +17,5 @@ wiki_categories: []
 
 **Unarmoured Defence** is a class feature for different classes:
 
-- [Unarmoured Defence (barbarian)](https://bg3.wiki/wiki/Unarmoured_Defence_(barbarian)), the version available to barbarian classes
-- [Unarmoured Defence (monk)](https://bg3.wiki/wiki/Unarmoured_Defence_(monk)), the version available to monk classes
+- [Unarmoured Defence (barbarian)](../features/passive/unarmoured-defence-barbarian.md), the version available to barbarian classes
+- [Unarmoured Defence (monk)](../features/passive/unarmoured-defence-monk.md), the version available to monk classes

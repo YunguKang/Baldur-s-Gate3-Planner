@@ -15,7 +15,7 @@ wiki_categories: []
 |  | This is a disambiguation page, which links to ambiguously named articles. If you were brought here by a link in an article, consider editing it to direct towards the intended page instead. |
 |---|---|
 
-**Adamantine** is a rare metal known for its unrivaled hardness, and appears in the game as the item [Adamantine Slag](https://bg3.wiki/wiki/Adamantine_Slag). The location [Adamantine Forge](../locations/adamantine-forge-location.md) is named after this metal, as is the [similarly named quest](https://bg3.wiki/wiki/Adamantine_Forge_(quest)), which involves the creation of [adamantine equipment](https://bg3.wiki/wiki/Adamantine_set), albeit using [Mithral Ore](https://bg3.wiki/wiki/Mithral_Ore):
+**Adamantine** is a rare metal known for its unrivaled hardness, and appears in the game as the item [Adamantine Slag](../items/other/adamantine-slag.md). The location [Adamantine Forge](../locations/adamantine-forge-location.md) is named after this metal, as is the [similarly named quest](../quests/adamantine-forge-quest.md), which involves the creation of [adamantine equipment](../equipment/sets/adamantine-set.md), albeit using [Mithral Ore](../items/consumables/mithral-ore.md):
 
 - [Adamantine Longsword](../equipment/weapons/adamantine-longsword.md)
 - [Adamantine Mace](../equipment/weapons/adamantine-mace.md)

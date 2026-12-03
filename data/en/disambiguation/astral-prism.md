@@ -17,5 +17,5 @@ wiki_categories: []
 
 **Astral Prism** may refer to:
 
-- [Astral Plane](https://bg3.wiki/wiki/Astral_Plane), a location within the Astral Prism
-- [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact), an item also known as the Astral Prism
+- [Astral Plane](../locations/astral-plane.md), a location within the Astral Prism
+- [Mysterious Artefact](../items/other/mysterious-artefact.md), an item also known as the Astral Prism

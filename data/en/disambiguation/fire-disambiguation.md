@@ -17,43 +17,43 @@ wiki_categories: []
 
 **Fire** may refer to:
 
-- [Fire](https://bg3.wiki/wiki/Fire), the damage type
-- [Fire](https://bg3.wiki/wiki/Fire_(surface)), the surface created by inflammatory spells/items
+- [Fire](../core-rules/damage-types/fire.md), the damage type
+- [Fire](../core-rules/surfaces/fire-surface.md), the surface created by inflammatory spells/items
 
 ## Spells and actions
 
-- [Chromatic Orb: Fire](https://bg3.wiki/wiki/Chromatic_Orb:_Fire)
-- [Draconic Elemental Weapon: Fire](https://bg3.wiki/wiki/Draconic_Elemental_Weapon:_Fire)
-- [Elemental Weapon: Fire](https://bg3.wiki/wiki/Elemental_Weapon:_Fire)
-- [Faerie Fire](https://bg3.wiki/wiki/Faerie_Fire)
-- [Fangs of the Fire Snake](https://bg3.wiki/wiki/Fangs_of_the_Fire_Snake)
-- [Fiery Bolt](https://bg3.wiki/wiki/Fiery_Bolt)
-- [Fire Bolt](https://bg3.wiki/wiki/Fire_Bolt)
-- [Fire Breath (Cone)](https://bg3.wiki/wiki/Fire_Breath_(Cone))
-- [Fire Breath (Dragons)](https://bg3.wiki/wiki/Fire_Breath_(Dragons))
-- [Fire Breath (Line)](https://bg3.wiki/wiki/Fire_Breath_(Line))
-- [Fire Shield](https://bg3.wiki/wiki/Fire_Shield)
-- [Fire Shield: Warm](https://bg3.wiki/wiki/Fire_Shield:_Warm)
-- [Fire Shield: Chill](https://bg3.wiki/wiki/Fire_Shield:_Chill)
-- [Fireball](https://bg3.wiki/wiki/Fireball)
-- [Firebolt?](https://bg3.wiki/wiki/Firebolt%3F)
-- [Glyph of Warding: Fire](https://bg3.wiki/wiki/Glyph_of_Warding:_Fire)
-- [Rays of Fire](https://bg3.wiki/wiki/Rays_of_Fire)
-- [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire)
+- [Chromatic Orb: Fire](../spells/level-1/chromatic-orb-fire.md)
+- [Draconic Elemental Weapon: Fire](../spells/level-3/draconic-elemental-weapon-fire.md)
+- [Elemental Weapon: Fire](../spells/level-3/elemental-weapon-fire.md)
+- [Faerie Fire](../spells/level-1/faerie-fire.md)
+- [Fangs of the Fire Snake](../features/actions/fangs-of-the-fire-snake.md)
+- [Fiery Bolt](../spells/level-0/fiery-bolt.md)
+- [Fire Bolt](../spells/level-0/fire-bolt.md)
+- [Fire Breath (Cone)](../features/actions/fire-breath-cone.md)
+- [Fire Breath (Dragons)](../features/actions/fire-breath-dragons.md)
+- [Fire Breath (Line)](../features/actions/fire-breath-line.md)
+- [Fire Shield](../spells/level-4/fire-shield.md)
+- [Fire Shield: Warm](../spells/level-4/fire-shield-warm.md)
+- [Fire Shield: Chill](../spells/level-4/fire-shield-chill.md)
+- [Fireball](../spells/level-3/fireball.md)
+- [Firebolt?](../spells/level-0/firebolt.md)
+- [Glyph of Warding: Fire](../spells/level-3/glyph-of-warding-fire.md)
+- [Rays of Fire](../spells/level-2/rays-of-fire.md)
+- [Wall of Fire](../spells/level-4/wall-of-fire.md)
 
 ## Items
 
-- [Alchemist's Fire](https://bg3.wiki/wiki/Alchemist%27s_Fire)
-- [Circlet of Fire](https://bg3.wiki/wiki/Circlet_of_Fire)
-- [Elixir of Fire Resistance](https://bg3.wiki/wiki/Elixir_of_Fire_Resistance)
-- [Fireheart](https://bg3.wiki/wiki/Fireheart)
-- [Hat of Fire Acuity](https://bg3.wiki/wiki/Hat_of_Fire_Acuity)
+- [Alchemist's Fire](../items/consumables/alchemists-fire.md)
+- [Circlet of Fire](../equipment/headwear/circlet-of-fire.md)
+- [Elixir of Fire Resistance](../items/consumables/elixir-of-fire-resistance.md)
+- [Fireheart](../equipment/amulets/fireheart.md)
+- [Hat of Fire Acuity](../equipment/headwear/hat-of-fire-acuity.md)
 
 ## Surface
 
-- [Holy Fire](https://bg3.wiki/wiki/Holy_Fire)
+- [Holy Fire](../core-rules/surfaces/holy-fire.md)
 
 ## Creatures
 
-- [Fire Elemental](https://bg3.wiki/wiki/Fire_Elemental)
-- [Fire Myrmidon](https://bg3.wiki/wiki/Fire_Myrmidon)
+- [Fire Elemental](../creatures/fire-elemental.md)
+- [Fire Myrmidon](../creatures/fire-myrmidon.md)

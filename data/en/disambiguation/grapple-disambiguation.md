@@ -17,10 +17,10 @@ wiki_categories: []
 
 The term **Grapple** may refer to the following:
 
-- The D&D 5e mechanic which is not broadly implemented in Baldur's Gate 3. See also [D&D 5e rule changes](https://bg3.wiki/wiki/D%26D_5e_rule_changes). A few creatures retain actions based on this mechanic.
-- [Grapple (Tentacle)](https://bg3.wiki/wiki/Grapple_(Tentacle)) – The Grapple action used by [Tentacles](https://bg3.wiki/wiki/Tentacle).
-  - [Grappled (Tentacle)](https://bg3.wiki/wiki/Grappled_(Tentacle)) – The Grappled condition applied by Tentacles when Grappling with the above action.
-- [Grapple (Shadow Creeper)](https://bg3.wiki/wiki/Grapple_(Shadow_Creeper)) – The Grapple action used by [Shadow Creepers](https://bg3.wiki/wiki/Shadow_Creeper).
-  - [Grappled (Shadow Creeper)](https://bg3.wiki/wiki/Grappled_(Shadow_Creeper)) – The Grappled condition applied by Shadow Creepers when Grappling with the above action.
-- [Grappling](https://bg3.wiki/wiki/Grappling) – The condition applied to the Grappling creature
-- [Grappled](https://bg3.wiki/wiki/Grappled) – An unimplemented Grappled condition
+- The D&D 5e mechanic which is not broadly implemented in Baldur's Gate 3. See also [D&D 5e rule changes](../core-rules/d-and-d-5e-rule-changes.md). A few creatures retain actions based on this mechanic.
+- [Grapple (Tentacle)](../features/actions/grapple-tentacle.md) – The Grapple action used by [Tentacles](../creatures/tentacle.md).
+  - [Grappled (Tentacle)](../conditions/grappled-tentacle.md) – The Grappled condition applied by Tentacles when Grappling with the above action.
+- [Grapple (Shadow Creeper)](../features/actions/grapple-shadow-creeper.md) – The Grapple action used by [Shadow Creepers](../creatures/shadow-creeper.md).
+  - [Grappled (Shadow Creeper)](../conditions/grappled-shadow-creeper.md) – The Grappled condition applied by Shadow Creepers when Grappling with the above action.
+- [Grappling](../conditions/grappling.md) – The condition applied to the Grappling creature
+- [Grappled](../conditions/grappled.md) – An unimplemented Grappled condition

@@ -17,30 +17,30 @@ wiki_categories: []
 
 **Necrotic** may refer to:
 
-- [Necrotic](https://bg3.wiki/wiki/Necrotic), the damage type
+- [Necrotic](../core-rules/damage-types/necrotic.md), the damage type
 
 ## Creatures
 
-- [Necrotic Rat](https://bg3.wiki/wiki/Necrotic_Rat)
+- [Necrotic Rat](../creatures/necrotic-rat.md)
 
 ## Locations
 
-- [Necrotic Laboratory](https://bg3.wiki/wiki/Necrotic_Laboratory)
+- [Necrotic Laboratory](../locations/necrotic-laboratory.md)
 
 ## Spells and actions
 
-- [Necrotic Bite](https://bg3.wiki/wiki/Necrotic_Bite)
-- [Necrotic Claws](https://bg3.wiki/wiki/Necrotic_Claws)
-- [Necrotic Claws (Shadow)](https://bg3.wiki/wiki/Necrotic_Claws_(Shadow))
+- [Necrotic Bite](../features/actions/necrotic-bite.md)
+- [Necrotic Claws](../features/passive/necrotic-claws.md)
+- [Necrotic Claws (Shadow)](../features/actions/necrotic-claws-shadow.md)
 
 ## Items
 
-- [Elixir of Necrotic Resistance](https://bg3.wiki/wiki/Elixir_of_Necrotic_Resistance)
-- [Necrotic Laboratory Spare Key](https://bg3.wiki/wiki/Necrotic_Laboratory_Spare_Key)
+- [Elixir of Necrotic Resistance](../items/consumables/elixir-of-necrotic-resistance.md)
+- [Necrotic Laboratory Spare Key](../items/other/necrotic-laboratory-spare-key.md)
 
 ## Conditions
 
-- [Necrosis](https://bg3.wiki/wiki/Necrosis)
-- [Necrotic Aura](https://bg3.wiki/wiki/Necrotic_Aura)
-- [Necrotic Resistance](https://bg3.wiki/wiki/Necrotic_Resistance)
-- [Necrotic Veil](https://bg3.wiki/wiki/Necrotic_Veil)
+- [Necrosis](../conditions/necrosis.md)
+- [Necrotic Aura](../conditions/necrotic-aura.md)
+- [Necrotic Resistance](../conditions/necrotic-resistance.md)
+- [Necrotic Veil](../conditions/necrotic-veil.md)

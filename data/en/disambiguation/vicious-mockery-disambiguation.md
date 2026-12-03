@@ -17,15 +17,15 @@ wiki_categories: []
 
 **Vicious Mockery** most commonly refers to:
 
-- [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery) - for the normal version of the cantrip available to [bards](https://bg3.wiki/wiki/Bard).
+- [Vicious Mockery](../spells/level-0/vicious-mockery.md) - for the normal version of the cantrip available to [bards](../classes/bard.md).
 
 **Vicious Mockery** may also refer to:
 
-- [Dirty Trick: Vicious Mockery](https://bg3.wiki/wiki/Dirty_Trick:_Vicious_Mockery) - for the class action available to [Swashbucklers](https://bg3.wiki/wiki/Swashbuckler).
-- [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery_(Auntie_Ethel)) - for the unique version of the cantrip used by [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel).
-- [Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery_(Milil)) - for the unique version of the cantrip used by [Milil](https://bg3.wiki/wiki/Milil) in the [Epilogue](https://bg3.wiki/wiki/Epilogue).
-- [Vicious Mockery (condition)](https://bg3.wiki/wiki/Vicious_Mockery_(condition)) - for the condition inflicted by these abilities.
+- [Dirty Trick: Vicious Mockery](../spells/level-0/dirty-trick-vicious-mockery.md) - for the class action available to [Swashbucklers](../classes/subclasses/swashbuckler.md).
+- [Vicious Mockery](../spells/level-0/vicious-mockery-auntie-ethel.md) - for the unique version of the cantrip used by [Auntie Ethel](../creatures/auntie-ethel.md).
+- [Vicious Mockery](../spells/level-0/vicious-mockery-milil.md) - for the unique version of the cantrip used by [Milil](../creatures/milil.md) in the [Epilogue](../quests/acts/epilogue.md).
+- [Vicious Mockery (condition)](../conditions/vicious-mockery-condition.md) - for the condition inflicted by these abilities.
 
 ## See also
 
-- [List of Vicious Mockery insults](https://bg3.wiki/wiki/List_of_Vicious_Mockery_insults).
+- [List of Vicious Mockery insults](../lists/list-of-vicious-mockery-insults.md).

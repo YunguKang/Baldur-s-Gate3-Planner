@@ -17,11 +17,11 @@ wiki_categories: []
 
 **Web** commonly refers to:
 
-- [Web](https://bg3.wiki/wiki/Web), a level 1 conjuration spell
+- [Web](../spells/level-2/web.md), a level 1 conjuration spell
 
 **Web** may also refer to:
 
-- [Web (surface)](https://bg3.wiki/wiki/Web_(surface)), a surface created by various abilities and spells
-- [Web (Spider)](https://bg3.wiki/wiki/Web_(Spider)), a class action used by spiders
-- [Web (Spider Wild Shape)](https://bg3.wiki/wiki/Web_(Spider_Wild_Shape)), a class action used by the Spider wild shape.
-- [Web (Phase Spider)](https://bg3.wiki/wiki/Web_(Phase_Spider)), a class action used by phase spiders only
+- [Web (surface)](../core-rules/surfaces/web-surface.md), a surface created by various abilities and spells
+- [Web (Spider)](../features/actions/web-spider.md), a class action used by spiders
+- [Web (Spider Wild Shape)](../features/actions/web-spider-wild-shape.md), a class action used by the Spider wild shape.
+- [Web (Phase Spider)](../features/actions/web-phase-spider.md), a class action used by phase spiders only

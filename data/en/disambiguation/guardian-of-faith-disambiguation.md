@@ -17,9 +17,9 @@ wiki_categories: []
 
 **Guardian of Faith** commonly refers to:
 
-- [Guardian of Faith](https://bg3.wiki/wiki/Guardian_of_Faith), the 4th level conjuration spell
+- [Guardian of Faith](../spells/level-4/guardian-of-faith.md), the 4th level conjuration spell
 
 **Guardian of Faith** may also refer to:
 
-- [Guardian of Faith (creature)](https://bg3.wiki/wiki/Guardian_of_Faith_(creature)), the creature summoned by the spell
-- [Guardian of Faith (passive feature)](https://bg3.wiki/wiki/Guardian_of_Faith_(passive_feature)), the passive feature used by the creature
+- [Guardian of Faith (creature)](../creatures/guardian-of-faith-creature.md), the creature summoned by the spell
+- [Guardian of Faith (passive feature)](../features/passive/guardian-of-faith-passive-feature.md), the passive feature used by the creature

@@ -17,6 +17,6 @@ wiki_categories: []
 
 **Wild Magic** may refer to:
 
-- [Wild Magic (barbarian subclass)](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)), a subclass of Barbarian chosen at level 3
-- [Wild Magic (sorcerer subclass)](https://bg3.wiki/wiki/Wild_Magic_(sorcerer_subclass)), a subclass of Sorcerer chosen at level 1
-- [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(passive_feature)), the passive feature granted to level 1 Wild Magic sorcerers.
+- [Wild Magic (barbarian subclass)](../classes/subclasses/wild-magic-barbarian-subclass.md), a subclass of Barbarian chosen at level 3
+- [Wild Magic (sorcerer subclass)](../classes/subclasses/wild-magic-sorcerer-subclass.md), a subclass of Sorcerer chosen at level 1
+- [Wild Magic](../features/passive/wild-magic-passive-feature.md), the passive feature granted to level 1 Wild Magic sorcerers.

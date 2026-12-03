@@ -17,5 +17,5 @@ wiki_categories: []
 
 **Dark Justiciar Half-Plate** may refer to:
 
-- [Dark Justiciar Half-Plate (Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Rare))
-- [Dark Justiciar Half-Plate (Very Rare)](https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Very_Rare))
+- [Dark Justiciar Half-Plate (Rare)](../equipment/armour/dark-justiciar-half-plate-rare.md)
+- [Dark Justiciar Half-Plate (Very Rare)](../equipment/armour/dark-justiciar-half-plate-very-rare.md)

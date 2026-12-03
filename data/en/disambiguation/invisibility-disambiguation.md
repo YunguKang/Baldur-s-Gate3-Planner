@@ -24,14 +24,14 @@ wiki_categories: []
 
 - [Greater Invisibility](../spells/level-4/greater-invisibility.md), the stronger level 4 illusion spell
 - [Greater Invisibility (condition)](../conditions/greater-invisibility-condition.md), the condition granted by Greater Invisibility
-- [Invisibility (Air Myrmidon)](https://bg3.wiki/wiki/Invisibility_(Air_Myrmidon)), the class action used by Air Myrmidons
-- [Invisibility (class action)](https://bg3.wiki/wiki/Invisibility_(class_action)), the class action used by Yurgir
+- [Invisibility (Air Myrmidon)](../features/actions/invisibility-air-myrmidon.md), the class action used by Air Myrmidons
+- [Invisibility (class action)](../features/actions/invisibility-class-action.md), the class action used by Yurgir
 - [Invisibility (duergar)](../spells/level-0/invisibility-duergar.md), the racial class action available to duergar
-- [Invisibility (Imp)](https://bg3.wiki/wiki/Invisibility_(Imp)), the class action used by Imps
-- [Invisibility (Quasit)](https://bg3.wiki/wiki/Invisibility_(Quasit)), the class action used by the Quasit familiar
+- [Invisibility (Imp)](../features/actions/invisibility-imp.md), the class action used by Imps
+- [Invisibility (Quasit)](../features/actions/invisibility-quasit.md), the class action used by the Quasit familiar
 - [Potion of Invisibility](../items/consumables/potion-of-invisibility.md), a consummable item that grants invisibility
 - [See Invisibility (class action)](../features/actions/see-invisibility-class-action.md), the level 6 Illusion School Wizard class action
 - [See Invisibility (condition)](../conditions/see-invisibility-condition.md), the condition
 - [See Invisibility](../spells/level-2/see-invisibility.md), the level 2 divination spell
-- [Scroll of Invisibility](https://bg3.wiki/wiki/Scroll_of_Invisibility), a scroll that casts the spell
+- [Scroll of Invisibility](../items/consumables/scroll-of-invisibility.md), a scroll that casts the spell
 - [Third Eye: See Invisibility](../features/actions/third-eye-see-invisibility.md), the level 10 Divination School Wizard class action

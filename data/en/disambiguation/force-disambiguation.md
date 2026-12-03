@@ -17,22 +17,22 @@ wiki_categories: []
 
 **Force** may refer to:
 
-- [Force](https://bg3.wiki/wiki/Force), the damage type
+- [Force](../core-rules/damage-types/force.md), the damage type
 
 ## Spells and actions
 
-- [Force Tunnel](https://bg3.wiki/wiki/Force_Tunnel)
+- [Force Tunnel](../features/illithid-powers/force-tunnel.md)
 
 ## Items
 
-- [Elixir of Force Resistance](https://bg3.wiki/wiki/Elixir_of_Force_Resistance)
+- [Elixir of Force Resistance](../items/consumables/elixir-of-force-resistance.md)
 
 ## Conditions
 
-- [Force Conduit](https://bg3.wiki/wiki/Force_Conduit)
-- [Force Resistance](https://bg3.wiki/wiki/Force_Resistance)
-- [Force Steadfast](https://bg3.wiki/wiki/Force_Steadfast)
+- [Force Conduit](../conditions/force-conduit.md)
+- [Force Resistance](../conditions/force-resistance.md)
+- [Force Steadfast](../conditions/force-steadfast.md)
 
 ## Passives
 
-- [Force Absorption](https://bg3.wiki/wiki/Force_Absorption)
+- [Force Absorption](../features/passive/force-absorption.md)

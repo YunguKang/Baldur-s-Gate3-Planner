@@ -17,8 +17,8 @@ wiki_categories: []
 
 **Bow** can refer to one of several similar weapon categories:
 
-- [Longbows](https://bg3.wiki/wiki/Longbows)
-- [Shortbows](https://bg3.wiki/wiki/Shortbows)
-- [Heavy Crossbows](https://bg3.wiki/wiki/Heavy_Crossbows)
-- [Hand Crossbows](https://bg3.wiki/wiki/Hand_Crossbows)
-- [Light Crossbows](https://bg3.wiki/wiki/Light_Crossbows)
+- [Longbows](../equipment/other/longbows.md)
+- [Shortbows](../equipment/other/shortbows.md)
+- [Heavy Crossbows](../equipment/other/heavy-crossbows.md)
+- [Hand Crossbows](../equipment/other/hand-crossbows.md)
+- [Light Crossbows](../equipment/other/light-crossbows.md)

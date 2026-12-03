@@ -17,25 +17,25 @@ wiki_categories: []
 
 **Radiant** commonly refers to:
 
-- [Radiant](https://bg3.wiki/wiki/Radiant), the damage type
+- [Radiant](../core-rules/damage-types/radiant.md), the damage type
 
 **Radiant** may also refer to:
 
 ## Spells and actions
 
-- [Radiant Shockwave](https://bg3.wiki/wiki/Radiant_Shockwave)
+- [Radiant Shockwave](../features/actions/radiant-shockwave.md)
 
 ## Items
 
-- [Elixir of Radiant Resistance](https://bg3.wiki/wiki/Elixir_of_Radiant_Resistance)
+- [Elixir of Radiant Resistance](../items/consumables/elixir-of-radiant-resistance.md)
 
 ## Conditions
 
-- [Radiating Orb](https://bg3.wiki/wiki/Radiating_Orb)
-- [Radiant Resistance](https://bg3.wiki/wiki/Radiant_Resistance)
-- [Radiant Retort](https://bg3.wiki/wiki/Radiant_Retort_(condition))
+- [Radiating Orb](../conditions/radiating-orb.md)
+- [Radiant Resistance](../conditions/radiant-resistance.md)
+- [Radiant Retort](../conditions/radiant-retort-condition.md)
 
 ## Passives
 
-- [Radiant Strike](https://bg3.wiki/wiki/Radiant_Strike)
-- [Radiating Shockwave](https://bg3.wiki/wiki/Radiating_Shockwave)
+- [Radiant Strike](../features/passive/radiant-strike.md)
+- [Radiating Shockwave](../features/passive/radiating-shockwave.md)

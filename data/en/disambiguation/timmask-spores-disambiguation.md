@@ -17,6 +17,6 @@ wiki_categories: []
 
 **Timmask Spores** can refer to:
 
-- [Timmask Spores (ingredient)](https://bg3.wiki/wiki/Timmask_Spores_(ingredient)), the alchemical ingredient
-- [Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(class_action)), the action granted by the [Armour of the Sporekeeper](https://bg3.wiki/wiki/Armour_of_the_Sporekeeper)
-- [Timmask spores (cloud)](https://bg3.wiki/wiki/Timmask_Spores_(cloud)) - the cloud area created by timmask mushrooms
+- [Timmask Spores (ingredient)](../items/other/timmask-spores-ingredient.md), the alchemical ingredient
+- [Timmask Spores](../features/actions/timmask-spores-class-action.md), the action granted by the [Armour of the Sporekeeper](../equipment/armour/armour-of-the-sporekeeper.md)
+- [Timmask spores (cloud)](../core-rules/surfaces/timmask-spores-cloud.md) - the cloud area created by timmask mushrooms

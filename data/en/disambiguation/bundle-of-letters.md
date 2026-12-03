@@ -17,5 +17,5 @@ wiki_categories: []
 
 **Bundle of Letters** may refer to:
 
-- [Bundle of Letters (book)](https://bg3.wiki/wiki/Bundle_of_Letters_(book)) - a book housing a collection of letters by [Golbraith Stredivas](https://bg3.wiki/wiki/Golbraith_Stredivas) and his son
-- [Bundle of Letters (envelope)](https://bg3.wiki/wiki/Bundle_of_Letters_(envelope)) - a bundle of letters stolen by [Tara](https://bg3.wiki/wiki/Tara) during the quest [Find the Missing Letters](https://bg3.wiki/wiki/Find_the_Missing_Letters)
+- [Bundle of Letters (book)](../items/books/bundle-of-letters-book.md) - a book housing a collection of letters by [Golbraith Stredivas](../creatures/golbraith-stredivas.md) and his son
+- [Bundle of Letters (envelope)](../items/books/bundle-of-letters-envelope.md) - a bundle of letters stolen by [Tara](../creatures/tara.md) during the quest [Find the Missing Letters](../quests/find-the-missing-letters.md)

@@ -17,10 +17,10 @@ wiki_categories: []
 
 **Mausoleum** may refer to:
 
-- [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum) - The final resting place of [Melodia Thorm](https://bg3.wiki/wiki/Melodia_Thorm) and gateway to the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar)
+- [Grand Mausoleum](../locations/grand-mausoleum.md) - The final resting place of [Melodia Thorm](../creatures/melodia-thorm.md) and gateway to the [Gauntlet of Shar](../locations/gauntlet-of-shar.md)
   - also known as the **Thorm Family Mausoleum** or simply **Thorm Mausoleum**
-- Mausolea in the [Lower City Graveyard](https://bg3.wiki/wiki/Graveyard_(Lower_City)#Mausoleums):
-- [Ancient Mausoleum](https://bg3.wiki/wiki/Ancient_Mausoleum)
-- [Durinbold Mausoleum](https://bg3.wiki/wiki/Durinbold_Mausoleum)
-- [Gorion Mausoleum](https://bg3.wiki/wiki/Gorion_Mausoleum)
-- [Hhune Mausoleum](https://bg3.wiki/wiki/Hhune_Mausoleum)
+- Mausolea in the [Lower City Graveyard](../locations/graveyard-lower-city.md):
+- [Ancient Mausoleum](../locations/ancient-mausoleum.md)
+- [Durinbold Mausoleum](../locations/durinbold-mausoleum.md)
+- [Gorion Mausoleum](../locations/gorion-mausoleum.md)
+- [Hhune Mausoleum](../locations/hhune-mausoleum.md)

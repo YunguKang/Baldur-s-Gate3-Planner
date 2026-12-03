@@ -17,11 +17,11 @@ wiki_categories: []
 
 **Spirit Guardians** commonly refers to:
 
-- [Spirit Guardians](https://bg3.wiki/wiki/Spirit_Guardians), the container spell that lets casters choose between [Radiant](https://bg3.wiki/wiki/Radiant) or [Necrotic](https://bg3.wiki/wiki/Necrotic) damage
+- [Spirit Guardians](../spells/level-3/spirit-guardians.md), the container spell that lets casters choose between [Radiant](../core-rules/damage-types/radiant.md) or [Necrotic](../core-rules/damage-types/necrotic.md) damage
 
 **Spirit Guardians** may also refer to:
 
-- [Spirit Guardians (Radiant)](https://bg3.wiki/wiki/Spirit_Guardians_(Radiant)) - The [Radiant](https://bg3.wiki/wiki/Radiant) damage variant of the spell
-- [Spirit Guardians (Necrotic)](https://bg3.wiki/wiki/Spirit_Guardians_(Necrotic)) - The [Necrotic](https://bg3.wiki/wiki/Necrotic) damage variant of the spell
-- [Spirit Guardians Aura](https://bg3.wiki/wiki/Spirit_Guardians_Aura) - The aura condition applied to the caster of Spirit Guardians
-- [Spirit Guardians](https://bg3.wiki/wiki/Spirit_Guardians_(condition)) - The damaging condition applied to enemies within the Spirit Guardian aura
+- [Spirit Guardians (Radiant)](../spells/level-3/spirit-guardians-radiant.md) - The [Radiant](../core-rules/damage-types/radiant.md) damage variant of the spell
+- [Spirit Guardians (Necrotic)](../spells/level-3/spirit-guardians-necrotic.md) - The [Necrotic](../core-rules/damage-types/necrotic.md) damage variant of the spell
+- [Spirit Guardians Aura](../conditions/spirit-guardians-aura.md) - The aura condition applied to the caster of Spirit Guardians
+- [Spirit Guardians](../conditions/spirit-guardians-condition.md) - The damaging condition applied to enemies within the Spirit Guardian aura

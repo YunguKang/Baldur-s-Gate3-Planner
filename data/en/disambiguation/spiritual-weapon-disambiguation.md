@@ -17,13 +17,13 @@ wiki_categories: []
 
 **Spiritual Weapon** commonly refers to:
 
-- [Spiritual Weapon](https://bg3.wiki/wiki/Spiritual_Weapon), the container spell which lets the caster select a weapon to summon
+- [Spiritual Weapon](../spells/level-2/spiritual-weapon.md), the container spell which lets the caster select a weapon to summon
 
 **Spiritual Weapon** may also refer to:
 
-- [Spiritual Weapon: Greataxe](https://bg3.wiki/wiki/Spiritual_Weapon:_Greataxe) which conjures a [Spiritual Weapon (greataxe)](https://bg3.wiki/wiki/Spiritual_Weapon_(greataxe))
-- [Spiritual Weapon: Greatsword](https://bg3.wiki/wiki/Spiritual_Weapon:_Greatsword) which conjures a [Spiritual Weapon (greatsword)](https://bg3.wiki/wiki/Spiritual_Weapon_(greatsword))
-- [Spiritual Weapon: Halberd](https://bg3.wiki/wiki/Spiritual_Weapon:_Halberd) which conjures a [Spiritual Weapon (halberd)](https://bg3.wiki/wiki/Spiritual_Weapon_(halberd))
-- [Spiritual Weapon: Maul](https://bg3.wiki/wiki/Spiritual_Weapon:_Maul) which conjures a [Spiritual Weapon (maul)](https://bg3.wiki/wiki/Spiritual_Weapon_(maul))
-- [Spiritual Weapon: Spear](https://bg3.wiki/wiki/Spiritual_Weapon:_Spear) which conjures a [Spiritual Weapon (spear)](https://bg3.wiki/wiki/Spiritual_Weapon_(spear))
-- [Spiritual Weapon: Trident](https://bg3.wiki/wiki/Spiritual_Weapon:_Trident) which conjures a [Spiritual Weapon (trident)](https://bg3.wiki/wiki/Spiritual_Weapon_(trident))
+- [Spiritual Weapon: Greataxe](../spells/level-2/spiritual-weapon-greataxe.md) which conjures a [Spiritual Weapon (greataxe)](../creatures/spiritual-weapon-greataxe.md)
+- [Spiritual Weapon: Greatsword](../spells/level-2/spiritual-weapon-greatsword.md) which conjures a [Spiritual Weapon (greatsword)](../creatures/spiritual-weapon-greatsword.md)
+- [Spiritual Weapon: Halberd](../spells/level-2/spiritual-weapon-halberd.md) which conjures a [Spiritual Weapon (halberd)](../creatures/spiritual-weapon-halberd.md)
+- [Spiritual Weapon: Maul](../spells/level-2/spiritual-weapon-maul.md) which conjures a [Spiritual Weapon (maul)](../creatures/spiritual-weapon-maul.md)
+- [Spiritual Weapon: Spear](../spells/level-2/spiritual-weapon-spear.md) which conjures a [Spiritual Weapon (spear)](../creatures/spiritual-weapon-spear.md)
+- [Spiritual Weapon: Trident](../spells/level-2/spiritual-weapon-trident.md) which conjures a [Spiritual Weapon (trident)](../creatures/spiritual-weapon-trident.md)

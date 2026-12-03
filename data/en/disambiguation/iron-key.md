@@ -17,5 +17,5 @@ wiki_categories: []
 
 **Iron Key** may refer to:
 
-- [Iron Key (Garias)](https://bg3.wiki/wiki/Iron_Key_(Garias))
-- [Iron Key (Grymforge)](https://bg3.wiki/wiki/Iron_Key_(Grymforge))
+- [Iron Key (Garias)](../items/other/iron-key-garias.md)
+- [Iron Key (Grymforge)](../items/other/iron-key-grymforge.md)

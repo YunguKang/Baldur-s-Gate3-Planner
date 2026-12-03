@@ -17,26 +17,26 @@ wiki_categories: []
 
 **Psychic** may refer to:
 
-- [Psychic](https://bg3.wiki/wiki/Psychic), the damage type
+- [Psychic](../core-rules/damage-types/psychic.md), the damage type
 
 ## Spells and actions
 
-- [Psychic Rend](https://bg3.wiki/wiki/Psychic_Rend)
-- [Psychic Resonance](https://bg3.wiki/wiki/Psychic_Resonance)
-- [Psychic Scream](https://bg3.wiki/wiki/Psychic_Scream)
+- [Psychic Rend](../spells/level-0/psychic-rend.md)
+- [Psychic Resonance](../features/actions/psychic-resonance.md)
+- [Psychic Scream](../features/actions/psychic-scream.md)
 
 ## Items
 
-- [Elixir of Psychic Resistance](https://bg3.wiki/wiki/Elixir_of_Psychic_Resistance)
-- [Psychic Spark](https://bg3.wiki/wiki/Psychic_Spark)
+- [Elixir of Psychic Resistance](../items/consumables/elixir-of-psychic-resistance.md)
+- [Psychic Spark](../equipment/amulets/psychic-spark.md)
 
 ## Conditions
 
-- [Psychic Resistance](https://bg3.wiki/wiki/Psychic_Resistance)
-- [Psychically Dominated](https://bg3.wiki/wiki/Psychically_Dominated)
+- [Psychic Resistance](../conditions/psychic-resistance.md)
+- [Psychically Dominated](../conditions/psychically-dominated.md)
 
 ## Passives
 
-- [Psychic Leech](https://bg3.wiki/wiki/Psychic_Leech)
-- [Psychic Missiles](https://bg3.wiki/wiki/Psychic_Missiles)
-- [Psychic Steel Virtuoso](https://bg3.wiki/wiki/Psychic_Steel_Virtuoso)
+- [Psychic Leech](../features/passive/psychic-leech.md)
+- [Psychic Missiles](../features/passive/psychic-missiles.md)
+- [Psychic Steel Virtuoso](../features/passive/psychic-steel-virtuoso.md)

@@ -17,15 +17,15 @@ wiki_categories: []
 
 **Scroll** may refer to:
 
-- [A Plea for Protection](https://bg3.wiki/wiki/A_Plea_for_Protection), a note titled Scroll that begs for Gorion's protection.
-- [Order 251: Tethyr](https://bg3.wiki/wiki/Order_251:_Tethyr), a note titled Scroll that details an assigned mission.
-- [Scroll (Amphol dossier)](https://bg3.wiki/wiki/Scroll_(Amphol_dossier)), a dossier written by the [Guild](../lore/the-guild.md) about [Amphol](https://bg3.wiki/wiki/Amphol)
-- [Scroll (dossier)](https://bg3.wiki/wiki/Scroll_(dossier)), a dossier written by the Guild about the party
-- [Scroll (Edwynna dossier)](https://bg3.wiki/wiki/Scroll_(Edwynna_dossier)), a dossier written by the Guild about [Edwynna](https://bg3.wiki/wiki/Edwynna)
-- [Scroll (Gale's Pouch)](https://bg3.wiki/wiki/Scroll_(Gale's_Pouch)), a scroll with instructions on ressurrecting [Gale](https://bg3.wiki/wiki/Gale)
-- [Scroll (Hoots Hooligan dossier)](https://bg3.wiki/wiki/Scroll_(Hoots_Hooligan_dossier)), a dossier written by the Guild about [Hoots Hooligan](https://bg3.wiki/wiki/Hoots_Hooligan)
-- [Scroll (Lady Durinbold dossier)](https://bg3.wiki/wiki/Scroll_(Lady_Durinbold_dossier)), a dossier written by the Guild about [Lady Durinbold](https://bg3.wiki/wiki/Alia_Durinbold)
-- [Scroll (Withers)](https://bg3.wiki/wiki/Scroll_(Withers)), a note from [Withers](../creatures/withers.md) to an unknown party, discussing mysterious events
+- [A Plea for Protection](../items/books/a-plea-for-protection.md), a note titled Scroll that begs for Gorion's protection.
+- [Order 251: Tethyr](../items/books/order-251-tethyr.md), a note titled Scroll that details an assigned mission.
+- [Scroll (Amphol dossier)](../items/books/scroll-amphol-dossier.md), a dossier written by the [Guild](../lore/the-guild.md) about [Amphol](../creatures/amphol.md)
+- [Scroll (dossier)](../items/books/scroll-dossier.md), a dossier written by the Guild about the party
+- [Scroll (Edwynna dossier)](../items/books/scroll-edwynna-dossier.md), a dossier written by the Guild about [Edwynna](../creatures/edwynna.md)
+- [Scroll (Gale's Pouch)](../items/books/scroll-gales-pouch.md), a scroll with instructions on ressurrecting [Gale](../creatures/gale.md)
+- [Scroll (Hoots Hooligan dossier)](../items/books/scroll-hoots-hooligan-dossier.md), a dossier written by the Guild about [Hoots Hooligan](../creatures/hoots-hooligan.md)
+- [Scroll (Lady Durinbold dossier)](../items/books/scroll-lady-durinbold-dossier.md), a dossier written by the Guild about [Lady Durinbold](../creatures/alia-durinbold.md)
+- [Scroll (Withers)](../items/books/scroll-withers.md), a note from [Withers](../creatures/withers.md) to an unknown party, discussing mysterious events
 
 ## See also
 

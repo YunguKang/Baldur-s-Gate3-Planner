@@ -15,9 +15,9 @@ wiki_categories: []
 |  | This is a disambiguation page, which links to ambiguously named articles. If you were brought here by a link in an article, consider editing it to direct towards the intended page instead. |
 |---|---|
 
-**Arcane Cultivation** may refer to the following [elixirs](https://bg3.wiki/wiki/Elixir):
+**Arcane Cultivation** may refer to the following [elixirs](../items/consumables/elixirs.md):
 
-- [Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Elixir_of_Arcane_Cultivation)
-- [Greater Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Greater_Elixir_of_Arcane_Cultivation)
-- [Superior Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Superior_Elixir_of_Arcane_Cultivation)
-- [Supreme Elixir of Arcane Cultivation](https://bg3.wiki/wiki/Supreme_Elixir_of_Arcane_Cultivation)
+- [Elixir of Arcane Cultivation](../items/consumables/elixir-of-arcane-cultivation.md)
+- [Greater Elixir of Arcane Cultivation](../items/consumables/greater-elixir-of-arcane-cultivation.md)
+- [Superior Elixir of Arcane Cultivation](../items/consumables/superior-elixir-of-arcane-cultivation.md)
+- [Supreme Elixir of Arcane Cultivation](../items/consumables/supreme-elixir-of-arcane-cultivation.md)

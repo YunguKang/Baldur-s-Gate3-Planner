@@ -17,6 +17,6 @@ wiki_categories: []
 
 **Bind** may refer to:
 
-- [Bind Hexed Weapon](https://bg3.wiki/wiki/Bind_Hexed_Weapon)
-- [Bind Pact Weapon](https://bg3.wiki/wiki/Bind_Pact_Weapon)
-- [Weapon Bond](https://bg3.wiki/wiki/Weapon_Bond)
+- [Bind Hexed Weapon](../features/actions/bind-hexed-weapon.md)
+- [Bind Pact Weapon](../features/actions/bind-pact-weapon.md)
+- [Weapon Bond](../features/actions/weapon-bond.md)

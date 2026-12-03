@@ -17,25 +17,25 @@ wiki_categories: []
 
 **Lightning** may refer to:
 
-- [Lightning](https://bg3.wiki/wiki/Lightning), the damage type
+- [Lightning](../core-rules/damage-types/lightning.md), the damage type
 
 ## Spells and actions
 
-- [Call Lightning](https://bg3.wiki/wiki/Call_Lightning)
-- [Chain Lightning](https://bg3.wiki/wiki/Chain_Lightning)
-- [Lightning Arrow](https://bg3.wiki/wiki/Lightning_Arrow)
-- [Lightning Aura](https://bg3.wiki/wiki/Lightning_Aura)
-- [Lightning Breath](https://bg3.wiki/wiki/Lightning_Breath)
-- [Lightning Breath (Ansur)](https://bg3.wiki/wiki/Lightning_Breath_(Ansur))
-- [Lightning Bolt](https://bg3.wiki/wiki/Lightning_Bolt)
+- [Call Lightning](../spells/level-3/call-lightning.md)
+- [Chain Lightning](../spells/level-6/chain-lightning.md)
+- [Lightning Arrow](../spells/level-3/lightning-arrow.md)
+- [Lightning Aura](../features/actions/lightning-aura.md)
+- [Lightning Breath](../features/actions/lightning-breath.md)
+- [Lightning Breath (Ansur)](../features/actions/lightning-breath-ansur.md)
+- [Lightning Bolt](../spells/level-3/lightning-bolt.md)
 
 ## Items
 
-- [Arrow of Lightning](https://bg3.wiki/wiki/Arrow_of_Lightning)
-- [Elixir of Lightning Resistance](https://bg3.wiki/wiki/Elixir_of_Lightning_Resistance)
+- [Arrow of Lightning](../items/consumables/arrow-of-lightning.md)
+- [Elixir of Lightning Resistance](../items/consumables/elixir-of-lightning-resistance.md)
 
 ## Conditions
 
-- [Lightning Charges](https://bg3.wiki/wiki/Lightning_Charges)
-- [Lightning Infusion](https://bg3.wiki/wiki/Lightning_Infusion)
-- [Lightning Resistance](https://bg3.wiki/wiki/Lightning_Resistance)
+- [Lightning Charges](../conditions/lightning-charges.md)
+- [Lightning Infusion](../conditions/lightning-infusion.md)
+- [Lightning Resistance](../conditions/lightning-resistance.md)

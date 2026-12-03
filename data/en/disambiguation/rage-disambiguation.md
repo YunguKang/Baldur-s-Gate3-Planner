@@ -17,34 +17,34 @@ wiki_categories: []
 
 **Rage** commonly refers to:
 
-- [Rage](https://bg3.wiki/wiki/Rage) - the base Rage action used by all barbarians
+- [Rage](../features/actions/rage.md) - the base Rage action used by all barbarians
 
 **Rage** may also refer to:
 
-- [Rage Charges](https://bg3.wiki/wiki/Rage_Charge), the resource
-- [Rage (Boar)](https://bg3.wiki/wiki/Rage_(Boar)), the action used by [Beastmaster's](https://bg3.wiki/wiki/Beastmaster) [Boar Companion](https://bg3.wiki/wiki/Boar_Companion) at level 5+
-- [Rage (condition)](https://bg3.wiki/wiki/Rage_(condition)), the condition granted by [Rage](https://bg3.wiki/wiki/Rage)
-- [Rage (Boar, condition)](https://bg3.wiki/wiki/Rage_(Boar,_condition)), the condition granted by [Rage (Boar)](https://bg3.wiki/wiki/Rage_(Boar))
+- [Rage Charges](../features/other/rage-charge.md), the resource
+- [Rage (Boar)](../features/actions/rage-boar.md), the action used by [Beastmaster's](https://bg3.wiki/wiki/Beastmaster) [Boar Companion](../features/actions/boar-companion.md) at level 5+
+- [Rage (condition)](../conditions/rage-condition.md), the condition granted by [Rage](../features/actions/rage.md)
+- [Rage (Boar, condition)](../conditions/rage-boar-condition.md), the condition granted by [Rage (Boar)](../features/actions/rage-boar.md)
 
 ## Wildhear barbarian variants
 
-- [Rage: Bear Heart](https://bg3.wiki/wiki/Rage:_Bear_Heart) - the version used with [Bear Heart](https://bg3.wiki/wiki/Bear_Heart)
-- [Rage: Eagle Heart](https://bg3.wiki/wiki/Rage:_Eagle_Heart) - the version used with [Eagle Heart](https://bg3.wiki/wiki/Eagle_Heart)
-- [Rage: Elk Heart](https://bg3.wiki/wiki/Rage:_Elk_Heart) - the version used by with [Elk Heart](https://bg3.wiki/wiki/Elk_Heart)
-- [Rage: Tiger Heart](https://bg3.wiki/wiki/Rage:_Tiger_Heart) - the version used by with [Tiger Heart](https://bg3.wiki/wiki/Tiger_Heart)
-- [Rage: Wolf Heart](https://bg3.wiki/wiki/Rage:_Wolf_Heart) - the version used by with [Wolf Heart](https://bg3.wiki/wiki/Wolf_Heart)
-- [Giant's Rage](https://bg3.wiki/wiki/Giant%27s_Rage) - the version used by [Giant](https://bg3.wiki/wiki/Giant_(barbarian_subclass)) barbarians
-- [Rage: Wild Magic](https://bg3.wiki/wiki/Rage:_Wild_Magic) - the version used by [Wild Magic](https://bg3.wiki/wiki/Wild_Magic_(barbarian_subclass)) barbarians
-- [Frenzy](https://bg3.wiki/wiki/Frenzy) - the version used by [Berserker](https://bg3.wiki/wiki/Berserker) barbarians
+- [Rage: Bear Heart](../features/actions/rage-bear-heart.md) - the version used with [Bear Heart](../features/passive/bear-heart.md)
+- [Rage: Eagle Heart](../features/actions/rage-eagle-heart.md) - the version used with [Eagle Heart](../features/passive/eagle-heart.md)
+- [Rage: Elk Heart](../features/actions/rage-elk-heart.md) - the version used by with [Elk Heart](../features/passive/elk-heart.md)
+- [Rage: Tiger Heart](../features/actions/rage-tiger-heart.md) - the version used by with [Tiger Heart](../features/passive/tiger-heart.md)
+- [Rage: Wolf Heart](../features/actions/rage-wolf-heart.md) - the version used by with [Wolf Heart](../features/passive/wolf-heart.md)
+- [Giant's Rage](../features/actions/giants-rage.md) - the version used by [Giant](../classes/subclasses/giant-barbarian-subclass.md) barbarians
+- [Rage: Wild Magic](../features/actions/rage-wild-magic.md) - the version used by [Wild Magic](../classes/subclasses/wild-magic-barbarian-subclass.md) barbarians
+- [Frenzy](../features/actions/frenzy.md) - the version used by [Berserker](../classes/subclasses/berserker.md) barbarians
 
 ## Passive features
 
-- [Mindless Rage](https://bg3.wiki/wiki/Mindless_Rage) - the feature granted at Berserker level 6
-- [Relentless Rage](https://bg3.wiki/wiki/Relentless_Rage) - the feature granted at barbarian level 11
-- [Tippler's Rage](https://bg3.wiki/wiki/Tippler%27s_Rage) - the feature granted by [Punch-Drunk Bastard](https://bg3.wiki/wiki/Punch-Drunk_Bastard)
+- [Mindless Rage](../features/passive/mindless-rage.md) - the feature granted at Berserker level 6
+- [Relentless Rage](../features/passive/relentless-rage.md) - the feature granted at barbarian level 11
+- [Tippler's Rage](../features/passive/tipplers-rage.md) - the feature granted by [Punch-Drunk Bastard](../equipment/weapons/punch-drunk-bastard.md)
 
 ## Other
 
-- [Enrage](https://bg3.wiki/wiki/Enrage) - the action available in [Druid's](https://bg3.wiki/wiki/Druid) [Wild Shape: Owlbear](https://bg3.wiki/wiki/Wild_Shape:_Owlbear) form
-- [Corpulent Rage](https://bg3.wiki/wiki/Corpulent_Rage) - the action used by [Flesh](https://bg3.wiki/wiki/Flesh)
-- One of the conditions applied by Rage and similar actions. See [Rage (status group)](https://bg3.wiki/wiki/SG_Rage) for a list of all rage-like conditions.
+- [Enrage](../features/actions/enrage.md) - the action available in [Druid's](../classes/druid.md) [Wild Shape: Owlbear](../features/actions/wild-shape-owlbear.md) form
+- [Corpulent Rage](../features/actions/corpulent-rage.md) - the action used by [Flesh](../creatures/flesh.md)
+- One of the conditions applied by Rage and similar actions. See [Rage (status group)](../conditions/technical/sg-rage.md) for a list of all rage-like conditions.
