@@ -49,11 +49,11 @@ There are 12 [hirelings](../core-rules/hirelings.md) available to recruit after 
 ### Origin companions
 
 - [Astarion](../creatures/astarion.md) is standing on the trail west of the crashed [Nautiloid](../locations/nautiloid.md) on the [Ravaged Beach](../locations/ravaged-beach.md).
-- [Gale](https://bg3.wiki/wiki/Gale) is trapped within the [Ancient Sigil Circle](https://bg3.wiki/wiki/Ancient_Sigil_Circle) east of the Nautiloid.
+- [Gale](../creatures/gale.md) is trapped within the [Ancient Sigil Circle](../core-rules/ancient-sigil-circle.md) east of the Nautiloid.
 - [Karlach](../creatures/karlach.md) is on the [Risen Road](../locations/the-risen-road.md), south of the [Toll House](../locations/the-risen-road.md) at the end of a trail of blood leading towards the river.
 - [Lae'zel](../creatures/laezel.md) is a temporary companion in the [prologue](../quests/escape-the-nautiloid.md). She can be recruited at the following locations where she is:
   - Trapped in a cage by two [tieflings](../races/tiefling.md), south of the [Emerald Grove](../locations/emerald-grove.md)
-  - Confronting the Githyanki patrol as part of the [Find the Githyanki Crèche](https://bg3.wiki/wiki/Find_the_Githyanki_Cr%C3%A8che) quest
+  - Confronting the Githyanki patrol as part of the [Find the Githyanki Crèche](../quests/find-the-githyanki-creche.md) quest
   - Dead, in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md). Her corpse is too damaged to be spoken to, but she can be resurrected using [Revivify](../spells/level-3/revivify.md) or its scroll version.
 - [Shadowheart](../creatures/shadowheart.md) is an optional temporary companion during the prologue. She can be recruited at the following locations where she is:
   - Unconscious on the [Ravaged Beach](../locations/ravaged-beach.md), close to where the player character landed – if freed from her pod on the Nautiloid
@@ -61,25 +61,25 @@ There are 12 [hirelings](../core-rules/hirelings.md) available to recruit after 
   - Inside [the Hollow](../locations/the-hollow.md) of the [Emerald Grove](../locations/emerald-grove.md)
   - If not previously recruited, Shadowheart approaches the party at:
     - The [Goblin Camp](../locations/goblin-camp.md)
-    - The [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass)
+    - The [Mountain Pass](../locations/mountain-pass.md)
 - [Wyll](../creatures/wyll.md) is inside the Emerald Grove, training young tieflings.
   - He appears in camp if Karlach joins the party before him. While initially hostile, he can be talked down and recruited.
 
 ### Non-origin companions
 
-- [Halsin](../creatures/halsin.md) is held prisoner in the Goblin Camp. He joins the party if he is freed and the party did not attack the Grove. He can become a full companion during [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse).
+- [Halsin](../creatures/halsin.md) is held prisoner in the Goblin Camp. He joins the party if he is freed and the party did not attack the Grove. He can become a full companion during [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md).
 - [Jaheira](../creatures/jaheira.md) is the [Last Light Inn](../locations/last-light-inn.md). She becomes available as a possible companion during the assault on [Moonrise Towers](../locations/moonrise-towers.md), so long as she is alive and not hostile.
-- [Minsc](../creatures/minsc.md) can first be encountered in the [Counting House](../locations/the-counting-house.md). He becomes available as a companion if Jaheira is alive and he survives the battle in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers).
-- [Minthara](../creatures/minthara.md) is one of the three leaders of the Goblin Camp in [Act One](../quests/acts/act-one.md). Minthara can be recruited by siding with her and raiding the Emerald Grove or by fighting against her and [knocking her out](https://bg3.wiki/wiki/Toggle_Non-Lethal_Attacks). After the other goblin leaders are killed, she journeys to Moonrise Towers and faces judgment, where she is then able to be rescued and recruited.
+- [Minsc](../creatures/minsc.md) can first be encountered in the [Counting House](../locations/the-counting-house.md). He becomes available as a companion if Jaheira is alive and he survives the battle in the [Lower City Sewers](../locations/lower-city-sewers.md).
+- [Minthara](../creatures/minthara.md) is one of the three leaders of the Goblin Camp in [Act One](../quests/acts/act-one.md). Minthara can be recruited by siding with her and raiding the Emerald Grove or by fighting against her and [knocking her out](../features/passive/toggle-non-lethal-attacks.md). After the other goblin leaders are killed, she journeys to Moonrise Towers and faces judgment, where she is then able to be rescued and recruited.
 
 ### Temporary companions
 
-- [Losiir](https://bg3.wiki/wiki/Losiir) appears only if Lae'zel is chosen as an [origin](../character-creation/origins.md) character, filling her role as tutorial guide on the [Nautiloid](../locations/nautiloid.md). His death in the Nautiloid's crash is scripted and cannot be prevented.
+- [Losiir](../creatures/losiir.md) appears only if Lae'zel is chosen as an [origin](../character-creation/origins.md) character, filling her role as tutorial guide on the [Nautiloid](../locations/nautiloid.md). His death in the Nautiloid's crash is scripted and cannot be prevented.
 
 ### Attached followers
 
-- [Glut](https://bg3.wiki/wiki/Glut) is in the [Myconid Colony](../unsorted/ebonlake-grotto.md) and can be temporarily recruited during the quest [Defeat the Duergar Intruders](https://bg3.wiki/wiki/Defeat_the_Duergar_Intruders). He remains in the party as an attached follower as long as they remain in the [Underdark](../locations/underdark.md) and as his quest is not completed.
-- [Sazza](https://bg3.wiki/wiki/Sazza) is being held prisoner in [the Hollow](../locations/the-hollow.md). If the party help her, she follows them while she escapes.
+- [Glut](../creatures/glut.md) is in the [Myconid Colony](../locations/ebonlake-grotto.md) and can be temporarily recruited during the quest [Defeat the Duergar Intruders](../quests/defeat-the-duergar-intruders.md). He remains in the party as an attached follower as long as they remain in the [Underdark](../locations/underdark.md) and as his quest is not completed.
+- [Sazza](../creatures/sazza.md) is being held prisoner in [the Hollow](../locations/the-hollow.md). If the party help her, she follows them while she escapes.
 - [Us](../creatures/us.md) is aboard the [Nautiloid](../locations/nautiloid.md), in the second room. It can join the party for the [prologue](../quests/escape-the-nautiloid.md), and – if it survives – as a summons near the end of [Act Two](../quests/acts/act-two.md).
 
 ## Permanent removal
@@ -93,40 +93,40 @@ Once they join the party, companions remain by the player character's side in mo
   - As the [Dark Urge](../creatures/the-dark-urge-origin.md), after [Isobel](../creatures/isobel.md) is spared, the player character is instructed to [kill their closest companion](../creatures/the-dark-urge-origin.md); if they are not woken up (or are allowed to go back to sleep), the Urge murders their targeted companion in their sleep off screen
     - If a companion is killed here, all other companions turn hostile unless talked down with a DC 30 [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md)
   - As [origin](../character-creation/origins.md) [Astarion](../creatures/astarion.md), a cutscene plays during a long rest if the party does not know he is a vampire. He then has the option to drink a companion's blood. If he does so and either chooses to continue or fails the saving throw to stop, that companion dies permanently.
-  - If a companion trapped in a [Profane Womb](https://bg3.wiki/wiki/Profane_Womb) in the [Mind Flayer Colony](../locations/mind-flayer-colony.md) is turned into a [Zombie](../races/zombie.md) by Balthazar's ritual, they cannot be resurrected after leaving the Colony
+  - If a companion trapped in a [Profane Womb](../world/profane-womb.md) in the [Mind Flayer Colony](../locations/mind-flayer-colony.md) is turned into a [Zombie](../races/zombie.md) by Balthazar's ritual, they cannot be resurrected after leaving the Colony
   - [Orin](../creatures/orin.md) is not stopped from killing the companion she abducted, or they die without having first been recruited back into the active party
-  - A companion gives up their body *and* soul to [Haarlep](https://bg3.wiki/wiki/Haarlep)
+  - A companion gives up their body *and* soul to [Haarlep](../creatures/haarlep.md)
 - [Astarion](../creatures/astarion.md):
   - Impaling him when he reveals he is a Vampire Spawn
   - Handing him over to [Gandrel](../creatures/gandrel.md) or telling Gandrel that Astarion is at the party's camp without warning him
   - Siding with the Gur against Astarion
   - Failing to stop [Cazador](../creatures/cazador-szarr.md) from becoming a Vampire Ascendant
   - Interrupting Astarion while he performs the Rite of Profane Ascension
-- [Gale](https://bg3.wiki/wiki/Gale):
+- [Gale](../creatures/gale.md):
   - As the [Dark Urge](../creatures/the-dark-urge-origin.md), becoming [Bhaal's](../creatures/bhaal.md) chosen if [Jaheira](../creatures/jaheira.md) is still alive and approval with Gale is not at least 20 (Medium)
 - [Halsin](../creatures/halsin.md):
   - *No special mechanisms*
 - [Jaheira](../creatures/jaheira.md):
   - Attacking any of her children while she is in the active party
   - Telling her to leave after defeating [Ketheric Thorm](../creatures/ketheric-thorm.md) and then entering the [Lower City](../locations/lower-city.md) without interacting with her again
-  - Sacrificing her to [Sarevok's](../creatures/sarevok-anchev.md) [Murder Tribunal](https://bg3.wiki/wiki/Murder_Tribunal)
+  - Sacrificing her to [Sarevok's](../creatures/sarevok-anchev.md) [Murder Tribunal](../locations/murder-tribunal.md)
   - As the [Dark Urge](../creatures/the-dark-urge-origin.md), becoming [Bhaal's](../creatures/bhaal.md) chosen[17]
 - [Karlach](../creatures/karlach.md):
   - Allowing [Wyll](../creatures/wyll.md) to kill her when he confronts her at camp, or attacking her under the false impression that she is an agent of [Zariel](../creatures/zariel.md)
   - Siding with [Anders](../creatures/anders.md) against her
   - As the [Dark Urge](../creatures/the-dark-urge-origin.md), becoming [Bhaal's](../creatures/bhaal.md) chosen if [Jaheira](../creatures/jaheira.md) is still alive and approval with Karlach is not at least 40 (High)
-  - Leaving her behind in [Wyrm's Rock Prison](https://bg3.wiki/wiki/Wyrm's_Rock_Prison) after she attempts to interrupt [Gortash's](../creatures/enver-gortash.md) ceremony[18]
+  - Leaving her behind in [Wyrm's Rock Prison](../locations/wyrms-rock-prison.md) after she attempts to interrupt [Gortash's](../creatures/enver-gortash.md) ceremony[18]
 - [Lae'zel](../creatures/laezel.md):
   - During the cutscene before meeting the [Dream Guardian](../creatures/dream-guardian.md) for the first time, there are several ways to permanently kill Lae'zel: passing a Deception check to trick Lae'zel into killing herself first, attacking her, or having the player character kill her when she reveals her intent to mercy kill the rest of their companions
   - After their confrontation at [camp](../locations/campsite.md), siding with [Shadowheart](../creatures/shadowheart.md) or doing nothing when she readies to kill Lae'zel while sleeping
   - As [origin](../character-creation/origins.md) [Shadowheart](../creatures/shadowheart.md), attacking Lae'zel when she demands an explanation regarding the [Mysterious Artefact](../items/other/mysterious-artefact.md), or allowing her to take it
-  - Attacking the Githyanki patrol at the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) without talking to them first
-  - Refusing to let her use the [Zaith'isk](https://bg3.wiki/wiki/Zaith'isk) without choosing specific dialogue
-  - Refusing to give the [Mysterious Artefact](../items/other/mysterious-artefact.md) to [W'wargaz](https://bg3.wiki/wiki/W'wargaz) unless the party choose the dialogue option that makes only him hostile
+  - Attacking the Githyanki patrol at the [Mountain Pass](../locations/mountain-pass.md) without talking to them first
+  - Refusing to let her use the [Zaith'isk](../world/zaithisk.md) without choosing specific dialogue
+  - Refusing to give the [Mysterious Artefact](../items/other/mysterious-artefact.md) to [W'wargaz](../creatures/wwargaz.md) unless the party choose the dialogue option that makes only him hostile
   - Leaving the Inquisitor's Chamber or attacking the Githyanki after [Vlaakith's](../creatures/vlaakith.md) order to go inside the [Mysterious Artefact](../items/other/mysterious-artefact.md)
-  - Advancing in [Act 2](https://bg3.wiki/wiki/Act_2) before resolving [Find the Githyanki Crèche](https://bg3.wiki/wiki/Find_the_Githyanki_Cr%C3%A8che), unless the player character intimidates her into staying (after leaving the party she succumbs to the [shadow curse](../lore/shadow-curse.md) and can be looted)
+  - Advancing in [Act 2](https://bg3.wiki/wiki/Act_2) before resolving [Find the Githyanki Crèche](../quests/find-the-githyanki-creche.md), unless the player character intimidates her into staying (after leaving the party she succumbs to the [shadow curse](../lore/shadow-curse.md) and can be looted)
   - If she rejected [Vlaakith](../creatures/vlaakith.md), allowing the [Emperor](../creatures/the-emperor.md), an illithid player character, or Karlach to consume [Orpheus](../creatures/orpheus.md), unless the player character succeeds a Persuasion check as well as another Persuasion or Intimidation check. Alternatively, if she is still loyal to [Vlaakith](../creatures/vlaakith.md), freeing [Orpheus](../creatures/orpheus.md) and allying with him, unless the player character convinces her to wait to kill him until the Netherbrain is destroyed
-  - Long resting, fast travelling, or attacking [Voss](../creatures/voss.md) or any of the Githyanki warriors in the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) when she goes to speak with them[*verify*]
+  - Long resting, fast travelling, or attacking [Voss](../creatures/voss.md) or any of the Githyanki warriors in the [Mountain Pass](../locations/mountain-pass.md) when she goes to speak with them[*verify*]
   - Attacking [Voss](../creatures/voss.md) in Act 3 if she rejected [Vlaakith](../creatures/vlaakith.md) and picking the dialogue option to imply that the player character likes to fight Githyanki
 - [Minsc](../creatures/minsc.md):
   - Attacking any of Jaheira's children with him present
@@ -136,7 +136,7 @@ Once they join the party, companions remain by the player character's side in mo
   - *No special mechanisms*
 - [Shadowheart](../creatures/shadowheart.md):
   - Siding against her when she attempts to kill a sleeping [Lae'zel](../creatures/laezel.md)
-  - Attempting to enter the [Shadowfell](https://bg3.wiki/wiki/Shadowfell) without the [Spear of Night](../equipment/weapons/spear-of-night.md)[19]
+  - Attempting to enter the [Shadowfell](../locations/shadowfell.md) without the [Spear of Night](../equipment/weapons/spear-of-night.md)[19]
   - Choosing to attack her after pleading against her crusade to kill [Aylin](../creatures/aylin.md)
   - Killing her parents after they are freed
 - [Wyll](../creatures/wyll.md):
@@ -153,18 +153,18 @@ Once they join the party, companions remain by the player character's side in mo
 - [Astarion](../creatures/astarion.md):
   - Telling him to leave or attempting to stake him when he reveals he is a Vampire Spawn
   - Telling Gandrel he is at the party's camp and then warning him
-  - Breaking [Yurgir's](https://bg3.wiki/wiki/Yurgir) contract, unless a Persuasion or Deception check is passed[*verify*]
+  - Breaking [Yurgir's](../creatures/yurgir.md) contract, unless a Persuasion or Deception check is passed[*verify*]
   - Refusing to help him ascend without trying to persuade him out of it
   - Killing [Cazador](../creatures/cazador-szarr.md) without Astarion in the party while the player character's approval is not at least -40 (see [thresholds](../core-rules/approval.md))
   - Kicking a romanced and Ascended Astarion when he tries to make the player character kneel
-- [Gale](https://bg3.wiki/wiki/Gale):
+- [Gale](../creatures/gale.md):
   - Telling Gale to leave after being caught attempting to probe his mind or coming clean about it when he demands the first magic item
   - Repeatedly refusing his demand to give him the first magic item
   - Telling him to leave after he reveals his condition
   - Choosing to raid the [Emerald Grove](../locations/emerald-grove.md) unless an Insight or Deception check is passed
   - Ignoring or defeating [Elminster](../creatures/elminster.md), causing Gale to leave after [Ketheric](../creatures/ketheric-thorm.md) is defeated
 - [Halsin](../creatures/halsin.md):
-  - Leaving the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) without fully resolving [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse)
+  - Leaving the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) without fully resolving [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md)
 - [Jaheira](../creatures/jaheira.md):
   - Attacking [Isobel](../creatures/isobel.md) in the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) after [Ketheric Thorm](../creatures/ketheric-thorm.md) has retreated[21]
   - Causing Minsc to leave the party
@@ -173,11 +173,11 @@ Once they join the party, companions remain by the player character's side in mo
   - If the [Dark Urge](../creatures/the-dark-urge-origin.md) has obtained the [Slayer](../creatures/slayer.md) form prior to confronting [Orin](../creatures/orin.md) at the [Temple of Bhaal](../locations/bhaal-temple.md), Jaheira and Minsc can appear in a cutscene during the first long rest in [Act Three](../quests/acts/act-three.md). Succeeding on an Intimidation check causes them to leave
   - Sacrificing Minsc to [Sarevok's](../creatures/sarevok-anchev.md) Murder Tribunal without her in the party
 - [Karlach](../creatures/karlach.md):
-  - Heading to [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) without resolving [Hunt the Devil](https://bg3.wiki/wiki/Hunt_the_Devil)
+  - Heading to [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) without resolving [Hunt the Devil](../quests/hunt-the-devil.md)
   - Revealing the location of the Grove to Minthara and confirming their intent on massacring everyone there
   - Choosing to raid the Emerald Grove[20]
 - [Lae'zel](../creatures/laezel.md):
-  - Leaving her on the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) when the party enter the [Shadowfell](https://bg3.wiki/wiki/Shadowfell)
+  - Leaving her on the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) when the party enter the [Shadowfell](../locations/shadowfell.md)
 - [Minsc](../creatures/minsc.md):
   - Causing Jaheira to leave the party
   - If the [Dark Urge](../creatures/the-dark-urge-origin.md) has obtained the [Slayer](../creatures/slayer.md) form, Jaheira and Minsc can appear in a cutscene during the first long rest in [Act Three](../quests/acts/act-three.md). Succeeding on an Intimidation check causes them to leave
@@ -199,14 +199,14 @@ Once they join the party, companions remain by the player character's side in mo
 3. ↑ Losiir is only available if [Lae'zel](../creatures/laezel.md) is chosen as [origin](../character-creation/origins.md).
 4. ↑ Us is available as an attached follower during the prologue and in [Act Three](../quests/acts/act-three.md) if it is un-mutilated and rescued from the [Mind Flayer Colony](../locations/mind-flayer-colony.md). During the Early Access Version of the game, Us was a temporary companion.
 5. ↑ Scratch is available as an attached follower in all three acts.
-6. ↑ After rescuing Halsin by defeating the Goblins inside the [Worg Pens](https://bg3.wiki/wiki/Worg_Pens) within the [Shattered Sanctum](../locations/shattered-sanctum.md), he can be recruited as an attached follower until all the Goblin leaders are defeated.
+6. ↑ After rescuing Halsin by defeating the Goblins inside the [Worg Pens](../locations/worg-pens.md) within the [Shattered Sanctum](../locations/shattered-sanctum.md), he can be recruited as an attached follower until all the Goblin leaders are defeated.
 7. ↑ Glut is available as an attached follower in the [Underdark](../locations/underdark.md), but not in [Grymforge](../locations/grymforge.md).
 8. ↑ Sazza can be recruited as an attached follower in the [Makeshift Prison](https://bg3.wiki/wiki/Makeshift_Prison) and stays with the party until led to the [Goblin Camp](../locations/goblin-camp.md).
 9. ↑ Jaheira can be recruited as an attached follower during the assault on [Moonrise Towers](../locations/moonrise-towers.md) and remains as such until after the party's first fight with [Ketheric Thorm](../creatures/ketheric-thorm.md) atop Moonrise Towers. Afterwards, she can be recruited as a permanent companion.
-10. ↑ If Minthara is saved from the deep gnome questioners in [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison), she can be recruited as an attached follower and must then be led out of the prison to the campsite. After that, Minthara can be recruited as a permanent companion.
+10. ↑ If Minthara is saved from the deep gnome questioners in [Moonrise Towers Prison](../locations/moonrise-towers-prison.md), she can be recruited as an attached follower and must then be led out of the prison to the campsite. After that, Minthara can be recruited as a permanent companion.
 11. ↑ Boo is only available as a summon to [Minsc](../creatures/minsc.md), who, in turn, is recruitable in Act Three.
-12. ↑ Counsellor Florrick becomes an attached follower while she is being led to freedom from [Wyrm's Rock Prison](https://bg3.wiki/wiki/Wyrm's_Rock_Prison).
-13. ↑ Hope is available as an attached follower during the fight against [Raphael](https://bg3.wiki/wiki/Raphael).
+12. ↑ Counsellor Florrick becomes an attached follower while she is being led to freedom from [Wyrm's Rock Prison](../locations/wyrms-rock-prison.md).
+13. ↑ Hope is available as an attached follower during the fight against [Raphael](../creatures/raphael.md).
 14. ↑ 14.0 14.1 Omeluum and Ulder Ravengard are available as attached followers in the [Iron Throne](../locations/iron-throne.md).
 15. ↑ Zanner Toobin is available as an attached follower in the [Steel Watch Foundry](../locations/steel-watch-foundry.md).
 16. ↑ There are multiple paths to many of the triggers listed in this section. For a comprehensive analysis, see: [EVERY Way To Make a Companion Leave Forever in Baldur's Gate 3](https://www.youtube.com/watch?v=p_lk8WzlVPw) – SlimX

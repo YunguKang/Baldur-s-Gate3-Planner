@@ -34,25 +34,25 @@ Female
 
 ### Faction
 
-[Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days)
+[Circus of the Last Days](../locations/circus-of-the-last-days.md)
 
 ## Stats
 
 ### Size
 
-[Medium](https://bg3.wiki/wiki/Medium)
+[Medium](../core-rules/creature-size.md)
 
 ### Type
 
-[Humanoid](https://bg3.wiki/wiki/Humanoid)
+[Humanoid](../races/humanoid.md)
 
 ### Race
 
-[Human](https://bg3.wiki/wiki/Human)
+[Human](../races/human.md)
 
 ### Class
 
-[Bard](https://bg3.wiki/wiki/Bard)
+[Bard](../classes/bard.md)
 
 - Balanced
 - Explorer
@@ -110,10 +110,10 @@ Female
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Improved Bardic Inspiration**](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature))Increases the bonus of [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Improved Bardic Inspiration**](../features/passive/improved-bardic-inspiration-passive-feature.md)Increases the bonus of [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Explorer Difficulty Stats
 
@@ -167,10 +167,10 @@ Female
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Improved Bardic Inspiration**](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature))Increases the bonus of [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Improved Bardic Inspiration**](../features/passive/improved-bardic-inspiration-passive-feature.md)Increases the bonus of [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Tactician Difficulty Stats
 
@@ -224,10 +224,10 @@ Female
 
 ## Features
 
-- [**Bardic Inspiration**](https://bg3.wiki/wiki/Bardic_Inspiration_(passive_feature))Can use [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Font of Inspiration**](https://bg3.wiki/wiki/Font_of_Inspiration)Regains all [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(resource)) after a long or short [rest](https://bg3.wiki/wiki/Rest).
-- [**Improved Bardic Inspiration**](https://bg3.wiki/wiki/Improved_Bardic_Inspiration_(passive_feature))Increases the bonus of [Bardic Inspiration](https://bg3.wiki/wiki/Bardic_Inspiration_(class_action)).
-- [**Opportunity Attack**](https://bg3.wiki/wiki/Opportunity_Attack)Attack an enemy moving out of reach.
+- [**Bardic Inspiration**](../features/passive/bardic-inspiration-passive-feature.md)Can use [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Font of Inspiration**](../features/passive/font-of-inspiration.md)Regains all [Bardic Inspiration](../features/other/bardic-inspiration-resource.md) after a long or short [rest](https://bg3.wiki/wiki/Rest).
+- [**Improved Bardic Inspiration**](../features/passive/improved-bardic-inspiration-passive-feature.md)Increases the bonus of [Bardic Inspiration](../features/actions/bardic-inspiration-class-action.md).
+- [**Opportunity Attack**](../features/passive/opportunity-attack.md)Attack an enemy moving out of reach.
 
 ## Technical
 
@@ -251,7 +251,7 @@ Female
 
 `WYR_Circus_GenericPerformer`
 
-**Viola Silvertongue** is a [human](https://bg3.wiki/wiki/Human) [Bard](https://bg3.wiki/wiki/Bard) performing at the [Circus of the Last Days](https://bg3.wiki/wiki/Circus_of_the_Last_Days) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Viola Silvertongue** is a [human](../races/human.md) [Bard](../classes/bard.md) performing at the [Circus of the Last Days](../locations/circus-of-the-last-days.md) in [Act Three](../quests/acts/act-three.md).
 
 > “ Viola Silvertongue - at your service. Or I will be, once my set is done! „
 
@@ -259,34 +259,34 @@ Female
 
 ## Involvement
 
-Viola performs alongside [Calliope Blingsdorf](https://bg3.wiki/wiki/Calliope_Blingsdorf) and plays the [Flute](https://bg3.wiki/wiki/Flute). She is confident and charismatic. If a bard party member talks to Viola, she assumes they are another hire of [Lucretious](https://bg3.wiki/wiki/Lucretious), views them as competition, and is quite rude and haughty, telling the talking party member to walk off a cliff.[1] Viola is known to be opposed to Lucretious hiring any other bards - other members of the circus may comment on this, including [Klaus](https://bg3.wiki/wiki/Klaus)[2] and [Medrash](https://bg3.wiki/wiki/Medrash).[3]
+Viola performs alongside [Calliope Blingsdorf](calliope-blingsdorf.md) and plays the [Flute](../items/other/flute.md). She is confident and charismatic. If a bard party member talks to Viola, she assumes they are another hire of [Lucretious](../creatures/lucretious.md), views them as competition, and is quite rude and haughty, telling the talking party member to walk off a cliff.[1] Viola is known to be opposed to Lucretious hiring any other bards - other members of the circus may comment on this, including [Klaus](../creatures/klaus.md)[2] and [Medrash](../creatures/medrash.md).[3]
 
 ## Combat
 
 ### Attacks and actions
 
-[Combat Inspiration](https://bg3.wiki/wiki/Combat_Inspiration) (Bonus Action + Bardic Inspiration)
+[Combat Inspiration](../features/actions/combat-inspiration.md) (Bonus Action + Bardic Inspiration)
 
-Inspire an ally to add a +1d6 bonus to their next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll), [Ability Check](https://bg3.wiki/wiki/Ability_Check), [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), weapon damage, or [Armour Class](https://bg3.wiki/wiki/Armour_Class).
+Inspire an ally to add a +1d6 bonus to their next [Attack Roll](../core-rules/attacks.md), [Ability Check](../core-rules/abilities.md), [Saving Throw](../core-rules/saving-throws.md), weapon damage, or [Armour Class](../core-rules/armour-class.md).
 
 - Range: 18 m (60 ft)
 
-[Perform (flute)](https://bg3.wiki/wiki/Perform_(flute))
+[Perform (flute)](../features/actions/perform-flute.md)
 
 Play a tune to attract and delight those around you.
 
-[Tasha's Hideous Laughter](https://bg3.wiki/wiki/Tasha%27s_Hideous_Laughter) (Action + Level 1 Spell Slot)
+[Tasha's Hideous Laughter](../spells/level-1/tashas-hideous-laughter.md) (Action + Level 1 Spell Slot)
 
-Leave a creature [Prone](https://bg3.wiki/wiki/Prone) with laughter, without the ability to get up.
+Leave a creature [Prone](../conditions/prone.md) with laughter, without the ability to get up.
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-[Vicious Mockery](https://bg3.wiki/wiki/Vicious_Mockery) (Action)
+[Vicious Mockery](../spells/level-0/vicious-mockery.md) (Action)
 
-Insult a creature: it has [Disadvantage](https://bg3.wiki/wiki/Disadvantage) on its next [Attack Roll](https://bg3.wiki/wiki/Attack_Roll).
+Insult a creature: it has [Disadvantage](../core-rules/advantage.md) on its next [Attack Roll](../core-rules/attacks.md).
 
-- [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [WIS](../core-rules/abilities/wisdom.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
 ## Quotes

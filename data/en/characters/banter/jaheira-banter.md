@@ -15,11 +15,11 @@ wiki_categories:
 # Jaheira/Banter
 
 - Party interactions
-- • [Overview](../../creatures/jaheira.md)<br>• [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• Banter
-- **[Astarion](../../creatures/astarion.md)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](astarion-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](gale-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](../../creatures/karlach.md)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](karlach-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](../../creatures/laezel.md)** • [Approval](https://bg3.wiki/wiki/Lae'zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval)<br>• [Banter](laezel-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Lae'zel/Romance) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](../../creatures/wyll.md)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](wyll-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](../../creatures/halsin.md)** • [Approval](../../unsorted/halsin-approval.md)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](halsin-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](../../creatures/minthara.md)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](minthara-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Minsc](../../creatures/minsc.md)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](minsc-banter.md)
+- • [Overview](../../creatures/jaheira.md)<br>• [Approval](../subpages/jaheira-approval.md)<br>• [Disapproval](../subpages/jaheira-disapproval.md)<br>• Banter
+- **[Astarion](../../creatures/astarion.md)** • [Approval](../subpages/astarion-approval.md)<br>• [Disapproval](../subpages/astarion-disapproval.md)<br>• [Banter](astarion-banter.md)<br>• [Romance](../subpages/astarion-romance.md) **[Gale](../../creatures/gale.md)** • [Approval](../subpages/gale-approval.md)<br>• [Disapproval](../subpages/gale-disapproval.md)<br>• [Banter](gale-banter.md)<br>• [Romance](../../meta/gale-romance.md) **[Karlach](../../creatures/karlach.md)** • [Approval](../subpages/karlach-approval.md)<br>• [Disapproval](../subpages/karlach-disapproval.md)<br>• [Banter](karlach-banter.md)<br>• [Romance](../subpages/karlach-romance.md) **[Lae'zel](../../creatures/laezel.md)** • [Approval](../subpages/laezel-approval.md)<br>• [Disapproval](../subpages/laezel-disapproval.md)<br>• [Banter](laezel-banter.md)<br>• [Romance](../../meta/laezel-romance.md) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](../subpages/shadowheart-approval.md)<br>• [Disapproval](../subpages/shadowheart-disapproval.md)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](../subpages/shadowheart-romance.md) **[Wyll](../../creatures/wyll.md)** • [Approval](../subpages/wyll-approval.md)<br>• [Disapproval](../subpages/wyll-disapproval.md)<br>• [Banter](wyll-banter.md)<br>• [Romance](../../meta/wyll-romance.md) **[Halsin](../../creatures/halsin.md)** • [Approval](../subpages/halsin-approval.md)<br>• [Disapproval](../subpages/halsin-disapproval.md)<br>• [Banter](halsin-banter.md)<br>• [Romance](../subpages/halsin-romance.md) **[Minthara](../../creatures/minthara.md)** • [Approval](../subpages/minthara-approval.md)<br>• [Disapproval](../subpages/minthara-disapproval.md)<br>• [Banter](minthara-banter.md)<br>• [Romance](../subpages/minthara-romance.md) **[Minsc](../../creatures/minsc.md)** • [Approval](../subpages/minsc-approval.md)<br>• [Disapproval](../subpages/minsc-disapproval.md)<br>• [Banter](minsc-banter.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Party_interactions)<br>• e
 
-| [Overview](../../creatures/jaheira.md) | [Approval](https://bg3.wiki/wiki/Jaheira/Approval) | [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Jaheira/Location_Remarks) |
+| [Overview](../../creatures/jaheira.md) | [Approval](../subpages/jaheira-approval.md) | [Disapproval](../subpages/jaheira-disapproval.md) | Banter | [Location Remarks](../subpages/jaheira-location-remarks.md) |
 |---|---|---|---|---|
 
 A collection of [Jaheira's](../../creatures/jaheira.md) remarks and overhead conversations with other characters.
@@ -753,7 +753,7 @@ High (40+):
 
 ---
 
-(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House))
+(At [Water Queen's House](../../locations/water-queens-house.md))
 
 - **Karlach**: This place is so peaceful. Maybe I should convert.
 - **Jaheira**: I've done my share of praying to her, though not for the cause of peace. My faith was suddenly found on choppy seas.
@@ -770,7 +770,7 @@ High (40+):
 
 ### Jaheira and Lae'zel
 
-(At [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks))
+(At [Grey Harbour Docks](../../locations/grey-harbour-docks.md))
 
 - **Jaheira**: Ugh. I have no love for the sea, but the city would not be what it is without these ships. That lends them a kind of beauty, I suppose.
 - **Lae'zel**: Indeed. There is no more impressive sight than a githyanki spelljammer with its astral sails unfurled.[8]
@@ -805,7 +805,7 @@ High (40+):
 
 ---
 
-(At [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool))
+(At [Morphic Pool](../../locations/morphic-pool.md))
 
 - **Jaheira**: And now another 'final' battle. This small band has gone further than any army could have in its place.
 - **Shadowheart**: You didn't seek to gather the Harpers for one last charge? Fodder for heroic ballads yet to be written, perhaps.
@@ -849,7 +849,7 @@ High (40+):
 
 ---
 
-(At the entrance to the [Guildhall](https://bg3.wiki/wiki/Guildhall))
+(At the entrance to the [Guildhall](../../locations/guildhall.md))
 
 - **Wyll**: Odd - I'd expect a Flaming Fist or four to be stationed nearby.
 - **Jaheira**: They stick to sunnier streets. Heavens forbid they disrupt any of that Guild business they're so well-paid to ignore, hm?
@@ -858,7 +858,7 @@ High (40+):
 
 ---
 
-(At [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins))
+(At [Undercity Ruins](../../locations/undercity-ruins.md))
 
 - **Wyll**: My first visit to the undercity. A haven for undead, or so my tutors said.
 - **Jaheira**: Shadow people roaming shadow streets. There's little more to learn down here but some depressing ways to die.
@@ -883,7 +883,7 @@ High (40+):
 
 ### Jaheira and Halsin
 
-(At [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park))
+(At [Bloomridge Park](../../locations/bloomridge-park.md))
 
 - **Halsin**: Ah, a glimpse of nature. Like a sip of water to parched lips, eh, Jaheira?
 - **Jaheira**: Baldurians think all druids to be hay-haired idlers, Halsin. Perhaps we ought not speak of nature - but high art, or politics?
@@ -900,7 +900,7 @@ High (40+):
 
 ### Jaheira and Minsc
 
-(At [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers))
+(At [Lower City Sewers](../../locations/lower-city-sewers.md))
 
 - **Minsc**: AH! The smell of adventure, in the very heart of the city!
 - **Jaheira**: The city's lower intestine, perhaps.
@@ -908,7 +908,7 @@ High (40+):
 
 ---
 
-(At [Guildhall](https://bg3.wiki/wiki/Guildhall))
+(At [Guildhall](../../locations/guildhall.md))
 
 - **Jaheira**: If Nine-Fingers survived the fray, she will be right back to work in there. We ought to speak to her.
 - **Minsc**: She has you in her thrall, Jaheira. Minsc will still her serpent tongue, before it has a chance to twine around your thoughts!
@@ -916,7 +916,7 @@ High (40+):
 
 ---
 
-(At [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park))
+(At [Bloomridge Park](../../locations/bloomridge-park.md))
 
 - **Minsc**: All of these statues - could they, too, be heroes all? Frozen in stone until the city has need of them?
 - **Jaheira**: The Harpers keep records of those who fought for the city - I think I would recall mention of a bare-assed little cherub in all our story and song.
@@ -947,7 +947,7 @@ High (40+):
 1. ↑ 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 These lines are direct references to [the same lines](https://baldursgate.fandom.com/wiki/Jaheira/Quotes) she had in previous Baldur's Gate games. Some of they are word for word, the others slightly differ but are spoke in the same manner.
 2. ↑ Presumably referring to [Minsc](../../creatures/minsc.md).
 3. ↑ [Malar](https://forgottenrealms.fandom.com/wiki/Malar) is a lesser deity, also called "The Beast of Beasts".
-4. ↑ 4.0 4.1 4.2 [Eldath](https://forgottenrealms.fandom.com/wiki/Eldath) is a goddess of peace and calm water, a servant of [Silvanus](https://bg3.wiki/wiki/Silvanus) who considers [Mielikki](../../lore/deities.md) to be her divine sister.
+4. ↑ 4.0 4.1 4.2 [Eldath](https://forgottenrealms.fandom.com/wiki/Eldath) is a goddess of peace and calm water, a servant of [Silvanus](../../creatures/silvanus.md) who considers [Mielikki](../../lore/deities.md) to be her divine sister.
 5. ↑ These banter lines appear in certain episodes while the party is in non-teleportable areas. In other similar cases, an attempt to speak with Jaheira prompts a single-line cinematic dialogue
 6. ↑ The term [eladrin](https://forgottenrealms.fandom.com/wiki/eladrin) has multiple meanings – here, Jaheira refers to her [high elven](../../races/elf.md) ancestry.
 7. ↑ Referring to her first meeting with the player character, during which she offered them wine spiked with Klauthgrass – a herb meant to elicit the truth.

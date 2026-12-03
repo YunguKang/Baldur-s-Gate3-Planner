@@ -15,11 +15,11 @@ wiki_categories:
 # Lae'zel/Banter
 
 - Party interactions
-- • [Overview](../../creatures/laezel.md)<br>• [Approval](https://bg3.wiki/wiki/Lae'zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Lae'zel/Romance)
-- **[Astarion](../../creatures/astarion.md)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](astarion-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](gale-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](../../creatures/karlach.md)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](karlach-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](../../creatures/wyll.md)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](wyll-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](../../creatures/halsin.md)** • [Approval](../../unsorted/halsin-approval.md)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](halsin-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](../../creatures/minthara.md)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](minthara-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](../../creatures/jaheira.md)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](jaheira-banter.md) **[Minsc](../../creatures/minsc.md)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](minsc-banter.md)
+- • [Overview](../../creatures/laezel.md)<br>• [Approval](../subpages/laezel-approval.md)<br>• [Disapproval](../subpages/laezel-disapproval.md)<br>• Banter<br>• [Romance](../../meta/laezel-romance.md)
+- **[Astarion](../../creatures/astarion.md)** • [Approval](../subpages/astarion-approval.md)<br>• [Disapproval](../subpages/astarion-disapproval.md)<br>• [Banter](astarion-banter.md)<br>• [Romance](../subpages/astarion-romance.md) **[Gale](../../creatures/gale.md)** • [Approval](../subpages/gale-approval.md)<br>• [Disapproval](../subpages/gale-disapproval.md)<br>• [Banter](gale-banter.md)<br>• [Romance](../../meta/gale-romance.md) **[Karlach](../../creatures/karlach.md)** • [Approval](../subpages/karlach-approval.md)<br>• [Disapproval](../subpages/karlach-disapproval.md)<br>• [Banter](karlach-banter.md)<br>• [Romance](../subpages/karlach-romance.md) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](../subpages/shadowheart-approval.md)<br>• [Disapproval](../subpages/shadowheart-disapproval.md)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](../subpages/shadowheart-romance.md) **[Wyll](../../creatures/wyll.md)** • [Approval](../subpages/wyll-approval.md)<br>• [Disapproval](../subpages/wyll-disapproval.md)<br>• [Banter](wyll-banter.md)<br>• [Romance](../../meta/wyll-romance.md) **[Halsin](../../creatures/halsin.md)** • [Approval](../subpages/halsin-approval.md)<br>• [Disapproval](../subpages/halsin-disapproval.md)<br>• [Banter](halsin-banter.md)<br>• [Romance](../subpages/halsin-romance.md) **[Minthara](../../creatures/minthara.md)** • [Approval](../subpages/minthara-approval.md)<br>• [Disapproval](../subpages/minthara-disapproval.md)<br>• [Banter](minthara-banter.md)<br>• [Romance](../subpages/minthara-romance.md) **[Jaheira](../../creatures/jaheira.md)** • [Approval](../subpages/jaheira-approval.md)<br>• [Disapproval](../subpages/jaheira-disapproval.md)<br>• [Banter](jaheira-banter.md) **[Minsc](../../creatures/minsc.md)** • [Approval](../subpages/minsc-approval.md)<br>• [Disapproval](../subpages/minsc-disapproval.md)<br>• [Banter](minsc-banter.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Party_interactions)<br>• e
 
-| [Overview](../../creatures/laezel.md) | [Approval](https://bg3.wiki/wiki/Lae'zel/Approval) | [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Lae'zel/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Lae'zel/Romance) | [Cinematics](https://bg3.wiki/wiki/Lae'zel/Cinematics) |
+| [Overview](../../creatures/laezel.md) | [Approval](../subpages/laezel-approval.md) | [Disapproval](../subpages/laezel-disapproval.md) | Banter | [Location Remarks](../subpages/laezel-location-remarks.md) | [Romance](../../meta/laezel-romance.md) | [Cinematics](../subpages/laezel-cinematics.md) |
 |---|---|---|---|---|---|---|
 
 A collection of [Lae'zel's](../../creatures/laezel.md) responds, reactions and overhead conversations with other characters.
@@ -334,7 +334,7 @@ Partnered - Low approval:
 
 ### Interacting with environment
 
-- *(The globe)* [Toril](https://bg3.wiki/wiki/Toril). One pebble among many.
+- *(The globe)* [Toril](../../locations/toril.md). One pebble among many.
 - *(The astrolabe)*
   - All those worlds among the stars, ripe for the Githyanki Empire's plucking.
   - Realmspace[9] is vast. Countless worlds to be mapped, kingdoms to be conquered.
@@ -662,7 +662,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town))
+(At [Reithwin Town](../../locations/reithwin-town.md))
 
 - **Astarion**: Just once, I'd like to find a village that hasn't been plundered and destroyed.
 - **Lae'zel**: Indeed. All the best weapons have already been scavenged.
@@ -682,7 +682,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild))
+(At [Mason's Guild](../../locations/masons-guild.md))
 
 - **Lae'zel**: 'Mason's Guild'. The githyanki would call this a or'mlar: an alliance of mlar.[4]
 - **Astarion**: And what is a 'mlar', exactly?
@@ -807,7 +807,7 @@ Partnered - Low approval:
 ### Lae'zel and Gale
 
 - **Gale**: Tell me, Lae'zel, when you say we might be 'purified' at your crèche, what does that mean exactly?
-- **Lae'zel**: A ghustil[4] will affix the [zaith'isk](https://bg3.wiki/wiki/Zaith'isk), the purifier, to our heads.
+- **Lae'zel**: A ghustil[4] will affix the [zaith'isk](../../world/zaithisk.md), the purifier, to our heads.
 - **Lae'zel**: Its magic will quell the parasite in an instant.
 
 ---
@@ -938,7 +938,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur's_Mouth))
+(At [Baldur's Mouth](../../locations/baldurs-mouth.md))
 
 - **Lae'zel**: Drink, dance, and song. Tu'narath's[13] residents are known to partake in all three. Substantially.
 - **Gale**: Is that so? I assumed there to be little time for frivolity amongst all the fighting.
@@ -947,7 +947,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park))
+(At [Bloomridge Park](../../locations/bloomridge-park.md))
 
 - **Lae'zel**: These children and their pets lack discipline. Were they githyanki, I'd recommend further training.
 - **Gale**: Not everyone approaches the raising of their young with such militaristic vigour.
@@ -957,7 +957,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks))
+(At [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md))
 
 - **Lae'zel**: Fireworks - a particularly gnomish field of art, no?
 - **Gale**: Indeed. More than simple craft, it's a way of life for some of them.
@@ -967,7 +967,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion))
+(At [Philgrave's Mansion](../../locations/philgraves-mansion.md))
 
 - **Gale**: There's magic here, but it's of a rancid, impure form. Nothing like the true Weave at all.
 - **Lae'zel**: This is why I appreciate a sharp blade to a ball of fire or a bolt of lightning. The Weave is inconsistent, unruly.
@@ -985,9 +985,9 @@ Partnered - Low approval:
 
 ---
 
-(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House))
+(At [Water Queen's House](../../locations/water-queens-house.md))
 
-- **Lae'zel**: Githyanki [gish](https://bg3.wiki/wiki/Gish) sail skiffs[15] through the Astral Sea, an ocean far larger than Umberlee's.
+- **Lae'zel**: Githyanki [gish](../../creatures/gish.md) sail skiffs[15] through the Astral Sea, an ocean far larger than Umberlee's.
 - **Gale**: Does the Astral Sea come with an equally irritable goddess?
 
 (*If Lae'zel no longer loyal to Vlaakith*)
@@ -1073,7 +1073,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Forest](https://bg3.wiki/wiki/Forest))
+(At [Forest](../../locations/forest.md))
 
 - **Karlach**: Ahh, smell that? Fresh forest air.
 - **Lae'zel**: I smell only fear - the fear of cowards lying in wait for an ambush.
@@ -1150,7 +1150,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath's_Estate))
+(At [Lady Jannath's Estate](../../locations/lady-jannaths-estate.md))
 
 - **Karlach**: Phew! Wouldn't mind shacking up in a place like this.
 - **Lae'zel**: Yes - and quite an attractive target for githyanki raiders. They'd plunder the village and fly off with the spoils.
@@ -1314,7 +1314,7 @@ Partnered - Low approval:
 
 ---
 
-(*After the confrontation with the Githyanki at [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass)*)
+(*After the confrontation with the Githyanki at [Mountain Pass](../../locations/mountain-pass.md)*)
 
 - **Lae'zel**: The [traitor kith'rak](../../creatures/voss.md) takes great interest in this relic of yours, Shadowheart. Or should I say... weapon.
 - **Lae'zel**: What are you hiding?
@@ -1356,7 +1356,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison))
+(At [Moonrise Towers Prison](../../locations/moonrise-towers-prison.md))
 
 - **Shadowheart**: All those locked cells. A girl could cause all sorts of mischief with skilled fingers and a hairpin...
 - **Lae'zel**: You have done mischief enough with hairpins, if your tresses are an indication. The prisoners would be a hindrance.
@@ -1371,7 +1371,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool))
+(At [Morphic Pool](../../locations/morphic-pool.md))
 
 - **Lae'zel**: Ready your weapons. This will not be resolved by wits alone.
 - **Shadowheart**: You're right - though I like to think my wits are the best weapon I have.
@@ -1566,7 +1566,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers))
+(At [Lower City Sewers](../../locations/lower-city-sewers.md))
 
 - **Lae'zel**: Baldur's Gate's sewer system could use a few... improvements.
 - **Wyll**: The smell getting to you, Lae'zel?
@@ -1660,7 +1660,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild) Rebel Hideout)
+(At [Mason's Guild](../../locations/masons-guild.md) Rebel Hideout)
 
 - **Minthara**: How curious. The shadow curse has not touched this place.
 - **Lae'zel**: And by the looks of it, its riches have gone unplundered.
@@ -1668,7 +1668,7 @@ Partnered - Low approval:
 
 ---
 
-(At [House of Healing](https://bg3.wiki/wiki/House_of_Healing))
+(At [House of Healing](../../locations/house-of-healing.md))
 
 - **Lae'zel**: A waste of space and resources. Gith triage methods obviate the need for such crude facilities.
 - **Minthara**: Tell me about these methods.
@@ -1720,7 +1720,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Guildhall](https://bg3.wiki/wiki/Guildhall))
+(At [Guildhall](../../locations/guildhall.md))
 
 - **Lae'zel**: Two sides, each itching to draw blades against the other.
 - **Minthara**: The sensation is contagious. Which should we oppose?
@@ -1728,7 +1728,7 @@ Partnered - Low approval:
 
 ---
 
-(At [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool))
+(At [Morphic Pool](../../locations/morphic-pool.md))
 
 - **Minthara**: We drow are sensitive to psionic power. And this place throbs with mental power such as I have never known.
 - **Lae'zel**: It threatens all of us, gith and mud worlder alike. But even the brightest blaze can be extinguished.
@@ -1768,7 +1768,7 @@ Partnered - Low approval:
 
 ### Lae'zel and Jaheira
 
-(At [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks))
+(At [Grey Harbour Docks](../../locations/grey-harbour-docks.md))
 
 - **Jaheira**: Ugh. I have no love for the sea, but the city would not be what it is without these ships. That lends them a kind of beauty, I suppose.
 - **Lae'zel**: Indeed. There is no more impressive sight than a githyanki spelljammer with its astral sails unfurled.[22]
@@ -1793,7 +1793,7 @@ Partnered - Low approval:
 
 ## Notes
 
-1. ↑ Translates to "Only in Vlaakith may we find light." – see [githyanki vocabulary](https://bg3.wiki/wiki/Githyanki_vocabulary) for more words and phrases.
+1. ↑ Translates to "Only in Vlaakith may we find light." – see [githyanki vocabulary](../../lore/githyanki-vocabulary.md) for more words and phrases.
 2. ↑ Translates to "Attack!"
 3. ↑ Translates to "Die, creature!"
 4. ↑ 4.0 4.1 4.2 4.3 4.4 4.5 See [githyanki](https://forgottenrealms.fandom.com/wiki/Githyanki%23Society) for more information about different castes in the githyanki society.
@@ -1803,7 +1803,7 @@ Partnered - Low approval:
 8. ↑ 8.0 8.1 8.2 Translates to "Shit."
 9. ↑ [Realmspace](https://forgottenrealms.fandom.com/wiki/Realmspace) is the solar system containing the planet Toril.
 10. ↑ Translates to "spirit" or "sword spirit".
-11. ↑ Apparently, the technique's name can double as a battle cry, as shown in the dialogue with [Guex](https://bg3.wiki/wiki/Guex).
+11. ↑ Apparently, the technique's name can double as a battle cry, as shown in the dialogue with [Guex](../../creatures/guex.md).
 12. ↑ Translates to "outsiders".
 13. ↑ 13.0 13.1 [Tu'narath](https://forgottenrealms.fandom.com/wiki/Tu%27narath) is the githyanki capital city built on a corpse of a dead deity in the Astral Plane.
 14. ↑ Likely confused here with g'lathk – the caste whose job it is to channel their psionics to induce growth on the Astral Plane.

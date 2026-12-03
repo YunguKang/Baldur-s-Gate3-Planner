@@ -27,7 +27,7 @@ Amanita Szarr
 
 ### Family
 
-[Cazador Szarr](https://bg3.wiki/wiki/Cazador_Szarr) (Uncle)<br>Fistula (Grandmother)[1]<br>Dralia (Great-aunt)<br>Blovart (Cousin)<br>Donnela Szarr
+[Cazador Szarr](../creatures/cazador-szarr.md) (Uncle)<br>Fistula (Grandmother)[1]<br>Dralia (Great-aunt)<br>Blovart (Cousin)<br>Donnela Szarr
 
 ### Occupation
 
@@ -37,32 +37,32 @@ Writer
 
 ### Race
 
-[Vampire](https://bg3.wiki/wiki/Vampire) or [Vampire Spawn](https://bg3.wiki/wiki/Vampire_Spawn)
+[Vampire](../races/vampire.md) or [Vampire Spawn](https://bg3.wiki/wiki/Vampire_Spawn)
 
 **Amanita Szarr**, later known as *Lady Incognita*, was a prolific author on vampiric matters.
 
 ## Involvement
 
-Although Amanita is not encountered in any playthrough, her personal journals are inside [Cazador's Palace](https://bg3.wiki/wiki/Cazador%27s_Palace). According to these notes, she was brought to the palace at thirteen years old and introduced to the ballroom for the first time.[2] She was later transformed into a [Vampire](https://bg3.wiki/wiki/Vampire), but refused to participate in what she called *the family rites*.[3] In punishment she was imprisoned in the attic.[4] Amanita rejected the name of Amanita Szarr after her damnation. She renamed herself *Lady Incognita*, and elected to remain in the attic.[5] The party can read some of the books Amanita wrote under her new name.
+Although Amanita is not encountered in any playthrough, her personal journals are inside [Cazador's Palace](../locations/szarr-palace.md). According to these notes, she was brought to the palace at thirteen years old and introduced to the ballroom for the first time.[2] She was later transformed into a [Vampire](../races/vampire.md), but refused to participate in what she called *the family rites*.[3] In punishment she was imprisoned in the attic.[4] Amanita rejected the name of Amanita Szarr after her damnation. She renamed herself *Lady Incognita*, and elected to remain in the attic.[5] The party can read some of the books Amanita wrote under her new name.
 
 ## Literature by Lady Incognita
 
-- [Diseases of the Blood](https://bg3.wiki/wiki/Diseases_of_the_Blood)
-- [The Tourmaline Depths](https://bg3.wiki/wiki/The_Tourmaline_Depths)
-- [Vampires before Vellioth](https://bg3.wiki/wiki/Vampires_before_Vellioth)
+- [Diseases of the Blood](../items/books/diseases-of-the-blood.md)
+- [The Tourmaline Depths](../items/books/the-tourmaline-depths.md)
+- [Vampires before Vellioth](../items/books/vampires-before-vellioth.md)
 
 ## Literature by Amanita Szarr
 
-- [Alturiak 1477](https://bg3.wiki/wiki/Alturiak_1477)
-- [Flamerule 1477](https://bg3.wiki/wiki/Flamerule_1477)
-- [Kythorn 1477](https://bg3.wiki/wiki/Kythorn_1477)
-- [Mirtul 1477](https://bg3.wiki/wiki/Mirtul_1477)
-- [Tarsakh 1477](https://bg3.wiki/wiki/Tarsakh_1477)
+- [Alturiak 1477](../items/books/alturiak-1477.md)
+- [Flamerule 1477](../items/books/flamerule-1477.md)
+- [Kythorn 1477](../items/books/kythorn-1477.md)
+- [Mirtul 1477](../items/books/mirtul-1477.md)
+- [Tarsakh 1477](../items/books/tarsakh-1477.md)
 
 ## Notes and references
 
-1. ↑ [Mirtul 1477](https://bg3.wiki/wiki/Mirtul_1477)
-2. ↑ [Tarsakh 1477](https://bg3.wiki/wiki/Tarsakh_1477) by Amanita Szarr
-3. ↑ [Kythorn 1477](https://bg3.wiki/wiki/Kythorn_1477) by Amanita Szarr
-4. ↑ [Tarsakh 1477](https://bg3.wiki/wiki/Tarsakh_1477) by Amanita Szarr
-5. ↑ [Flamerule 1477](https://bg3.wiki/wiki/Flamerule_1477) by Amanita Szarr
+1. ↑ [Mirtul 1477](../items/books/mirtul-1477.md)
+2. ↑ [Tarsakh 1477](../items/books/tarsakh-1477.md) by Amanita Szarr
+3. ↑ [Kythorn 1477](../items/books/kythorn-1477.md) by Amanita Szarr
+4. ↑ [Tarsakh 1477](../items/books/tarsakh-1477.md) by Amanita Szarr
+5. ↑ [Flamerule 1477](../items/books/flamerule-1477.md) by Amanita Szarr

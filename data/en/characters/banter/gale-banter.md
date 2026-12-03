@@ -15,14 +15,14 @@ wiki_categories:
 # Gale/Banter
 
 - Party interactions
-- • [Overview](https://bg3.wiki/wiki/Gale)<br>• [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance)
-- **[Astarion](../../creatures/astarion.md)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](astarion-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Karlach](../../creatures/karlach.md)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](karlach-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](../../creatures/laezel.md)** • [Approval](https://bg3.wiki/wiki/Lae'zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval)<br>• [Banter](laezel-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Lae'zel/Romance) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](../../creatures/wyll.md)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](wyll-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](../../creatures/halsin.md)** • [Approval](../../unsorted/halsin-approval.md)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](halsin-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](../../creatures/minthara.md)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](minthara-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](../../creatures/jaheira.md)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](jaheira-banter.md) **[Minsc](../../creatures/minsc.md)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](minsc-banter.md)
+- • [Overview](../../creatures/gale.md)<br>• [Approval](../subpages/gale-approval.md)<br>• [Disapproval](../subpages/gale-disapproval.md)<br>• Banter<br>• [Romance](../../meta/gale-romance.md)
+- **[Astarion](../../creatures/astarion.md)** • [Approval](../subpages/astarion-approval.md)<br>• [Disapproval](../subpages/astarion-disapproval.md)<br>• [Banter](astarion-banter.md)<br>• [Romance](../subpages/astarion-romance.md) **[Karlach](../../creatures/karlach.md)** • [Approval](../subpages/karlach-approval.md)<br>• [Disapproval](../subpages/karlach-disapproval.md)<br>• [Banter](karlach-banter.md)<br>• [Romance](../subpages/karlach-romance.md) **[Lae'zel](../../creatures/laezel.md)** • [Approval](../subpages/laezel-approval.md)<br>• [Disapproval](../subpages/laezel-disapproval.md)<br>• [Banter](laezel-banter.md)<br>• [Romance](../../meta/laezel-romance.md) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](../subpages/shadowheart-approval.md)<br>• [Disapproval](../subpages/shadowheart-disapproval.md)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](../subpages/shadowheart-romance.md) **[Wyll](../../creatures/wyll.md)** • [Approval](../subpages/wyll-approval.md)<br>• [Disapproval](../subpages/wyll-disapproval.md)<br>• [Banter](wyll-banter.md)<br>• [Romance](../../meta/wyll-romance.md) **[Halsin](../../creatures/halsin.md)** • [Approval](../subpages/halsin-approval.md)<br>• [Disapproval](../subpages/halsin-disapproval.md)<br>• [Banter](halsin-banter.md)<br>• [Romance](../subpages/halsin-romance.md) **[Minthara](../../creatures/minthara.md)** • [Approval](../subpages/minthara-approval.md)<br>• [Disapproval](../subpages/minthara-disapproval.md)<br>• [Banter](minthara-banter.md)<br>• [Romance](../subpages/minthara-romance.md) **[Jaheira](../../creatures/jaheira.md)** • [Approval](../subpages/jaheira-approval.md)<br>• [Disapproval](../subpages/jaheira-disapproval.md)<br>• [Banter](jaheira-banter.md) **[Minsc](../../creatures/minsc.md)** • [Approval](../subpages/minsc-approval.md)<br>• [Disapproval](../subpages/minsc-disapproval.md)<br>• [Banter](minsc-banter.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Party_interactions)<br>• e
 
-| [Overview](https://bg3.wiki/wiki/Gale) | [Approval](https://bg3.wiki/wiki/Gale/Approval) | [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Gale/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Gale/Romance) | [Cinematics](https://bg3.wiki/wiki/Gale/Cinematics) |
+| [Overview](../../creatures/gale.md) | [Approval](../subpages/gale-approval.md) | [Disapproval](../subpages/gale-disapproval.md) | Banter | [Location Remarks](../subpages/gale-location-remarks.md) | [Romance](../../meta/gale-romance.md) | [Cinematics](../subpages/gale-cinematics.md) |
 |---|---|---|---|---|---|---|
 
-A collection of [Gale's](https://bg3.wiki/wiki/Gale) responds, reactions and overhead conversations with other characters.
+A collection of [Gale's](../../creatures/gale.md) responds, reactions and overhead conversations with other characters.
 
 ## Greetings
 
@@ -988,7 +988,7 @@ Broken up:
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild) Rebel Hideout)
+(At [Mason's Guild](../../locations/masons-guild.md) Rebel Hideout)
 
 - **Astarion**: What's this? A clever little hideaway?
 - **Gale**: Not just clever - rather ingenious. Somehow its construction keeps the Shadow Curse at bay.
@@ -1028,7 +1028,7 @@ Broken up:
 
 ---
 
-(At [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers))
+(At [Lower City Sewers](../../locations/lower-city-sewers.md))
 
 - **Astarion**: I gave my return to Baldur's Gate a lot of thought. I never pictured this, though.
 - **Gale**: What did you have in mind? A quiet party, toasting your return with a few good friends?
@@ -1112,7 +1112,7 @@ Broken up:
 
 ---
 
-(At [Forest](https://bg3.wiki/wiki/Forest))
+(At [Forest](../../locations/forest.md))
 
 - **Gale**: Nothing like a brisk stroll through the forest to invigorate the spirit.
 - **Karlach**: I was just thinking the same thing, but less poetically.
@@ -1191,7 +1191,7 @@ Broken up:
 
 ---
 
-(At [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse))
+(At [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md))
 
 - **Karlach**: Whoa! Almost slipped there.
 - **Gale**: You wouldn't be the first, I'd wager. It's been some time since these walkways felt the carpenter's hammer.
@@ -1251,7 +1251,7 @@ Broken up:
 
 ---
 
-(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks))
+(At [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md))
 
 - **Karlach**: Oof. Karlach and explosives, not a good mix.
 - **Gale**: You and I both. Let's just stay very calm, very serene. The last thing we need is to set this place off.
@@ -1319,7 +1319,7 @@ Broken up:
 ### Gale and Lae'zel
 
 - **Gale**: Tell me, Lae'zel, when you say we might be 'purified' at your crèche, what does that mean exactly?
-- **Lae'zel**: A ghustil[10] will affix the [zaith'isk](https://bg3.wiki/wiki/Zaith'isk), the purifier, to our heads.
+- **Lae'zel**: A ghustil[10] will affix the [zaith'isk](../../world/zaithisk.md), the purifier, to our heads.
 - **Lae'zel**: Its magic will quell the parasite in an instant.
 
 ---
@@ -1450,7 +1450,7 @@ Broken up:
 
 ---
 
-(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur's_Mouth))
+(At [Baldur's Mouth](../../locations/baldurs-mouth.md))
 
 - **Lae'zel**: Drink, dance, and song. Tu'narath's[12] residents are known to partake in all three. Substantially.
 - **Gale**: Is that so? I assumed there to be little time for frivolity amongst all the fighting.
@@ -1459,7 +1459,7 @@ Broken up:
 
 ---
 
-(At [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park))
+(At [Bloomridge Park](../../locations/bloomridge-park.md))
 
 - **Lae'zel**: These children and their pets lack discipline. Were they githyanki, I'd recommend further training.
 - **Gale**: Not everyone approaches the raising of their young with such militaristic vigour.
@@ -1469,7 +1469,7 @@ Broken up:
 
 ---
 
-(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks))
+(At [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md))
 
 - **Lae'zel**: Fireworks - a particularly gnomish field of art, no?
 - **Gale**: Indeed. More than simple craft, it's a way of life for some of them.
@@ -1479,7 +1479,7 @@ Broken up:
 
 ---
 
-(At [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion))
+(At [Philgrave's Mansion](../../locations/philgraves-mansion.md))
 
 - **Gale**: There's magic here, but it's of a rancid, impure form. Nothing like the true Weave at all.
 - **Lae'zel**: This is why I appreciate a sharp blade to a ball of fire or a bolt of lightning. The Weave is inconsistent, unruly.
@@ -1497,9 +1497,9 @@ Broken up:
 
 ---
 
-(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House))
+(At [Water Queen's House](../../locations/water-queens-house.md))
 
-- **Lae'zel**: Githyanki [gish](https://bg3.wiki/wiki/Gish) sail skiffs[14] through the Astral Sea, an ocean far larger than Umberlee's.
+- **Lae'zel**: Githyanki [gish](../../creatures/gish.md) sail skiffs[14] through the Astral Sea, an ocean far larger than Umberlee's.
 - **Gale**: Does the Astral Sea come with an equally irritable goddess?
 
 (*If Lae'zel no longer loyal to Vlaakith*)
@@ -1710,7 +1710,7 @@ Broken up:
 
 ---
 
-(At [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool))
+(At [Morphic Pool](../../locations/morphic-pool.md))
 
 - **Shadowheart**: The end must be near. No regrets, Gale? You may have been better off staying inside that boulder...
 - **Gale**: Unlikely. Had I stayed there much longer, the orb would have reduced it to rubble. Besides, think of all the fun I'd have missed out on.
@@ -1834,14 +1834,14 @@ Broken up:
 
 ---
 
-(At [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town))
+(At [Reithwin Town](../../locations/reithwin-town.md))
 
 - **Wyll**: I've known goblin raiders to slaughter entire villages and strip them for loot - but I've never seen one ravaged like this.
 - **Gale**: It's hard to imagine anyone who'd willingly inflict such devastation, be they zealots, marauders, invading armies... A sign of far worse to come, I fear.
 
 ---
 
-(At [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse))
+(At [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md))
 
 - **Gale**: A tollhouse like this would only be merited in the most prosperous of settlements. This was once a thriving trade route.
 - **Wyll**: Should it be any wonder? The Chionthar's waters carry merchant vessels from as far east as Berdusk.[18]
@@ -1850,7 +1850,7 @@ Broken up:
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild))
+(At [Mason's Guild](../../locations/masons-guild.md))
 
 - **Gale**: The masons here thought they were building something to last. How wrong they were.
 - **Wyll**: Perhaps it's a blessing that none of them survived to see it fall to the shadows.
@@ -1860,7 +1860,7 @@ Broken up:
 
 ---
 
-(At [House of Healing](https://bg3.wiki/wiki/House_of_Healing))
+(At [House of Healing](../../locations/house-of-healing.md))
 
 - **Wyll**: This was a hospital? Feels more like a prison.
 - **Gale**: A common enough interpretation. Sickness has a nasty habit of making you feel trapped, if only within the confines of your own body.
@@ -1886,7 +1886,7 @@ Broken up:
 
 ---
 
-(At [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison))
+(At [Moonrise Towers Prison](../../locations/moonrise-towers-prison.md))
 
 (*If you rescued Mizora*)
 
@@ -1916,7 +1916,7 @@ Broken up:
 
 ---
 
-(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur's_Mouth))
+(At [Baldur's Mouth](../../locations/baldurs-mouth.md))
 
 - **Gale**: The history of the city itself is captured in the archives here - a fascinating resource.
 - **Wyll**: I wonder what those archives will reveal about us a hundred years hence.
@@ -1924,7 +1924,7 @@ Broken up:
 
 ---
 
-(At [Guildhall](https://bg3.wiki/wiki/Guildhall))
+(At [Guildhall](../../locations/guildhall.md))
 
 - **Wyll**: It might seem a bit ramshackle, but this place has a boastworthy bar.
 - **Gale**: A bar is only as good as its cellars. Which vintages can we expect to find on their racks?
@@ -1933,7 +1933,7 @@ Broken up:
 
 ---
 
-(At [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool))
+(At [Morphic Pool](../../locations/morphic-pool.md))
 
 - **Gale**: Whatever the outcome of what's just ahead, it will be the stuff of legends.
 - **Wyll**: In that case, someone needs to survive to tell the story.
@@ -2006,7 +2006,7 @@ Broken up:
 
 ---
 
-(At [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town))
+(At [Reithwin Town](../../locations/reithwin-town.md))
 
 - **Halsin**: To think, long ago, the druids feared this market town would grow into a city, and threaten nature's realm... little did we realise what the true threat was.
 - **Gale**: Divination is a skill few can master. The rest of us must simply muddle along, content to view the past with a clarity the future rarely offers.
@@ -2014,7 +2014,7 @@ Broken up:
 
 ---
 
-(At [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum))
+(At [Grand Mausoleum](../../locations/grand-mausoleum.md))
 
 - **Halsin**: I never favoured tombs - nothing but vanity. Upon death, mortal remains should be returned to nature, to nourish and replenish itself.
 - **Halsin**: To seal away that which a person no longer needs is to lessen the Oak Father's bounty for all.
@@ -2026,7 +2026,7 @@ Broken up:
 (At [Wyrm's Rock Fortress](../../locations/wyrms-rock-fortress.md))
 
 - **Halsin**: Brickwork and stonework - this place is far out of balance with nature. But the Oak Father will reclaim this all, eventually.
-- **Gale**: Not too soon, I hope. I've a craving for a soft bed, a hot bath and a large glass of [Arabellan Dry](https://bg3.wiki/wiki/Arabellan_Dry) - none of which I've ever found hidden under a log.
+- **Gale**: Not too soon, I hope. I've a craving for a soft bed, a hot bath and a large glass of [Arabellan Dry](../../items/consumables/arabellan-dry.md) - none of which I've ever found hidden under a log.
 - **Halsin**: You may thrive, but what of other life? A city is no place for wild creatures.
 - **Gale**: City's teem with life. Rats, pigeons, flies - they count no less, for all their more pestilent qualities.
 
@@ -2120,7 +2120,7 @@ Broken up:
 
 ---
 
-(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House))
+(At [Water Queen's House](../../locations/water-queens-house.md))
 
 - **Minsc**: Umberlee - her clerics possess a nasty streak as wide as her oceans.
 - **Gale**: So their reputation suggests - especially among the good folk of Waterdeep. I'm curious to learn how you fell foul of them...
@@ -2153,19 +2153,19 @@ Broken up:
 4. ↑ Paraphrase of Jaques' monologue from William Shakespeare's comedy *As You Like It*.
 5. ↑ These banter lines appear in certain episodes while the party is in non-teleportable areas. In other similar cases, an attempt to speak with Gale prompts a single-line cinematic dialogue
 6. ↑ These lines appear if Gale is another avatar's companion
-7. ↑ [Coliar](https://forgottenrealms.fandom.com/wiki/Coliar), [Karpri](https://forgottenrealms.fandom.com/wiki/Karpri) and [Anadia](https://forgottenrealms.fandom.com/wiki/Anadia) are, respectively, the second, fourth and first planet from the sun in the [Realmspace](https://forgottenrealms.fandom.com/wiki/Realmspace) – the solar system containing [Toril](https://bg3.wiki/wiki/Toril).
+7. ↑ [Coliar](https://forgottenrealms.fandom.com/wiki/Coliar), [Karpri](https://forgottenrealms.fandom.com/wiki/Karpri) and [Anadia](https://forgottenrealms.fandom.com/wiki/Anadia) are, respectively, the second, fourth and first planet from the sun in the [Realmspace](https://forgottenrealms.fandom.com/wiki/Realmspace) – the solar system containing [Toril](../../locations/toril.md).
 8. ↑ This quote comes from the speech of [Laeral Silverhand](https://forgottenrealms.fandom.com/wiki/Laeral_Silverhand) found in *[Waterdeep: Dragon Heist](https://en.wikipedia.org/wiki/Waterdeep:_Dragon_Heist)*, page 174.
 9. ↑ 9.0 9.1 Referring to [Khelben "Blackstaff" Arunsun](https://forgottenrealms.fandom.com/wiki/Khelben_Arunsun), a powerful archmage from Waterdeep.
 10. ↑ 10.0 10.1 See [githyanki](https://forgottenrealms.fandom.com/wiki/Githyanki%23Society) for more information about different castes in the githyanki society.
-11. ↑ Apparently, the technique's name can double as a battle cry, as shown in the dialogue with [Guex](https://bg3.wiki/wiki/Guex).
+11. ↑ Apparently, the technique's name can double as a battle cry, as shown in the dialogue with [Guex](../../creatures/guex.md).
 12. ↑ [Tu'narath](https://forgottenrealms.fandom.com/wiki/Tu%27narath) is the githyanki capital city built on a corpse of a dead deity in the Astral Plane.
 13. ↑ Likely confused here with g'lathk – the caste whose job it is to channel their psionics to induce growth on the Astral Plane.
 14. ↑ A type of [astral ship](https://forgottenrealms.fandom.com/wiki/astral_ship), not to be confused with [spelljammer](https://forgottenrealms.fandom.com/wiki/spelljammer).
 15. ↑ [Psurlons](https://forgottenrealms.fandom.com/wiki/Psurlon) are psionic aberrations who wage war against the githyanki on the Astral Plane.
 16. ↑ Referring to a human archmage who ascended as an archfey, currently going by the name [Iggwilv](https://forgottenrealms.fandom.com/wiki/Iggwilv).
 17. ↑ See [Temple of Beauty](https://forgottenrealms.fandom.com/wiki/Temple_of_Beauty) for more information.
-18. ↑ [Berdusk](https://forgottenrealms.fandom.com/wiki/Berdusk) is an important trading city, as well as one of [Harpers](https://bg3.wiki/wiki/Harpers)' operational bases.
+18. ↑ [Berdusk](https://forgottenrealms.fandom.com/wiki/Berdusk) is an important trading city, as well as one of [Harpers](../../lore/harpers.md)' operational bases.
 19. ↑ See [Hospice of St. Laupsenn](https://forgottenrealms.fandom.com/wiki/Hospice_of_St._Laupsenn) for more information.
 20. ↑ The origin of the phrase "trip the light fantastic" is attributed to [John Milton](https://en.wikipedia.org/wiki/John_Milton).
 21. ↑ There are indeed no creatures that look like "winged hounds" confirmed to live in the Underdark. Drow sometimes use [cavvekan](https://forgottenrealms.fandom.com/wiki/cavvekan) (known as bat-faced dogs) as hunting animals, but they do not have wings.
-22. ↑ Referring to an event that might occur during Minthara's [romance](https://bg3.wiki/wiki/Minthara/Romance#Romantic_interactions) when the player character may become poisoned after sharing a kiss with her.
+22. ↑ Referring to an event that might occur during Minthara's [romance](../subpages/minthara-romance.md) when the player character may become poisoned after sharing a kiss with her.

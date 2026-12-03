@@ -15,11 +15,11 @@ wiki_categories:
 # Astarion/Banter
 
 - Party interactions
-- • [Overview](../../creatures/astarion.md)<br>• [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance)
-- **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](gale-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](../../creatures/karlach.md)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](karlach-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](../../creatures/laezel.md)** • [Approval](https://bg3.wiki/wiki/Lae'zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval)<br>• [Banter](laezel-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Lae'zel/Romance) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](../../creatures/wyll.md)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](wyll-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](../../creatures/halsin.md)** • [Approval](../../unsorted/halsin-approval.md)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](halsin-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](../../creatures/minthara.md)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](minthara-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](../../creatures/jaheira.md)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](jaheira-banter.md) **[Minsc](../../creatures/minsc.md)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](minsc-banter.md)
+- • [Overview](../../creatures/astarion.md)<br>• [Approval](../subpages/astarion-approval.md)<br>• [Disapproval](../subpages/astarion-disapproval.md)<br>• Banter<br>• [Romance](../subpages/astarion-romance.md)
+- **[Gale](../../creatures/gale.md)** • [Approval](../subpages/gale-approval.md)<br>• [Disapproval](../subpages/gale-disapproval.md)<br>• [Banter](gale-banter.md)<br>• [Romance](../../meta/gale-romance.md) **[Karlach](../../creatures/karlach.md)** • [Approval](../subpages/karlach-approval.md)<br>• [Disapproval](../subpages/karlach-disapproval.md)<br>• [Banter](karlach-banter.md)<br>• [Romance](../subpages/karlach-romance.md) **[Lae'zel](../../creatures/laezel.md)** • [Approval](../subpages/laezel-approval.md)<br>• [Disapproval](../subpages/laezel-disapproval.md)<br>• [Banter](laezel-banter.md)<br>• [Romance](../../meta/laezel-romance.md) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](../subpages/shadowheart-approval.md)<br>• [Disapproval](../subpages/shadowheart-disapproval.md)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](../subpages/shadowheart-romance.md) **[Wyll](../../creatures/wyll.md)** • [Approval](../subpages/wyll-approval.md)<br>• [Disapproval](../subpages/wyll-disapproval.md)<br>• [Banter](wyll-banter.md)<br>• [Romance](../../meta/wyll-romance.md) **[Halsin](../../creatures/halsin.md)** • [Approval](../subpages/halsin-approval.md)<br>• [Disapproval](../subpages/halsin-disapproval.md)<br>• [Banter](halsin-banter.md)<br>• [Romance](../subpages/halsin-romance.md) **[Minthara](../../creatures/minthara.md)** • [Approval](../subpages/minthara-approval.md)<br>• [Disapproval](../subpages/minthara-disapproval.md)<br>• [Banter](minthara-banter.md)<br>• [Romance](../subpages/minthara-romance.md) **[Jaheira](../../creatures/jaheira.md)** • [Approval](../subpages/jaheira-approval.md)<br>• [Disapproval](../subpages/jaheira-disapproval.md)<br>• [Banter](jaheira-banter.md) **[Minsc](../../creatures/minsc.md)** • [Approval](../subpages/minsc-approval.md)<br>• [Disapproval](../subpages/minsc-disapproval.md)<br>• [Banter](minsc-banter.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Party_interactions)<br>• e
 
-| [Overview](../../creatures/astarion.md) | [Approval](https://bg3.wiki/wiki/Astarion/Approval) | [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Astarion/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Astarion/Romance) | [Cinematics](https://bg3.wiki/wiki/Astarion/Cinematics) |
+| [Overview](../../creatures/astarion.md) | [Approval](../subpages/astarion-approval.md) | [Disapproval](../subpages/astarion-disapproval.md) | Banter | [Location Remarks](../subpages/astarion-location-remarks.md) | [Romance](../subpages/astarion-romance.md) | [Cinematics](../subpages/astarion-cinematics.md) |
 |---|---|---|---|---|---|---|
 
 A collection of [Astarion's](../../creatures/astarion.md) responses, reactions and overhead conversations with other characters.
@@ -172,7 +172,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](../../creatures/th
 
 - Why do beautiful people taste better? It hardly seems fair on the ugly - they have such wonderful personalities.
 - Ugh. Strahd[1] wouldn't put up with this shit.
-- More like [Drizzt](https://bg3.wiki/wiki/Drizzt_Do'Urden) *Don't'*Urden - no. No that's not funny.
+- More like [Drizzt](../drizzt-dourden.md) *Don't'*Urden - no. No that's not funny.
 - Villains! Dissemble no more, I admit the deed! Tear up the floor - here, here! It is the beating of his hideous hea- oh, no, that's his brain. Where did I leave that heart?[2]
 
 *Sneaking*
@@ -971,7 +971,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](../../creatures/th
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild) Rebel Hideout)
+(At [Mason's Guild](../../locations/masons-guild.md) Rebel Hideout)
 
 - **Astarion**: What's this? A clever little hideaway?
 - **Gale**: Not just clever - rather ingenious. Somehow its construction keeps the Shadow Curse at bay.
@@ -1011,7 +1011,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](../../creatures/th
 
 ---
 
-(At [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers))
+(At [Lower City Sewers](../../locations/lower-city-sewers.md))
 
 - **Astarion**: I gave my return to Baldur's Gate a lot of thought. I never pictured this, though.
 - **Gale**: What did you have in mind? A quiet party, toasting your return with a few good friends?
@@ -1095,7 +1095,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](../../creatures/th
 
 ---
 
-(At [Forest](https://bg3.wiki/wiki/Forest))
+(At [Forest](../../locations/forest.md))
 
 - **Astarion**: Biting flies, midges - shouldn't nature be beautiful and serene? It looks so nice in the Upper City parks.
 - **Karlach**: Upper City, huh? Swish. Never spent much time there myself.
@@ -1153,7 +1153,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](../../creatures/th
 
 ---
 
-(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur's_Mouth))
+(At [Baldur's Mouth](../../locations/baldurs-mouth.md))
 
 - **Astarion**: Probably best if I keep a low profile. They used to know me all too well in the Elfsong.
 - **Karlach**: Wonder if our paths ever crossed in the before-times. Were you always so sneaky?
@@ -1162,7 +1162,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](../../creatures/th
 
 ---
 
-(At [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks))
+(At [Grey Harbour Docks](../../locations/grey-harbour-docks.md))
 
 - **Karlach**: Can you swim, Astarion?
 - **Astarion**: I'm... not sure, honestly. It's been a couple of hundred years.
@@ -1171,7 +1171,7 @@ Astarion also has some greetings exclusive to [the Dark Urge](../../creatures/th
 
 ---
 
-(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks))
+(At [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md))
 
 - **Karlach**: Oh man! WHIZBANGS!
 - **Astarion**: Keep calm, Karlach. One bad flare and you could blow this whole place.
@@ -1311,7 +1311,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town))
+(At [Reithwin Town](../../locations/reithwin-town.md))
 
 - **Astarion**: Just once, I'd like to find a village that hasn't been plundered and destroyed.
 - **Lae'zel**: Indeed. All the best weapons have already been scavenged.
@@ -1331,7 +1331,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild))
+(At [Mason's Guild](../../locations/masons-guild.md))
 
 - **Lae'zel**: 'Mason's Guild'. The githyanki would call this a or'mlar: an alliance of mlar.[7]
 - **Astarion**: And what is a 'mlar', exactly?
@@ -1599,7 +1599,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse))
+(At [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md))
 
 - **Shadowheart**: I have to ask, Astarion. Do people taste different from one another, when you feed?
 - **Astarion**: It all depends. A clean neck certainly helps.
@@ -1608,7 +1608,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [House of Healing](https://bg3.wiki/wiki/House_of_Healing))
+(At [House of Healing](../../locations/house-of-healing.md))
 
 - **Astarion**: It's a long time since I was in a house of healing. Gods, it's depressing.
 - **Shadowheart**: I suppose you don't have much use for hospitals... unless you're seeking to steal their blood stock.
@@ -1649,7 +1649,7 @@ Lady Jannath's Estate
 
 ---
 
-(At the entrance to the [Guildhall](https://bg3.wiki/wiki/Guildhall))
+(At the entrance to the [Guildhall](../../locations/guildhall.md))
 
 - **Astarion**: What a delightfully secluded alley. I would have been in my element here, once.
 - **Shadowheart**: But you consort with a better class of people now, right?
@@ -1658,7 +1658,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Guildhall](https://bg3.wiki/wiki/Guildhall))
+(At [Guildhall](../../locations/guildhall.md))
 
 - **Astarion**: Well, well. The fabled haunt of Nine-Fingers Keene.
 - **Shadowheart**: Never visited before? I thought you got around.
@@ -1667,7 +1667,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion))
+(At [Philgrave's Mansion](../../locations/philgraves-mansion.md))
 
 - **Shadowheart**: A distinct whiff of undeath to this place... though curious, I can't say I've ever noticed the same about you, Astarion.
 - **Astarion**: My 'whiff' is very faint, thank you - nothing a little bergamot, rosemary, and a hint of aged brandy can't hide.
@@ -1809,7 +1809,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Forest](https://bg3.wiki/wiki/Forest))
+(At [Forest](../../locations/forest.md))
 
 - **Astarion**: Well, it's no Baldur's Gate, but at least it's some kind of civilisation.
 - **Wyll**: I do miss the Gate, though. The Elfsong Tavern! Sunset over Grey Harbour! Fried fish at the docks!
@@ -1817,7 +1817,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Forest](https://bg3.wiki/wiki/Forest))
+(At [Forest](../../locations/forest.md))
 
 - **Wyll**: As much love as I hold for Baldur's Gate, these frontiers delight me as much as any bustling street.
 - **Astarion**: You can't be serious? This is a howling wasteland!
@@ -1893,7 +1893,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway))
+(At [The Wyrmway](../../locations/the-wyrmway.md))
 
 - **Astarion**: I lived two centuries in this city, but it can still surprise me.
 - **Wyll**: Baldur's Gate harbours many a secret. Even the longest-lived explorers have yet to uncover them all.
@@ -1902,7 +1902,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park))
+(At [Bloomridge Park](../../locations/bloomridge-park.md))
 
 - **Astarion**: You know, I've never seen this place in the daylight before.
 - **Wyll**: I always loved this park. Spent a lot of time here as a boy battling imaginary monsters.
@@ -2022,7 +2022,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum))
+(At [Grand Mausoleum](../../locations/grand-mausoleum.md))
 
 - **Astarion**: Ah, no shadow curse, plenty of funerary decor - I almost feel at home.
 - **Minthara**: Stop gawking at the decor, spawn. This place is dangerous.
@@ -2072,7 +2072,7 @@ Lady Jannath's Estate
 
 ---
 
-(At [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool))
+(At [Morphic Pool](../../locations/morphic-pool.md))
 
 - **Astarion**: We're getting close. I do believe fate is shuffling the cards for the final deal.
 - **Minthara**: Let the cards fall. We have a strong hand to play.
@@ -2222,7 +2222,7 @@ Lady Jannath's Estate
 3. ↑ Alternative name for deep [gnomes](../../races/gnome.md).
 4. ↑ These banter lines appear in certain episodes while the party is in non-teleportable areas. In other similar cases, an attempt to speak with Astarion prompts a single-line cinematic dialogue
 5. ↑ These lines appear if Astarion is another avatar's companion
-6. ↑ Referring to [Khelben "Blackstaff" Arunsun](https://forgottenrealms.fandom.com/wiki/Khelben_Arunsun), a powerful archmage from [Waterdeep](https://bg3.wiki/wiki/Waterdeep).
+6. ↑ Referring to [Khelben "Blackstaff" Arunsun](https://forgottenrealms.fandom.com/wiki/Khelben_Arunsun), a powerful archmage from [Waterdeep](../../locations/waterdeep.md).
 7. ↑ See [githyanki](https://forgottenrealms.fandom.com/wiki/Githyanki%23Society) for more information about different castes in the githyanki society.
-8. ↑ 8.0 8.1 The book [Ledger: Blood Donors](https://bg3.wiki/wiki/Ledger:_Blood_Donors) confirms Cazador's attitude towards his spawn attracting unwanted attention.
+8. ↑ 8.0 8.1 The book [Ledger: Blood Donors](../../items/books/ledger-blood-donors.md) confirms Cazador's attitude towards his spawn attracting unwanted attention.
 9. ↑ [Death dogs](https://forgottenrealms.fandom.com/wiki/Death_dog) are two-headed dogs capable of living in multiple environments, including the Underdark.

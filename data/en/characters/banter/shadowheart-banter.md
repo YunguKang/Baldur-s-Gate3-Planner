@@ -15,11 +15,11 @@ wiki_categories:
 # Shadowheart/Banter
 
 - Party interactions
-- • [Overview](../../creatures/shadowheart.md)<br>• [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance)
-- **[Astarion](../../creatures/astarion.md)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](astarion-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](gale-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](../../creatures/karlach.md)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](karlach-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](../../creatures/laezel.md)** • [Approval](https://bg3.wiki/wiki/Lae'zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval)<br>• [Banter](laezel-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Lae'zel/Romance) **[Wyll](../../creatures/wyll.md)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](wyll-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](../../creatures/halsin.md)** • [Approval](../../unsorted/halsin-approval.md)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](halsin-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](../../creatures/minthara.md)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](minthara-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](../../creatures/jaheira.md)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](jaheira-banter.md) **[Minsc](../../creatures/minsc.md)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](minsc-banter.md)
+- • [Overview](../../creatures/shadowheart.md)<br>• [Approval](../subpages/shadowheart-approval.md)<br>• [Disapproval](../subpages/shadowheart-disapproval.md)<br>• Banter<br>• [Romance](../subpages/shadowheart-romance.md)
+- **[Astarion](../../creatures/astarion.md)** • [Approval](../subpages/astarion-approval.md)<br>• [Disapproval](../subpages/astarion-disapproval.md)<br>• [Banter](astarion-banter.md)<br>• [Romance](../subpages/astarion-romance.md) **[Gale](../../creatures/gale.md)** • [Approval](../subpages/gale-approval.md)<br>• [Disapproval](../subpages/gale-disapproval.md)<br>• [Banter](gale-banter.md)<br>• [Romance](../../meta/gale-romance.md) **[Karlach](../../creatures/karlach.md)** • [Approval](../subpages/karlach-approval.md)<br>• [Disapproval](../subpages/karlach-disapproval.md)<br>• [Banter](karlach-banter.md)<br>• [Romance](../subpages/karlach-romance.md) **[Lae'zel](../../creatures/laezel.md)** • [Approval](../subpages/laezel-approval.md)<br>• [Disapproval](../subpages/laezel-disapproval.md)<br>• [Banter](laezel-banter.md)<br>• [Romance](../../meta/laezel-romance.md) **[Wyll](../../creatures/wyll.md)** • [Approval](../subpages/wyll-approval.md)<br>• [Disapproval](../subpages/wyll-disapproval.md)<br>• [Banter](wyll-banter.md)<br>• [Romance](../../meta/wyll-romance.md) **[Halsin](../../creatures/halsin.md)** • [Approval](../subpages/halsin-approval.md)<br>• [Disapproval](../subpages/halsin-disapproval.md)<br>• [Banter](halsin-banter.md)<br>• [Romance](../subpages/halsin-romance.md) **[Minthara](../../creatures/minthara.md)** • [Approval](../subpages/minthara-approval.md)<br>• [Disapproval](../subpages/minthara-disapproval.md)<br>• [Banter](minthara-banter.md)<br>• [Romance](../subpages/minthara-romance.md) **[Jaheira](../../creatures/jaheira.md)** • [Approval](../subpages/jaheira-approval.md)<br>• [Disapproval](../subpages/jaheira-disapproval.md)<br>• [Banter](jaheira-banter.md) **[Minsc](../../creatures/minsc.md)** • [Approval](../subpages/minsc-approval.md)<br>• [Disapproval](../subpages/minsc-disapproval.md)<br>• [Banter](minsc-banter.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Party_interactions)<br>• e
 
-| [Overview](../../creatures/shadowheart.md) | [Approval](https://bg3.wiki/wiki/Shadowheart/Approval) | [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Shadowheart/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) | [Cinematics](https://bg3.wiki/wiki/Shadowheart/Cinematics) |
+| [Overview](../../creatures/shadowheart.md) | [Approval](../subpages/shadowheart-approval.md) | [Disapproval](../subpages/shadowheart-disapproval.md) | Banter | [Location Remarks](../subpages/shadowheart-location-remarks.md) | [Romance](../subpages/shadowheart-romance.md) | [Cinematics](../subpages/shadowheart-cinematics.md) |
 |---|---|---|---|---|---|---|
 
 A collection of [Shadowheart's](../../creatures/shadowheart.md) remarks and overhead conversations with other characters.
@@ -1006,7 +1006,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse))
+(At [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md))
 
 - **Shadowheart**: I have to ask, Astarion. Do people taste different from one another, when you feed?
 - **Astarion**: It all depends. A clean neck certainly helps.
@@ -1015,7 +1015,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [House of Healing](https://bg3.wiki/wiki/House_of_Healing))
+(At [House of Healing](../../locations/house-of-healing.md))
 
 - **Astarion**: It's a long time since I was in a house of healing. Gods, it's depressing.
 - **Shadowheart**: I suppose you don't have much use for hospitals... unless you're seeking to steal their blood stock.
@@ -1056,7 +1056,7 @@ Broken Up - Low approval:
 
 ---
 
-(At the entrance to the [Guildhall](https://bg3.wiki/wiki/Guildhall))
+(At the entrance to the [Guildhall](../../locations/guildhall.md))
 
 - **Astarion**: What a delightfully secluded alley. I would have been in my element here, once.
 - **Shadowheart**: But you consort with a better class of people now, right?
@@ -1065,7 +1065,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Guildhall](https://bg3.wiki/wiki/Guildhall))
+(At [Guildhall](../../locations/guildhall.md))
 
 - **Astarion**: Well, well. The fabled haunt of Nine-Fingers Keene.
 - **Shadowheart**: Never visited before? I thought you got around.
@@ -1074,7 +1074,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion))
+(At [Philgrave's Mansion](../../locations/philgraves-mansion.md))
 
 - **Shadowheart**: A distinct whiff of undeath to this place... though curious, I can't say I've ever noticed the same about you, Astarion.
 - **Astarion**: My 'whiff' is very faint, thank you - nothing a little bergamot, rosemary, and a hint of aged brandy can't hide.
@@ -1267,7 +1267,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool))
+(At [Morphic Pool](../../locations/morphic-pool.md))
 
 - **Shadowheart**: The end must be near. No regrets, Gale? You may have been better off staying inside that boulder...
 - **Gale**: Unlikely. Had I stayed there much longer, the orb would have reduced it to rubble. Besides, think of all the fun I'd have missed out on.
@@ -1336,7 +1336,7 @@ Broken Up - Low approval:
 
 ### Shadowheart and Karlach
 
-(At [Forest](https://bg3.wiki/wiki/Forest))
+(At [Forest](../../locations/forest.md))
 
 - **Karlach**: Ahh. Flowers, leaves, grass. Can't beat it.
 - **Shadowheart**: I was raised in the city - I'm more used to feeling cobblestones underfoot than grass and fallen leaves.
@@ -1407,7 +1407,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town))
+(At [Reithwin Town](../../locations/reithwin-town.md))
 
 - **Karlach**: Since you're the only one in good form out here, I'll trust you to lead the way, Shadowheart.
 
@@ -1422,7 +1422,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild) Rebel Hideout)
+(At [Mason's Guild](../../locations/masons-guild.md) Rebel Hideout)
 
 - **Shadowheart**: I love a nice secret hideaway, don't you?
 - **Karlach**: I mean... I guess.
@@ -1473,7 +1473,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison))
+(At [Moonrise Towers Prison](../../locations/moonrise-towers-prison.md))
 
 - **Karlach**: Prisoners!
 - **Shadowheart**: More like soon-to-be tadpole residences. Every infected prisoner will just make things harder on us...
@@ -1481,7 +1481,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur's_Mouth))
+(At [Baldur's Mouth](../../locations/baldurs-mouth.md))
 
 - **Karlach**: I wouldn't mind doing a little shopping in the city.
 
@@ -1496,7 +1496,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park))
+(At [Bloomridge Park](../../locations/bloomridge-park.md))
 
 - **Karlach**: Huh. There's something going on here. I don't like it.
 - **Karlach**: Careful. I smell an ambush.
@@ -1505,7 +1505,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool))
+(At [Morphic Pool](../../locations/morphic-pool.md))
 
 - **Karlach**: I can tell when we're getting close to a mind flayer area because everything starts to smell purple.
 - **Shadowheart**: That's either profoundly poetic or childishly simple. I'm going with poetic.
@@ -1643,7 +1643,7 @@ Broken Up - Low approval:
 
 ---
 
-(*After the confrontation with the Githyanki at [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass)*)
+(*After the confrontation with the Githyanki at [Mountain Pass](../../locations/mountain-pass.md)*)
 
 - **Lae'zel**: The [traitor kith'rak](../../creatures/voss.md) takes great interest in this relic of yours, Shadowheart. Or should I say... weapon.
 - **Lae'zel**: What are you hiding?
@@ -1685,7 +1685,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison))
+(At [Moonrise Towers Prison](../../locations/moonrise-towers-prison.md))
 
 - **Shadowheart**: All those locked cells. A girl could cause all sorts of mischief with skilled fingers and a hairpin...
 - **Lae'zel**: You have done mischief enough with hairpins, if your tresses are an indication. The prisoners would be a hindrance.
@@ -1700,7 +1700,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool))
+(At [Morphic Pool](../../locations/morphic-pool.md))
 
 - **Lae'zel**: Ready your weapons. This will not be resolved by wits alone.
 - **Shadowheart**: You're right - though I like to think my wits are the best weapon I have.
@@ -1854,7 +1854,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild))
+(At [Mason's Guild](../../locations/masons-guild.md))
 
 - **Shadowheart**: All this stonework has me thinking - would you ever want a statue of yourself, Wyll?[8]
 - **Wyll**: It seems a rather... vain notion to me. But I can't say I haven't thought about it. How about you?
@@ -1897,7 +1897,7 @@ Broken Up - Low approval:
 
 ---
 
-(At Abandoned Cistern in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers))
+(At Abandoned Cistern in the [Lower City Sewers](../../locations/lower-city-sewers.md))
 
 - **Shadowheart**: You know what would be nice, just for a change? Venturing through a sun-dappled vineyard, or a gleaming palace.
 - **Shadowheart**: You know what would be nice, just for a change? Venturing through a mysterious bazaar, or a lush, dark wood, scented with lavender.
@@ -1906,7 +1906,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo))
+(At [Flymm Cargo](../../locations/flymm-cargo.md))
 
 - **Wyll**: I'm reminded of a book father kept hidden in a drawer. 'The Salty Mermaid'. Do you know of it, Shadowheart?
 - **Shadowheart**: 'Fabian ran his calloused fingers along Allura's scales. Her tail quivered in response...'
@@ -1922,7 +1922,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park))
+(At [Bloomridge Park](../../locations/bloomridge-park.md))
 
 - **Wyll**: Spent a lot of time in this park as a boy battling imaginary monsters.
 - **Shadowheart**: So before you were Blade of the Frontiers, you were Pointy Stick of the Park? How did the imaginary monsters compare with the real thing?
@@ -1948,7 +1948,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House))
+(At [Water Queen's House](../../locations/water-queens-house.md))
 
 - **Shadowheart**: Umberlee - a brutal goddess, from what I understand. Without even the slightest touch of subtlety to her.
 - **Wyll**: Subtlety isn't exactly your forte, given how you've strolled about wearing a circlet inset with Shar's symbol.
@@ -2038,7 +2038,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum))
+(At [Grand Mausoleum](../../locations/grand-mausoleum.md))
 
 - **Shadowheart**: So this is where you interred Ketheric Thorm, Halsin? Couldn't you have done a little more to prevent his return...?
 - **Halsin**: We did the best we could, under dire circumstances. You would suggest otherwise?
@@ -2139,7 +2139,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town))
+(At [Reithwin Town](../../locations/reithwin-town.md))
 
 - **Shadowheart**: This place was ruined rather thoroughly. I'm starting to forget what a habitable village looks like.
 - **Minthara**: Your Sharran kin are responsible for this ruin. They purged these lands even before the shadow curse, and pillaged all they could find.
@@ -2174,7 +2174,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway))
+(At [The Wyrmway](../../locations/the-wyrmway.md))
 
 - **Minthara**: What sweet relief to shelter from the sky for a while.
 - **Shadowheart**: Sunlight giving you a headache? You're not supposed to stare right into it, you know.
@@ -2182,7 +2182,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks))
+(At [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md))
 
 - **Minthara**: Amusing as it is to provide children with such lethal toys, surely there are better uses for this powder?
 - **Shadowheart**: Plenty. They can make for excellent distractions, should you need to make a quick exit.
@@ -2249,7 +2249,7 @@ Broken Up - Low approval:
 
 ---
 
-(At [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool))
+(At [Morphic Pool](../../locations/morphic-pool.md))
 
 - **Jaheira**: And now another 'final' battle. This small band has gone further than any army could have in its place.
 - **Shadowheart**: You didn't seek to gather the Harpers for one last charge? Fodder for heroic ballads yet to be written, perhaps.
@@ -2319,8 +2319,8 @@ Broken Up - Low approval:
 1. ↑ These banter lines appear in certain episodes while the party is in non-teleportable areas. In other similar cases, an attempt to speak with Shadowheart prompts a single-line cinematic dialogue
 2. ↑ These lines appear if Shadowheart is another avatar's companion
 3. ↑ Possibly a reference to one of [Viconia's](../../creatures/viconia-devir.md) selection [comments](https://baldursgate.fandom.com/wiki/Viconia_DeVir%23Quotes_3) ("Shar guides my hand.") from *Baldur's Gate 2*.
-4. ↑ The [Tablet Fragment (2)](https://bg3.wiki/wiki/Tablet_Fragment_(2)) contains a brief description of a Nightfall ritual.
-5. ↑ The book [Ledger: Blood Donors](https://bg3.wiki/wiki/Ledger:_Blood_Donors) confirms Cazador's attitude towards his spawn attracting unwanted attention.
+4. ↑ The [Tablet Fragment (2)](../../items/other/tablet-fragment-2.md) contains a brief description of a Nightfall ritual.
+5. ↑ The book [Ledger: Blood Donors](../../items/books/ledger-blood-donors.md) confirms Cazador's attitude towards his spawn attracting unwanted attention.
 6. ↑ See [Temple of Beauty](https://forgottenrealms.fandom.com/wiki/Temple_of_Beauty) for more information.
-7. ↑ Translates to "idiot" – see [githyanki vocabulary](https://bg3.wiki/wiki/Githyanki_vocabulary) for more words and phrases.
-8. ↑ A possible foreshadowing of the opportunity to commission a [statue](https://bg3.wiki/wiki/True_Hero_of_Baldur's_Gate) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md).
+7. ↑ Translates to "idiot" – see [githyanki vocabulary](../../lore/githyanki-vocabulary.md) for more words and phrases.
+8. ↑ A possible foreshadowing of the opportunity to commission a [statue](../../creatures/true-hero-of-baldurs-gate.md) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md).

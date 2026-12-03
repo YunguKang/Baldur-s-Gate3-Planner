@@ -15,11 +15,11 @@ wiki_categories:
 # Wyll/Banter
 
 - Party interactions
-- • [Overview](../../creatures/wyll.md)<br>• [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance)
-- **[Astarion](../../creatures/astarion.md)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](astarion-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](gale-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](../../creatures/karlach.md)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](karlach-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](../../creatures/laezel.md)** • [Approval](https://bg3.wiki/wiki/Lae'zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval)<br>• [Banter](laezel-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Lae'zel/Romance) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Halsin](../../creatures/halsin.md)** • [Approval](../../unsorted/halsin-approval.md)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](halsin-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Minthara](../../creatures/minthara.md)** • [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• [Banter](minthara-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance) **[Jaheira](../../creatures/jaheira.md)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](jaheira-banter.md) **[Minsc](../../creatures/minsc.md)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](minsc-banter.md)
+- • [Overview](../../creatures/wyll.md)<br>• [Approval](../subpages/wyll-approval.md)<br>• [Disapproval](../subpages/wyll-disapproval.md)<br>• Banter<br>• [Romance](../../meta/wyll-romance.md)
+- **[Astarion](../../creatures/astarion.md)** • [Approval](../subpages/astarion-approval.md)<br>• [Disapproval](../subpages/astarion-disapproval.md)<br>• [Banter](astarion-banter.md)<br>• [Romance](../subpages/astarion-romance.md) **[Gale](../../creatures/gale.md)** • [Approval](../subpages/gale-approval.md)<br>• [Disapproval](../subpages/gale-disapproval.md)<br>• [Banter](gale-banter.md)<br>• [Romance](../../meta/gale-romance.md) **[Karlach](../../creatures/karlach.md)** • [Approval](../subpages/karlach-approval.md)<br>• [Disapproval](../subpages/karlach-disapproval.md)<br>• [Banter](karlach-banter.md)<br>• [Romance](../subpages/karlach-romance.md) **[Lae'zel](../../creatures/laezel.md)** • [Approval](../subpages/laezel-approval.md)<br>• [Disapproval](../subpages/laezel-disapproval.md)<br>• [Banter](laezel-banter.md)<br>• [Romance](../../meta/laezel-romance.md) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](../subpages/shadowheart-approval.md)<br>• [Disapproval](../subpages/shadowheart-disapproval.md)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](../subpages/shadowheart-romance.md) **[Halsin](../../creatures/halsin.md)** • [Approval](../subpages/halsin-approval.md)<br>• [Disapproval](../subpages/halsin-disapproval.md)<br>• [Banter](halsin-banter.md)<br>• [Romance](../subpages/halsin-romance.md) **[Minthara](../../creatures/minthara.md)** • [Approval](../subpages/minthara-approval.md)<br>• [Disapproval](../subpages/minthara-disapproval.md)<br>• [Banter](minthara-banter.md)<br>• [Romance](../subpages/minthara-romance.md) **[Jaheira](../../creatures/jaheira.md)** • [Approval](../subpages/jaheira-approval.md)<br>• [Disapproval](../subpages/jaheira-disapproval.md)<br>• [Banter](jaheira-banter.md) **[Minsc](../../creatures/minsc.md)** • [Approval](../subpages/minsc-approval.md)<br>• [Disapproval](../subpages/minsc-disapproval.md)<br>• [Banter](minsc-banter.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Party_interactions)<br>• e
 
-| [Overview](../../creatures/wyll.md) | [Approval](https://bg3.wiki/wiki/Wyll/Approval) | [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Wyll/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Wyll/Romance) | [Cinematics](https://bg3.wiki/wiki/Wyll/Cinematics) |
+| [Overview](../../creatures/wyll.md) | [Approval](../subpages/wyll-approval.md) | [Disapproval](../subpages/wyll-disapproval.md) | Banter | [Location Remarks](../subpages/wyll-location-remarks.md) | [Romance](../../meta/wyll-romance.md) | [Cinematics](../subpages/wyll-cinematics.md) |
 |---|---|---|---|---|---|---|
 
 A collection of [Wyll's](../../creatures/wyll.md) remarks and overhead conversations with other characters.
@@ -682,7 +682,7 @@ Partnered
 
 ---
 
-(At [Forest](https://bg3.wiki/wiki/Forest))
+(At [Forest](../../locations/forest.md))
 
 - **Astarion**: Well, it's no Baldur's Gate, but at least it's some kind of civilisation.
 - **Wyll**: I do miss the Gate, though. The Elfsong Tavern! Sunset over Grey Harbour! Fried fish at the docks!
@@ -690,7 +690,7 @@ Partnered
 
 ---
 
-(At [Forest](https://bg3.wiki/wiki/Forest))
+(At [Forest](../../locations/forest.md))
 
 - **Wyll**: As much love as I hold for Baldur's Gate, these frontiers delight me as much as any bustling street.
 - **Astarion**: You can't be serious? This is a howling wasteland!
@@ -766,7 +766,7 @@ Partnered
 
 ---
 
-(At [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway))
+(At [The Wyrmway](../../locations/the-wyrmway.md))
 
 - **Astarion**: I lived two centuries in this city, but it can still surprise me.
 - **Wyll**: Baldur's Gate harbours many a secret. Even the longest-lived explorers have yet to uncover them all.
@@ -775,7 +775,7 @@ Partnered
 
 ---
 
-(At [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park))
+(At [Bloomridge Park](../../locations/bloomridge-park.md))
 
 - **Astarion**: You know, I've never seen this place in the daylight before.
 - **Wyll**: I always loved this park. Spent a lot of time here as a boy battling imaginary monsters.
@@ -903,14 +903,14 @@ Partnered
 
 ---
 
-(At [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town))
+(At [Reithwin Town](../../locations/reithwin-town.md))
 
 - **Wyll**: I've known goblin raiders to slaughter entire villages and strip them for loot - but I've never seen one ravaged like this.
 - **Gale**: It's hard to imagine anyone who'd willingly inflict such devastation, be they zealots, marauders, invading armies... A sign of far worse to come, I fear.
 
 ---
 
-(At [Reithwin Tollhouse](https://bg3.wiki/wiki/Reithwin_Tollhouse))
+(At [Reithwin Tollhouse](../../locations/reithwin-tollhouse.md))
 
 - **Gale**: A tollhouse like this would only be merited in the most prosperous of settlements. This was once a thriving trade route.
 - **Wyll**: Should it be any wonder? The Chionthar's waters carry merchant vessels from as far east as Berdusk.[8]
@@ -919,7 +919,7 @@ Partnered
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild))
+(At [Mason's Guild](../../locations/masons-guild.md))
 
 - **Gale**: The masons here thought they were building something to last. How wrong they were.
 - **Wyll**: Perhaps it's a blessing that none of them survived to see it fall to the shadows.
@@ -929,7 +929,7 @@ Partnered
 
 ---
 
-(At [House of Healing](https://bg3.wiki/wiki/House_of_Healing))
+(At [House of Healing](../../locations/house-of-healing.md))
 
 - **Wyll**: This was a hospital? Feels more like a prison.
 - **Gale**: A common enough interpretation. Sickness has a nasty habit of making you feel trapped, if only within the confines of your own body.
@@ -955,7 +955,7 @@ Partnered
 
 ---
 
-(At [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison))
+(At [Moonrise Towers Prison](../../locations/moonrise-towers-prison.md))
 
 (*If you rescued Mizora*)
 
@@ -985,7 +985,7 @@ Partnered
 
 ---
 
-(At [Baldur's Mouth](https://bg3.wiki/wiki/Baldur's_Mouth))
+(At [Baldur's Mouth](../../locations/baldurs-mouth.md))
 
 - **Gale**: The history of the city itself is captured in the archives here - a fascinating resource.
 - **Wyll**: I wonder what those archives will reveal about us a hundred years hence.
@@ -993,7 +993,7 @@ Partnered
 
 ---
 
-(At [Guildhall](https://bg3.wiki/wiki/Guildhall))
+(At [Guildhall](../../locations/guildhall.md))
 
 - **Wyll**: It might seem a bit ramshackle, but this place has a boastworthy bar.
 - **Gale**: A bar is only as good as its cellars. Which vintages can we expect to find on their racks?
@@ -1002,7 +1002,7 @@ Partnered
 
 ---
 
-(At [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool))
+(At [Morphic Pool](../../locations/morphic-pool.md))
 
 - **Gale**: Whatever the outcome of what's just ahead, it will be the stuff of legends.
 - **Wyll**: In that case, someone needs to survive to tell the story.
@@ -1067,7 +1067,7 @@ Partnered
 
 ---
 
-(At [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum))
+(At [Grand Mausoleum](../../locations/grand-mausoleum.md))
 
 - **Karlach**: No shadow curse here. Wonder why.
 - **Wyll**: Couldn't say. Maybe because an entirely different curse has befallen the tomb.
@@ -1292,7 +1292,7 @@ Partnered
 
 ---
 
-(At [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers))
+(At [Lower City Sewers](../../locations/lower-city-sewers.md))
 
 - **Lae'zel**: Baldur's Gate's sewer system could use a few... improvements.
 - **Wyll**: The smell getting to you, Lae'zel?
@@ -1430,7 +1430,7 @@ Partnered
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild))
+(At [Mason's Guild](../../locations/masons-guild.md))
 
 - **Shadowheart**: All this stonework has me thinking - would you ever want a statue of yourself, Wyll?[14]
 - **Wyll**: It seems a rather... vain notion to me. But I can't say I haven't thought about it. How about you?
@@ -1473,7 +1473,7 @@ Partnered
 
 ---
 
-(At Abandoned Cistern in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers))
+(At Abandoned Cistern in the [Lower City Sewers](../../locations/lower-city-sewers.md))
 
 - **Shadowheart**: You know what would be nice, just for a change? Venturing through a sun-dappled vineyard, or a gleaming palace.
 - **Shadowheart**: You know what would be nice, just for a change? Venturing through a mysterious bazaar, or a lush, dark wood, scented with lavender.
@@ -1482,7 +1482,7 @@ Partnered
 
 ---
 
-(At [Flymm Cargo](https://bg3.wiki/wiki/Flymm_Cargo))
+(At [Flymm Cargo](../../locations/flymm-cargo.md))
 
 - **Wyll**: I'm reminded of a book father kept hidden in a drawer. 'The Salty Mermaid'. Do you know of it, Shadowheart?
 - **Shadowheart**: 'Fabian ran his calloused fingers along Allura's scales. Her tail quivered in response...'
@@ -1498,7 +1498,7 @@ Partnered
 
 ---
 
-(At [Bloomridge Park](https://bg3.wiki/wiki/Bloomridge_Park))
+(At [Bloomridge Park](../../locations/bloomridge-park.md))
 
 - **Wyll**: Spent a lot of time in this park as a boy battling imaginary monsters.
 - **Shadowheart**: So before you were Blade of the Frontiers, you were Pointy Stick of the Park? How did the imaginary monsters compare with the real thing?
@@ -1524,7 +1524,7 @@ Partnered
 
 ---
 
-(At [Water Queen's House](https://bg3.wiki/wiki/Water_Queen's_House))
+(At [Water Queen's House](../../locations/water-queens-house.md))
 
 - **Shadowheart**: Umberlee - a brutal goddess, from what I understand. Without even the slightest touch of subtlety to her.
 - **Wyll**: Subtlety isn't exactly your forte, given how you've strolled about wearing a circlet inset with Shar's symbol.
@@ -1616,7 +1616,7 @@ Partnered
 
 ---
 
-(At [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum))
+(At [Grand Mausoleum](../../locations/grand-mausoleum.md))
 
 - **Wyll**: No signs of life - but the spirits of the past still linger here.
 - **Halsin**: Do I note some trepidation? Spirits are but echoes of nature's cycle. Most give no cause to elicit fear... most, but not all.
@@ -1633,7 +1633,7 @@ Partnered
 
 ---
 
-(At [Moonrise Towers Prison](https://bg3.wiki/wiki/Moonrise_Towers_Prison))
+(At [Moonrise Towers Prison](../../locations/moonrise-towers-prison.md))
 
 - **Halsin**: I am loathe to see anyone behind bars. It reminds me of my time as a guest of the goblins.
 - **Wyll**: That reminds me - how in the Nine Hells could goblins capture a chap as well-muscled as you?
@@ -1650,7 +1650,7 @@ Partnered
 
 ---
 
-(At [Philgrave's Mansion](https://bg3.wiki/wiki/Philgrave's_Mansion))
+(At [Philgrave's Mansion](../../locations/philgraves-mansion.md))
 
 - **Wyll**: Father always shooed me away from this place. 'More rats than a Waterdeep dungeon.'
 - **Halsin**: It is most unfair to pour such scorn on rats - they have their place in nature, same as you or I.
@@ -1714,7 +1714,7 @@ Partnered
 
 ---
 
-(At the entrance to the [Guildhall](https://bg3.wiki/wiki/Guildhall))
+(At the entrance to the [Guildhall](../../locations/guildhall.md))
 
 - **Wyll**: Odd - I'd expect a Flaming Fist or four to be stationed nearby.
 - **Jaheira**: They stick to sunnier streets. Heavens forbid they disrupt any of that Guild business they're so well-paid to ignore, hm?
@@ -1723,7 +1723,7 @@ Partnered
 
 ---
 
-(At [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins))
+(At [Undercity Ruins](../../locations/undercity-ruins.md))
 
 - **Wyll**: My first visit to the undercity. A haven for undead, or so my tutors said.
 - **Jaheira**: Shadow people roaming shadow streets. There's little more to learn down here but some depressing ways to die.
@@ -1781,7 +1781,7 @@ Partnered
 
 ---
 
-(At [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool))
+(At [Morphic Pool](../../locations/morphic-pool.md))
 
 - **Wyll**: Our great adventure nears its climax. If I should fall, I want you all to know it's been an honour to fight beside you.
 - **Minsc**: You will not fall, warlock. And if you do, Minsc shall simply pick you up again. What - do you doubt us in this final hour?
@@ -1804,12 +1804,12 @@ Partnered
 4. ↑ These lines appear if Wyll is another avatar's companion
 5. ↑ One of the possible translations of a well-known Latin proverb "audentes Fortuna iuvat". Might also be a reference to *Kingdome Come: Deliverance*, where that proverb is spoken by [Hans Capon](https://kingdom-come-deliverance.fandom.com/wiki/Hans_Capon) at the very end of the game.
 6. ↑ [Death dogs](https://forgottenrealms.fandom.com/wiki/Death_dog) are two-headed dogs capable of living in multiple different environments, including the Underdark.
-7. ↑ The book [Ledger: Blood Donors](https://bg3.wiki/wiki/Ledger:_Blood_Donors) confirms Cazador's attitude towards his spawn attracting unwanted attention.
-8. ↑ [Berdusk](https://forgottenrealms.fandom.com/wiki/Berdusk) is an important trading city, as well as one of [Harpers](https://bg3.wiki/wiki/Harpers)' operational bases.
+7. ↑ The book [Ledger: Blood Donors](../../items/books/ledger-blood-donors.md) confirms Cazador's attitude towards his spawn attracting unwanted attention.
+8. ↑ [Berdusk](https://forgottenrealms.fandom.com/wiki/Berdusk) is an important trading city, as well as one of [Harpers](../../lore/harpers.md)' operational bases.
 9. ↑ See [Hospice of St. Laupsenn](https://forgottenrealms.fandom.com/wiki/Hospice_of_St._Laupsenn) for more information.
 10. ↑ The origin of the phrase "trip the light fantastic" is attributed to [John Milton](https://en.wikipedia.org/wiki/John_Milton).
 11. ↑ Referring to [Khelben "Blackstaff" Arunsun](https://forgottenrealms.fandom.com/wiki/Khelben_Arunsun), a powerful archmage from Waterdeep.
 12. ↑ See [wildspace](https://forgottenrealms.fandom.com/wiki/wildspace) for more information.
 13. ↑ See [githyanki](https://forgottenrealms.fandom.com/wiki/Githyanki%23Society) for more information about different castes in the githyanki society.
-14. ↑ A possible foreshadowing of the opportunity to commission a [statue](https://bg3.wiki/wiki/True_Hero_of_Baldur's_Gate) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md).
+14. ↑ A possible foreshadowing of the opportunity to commission a [statue](../../creatures/true-hero-of-baldurs-gate.md) at the [Circus of the Last Days](../../locations/circus-of-the-last-days.md).
 15. ↑ Likely a reference to [Lilarcor](https://baldursgate.fandom.com/wiki/Lilarcor) – a talking sword from *Baldur's Gate 2*. It is worth noting that Minsc was the only one who would respond to its remarks, and the sword could express a preference to be wielded by him.

@@ -15,11 +15,11 @@ wiki_categories:
 # Minthara/Banter
 
 - Party interactions
-- • [Overview](../../creatures/minthara.md)<br>• [Approval](https://bg3.wiki/wiki/Minthara/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval)<br>• Banter<br>• [Romance](https://bg3.wiki/wiki/Minthara/Romance)
-- **[Astarion](../../creatures/astarion.md)** • [Approval](https://bg3.wiki/wiki/Astarion/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Astarion/Disapproval)<br>• [Banter](astarion-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Astarion/Romance) **[Gale](https://bg3.wiki/wiki/Gale)** • [Approval](https://bg3.wiki/wiki/Gale/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Gale/Disapproval)<br>• [Banter](gale-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Gale/Romance) **[Karlach](../../creatures/karlach.md)** • [Approval](https://bg3.wiki/wiki/Karlach/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Karlach/Disapproval)<br>• [Banter](karlach-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Karlach/Romance) **[Lae'zel](../../creatures/laezel.md)** • [Approval](https://bg3.wiki/wiki/Lae'zel/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Lae'zel/Disapproval)<br>• [Banter](laezel-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Lae'zel/Romance) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](https://bg3.wiki/wiki/Shadowheart/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Shadowheart/Disapproval)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Shadowheart/Romance) **[Wyll](../../creatures/wyll.md)** • [Approval](https://bg3.wiki/wiki/Wyll/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Wyll/Disapproval)<br>• [Banter](wyll-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Wyll/Romance) **[Halsin](../../creatures/halsin.md)** • [Approval](../../unsorted/halsin-approval.md)<br>• [Disapproval](https://bg3.wiki/wiki/Halsin/Disapproval)<br>• [Banter](halsin-banter.md)<br>• [Romance](https://bg3.wiki/wiki/Halsin/Romance) **[Jaheira](../../creatures/jaheira.md)** • [Approval](https://bg3.wiki/wiki/Jaheira/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Jaheira/Disapproval)<br>• [Banter](jaheira-banter.md) **[Minsc](../../creatures/minsc.md)** • [Approval](https://bg3.wiki/wiki/Minsc/Approval)<br>• [Disapproval](https://bg3.wiki/wiki/Minsc/Disapproval)<br>• [Banter](minsc-banter.md)
+- • [Overview](../../creatures/minthara.md)<br>• [Approval](../subpages/minthara-approval.md)<br>• [Disapproval](../subpages/minthara-disapproval.md)<br>• Banter<br>• [Romance](../subpages/minthara-romance.md)
+- **[Astarion](../../creatures/astarion.md)** • [Approval](../subpages/astarion-approval.md)<br>• [Disapproval](../subpages/astarion-disapproval.md)<br>• [Banter](astarion-banter.md)<br>• [Romance](../subpages/astarion-romance.md) **[Gale](../../creatures/gale.md)** • [Approval](../subpages/gale-approval.md)<br>• [Disapproval](../subpages/gale-disapproval.md)<br>• [Banter](gale-banter.md)<br>• [Romance](../../meta/gale-romance.md) **[Karlach](../../creatures/karlach.md)** • [Approval](../subpages/karlach-approval.md)<br>• [Disapproval](../subpages/karlach-disapproval.md)<br>• [Banter](karlach-banter.md)<br>• [Romance](../subpages/karlach-romance.md) **[Lae'zel](../../creatures/laezel.md)** • [Approval](../subpages/laezel-approval.md)<br>• [Disapproval](../subpages/laezel-disapproval.md)<br>• [Banter](laezel-banter.md)<br>• [Romance](../../meta/laezel-romance.md) **[Shadowheart](../../creatures/shadowheart.md)** • [Approval](../subpages/shadowheart-approval.md)<br>• [Disapproval](../subpages/shadowheart-disapproval.md)<br>• [Banter](shadowheart-banter.md)<br>• [Romance](../subpages/shadowheart-romance.md) **[Wyll](../../creatures/wyll.md)** • [Approval](../subpages/wyll-approval.md)<br>• [Disapproval](../subpages/wyll-disapproval.md)<br>• [Banter](wyll-banter.md)<br>• [Romance](../../meta/wyll-romance.md) **[Halsin](../../creatures/halsin.md)** • [Approval](../subpages/halsin-approval.md)<br>• [Disapproval](../subpages/halsin-disapproval.md)<br>• [Banter](halsin-banter.md)<br>• [Romance](../subpages/halsin-romance.md) **[Jaheira](../../creatures/jaheira.md)** • [Approval](../subpages/jaheira-approval.md)<br>• [Disapproval](../subpages/jaheira-disapproval.md)<br>• [Banter](jaheira-banter.md) **[Minsc](../../creatures/minsc.md)** • [Approval](../subpages/minsc-approval.md)<br>• [Disapproval](../subpages/minsc-disapproval.md)<br>• [Banter](minsc-banter.md)
 - • v<br>• [t](https://bg3.wiki/wiki/Template_talk:Party_interactions)<br>• e
 
-| [Overview](../../creatures/minthara.md) | [Approval](https://bg3.wiki/wiki/Minthara/Approval) | [Disapproval](https://bg3.wiki/wiki/Minthara/Disapproval) | Banter | [Location Remarks](https://bg3.wiki/wiki/Minthara/Location_Remarks) | [Romance](https://bg3.wiki/wiki/Minthara/Romance) | [Combat](https://bg3.wiki/wiki/Minthara/Combat) | [Zombie](https://bg3.wiki/wiki/Minthara/Zombie) |
+| [Overview](../../creatures/minthara.md) | [Approval](../subpages/minthara-approval.md) | [Disapproval](../subpages/minthara-disapproval.md) | Banter | [Location Remarks](../subpages/minthara-location-remarks.md) | [Romance](../subpages/minthara-romance.md) | [Combat](../../creatures/minthara-combat.md) | [Zombie](../../creatures/minthara-zombie.md) |
 |---|---|---|---|---|---|---|---|
 
 A collection of [Minthara's](../../creatures/minthara.md) remarks and overhead conversations with other characters.
@@ -590,7 +590,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Grand Mausoleum](https://bg3.wiki/wiki/Grand_Mausoleum))
+(At [Grand Mausoleum](../../locations/grand-mausoleum.md))
 
 - **Astarion**: Ah, no shadow curse, plenty of funerary decor - I almost feel at home.
 - **Minthara**: Stop gawking at the decor, spawn. This place is dangerous.
@@ -640,7 +640,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool))
+(At [Morphic Pool](../../locations/morphic-pool.md))
 
 - **Astarion**: We're getting close. I do believe fate is shuffling the cards for the final deal.
 - **Minthara**: Let the cards fall. We have a strong hand to play.
@@ -732,7 +732,7 @@ If spoken to by someone other than the player character:
 
 ### Minthara and Karlach
 
-(At Abandoned Cistern in the [Lower City Sewers](https://bg3.wiki/wiki/Lower_City_Sewers))
+(At Abandoned Cistern in the [Lower City Sewers](../../locations/lower-city-sewers.md))
 
 - **Minthara**: This place is foul. Drow would not tolerate rivers of waste flowing so close to their residences.
 - **Karlach**: You've got slaves to manage your sanitation. Baldur's Gate doesn't. Though we do rely quite heavily on kobolds.
@@ -796,7 +796,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Mason's Guild](https://bg3.wiki/wiki/Mason's_Guild) Rebel Hideout)
+(At [Mason's Guild](../../locations/masons-guild.md) Rebel Hideout)
 
 - **Minthara**: How curious. The shadow curse has not touched this place.
 - **Lae'zel**: And by the looks of it, its riches have gone unplundered.
@@ -804,7 +804,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [House of Healing](https://bg3.wiki/wiki/House_of_Healing))
+(At [House of Healing](../../locations/house-of-healing.md))
 
 - **Lae'zel**: A waste of space and resources. Gith triage methods obviate the need for such crude facilities.
 - **Minthara**: Tell me about these methods.
@@ -856,7 +856,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Guildhall](https://bg3.wiki/wiki/Guildhall))
+(At [Guildhall](../../locations/guildhall.md))
 
 - **Lae'zel**: Two sides, each itching to draw blades against the other.
 - **Minthara**: The sensation is contagious. Which should we oppose?
@@ -864,7 +864,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Morphic Pool](https://bg3.wiki/wiki/Morphic_Pool))
+(At [Morphic Pool](../../locations/morphic-pool.md))
 
 - **Minthara**: We drow are sensitive to psionic power. And this place throbs with mental power such as I have never known.
 - **Lae'zel**: It threatens all of us, gith and mud worlder alike. But even the brightest blaze can be extinguished.
@@ -919,7 +919,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Reithwin Town](https://bg3.wiki/wiki/Reithwin_Town))
+(At [Reithwin Town](../../locations/reithwin-town.md))
 
 - **Shadowheart**: This place was ruined rather thoroughly. I'm starting to forget what a habitable village looks like.
 - **Minthara**: Your Sharran kin are responsible for this ruin. They purged these lands even before the shadow curse, and pillaged all they could find.
@@ -954,7 +954,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [The Wyrmway](https://bg3.wiki/wiki/The_Wyrmway))
+(At [The Wyrmway](../../locations/the-wyrmway.md))
 
 - **Minthara**: What sweet relief to shelter from the sky for a while.
 - **Shadowheart**: Sunlight giving you a headache? You're not supposed to stare right into it, you know.
@@ -962,7 +962,7 @@ If spoken to by someone other than the player character:
 
 ---
 
-(At [Felogyr's Fireworks](https://bg3.wiki/wiki/Felogyr's_Fireworks))
+(At [Felogyr's Fireworks](../../locations/felogyrs-fireworks.md))
 
 - **Minthara**: Amusing as it is to provide children with such lethal toys, surely there are better uses for this powder?
 - **Shadowheart**: Plenty. They can make for excellent distractions, should you need to make a quick exit.
@@ -1058,8 +1058,8 @@ If spoken to by someone other than the player character:
 15. ↑ Translates to "Farewell, ally."
 16. ↑ Translates to "wanderer".
 17. ↑ There are indeed no creatures that look like "winged hounds" confirmed to live in the Underdark. Drow sometimes use [cavvekan](https://forgottenrealms.fandom.com/wiki/cavvekan) (known as bat-faced dogs) as hunting animals, but they do not have wings.
-18. ↑ Referring to an event that might occur during Minthara's [romance](https://bg3.wiki/wiki/Minthara/Romance#Romantic_interactions) when the player character may become poisoned after sharing a kiss with her.
+18. ↑ Referring to an event that might occur during Minthara's [romance](../subpages/minthara-romance.md) when the player character may become poisoned after sharing a kiss with her.
 19. ↑ [House Vandree](https://forgottenrealms.fandom.com/wiki/House_Vandree) is one of the drow noble houses of [Menzoberranzan](https://forgottenrealms.fandom.com/wiki/Menzoberranzan), the members of which are unusually interested in surface world affairs and frequently like to collect trophies from there.
 20. ↑ See [githyanki](https://forgottenrealms.fandom.com/wiki/Githyanki%23Society) for more information about different castes in the githyanki society.
 21. ↑ See [Stardock](https://forgottenrealms.fandom.com/wiki/Stardock) for more information.
-22. ↑ Translates to "Shit." – see [githyanki vocabulary](https://bg3.wiki/wiki/Githyanki_vocabulary) for more words and phrases.
+22. ↑ Translates to "Shit." – see [githyanki vocabulary](../../lore/githyanki-vocabulary.md) for more words and phrases.
