@@ -27,7 +27,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Technical
 
@@ -43,7 +43,7 @@ wiki_categories:
 
 `OBJ_Indestructible_Tiny`
 
-**Shadow Vestiges** are the remains of a defeated [Shadow](https://bg3.wiki/wiki/Shadow). Rather than being traditional [Items](https://bg3.wiki/wiki/Items), these vestiges are glowing balls that produce [Banter](https://bg3.wiki/wiki/Banter) when clicked on, providing a glimpse into the life each Shadow lived before they were transformed by the [Shadow Curse](https://bg3.wiki/wiki/Shadow_Curse).
+**Shadow Vestiges** are the remains of a defeated [Shadow](../races/shadow.md). Rather than being traditional [Items](../items/items.md), these vestiges are glowing balls that produce [Banter](https://bg3.wiki/wiki/Banter) when clicked on, providing a glimpse into the life each Shadow lived before they were transformed by the [Shadow Curse](../lore/shadow-curse.md).
 
 ## Ruined Battlefield
 
@@ -56,7 +56,7 @@ A group of Harpers are ambushed by six shadows X: 59 Y: 156:
 - *He had dreams of boarding a ship in Baldur's Gate, and seeing the world. But then the darkness came.*
 - *You see an older woman, on her knees, scrubbing the floor of an inn. The patrons made a mess of things again the night before.*
 
-Two Shadows accosting [Rolan](https://bg3.wiki/wiki/Rolan) drop vestiges X: 59 Y: 156:
+Two Shadows accosting [Rolan](../creatures/rolan.md) drop vestiges X: 59 Y: 156:
 
 - *She was a healer, trying to aid the wounded in the battle against the [Sharrans](https://bg3.wiki/wiki/Sharrans). But there were so many...*
 - *You sense that this one was once a fisherman, taught by his father.*
@@ -64,11 +64,11 @@ Two Shadows accosting [Rolan](https://bg3.wiki/wiki/Rolan) drop vestiges X: 59 Y
 Two more vestiges sit nearby X: -40 Y: -117 and X: -32 Y: -100, presumed to have been destroyed by Rolan himself.
 
 - *You see an old boot, balanced upside down on a cobbler's knee, as he taps the final nail into the new sole. Good as new.* X: -32 Y: -100
-- *You sense a faded memory of marching in an army against [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm). Victory seemed possible back then.* X: -40 Y: -117
+- *You sense a faded memory of marching in an army against [Ketheric Thorm](../creatures/ketheric-thorm.md). Victory seemed possible back then.* X: -40 Y: -117
 
 ## Last Light Inn
 
-As part of the quest [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse), two Wraiths and four Shadows drop vestiges when assaulting the [Shadow Crossing](https://bg3.wiki/wiki/Shadow_Crossing):
+As part of the quest [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md), two Wraiths and four Shadows drop vestiges when assaulting the [Shadow Crossing](shadow-crossing.md):
 
 - *Thoughts of baby names. She did not wish for her first born to be named after her mother-in-law. Muldred. Ugh.*
 - *You glimpse a young Harper on the eve of battle against Thorm, long ago. He and his comrades toast each other in Last Light.*
@@ -84,14 +84,14 @@ Near the heart of the town at X: 152 Y: -40, three Shadows drop vestiges:
 - *An older man turns his head away in shame. His neighbors would not renounce Selûne - now they hang in the town square.*
 - *You feel a rush of outrage. This woman worshipped Shar to the end - so why does the Nightsinger's curse not spare her...?*
 - *You see a man drain his tankard in an inn as he listens to a Flaming Fist play the lute. He's better than his uniform might suggest*
-  - If the player met [Art Cullagh](https://bg3.wiki/wiki/Art_Cullagh), this line follows: *You catch a glimpse of the lute-playing Flaming Fist. It's the catatonic man you encountered in [Last Light Inn](https://bg3.wiki/wiki/Last_Light_Inn).*
+  - If the player met [Art Cullagh](../creatures/art-cullagh.md), this line follows: *You catch a glimpse of the lute-playing Flaming Fist. It's the catatonic man you encountered in [Last Light Inn](../locations/last-light-inn.md).*
 
-On the path to the [House of Healing](https://bg3.wiki/wiki/House_of_Healing), where the party can find [Arabella](https://bg3.wiki/wiki/Arabella), two Shadows drop vestiges.
+On the path to the [House of Healing](../locations/house-of-healing.md), where the party can find [Arabella](../creatures/arabella.md), two Shadows drop vestiges.
 
 - *You sense a matriarch's flush of pride - she will soon be a grandmother, and the child will bear her name, Muldred.*
 - *You sense a swell of grief. Before the shadows took her, this woman mourned someone lost in battle.*
 
-In the basement of the [Mason's Guild](https://bg3.wiki/wiki/Mason%27s_Guild), five Shadows and one [Wraith](https://bg3.wiki/wiki/Wraith) drop vestiges.
+In the basement of the [Mason's Guild](../locations/masons-guild.md), five Shadows and one [Wraith](../races/wraith.md) drop vestiges.
 
 - *A happy, faded memory comes to you. A woman walking along a beach, holding hands with her husband-to-be.*
 - *You sense this one hid for days as the sounds of battle got closer and closer to town. You didn't even care who won, so long as it ended.*

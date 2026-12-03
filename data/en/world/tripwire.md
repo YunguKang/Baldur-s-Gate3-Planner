@@ -34,11 +34,11 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
-[Trap](https://bg3.wiki/wiki/Trap)
+[Trap](../core-rules/trap.md)
 
 ## Stats
 
@@ -74,14 +74,14 @@ wiki_categories:
 
 `OBJ_Tripwire`
 
-A **Tripwire** is a common type of [Trap](https://bg3.wiki/wiki/Trap) that might be encountered almost in every location of the game.
+A **Tripwire** is a common type of [Trap](../core-rules/trap.md) that might be encountered almost in every location of the game.
 
 ## Involvement
 
 A Tripwire is a hidden triggering mechanism, consisting of a tugged cord and a reacting device nearby. Usually it is implied to prevent the party members from crossing certain line, f.e. from entering a door or proceeding further into the defended part of a chamber.
 
-If a Tripwire line is crossed while the trap is not disarmed, the trap triggers, basically causing 2d6 [Fire](https://bg3.wiki/wiki/Fire) damage. However, most often the Tripwire is set together with some other traps planted nearby, and tearing it causes a chain reaction of further triggering of other devices.
+If a Tripwire line is crossed while the trap is not disarmed, the trap triggers, basically causing 2d6 [Fire](../core-rules/damage-types/fire.md) damage. However, most often the Tripwire is set together with some other traps planted nearby, and tearing it causes a chain reaction of further triggering of other devices.
 
-A Trip wire trap can be disarmed with the help of [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) skill, but the interacting party member must have a [Trap Disarm Toolkit](https://bg3.wiki/wiki/Trap_Disarm_Toolkit) in their inventory. Minimal requirement is a DC 10 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) roll, but the [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) may vary depending on circumstances.
+A Trip wire trap can be disarmed with the help of [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) skill, but the interacting party member must have a [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md) in their inventory. Minimal requirement is a DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) roll, but the [Difficulty Class](../core-rules/dice-rolls.md) may vary depending on circumstances.
 
 After disarming, the Tripwire trap will be pictured as inactive parts of previously tugged cord. As it basically causes Fire damage via Explosion, it won't make any further damage once it is disarmed or has been triggered.

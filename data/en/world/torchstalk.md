@@ -140,7 +140,7 @@ wiki_categories:
 
 `OBJ_TorchstalkMushroom`
 
-**Torchstalk** are a hazardous mushroom in the [Underdark](https://bg3.wiki/wiki/Underdark).
+**Torchstalk** are a hazardous mushroom in the [Underdark](../locations/underdark.md).
 
 | “ | Bulbs of volatile gas swell from the central stem of this explosive fungus. | „ |
 |---|---|---|
@@ -148,19 +148,19 @@ wiki_categories:
 
 ## Involvement
 
-Torchstalk are volatile mushrooms, which explode and deal [fire](https://bg3.wiki/wiki/Fire) damage when being approached. If there are more then one torchstalk in an area they can set off a chain reaction of explosions.
+Torchstalk are volatile mushrooms, which explode and deal [fire](../core-rules/damage-types/fire.md) damage when being approached. If there are more then one torchstalk in an area they can set off a chain reaction of explosions.
 
-Destroying a Torchstalk specimen along with **all** other kinds of hazardous mushrooms in the Underdark grants an [inspirational](https://bg3.wiki/wiki/Inspiration) event [Mushroom Enthusiast](https://bg3.wiki/wiki/Outlander#Mushroom_Enthusiast) for characters with the [Outlander](https://bg3.wiki/wiki/Outlander) background.
+Destroying a Torchstalk specimen along with **all** other kinds of hazardous mushrooms in the Underdark grants an [inspirational](../core-rules/inspiration.md) event [Mushroom Enthusiast](../backgrounds/outlander.md) for characters with the [Outlander](../backgrounds/outlander.md) background.
 
 ## Inflicts
 
 Explosion
 
-- [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 12 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw)
+- [DC](../core-rules/dice-rolls.md) 12 [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md)
 
-2d6 (2~12) [Fire](https://bg3.wiki/wiki/Fire)
+2d6 (2~12) [Fire](../core-rules/damage-types/fire.md)
 
 ## Other dangerous mushrooms
 
-- [Bibberbang](https://bg3.wiki/wiki/Bibberbang)
-- [Timmask](https://bg3.wiki/wiki/Timmask)
+- [Bibberbang](bibberbang.md)
+- [Timmask](timmask.md)

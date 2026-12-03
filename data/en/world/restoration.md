@@ -30,7 +30,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Technical
 
@@ -54,7 +54,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Technical
 
@@ -92,7 +92,7 @@ In [Honour Mode](../core-rules/difficulty.md), Restoration locations can only be
 
 ### Act Three
 
-- At the pool inside of [Raphael's](https://bg3.wiki/wiki/Raphael) boudoir in the [House of Hope](../locations/house-of-hope.md) (available until Raphael is defeated)
+- At the pool inside of [Raphael's](../creatures/raphael.md) boudoir in the [House of Hope](../locations/house-of-hope.md) (available until Raphael is defeated)
 - Next to the entrance to the courtyard in [High Hall](../locations/high-hall.md) (not available on tactician or honour mode)
 - Next to the brainstem in [High Hall](../locations/high-hall.md), immediately preceding the final fight [Atop the Netherbrain](../quests/confront-the-elder-brain.md) (not available on tactician or honour mode)
 

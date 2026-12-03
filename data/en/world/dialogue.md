@@ -55,25 +55,25 @@ Location Remarks are one line comments made by companions outside of cutscenes r
 
 See below for pages detailing each companion's location remarks
 
-[Astarion Remarks](https://bg3.wiki/wiki/Astarion/Location_Remarks)
+[Astarion Remarks](../characters/subpages/astarion-location-remarks.md)
 
-[Gale Remarks](https://bg3.wiki/wiki/Gale/Location_Remarks)
+[Gale Remarks](../characters/subpages/gale-location-remarks.md)
 
-[Halsin Remarks](https://bg3.wiki/wiki/Halsin/Location_Remarks)
+[Halsin Remarks](../characters/subpages/halsin-location-remarks.md)
 
-[Jaheira Remarks](https://bg3.wiki/wiki/Jaheira/Location_Remarks)
+[Jaheira Remarks](../characters/subpages/jaheira-location-remarks.md)
 
-[Karlach Remarks](https://bg3.wiki/wiki/Karlach/Location_Remarks)
+[Karlach Remarks](../characters/subpages/karlach-location-remarks.md)
 
-[Laezel Remarks](https://bg3.wiki/wiki/Lae'zel/Location_Remarks)
+[Laezel Remarks](../characters/subpages/laezel-location-remarks.md)
 
-[Minsc Remarks](https://bg3.wiki/wiki/Minsc/Location_Remarks)
+[Minsc Remarks](../characters/subpages/minsc-location-remarks.md)
 
-[Minthara Remarks](https://bg3.wiki/wiki/Minthara/Location_Remarks)
+[Minthara Remarks](../characters/subpages/minthara-location-remarks.md)
 
-[Shadowheart Remarks](https://bg3.wiki/wiki/Shadowheart/Location_Remarks)
+[Shadowheart Remarks](../characters/subpages/shadowheart-location-remarks.md)
 
-[Wyll Remarks](https://bg3.wiki/wiki/Wyll/Location_Remarks)
+[Wyll Remarks](../characters/subpages/wyll-location-remarks.md)
 
 ## Transcripts
 

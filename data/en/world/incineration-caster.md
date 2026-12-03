@@ -34,11 +34,11 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
-[Trap](https://bg3.wiki/wiki/Trap)
+[Trap](../core-rules/trap.md)
 
 ## Stats
 
@@ -48,7 +48,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Sturdy**](https://bg3.wiki/wiki/Sturdy)• This material is rather strong. Only a hit that deals at least 10 damage can damage it.
+- [**Sturdy**](../conditions/sturdy.md)• This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 
 ## Technical
 
@@ -64,31 +64,31 @@ wiki_categories:
 
 `WYR_Gortash_FocusedIncinerator`
 
-The **Incineration Caster** is a device in [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) which shoots a cone of fire at enemies standing in front of it.
+The **Incineration Caster** is a device in [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md) which shoots a cone of fire at enemies standing in front of it.
 
 ## Involvement
 
-Incineration Casters only become active during combat. After using [Incinerate (Incineration Caster)](https://bg3.wiki/wiki/Incinerate_(Incineration_Caster)) on a target, it becomes [overheated](https://bg3.wiki/wiki/Overheating) for 3 turns and explodes if triggered again.
+Incineration Casters only become active during combat. After using [Incinerate (Incineration Caster)](../features/actions/incinerate-incineration-caster.md) on a target, it becomes [overheated](../conditions/overheating.md) for 3 turns and explodes if triggered again.
 
-When successfully disarming with a DC 10 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) roll, the Incineration Caster immediately uses [Incineration Caster: Overheat](https://bg3.wiki/wiki/Incineration_Caster:_Overheat), forcing the character (and everyone close enough) to make a [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). As stated in the ability's page, however, everyone affected still takes half-damage, even if they succeed their Saving Throw.
+When successfully disarming with a DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) roll, the Incineration Caster immediately uses [Incineration Caster: Overheat](../features/actions/incineration-caster-overheat.md), forcing the character (and everyone close enough) to make a [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md). As stated in the ability's page, however, everyone affected still takes half-damage, even if they succeed their Saving Throw.
 
 ## Combat
 
 ### Attacks and actions
 
-[Incinerate](https://bg3.wiki/wiki/Incinerate_(Incineration_Caster)) (Action)
+[Incinerate](../features/actions/incinerate-incineration-caster.md) (Action)
 
 Belch a cone of roiling flame on all targets in the area.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Cone
 - Recharge: Per turn
 
 If the Incineration Caster is destroyed, it casts:
 
-[Incineration Caster: Overheat](https://bg3.wiki/wiki/Incineration_Caster:_Overheat) (Action)
+[Incineration Caster: Overheat](../features/actions/incineration-caster-overheat.md) (Action)
 
 Malfunction, exploding outwards in a fiery mess.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 4 m (13 ft) Radius

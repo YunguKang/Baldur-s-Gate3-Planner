@@ -30,11 +30,11 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
-[Trap](https://bg3.wiki/wiki/Trap)
+[Trap](../core-rules/trap.md)
 
 ## Technical
 
@@ -63,11 +63,11 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
-[Trap](https://bg3.wiki/wiki/Trap)
+[Trap](../core-rules/trap.md)
 
 ## Technical
 
@@ -96,7 +96,7 @@ wiki_categories:
 
 ### Type
 
-[Trap](https://bg3.wiki/wiki/Trap)
+[Trap](../core-rules/trap.md)
 
 ## Technical
 
@@ -118,7 +118,7 @@ wiki_categories:
 
 `bec24529-7438-42b8-9885-0d192812ca5c`
 
-A **Gargoyle Head** is a type of [Trap](https://bg3.wiki/wiki/Trap) placed in various locations throughout all three Acts of the game.
+A **Gargoyle Head** is a type of [Trap](../core-rules/trap.md) placed in various locations throughout all three Acts of the game.
 
 ## Involvement
 
@@ -126,20 +126,20 @@ Gargoyle Heads are an interior feature, chiselled of stone and placed onto a wal
 
 As traps, Gargoyle Heads are usually triggered through a marble plate (or similar means) planted nearby.
 
-Upon triggering, Gargoyle Heads send forth [Fire Bolts](https://bg3.wiki/wiki/Fire_Bolt) once per turn, which deal 2d6 [Fire](https://bg3.wiki/wiki/Fire) on impact with any obstacle in their way.
+Upon triggering, Gargoyle Heads send forth [Fire Bolts](../spells/level-0/fire-bolt.md) once per turn, which deal 2d6 [Fire](../core-rules/damage-types/fire.md) on impact with any obstacle in their way.
 
-[Explosion](https://bg3.wiki/wiki/Explosion_(Trap))
+[Explosion](../features/actions/explosion-trap.md)
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 4 m (13 ft) Radius
 
-The only exception are Gargoyle Heads in one of the halls of the [Sorcerous Vault](https://bg3.wiki/wiki/Sorcerous_Vault); these shoot spells similar to [Arrows of Ice](https://bg3.wiki/wiki/Arrow_of_Ice) (2d4 [Cold](https://bg3.wiki/wiki/Cold))
+The only exception are Gargoyle Heads in one of the halls of the [Sorcerous Vault](../locations/sorcerous-vault.md); these shoot spells similar to [Arrows of Ice](../items/consumables/arrow-of-ice.md) (2d4 [Cold](../core-rules/damage-types/cold.md))
 
-[Arrow of Ice](https://bg3.wiki/wiki/Arrow_of_Ice_(trap))
+[Arrow of Ice](../features/actions/arrow-of-ice-trap.md)
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-Gargoyle Heads can be disarmed with the help of [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) skill, provided the character has a [Trap Disarm Toolkit](https://bg3.wiki/wiki/Trap_Disarm_Toolkit) in their inventory. Though the [Difficulty Class](https://bg3.wiki/wiki/Difficulty_Class) can vary, the minimum requirement is a DC 10 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check).
+Gargoyle Heads can be disarmed with the help of [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) skill, provided the character has a [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md) in their inventory. Though the [Difficulty Class](../core-rules/dice-rolls.md) can vary, the minimum requirement is a DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md).
 
 Once successfully disarmed, Gargoyle Heads crumble into a heap of rubble.

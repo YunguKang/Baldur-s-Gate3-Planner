@@ -28,7 +28,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Technical
 
@@ -44,30 +44,30 @@ wiki_categories:
 
 `OBJ_Indestructible_Light`
 
-The **Soul-Sworn Contract** is a document created when the player character accepts [Raphael's](https://bg3.wiki/wiki/Raphael) deal.
+The **Soul-Sworn Contract** is a document created when the player character accepts [Raphael's](../creatures/raphael.md) deal.
 
 ## Involvement
 
-In return for signing the contract, Raphael gives the party the [Orphic Hammer](https://bg3.wiki/wiki/Orphic_Hammer) required to free [Orpheus](https://bg3.wiki/wiki/Orpheus). In exchange, the party must deliver the [Crown of Karsus](https://bg3.wiki/wiki/Crown_of_Karsus) to Raphael after having defeated the [Netherbrain](https://bg3.wiki/wiki/Netherbrain).
+In return for signing the contract, Raphael gives the party the [Orphic Hammer](../equipment/weapons/orphic-hammer.md) required to free [Orpheus](../creatures/orpheus.md). In exchange, the party must deliver the [Crown of Karsus](../items/other/crown-of-karsus.md) to Raphael after having defeated the [Netherbrain](../creatures/the-netherbrain.md).
 
-Raphael first attempts to make this deal in [Sharess' Caress](https://bg3.wiki/wiki/Sharess%27_Caress) as part of [Deal with the Devil](https://bg3.wiki/wiki/Deal_with_the_Devil). If refusing the deal, never fighting against Raphael, and then refusing to cooperate with the [The Emperor](https://bg3.wiki/wiki/The_Emperor) during [Confront the Elder Brain](https://bg3.wiki/wiki/Confront_the_Elder_Brain), Raphael appears again and forces the party to sign the contract to obtain the Orphic Hammer. Refusing the deal at this point leads to a [Game Over screen](https://bg3.wiki/wiki/Game_Over_screens).
+Raphael first attempts to make this deal in [Sharess' Caress](../locations/sharess-caress.md) as part of [Deal with the Devil](../quests/deal-with-the-devil.md). If refusing the deal, never fighting against Raphael, and then refusing to cooperate with the [The Emperor](../creatures/the-emperor.md) during [Confront the Elder Brain](../quests/confront-the-elder-brain.md), Raphael appears again and forces the party to sign the contract to obtain the Orphic Hammer. Refusing the deal at this point leads to a [Game Over screen](../core-rules/game-over-screens.md).
 
 ### Escape the deal
 
-Should the party want to renege on their word, they must find a way to enter [Raphael's abode](https://bg3.wiki/wiki/House_of_Hope) and destroy the contract. The contract is located in the Archive room of the House of Hope but is protected by an energy field which requires a password to disable.
+Should the party want to renege on their word, they must find a way to enter [Raphael's abode](../locations/house-of-hope.md) and destroy the contract. The contract is located in the Archive room of the House of Hope but is protected by an energy field which requires a password to disable.
 
 This password can be found in the Boudoir of the House and can be acquired in various ways:
 
-- Passing a DC 18 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) to notice a button underneath Raphael's portrait to the left of the bed, and a DC 20 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) to disarm the portrait and access the hidden safe behind it. The safe can be lockpicked or opened with the [Key From Raphael's Safe](https://bg3.wiki/wiki/Key_From_Raphael%27s_Safe), which drops from [Haarlep](https://bg3.wiki/wiki/Haarlep). The safe contains the password and five [Soul Coins](https://bg3.wiki/wiki/Soul_Coin).
-- Having an intimate moment with Haarlep without losing their body and mind by succeeding a DC 18 [Wisdom](https://bg3.wiki/wiki/Wisdom) [Check](https://bg3.wiki/wiki/Ability_check) or DC 18 [Performance](https://bg3.wiki/wiki/Performance) [Check](https://bg3.wiki/wiki/Ability_check). This results in the incubus handling the key for the safe.
+- Passing a DC 18 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) to notice a button underneath Raphael's portrait to the left of the bed, and a DC 20 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) to disarm the portrait and access the hidden safe behind it. The safe can be lockpicked or opened with the [Key From Raphael's Safe](../items/other/key-from-raphaels-safe.md), which drops from [Haarlep](../creatures/haarlep.md). The safe contains the password and five [Soul Coins](../items/other/soul-coin.md).
+- Having an intimate moment with Haarlep without losing their body and mind by succeeding a DC 18 [Wisdom](../core-rules/abilities/wisdom.md) [Check](../core-rules/abilities.md) or DC 18 [Performance](../core-rules/skills/performance.md) [Check](../core-rules/abilities.md). This results in the incubus handling the key for the safe.
 
-**WARNING**: Attempting to fight Raphael before destroying the Soul-Sworn Contract results in his claiming the player character's soul, leading to a [Game Over screen](https://bg3.wiki/wiki/Game_Over_screens).
+**WARNING**: Attempting to fight Raphael before destroying the Soul-Sworn Contract results in his claiming the player character's soul, leading to a [Game Over screen](../core-rules/game-over-screens.md).
 
 ## Related quests
 
-- [Deal with the Devil](https://bg3.wiki/wiki/Deal_with_the_Devil)
-  - [Escape the Deal](https://bg3.wiki/wiki/Escape_the_Deal)
-  - [Fulfill the Deal](https://bg3.wiki/wiki/Fulfill_the_Deal)
+- [Deal with the Devil](../quests/deal-with-the-devil.md)
+  - [Escape the Deal](../quests/escape-the-deal.md)
+  - [Fulfill the Deal](../quests/fulfill-the-deal.md)
 
 ## Notes
 

@@ -39,7 +39,7 @@ wiki_categories:
 
 ### Type
 
-[Trap](https://bg3.wiki/wiki/Trap)
+[Trap](../core-rules/trap.md)
 
 ## Stats
 
@@ -49,7 +49,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Sturdy**](https://bg3.wiki/wiki/Sturdy)• This material is rather strong. Only a hit that deals at least 10 damage can damage it.
+- [**Sturdy**](../conditions/sturdy.md)• This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 
 ## Technical
 
@@ -65,27 +65,27 @@ wiki_categories:
 
 `OBJ_Mine`
 
-A **Peculiar Flower** is a unique type of [Trap](https://bg3.wiki/wiki/Trap) that might be encountered in [Act One](https://bg3.wiki/wiki/Act_One) and [Act Three](https://bg3.wiki/wiki/Act_Three) of the game.
+A **Peculiar Flower** is a unique type of [Trap](../core-rules/trap.md) that might be encountered in [Act One](../quests/acts/act-one.md) and [Act Three](../quests/acts/act-three.md) of the game.
 
 ## Involvement
 
 A Peculiar Flower is an explosive object, resembling a terracotta-coloured water lily flower having blossomed directly on a hard ground.
 
-These dangerous "blooms" will inevitably be encountered by the party if they choose to confront [Auntie Ethel](https://bg3.wiki/wiki/Auntie_Ethel) either about [Mayrina's](https://bg3.wiki/wiki/Mayrina) fate in [Act One](https://bg3.wiki/wiki/Act_One), or little [Vanra's](https://bg3.wiki/wiki/Vanra_Bergauz) fate in [Act Three](https://bg3.wiki/wiki/Act_Three), or both. Lots of them litter the way to the [Ancient Abode](https://bg3.wiki/wiki/Overgrown_Tunnel#Ancient_Abode) through the [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel) and the antechamber of Ethel's lair in [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid).
+These dangerous "blooms" will inevitably be encountered by the party if they choose to confront [Auntie Ethel](../creatures/auntie-ethel.md) either about [Mayrina's](../creatures/mayrina.md) fate in [Act One](../quests/acts/act-one.md), or little [Vanra's](../creatures/vanra-bergauz.md) fate in [Act Three](../quests/acts/act-three.md), or both. Lots of them litter the way to the [Ancient Abode](../locations/overgrown-tunnel.md) through the [Overgrown Tunnel](../locations/overgrown-tunnel.md) and the antechamber of Ethel's lair in [The Blushing Mermaid](../locations/the-blushing-mermaid.md).
 
-Once triggered, a Peculiar Flower deals 2d6 [Fire](https://bg3.wiki/wiki/Fire) damage to any party member who approached it:
+Once triggered, a Peculiar Flower deals 2d6 [Fire](../core-rules/damage-types/fire.md) damage to any party member who approached it:
 
-[Explosion](https://bg3.wiki/wiki/Explosion_(Trap))
+[Explosion](../features/actions/explosion-trap.md)
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 4 m (13 ft) Radius
 
-However, the main danger coming from Peculiar Flowers is that they most often (particularly in [Act One](https://bg3.wiki/wiki/Act_One)) are placed in pair with a [Vent](https://bg3.wiki/wiki/Vent) emitting a cloud of [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes), which are highly flammable. Thus, triggering or failing to disarm a tricky blossom will cause a volume explosion.
+However, the main danger coming from Peculiar Flowers is that they most often (particularly in [Act One](../quests/acts/act-one.md)) are placed in pair with a [Vent](vent.md) emitting a cloud of [Noxious Fumes](../core-rules/surfaces/noxious-fumes.md), which are highly flammable. Thus, triggering or failing to disarm a tricky blossom will cause a volume explosion.
 
 Planted Peculiar Flower can be seen on the ground in the plain sight and even through the cloud of Noxious Fumes, but to interact with it a party member must first detect it via passive Perception check.
 
-A Peculiar Flower can be spotted with a DC 15 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) check and disarmed with the help of [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) skill, but the interacting party member must have a [Trap Disarm Toolkit](https://bg3.wiki/wiki/Trap_Disarm_Toolkit) in their inventory. Difficulty Class requirement is a DC 10 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) roll.
+A Peculiar Flower can be spotted with a DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) check and disarmed with the help of [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) skill, but the interacting party member must have a [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md) in their inventory. Difficulty Class requirement is a DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) roll.
 
-Also, Peculiar Flowers can be destroyed by shooting or casting [Force](https://bg3.wiki/wiki/Force) spells ([Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) confirmed to be effective), although the character must hit the trap almost dead in the center.
+Also, Peculiar Flowers can be destroyed by shooting or casting [Force](../core-rules/damage-types/force.md) spells ([Eldritch Blast](../spells/level-0/eldritch-blast.md) confirmed to be effective), although the character must hit the trap almost dead in the center.
 
 After disarming, a Peculiar Flower just disappears in a puff of smoke.

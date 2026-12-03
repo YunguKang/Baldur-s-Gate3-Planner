@@ -21,11 +21,11 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
-[Trap](https://bg3.wiki/wiki/Trap)
+[Trap](../core-rules/trap.md)
 
 ## Technical
 
@@ -41,17 +41,17 @@ wiki_categories:
 
 `OBJ_GenericImmutableObject`
 
-The **Eagle Statue** is a unique type of [trap](https://bg3.wiki/wiki/Trap) encountered just before the [Western Beach](https://bg3.wiki/wiki/Western_Beach) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+The **Eagle Statue** is a unique type of [trap](../core-rules/trap.md) encountered just before the [Western Beach](../locations/western-beach.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
-This statue can be found on the path past numerous other traps and [Steam Clouds](https://bg3.wiki/wiki/Steam_Cloud) and [Tripwires](https://bg3.wiki/wiki/Tripwire). If a character trips one of the many tripwires without disarming them, a trap is triggered:
+This statue can be found on the path past numerous other traps and [Steam Clouds](../core-rules/surfaces/steam-cloud.md) and [Tripwires](tripwire.md). If a character trips one of the many tripwires without disarming them, a trap is triggered:
 
-[Chain Lightning](https://bg3.wiki/wiki/Chain_Lightning_(trap))
+[Chain Lightning](../features/actions/chain-lightning-trap.md)
 
 Strike an enemy with lightning. Three more bolts will leap from the target, electrifying as many as three other enemies within range.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 18 m (60 ft)
 
-Just like the spell version, the lightning bolts that shoot forth will jump to other nearby characters, potentially downing the entire party. Also, it potentially turns the nearby Steam Clouds into [Electrified Steam](https://bg3.wiki/wiki/Electrified_Steam), dealing minor additional [Lightning](https://bg3.wiki/wiki/Lightning) damage.
+Just like the spell version, the lightning bolts that shoot forth will jump to other nearby characters, potentially downing the entire party. Also, it potentially turns the nearby Steam Clouds into [Electrified Steam](../core-rules/surfaces/electrified-steam.md), dealing minor additional [Lightning](../core-rules/damage-types/lightning.md) damage.

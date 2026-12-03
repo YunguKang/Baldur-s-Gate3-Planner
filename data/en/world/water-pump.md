@@ -23,7 +23,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Technical
 
@@ -53,20 +53,20 @@ wiki_categories:
 
 `OBJ_WaterPump`
 
-A **Water Pump** is a kind of environmental object in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). They are located in several areas throughout the game. Interacting with water pumps creates a [Water](https://bg3.wiki/wiki/Water_(surface)) surface.
+A **Water Pump** is a kind of environmental object in [Baldur's Gate 3](../meta/baldurs-gate-3.md). They are located in several areas throughout the game. Interacting with water pumps creates a [Water](../core-rules/surfaces/water-surface.md) surface.
 
 ## Localisations
 
 ### Act One
 
-- [Blighted Village](https://bg3.wiki/wiki/Blighted_Village):
-  - X: 51 Y: 405 Near the [Southern gate](https://bg3.wiki/wiki/Blighted_Village#Southern_gate)
-- [The Risen Road](https://bg3.wiki/wiki/The_Risen_Road):
-  - X: 114 Y: 550 Inside the [Toll House](https://bg3.wiki/wiki/The_Risen_Road#Toll_House)
-- [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest):
-  - X: -91 Y: 598 On the ground floor of the house where [Mirileth](https://bg3.wiki/wiki/Mirileth), the wife of [Benryn](https://bg3.wiki/wiki/Benryn), is
+- [Blighted Village](../meta/blighted-village.md):
+  - X: 51 Y: 405 Near the [Southern gate](../meta/blighted-village.md)
+- [The Risen Road](../locations/the-risen-road.md):
+  - X: 114 Y: 550 Inside the [Toll House](../locations/the-risen-road.md)
+- [Waukeen's Rest](../locations/waukeens-rest.md):
+  - X: -91 Y: 598 On the ground floor of the house where [Mirileth](../creatures/mirileth.md), the wife of [Benryn](../creatures/benryn.md), is
   - X: -44 Y: 624 In the kitchen of the main building
 
 ## Notes
 
-- Although water surfaces of increasing size are created when a party member interacts with a water pump, there is no way to fill a [Bucket](https://bg3.wiki/wiki/Bucket) and change it into a [Bucket of Water](https://bg3.wiki/wiki/Bucket_of_Water), or create [Water bottles](https://bg3.wiki/wiki/Water).
+- Although water surfaces of increasing size are created when a party member interacts with a water pump, there is no way to fill a [Bucket](../items/other/bucket.md) and change it into a [Bucket of Water](../items/other/bucket-of-water.md), or create [Water bottles](../items/other/water.md).

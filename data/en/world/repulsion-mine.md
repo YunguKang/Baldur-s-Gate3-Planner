@@ -35,11 +35,11 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
-[Trap](https://bg3.wiki/wiki/Trap)
+[Trap](../core-rules/trap.md)
 
 ## Stats
 
@@ -49,24 +49,24 @@ wiki_categories:
 
 ## Conditions
 
-- [**Sturdy**](https://bg3.wiki/wiki/Sturdy)• This material is rather strong. Only a hit that deals at least 10 damage can damage it.
+- [**Sturdy**](../conditions/sturdy.md)• This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 
-A **Repulsion Mine** is a unique type of [Trap](https://bg3.wiki/wiki/Trap) located at several points along the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) and [Creche Y'llek](https://bg3.wiki/wiki/Creche_Y%27llek) during [Act One](https://bg3.wiki/wiki/Act_One).
+A **Repulsion Mine** is a unique type of [Trap](../core-rules/trap.md) located at several points along the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) and [Creche Y'llek](https://bg3.wiki/wiki/Creche_Y'llek) during [Act One](../quests/acts/act-one.md).
 
 ## Involvement
 
-Repulsion mines are hidden mechanisms, possibly of [githyanki](https://bg3.wiki/wiki/Githyanki) design. At [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail), three repulsion mines are planted along the cliffs at X: -71 Y: -40, X: -68 Y: -33 and X: -63 Y: -26.
+Repulsion mines are hidden mechanisms, possibly of [githyanki](../races/githyanki.md) design. At [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md), three repulsion mines are planted along the cliffs at X: -71 Y: -40, X: -68 Y: -33 and X: -63 Y: -26.
 
-The party might set these traps off if they ignore the cable car (or fail the DC 15 [Strength](https://bg3.wiki/wiki/Strength) [Check](https://bg3.wiki/wiki/Ability_check) to turn its wheel) and walk down the trail between rocky cliffs. Several more such devices can be found in the [Hatchery](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek#Hatchery) of the crèche.
+The party might set these traps off if they ignore the cable car (or fail the DC 15 [Strength](../core-rules/abilities/strength.md) [Check](../core-rules/abilities.md) to turn its wheel) and walk down the trail between rocky cliffs. Several more such devices can be found in the [Hatchery](../locations/creche-yllek.md) of the crèche.
 
-[Repulsion Mine](https://bg3.wiki/wiki/Repulsion_Mine_(action))
+[Repulsion Mine](../features/actions/repulsion-mine-action.md)
 
 Emit a psychic blast that pushes all nearby targets back 5 m (17 ft).
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - AoE: 5 m (17 ft) Radius
 - Pushes: 6 m (20 ft)
 
-Once triggered, repulsion mines use a unique type of attack (of the same name), which emits a [Psychic](https://bg3.wiki/wiki/Psychic) blast on all nearby targets, pushing them back 5 m (17 ft). Unlike most other traps, repulsion mines require a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 13 [Dexterity](https://bg3.wiki/wiki/Dexterity) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw). The main danger from repulsion mines is being flung into the chasm. If in the hatchery, the trap can fling party members onto an [acid surface](https://bg3.wiki/wiki/Acid_(surface)), in a [cloud of gas](https://bg3.wiki/wiki/Strange_Gas), or onto an active [Teleporting Trap](https://bg3.wiki/wiki/Teleporting_Trap).
+Once triggered, repulsion mines use a unique type of attack (of the same name), which emits a [Psychic](../core-rules/damage-types/psychic.md) blast on all nearby targets, pushing them back 5 m (17 ft). Unlike most other traps, repulsion mines require a [DC](../core-rules/dice-rolls.md) 13 [Dexterity](../core-rules/abilities/dexterity.md) [Saving Throw](../core-rules/saving-throws.md). The main danger from repulsion mines is being flung into the chasm. If in the hatchery, the trap can fling party members onto an [acid surface](../core-rules/surfaces/acid-surface.md), in a [cloud of gas](../core-rules/surfaces/strange-gas.md), or onto an active [Teleporting Trap](teleporting-trap.md).
 
-Repulsion mines can be spotted with a DC 15 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) and disarmed with DC 10 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check), provided the interacting party member has a [Trap Disarm Toolkit](https://bg3.wiki/wiki/Trap_Disarm_Toolkit) with which to do so. After doing so, the repulsion mine breaks into inactive metal pieces.
+Repulsion mines can be spotted with a DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) and disarmed with DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md), provided the interacting party member has a [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md) with which to do so. After doing so, the repulsion mine breaks into inactive metal pieces.

@@ -35,7 +35,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
@@ -81,29 +81,29 @@ wiki_categories:
 
 > “ "Stop. STOP! Bibberbang!" „
 
-— [Baelen Bonecloak](https://bg3.wiki/wiki/Baelen_Bonecloak)
+— [Baelen Bonecloak](../creatures/baelen-bonecloak.md)
 
 ## Involvement
 
-Bibberbang are highly flammable, and will also explode if a creature lingers close to a Bibberbang for too long. They are found primarily in the [Underdark](https://bg3.wiki/wiki/Underdark), though some also grow in the basement of the [Bonecloak's Apothecary](https://bg3.wiki/wiki/Bonecloak%27s_Apothecary).
+Bibberbang are highly flammable, and will also explode if a creature lingers close to a Bibberbang for too long. They are found primarily in the [Underdark](../locations/underdark.md), though some also grow in the basement of the [Bonecloak's Apothecary](../locations/bonecloaks-apothecary.md).
 
-Destroying a Bibberbang specimen along with **all** other kinds of hazardous mushrooms in the Underdark grants an [inspirational](https://bg3.wiki/wiki/Inspiration) event [Mushroom Enthusiast](https://bg3.wiki/wiki/Outlander#Mushroom_Enthusiast) for characters with the [Outlander](https://bg3.wiki/wiki/Outlander) background.
+Destroying a Bibberbang specimen along with **all** other kinds of hazardous mushrooms in the Underdark grants an [inspirational](../core-rules/inspiration.md) event [Mushroom Enthusiast](../backgrounds/outlander.md) for characters with the [Outlander](../backgrounds/outlander.md) background.
 
 ## When destroyed
 
-**[Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes)**Duration: 6 turnsAoE: 5 m (17 ft) Radius Chance to affect creatures with [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition)). Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Noxious Fumes (Bibberbang, condition) **[Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes_(Bibberbang,_condition))**Duration: Whilst on surface • Affected entity takes 1d4 [Poison](https://bg3.wiki/wiki/Poison) each turn. It must succeed a [DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs) 15 [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) or take an additional 2d4 [Poison](https://bg3.wiki/wiki/Poison), taking half damage in a success.
+**[Noxious Fumes](../core-rules/surfaces/noxious-fumes.md)**Duration: 6 turnsAoE: 5 m (17 ft) Radius Chance to affect creatures with [Noxious Fumes](../conditions/noxious-fumes-bibberbang-condition.md). Type: [Cloud](../core-rules/areas.md) Condition: Noxious Fumes (Bibberbang, condition) **[Noxious Fumes](../conditions/noxious-fumes-bibberbang-condition.md)**Duration: Whilst on surface • Affected entity takes 1d4 [Poison](../core-rules/damage-types/poison.md) each turn. It must succeed a [DC](../core-rules/dice-rolls.md) 15 [Constitution](../core-rules/abilities/constitution.md) [Saving Throw](../core-rules/saving-throws.md) or take an additional 2d4 [Poison](../core-rules/damage-types/poison.md), taking half damage in a success.
 
 ## Other dangerous mushrooms
 
-- [Timmask](https://bg3.wiki/wiki/Timmask)
-- [Torchstalk](https://bg3.wiki/wiki/Torchstalk)
+- [Timmask](timmask.md)
+- [Torchstalk](torchstalk.md)
 
 ## Related quests
 
-- [Find the Mushroom Picker](https://bg3.wiki/wiki/Find_the_Mushroom_Picker)
+- [Find the Mushroom Picker](../quests/find-the-mushroom-picker.md)
 
 ## Notes
 
-- Passing a [Nature](https://bg3.wiki/wiki/Nature) check provides dialogue details about the nature of the mushrooms.
-- [Baelen Bonecloak](https://bg3.wiki/wiki/Baelen_Bonecloak) is found trapped in a large field of bibberbang in [Find the Mushroom Picker](https://bg3.wiki/wiki/Find_the_Mushroom_Picker).
-- In the [Bibberbang Grotto](https://bg3.wiki/wiki/Dread_Hollow#Bibberbang_Grotto), the nearby [Noblestalk](https://bg3.wiki/wiki/Noblestalk) is a [Story item](https://bg3.wiki/wiki/Story_item) that will be destroyed by cascading explosions if the spores of these bibberbang are exposed to any open flame.
+- Passing a [Nature](../core-rules/skills/nature.md) check provides dialogue details about the nature of the mushrooms.
+- [Baelen Bonecloak](../creatures/baelen-bonecloak.md) is found trapped in a large field of bibberbang in [Find the Mushroom Picker](../quests/find-the-mushroom-picker.md).
+- In the [Bibberbang Grotto](../locations/dread-hollow.md), the nearby [Noblestalk](../items/other/noblestalk.md) is a [Story item](../items/other/story-items.md) that will be destroyed by cascading explosions if the spores of these bibberbang are exposed to any open flame.

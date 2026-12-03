@@ -35,7 +35,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
@@ -67,17 +67,17 @@ wiki_categories:
 
 `7fd3ac42-2305-45ca-92c6-3e4ba43b4c76`
 
-**Nightlight** are non-hazardous mushrooms in the [Underdark](https://bg3.wiki/wiki/Underdark).
+**Nightlight** are non-hazardous mushrooms in the [Underdark](../locations/underdark.md).
 
 | “ | A glowing fungus that responds to touch, these mushrooms are a rare comfort for travellers lost in the Underdark | „ |
 |---|---|---|
 
 ## Involvement
 
-Nighlight are rather brightly glowing mushrooms, which light a small area around themselves. When interacting with a Nightlight, any party member automatically rolls DC 12 [Nature](https://bg3.wiki/wiki/Nature) [Check](https://bg3.wiki/wiki/Ability_check). If successful, they obtain a [Nightlight Frond](https://bg3.wiki/wiki/Nightlight_Frond) - an alchemical ingredient, which can be used to create [Heartlight Bombs](https://bg3.wiki/wiki/Hearthlight_Bomb).
+Nighlight are rather brightly glowing mushrooms, which light a small area around themselves. When interacting with a Nightlight, any party member automatically rolls DC 12 [Nature](../core-rules/skills/nature.md) [Check](../core-rules/abilities.md). If successful, they obtain a [Nightlight Frond](../items/other/nightlight-frond.md) - an alchemical ingredient, which can be used to create [Heartlight Bombs](../items/consumables/hearthlight-bomb.md).
 
 After interacting, the Nightlight stalk's light goes out, regardless of the roll result.
 
 ## Loot
 
-- [Nightlight Frond](https://bg3.wiki/wiki/Nightlight_Frond), on successful check
+- [Nightlight Frond](../items/other/nightlight-frond.md), on successful check

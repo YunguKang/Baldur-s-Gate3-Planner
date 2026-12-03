@@ -35,7 +35,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
@@ -61,16 +61,16 @@ wiki_categories:
 
 `OBJ_Mushroom_ToxicWall_Barrelstalk`
 
-**Barrelstalk** are a kind of mushroom in the [Underdark](https://bg3.wiki/wiki/Underdark), mostly non-hazardous.
+**Barrelstalk** are a kind of mushroom in the [Underdark](../locations/underdark.md), mostly non-hazardous.
 
 > “ These barrelstalks are full of poison - ready to be released by the myconids if they feel threatened „
 
-— [Gale](https://bg3.wiki/wiki/Gale), on successful Nature check
+— [Gale](../creatures/gale.md), on successful Nature check
 
 ## Involvement
 
-Barrelstalk are huge, bulbous fungi in the Myconid colony in [Ebonlake Grotto](https://bg3.wiki/wiki/Ebonlake_Grotto) in the Underdark. One is also in [Auntie Ethel's](https://bg3.wiki/wiki/Auntie_Ethel) lair in [Act Three](https://bg3.wiki/wiki/Act_Three). These mushrooms grow along the paths in the grotto, emitting clouds of spores in the air. Passing through such cloud instills [Haste Spores](https://bg3.wiki/wiki/Haste_Spores_(condition)) on any character for one turn.
+Barrelstalk are huge, bulbous fungi in the Myconid colony in [Ebonlake Grotto](../locations/ebonlake-grotto.md) in the Underdark. One is also in [Auntie Ethel's](../creatures/auntie-ethel.md) lair in [Act Three](../quests/acts/act-three.md). These mushrooms grow along the paths in the grotto, emitting clouds of spores in the air. Passing through such cloud instills [Haste Spores](../conditions/haste-spores-condition.md) on any character for one turn.
 
-All Barrelstalks in the Myconid colony are red-outlined, and interacting with them openly is considered a transgression by both colony members and spore-animated servants. However, doing this with the help of any concealment (like [Fog Cloud](https://bg3.wiki/wiki/Fog_Cloud)) prompts a DC 10 [Nature](https://bg3.wiki/wiki/Nature) [Check](https://bg3.wiki/wiki/Ability_check). Success allows any party member to find out that these fungi are not only helpful, but are also poisonous and as such can also serve as a means of defense.
+All Barrelstalks in the Myconid colony are red-outlined, and interacting with them openly is considered a transgression by both colony members and spore-animated servants. However, doing this with the help of any concealment (like [Fog Cloud](../spells/level-1/fog-cloud.md)) prompts a DC 10 [Nature](../core-rules/skills/nature.md) [Check](../core-rules/abilities.md). Success allows any party member to find out that these fungi are not only helpful, but are also poisonous and as such can also serve as a means of defense.
 
-If destroyed, a Barrelstalk emits a cloud of [Noxious Fumes](https://bg3.wiki/wiki/Noxious_Fumes), but too small and ephemeral to deal any damage. The ruined Barrelstalk is still available to examine (and roll aforementioned Nature check), and is still red-outlined.
+If destroyed, a Barrelstalk emits a cloud of [Noxious Fumes](../core-rules/surfaces/noxious-fumes.md), but too small and ephemeral to deal any damage. The ruined Barrelstalk is still available to examine (and roll aforementioned Nature check), and is still red-outlined.

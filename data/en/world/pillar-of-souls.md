@@ -26,7 +26,7 @@ wiki_categories:
 
 # Pillar of Souls
 
-> See also: [Raphael's combat page](https://bg3.wiki/wiki/Raphael/Combat)
+> See also: [Raphael's combat page](../creatures/raphael-combat.md)
 
 ## Pillar of Souls
 
@@ -36,7 +36,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Stats
 
@@ -46,7 +46,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Thwarted Consumption**](https://bg3.wiki/wiki/Thwarted_Consumption)• Raphael cannot consume a soul from this Pillar because it recently took Radiant damage or had its souls dispersed by other means.
+- [**Thwarted Consumption**](../conditions/thwarted-consumption.md)• Raphael cannot consume a soul from this Pillar because it recently took Radiant damage or had its souls dispersed by other means.
 
 ## Technical
 
@@ -62,17 +62,17 @@ wiki_categories:
 
 `OBJ_Destr_Support_Stone`
 
-**Pillar of Souls** is an environmental object in the [House of Hope](https://bg3.wiki/wiki/House_of_Hope) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+**Pillar of Souls** is an environmental object in the [House of Hope](../locations/house-of-hope.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
-During the battle against [Raphael](https://bg3.wiki/wiki/Raphael), four Pillars of Souls surround the room, granting him bonuses for his condition [Soul Pillar Proximity](https://bg3.wiki/wiki/Soul_Pillar_Proximity_(condition)).
+During the battle against [Raphael](../creatures/raphael.md), four Pillars of Souls surround the room, granting him bonuses for his condition [Soul Pillar Proximity](../conditions/soul-pillar-proximity-condition.md).
 
-For each pillar in play, his attacks deal an additional 1d12 [Fire](https://bg3.wiki/wiki/Fire) damage, and add +3 to his [Dexterity](https://bg3.wiki/wiki/Dexterity) checks and [Saving Throws](https://bg3.wiki/wiki/Saving_Throws). Raphael can also gain 3d6 [Hit Points](https://bg3.wiki/wiki/Hit_points) per active pillar with the action [Consume Souls](https://bg3.wiki/wiki/Consume_Souls).
+For each pillar in play, his attacks deal an additional 1d12 [Fire](../core-rules/damage-types/fire.md) damage, and add +3 to his [Dexterity](../core-rules/abilities/dexterity.md) checks and [Saving Throws](../core-rules/saving-throws.md). Raphael can also gain 3d6 [Hit Points](../core-rules/hit-points.md) per active pillar with the action [Consume Souls](../features/actions/consume-souls.md).
 
-These pillars are [vulnerable](https://bg3.wiki/wiki/Resistances#Vulnerability) to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning) and [Force](https://bg3.wiki/wiki/Force) damage.
+These pillars are [vulnerable](../core-rules/resistances.md) to [Bludgeoning](../core-rules/damage-types/bludgeoning.md) and [Force](../core-rules/damage-types/force.md) damage.
 
-When a pillar takes [Radiant](https://bg3.wiki/wiki/Radiant) damage it becomes affected by [Thwarted Consumption](https://bg3.wiki/wiki/Thwarted_Consumption) for a turn.
+When a pillar takes [Radiant](../core-rules/damage-types/radiant.md) damage it becomes affected by [Thwarted Consumption](../conditions/thwarted-consumption.md) for a turn.
 
 The pillars are invulnerable to damage in their deactivated state when the party first arrives, and only become vulnerable during the fight with Raphael.
 

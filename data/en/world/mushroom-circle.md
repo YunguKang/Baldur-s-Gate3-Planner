@@ -30,7 +30,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
@@ -114,16 +114,16 @@ A **Mushroom Circle** is a magical transportation device.
 
 ## Involvement
 
-An unassuming ring of mushrooms at first glance, when suffused with the power of fey energies it allows characters to teleport between two points at will. Traversing a Mushroom Circle for the first time awards [Walking on Air](https://bg3.wiki/wiki/Inspiration) for [outlanders](https://bg3.wiki/wiki/Outlander).
+An unassuming ring of mushrooms at first glance, when suffused with the power of fey energies it allows characters to teleport between two points at will. Traversing a Mushroom Circle for the first time awards [Walking on Air](../core-rules/inspiration.md) for [outlanders](../backgrounds/outlander.md).
 
 ## Locations
 
-- [Underdark](https://bg3.wiki/wiki/Underdark)
+- [Underdark](../locations/underdark.md)
   - X: 72 Y: -274 leads to X: 45 Y: -265
   - X: 45 Y: -265 leads to X: 72 Y: -274
   - X: 98 Y: -283 leads to Overgrown Tunnel X: -359 Y: 599 if discovered, otherwise Sunlit Wetlands X: -74 Y: 210
-- [Sunlit Wetlands](https://bg3.wiki/wiki/Sunlit_Wetlands)
+- [Sunlit Wetlands](../locations/sunlit-wetlands.md)
   - X: -74 Y: 210 leads to Overgrown Tunnel X: -413 Y: 614 if discovered, otherwise Underdark X: 98 Y: -283
-- [Overgrown Tunnel](https://bg3.wiki/wiki/Overgrown_Tunnel) below [Riverside Teahouse](https://bg3.wiki/wiki/Riverside_Teahouse)
+- [Overgrown Tunnel](../locations/overgrown-tunnel.md) below [Riverside Teahouse](../locations/sunlit-wetlands.md)
   - X: -359 Y: 599 leads to Underdark X: 98 Y: -283
   - X: -413 Y: 614 leads to Sunlit Wetlands X: -74 Y: 210

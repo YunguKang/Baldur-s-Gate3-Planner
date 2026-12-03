@@ -133,7 +133,7 @@ uids:
 
 # Act Three/Camp Events
 
-| [Overview](../quests/acts/act-three.md) | [Approval](https://bg3.wiki/wiki/Act_Three/Approval) | [Inspiration](../quests/acts/act-three-inspiration.md) | Camp Events |
+| [Overview](../quests/acts/act-three.md) | [Approval](../characters/subpages/act-three-approval.md) | [Inspiration](../quests/acts/act-three-inspiration.md) | Camp Events |
 |---|---|---|---|
 
 This page contains scripted [events](camp-events.md) that can occur at the [Campsite](../locations/campsite.md) during [Act Three](../quests/acts/act-three.md). Below is a list of camp events and their requirements.
@@ -229,7 +229,7 @@ The following events form chains:
 
 **Result:**
 
-- If Zevlor is neither killed nor released at the Mind Flayer Colony, [Orin the Red](../creatures/orin.md) kills him instead and leaves his corpse along with a [Grand Infernal Painting](https://bg3.wiki/wiki/Grand_Infernal_Painting) at the campsite. Communing with his corpse reveals he was used as an offering and that Orin is below the city.
+- If Zevlor is neither killed nor released at the Mind Flayer Colony, [Orin the Red](../creatures/orin.md) kills him instead and leaves his corpse along with a [Grand Infernal Painting](../items/other/grand-infernal-painting.md) at the campsite. Communing with his corpse reveals he was used as an offering and that Orin is below the city.
 
 ## Technical details
 
@@ -259,7 +259,7 @@ Dialogue:
 
 ## Orin impersonates her victim
 
-> Main article: [Rescue Orin's Victim](https://bg3.wiki/wiki/Rescue_Orin's_Victim)
+> Main article: [Rescue Orin's Victim](../quests/rescue-orins-victim.md)
 
 **Orin impersonates her victim** is a **general** camp night featuring [Orin](../creatures/orin.md).
 
@@ -279,7 +279,7 @@ Dialogue:
 
 **Result:**
 
-- Orin abducts one of the companions or [Yenna](https://bg3.wiki/wiki/Yenna). She then tries to coerce the party into killing [Enver Gortash](../creatures/enver-gortash.md) by threatening to kill her victim should they come for her first. The preceding scene differs depending on who is abducted.
+- Orin abducts one of the companions or [Yenna](../creatures/yenna.md). She then tries to coerce the party into killing [Enver Gortash](../creatures/enver-gortash.md) by threatening to kill her victim should they come for her first. The preceding scene differs depending on who is abducted.
 
 ## Technical details
 
@@ -307,7 +307,7 @@ Dialogue:
 
 [CAMP_OrinAbduction_CFM_Yenna](https://dialog.moxifer.com/dialog/Camp%2FCampfire_Moments%2FCAMP_OrinAbduction_CFM_Yenna)
 
-[Gale](https://bg3.wiki/wiki/Gale):
+[Gale](../creatures/gale.md):
 
 [CAMP_OrinAbduction_CFM_Gale](https://dialog.moxifer.com/dialog/Camp%2FCampfire_Moments%2FCAMP_OrinAbduction_CFM_Gale)
 
@@ -325,7 +325,7 @@ Dialogue:
 
 ## Yurgir visits camp
 
-**Yurgir visits camp** is a **general** camp night featuring [Yurgir](https://bg3.wiki/wiki/Yurgir).
+**Yurgir visits camp** is a **general** camp night featuring [Yurgir](../creatures/yurgir.md).
 
 ## Details
 
@@ -334,7 +334,7 @@ Dialogue:
 **Requirements:**
 
 - Breaking Yurgir's contract
-- Talking to [Raphael](https://bg3.wiki/wiki/Raphael) in [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress)
+- Talking to [Raphael](../creatures/raphael.md) in [Sharess' Caress](../locations/sharess-caress.md)
 
 **Cancelled by:**
 
@@ -456,7 +456,7 @@ Dialogue:
 
 ## Astarion's morbid date
 
-> See also: [Astarion/Romance](https://bg3.wiki/wiki/Astarion/Romance)
+> See also: [Astarion/Romance](../characters/subpages/astarion-romance.md)
 
 **Astarion's morbid date** is a **romance** camp night featuring [Astarion](../creatures/astarion.md).
 
@@ -467,7 +467,7 @@ Dialogue:
 **Requirements:**
 
 - Romance Astarion
-- Complete [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+- Complete [The Pale Elf](../quests/the-pale-elf.md)
 
 **Cancelled by:** None
 
@@ -561,9 +561,9 @@ Dialogue:
 
 ## Gale romantic boat ride
 
-> See also: [Gale/Romance](https://bg3.wiki/wiki/Gale/Romance)
+> See also: [Gale/Romance](../meta/gale-romance.md)
 
-**Gale romantic boat ride** is a **romance** camp night featuring [Gale](https://bg3.wiki/wiki/Gale).
+**Gale romantic boat ride** is a **romance** camp night featuring [Gale](../creatures/gale.md).
 
 ## Details
 
@@ -571,7 +571,7 @@ Dialogue:
 
 **Requirements:**
 
-- Having read [The Annals of Karsus](https://bg3.wiki/wiki/The_Annals_of_Karsus)
+- Having read [The Annals of Karsus](../items/books/the-annals-of-karsus.md)
 - Being summoned to [Mystra](../creatures/mystra.md) by [Elminster](../creatures/elminster.md)
 
 **Cancelled by:** None
@@ -608,7 +608,7 @@ Dialogue:
 
 ## Gale reflects on seeing the Crown of Karsus
 
-**Gale reflects on seeing the Crown of Karsus** is a **origin** camp night featuring [Gale](https://bg3.wiki/wiki/Gale).
+**Gale reflects on seeing the Crown of Karsus** is a **origin** camp night featuring [Gale](../creatures/gale.md).
 
 ## Details
 
@@ -652,9 +652,9 @@ Dialogue:
 
 ## Gale is informed the Crown of Karsus exists
 
-> See also: [The Wizard of Waterdeep](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep)
+> See also: [The Wizard of Waterdeep](../quests/the-wizard-of-waterdeep.md)
 
-**Gale is informed the Crown of Karsus exists** is a **origin** camp night featuring [Gale](https://bg3.wiki/wiki/Gale).
+**Gale is informed the Crown of Karsus exists** is a **origin** camp night featuring [Gale](../creatures/gale.md).
 
 ## Details
 
@@ -700,7 +700,7 @@ Dialogue:
 
 ## Gale reads The Annals of Karsus
 
-**Gale reads The Annals of Karsus** is a **companion** camp night featuring [Gale](https://bg3.wiki/wiki/Gale).
+**Gale reads The Annals of Karsus** is a **companion** camp night featuring [Gale](../creatures/gale.md).
 
 ## Details
 
@@ -708,7 +708,7 @@ Dialogue:
 
 **Requirements:**
 
-- Obtaining [The Annals of Karsus](https://bg3.wiki/wiki/The_Annals_of_Karsus)
+- Obtaining [The Annals of Karsus](../items/books/the-annals-of-karsus.md)
 
 **Cancelled by:** None
 
@@ -744,7 +744,7 @@ Dialogue:
 
 ## Gale learns about the Crown from Raphael
 
-**Gale learns about the Crown from Raphael** is a **companion** camp night featuring [Gale](https://bg3.wiki/wiki/Gale).
+**Gale learns about the Crown from Raphael** is a **companion** camp night featuring [Gale](../creatures/gale.md).
 
 ## Details
 
@@ -753,13 +753,13 @@ Dialogue:
 **Requirements:**
 
 - Not knowing about the Crown of Karsus
-- Learning that the [Elder Brain](../creatures/the-netherbrain.md) has the Crown from [Raphael](https://bg3.wiki/wiki/Raphael)
+- Learning that the [Elder Brain](../creatures/the-netherbrain.md) has the Crown from [Raphael](../creatures/raphael.md)
 
 **Cancelled by:** None
 
 **Result:**
 
-- Gale reacts to learning about the Crown of Karsus and says that he wants to find [The Annals of Karsus](https://bg3.wiki/wiki/The_Annals_of_Karsus).
+- Gale reacts to learning about the Crown of Karsus and says that he wants to find [The Annals of Karsus](../items/books/the-annals-of-karsus.md).
 
 ## Technical details
 
@@ -789,7 +789,7 @@ Dialogue:
 
 ## Gale objects to Raphael's contract
 
-**Gale objects to Raphael's contract** is a **companion** camp night featuring [Gale](https://bg3.wiki/wiki/Gale).
+**Gale objects to Raphael's contract** is a **companion** camp night featuring [Gale](../creatures/gale.md).
 
 ## Details
 
@@ -797,7 +797,7 @@ Dialogue:
 
 **Requirements:**
 
-- Signing [Soul-Sworn Contract](https://bg3.wiki/wiki/Soul-Sworn_Contract) with [Raphael](https://bg3.wiki/wiki/Raphael)
+- Signing [Soul-Sworn Contract](soul-sworn-contract.md) with [Raphael](../creatures/raphael.md)
 
 **Cancelled by:** None
 
@@ -833,7 +833,7 @@ Dialogue:
 
 ## Halsin's romantic proposition
 
-> See also: [Halsin/Romance](https://bg3.wiki/wiki/Halsin/Romance)
+> See also: [Halsin/Romance](../characters/subpages/halsin-romance.md)
 
 **Halsin's romantic proposition** is a **romance** camp night featuring [Halsin](../creatures/halsin.md).
 
@@ -843,7 +843,7 @@ Dialogue:
 
 **Requirements:**
 
-- Successfully completed [Lift the Shadow Curse](https://bg3.wiki/wiki/Lift_the_Shadow_Curse)
+- Successfully completed [Lift the Shadow Curse](../quests/lift-the-shadow-curse.md)
 
 **Cancelled by:** None
 
@@ -879,7 +879,7 @@ Dialogue:
 
 ## Halsin's romantic night
 
-> See also: [Halsin/Romance](https://bg3.wiki/wiki/Halsin/Romance)
+> See also: [Halsin/Romance](../characters/subpages/halsin-romance.md)
 
 **Halsin's romantic night** is a **romance** camp night featuring [Halsin](../creatures/halsin.md).
 
@@ -891,7 +891,7 @@ This event expires after 2 nights
 
 **Requirements:**
 
-- Accepting [Halsin's romance proposal](https://bg3.wiki/wiki/Halsin/Romance)
+- Accepting [Halsin's romance proposal](../characters/subpages/halsin-romance.md)
 
 **Cancelled by:** None
 
@@ -972,7 +972,7 @@ Dialogue:
 
 ## Karlach's dinner date
 
-> See also: [Karlach/Romance](https://bg3.wiki/wiki/Karlach/Romance)
+> See also: [Karlach/Romance](../characters/subpages/karlach-romance.md)
 
 **Karlach's dinner date** is a **romance** camp night featuring [Karlach](../creatures/karlach.md).
 
@@ -1206,7 +1206,7 @@ Origin Dialogue:
 
 ## Lae'zel's sunrise date
 
-> See also: [Lae'zel/Romance](https://bg3.wiki/wiki/Lae'zel/Romance)
+> See also: [Lae'zel/Romance](../meta/laezel-romance.md)
 
 **Lae'zel's sunrise date** is a **romance** camp night featuring [Lae'zel](../creatures/laezel.md).
 
@@ -1224,7 +1224,7 @@ Origin Dialogue:
 
 **Result:**
 
-- Romance scene with Lae'zel. Lae'zel wakes the player character to show them something, which turns out to be a sunrise. She explains that she has learned to appreciate sunrises and many other things [Faerûn](https://bg3.wiki/wiki/Faer%C3%BBn) has to offer, the most important of which is the player character. She asks them if they want to be her romantic partner. If they accept, Lae'zel names them "Source of her joy".
+- Romance scene with Lae'zel. Lae'zel wakes the player character to show them something, which turns out to be a sunrise. She explains that she has learned to appreciate sunrises and many other things [Faerûn](../locations/faerun.md) has to offer, the most important of which is the player character. She asks them if they want to be her romantic partner. If they accept, Lae'zel names them "Source of her joy".
 
 ## Technical details
 
@@ -1254,7 +1254,7 @@ Dialogue:
 
 ## Selûnite Shadowheart goes swimming
 
-> See also: [Shadowheart/Romance](https://bg3.wiki/wiki/Shadowheart/Romance)
+> See also: [Shadowheart/Romance](../characters/subpages/shadowheart-romance.md)
 
 **Selûnite Shadowheart goes swimming** is a **romance** camp night featuring [Shadowheart](../creatures/shadowheart.md).
 
@@ -1309,7 +1309,7 @@ Dialogue:
 
 ## Selûnite Shadowheart wants a shared future
 
-> See also: [Shadowheart/Romance](https://bg3.wiki/wiki/Shadowheart/Romance)
+> See also: [Shadowheart/Romance](../characters/subpages/shadowheart-romance.md)
 
 **Selûnite Shadowheart wants a shared future** is a **romance** camp night featuring [Shadowheart](../creatures/shadowheart.md).
 
@@ -1357,7 +1357,7 @@ Dialogue:
 
 ## Sharran Shadowheart puts deity before date
 
-> See also: [Shadowheart/Romance](https://bg3.wiki/wiki/Shadowheart/Romance)
+> See also: [Shadowheart/Romance](../characters/subpages/shadowheart-romance.md)
 
 **Sharran Shadowheart puts deity before date** is a **romance** camp night featuring [Shadowheart](../creatures/shadowheart.md).
 
@@ -1372,7 +1372,7 @@ Dialogue:
 
 **Cancelled by:**
 
-- Entering the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md) and completing [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness).
+- Entering the [Cloister of Sombre Embrace](../locations/cloister-of-sombre-embrace.md) and completing [Daughter of Darkness](../quests/daughter-of-darkness.md).
 
 **Result:**
 
@@ -1406,7 +1406,7 @@ Dialogue:
 
 ## Sharran Shadowheart's Nightfall Ritual
 
-> See also: [Shadowheart/Romance](https://bg3.wiki/wiki/Shadowheart/Romance)
+> See also: [Shadowheart/Romance](../characters/subpages/shadowheart-romance.md)
 
 **Sharran Shadowheart's Nightfall Ritual** is a **romance** camp night featuring [Shadowheart](../creatures/shadowheart.md).
 
@@ -1418,7 +1418,7 @@ Dialogue:
 
 - Romance Shadowheart and partner with her in Act Two
 - Shadowheart became a Dark Justiciar in Act Two by killing the Nightsong
-- Complete [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness) by allowing Shadowheart to kill her own parents
+- Complete [Daughter of Darkness](../quests/daughter-of-darkness.md) by allowing Shadowheart to kill her own parents
 
 **Cancelled by:** None
 
@@ -1462,7 +1462,7 @@ Dialogue:
 
 **Requirements:**
 
-- Complete [Daughter of Darkness](https://bg3.wiki/wiki/Daughter_of_Darkness) by either saving Shadowheart's parents or send them to [Selûne's](../creatures/selune.md) light
+- Complete [Daughter of Darkness](../quests/daughter-of-darkness.md) by either saving Shadowheart's parents or send them to [Selûne's](../creatures/selune.md) light
 
 **Cancelled by:**
 
@@ -1563,7 +1563,7 @@ Dialogue:
 
 **Result:**
 
-- Wyll must choose whether to maintain his pact with Mizora until the end of his life and save his father [Ulder Ravengard](../creatures/ulder-ravengard.md), or break the pact and thereby ensure his father's death. This is part of [The Grand Duke](https://bg3.wiki/wiki/The_Grand_Duke) and [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers). If Ulder was instead killed, either by attacking Gortash during his coronation or rushing to the [Iron Throne](../locations/iron-throne.md) without taking a Long Rest, Mizora's demand instead is changed to either resurrecting Ulder or allowing him to stay dead.
+- Wyll must choose whether to maintain his pact with Mizora until the end of his life and save his father [Ulder Ravengard](../creatures/ulder-ravengard.md), or break the pact and thereby ensure his father's death. This is part of [The Grand Duke](../quests/the-grand-duke.md) and [The Blade of Frontiers](../quests/the-blade-of-frontiers.md). If Ulder was instead killed, either by attacking Gortash during his coronation or rushing to the [Iron Throne](../locations/iron-throne.md) without taking a Long Rest, Mizora's demand instead is changed to either resurrecting Ulder or allowing him to stay dead.
 
 **Achievement:**
 
@@ -1601,7 +1601,7 @@ Post-Dialogue:
 
 ## Wyll proposes at the Wilden Oak
 
-> See also: [Wyll/Romance](https://bg3.wiki/wiki/Wyll/Romance)
+> See also: [Wyll/Romance](../meta/wyll-romance.md)
 
 **Wyll proposes at the Wilden Oak** is a **romance** camp night featuring [Wyll](../creatures/wyll.md).
 
@@ -1612,7 +1612,7 @@ Post-Dialogue:
 **Requirements:**
 
 - Romance Wyll
-- Complete [The Grand Duke](https://bg3.wiki/wiki/The_Grand_Duke)
+- Complete [The Grand Duke](../quests/the-grand-duke.md)
 
 **Cancelled by:** None
 
@@ -1664,7 +1664,7 @@ Dialogue:
 
 **Result:**
 
-- There is an option to have a [sex scene with Mizora](../creatures/mizora.md), potentially ending a relationship with a companion, if already partnered. Shadowheart, Halsin and Astarion (if Ascended during [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)) do not object at all. An Astarion who refused Ascension confronts the player character: if the player character is honest, they stay in a relationship with them, but leave if the player character does not take them seriously. Similarly, Karlach issues an ultimatum on whether or not the player character chooses to stay in a relationship. Lae'zel, Minthara, Wyll and Gale leave no matter what dialogue options the player character chooses.
+- There is an option to have a [sex scene with Mizora](../creatures/mizora.md), potentially ending a relationship with a companion, if already partnered. Shadowheart, Halsin and Astarion (if Ascended during [The Pale Elf](../quests/the-pale-elf.md)) do not object at all. An Astarion who refused Ascension confronts the player character: if the player character is honest, they stay in a relationship with them, but leave if the player character does not take them seriously. Similarly, Karlach issues an ultimatum on whether or not the player character chooses to stay in a relationship. Lae'zel, Minthara, Wyll and Gale leave no matter what dialogue options the player character chooses.
 
 ## Technical details
 
@@ -1738,7 +1738,7 @@ Dialogue:
 
 ## Aylin's attempted abduction
 
-> See also: [Find the Nightsong](https://bg3.wiki/wiki/Find_the_Nightsong)
+> See also: [Find the Nightsong](../quests/find-the-nightsong.md)
 
 **Aylin's attempted abduction** is a **camp follower** camp night featuring [Aylin](../creatures/aylin.md).
 
@@ -1800,7 +1800,7 @@ Dialogue:
 
 **Cancelled by:**
 
-- Completing [Visit the Emperor's Old Hideout](https://bg3.wiki/wiki/Visit_the_Emperor's_Old_Hideout)
+- Completing [Visit the Emperor's Old Hideout](../quests/visit-the-emperors-old-hideout.md)
 
 **Result:**
 
@@ -1845,7 +1845,7 @@ Dialogue:
 **Requirements:**
 
 - Consume [Astral-Touched Tadpole](../items/other/astral-touched-tadpole.md)
-- Complete [Visit the Emperor's Old Hideout](https://bg3.wiki/wiki/Visit_the_Emperor's_Old_Hideout)
+- Complete [Visit the Emperor's Old Hideout](../quests/visit-the-emperors-old-hideout.md)
 
 **Cancelled by:** None
 
@@ -1893,7 +1893,7 @@ Dialogue:
 
 **Requirements:**
 
-- Saving Volo from the angry mob in the [Grey Harbour Docks](https://bg3.wiki/wiki/Grey_Harbour_Docks) and speaking to him after the fight is resolved.
+- Saving Volo from the angry mob in the [Grey Harbour Docks](../locations/grey-harbour-docks.md) and speaking to him after the fight is resolved.
 
 **Cancelled by:** Volo's death in the fight<br>**Result:**
 
@@ -2026,7 +2026,7 @@ Dialogue:
 
 **Result:**
 
-- During the next long rest [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) wakes the Dark Urge and is furious that his master has failed [Bhaal](../creatures/bhaal.md).
+- During the next long rest [Sceleritas Fel](../creatures/sceleritas-fel.md) wakes the Dark Urge and is furious that his master has failed [Bhaal](../creatures/bhaal.md).
 
 ## Technical details
 

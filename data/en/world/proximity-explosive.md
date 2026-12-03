@@ -34,11 +34,11 @@ A strong sulphurous smell emanates from this magical machine.
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
-[Trap](https://bg3.wiki/wiki/Trap)
+[Trap](../core-rules/trap.md)
 
 ## Stats
 
@@ -74,21 +74,21 @@ A strong sulphurous smell emanates from this magical machine.
 
 `PLA_ZhentDungeon_DroppingProximityMine`
 
-A **Proximimty Explosive** is a unique type of [Trap](https://bg3.wiki/wiki/Trap) located at several points in the [Zhentarim Hideout](https://bg3.wiki/wiki/Zhentarim_Hideout) in [Act One](https://bg3.wiki/wiki/Act_One) of the game.
+A **Proximimty Explosive** is a unique type of [Trap](../core-rules/trap.md) located at several points in the [Zhentarim Hideout](../locations/zhentarim-basement.md) in [Act One](../quests/acts/act-one.md) of the game.
 
 ## Involvement
 
-A Proximity Explosive is a mechanism, a unique type of a [Blast Mine](https://bg3.wiki/wiki/Blast_Mine), planted on the surfaces inside the huge cave under [Waukeen's Rest](https://bg3.wiki/wiki/Waukeen%27s_Rest) which is used by the [Zhentarim](https://bg3.wiki/wiki/Zhentarim) as a base for operations in the [Risen Road](https://bg3.wiki/wiki/Risen_Road) region. There are several such devices placed in plain sight in the hideout along wooden bridges that connect the stone cliffs. These mines might be encountered if choosing to explore the hideout while following the course of the [Find the Missing Shipment](https://bg3.wiki/wiki/Find_the_Missing_Shipment) quest.
+A Proximity Explosive is a mechanism, a unique type of a [Blast Mine](blast-mine.md), planted on the surfaces inside the huge cave under [Waukeen's Rest](../locations/waukeens-rest.md) which is used by the [Zhentarim](../lore/zhentarim.md) as a base for operations in the [Risen Road](../locations/the-risen-road.md) region. There are several such devices placed in plain sight in the hideout along wooden bridges that connect the stone cliffs. These mines might be encountered if choosing to explore the hideout while following the course of the [Find the Missing Shipment](../quests/find-the-missing-shipment.md) quest.
 
-Proximity Explosives are already set and ready upon reaching the hideout the first time. However, if [Zarys](https://bg3.wiki/wiki/Zarys) (the first-in-command of the local Zhentarim) is convinced to let the party proceed into the hideout peacefully, the Proximity Explosives stay inactive (glowing orange).
+Proximity Explosives are already set and ready upon reaching the hideout the first time. However, if [Zarys](../creatures/zarys.md) (the first-in-command of the local Zhentarim) is convinced to let the party proceed into the hideout peacefully, the Proximity Explosives stay inactive (glowing orange).
 
 All these mines are connected in a system that is turned on by a button at the far end of the hideout at X: 292 Y: -181 in plain sight.
 
-Once armed, a Proximity Explosive detects anything that comes close to it (be it a party member, a character, or a creature). If no one is near, the mine by default glows green. When approached, the mine changes its color first to yellow (at about 1.5 m) and then to red (immediately adjacent). If the Proximity Explosive is still glowing red at the start of Environmental turn, it explodes, dealing 2d6 [Fire](https://bg3.wiki/wiki/Fire) to all nearby creatures and objects.
+Once armed, a Proximity Explosive detects anything that comes close to it (be it a party member, a character, or a creature). If no one is near, the mine by default glows green. When approached, the mine changes its color first to yellow (at about 1.5 m) and then to red (immediately adjacent). If the Proximity Explosive is still glowing red at the start of Environmental turn, it explodes, dealing 2d6 [Fire](../core-rules/damage-types/fire.md) to all nearby creatures and objects.
 
 As with other explosive types of traps, triggering the Proximity Explosive might destroy nearby objects of use - the first to suffer are the wooden bridges these mines are placed on.
 
-A Proximity Explosive can be disarmed with the help of DC 10 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check), provided the character has a [Trap Disarm Toolkit](https://bg3.wiki/wiki/Trap_Disarm_Toolkit) in their inventory.
+A Proximity Explosive can be disarmed with the help of DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md), provided the character has a [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md) in their inventory.
 
 Also, using the arming button mentioned above for the second time renders the whole system inactive again.
 

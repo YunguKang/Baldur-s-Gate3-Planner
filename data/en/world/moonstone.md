@@ -34,7 +34,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Stats
 
@@ -56,7 +56,7 @@ wiki_categories:
 
 `UND_SharFort_Gem`
 
-The **Moonstone** is an environmental object found on top of the Selûne statue in the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost).
+The **Moonstone** is an environmental object found on top of the Selûne statue in the [Selûnite Outpost](../locations/selunite-outpost.md).
 
 | “ | Though ancient and cracked, a powerful divine energy laps from this gem in waves, singeing everything in its path. | „ |
 |---|---|---|
@@ -64,6 +64,6 @@ The **Moonstone** is an environmental object found on top of the Selûne statue 
 
 ## Involvement
 
-The Moonstone can be found in the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost) in the [Underdark](https://bg3.wiki/wiki/Underdark), on top of the large statue of [Selûne](https://bg3.wiki/wiki/Sel%C3%BBne).
+The Moonstone can be found in the [Selûnite Outpost](../locations/selunite-outpost.md) in the [Underdark](../locations/underdark.md), on top of the large statue of [Selûne](../creatures/selune.md).
 
-Destroying the Moonstone disables the defensive statues outside the [Selûnite Outpost](https://bg3.wiki/wiki/Sel%C3%BBnite_Outpost) and provides the inspiration [Shatter the Moon](https://bg3.wiki/wiki/Acolyte#Shatter_the_Moon) to party members with the [Acolyte](https://bg3.wiki/wiki/Acolyte) background.
+Destroying the Moonstone disables the defensive statues outside the [Selûnite Outpost](../locations/selunite-outpost.md) and provides the inspiration [Shatter the Moon](../backgrounds/acolyte.md) to party members with the [Acolyte](../backgrounds/acolyte.md) background.

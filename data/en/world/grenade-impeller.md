@@ -34,11 +34,11 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
-[Trap](https://bg3.wiki/wiki/Trap)
+[Trap](../core-rules/trap.md)
 
 ## Stats
 
@@ -48,7 +48,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Sturdy**](https://bg3.wiki/wiki/Sturdy)• This material is rather strong. Only a hit that deals at least 10 damage can damage it.
+- [**Sturdy**](../conditions/sturdy.md)• This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 
 ## Technical
 
@@ -64,12 +64,12 @@ wiki_categories:
 
 `WYR_Gortash_GrenadeInstantatior`
 
-The **Grenade Impeller** is a device in [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress) which fires a [Concussion Grenade](https://bg3.wiki/wiki/Concussion_Grenade) at enemies that move in front of it.
+The **Grenade Impeller** is a device in [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md) which fires a [Concussion Grenade](../items/consumables/concussion-grenade.md) at enemies that move in front of it.
 
 ## Involvement
 
-The Grenade Impeller only become active during combat. After firing a [Concussion Grenade](https://bg3.wiki/wiki/Concussion_Grenade), it moves to a [Recharging](https://bg3.wiki/wiki/Recharging) status and is disabled for 1 turn.
+The Grenade Impeller only become active during combat. After firing a [Concussion Grenade](../items/consumables/concussion-grenade.md), it moves to a [Recharging](../conditions/recharging.md) status and is disabled for 1 turn.
 
-Concussion Grenades gain [Quickly Ticking Mine](https://bg3.wiki/wiki/Quickly_Ticking_Mine) after being left on the ground for one turn. Picking up the grenade in this state results in it exploding in the owner's inventory at the start of the next turn.
+Concussion Grenades gain [Quickly Ticking Mine](../conditions/quickly-ticking-mine.md) after being left on the ground for one turn. Picking up the grenade in this state results in it exploding in the owner's inventory at the start of the next turn.
 
-Concussion Grenades gain [Unstable Ballistics](https://bg3.wiki/wiki/Unstable_Ballistics) on [Tactician](https://bg3.wiki/wiki/Tactician) or [Honour Mode](https://bg3.wiki/wiki/Honour_Mode), preventing them from being picked up.
+Concussion Grenades gain [Unstable Ballistics](../conditions/unstable-ballistics.md) on [Tactician](../core-rules/difficulty.md) or [Honour Mode](../core-rules/difficulty.md), preventing them from being picked up.

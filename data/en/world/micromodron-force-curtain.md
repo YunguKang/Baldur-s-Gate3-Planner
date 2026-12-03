@@ -26,7 +26,7 @@ wiki_categories:
 
 # Micromodron Force Curtain
 
-> See also: [Deranged Force Curtain](https://bg3.wiki/wiki/Deranged_Force_Curtain)
+> See also: [Deranged Force Curtain](deranged-force-curtain.md)
 
 ## Micromodron Force Curtain
 
@@ -35,11 +35,11 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
-[Trap](https://bg3.wiki/wiki/Trap)
+[Trap](../core-rules/trap.md)
 
 ## Stats
 
@@ -49,7 +49,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Sturdy**](https://bg3.wiki/wiki/Sturdy)• This material is rather strong. Only a hit that deals at least 10 damage can damage it.
+- [**Sturdy**](../conditions/sturdy.md)• This material is rather strong. Only a hit that deals at least 10 damage can damage it.
 
 ## Technical
 
@@ -65,21 +65,21 @@ wiki_categories:
 
 `WYR_Gortash_ShieldCapacitor`
 
-The **Micromodron Force Curtain** is a device in [Wyrm's Rock Fortress](https://bg3.wiki/wiki/Wyrm%27s_Rock_Fortress).
+The **Micromodron Force Curtain** is a device in [Wyrm's Rock Fortress](../locations/wyrms-rock-fortress.md).
 
 ## Involvement
 
-Micromodron Force Curtains can grant [Enver Gortash](https://bg3.wiki/wiki/Enver_Gortash) extra resistances, immunities, movement speed, and an additional bonus action. These devices only become active during combat.
+Micromodron Force Curtains can grant [Enver Gortash](../creatures/enver-gortash.md) extra resistances, immunities, movement speed, and an additional bonus action. These devices only become active during combat.
 
-After using [Shell of Resistance](https://bg3.wiki/wiki/Shell_of_Resistance) on a target, the force curtain gains [Recharging](https://bg3.wiki/wiki/Recharging) and becomes disabled for 1 turn.
+After using [Shell of Resistance](../features/actions/shell-of-resistance.md) on a target, the force curtain gains [Recharging](../conditions/recharging.md) and becomes disabled for 1 turn.
 
 ## Combat
 
 ### Attacks and actions
 
-[Shell of Resistance](https://bg3.wiki/wiki/Shell_of_Resistance)
+[Shell of Resistance](../features/actions/shell-of-resistance.md)
 
-The Micromodron Force Curtain grants its target [immunity](https://bg3.wiki/wiki/Immunity) to [Thunder](https://bg3.wiki/wiki/Thunder) damage and [resistance](https://bg3.wiki/wiki/Resistance) to elemental damage for one turn, along with an extra [Bonus Action](https://bg3.wiki/wiki/Resources#Bonus_Action) and 3 m (10 ft) extra [movement speed](https://bg3.wiki/wiki/Movement_speed).
+The Micromodron Force Curtain grants its target [immunity](../core-rules/resistances.md) to [Thunder](../core-rules/damage-types/thunder.md) damage and [resistance](../core-rules/resistances.md) to elemental damage for one turn, along with an extra [Bonus Action](../core-rules/resources.md) and 3 m (10 ft) extra [movement speed](../core-rules/resources.md).
 
 - Range: 18 m (60 ft)
 - Recharge: Per turn

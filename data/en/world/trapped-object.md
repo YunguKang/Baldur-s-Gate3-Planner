@@ -22,9 +22,9 @@ wiki_categories:
 
 ### Subtype
 
-[Trap](https://bg3.wiki/wiki/Trap)
+[Trap](../core-rules/trap.md)
 
-A **Trapped Object** is a common type of [Trap](https://bg3.wiki/wiki/Trap) disguised as an otherwise ordinary [Environmental Object](https://bg3.wiki/wiki/Environmental_Object). Trapped Objects can be encountered in almost every location throughout the game and can trigger various harmful effects when interacted with.
+A **Trapped Object** is a common type of [Trap](../core-rules/trap.md) disguised as an otherwise ordinary [Environmental Object](https://bg3.wiki/wiki/Environmental_Object). Trapped Objects can be encountered in almost every location throughout the game and can trigger various harmful effects when interacted with.
 
 ## Involvement
 
@@ -32,6 +32,6 @@ A Trapped Object is a common interactable object that has been fitted with a tra
 
 Examples of Trapped Objects include trapped chests, doors and bookshelves.
 
-The trap itself is revealed as a orange outline when a successful skill check is done by any party member, typically this is a [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check). After the trap is detected, it can be disarmed via [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) skill (requires a [Trap Disarm Toolkit](https://bg3.wiki/wiki/Trap_Disarm_Toolkit) in the inventory of the interacting party member).
+The trap itself is revealed as a orange outline when a successful skill check is done by any party member, typically this is a [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md). After the trap is detected, it can be disarmed via [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) skill (requires a [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md) in the inventory of the interacting party member).
 
 After disarming, the trapped object can be used like it would normally.

@@ -31,7 +31,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Stats
 
@@ -67,7 +67,7 @@ wiki_categories:
 
 `UNI_OBJ_BeerBarrel`
 
-The **Stained Cask** is an environmental object in the [Grymforge](https://bg3.wiki/wiki/Grymforge) from which nearby Duergar guards are served their alcohol.[1]
+The **Stained Cask** is an environmental object in the [Grymforge](../locations/grymforge.md) from which nearby Duergar guards are served their alcohol.[1]
 
 | “ | Damp has seeped through the planks, all but obliterating inscription. The entire barrel smells faintly acrid. | „ |
 |---|---|---|
@@ -80,7 +80,7 @@ The **Stained Cask** is an environmental object in the [Grymforge](https://bg3.w
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Stats
 
@@ -124,12 +124,12 @@ Skickpit
 
 . Skickpit is serving the two guards drinks from the nearby stained cask.
 
-If interacted with, a party member can [spike](https://bg3.wiki/wiki/Combining) it with a [Basic Poison](https://bg3.wiki/wiki/Basic_Poison), [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin), or [Drow Poison](https://bg3.wiki/wiki/Drow_Poison). Even though the cask is marked red, interacting or even spiking it does not trigger any nearby Duegar.
+If interacted with, a party member can [spike](../core-rules/combining.md) it with a [Basic Poison](../items/consumables/basic-poison.md), [Wyvern Toxin](../items/consumables/wyvern-toxin.md), or [Drow Poison](../items/consumables/drow-poison.md). Even though the cask is marked red, interacting or even spiking it does not trigger any nearby Duegar.
 
-If the cask is spiked, Skickpit will get a refill for the guards. Once served both guards will suddenly die after a few sips. Skickpit will be thankful for rescuing him and asks what he is supposed to do next. If they answer politely, he gifts the party a vial of [Wyvern Toxin](https://bg3.wiki/wiki/Wyvern_Toxin).
+If the cask is spiked, Skickpit will get a refill for the guards. Once served both guards will suddenly die after a few sips. Skickpit will be thankful for rescuing him and asks what he is supposed to do next. If they answer politely, he gifts the party a vial of [Wyvern Toxin](../items/consumables/wyvern-toxin.md).
 
-If a party member drinks from the poisoned cask themselves, they will receive [Ingested Poisoned Beer](https://bg3.wiki/wiki/Ingested_Poisoned_Beer).
+If a party member drinks from the poisoned cask themselves, they will receive [Ingested Poisoned Beer](../conditions/ingested-poisoned-beer.md).
 
 ## Notes and references
 
-1. ↑ Likely 'Slow Spout' according to [Magmar's Record](https://bg3.wiki/wiki/Magmar%27s_Record).
+1. ↑ Likely 'Slow Spout' according to [Magmar's Record](../items/books/magmars-record.md).

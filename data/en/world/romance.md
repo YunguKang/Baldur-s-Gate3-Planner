@@ -34,14 +34,14 @@ As stated earlier above, there are also some sexual encounters the player charac
 |  | This topic has a [community guide](https://bg3.wiki/wiki/Guide:Polyarmory). |
 |---|---|
 
-A player character can initiate romance with up to two origin[*verify*] companions, but only one origin relationship can be maintained in later stages; one of the romanced origin companions eventually forces the player character to choose between them.[9] Shadowheart, Astarion and Karlach may permit the player character to add Halsin, if asked. However, the other companions will not consent to being in a [committed](https://bg3.wiki/wiki/Halsin/Romance#Romancing_Other_Characters) polyamorous relationship.
+A player character can initiate romance with up to two origin[*verify*] companions, but only one origin relationship can be maintained in later stages; one of the romanced origin companions eventually forces the player character to choose between them.[9] Shadowheart, Astarion and Karlach may permit the player character to add Halsin, if asked. However, the other companions will not consent to being in a [committed](../characters/subpages/halsin-romance.md) polyamorous relationship.
 
 ## Dark Urge specific scenes
 
 The following scenes are only available if the [Dark Urge](../creatures/the-dark-urge-origin.md) is chosen as origin character.
 
 - It is possible to snap Minthara's neck after having sex with her in Act One.
-- If [Isobel](../creatures/isobel.md) is not killed, [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) eventually tries to force the player character to kill the companion closest to them, usually their love interest.[10] If that companion is not woken up, they will be dead in the morning, presumably killed in a manner not unlike that of [Alfira](../creatures/alfira.md) or [Quil Grootslang](../creatures/quil-grootslang.md).
+- If [Isobel](../creatures/isobel.md) is not killed, [Sceleritas Fel](../creatures/sceleritas-fel.md) eventually tries to force the player character to kill the companion closest to them, usually their love interest.[10] If that companion is not woken up, they will be dead in the morning, presumably killed in a manner not unlike that of [Alfira](../creatures/alfira.md) or [Quil Grootslang](../creatures/quil-grootslang.md).
 
 ## Achievements
 
@@ -54,11 +54,11 @@ The following scenes are only available if the [Dark Urge](../creatures/the-dark
 1. ↑ Some origin player characters have unique dialogue options during romance.
 2. ↑ During actual kissing animations, worn headgear is not displayed.
 3. ↑ After dealing with the Goblin-Druid Grove conflict in Act One, if the player character does not spend the night with Lae'zel she says she may do so with another: Astarion, Gale, Shadowheart or Wyll (provided they are recruited), though she speaks of such an event only on the next morning, and her possible partner does not at all.
-4. ↑ Haarlep is under the employ of [Raphael](https://bg3.wiki/wiki/Raphael). Both are in the [House of Hope](../locations/house-of-hope.md) during Act Three. Having sex with Haarlep has consequences beyond those present in most other romances.
+4. ↑ Haarlep is under the employ of [Raphael](../creatures/raphael.md). Both are in the [House of Hope](../locations/house-of-hope.md) during Act Three. Having sex with Haarlep has consequences beyond those present in most other romances.
 5. ↑ Player characters can engage in a one-night stand with Mizora during Act Three, but only if Wyll is in the party.
-6. ↑ Naoise is a courtesan at [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress), a brothel just outside Baldur's Gate. She is on the third floor in her room, Nymph's Grotto.
-7. ↑ 7.0 7.1 Nym and Sorn Orlith are twins and courtesans working at Sharess' Caress. The player character can pay for their services, or earn them as a reward in the quest [Find the 'Stern Librarian' Ffion](https://bg3.wiki/wiki/Find_the_'Stern_Librarian'_Ffion).
-8. ↑ After completing the quest [Visit the Emperor's Old Hideout](https://bg3.wiki/wiki/Visit_the_Emperor's_Old_Hideout), the player character can choose to have an [intimate encounter](../creatures/the-emperor.md) with the Emperor in a dream during a long rest.
+6. ↑ Naoise is a courtesan at [Sharess' Caress](../locations/sharess-caress.md), a brothel just outside Baldur's Gate. She is on the third floor in her room, Nymph's Grotto.
+7. ↑ 7.0 7.1 Nym and Sorn Orlith are twins and courtesans working at Sharess' Caress. The player character can pay for their services, or earn them as a reward in the quest [Find the 'Stern Librarian' Ffion](../quests/find-the-stern-librarian-ffion.md).
+8. ↑ After completing the quest [Visit the Emperor's Old Hideout](../quests/visit-the-emperors-old-hideout.md), the player character can choose to have an [intimate encounter](../creatures/the-emperor.md) with the Emperor in a dream during a long rest.
 9. ↑ [Pushing BG3's Romance System To The Breaking Point](https://www.youtube.com/watch?v=mAZEVWRzSps) – SlimX
 10. ↑ This event almost always happens for the Dark Urge unless the party resolves Act Two with minimal or no resting after Ketheric Thorm is defeated.
 

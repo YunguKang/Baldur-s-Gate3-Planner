@@ -40,7 +40,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Healing Pearl**](https://bg3.wiki/wiki/Healing_Pearl)• At the start of its turn, this mushroom keeping Auntie Ethel alive regains all its hit points unless some effect prevents it from restorative healing.
+- [**Healing Pearl**](../conditions/healing-pearl.md)• At the start of its turn, this mushroom keeping Auntie Ethel alive regains all its hit points unless some effect prevents it from restorative healing.
 
 ## Technical
 
@@ -84,16 +84,16 @@ wiki_categories:
 
 `LOW_BlushingMermaid_HagRegenShroom`
 
-A **Pearlspore Bell** is an entity in [Act Three](https://bg3.wiki/wiki/Act_Three). It is a magical mushroom with life-sustaining properties.
+A **Pearlspore Bell** is an entity in [Act Three](../quests/acts/act-three.md). It is a magical mushroom with life-sustaining properties.
 
 ## Involvement
 
-Three Pearlspore Bells are in the basement of [The Blushing Mermaid](https://bg3.wiki/wiki/The_Blushing_Mermaid). These fungi, pulsating with healing energy, are the secret to [Auntie Ethel's](https://bg3.wiki/wiki/Auntie_Ethel) supernatural regeneration. As long as one or more survive, a dead Auntie Ethel is resurrected at the start of the next turn with [Fungal Resurrection](https://bg3.wiki/wiki/Fungal_Resurrection).
+Three Pearlspore Bells are in the basement of [The Blushing Mermaid](../locations/the-blushing-mermaid.md). These fungi, pulsating with healing energy, are the secret to [Auntie Ethel's](../creatures/auntie-ethel.md) supernatural regeneration. As long as one or more survive, a dead Auntie Ethel is resurrected at the start of the next turn with [Fungal Resurrection](../conditions/fungal-resurrection.md).
 
-Destroying all three mushrooms allows the party to finally put an end to the hag's life. This can be achieved before the fight begins by going straight to her lair without confronting Ethel disguised as [Captain Grisly](https://bg3.wiki/wiki/Quenora_Grisly), placing a sufficient quantity of [explosives](https://bg3.wiki/wiki/Explosives) near each bell, and triggering them simultaneously using a spell like [Magic Missile](https://bg3.wiki/wiki/Magic_Missile) or [Scorching Ray](https://bg3.wiki/wiki/Scorching_Ray).
+Destroying all three mushrooms allows the party to finally put an end to the hag's life. This can be achieved before the fight begins by going straight to her lair without confronting Ethel disguised as [Captain Grisly](../creatures/quenora-grisly.md), placing a sufficient quantity of [explosives](../items/consumables/explosives.md) near each bell, and triggering them simultaneously using a spell like [Magic Missile](../spells/level-1/magic-missile.md) or [Scorching Ray](../spells/level-2/scorching-ray.md).
 
-As suggested in [A Hunter's Guide to Hags](https://bg3.wiki/wiki/A_Hunter%27s_Guide_to_Hags), a [Burning](https://bg3.wiki/wiki/Burning) condition blocks the [Healing Pearl](https://bg3.wiki/wiki/Healing_Pearl) restoration. [Arrow of Ilmater](https://bg3.wiki/wiki/Arrow_of_Ilmater_(condition)) or [Bone Chilled](https://bg3.wiki/wiki/Bone_Chilled) is also effective. Further, a burning over time effect such as [Wall of Fire](https://bg3.wiki/wiki/Wall_of_Fire) not only inhibits healing, but progresses the damage against the spore while the caster focuses on other parts of the combat.
+As suggested in [A Hunter's Guide to Hags](../items/books/a-hunters-guide-to-hags.md), a [Burning](../conditions/burning.md) condition blocks the [Healing Pearl](../conditions/healing-pearl.md) restoration. [Arrow of Ilmater](../conditions/arrow-of-ilmater-condition.md) or [Bone Chilled](../conditions/bone-chilled.md) is also effective. Further, a burning over time effect such as [Wall of Fire](../spells/level-4/wall-of-fire.md) not only inhibits healing, but progresses the damage against the spore while the caster focuses on other parts of the combat.
 
 ### Tactician and up
 
-Under Tactician, the Pearlspore Bells have 97 HP and the conditions [Fungal Resistance](https://bg3.wiki/wiki/Fungal_Resistance_(aura)) and [Volatile Fungus](https://bg3.wiki/wiki/Volatile_Fungus).
+Under Tactician, the Pearlspore Bells have 97 HP and the conditions [Fungal Resistance](../conditions/fungal-resistance-aura.md) and [Volatile Fungus](../conditions/volatile-fungus.md).

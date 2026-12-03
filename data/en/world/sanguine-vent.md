@@ -23,7 +23,7 @@ wiki_categories:
 
 # Sanguine Vent
 
-> See also: [Vent](https://bg3.wiki/wiki/Vent) and [Stunner Vent](https://bg3.wiki/wiki/Stunner_Vent)
+> See also: [Vent](vent.md) and [Stunner Vent](stunner-vent.md)
 
 ## Sanguine Vent
 
@@ -33,28 +33,28 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
-[Trap](https://bg3.wiki/wiki/Trap)
+[Trap](../core-rules/trap.md)
 
-A **Sanguine Vent** is a unique type of [Trap](https://bg3.wiki/wiki/Trap) that might be encountered in the [Undercity Ruins](https://bg3.wiki/wiki/Undercity_Ruins) in the [Act Three](https://bg3.wiki/wiki/Act_Three) of the game.
+A **Sanguine Vent** is a unique type of [Trap](../core-rules/trap.md) that might be encountered in the [Undercity Ruins](../locations/undercity-ruins.md) in the [Act Three](../quests/acts/act-three.md) of the game.
 
 ## Involvement
 
-A Sanguine Vent is a hidden mechanism, a unique type of [Vent](https://bg3.wiki/wiki/Vent), installed in the stone slabs of the floor in the caves in the very depth of the ruins. There are several such vents planted in the pavement of the large bridge leading to the [Bhaal Temple](https://bg3.wiki/wiki/Bhaal_Temple). These vents will be inevitably encountered when the player reaches the climax of their conflict with [Orin the Red](https://bg3.wiki/wiki/Orin).
+A Sanguine Vent is a hidden mechanism, a unique type of [Vent](vent.md), installed in the stone slabs of the floor in the caves in the very depth of the ruins. There are several such vents planted in the pavement of the large bridge leading to the [Bhaal Temple](../locations/bhaal-temple.md). These vents will be inevitably encountered when the player reaches the climax of their conflict with [Orin the Red](../creatures/orin.md).
 
-Once triggered, a Sanguine Vent issues a puddle of [Unstable Blood](https://bg3.wiki/wiki/Unstable_Blood_(surface)) covering much part of the surface around it. This may be either a result of failed attempt to disarm it or a result of stepping upon any of [Marble Plates](https://bg3.wiki/wiki/Marble_Plate) also lying across the bridge. After that, if the party members tread carefully, they will not gain any harm save for blood-soaked shoe soles.
+Once triggered, a Sanguine Vent issues a puddle of [Unstable Blood](../core-rules/surfaces/unstable-blood-surface.md) covering much part of the surface around it. This may be either a result of failed attempt to disarm it or a result of stepping upon any of [Marble Plates](marble-plate.md) also lying across the bridge. After that, if the party members tread carefully, they will not gain any harm save for blood-soaked shoe soles.
 
-However, the resulting bloodied surface has all properties of the cognominal [feature](https://bg3.wiki/wiki/Unstable_Blood) (the very same that can possibly be acquired after dealing with the blood trader [Araj Oblodra](https://bg3.wiki/wiki/Araj_Oblodra) in the [Lower City](https://bg3.wiki/wiki/Lower_City)). On the contact with a source of fire, whatever it would be, the bloodied surface explodes and keep burning for three turns.
+However, the resulting bloodied surface has all properties of the cognominal [feature](../features/passive/unstable-blood.md) (the very same that can possibly be acquired after dealing with the blood trader [Araj Oblodra](../creatures/araj-oblodra.md) in the [Lower City](../locations/lower-city.md)). On the contact with a source of fire, whatever it would be, the bloodied surface explodes and keep burning for three turns.
 
 This effect might be reached easily, as the bridge on which the Sanguine Vents are hidden, is lit by several braziers, already burning, and also several candles.
 
-A Sanguine Vent can be spotted with a DC 15 [Perception](https://bg3.wiki/wiki/Perception) [Check](https://bg3.wiki/wiki/Ability_check) check and disarmed with the help of [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) skill, but the interacting party member must have a [Trap Disarm Toolkit](https://bg3.wiki/wiki/Trap_Disarm_Toolkit) in their inventory. Difficulty Class requirement is a DC 10 [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand) [Check](https://bg3.wiki/wiki/Ability_check) roll.
+A Sanguine Vent can be spotted with a DC 15 [Perception](../core-rules/skills/perception.md) [Check](../core-rules/abilities.md) check and disarmed with the help of [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) skill, but the interacting party member must have a [Trap Disarm Toolkit](../items/consumables/trap-disarm-toolkit.md) in their inventory. Difficulty Class requirement is a DC 10 [Sleight of Hand](../core-rules/skills/sleight-of-hand.md) [Check](../core-rules/abilities.md) roll.
 
 After disarming, a Sanguine Vent is depicted as the same, but rendered inactive further on. As with other types of "spilling" vents, the puddle of blood around the aperture itself partly disappears.
 
 ## Surface
 
-**[Unstable Blood](https://bg3.wiki/wiki/Unstable_Blood_(surface))** Explodes on contact with fire. Type: [Surface](https://bg3.wiki/wiki/Area#Surface)
+**[Unstable Blood](../core-rules/surfaces/unstable-blood-surface.md)** Explodes on contact with fire. Type: [Surface](../core-rules/areas.md)

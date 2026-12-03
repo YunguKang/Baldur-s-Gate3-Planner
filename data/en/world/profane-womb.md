@@ -33,7 +33,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Stats
 
@@ -43,7 +43,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Profane Womb-Bound**](https://bg3.wiki/wiki/Profane_Womb-Bound)• [Silenced](https://bg3.wiki/wiki/Silenced) and held in place by a Profane Womb.
+- [**Profane Womb-Bound**](../conditions/profane-womb-bound.md)• [Silenced](../conditions/silenced.md) and held in place by a Profane Womb.
 
 ## Technical
 
@@ -129,12 +129,12 @@ wiki_categories:
 
 `COL_BalthazarRitualCage`
 
-**Profane Womb** is an environmental object in the [Necrotic Laboratory](https://bg3.wiki/wiki/Necrotic_Laboratory) in [Act Two](https://bg3.wiki/wiki/Act_Two).
+**Profane Womb** is an environmental object in the [Necrotic Laboratory](../locations/necrotic-laboratory.md) in [Act Two](../quests/acts/act-two.md).
 
 ## Involvement
 
-In the centre of the Necrotic Laboratory resides a huge hexagram with a Profane Womb at each apex. Should the party help Balthazar reach the [Nightsong](https://bg3.wiki/wiki/Aylin) in the [Gauntlet of Shar](https://bg3.wiki/wiki/Gauntlet_of_Shar) and let the necromancer take her away, all party members fall unconscious after reporting back to [Ketheric Thorm](https://bg3.wiki/wiki/Ketheric_Thorm) on the rooftop of [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers) and wake up in these containers. They bestow the [Profane Womb-Bound](https://bg3.wiki/wiki/Profane_Womb-Bound_(condition)) condition, which [Silences](https://bg3.wiki/wiki/Silenced_(condition)) and restrains the victim.
+In the centre of the Necrotic Laboratory resides a huge hexagram with a Profane Womb at each apex. Should the party help Balthazar reach the [Nightsong](../creatures/aylin.md) in the [Gauntlet of Shar](../locations/gauntlet-of-shar.md) and let the necromancer take her away, all party members fall unconscious after reporting back to [Ketheric Thorm](../creatures/ketheric-thorm.md) on the rooftop of [Moonrise Towers](../locations/moonrise-towers.md) and wake up in these containers. They bestow the [Profane Womb-Bound](https://bg3.wiki/wiki/Profane_Womb-Bound_(condition)) condition, which [Silences](../conditions/silenced.md) and restrains the victim.
 
 ## Related quests
 
-- [Defeat Ketheric Thorm](https://bg3.wiki/wiki/Defeat_Ketheric_Thorm)
+- [Defeat Ketheric Thorm](../quests/defeat-ketheric-thorm.md)

@@ -21,7 +21,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Technical
 
@@ -53,21 +53,21 @@ wiki_categories:
 
 `29c33712-1e90-486c-b3f0-a0f43b759f52`
 
-**Neural Apparatuses** are [Illithid](https://bg3.wiki/wiki/Illithid) devices which can have different functions. Some are used to operate elevator platforms, while others can be used to control [Mind Flayer Pods](https://bg3.wiki/wiki/Mind_Flayer_Pod).
+**Neural Apparatuses** are [Illithid](../races/mind-flayer.md) devices which can have different functions. Some are used to operate elevator platforms, while others can be used to control [Mind Flayer Pods](mind-flayer-pod.md).
 
 ## Involvement
 
 ### Prologue
 
-Inside the [Surgery room](https://bg3.wiki/wiki/Escape_the_Nautiloid#Surgery_Room) of the [Nautiloid](https://bg3.wiki/wiki/Nautiloid) a Neural Apparatus operates the elevator platform. It allows access to an upper level. On the upper level, a [high elf](https://bg3.wiki/wiki/High_Elf) named [Myrnath](https://bg3.wiki/wiki/Myrnath) can be found with a removed scalp, his exposed brain telepathically pleading for help.
+Inside the [Surgery room](../quests/escape-the-nautiloid.md) of the [Nautiloid](../locations/nautiloid.md) a Neural Apparatus operates the elevator platform. It allows access to an upper level. On the upper level, a [high elf](../races/elf.md) named [Myrnath](../creatures/myrnath.md) can be found with a removed scalp, his exposed brain telepathically pleading for help.
 
 ### Act Two
 
-One Neural Apparatus is in the [Tadpoling Centre](https://bg3.wiki/wiki/Tadpoling_Centre) of the [Mind Flayer Colony](https://bg3.wiki/wiki/Mind_Flayer_Colony). It operates the nearby [Mind Flayer Pods](https://bg3.wiki/wiki/Mind_Flayer_Pod); some of them are empty, some already keep newly created mind flayers, while others contain characters whom the party has met previously in [Act One](https://bg3.wiki/wiki/Act_One): [Zevlor](https://bg3.wiki/wiki/Zevlor), [Gauntlet Yeva](https://bg3.wiki/wiki/Yeva), and [Manip Shuurga](https://bg3.wiki/wiki/Shuurga). The party can free or kill characters in the pods with the Neural Apperatus.
+One Neural Apparatus is in the [Tadpoling Centre](../locations/tadpoling-centre.md) of the [Mind Flayer Colony](../locations/mind-flayer-colony.md). It operates the nearby [Mind Flayer Pods](mind-flayer-pod.md); some of them are empty, some already keep newly created mind flayers, while others contain characters whom the party has met previously in [Act One](../quests/acts/act-one.md): [Zevlor](../creatures/zevlor.md), [Gauntlet Yeva](../creatures/yeva.md), and [Manip Shuurga](../creatures/shuurga.md). The party can free or kill characters in the pods with the Neural Apperatus.
 
-Another apparatus is in the eastern part of the colony and allows the party to use a moving platform to [advance towards Ketheric Thorm](https://bg3.wiki/wiki/Mind_Flayer_Colony#Advance_to_Ketheric_Thorm).
+Another apparatus is in the eastern part of the colony and allows the party to use a moving platform to [advance towards Ketheric Thorm](../locations/mind-flayer-colony.md).
 
 ## Related locations
 
-- [Nautiloid](https://bg3.wiki/wiki/Nautiloid)
-- [Tadpoling Centre](https://bg3.wiki/wiki/Tadpoling_Centre)
+- [Nautiloid](../locations/nautiloid.md)
+- [Tadpoling Centre](../locations/tadpoling-centre.md)

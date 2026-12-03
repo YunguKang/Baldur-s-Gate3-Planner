@@ -190,7 +190,7 @@ uids:
 
 # Act One/Camp Events
 
-| [Overview](../quests/acts/act-one.md) | [Approval](https://bg3.wiki/wiki/Act_One/Approval) | [Inspiration](../quests/acts/act-one-inspiration.md) | Camp Events |
+| [Overview](../quests/acts/act-one.md) | [Approval](../characters/subpages/act-one-approval.md) | [Inspiration](../quests/acts/act-one-inspiration.md) | Camp Events |
 |---|---|---|---|
 
 This page contains scripted [events](camp-events.md) that can occur at the [Campsite](../locations/campsite.md) during [Act One](../quests/acts/act-one.md). Below is a list of camp events and their requirements.
@@ -308,7 +308,7 @@ This event expires after 1 night
 **Cancelled by:**
 
 - Leaving the crash site
-- Entering the [forest](https://bg3.wiki/wiki/Forest)
+- Entering the [forest](../locations/forest.md)
 
 **Result:**
 
@@ -354,7 +354,7 @@ Dialogue:
 
 **Cancelled by:**
 
-- Entering the [forest](https://bg3.wiki/wiki/Forest)
+- Entering the [forest](../locations/forest.md)
 - Entering the [Emerald Grove](../locations/emerald-grove.md)
 - The Third ceremorphosis night
 
@@ -390,7 +390,7 @@ ID:
 
 [CAMP_Night1_CRD_Astarion](https://dialog.moxifer.com/dialog/Camp%2FCamp_Relationship_Dialogs%2FCAMP_Night1_CRD_Astarion)
 
-[Gale](https://bg3.wiki/wiki/Gale):
+[Gale](../creatures/gale.md):
 
 [CAMP_Night1_CRD_Gale](https://dialog.moxifer.com/dialog/Camp%2FCamp_Relationship_Dialogs%2FCAMP_Night1_CRD_Gale)
 
@@ -422,7 +422,7 @@ ID:
 
 **Cancelled by:**
 
-- Entering the [forest](https://bg3.wiki/wiki/Forest)
+- Entering the [forest](../locations/forest.md)
 - The Third ceremorphosis night
 
 **Result:**
@@ -456,7 +456,7 @@ ID:
 
 [CAMP_Night2_CRD_Astarion](https://dialog.moxifer.com/dialog/Camp%2FCamp_Relationship_Dialogs%2FCAMP_Night2_CRD_Astarion)
 
-[Gale](https://bg3.wiki/wiki/Gale):
+[Gale](../creatures/gale.md):
 
 [CAMP_Night2_CRD_Gale](https://dialog.moxifer.com/dialog/Camp%2FCamp_Relationship_Dialogs%2FCAMP_Night2_CRD_Gale)
 
@@ -489,12 +489,12 @@ This event expires after 1 night
 **Requirements:**
 
 - Learning about [Halsin](../creatures/halsin.md) from [Nettie](../creatures/nettie.md)
-- Learning about the Goblin Priestess from [Sazza](https://bg3.wiki/wiki/Sazza)
-- Learning about the Gith patrol from [Zorru](https://bg3.wiki/wiki/Zorru) with [Lae'zel](../creatures/laezel.md) in the party
+- Learning about the Goblin Priestess from [Sazza](../creatures/sazza.md)
+- Learning about the Gith patrol from [Zorru](../creatures/zorru.md) with [Lae'zel](../creatures/laezel.md) in the party
 
 **Cancelled by:**
 
-- Entering the [forest](https://bg3.wiki/wiki/Forest)
+- Entering the [forest](../locations/forest.md)
 - First Dream Guardian dream
 
 **Result:**
@@ -559,13 +559,13 @@ Dialogue:
 
 - Either
   - Travelling to the [Goblin Camp](../locations/goblin-camp.md)
-  - Going to the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) and triggering the Artifact cutscene
+  - Going to the [Mountain Pass](../locations/mountain-pass.md) and triggering the Artifact cutscene
 
 **Cancelled by:** None
 
 **Result:**
 
-- First, the player character appears to be very sick. Then Lae'zel threatens to kill them, as she thinks the player character and everyone else are transforming into [Mind Flayers](https://bg3.wiki/wiki/Mind_Flayer_(creature)). After talking her down, it is possible to go to sleep. During their dreams, the player character is visited by the [Dream Guardian](../creatures/dream-guardian.md), who vows to protect them and suggests consuming additional Mind Flayer [tadpoles](../creatures/mind-flayer-tadpole.md) to unlock new powers. After this event, the player character is able to unlock [Ilithid Powers](../features/illithid-powers/illithid-powers.md). This event is also automatically played if they travel to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) albeit without the scene in which Lae'zel threatens to kill them.
+- First, the player character appears to be very sick. Then Lae'zel threatens to kill them, as she thinks the player character and everyone else are transforming into [Mind Flayers](../creatures/mind-flayer-creature.md). After talking her down, it is possible to go to sleep. During their dreams, the player character is visited by the [Dream Guardian](../creatures/dream-guardian.md), who vows to protect them and suggests consuming additional Mind Flayer [tadpoles](../creatures/mind-flayer-tadpole.md) to unlock new powers. After this event, the player character is able to unlock [Ilithid Powers](../features/illithid-powers/illithid-powers.md). This event is also automatically played if they travel to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) albeit without the scene in which Lae'zel threatens to kill them.
 
 ## Technical details
 
@@ -607,7 +607,7 @@ Pre-Dialogue:
 
 **Requirements:**
 
-- Long Resting in the [Wilderness](https://bg3.wiki/wiki/Wilderness) or the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) after the first visit by the Dream Guardian
+- Long Resting in the [Wilderness](../locations/wilderness.md) or the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) after the first visit by the Dream Guardian
 - Any of the following:
   - Seeking help from Ethel, Omeluum, or Halsin
   - Visiting the Underdark
@@ -615,7 +615,7 @@ Pre-Dialogue:
 
 **Cancelled by:**
 
-- Meeting the Dream Guardian through the Planecaster in [Crèche Y'llek's Inquisitor's Chamber](../locations/creche-yllek.md) or entering [Shadowfell](https://bg3.wiki/wiki/Shadowfell)
+- Meeting the Dream Guardian through the Planecaster in [Crèche Y'llek's Inquisitor's Chamber](../locations/creche-yllek.md) or entering [Shadowfell](../locations/shadowfell.md)
 
 **Result:**
 
@@ -697,7 +697,7 @@ Dialogue:
 
 ## Raphael's introduction and offer
 
-**Raphael's introduction and offer** is a **general** camp night featuring [Raphael](https://bg3.wiki/wiki/Raphael).
+**Raphael's introduction and offer** is a **general** camp night featuring [Raphael](../creatures/raphael.md).
 
 ## Details
 
@@ -705,7 +705,7 @@ Dialogue:
 
 **Requirements:**
 
-- Entering the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) without having spoken with Raphael in any of his spawn locations.
+- Entering the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) without having spoken with Raphael in any of his spawn locations.
 
 **Cancelled by:**
 
@@ -713,7 +713,7 @@ Dialogue:
 
 **Result:**
 
-- If the player character enters the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) without ever speaking with Raphael, a Long Rest automatically plays where he appears in camp to make an offer to the party.
+- If the player character enters the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) without ever speaking with Raphael, a Long Rest automatically plays where he appears in camp to make an offer to the party.
 
 ## Technical details
 
@@ -785,7 +785,7 @@ This event expires after 1 night
 
 **Requirements:**
 
-- Resolving the Githyanki patrol at the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) with Lae'zel in the party and hindering her from forcing the Avatar into dialouge after Voss leaves or combat ends (e.g. the Avatar being downed in combat or the party fast traveling)
+- Resolving the Githyanki patrol at the [Mountain Pass](../locations/mountain-pass.md) with Lae'zel in the party and hindering her from forcing the Avatar into dialouge after Voss leaves or combat ends (e.g. the Avatar being downed in combat or the party fast traveling)
 - Recruiting Lae'zel for the first time at the Mountain Pass, after the interaction with Voss
 
 **Cancelled by:**
@@ -842,7 +842,7 @@ Dialogue:
 
 **Result:**
 
-- The player character suddenly wakes up and catches Astarion trying to bite them. Here, it is revealed Astarion is a vampire spawn. The player character can decide whether to let Astarion bite them, kill him, or banish him from the camp. There is bonus dialogue if the player character has spotted the exsanguinated boar Astarion previously drained in the Wilderness, or met with the Gur hunter. If the player character has not yet learned that Astarion is a vampire, this event is automatically played if they travel to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
+- The player character suddenly wakes up and catches Astarion trying to bite them. Here, it is revealed Astarion is a vampire spawn. The player character can decide whether to let Astarion bite them, kill him, or banish him from the camp. There is bonus dialogue if the player character has spotted the exsanguinated boar Astarion previously drained in the Wilderness, or met with the Gur hunter. If the player character has not yet learned that Astarion is a vampire, this event is automatically played if they travel to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
 - In multiplayer campaigns, Astarion prioritizes biting the player character who recruited him.
 
 **Achievement:**
@@ -937,7 +937,7 @@ Dialogue:
 
 - Either:
   - Reading it yourself
-  - Giving it to [Gale](https://bg3.wiki/wiki/Gale)
+  - Giving it to [Gale](../creatures/gale.md)
   - Destroying the book
 
 **Result:**
@@ -1034,7 +1034,7 @@ Dialogue:
 
 **Result:**
 
-- Astarion admits that the player character was the first humanoid he ever bit. He wonders what the other party members, like [Gale](https://bg3.wiki/wiki/Gale) and [Lae'zel](../creatures/laezel.md), taste like.
+- Astarion admits that the player character was the first humanoid he ever bit. He wonders what the other party members, like [Gale](../creatures/gale.md) and [Lae'zel](../creatures/laezel.md), taste like.
 
 ## Technical details
 
@@ -1064,7 +1064,7 @@ Dialogue:
 
 ## Astarion's first romance night
 
-> See also: [Astarion/Romance](https://bg3.wiki/wiki/Astarion/Romance)
+> See also: [Astarion/Romance](../characters/subpages/astarion-romance.md)
 
 **Astarion's first romance night** is a **romance** camp night featuring [Astarion](../creatures/astarion.md).
 
@@ -1106,7 +1106,7 @@ Dialogue:
 
 ## Astarion's second romance night (no scene)
 
-> See also: [Astarion/Romance](https://bg3.wiki/wiki/Astarion/Romance)
+> See also: [Astarion/Romance](../characters/subpages/astarion-romance.md)
 
 **Astarion's second romance night (no scene)** is a **romance** camp night featuring [Astarion](../creatures/astarion.md).
 
@@ -1156,9 +1156,9 @@ Pre-Dialogue:
 
 ## Gale's orb needs sating
 
-> See also: [The Wizard of Waterdeep](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep)
+> See also: [The Wizard of Waterdeep](../quests/the-wizard-of-waterdeep.md)
 
-**Gale's orb needs sating** is a **companion** camp night featuring [Gale](https://bg3.wiki/wiki/Gale).
+**Gale's orb needs sating** is a **companion** camp night featuring [Gale](../creatures/gale.md).
 
 ## Details
 
@@ -1167,7 +1167,7 @@ Pre-Dialogue:
 **Requirements:**
 
 - Attempting to travel to either, without giving Gale a magic item beforehand:
-  - [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail)
+  - [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md)
   - [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md)
 
 **Cancelled by:**
@@ -1176,7 +1176,7 @@ Pre-Dialogue:
 
 **Result:**
 
-- If the party rush through through the [Wilderness](https://bg3.wiki/wiki/Wilderness) without giving Gale a magic item, a Long Rest is forced where Gale's urgency requires the party give him an artifact to sustain the Orb. Failing or refusing to do so causes Gale to leave the party permanently.[2]
+- If the party rush through through the [Wilderness](../locations/wilderness.md) without giving Gale a magic item, a Long Rest is forced where Gale's urgency requires the party give him an artifact to sustain the Orb. Failing or refusing to do so causes Gale to leave the party permanently.[2]
 
 ## Technical details
 
@@ -1222,9 +1222,9 @@ Dialogue:
 
 ## Gale is grateful for the first magic item
 
-> See also: [The Wizard of Waterdeep](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep)
+> See also: [The Wizard of Waterdeep](../quests/the-wizard-of-waterdeep.md)
 
-**Gale is grateful for the first magic item** is a **companion** camp night featuring [Gale](https://bg3.wiki/wiki/Gale).
+**Gale is grateful for the first magic item** is a **companion** camp night featuring [Gale](../creatures/gale.md).
 
 ## Details
 
@@ -1268,9 +1268,9 @@ Dialogue:
 
 ## Gale is grateful for the second magic item
 
-> See also: [The Wizard of Waterdeep](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep)
+> See also: [The Wizard of Waterdeep](../quests/the-wizard-of-waterdeep.md)
 
-**Gale is grateful for the second magic item** is a **companion** camp night featuring [Gale](https://bg3.wiki/wiki/Gale).
+**Gale is grateful for the second magic item** is a **companion** camp night featuring [Gale](../creatures/gale.md).
 
 ## Details
 
@@ -1314,9 +1314,9 @@ Dialogue:
 
 ## Gale is grateful for the third magic item
 
-> See also: [The Wizard of Waterdeep](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep)
+> See also: [The Wizard of Waterdeep](../quests/the-wizard-of-waterdeep.md)
 
-**Gale is grateful for the third magic item** is a **companion** camp night featuring [Gale](https://bg3.wiki/wiki/Gale).
+**Gale is grateful for the third magic item** is a **companion** camp night featuring [Gale](../creatures/gale.md).
 
 ## Details
 
@@ -1360,9 +1360,9 @@ Dialogue:
 
 ## Elminster visits Gale
 
-> See also: [The Wizard of Waterdeep](https://bg3.wiki/wiki/The_Wizard_of_Waterdeep)
+> See also: [The Wizard of Waterdeep](../quests/the-wizard-of-waterdeep.md)
 
-**Elminster visits Gale** is a **companion** camp night featuring [Gale](https://bg3.wiki/wiki/Gale).
+**Elminster visits Gale** is a **companion** camp night featuring [Gale](../creatures/gale.md).
 
 ## Details
 
@@ -1371,7 +1371,7 @@ Dialogue:
 **Requirements:**
 
 - Giving Gale at least one Magic Item
-- Finding [Elminster](../creatures/elminster.md) near the entrance to the [Shadow Cursed Lands](../locations/shadow-cursed-lands.md), either at the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) or after taking the elevator from [Grymforge](../locations/grymforge.md), and inviting him to camp. This event is notable for triggering during the day. It can also trigger when taking a Long Rest if the party has ignored Elminster at both of his possible locations.
+- Finding [Elminster](../creatures/elminster.md) near the entrance to the [Shadow Cursed Lands](../locations/shadow-cursed-lands.md), either at the [Mountain Pass](../locations/mountain-pass.md) or after taking the elevator from [Grymforge](../locations/grymforge.md), and inviting him to camp. This event is notable for triggering during the day. It can also trigger when taking a Long Rest if the party has ignored Elminster at both of his possible locations.
 
 **Cancelled by:**
 
@@ -1389,7 +1389,7 @@ Dialogue:
 
 Priority:
 
-5180 (6180 if playing as [Gale](https://bg3.wiki/wiki/Gale))
+5180 (6180 if playing as [Gale](../creatures/gale.md))
 
 UID:
 
@@ -1417,9 +1417,9 @@ Origin Dialogue:
 
 ## Magic moment with Gale
 
-> See also: [Gale/Romance](https://bg3.wiki/wiki/Gale/Romance)
+> See also: [Gale/Romance](../meta/gale-romance.md)
 
-**Magic moment with Gale** is a **romance, companion** camp night featuring [Gale](https://bg3.wiki/wiki/Gale).
+**Magic moment with Gale** is a **romance, companion** camp night featuring [Gale](../creatures/gale.md).
 
 ## Details
 
@@ -1463,7 +1463,7 @@ Dialogue:
 
 ## Goblin celebration
 
-> Main article: [Goblin Celebration](https://bg3.wiki/wiki/Goblin_Celebration)
+> Main article: [Goblin Celebration](../locations/goblin-celebration.md)
 
 **Goblin celebration** is a **general** camp night.
 
@@ -1479,7 +1479,7 @@ Dialogue:
 **Cancelled by:**
 
 - One of the following:
-  - Entering [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail)
+  - Entering [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md)
   - Entering [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md)
 
 **Result:**
@@ -1521,7 +1521,7 @@ ID:
 
 - The [Rite of Thorns](../disambiguation/rite-of-thorns-disambiguation.md) is completed
 - Halsin is saved from the [Goblin Camp](../locations/goblin-camp.md)
-- Complete [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins)
+- Complete [Defeat the Goblins](../quests/defeat-the-goblins.md)
 
 **Cancelled by:** None
 
@@ -1570,7 +1570,7 @@ Dialogue:
 **Cancelled by:**
 
 - One of the following:
-  - Entering [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail)
+  - Entering [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md)
   - Entering [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md)
 
 **Result:**
@@ -1605,7 +1605,7 @@ Dialogue:
 
 ## Karlach wants to see Dammon
 
-> See also: [The Hellion's Heart](https://bg3.wiki/wiki/The_Hellion's_Heart)
+> See also: [The Hellion's Heart](../quests/the-hellions-heart.md)
 
 **Karlach wants to see Dammon** is a **companion** camp night featuring [Karlach](../creatures/karlach.md).
 
@@ -1652,7 +1652,7 @@ Dialogue:
 
 ## Flirting with Karlach
 
-> See also: [Karlach/Romance](https://bg3.wiki/wiki/Karlach/Romance)
+> See also: [Karlach/Romance](../characters/subpages/karlach-romance.md)
 
 **Flirting with Karlach** is a **romance** camp night featuring [Karlach](../creatures/karlach.md).
 
@@ -1662,7 +1662,7 @@ Dialogue:
 
 **Requirements:**
 
-- Telling Karlach that the player character really likes her at Medium [Approval](../core-rules/approval.md) during the [Tiefling Refugee Celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration).
+- Telling Karlach that the player character really likes her at Medium [Approval](../core-rules/approval.md) during the [Tiefling Refugee Celebration](../locations/tiefling-refugee-celebration.md).
 
 **Cancelled by:** None
 
@@ -1698,7 +1698,7 @@ Dialogue:
 
 ## Cooling down Karlach
 
-> See also: [Karlach/Romance](https://bg3.wiki/wiki/Karlach/Romance)
+> See also: [Karlach/Romance](../characters/subpages/karlach-romance.md)
 
 **Cooling down Karlach** is a **romance** camp night featuring [Karlach](../creatures/karlach.md).
 
@@ -1745,7 +1745,7 @@ Dialogue:
 
 ## Lae'zel's first romance night
 
-> See also: [Lae'zel/Romance](https://bg3.wiki/wiki/Lae'zel/Romance)
+> See also: [Lae'zel/Romance](../meta/laezel-romance.md)
 
 **Lae'zel's first romance night** is a **romance** camp night featuring [Lae'zel](../creatures/laezel.md).
 
@@ -1797,7 +1797,7 @@ Pre-Dialogue:
 
 ## Lae'zel's second romance night (no scene)
 
-> See also: [Lae'zel/Romance](https://bg3.wiki/wiki/Lae'zel/Romance)
+> See also: [Lae'zel/Romance](../meta/laezel-romance.md)
 
 **Lae'zel's second romance night (no scene)** is a **romance** camp night featuring [Lae'zel](../creatures/laezel.md).
 
@@ -1847,7 +1847,7 @@ Pre-Dialogue:
 
 ## Lae'zel's love duel
 
-> See also: [Lae'zel/Romance](https://bg3.wiki/wiki/Lae'zel/Romance)
+> See also: [Lae'zel/Romance](../meta/laezel-romance.md)
 
 **Lae'zel's love duel** is a **romance** camp night featuring [Lae'zel](../creatures/laezel.md).
 
@@ -1937,7 +1937,7 @@ Dialogue:
 
 **Requirements:**
 
-- The [Githyanki Egg](https://bg3.wiki/wiki/Githyanki_Egg) is either lost or destroyed
+- The [Githyanki Egg](../items/other/githyanki-egg.md) is either lost or destroyed
 
 **Cancelled by:** None
 
@@ -1981,7 +1981,7 @@ Dialogue:
 
 **Requirements:**
 
-- Visiting [Crèche Y'llek](../locations/creche-yllek.md) then using the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass) to get to the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) or returning back to the [Wilderness](https://bg3.wiki/wiki/Wilderness).
+- Visiting [Crèche Y'llek](../locations/creche-yllek.md) then using the [Mountain Pass](../locations/mountain-pass.md) to get to the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) or returning back to the [Wilderness](../locations/wilderness.md).
 
 **Cancelled by:** None
 
@@ -2129,7 +2129,7 @@ Dialogue:
 
 **Result:**
 
-- The betrayal by the Inquisitor at the Crèche causes Lae'zel to question her loyalty. She decides to meet Voss at [Sharess' Caress](https://bg3.wiki/wiki/Sharess'_Caress) in [Baldur's Gate](../locations/baldurs-gate.md), either to hear him out or kill him.
+- The betrayal by the Inquisitor at the Crèche causes Lae'zel to question her loyalty. She decides to meet Voss at [Sharess' Caress](../locations/sharess-caress.md) in [Baldur's Gate](../locations/baldurs-gate.md), either to hear him out or kill him.
 
 ## Technical details
 
@@ -2159,7 +2159,7 @@ Dialogue:
 
 ## Minthara romance night
 
-> See also: [Minthara/Romance](https://bg3.wiki/wiki/Minthara/Romance)
+> See also: [Minthara/Romance](../characters/subpages/minthara-romance.md)
 
 **Minthara romance night** is a **romance** camp night featuring [Minthara](../creatures/minthara.md).
 
@@ -2169,7 +2169,7 @@ Dialogue:
 
 **Requirements:**
 
-- Participate in the [Goblin Celebration](https://bg3.wiki/wiki/Goblin_Celebration)
+- Participate in the [Goblin Celebration](../locations/goblin-celebration.md)
 - Choose Minthara as option to sleep with when going to bed
 
 **Cancelled by:**
@@ -2280,7 +2280,7 @@ Dialogue:
 
 ## Owlbear Cub visits camp (first appearance)
 
-**Owlbear Cub visits camp (first appearance)** is a **camp follower** camp night featuring [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub).
+**Owlbear Cub visits camp (first appearance)** is a **camp follower** camp night featuring [Owlbear Cub](../creatures/owlbear-cub.md).
 
 ## Details
 
@@ -2329,7 +2329,7 @@ Dialogue:
 
 ## Owlbear Cub joins camp (second appearance)
 
-**Owlbear Cub joins camp (second appearance)** is a **camp follower** camp night featuring [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub).
+**Owlbear Cub joins camp (second appearance)** is a **camp follower** camp night featuring [Owlbear Cub](../creatures/owlbear-cub.md).
 
 ## Details
 
@@ -2375,7 +2375,7 @@ Dialogue:
 
 ## Owlbear Cub's nightmare
 
-**Owlbear Cub's nightmare** is a **camp follower** camp night featuring [Owlbear Cub](https://bg3.wiki/wiki/Owlbear_Cub) and [Scratch](../creatures/scratch.md).
+**Owlbear Cub's nightmare** is a **camp follower** camp night featuring [Owlbear Cub](../creatures/owlbear-cub.md) and [Scratch](../creatures/scratch.md).
 
 ## Details
 
@@ -2507,7 +2507,7 @@ Origin Dialogue:
 
 - Triggering the [Mysterious Artefact](../items/other/mysterious-artefact.md) cutscene by either:
   - Travelling to the [Goblin Camp](../locations/goblin-camp.md)
-  - Going to the [Mountain Pass](https://bg3.wiki/wiki/Mountain_Pass)
+  - Going to the [Mountain Pass](../locations/mountain-pass.md)
 
 **Result:**
 
@@ -2541,7 +2541,7 @@ Dialogue:
 
 ## Shadowheart's first romance night
 
-> See also: [Shadowheart/Romance](https://bg3.wiki/wiki/Shadowheart/Romance)
+> See also: [Shadowheart/Romance](../characters/subpages/shadowheart-romance.md)
 
 **Shadowheart's first romance night** is a **romance** camp night featuring [Shadowheart](../creatures/shadowheart.md).
 
@@ -2555,15 +2555,15 @@ This event expires after 5 nights
 
 - Either:
   - Ask Shadowheart to connect more with the player character at High [Approval](../core-rules/approval.md)
-  - Accept her offer to share wine at Medium Approval during the [Tiefling Refugee Celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration)
+  - Accept her offer to share wine at Medium Approval during the [Tiefling Refugee Celebration](../locations/tiefling-refugee-celebration.md)
 
 **Cancelled by:**
 
-- Dating another companion or entering [Shadowfell](https://bg3.wiki/wiki/Shadowfell)
+- Dating another companion or entering [Shadowfell](../locations/shadowfell.md)
 
 **Result:**
 
-- Shadowheart and the player character share a romantic evening which can result in a kiss. This event can start a romance with Shadowheart. This event only is only triggered if the party long rest in the [Wilderness](https://bg3.wiki/wiki/Wilderness) and is not triggered in the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) (if the player tries to ask Shadowheart to connect in either of the two regions, she'll request the player to return back to the Wilderness to celebrate); after entering [Shadowfell](https://bg3.wiki/wiki/Shadowfell) this event can no longer be triggered and the player can no longer start a romance with Shadowheart.
+- Shadowheart and the player character share a romantic evening which can result in a kiss. This event can start a romance with Shadowheart. This event only is only triggered if the party long rest in the [Wilderness](../locations/wilderness.md) and is not triggered in the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) (if the player tries to ask Shadowheart to connect in either of the two regions, she'll request the player to return back to the Wilderness to celebrate); after entering [Shadowfell](../locations/shadowfell.md) this event can no longer be triggered and the player can no longer start a romance with Shadowheart.
 
 ## Technical details
 
@@ -2605,15 +2605,15 @@ Pre-Dialogue:
 
 **Requirements:**
 
-- Lae'zel learns Shadowheart has a [gith artefact](../items/other/mysterious-artefact.md) and the party rest in the [Wilderness](https://bg3.wiki/wiki/Wilderness) Region.
+- Lae'zel learns Shadowheart has a [gith artefact](../items/other/mysterious-artefact.md) and the party rest in the [Wilderness](../locations/wilderness.md) Region.
 
 **Cancelled by:**
 
-- Entering [Shadowfell](https://bg3.wiki/wiki/Shadowfell)[*verify*]
+- Entering [Shadowfell](../locations/shadowfell.md)[*verify*]
 
 **Result:**
 
-- During the night, one of the two is awoken by the other, who holds them at knifepoint (this could be Shadowheart seeking to get rid of Lae'zel or Lae'zel demanding answers from Shadowheart depending on whether or not Shadowheart was saved in the [Nautiloid](../locations/nautiloid.md)). Things can turn violent, with one possibly killing the other and other party members possibly getting involved. Or they can bury the hatchet. This event only is only triggered if the party long rest in the [Wilderness](https://bg3.wiki/wiki/Wilderness) and is not triggered in the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md); after entering [Shadowfell](https://bg3.wiki/wiki/Shadowfell) this event cannot be triggered anymore.
+- During the night, one of the two is awoken by the other, who holds them at knifepoint (this could be Shadowheart seeking to get rid of Lae'zel or Lae'zel demanding answers from Shadowheart depending on whether or not Shadowheart was saved in the [Nautiloid](../locations/nautiloid.md)). Things can turn violent, with one possibly killing the other and other party members possibly getting involved. Or they can bury the hatchet. This event only is only triggered if the party long rest in the [Wilderness](../locations/wilderness.md) and is not triggered in the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md); after entering [Shadowfell](../locations/shadowfell.md) this event cannot be triggered anymore.
 
 ## Technical details
 
@@ -2643,7 +2643,7 @@ Dialogue:
 
 ## Tiefling Refugee celebration
 
-> Main article: [Tiefling Refugee Celebration](https://bg3.wiki/wiki/Tiefling_Refugee_Celebration)
+> Main article: [Tiefling Refugee Celebration](../locations/tiefling-refugee-celebration.md)
 
 **Tiefling Refugee celebration** is a **general** camp night.
 
@@ -2653,12 +2653,12 @@ Dialogue:
 
 **Requirements:**
 
-- Complete [Defeat the Goblins](https://bg3.wiki/wiki/Defeat_the_Goblins) or [Raid the Emerald Grove](../quests/raid-the-emerald-grove.md) while siding with the [Tiefling](../races/tiefling.md) refugees
+- Complete [Defeat the Goblins](../quests/defeat-the-goblins.md) or [Raid the Emerald Grove](../quests/raid-the-emerald-grove.md) while siding with the [Tiefling](../races/tiefling.md) refugees
 - Speak to [Zevlor](../creatures/zevlor.md) to initiate the feast
 
 **Cancelled by:**
 
-- Entering the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail)
+- Entering the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md)
 - Entering the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md)
 
 **Result:**
@@ -2695,7 +2695,7 @@ Post-Dialogue:
 
 [CAMP_GoblinHuntTieflingCelebration_CRD_Astarion](https://dialog.moxifer.com/dialog/Camp%2FCamp_Relationship_Dialogs%2FCAMP_GoblinHuntTieflingCelebration_CRD_Astarion)
 
-[Gale](https://bg3.wiki/wiki/Gale):
+[Gale](../creatures/gale.md):
 
 [CAMP_GoblinHuntTieflingCelebration_CRD_Gale3](https://dialog.moxifer.com/dialog/Camp%2FCamp_Relationship_Dialogs%2FCAMP_GoblinHuntTieflingCelebration_CRD_Gale3)
 
@@ -2961,7 +2961,7 @@ Dialogue:
 
 ## Wyll is rewarded for killing Karlach
 
-> See also: [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers)
+> See also: [The Blade of Frontiers](../quests/the-blade-of-frontiers.md)
 
 **Wyll is rewarded for killing Karlach** is a **origin** camp night featuring [Wyll](../creatures/wyll.md) and [Mizora](../creatures/mizora.md).
 
@@ -3004,7 +3004,7 @@ Dialogue:
 
 ## Wyll is punished for sparing Karlach
 
-> See also: [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers)
+> See also: [The Blade of Frontiers](../quests/the-blade-of-frontiers.md)
 
 **Wyll is punished for sparing Karlach** is a **companion** camp night featuring [Wyll](../creatures/wyll.md) and [Mizora](../creatures/mizora.md).
 
@@ -3021,7 +3021,7 @@ Dialogue:
 
 **Result:**
 
-- Mizora appears at the campsite to deal with Wyll. Wyll is turned into a devil as punishment for failure to uphold his contract. After this, more dialogue options for Wyll are unlocked. This event is also played automatically if the party travel to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) while Wyll is alive.
+- Mizora appears at the campsite to deal with Wyll. Wyll is turned into a devil as punishment for failure to uphold his contract. After this, more dialogue options for Wyll are unlocked. This event is also played automatically if the party travel to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md) while Wyll is alive.
 
 ## Technical details
 
@@ -3055,7 +3055,7 @@ Post-Dialogue:
 
 ## Astarion's first nightmare
 
-> See also: [Call of the Blood](https://bg3.wiki/wiki/Call_of_the_Blood)
+> See also: [Call of the Blood](../quests/call-of-the-blood.md)
 
 **Astarion's first nightmare** is a **origin** camp night featuring [Astarion](../creatures/astarion.md).
 
@@ -3117,7 +3117,7 @@ Dialogue:
 
 **Result:**
 
-- After initiating a Long Rest [Alfira](../creatures/alfira.md) appears. Her dialogue depends on how the party treated her and when they encountered her before. No matter the outcome of the dialogue, she stays the night at the camp, but is killed by the Dark Urge at night. The Dark Urge then has to either hide the body through succeeding a DC 12 [Stealth](../core-rules/skills/stealth.md) or [Strength](../core-rules/abilities/strength.md) [Check](../core-rules/abilities.md) check or convince their companions they were innocent through succeeding a Persuasion check. The difficulty class for the persuasion check varies depending on whether or not the player character cleaned the blood off and how they chose to do so. It is also possible to blame Astarion if they know he is a vampire. Doing so causes him to lose approval. Alternatively, the player character admit to the murder. This event is also played automatically if they travel to the [Rosymorn Monastery Trail](https://bg3.wiki/wiki/Rosymorn_Monastery_Trail) or [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
+- After initiating a Long Rest [Alfira](../creatures/alfira.md) appears. Her dialogue depends on how the party treated her and when they encountered her before. No matter the outcome of the dialogue, she stays the night at the camp, but is killed by the Dark Urge at night. The Dark Urge then has to either hide the body through succeeding a DC 12 [Stealth](../core-rules/skills/stealth.md) or [Strength](../core-rules/abilities/strength.md) [Check](../core-rules/abilities.md) check or convince their companions they were innocent through succeeding a Persuasion check. The difficulty class for the persuasion check varies depending on whether or not the player character cleaned the blood off and how they chose to do so. It is also possible to blame Astarion if they know he is a vampire. Doing so causes him to lose approval. Alternatively, the player character admit to the murder. This event is also played automatically if they travel to the [Rosymorn Monastery Trail](../locations/rosymorn-monastery-trail.md) or [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
 
 - If Alfira is already dead or knocked unconscious on the day this event is triggered, the campsite is visited by [Quil Grootslang](../creatures/quil-grootslang.md) instead, and she is then killed instead of Alfira. If Alfira was knocked unconscious she later can be met at the place where she was knocked out and, after the camp celebration, can also be encountered in the [Last Light Inn](../locations/last-light-inn.md) in [Act Two](../quests/acts/act-two.md).
 
@@ -3169,7 +3169,7 @@ Pre-Dialogue:
 
 **Result:**
 
-- [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel), the butler to the Dark Urge, appears before them and congratulates them on the murder of Alfira or Quil. He then gives the Dark Urge the [The Deathstalker Mantle](../equipment/cloaks/the-deathstalker-mantle.md) as a reward. This event is also played automatically if they travel to another region and no other mandatory camp events are on queue.
+- [Sceleritas Fel](../creatures/sceleritas-fel.md), the butler to the Dark Urge, appears before them and congratulates them on the murder of Alfira or Quil. He then gives the Dark Urge the [The Deathstalker Mantle](../equipment/cloaks/the-deathstalker-mantle.md) as a reward. This event is also played automatically if they travel to another region and no other mandatory camp events are on queue.
 
 ## Technical details
 
@@ -3199,7 +3199,7 @@ Dialogue:
 
 ## Karlach's engine keeps her up
 
-> See also: [The Hellion's Heart](https://bg3.wiki/wiki/The_Hellion's_Heart)
+> See also: [The Hellion's Heart](../quests/the-hellions-heart.md)
 
 **Karlach's engine keeps her up** is a **origin** camp night featuring [Karlach](../creatures/karlach.md).
 
@@ -3246,9 +3246,9 @@ Dialogue:
 
 ## Tara joins camp
 
-> See also: [Tara](https://bg3.wiki/wiki/Tara)
+> See also: [Tara](../creatures/tara.md)
 
-**Tara joins camp** is a **origin** camp night featuring [Gale](https://bg3.wiki/wiki/Gale).
+**Tara joins camp** is a **origin** camp night featuring [Gale](../creatures/gale.md).
 
 ## Details
 
@@ -3260,7 +3260,7 @@ Dialogue:
 
 **Result:**
 
-- Upon the first [Long Rest](../core-rules/resting.md) [Tara](https://bg3.wiki/wiki/Tara) appears. She notes Gale's somewhat ill appearance, and expresses concern. She also provides Gale with a magic item, the [Ring of Evasion](../equipment/rings/ring-of-evasion.md), that he can consume when he awakes, to prevent the Netherese Orb from detonating. She remains within the [Campsite](../locations/campsite.md) as [Camp Follower](../characters/camp-followers.md).
+- Upon the first [Long Rest](../core-rules/resting.md) [Tara](../creatures/tara.md) appears. She notes Gale's somewhat ill appearance, and expresses concern. She also provides Gale with a magic item, the [Ring of Evasion](../equipment/rings/ring-of-evasion.md), that he can consume when he awakes, to prevent the Netherese Orb from detonating. She remains within the [Campsite](../locations/campsite.md) as [Camp Follower](../characters/camp-followers.md).
 
 ## Technical details
 
@@ -3291,4 +3291,4 @@ Dialogue:
 ## Notes and references
 
 1. ↑ 1.0 1.1 1.2 [8 Rare Dialogues Most BG3 Players Never See (And How to Find Them)](https://www.youtube.com/watch?v=oaZB1NHvoDY&t=11m19s) – SlimX
-2. ↑ For a list of potential items for Gale see [List of Items consumable by Gale](https://bg3.wiki/wiki/List_of_Items_consumable_by_Gale).
+2. ↑ For a list of potential items for Gale see [List of Items consumable by Gale](../lists/list-of-items-consumable-by-gale.md).

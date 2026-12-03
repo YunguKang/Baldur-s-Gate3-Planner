@@ -20,7 +20,7 @@ wiki_categories:
 
 # Ancient Altar (Balthazar)
 
-> Not to be confused with [Ancient Altar (Shar)](https://bg3.wiki/wiki/Ancient_Altar_(Shar))
+> Not to be confused with [Ancient Altar (Shar)](ancient-altar-shar.md)
 
 ## Ancient Altar
 
@@ -30,7 +30,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Technical
 
@@ -52,14 +52,14 @@ wiki_categories:
 
 `814f2a2c-9be9-47b4-897a-aea2c313a1e1`
 
-**Ancient Altar** is an environmental object in [Baldur's Gate 3](https://bg3.wiki/wiki/Baldur%27s_Gate_3). It is used to access a secret room inside [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers).
+**Ancient Altar** is an environmental object in [Baldur's Gate 3](../meta/baldurs-gate-3.md). It is used to access a secret room inside [Moonrise Towers](../locations/moonrise-towers.md).
 
 ## Involvement
 
-The Ancient Altar is inside [Balthazar's chambers](https://bg3.wiki/wiki/Balthazar%27s_chambers), which is in [Moonrise Towers](https://bg3.wiki/wiki/Moonrise_Towers). Interacting with the bookshelf labelled *"Musty Tomes"* inside the chambers highlights the altar and makes it interactive.
+The Ancient Altar is inside [Balthazar's chambers](https://bg3.wiki/wiki/Balthazar's_chambers), which is in [Moonrise Towers](../locations/moonrise-towers.md). Interacting with the bookshelf labelled *"Musty Tomes"* inside the chambers highlights the altar and makes it interactive.
 
-Inserting a [Heart](https://bg3.wiki/wiki/Heart) into the altar unlocks Balthazar's secret room behind the bookcase. Several hearts lie around the room. However, various other body part items found throughout the game also suffice, including the heads of [Nere](https://bg3.wiki/wiki/Nere) and [Karlach](https://bg3.wiki/wiki/Karlach), as well as the hand of [Gale](https://bg3.wiki/wiki/Gale).
+Inserting a [Heart](../items/other/heart.md) into the altar unlocks Balthazar's secret room behind the bookcase. Several hearts lie around the room. However, various other body part items found throughout the game also suffice, including the heads of [Nere](../creatures/nere.md) and [Karlach](../creatures/karlach.md), as well as the hand of [Gale](../creatures/gale.md).
 
 ## Related quests
 
-- [Balthazar's Experiment](https://bg3.wiki/wiki/Balthazar%27s_Experiment)
+- [Balthazar's Experiment](../quests/balthazars-experiment.md)

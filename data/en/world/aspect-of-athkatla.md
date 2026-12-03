@@ -22,11 +22,11 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
-[Trap](https://bg3.wiki/wiki/Trap)
+[Trap](../core-rules/trap.md)
 
 ## Technical
 
@@ -48,23 +48,23 @@ wiki_categories:
 
 `b22c462b-1050-45fb-a62c-5d526df586b8`
 
-The **Aspect of Athkatla** is a unique type of [Trap](https://bg3.wiki/wiki/Trap) encountered only in [Ramazith's Tower](https://bg3.wiki/wiki/Ramazith%27s_Tower) in [Act Three](https://bg3.wiki/wiki/Act_Three) of the game.
+The **Aspect of Athkatla** is a unique type of [Trap](../core-rules/trap.md) encountered only in [Ramazith's Tower](../locations/ramaziths-tower.md) in [Act Three](../quests/acts/act-three.md) of the game.
 
 ## Involvement
 
-The Aspect of Athkatla is a defensive measure meant to guard precious items stored nearby. There are two such devices, both standing in the round platform at the [bottom floor](https://bg3.wiki/wiki/Ramazith%27s_Tower#Bottom_floor) of the tower apex that can be reached only by using the correct Weave Button (*"Below"*) at the [middle floor](https://bg3.wiki/wiki/Ramazith%27s_Tower#Middle_floor).
+The Aspect of Athkatla is a defensive measure meant to guard precious items stored nearby. There are two such devices, both standing in the round platform at the [bottom floor](../locations/ramaziths-tower.md) of the tower apex that can be reached only by using the correct Weave Button (*"Below"*) at the [middle floor](../locations/ramaziths-tower.md).
 
-The Aspect of Athkatla is a metal statue vaguely resembling a winged animal that stands near a table protected by the Arcane Barrier (which is actually [Globe of Invulnerability](https://bg3.wiki/wiki/Globe_of_Invulnerability) spell). The barrier requires successful DC 20 [Arcana](https://bg3.wiki/wiki/Arcana) [Check](https://bg3.wiki/wiki/Ability_check) to disable. If the party member fails or botches the roll to do it, the Aspect of Athkatla plays its part, casting [Disintegrate](https://bg3.wiki/wiki/Disintegrate) on them.
+The Aspect of Athkatla is a metal statue vaguely resembling a winged animal that stands near a table protected by the Arcane Barrier (which is actually [Globe of Invulnerability](../spells/level-6/globe-of-invulnerability.md) spell). The barrier requires successful DC 20 [Arcana](../core-rules/skills/arcana.md) [Check](../core-rules/abilities.md) to disable. If the party member fails or botches the roll to do it, the Aspect of Athkatla plays its part, casting [Disintegrate](../spells/level-6/disintegrate.md) on them.
 
-[Disintegrate](https://bg3.wiki/wiki/Disintegrate_(trap)) (Action + Level 6 Spell Slot)
+[Disintegrate](../features/actions/disintegrate-trap.md) (Action + Level 6 Spell Slot)
 
-If the target fails a Dexterity [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), and the spell reduces it to 0 hit points, it disintegrates into a crumbly ash.
+If the target fails a Dexterity [Saving Throw](../core-rules/saving-throws.md), and the spell reduces it to 0 hit points, it disintegrates into a crumbly ash.
 
-- [DEX](https://bg3.wiki/wiki/Dexterity) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [DEX](../core-rules/abilities/dexterity.md) [Save](../core-rules/saving-throws.md)
 - Range: 9 m (30 ft)
 
 The damaging spell might hit not necessary the same party member who tried to disable the defensive sphere of the Arcane Barrier. Also, the firing ability of the statue is not repeatable over some period of time, it launches only once after each failed attempt to disable the Arcane Barrier.[*verify*]
 
-The Aspect of Athkatla, unlike most other types of traps, is not an independent trap mechanism, but an attacking part of a larger guarding system. Therefore, it *cannot be detected* via passive [Investigation](https://bg3.wiki/wiki/Investigation) or [Perception](https://bg3.wiki/wiki/Perception) rolls. Also, it cannot be picked by the player as a distinctive object and thus *cannot be disarmed*.
+The Aspect of Athkatla, unlike most other types of traps, is not an independent trap mechanism, but an attacking part of a larger guarding system. Therefore, it *cannot be detected* via passive [Investigation](../core-rules/skills/investigation.md) or [Perception](../core-rules/skills/perception.md) rolls. Also, it cannot be picked by the player as a distinctive object and thus *cannot be disarmed*.
 
 Nonetheless, it is a dangerous object that might easily bring death to a careless adventurer.

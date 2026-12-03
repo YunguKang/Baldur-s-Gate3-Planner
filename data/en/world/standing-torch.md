@@ -28,11 +28,11 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
-[Torch](https://bg3.wiki/wiki/Torch)
+[Torch](../equipment/weapons/torch.md)
 
 ## Stats
 
@@ -42,7 +42,7 @@ wiki_categories:
 
 ## Conditions
 
-- [**Burning**](https://bg3.wiki/wiki/Burning)Takes 1d4 [Fire](https://bg3.wiki/wiki/Fire) damage per turn. Can be removed via [Help](https://bg3.wiki/wiki/Help), a [Healing Potion](https://bg3.wiki/wiki/Potion_of_Healing), or by becoming [Wet](https://bg3.wiki/wiki/Wet_(condition)).
+- [**Burning**](../conditions/burning.md)Takes 1d4 [Fire](../core-rules/damage-types/fire.md) damage per turn. Can be removed via [Help](../features/actions/help.md), a [Healing Potion](../items/consumables/potion-of-healing.md), or by becoming [Wet](../conditions/wet.md).
 - [Continual Flame (condition)](https://bg3.wiki/wiki/Continual_Flame_(condition))
 
 ## Technical
@@ -77,12 +77,12 @@ wiki_categories:
 
 > “ That's odd. The flame won't go out. „
 
-— [Player character](https://bg3.wiki/wiki/Custom), on inspecting the torch
+— [Player character](../character-creation/origins.md), on inspecting the torch
 
 ## Involvement
 
-Five Standing Torches are the [Ruined Battlefield](https://bg3.wiki/wiki/Ruined_Battlefield) in [Act Two](https://bg3.wiki/wiki/Act_Two), near X: -49 Y: 36.
+Five Standing Torches are the [Ruined Battlefield](../locations/ruined-battlefield.md) in [Act Two](../quests/acts/act-two.md), near X: -49 Y: 36.
 
-Upon inspection the party figures out the torches will not go out. A DC 14 [Arcane](https://bg3.wiki/wiki/Arcane) [Check](https://bg3.wiki/wiki/Ability_check) is rolled and if successful, the character inspecting the torch learns the torch has a [Continual Flame](https://bg3.wiki/wiki/Continual_Flame) and cannot be doused.
+Upon inspection the party figures out the torches will not go out. A DC 14 [Arcane](../disambiguation/arcane.md) [Check](../core-rules/abilities.md) is rolled and if successful, the character inspecting the torch learns the torch has a [Continual Flame](../conditions/continual-flame.md) and cannot be doused.
 
-Water has no effect in putting out the fire; the torches can only be destroyed. Upon destroying all five of them, a [Shadow Mastiff Alpha](https://bg3.wiki/wiki/Shadow_Mastiff_Alpha) spawns, together with three [Shadow Mastiffs](https://bg3.wiki/wiki/Shadow_Mastiff_(creature)).
+Water has no effect in putting out the fire; the torches can only be destroyed. Upon destroying all five of them, a [Shadow Mastiff Alpha](../creatures/shadow-mastiff-alpha.md) spawns, together with three [Shadow Mastiffs](../creatures/shadow-mastiff-creature.md).

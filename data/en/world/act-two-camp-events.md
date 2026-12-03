@@ -100,7 +100,7 @@ uids:
 
 # Act Two/Camp Events
 
-| [Overview](../quests/acts/act-two.md) | [Approval](https://bg3.wiki/wiki/Act_Two/Approval) | [Inspiration](../quests/acts/act-two-inspiration.md) | Camp Events |
+| [Overview](../quests/acts/act-two.md) | [Approval](../characters/subpages/act-two-approval.md) | [Inspiration](../quests/acts/act-two-inspiration.md) | Camp Events |
 |---|---|---|---|
 
 This page contains scripted [events](camp-events.md) that can occur at the [Campsite](../locations/campsite.md) during [Act Two](../quests/acts/act-two.md). Below is a list of camp events and their requirements.
@@ -203,7 +203,7 @@ The following events form chains:
 
 **Result:**
 
-- The Dream Guardian appears to the player character once again in a dream, wearing their camp clothing (a Mellow Fruit-dyed [Elegant Robe](https://bg3.wiki/wiki/Elegant_Robe)) rather than their usual armour. The Dream Guardian shares that being in such close proximity to the Absolute is taking a toll on them, and the player character is given a number of different responses for how to react to this.
+- The Dream Guardian appears to the player character once again in a dream, wearing their camp clothing (a Mellow Fruit-dyed [Elegant Robe](../items/other/elegant-robe.md)) rather than their usual armour. The Dream Guardian shares that being in such close proximity to the Absolute is taking a toll on them, and the player character is given a number of different responses for how to react to this.
 
 ## Technical details
 
@@ -241,7 +241,7 @@ Dialogue:
 
 **Requirements:**
 
-- Getting [Lump's War horn](https://bg3.wiki/wiki/Lump's_War_Horn)
+- Getting [Lump's War horn](../items/other/lumps-war-horn.md)
 - Agreeing to pay the [Ogres](../races/ogre.md)
 - Enter Act Two
 
@@ -279,7 +279,7 @@ Dialogue:
 
 ## Astarion inspects his scars
 
-> See also: [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+> See also: [The Pale Elf](../quests/the-pale-elf.md)
 
 **Astarion inspects his scars** is a **companion** camp night featuring [Astarion](../creatures/astarion.md).
 
@@ -341,7 +341,7 @@ Dialogue:
 
 ## Astarion's scar nightmare
 
-> See also: [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+> See also: [The Pale Elf](../quests/the-pale-elf.md)
 
 **Astarion's scar nightmare** is a **origin** camp night featuring [Astarion](../creatures/astarion.md).
 
@@ -385,7 +385,7 @@ Dialogue:
 
 ## Astarion wants to see Raphael
 
-> See also: [The Pale Elf](https://bg3.wiki/wiki/The_Pale_Elf)
+> See also: [The Pale Elf](../quests/the-pale-elf.md)
 
 **Astarion wants to see Raphael** is a **companion** camp night featuring [Astarion](../creatures/astarion.md).
 
@@ -395,7 +395,7 @@ Dialogue:
 
 **Requirements:**
 
-- Having met [Raphael](https://bg3.wiki/wiki/Raphael)
+- Having met [Raphael](../creatures/raphael.md)
 - Astarion knows the scars on his back are infernal runes
 
 **Cancelled by:** None
@@ -482,13 +482,13 @@ Dialogue:
 
 **Requirements:**
 
-- Completing [Kill Raphael's Old Enemy](https://bg3.wiki/wiki/Kill_Raphael's_Old_Enemy)
+- Completing [Kill Raphael's Old Enemy](../quests/kill-raphaels-old-enemy.md)
 
 **Cancelled by:** None
 
 **Result:**
 
-- [Raphael](https://bg3.wiki/wiki/Raphael) holds up his end of the bargain, explaining the meaning of Astarion's scars in exchange for the killing of [Yurgir](https://bg3.wiki/wiki/Yurgir). This event also plays automatically after the party leaves the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
+- [Raphael](../creatures/raphael.md) holds up his end of the bargain, explaining the meaning of Astarion's scars in exchange for the killing of [Yurgir](../creatures/yurgir.md). This event also plays automatically after the party leaves the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
 
 ## Technical details
 
@@ -565,7 +565,7 @@ Dialogue:
 
 ## Astarion met Araj (Romance)
 
-> See also: [Astarion/Romance](https://bg3.wiki/wiki/Astarion/Romance)
+> See also: [Astarion/Romance](../characters/subpages/astarion-romance.md)
 
 **Astarion met Araj (Romance)** is a **romance** camp night featuring [Astarion](../creatures/astarion.md).
 
@@ -628,7 +628,7 @@ Dialogue:
 
 ## Gale's last night alive
 
-**Gale's last night alive** is a **companion, romance** camp night featuring [Gale](https://bg3.wiki/wiki/Gale).
+**Gale's last night alive** is a **companion, romance** camp night featuring [Gale](../creatures/gale.md).
 
 ## Details
 
@@ -674,7 +674,7 @@ Dialogue:
 
 ## Gale's last night alive (Origin)
 
-**Gale's last night alive (Origin)** is a **origin** camp night featuring [Gale](https://bg3.wiki/wiki/Gale).
+**Gale's last night alive (Origin)** is a **origin** camp night featuring [Gale](../creatures/gale.md).
 
 ## Details
 
@@ -732,7 +732,7 @@ Dialogue:
 
 ## Gale reflects on Elminster's visit
 
-**Gale reflects on Elminster's visit** is a **origin** camp night featuring [Gale](https://bg3.wiki/wiki/Gale).
+**Gale reflects on Elminster's visit** is a **origin** camp night featuring [Gale](../creatures/gale.md).
 
 ## Details
 
@@ -776,7 +776,7 @@ Dialogue:
 
 ## Gale reflects on Elminster's letter
 
-**Gale reflects on Elminster's letter** is a **origin** camp night featuring [Gale](https://bg3.wiki/wiki/Gale).
+**Gale reflects on Elminster's letter** is a **origin** camp night featuring [Gale](../creatures/gale.md).
 
 ## Details
 
@@ -832,7 +832,7 @@ Dialogue:
 
 ## Forging of the heart
 
-> See also: [Karlach/Romance](https://bg3.wiki/wiki/Karlach/Romance)
+> See also: [Karlach/Romance](../characters/subpages/karlach-romance.md)
 
 **Forging of the heart** is a **romance** camp night featuring [Karlach](../creatures/karlach.md).
 
@@ -1021,7 +1021,7 @@ Dialogue:
 
 ## Shadowheart discovers her past
 
-> See also: [The Chosen of Shar](https://bg3.wiki/wiki/The_Chosen_of_Shar)
+> See also: [The Chosen of Shar](../quests/the-chosen-of-shar.md)
 
 **Shadowheart discovers her past** is a **companion** camp night featuring [Shadowheart](../creatures/shadowheart.md).
 
@@ -1068,7 +1068,7 @@ Dialogue:
 
 ## Rescuing Zariel's asset
 
-> See also: [The Blade of Frontiers](https://bg3.wiki/wiki/The_Blade_of_Frontiers)
+> See also: [The Blade of Frontiers](../quests/the-blade-of-frontiers.md)
 
 **Rescuing Zariel's asset** is a **companion** camp night featuring [Wyll](../creatures/wyll.md).
 
@@ -1118,7 +1118,7 @@ Origin Dialogue:
 
 ## Wyll's courtship dance
 
-> See also: [Wyll/Romance](https://bg3.wiki/wiki/Wyll/Romance)
+> See also: [Wyll/Romance](../meta/wyll-romance.md)
 
 **Wyll's courtship dance** is a **romance** camp night featuring [Wyll](../creatures/wyll.md).
 
@@ -1184,11 +1184,11 @@ Dialogue:
 
 - Killing [Isobel](../creatures/isobel.md)
 - Letting her get kidnapped before Long Resting
-- Entering the [Shadowfell](https://bg3.wiki/wiki/Shadowfell)
+- Entering the [Shadowfell](../locations/shadowfell.md)
 
 **Result:**
 
-- [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) appears before the Dark Urge and orders them to kill Isobel. If they do, they receive another reward.
+- [Sceleritas Fel](../creatures/sceleritas-fel.md) appears before the Dark Urge and orders them to kill Isobel. If they do, they receive another reward.
 
 ## Technical details
 
@@ -1236,7 +1236,7 @@ Dialogue:
 
 **Result:**
 
-- [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) appears before the Dark Urge and grants them the power to become the Slayer. This event is also played automatically after the party leave the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
+- [Sceleritas Fel](../creatures/sceleritas-fel.md) appears before the Dark Urge and grants them the power to become the Slayer. This event is also played automatically after the party leave the [Shadow-Cursed Lands](../locations/shadow-cursed-lands.md).
 
 ## Technical details
 
@@ -1286,7 +1286,7 @@ Dialogue:
 
 **Result:**
 
-- [Sceleritas Fel](https://bg3.wiki/wiki/Sceleritas_Fel) explains to the player character that their insatiable Urge to kill is now being directed toward the person they care for most: their romantic interest or, if they have none, the companion with the highest approval rating. If the player character has multiple active romances, the companion with the higher approval is chosen. Minthara, Halsin, and Jaheira are always excluded as potential targets. Gale is also excluded until Elminster stabilises his orb.
+- [Sceleritas Fel](../creatures/sceleritas-fel.md) explains to the player character that their insatiable Urge to kill is now being directed toward the person they care for most: their romantic interest or, if they have none, the companion with the highest approval rating. If the player character has multiple active romances, the companion with the higher approval is chosen. Minthara, Halsin, and Jaheira are always excluded as potential targets. Gale is also excluded until Elminster stabilises his orb.
 
 - After Sceleritas leaves, the player character can try to resist the Urge ([DC](../core-rules/dice-rolls.md) 14 [Wisdom](../core-rules/abilities/wisdom.md) [Saving Throw](../core-rules/saving-throws.md)) and wake the companion, or go to sleep, thereby surrendering to the Urge and killing them.
 
@@ -1324,7 +1324,7 @@ Dialogue:
 
 ## Githyanki attack at Wyrm's Lookout
 
-> See also: [Help Your Protector](https://bg3.wiki/wiki/Help_Your_Protector)
+> See also: [Help Your Protector](../quests/help-your-protector.md)
 
 **Githyanki attack at Wyrm's Lookout** is a **general** camp night featuring [The Emperor](../creatures/the-emperor.md).
 
@@ -1340,7 +1340,7 @@ Dialogue:
 
 **Result:**
 
-- Automatically starts after moving on to the road to [Baldur's Gate](../locations/baldurs-gate.md) and then long resting at [Wyrm's Lookout](../locations/campsite.md) before entering the Outer City. After ending the day, a portal opens and three Gish'ra warriors step through who then attack the party. The party has only three turns to make it to the Astral Portal, transporting them to the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane).
+- Automatically starts after moving on to the road to [Baldur's Gate](../locations/baldurs-gate.md) and then long resting at [Wyrm's Lookout](../locations/campsite.md) before entering the Outer City. After ending the day, a portal opens and three Gish'ra warriors step through who then attack the party. The party has only three turns to make it to the Astral Portal, transporting them to the [Astral Plane](../locations/astral-plane.md).
 
 ## Technical details
 
@@ -1382,7 +1382,7 @@ Dialogue:
 
 **Result:**
 
-- During [Help Your Protector](https://bg3.wiki/wiki/Help_Your_Protector) at the start of Act 3, a conversation is automatically triggered when the player character ventures far enough into the [Astral Plane](https://bg3.wiki/wiki/Astral_Plane).
+- During [Help Your Protector](../quests/help-your-protector.md) at the start of Act 3, a conversation is automatically triggered when the player character ventures far enough into the [Astral Plane](../locations/astral-plane.md).
 
 ## Technical details
 

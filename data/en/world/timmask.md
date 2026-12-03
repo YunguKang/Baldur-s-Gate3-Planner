@@ -34,7 +34,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ### Subtype
 
@@ -88,26 +88,26 @@ wiki_categories:
 
 `OBJ_TimmaskMushroom`
 
-**Timmask** are mushrooms which release spores that cause the [Befuddled](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores)) condition, if a creature gets too close to one.
+**Timmask** are mushrooms which release spores that cause the [Befuddled](../conditions/befuddled-timmask-spores.md) condition, if a creature gets too close to one.
 
 | “ | Also known as 'the Devil's Mushroom' for its mind-altering effects. | „ |
 |---|---|---|
 
 ## Involvement
 
-Timmask mushrooms can be found in various locations in the [Underdark](https://bg3.wiki/wiki/Underdark). Their [spores](https://bg3.wiki/wiki/Timmask_Spores_(ingredient)) are also an [alchemical ingredient](https://bg3.wiki/wiki/Alchemy). Three spores can be combined to create [Essence of Timmask Spores](https://bg3.wiki/wiki/Essence_of_Timmask_Spores), an extract used in crafting the grenade; [Fungal Bamboozler](https://bg3.wiki/wiki/Fungal_Bamboozler).
+Timmask mushrooms can be found in various locations in the [Underdark](../locations/underdark.md). Their [spores](../items/other/timmask-spores-ingredient.md) are also an [alchemical ingredient](../core-rules/alchemy.md). Three spores can be combined to create [Essence of Timmask Spores](../items/other/essence-of-timmask-spores.md), an extract used in crafting the grenade; [Fungal Bamboozler](../items/consumables/fungal-bamboozler.md).
 
-Destroying a Timmask specimen along with **all** other kinds of hazardous mushrooms in the Underdark grants an [inspirational](https://bg3.wiki/wiki/Inspiration) event [Mushroom Enthusiast](https://bg3.wiki/wiki/Outlander#Mushroom_Enthusiast) for characters with the [Outlander](https://bg3.wiki/wiki/Outlander) background.
+Destroying a Timmask specimen along with **all** other kinds of hazardous mushrooms in the Underdark grants an [inspirational](../core-rules/inspiration.md) event [Mushroom Enthusiast](../backgrounds/outlander.md) for characters with the [Outlander](../backgrounds/outlander.md) background.
 
 ## When destroyed
 
-**[Timmask Spores](https://bg3.wiki/wiki/Timmask_Spores_(cloud))**Duration: 2 turnsAoE: 1 m (3 ft) Radius Chance to [Befuddle](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores)) creatures. Type: [Cloud](https://bg3.wiki/wiki/Area#Cloud) Condition: Befuddled (Timmask Spores) **[Befuddled](https://bg3.wiki/wiki/Befuddled_(Timmask_Spores))**Duration: 1 turn[CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws) ([DC](https://bg3.wiki/wiki/DC) 10) • Affected entity can't control its actions and wanders around without direction.
+**[Timmask Spores](../core-rules/surfaces/timmask-spores-cloud.md)**Duration: 2 turnsAoE: 1 m (3 ft) Radius Chance to [Befuddle](../conditions/befuddled-timmask-spores.md) creatures. Type: [Cloud](../core-rules/areas.md) Condition: Befuddled (Timmask Spores) **[Befuddled](../conditions/befuddled-timmask-spores.md)**Duration: 1 turn[CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md) ([DC](../core-rules/dice-rolls.md) 10) • Affected entity can't control its actions and wanders around without direction.
 
 ## Loot
 
-- [Timmask Spores (ingredient)](https://bg3.wiki/wiki/Timmask_Spores_(ingredient)) – Can be collected with a spore cloud is active
+- [Timmask Spores (ingredient)](../items/other/timmask-spores-ingredient.md) – Can be collected with a spore cloud is active
 
 ## Other dangerous mushrooms
 
-- [Bibberbang](https://bg3.wiki/wiki/Bibberbang)
-- [Torchstalk](https://bg3.wiki/wiki/Torchstalk)
+- [Bibberbang](bibberbang.md)
+- [Torchstalk](torchstalk.md)

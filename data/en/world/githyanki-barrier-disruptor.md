@@ -28,7 +28,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Technical
 
@@ -70,12 +70,12 @@ wiki_categories:
 
 `f989c605-8931-4610-bb8d-5a94f8ca0251`
 
-The **Githyanki Barrier Disruptor** is an interactable object located in the [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) found underneath [Rosymorn Monastery](https://bg3.wiki/wiki/Rosymorn_Monastery).
+The **Githyanki Barrier Disruptor** is an interactable object located in the [Crèche Y'llek](../locations/creche-yllek.md) found underneath [Rosymorn Monastery](../locations/rosymorn-monastery.md).
 
 ## Involvement
 
-Upon entering the [Captain's Quarters](https://bg3.wiki/wiki/Captain%27s_Quarters) in the [Crèche Y'llek](https://bg3.wiki/wiki/Cr%C3%A8che_Y%27llek) an argument will occur between a [Ch'r'ai W'wargaz](https://bg3.wiki/wiki/W%27wargaz) and [Kith'rak Therezzyn](https://bg3.wiki/wiki/Therezzyn). After W'wargaz leaves for the [Inquisitor's Chamber](https://bg3.wiki/wiki/Inquisitor%27s_chamber) via an archway to the north, Therezzyn activates a barrier using the Githyanki Barrier Disruptor next to the archway.
+Upon entering the [Captain's Quarters](https://bg3.wiki/wiki/Captain's_Quarters) in the [Crèche Y'llek](../locations/creche-yllek.md) an argument will occur between a [Ch'r'ai W'wargaz](../creatures/wwargaz.md) and [Kith'rak Therezzyn](../creatures/therezzyn.md). After W'wargaz leaves for the [Inquisitor's Chamber](https://bg3.wiki/wiki/Inquisitor's_chamber) via an archway to the north, Therezzyn activates a barrier using the Githyanki Barrier Disruptor next to the archway.
 
-It is possible to deactive the barrier once again by interacting with the Githyanki Barrier Disruptor and using the [Gith Shard](https://bg3.wiki/wiki/Gith_Shard). It is the only way to explore past the northern exit of this location.
+It is possible to deactive the barrier once again by interacting with the Githyanki Barrier Disruptor and using the [Gith Shard](../items/other/gith-shard.md). It is the only way to explore past the northern exit of this location.
 
-Therezzyn carries the Gith Shard, thus requiring the party to retrieve the shard from her in order to proceed. The party can offer to show the [Mysterious Artefact](https://bg3.wiki/wiki/Mysterious_Artefact) to the Kith’rak or hide its presence through a [Deception](https://bg3.wiki/wiki/Deception) [Check](https://bg3.wiki/wiki/Ability_check). If the party attempt to give her the artefact, Therezzyn opens the barrier to the Inquisitor's Chamber willingly. If the party withhold the information, the shard can either be acquired through pickpocketing or by killing the captain and looting it off her body.
+Therezzyn carries the Gith Shard, thus requiring the party to retrieve the shard from her in order to proceed. The party can offer to show the [Mysterious Artefact](../items/other/mysterious-artefact.md) to the Kith’rak or hide its presence through a [Deception](../core-rules/skills/deception.md) [Check](../core-rules/abilities.md). If the party attempt to give her the artefact, Therezzyn opens the barrier to the Inquisitor's Chamber willingly. If the party withhold the information, the shard can either be acquired through pickpocketing or by killing the captain and looting it off her body.

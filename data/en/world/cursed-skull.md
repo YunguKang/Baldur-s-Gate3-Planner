@@ -37,7 +37,7 @@ wiki_categories:
 
 ### Type
 
-[Environmental object](https://bg3.wiki/wiki/Environmental_object)
+[Environmental object](../core-rules/environmental-object.md)
 
 ## Stats
 
@@ -51,8 +51,8 @@ wiki_categories:
 
 ## Conditions
 
-- [**Medium Toughness**](https://bg3.wiki/wiki/Medium_Toughness)• This material is unusually strong. Only a hit that deals at least 22 damage can damage it.
-- [**Cursed Skull**](https://bg3.wiki/wiki/Cursed_Skull_(condition))• This skull is cursed with necromantic powers that shoots [thunderwaves](https://bg3.wiki/wiki/Thunderwave).
+- [**Medium Toughness**](../conditions/medium-toughness.md)• This material is unusually strong. Only a hit that deals at least 22 damage can damage it.
+- [**Cursed Skull**](../conditions/cursed-skull-condition.md)• This skull is cursed with necromantic powers that shoots [thunderwaves](../spells/level-1/thunderwave.md).
 
 ## Technical
 
@@ -138,47 +138,47 @@ wiki_categories:
 
 `LOW_OskarsBeloved_CursedSkull`
 
-A **Cursed Skull** is magical object in [Baldur's Gate](https://bg3.wiki/wiki/Baldur%27s_Gate) in [Act Three](https://bg3.wiki/wiki/Act_Three).
+A **Cursed Skull** is magical object in [Baldur's Gate](../locations/baldurs-gate.md) in [Act Three](../quests/acts/act-three.md).
 
 ## Involvement
 
 ### Act Three
 
-Cursed skulls are on the upper floors of [Lady Jannath's Estate](https://bg3.wiki/wiki/Lady_Jannath%27s_Estate). They must be dealt with to get to [Oskar Fevras'](https://bg3.wiki/wiki/Oskar_Fevras) atelier on the top floor of the haunted mansion, where the quest [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist) can be progressed and finished.
+Cursed skulls are on the upper floors of [Lady Jannath's Estate](../locations/lady-jannaths-estate.md). They must be dealt with to get to [Oskar Fevras'](../creatures/oskar-fevras.md) atelier on the top floor of the haunted mansion, where the quest [Free the Artist](../quests/free-the-artist.md) can be progressed and finished.
 
 ## Combat
 
 ### Attacks and actions
 
-[Grave Repulsion](https://bg3.wiki/wiki/Grave_Repulsion)
+[Grave Repulsion](../spells/level-1/grave-repulsion.md)
 
 Release an ectoplasmic pulse that knocks living creatures back 8 m (27 ft).
 
-- [CON](https://bg3.wiki/wiki/Constitution) [Save](https://bg3.wiki/wiki/Saving_throws)
+- [CON](../core-rules/abilities/constitution.md) [Save](../core-rules/saving-throws.md)
 - Melee: 1.5 m (5 ft)
 - AoE: 5 m (17 ft) Cube
 - Pushes: 8 m (27 ft)
 
 ### Encounter details
 
-Cursed Skulls are often placed at the top of stairs or on the landings part way up. They face certain directions, and cast [Grave Repulsion](https://bg3.wiki/wiki/Grave_Repulsion) against nearby creatures, which knocks these creatures prone or even throws them back down to a lower level, taking damage. The skulls have the [Medium Toughness](https://bg3.wiki/wiki/Medium_Toughness) condition, which means every attack must overcome their 22 point damage reduction. They are also vulnerable to [Bludgeoning](https://bg3.wiki/wiki/Bludgeoning), [Force](https://bg3.wiki/wiki/Force), and [Radiant](https://bg3.wiki/wiki/Radiant) damage.
+Cursed Skulls are often placed at the top of stairs or on the landings part way up. They face certain directions, and cast [Grave Repulsion](../spells/level-1/grave-repulsion.md) against nearby creatures, which knocks these creatures prone or even throws them back down to a lower level, taking damage. The skulls have the [Medium Toughness](../conditions/medium-toughness.md) condition, which means every attack must overcome their 22 point damage reduction. They are also vulnerable to [Bludgeoning](../core-rules/damage-types/bludgeoning.md), [Force](../core-rules/damage-types/force.md), and [Radiant](../core-rules/damage-types/radiant.md) damage.
 
 ### Tactics
 
-It is advisable to throw bludgeoning weapons at them which have the [Thrown](https://bg3.wiki/wiki/Thrown) property. Use of the [Tavern Brawler](https://bg3.wiki/wiki/Tavern_Brawler) feat may also help here, and a [Light Hammer](https://bg3.wiki/wiki/Light_Hammer) thrown by a character with decent [Strength](https://bg3.wiki/wiki/Strength) is sufficient to destroy a skull in one blow. Dealing force damage through [Eldritch Blast](https://bg3.wiki/wiki/Eldritch_Blast) is also a good option.
+It is advisable to throw bludgeoning weapons at them which have the [Thrown](../equipment/weapon-properties/thrown.md) property. Use of the [Tavern Brawler](../features/passive/tavern-brawler.md) feat may also help here, and a [Light Hammer](../equipment/weapons/light-hammer.md) thrown by a character with decent [Strength](../core-rules/abilities/strength.md) is sufficient to destroy a skull in one blow. Dealing force damage through [Eldritch Blast](../spells/level-0/eldritch-blast.md) is also a good option.
 
-Alternatively, casting [Remove Curse](https://bg3.wiki/wiki/Remove_Curse) ends the [cursed](https://bg3.wiki/wiki/Cursed_Skull_(condition)) status of a skull, and prevents it from casting Grave Repulsion. However, this requires being within range of the skull's attacks. One method of applying remove curse is using [Misty Step](https://bg3.wiki/wiki/Misty_Step) to blink to a location outside of the skull's line of sight, then casting from behind or from the side, or do so while [Invisible](https://bg3.wiki/wiki/Invisible). Casting the ritual spell [Silence](https://bg3.wiki/wiki/Silence) on a skull entirely neutralises its Grave Repulsion attack.
+Alternatively, casting [Remove Curse](../spells/level-3/remove-curse.md) ends the [cursed](../conditions/cursed-skull-condition.md) status of a skull, and prevents it from casting Grave Repulsion. However, this requires being within range of the skull's attacks. One method of applying remove curse is using [Misty Step](../spells/level-2/misty-step.md) to blink to a location outside of the skull's line of sight, then casting from behind or from the side, or do so while [Invisible](../conditions/invisible.md). Casting the ritual spell [Silence](../spells/level-2/silence.md) on a skull entirely neutralises its Grave Repulsion attack.
 
-[Ne'er Misser](https://bg3.wiki/wiki/Ne%27er_Misser) used by a character, who has high enough [Dexterity](https://bg3.wiki/wiki/Dexterity) can also kill it in one blow without having to go near it.
+[Ne'er Misser](../equipment/weapons/neer-misser.md) used by a character, who has high enough [Dexterity](../core-rules/abilities/dexterity.md) can also kill it in one blow without having to go near it.
 
-Equipping a character with [Reaper's Embrace](https://bg3.wiki/wiki/Reaper%27s_Embrace) grants immunity to the knockback effect and allows them to get close enough to destroy the skull or bypass them entirely with enough healing / max HP.
+Equipping a character with [Reaper's Embrace](../equipment/armour/reapers-embrace.md) grants immunity to the knockback effect and allows them to get close enough to destroy the skull or bypass them entirely with enough healing / max HP.
 
-A rogue sneak attack from range can be effective as they are not at risk of being hit with [Grave Repulsion](https://bg3.wiki/wiki/Grave_Repulsion). Targeting can be an issue when the skull is on a different level, possibly pummeling the character back down the stairs so they might have difficulty getting an attack off.
+A rogue sneak attack from range can be effective as they are not at risk of being hit with [Grave Repulsion](../spells/level-1/grave-repulsion.md). Targeting can be an issue when the skull is on a different level, possibly pummeling the character back down the stairs so they might have difficulty getting an attack off.
 
 As the skulls face certain directions, one might get behind or beside them, and employ melee attacks which overcome the 22 point damage reduction.
 
-A summoned [Deva](https://bg3.wiki/wiki/Deva) can kill it in one blow.
+A summoned [Deva](../creatures/deva.md) can kill it in one blow.
 
 ## Related quests
 
-- [Free the Artist](https://bg3.wiki/wiki/Free_the_Artist)
+- [Free the Artist](../quests/free-the-artist.md)
