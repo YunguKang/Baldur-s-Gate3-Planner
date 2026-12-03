@@ -1,0 +1,71 @@
+---
+id: psionic-suggestion-flee
+title_en: 'Psionic Suggestion: Flee'
+section: spells/level-1
+source_url: https://bg3.wiki/wiki/Psionic_Suggestion:_Flee
+source_revision: 279093
+source_lastmod: '2026-11-28T13:28:21Z'
+retrieved: '2026-12-02'
+license: 'CC BY-NC-SA 4.0 (source: bg3.wiki contributors)'
+wiki_categories:
+- Spells
+- Level 1 Spells
+- Enchantment spells
+- Wisdom saving throws
+- Actions
+uids:
+- Target_END_Daisy_Command_Flee
+properties:
+  Cost: Action
+  Details:
+  - WIS Save
+  - 'Range: 18 m (60 ft)'
+---
+
+# Psionic Suggestion: Flee
+
+**Psionic Suggestion: Flee** is a [level 1 enchantment spell](https://bg3.wiki/wiki/Spells). This spell allows spellcasters to order their target to temporarily flee and do nothing else. It cannot be learned by party members.
+
+## Description
+
+Command a creature to flee from you on its turn and do nothing else.
+
+## Properties
+
+- **Cost**: [Action](https://bg3.wiki/wiki/Resources#Action)
+- **Details**
+  - [WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws)
+  - Range: 18 m (60 ft)
+
+## At higher levels
+
+Casting this spell at a higher level grants no additional benefit.
+
+## Technical details
+
+UID
+
+`Target_END_Daisy_Command_Flee`
+
+Spell flags
+
+[HasSomaticComponent](https://bg3.wiki/wiki/HasSomaticComponent_(spell_flag)), [HasVerbalComponent](https://bg3.wiki/wiki/HasVerbalComponent_(spell_flag)), [IgnorePreviouslyPickedEntities](https://bg3.wiki/wiki/IgnorePreviouslyPickedEntities_(spell_flag)), [IsHarmful](https://bg3.wiki/wiki/IsHarmful_(spell_flag)), [IsSpell](https://bg3.wiki/wiki/IsSpell_(spell_flag))
+
+## Condition: Command: Flee
+
+**[Command: Flee](https://bg3.wiki/wiki/Command:_Flee_(condition))**
+
+Duration: 1 turn
+
+[WIS](https://bg3.wiki/wiki/Wisdom) [Save](https://bg3.wiki/wiki/Saving_throws) ([Spell save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC))
+
+- Has to move as far away from the spellcaster by the fastest available means.
+- Cannot take [Actions](https://bg3.wiki/wiki/Action), [Bonus Actions](https://bg3.wiki/wiki/Bonus_Action), or [Reactions](https://bg3.wiki/wiki/Reaction).
+
+## How to learn
+
+Used by creatures: [Dream Guardian](https://bg3.wiki/wiki/Dream_Guardian)
+
+## Notes
+
+This spell is functionally identical to [Command: Flee](https://bg3.wiki/wiki/Command:_Flee)
